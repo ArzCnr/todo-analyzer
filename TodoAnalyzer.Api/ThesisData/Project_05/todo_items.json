@@ -1,0 +1,195 @@
+{
+  "Project": "openhardwaremonitor/openhardwaremonitor",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "Hardware\\KernelDriver.cs",
+      "Line": 70,
+      "Text": "replace with a call to IoCreateDeviceSecure in the driver",
+      "Context": "      \r\n      try {\r\n        // restrict the driver access to system (SY) and builtin admins (BA)\r\n        // TODO: replace with a call to IoCreateDeviceSecure in the driver\r\n        FileSecurity fileSecurity = File.GetAccessControl(@\u0022\\\\.\\\u0022 \u002B id);\r\n        fileSecurity.SetSecurityDescriptorSddlForm(\r\n          \u0022O:BAG:SYD:(A;;FA;;;SY)(A;;FA;;;BA)\u0022);",
+      "StartLine": 67,
+      "EndLine": 73
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "External\\Aga.Controls\\Tree\\TreeViewAdv.Input.cs",
+      "Line": 172,
+      "Text": "Disable when click on plusminus icon",
+      "Context": "\r\n\t\tprotected override void OnMouseClick(MouseEventArgs e)\r\n\t\t{\r\n\t\t\t//TODO: Disable when click on plusminus icon\r\n\t\t\tTreeNodeAdvMouseEventArgs args = CreateMouseArgs(e);\r\n\t\t\tif (args.Node != null)\r\n\t\t\t\tOnNodeMouseClick(args);",
+      "StartLine": 169,
+      "EndLine": 175
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "External\\OxyPlot\\OxyPlot.WindowsForms\\Plot.cs",
+      "Line": 885,
+      "Text": "can\u0027t get the following solution to work",
+      "Context": "        {\r\n            try\r\n            {\r\n                // todo: can\u0027t get the following solution to work\r\n                // http://stackoverflow.com/questions/5707990/requested-clipboard-operation-did-not-succeed\r\n                Clipboard.SetText(text);\r\n            }",
+      "StartLine": 882,
+      "EndLine": 888
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "External\\OxyPlot\\OxyPlot\\Annotations\\LineAnnotation.cs",
+      "Line": 319,
+      "Text": "the step size should be adaptive",
+      "Context": "                {\r\n                    double x = actualMinimumX;\r\n\r\n                    // todo: the step size should be adaptive\r\n                    double dx = (actualMaximumX - actualMinimumX) / 100;\r\n                    while (true)\r\n                    {",
+      "StartLine": 316,
+      "EndLine": 322
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "External\\OxyPlot\\OxyPlot\\Annotations\\LineAnnotation.cs",
+      "Line": 336,
+      "Text": "the step size should be adaptive",
+      "Context": "                {\r\n                    double y = actualMinimumY;\r\n\r\n                    // todo: the step size should be adaptive\r\n                    double dy = (actualMaximumY - actualMinimumY) / 100;\r\n                    while (true)\r\n                    {",
+      "StartLine": 333,
+      "EndLine": 339
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "External\\OxyPlot\\OxyPlot\\Annotations\\TextAnnotation.cs",
+      "Line": 173,
+      "Text": "see if performance can be improved by checking rectangle (with rotation and alignment), not polygon",
+      "Context": "                return null;\r\n            }\r\n\r\n            // Todo: see if performance can be improved by checking rectangle (with rotation and alignment), not polygon\r\n            return ScreenPointHelper.IsPointInPolygon(point, this.actualBounds) ? new HitTestResult(point) : null;\r\n        }\r\n",
+      "StartLine": 170,
+      "EndLine": 176
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "External\\OxyPlot\\OxyPlot\\MouseActions\\SliderAction.cs",
+      "Line": 29,
+      "Text": "use screen coordinates instead of original points (problem on log axes)",
+      "Context": "// --------------------------------------------------------------------------------------------------------------------\r\nnamespace OxyPlot\r\n{\r\n    // todo: use screen coordinates instead of original points (problem on log axes)\r\n    public class SliderAction : MouseAction\r\n    {\r\n        public SliderAction(IPlot pc)",
+      "StartLine": 26,
+      "EndLine": 32
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "External\\OxyPlot\\OxyPlot\\Series\\ContourSeries.cs",
+      "Line": 456,
+      "Text": "support label spacing and label step",
+      "Context": "        private void AddContourLabels(\r\n            Contour contour, ScreenPoint[] pts, OxyRect clippingRect, List\u003CContourLabel\u003E contourLabels)\r\n        {\r\n            // todo: support label spacing and label step\r\n            if (pts.Length \u003C 2)\r\n            {\r\n                return;",
+      "StartLine": 453,
+      "EndLine": 459
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "External\\OxyPlot\\OxyPlot\\Series\\DataPointSeries.cs",
+      "Line": 209,
+      "Text": "is there a better way to do this?",
+      "Context": "            }\r\n            else\r\n            {\r\n                // TODO: is there a better way to do this?\r\n                // http://msdn.microsoft.com/en-us/library/bb613546.aspx\r\n\r\n                // Using reflection on DataFieldX and DataFieldY",
+      "StartLine": 206,
+      "EndLine": 212
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "External\\OxyPlot\\OxyPlot\\Series\\LineSeries.cs",
+      "Line": 412,
+      "Text": "should use ActualLineStyle",
+      "Context": "        /// \u003C/param\u003E\r\n        protected internal override void SetDefaultValues(PlotModel model)\r\n        {\r\n            // todo: should use ActualLineStyle\r\n            if (this.Color == null)\r\n            {\r\n                if (this.LineStyle == LineStyle.Undefined)",
+      "StartLine": 409,
+      "EndLine": 415
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "External\\OxyPlot\\OxyPlot\\Series\\PieSeries.cs",
+      "Line": 256,
+      "Text": "reduce available size due to the labels",
+      "Context": "                return;\r\n            }\r\n\r\n            // todo: reduce available size due to the labels\r\n            double radius = Math.Min(model.PlotArea.Width, model.PlotArea.Height) / 2;\r\n\r\n            double outerRadius = radius * (this.Diameter - this.ExplodedDistance);",
+      "StartLine": 253,
+      "EndLine": 259
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "External\\OxyPlot\\OxyPlot\\Series\\TwoColorLineSeries.cs",
+      "Line": 126,
+      "Text": "this does not work when y axis is reversed",
+      "Context": "        {\r\n            double bottom = clippingRect.Bottom;\r\n\r\n            // todo: this does not work when y axis is reversed\r\n            double y = this.YAxis.Transform(this.Limit);\r\n\r\n            if (y \u003C clippingRect.Top)",
+      "StartLine": 123,
+      "EndLine": 129
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "External\\OxyPlot\\OxyPlot\\Reporting\\Report\\PropertyTable.cs",
+      "Line": 108,
+      "Text": "support Browsable and Displayname attributes",
+      "Context": "\r\n            foreach (var pi in type.GetProperties())\r\n            {\r\n                // TODO: support Browsable and Displayname attributes\r\n                var header = pi.Name;\r\n                this.Fields.Add(new ItemsTableField(header, pi.Name, null, Alignment.Left));\r\n            }",
+      "StartLine": 105,
+      "EndLine": 111
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "External\\OxyPlot\\OxyPlot\\Reporting\\Report\\ReportStyle.cs",
+      "Line": 133,
+      "Text": "should the FormatStrings be in the Report class?",
+      "Context": "        /// \u003C/summary\u003E\r\n        public OxyThickness Margins { get; set; }\r\n\r\n        // todo: should the FormatStrings be in the Report class?\r\n\r\n        /// \u003Csummary\u003E\r\n        /// Gets or sets TableCaptionFormatString.",
+      "StartLine": 130,
+      "EndLine": 136
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "External\\OxyPlot\\OxyPlot\\Reporting\\Report\\Table.cs",
+      "Line": 194,
+      "Text": "",
+      "Context": "        /// \u003C/param\u003E\r\n        public override void WriteContent(IReportWriter w)\r\n        {\r\n            // todo\r\n        }\r\n\r\n        /// \u003Csummary\u003E",
+      "StartLine": 191,
+      "EndLine": 197
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "External\\OxyPlot\\OxyPlot\\Reporting\\Report\\Table.cs",
+      "Line": 218,
+      "Text": "find auto width",
+      "Context": "            {\r\n                if (double.IsNaN(c.Width))\r\n                {\r\n                    // todo: find auto width\r\n                    c.ActualWidth = 40;\r\n                    totalWidth \u002B= c.ActualWidth;\r\n                }",
+      "StartLine": 215,
+      "EndLine": 221
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "External\\OxyPlot\\OxyPlot\\Reporting\\ReportWriters\\HtmlReportWriter.cs",
+      "Line": 155,
+      "Text": "MathML?",
+      "Context": "        /// \u003C/param\u003E\r\n        public void WriteEquation(Equation equation)\r\n        {\r\n            // todo: MathML?\r\n        }\r\n\r\n        /// \u003Csummary\u003E",
+      "StartLine": 152,
+      "EndLine": 158
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "External\\OxyPlot\\OxyPlot\\Reporting\\ReportWriters\\HtmlReportWriter.cs",
+      "Line": 218,
+      "Text": "need a Func\u003Cstring,Stream\u003E to provide streams for the plot files?",
+      "Context": "            {\r\n                case HtmlPlotElementType.Embed:\r\n                case HtmlPlotElementType.Object:\r\n                    // TODO: need a Func\u003Cstring,Stream\u003E to provide streams for the plot files?\r\n\r\n                    //string source = string.Format(\r\n                    //    \u0022{0}_Plot{1}.svg\u0022, Path.GetFileNameWithoutExtension(this.outputFile), plot.FigureNumber);",
+      "StartLine": 215,
+      "EndLine": 221
+    },
+    {
+      "Id": 19,
+      "Type": "TODO",
+      "File": "External\\OxyPlot\\OxyPlot\\Series\\BarSeries\\ErrorColumnSeries.cs",
+      "Line": 74,
+      "Text": "refactor (lots of duplicate code here)",
+      "Context": "        {\r\n            base.UpdateMaxMin();\r\n\r\n            //// Todo: refactor (lots of duplicate code here)\r\n            if (this.ValidItems == null || this.ValidItems.Count == 0)\r\n            {\r\n                return;",
+      "StartLine": 71,
+      "EndLine": 77
+    }
+  ]
+}

@@ -1,0 +1,225 @@
+{
+  "Project": "Tyrrrz/CliWrap",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "CliWrap\\Command.cs",
+      "Line": 123,
+      "Text": "(breaking change) remove in favor of optional parameter",
+      "Context": "        WithArguments(args =\u003E args.Add(arguments, escape));\r\n\r\n    /// \u003Cinheritdoc cref=\u0022WithArguments(IEnumerable{string}, bool)\u0022 /\u003E\r\n    // TODO: (breaking change) remove in favor of optional parameter\r\n    [Pure]\r\n    public Command WithArguments(IEnumerable\u003Cstring\u003E arguments) =\u003E WithArguments(arguments, true);\r\n",
+      "StartLine": 120,
+      "EndLine": 126
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "CliWrap\\Command.Execution.cs",
+      "Line": 482,
+      "Text": "(breaking change) use optional parameters and remove the other overload",
+      "Context": "    /// \u003Cremarks\u003E\r\n    /// This method can be awaited.\r\n    /// \u003C/remarks\u003E\r\n    // TODO: (breaking change) use optional parameters and remove the other overload\r\n    public CommandTask\u003CCommandResult\u003E ExecuteAsync(\r\n        CancellationToken forcefulCancellationToken,\r\n        CancellationToken gracefulCancellationToken",
+      "StartLine": 479,
+      "EndLine": 485
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "CliWrap\\CommandTask.cs",
+      "Line": 34,
+      "Text": "(breaking change) this should be removed",
+      "Context": "    /// \u003Csummary\u003E\r\n    /// Lazily maps the result of the task using the specified transform.\r\n    /// \u003C/summary\u003E\r\n    // TODO: (breaking change) this should be removed\r\n    [Obsolete(\u0022Use async/await instead.\u0022), ExcludeFromCodeCoverage]\r\n    public CommandTask\u003CT\u003E Select\u003CT\u003E(Func\u003CTResult, T\u003E transform) =\u003E\r\n        Wrap(async task =\u003E transform(await task.ConfigureAwait(false)));",
+      "StartLine": 31,
+      "EndLine": 37
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "CliWrap\\Credentials.cs",
+      "Line": 24,
+      "Text": "(breaking change) remove in favor of the other overload",
+      "Context": "    /// \u003Csummary\u003E\r\n    /// Initializes an instance of \u003Csee cref=\u0022Credentials\u0022 /\u003E.\r\n    /// \u003C/summary\u003E\r\n    // TODO: (breaking change) remove in favor of the other overload\r\n    [ExcludeFromCodeCoverage]\r\n    public Credentials(string? domain, string? username, string? password)\r\n        : this(domain, username, password, false) { }",
+      "StartLine": 21,
+      "EndLine": 27
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "CliWrap\\PipeSource.cs",
+      "Line": 85,
+      "Text": "(breaking change) remove in favor of optional parameter",
+      "Context": "        );\r\n\r\n    /// \u003Cinheritdoc cref=\u0022FromStream(Stream, bool)\u0022 /\u003E\r\n    // TODO: (breaking change) remove in favor of optional parameter\r\n    public static PipeSource FromStream(Stream stream) =\u003E FromStream(stream, true);\r\n\r\n    /// \u003Csummary\u003E",
+      "StartLine": 82,
+      "EndLine": 88
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "CliWrap\\PipeTarget.cs",
+      "Line": 179,
+      "Text": "(breaking change) remove in favor of optional parameter",
+      "Context": "        );\r\n\r\n    /// \u003Cinheritdoc cref=\u0022ToStream(Stream, bool)\u0022 /\u003E\r\n    // TODO: (breaking change) remove in favor of optional parameter\r\n    public static PipeTarget ToStream(Stream stream) =\u003E ToStream(stream, true);\r\n\r\n    /// \u003Csummary\u003E",
+      "StartLine": 176,
+      "EndLine": 182
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "CliWrap\\PipeTarget.cs",
+      "Line": 343,
+      "Text": "(breaking change) remove the other overload",
+      "Context": "    }\r\n\r\n    /// \u003Cinheritdoc cref=\u0022Merge(IEnumerable{PipeTarget})\u0022 /\u003E\r\n    // TODO: (breaking change) remove the other overload\r\n    public static PipeTarget Merge(params PipeTarget[] targets) =\u003E\r\n        Merge((IEnumerable\u003CPipeTarget\u003E)targets);\r\n}",
+      "StartLine": 340,
+      "EndLine": 346
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "CliWrap\\Buffered\\BufferedCommandExtensions.cs",
+      "Line": 23,
+      "Text": "(breaking change) use optional parameters and remove the other overload",
+      "Context": "        /// \u003Cremarks\u003E\r\n        /// This method can be awaited.\r\n        /// \u003C/remarks\u003E\r\n        // TODO: (breaking change) use optional parameters and remove the other overload\r\n        public CommandTask\u003CBufferedCommandResult\u003E ExecuteBufferedAsync(\r\n            Encoding standardOutputEncoding,\r\n            Encoding standardErrorEncoding,",
+      "StartLine": 20,
+      "EndLine": 26
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "CliWrap\\Builders\\ArgumentsBuilder.cs",
+      "Line": 31,
+      "Text": "(breaking change) remove in favor of optional parameter",
+      "Context": "    }\r\n\r\n    /// \u003Cinheritdoc cref=\u0022Add(string, bool)\u0022 /\u003E\r\n    // TODO: (breaking change) remove in favor of optional parameter\r\n    public ArgumentsBuilder Add(string value) =\u003E Add(value, true);\r\n\r\n    /// \u003Csummary\u003E",
+      "StartLine": 28,
+      "EndLine": 34
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "CliWrap\\Builders\\ArgumentsBuilder.cs",
+      "Line": 46,
+      "Text": "(breaking change) remove in favor of optional parameter",
+      "Context": "    }\r\n\r\n    /// \u003Cinheritdoc cref=\u0022Add(IEnumerable{string}, bool)\u0022 /\u003E\r\n    // TODO: (breaking change) remove in favor of optional parameter\r\n    public ArgumentsBuilder Add(IEnumerable\u003Cstring\u003E values) =\u003E Add(values, true);\r\n\r\n    /// \u003Csummary\u003E",
+      "StartLine": 43,
+      "EndLine": 49
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "CliWrap\\Builders\\ArgumentsBuilder.cs",
+      "Line": 59,
+      "Text": "(breaking change) remove in favor of the other overloads",
+      "Context": "    ) =\u003E Add(value.ToString(null, formatProvider), escape);\r\n\r\n    /// \u003Cinheritdoc cref=\u0022Add(IFormattable, IFormatProvider, bool)\u0022 /\u003E\r\n    // TODO: (breaking change) remove in favor of the other overloads\r\n    public ArgumentsBuilder Add(IFormattable value, CultureInfo cultureInfo, bool escape) =\u003E\r\n        Add(value, (IFormatProvider)cultureInfo, escape);\r\n",
+      "StartLine": 56,
+      "EndLine": 62
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "CliWrap\\Builders\\ArgumentsBuilder.cs",
+      "Line": 64,
+      "Text": "(breaking change) remove in favor of the other overloads",
+      "Context": "        Add(value, (IFormatProvider)cultureInfo, escape);\r\n\r\n    /// \u003Cinheritdoc cref=\u0022Add(IFormattable, CultureInfo, bool)\u0022 /\u003E\r\n    // TODO: (breaking change) remove in favor of the other overloads\r\n    public ArgumentsBuilder Add(IFormattable value, CultureInfo cultureInfo) =\u003E\r\n        Add(value, cultureInfo, true);\r\n",
+      "StartLine": 61,
+      "EndLine": 67
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "CliWrap\\Builders\\ArgumentsBuilder.cs",
+      "Line": 76,
+      "Text": "(breaking change) remove in favor of optional parameter",
+      "Context": "        Add(value, DefaultFormatProvider, escape);\r\n\r\n    /// \u003Cinheritdoc cref=\u0022Add(IFormattable, bool)\u0022 /\u003E\r\n    // TODO: (breaking change) remove in favor of optional parameter\r\n    public ArgumentsBuilder Add(IFormattable value) =\u003E Add(value, true);\r\n\r\n    /// \u003Csummary\u003E",
+      "StartLine": 73,
+      "EndLine": 79
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "CliWrap\\Builders\\ArgumentsBuilder.cs",
+      "Line": 95,
+      "Text": "(breaking change) remove in favor of the other overloads",
+      "Context": "    }\r\n\r\n    /// \u003Cinheritdoc cref=\u0022Add(IEnumerable{IFormattable}, IFormatProvider, bool)\u0022 /\u003E\r\n    // TODO: (breaking change) remove in favor of the other overloads\r\n    public ArgumentsBuilder Add(\r\n        IEnumerable\u003CIFormattable\u003E values,\r\n        CultureInfo cultureInfo,",
+      "StartLine": 92,
+      "EndLine": 98
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "CliWrap\\Builders\\ArgumentsBuilder.cs",
+      "Line": 103,
+      "Text": "(breaking change) remove in favor of the other overloads",
+      "Context": "    ) =\u003E Add(values, (IFormatProvider)cultureInfo, escape);\r\n\r\n    /// \u003Cinheritdoc cref=\u0022Add(IEnumerable{IFormattable}, CultureInfo, bool)\u0022 /\u003E\r\n    // TODO: (breaking change) remove in favor of the other overloads\r\n    public ArgumentsBuilder Add(IEnumerable\u003CIFormattable\u003E values, CultureInfo cultureInfo) =\u003E\r\n        Add(values, cultureInfo, true);\r\n",
+      "StartLine": 100,
+      "EndLine": 106
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "CliWrap\\Builders\\ArgumentsBuilder.cs",
+      "Line": 115,
+      "Text": "(breaking change) remove in favor of optional parameter",
+      "Context": "        Add(values, DefaultFormatProvider, escape);\r\n\r\n    /// \u003Cinheritdoc cref=\u0022Add(IEnumerable{IFormattable}, bool)\u0022 /\u003E\r\n    // TODO: (breaking change) remove in favor of optional parameter\r\n    public ArgumentsBuilder Add(IEnumerable\u003CIFormattable\u003E values) =\u003E Add(values, true);\r\n\r\n    /// \u003Csummary\u003E",
+      "StartLine": 112,
+      "EndLine": 118
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "CliWrap\\EventStream\\PullEventStreamCommandExtensions.cs",
+      "Line": 14,
+      "Text": "(breaking change) split the partial class into two separate classes, one for each execution model",
+      "Context": "/// \u003Csummary\u003E\r\n/// Event stream execution model.\r\n/// \u003C/summary\u003E\r\n// TODO: (breaking change) split the partial class into two separate classes, one for each execution model\r\npublic static partial class EventStreamCommandExtensions\r\n{\r\n    /// \u003Cinheritdoc cref=\u0022EventStreamCommandExtensions\u0022 /\u003E",
+      "StartLine": 11,
+      "EndLine": 17
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "CliWrap\\EventStream\\PullEventStreamCommandExtensions.cs",
+      "Line": 32,
+      "Text": "(breaking change) use optional parameters and remove the other overload",
+      "Context": "        /// will also forcefully terminate the underlying process.\r\n        /// \u003C/para\u003E\r\n        /// \u003C/remarks\u003E\r\n        // TODO: (breaking change) use optional parameters and remove the other overload\r\n        public async IAsyncEnumerable\u003CCommandEvent\u003E ListenAsync(\r\n            Encoding standardOutputEncoding,\r\n            Encoding standardErrorEncoding,",
+      "StartLine": 29,
+      "EndLine": 35
+    },
+    {
+      "Id": 19,
+      "Type": "TODO",
+      "File": "CliWrap\\EventStream\\PushEventStreamCommandExtensions.cs",
+      "Line": 12,
+      "Text": "(breaking change) split the partial class into two separate classes, one for each execution model",
+      "Context": "/// \u003Csummary\u003E\r\n/// Event stream execution model.\r\n/// \u003C/summary\u003E\r\n// TODO: (breaking change) split the partial class into two separate classes, one for each execution model\r\npublic static partial class EventStreamCommandExtensions\r\n{\r\n    /// \u003Cinheritdoc cref=\u0022EventStreamCommandExtensions\u0022 /\u003E",
+      "StartLine": 9,
+      "EndLine": 15
+    },
+    {
+      "Id": 20,
+      "Type": "TODO",
+      "File": "CliWrap\\EventStream\\PushEventStreamCommandExtensions.cs",
+      "Line": 30,
+      "Text": "(breaking change) use optional parameters and remove the other overload",
+      "Context": "        /// will also forcefully terminate the underlying process.\r\n        /// \u003C/para\u003E\r\n        /// \u003C/remarks\u003E\r\n        // TODO: (breaking change) use optional parameters and remove the other overload\r\n        public IObservable\u003CCommandEvent\u003E Observe(\r\n            Encoding standardOutputEncoding,\r\n            Encoding standardErrorEncoding,",
+      "StartLine": 27,
+      "EndLine": 33
+    },
+    {
+      "Id": 21,
+      "Type": "TODO",
+      "File": "CliWrap\\Exceptions\\CliWrapException.cs",
+      "Line": 15,
+      "Text": "(breaking change) remove in favor of an optional parameter in the constructor above",
+      "Context": "    /// \u003Csummary\u003E\r\n    /// Initializes an instance of \u003Csee cref=\u0022CliWrapException\u0022 /\u003E.\r\n    /// \u003C/summary\u003E\r\n    // TODO: (breaking change) remove in favor of an optional parameter in the constructor above\r\n    [ExcludeFromCodeCoverage]\r\n    protected CliWrapException(string message)\r\n        : this(message, null) { }",
+      "StartLine": 12,
+      "EndLine": 18
+    },
+    {
+      "Id": 22,
+      "Type": "TODO",
+      "File": "CliWrap\\Exceptions\\CommandExecutionException.cs",
+      "Line": 19,
+      "Text": "(breaking change) remove in favor of an optional parameter in the constructor above",
+      "Context": "    /// \u003Csummary\u003E\r\n    /// Initializes an instance of \u003Csee cref=\u0022CommandExecutionException\u0022 /\u003E.\r\n    /// \u003C/summary\u003E\r\n    // TODO: (breaking change) remove in favor of an optional parameter in the constructor above\r\n    [ExcludeFromCodeCoverage]\r\n    public CommandExecutionException(ICommandConfiguration command, int exitCode, string message)\r\n        : this(command, exitCode, message, null) { }",
+      "StartLine": 16,
+      "EndLine": 22
+    }
+  ]
+}

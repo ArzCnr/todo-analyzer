@@ -1,0 +1,175 @@
+{
+  "Project": "quasar/Quasar",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "Quasar.Client\\IO\\HardwareDevices.cs",
+      "Line": 213,
+      "Text": "support multiple network interfaces",
+      "Context": "\r\n        private static string GetLanIpAddress()\r\n        {\r\n            // TODO: support multiple network interfaces\r\n            foreach (NetworkInterface ni in NetworkInterface.GetAllNetworkInterfaces())\r\n            {\r\n                GatewayIPAddressInformation gatewayAddress = ni.GetIPProperties().GatewayAddresses.FirstOrDefault();",
+      "StartLine": 210,
+      "EndLine": 216
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "Quasar.Client\\Logging\\Keylogger.cs",
+      "Line": 316,
+      "Text": "Add some house-keeping and delete old log entries",
+      "Context": "        /// \u003C/summary\u003E\r\n        private void WriteFile()\r\n        {\r\n            // TODO: Add some house-keeping and delete old log entries\r\n            bool writeHeader = false;\r\n\r\n            string filePath = Path.Combine(Settings.LOGSPATH, DateTime.UtcNow.ToString(\u0022yyyy-MM-dd\u0022));",
+      "StartLine": 313,
+      "EndLine": 319
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "Quasar.Client\\Messages\\RemoteDesktopHandler.cs",
+      "Line": 47,
+      "Text": "Switch to streaming mode without request-response once switched from windows forms",
+      "Context": "\r\n        private void Execute(ISender client, GetDesktop message)\r\n        {\r\n            // TODO: Switch to streaming mode without request-response once switched from windows forms\r\n            // TODO: Capture mouse in frames: https://stackoverflow.com/questions/6750056/how-to-capture-the-screen-and-mouse-pointer-using-windows-apis\r\n            var monitorBounds = ScreenHelper.GetBounds((message.DisplayIndex));\r\n            var resolution = new Resolution { Height = monitorBounds.Height, Width = monitorBounds.Width };",
+      "StartLine": 44,
+      "EndLine": 50
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "Quasar.Client\\Messages\\RemoteDesktopHandler.cs",
+      "Line": 48,
+      "Text": "Capture mouse in frames: https://stackoverflow.com/questions/6750056/how-to-capture-the-screen-and-mouse-pointer-using-windows-apis",
+      "Context": "        private void Execute(ISender client, GetDesktop message)\r\n        {\r\n            // TODO: Switch to streaming mode without request-response once switched from windows forms\r\n            // TODO: Capture mouse in frames: https://stackoverflow.com/questions/6750056/how-to-capture-the-screen-and-mouse-pointer-using-windows-apis\r\n            var monitorBounds = ScreenHelper.GetBounds((message.DisplayIndex));\r\n            var resolution = new Resolution { Height = monitorBounds.Height, Width = monitorBounds.Width };\r\n",
+      "StartLine": 45,
+      "EndLine": 51
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "Quasar.Client\\Networking\\Client.cs",
+      "Line": 635,
+      "Text": "fix socket re-use by creating new client on disconnect",
+      "Context": "                _payloadLen = 0;\r\n                _payloadBuffer = null;\r\n                _receiveState = ReceiveType.Header;\r\n                //_singleWriteMutex.Dispose(); TODO: fix socket re-use by creating new client on disconnect\r\n\r\n                if (_proxyClients != null)\r\n                {",
+      "StartLine": 632,
+      "EndLine": 638
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "Quasar.Client\\Networking\\QuasarClient.cs",
+      "Line": 66,
+      "Text": "do not re-use object",
+      "Context": "        /// \u003C/summary\u003E\r\n        public void ConnectLoop()\r\n        {\r\n            // TODO: do not re-use object\r\n            while (!_token.IsCancellationRequested)\r\n            {\r\n                if (!Connected)",
+      "StartLine": 63,
+      "EndLine": 69
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "Quasar.Server\\Forms\\FrmPasswordRecovery.cs",
+      "Line": 77,
+      "Text": "Handle disconnected clients",
+      "Context": "        /// \u003C/summary\u003E\r\n        /// \u003Cparam name=\u0022client\u0022\u003EThe client which disconnected.\u003C/param\u003E\r\n        /// \u003Cparam name=\u0022connected\u0022\u003ETrue if the client connected, false if disconnected\u003C/param\u003E\r\n        /// TODO: Handle disconnected clients\r\n        private void ClientDisconnected(Client client, bool connected)\r\n        {\r\n            if (!connected)",
+      "StartLine": 74,
+      "EndLine": 80
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "Quasar.Server\\Forms\\FrmRemoteDesktop.cs",
+      "Line": 131,
+      "Text": "Check Hook.GlobalEvents vs Hook.AppEvents below",
+      "Context": "        /// \u003C/summary\u003E\r\n        private void SubscribeEvents()\r\n        {\r\n            // TODO: Check Hook.GlobalEvents vs Hook.AppEvents below\r\n            // TODO: Maybe replace library with .NET events like on Linux\r\n            if (PlatformHelper.RunningOnMono) // Mono/Linux\r\n            {",
+      "StartLine": 128,
+      "EndLine": 134
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "Quasar.Server\\Forms\\FrmRemoteDesktop.cs",
+      "Line": 132,
+      "Text": "Maybe replace library with .NET events like on Linux",
+      "Context": "        private void SubscribeEvents()\r\n        {\r\n            // TODO: Check Hook.GlobalEvents vs Hook.AppEvents below\r\n            // TODO: Maybe replace library with .NET events like on Linux\r\n            if (PlatformHelper.RunningOnMono) // Mono/Linux\r\n            {\r\n                this.KeyDown \u002B= OnKeyDown;",
+      "StartLine": 129,
+      "EndLine": 135
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "Quasar.Server\\Forms\\FrmRemoteExecution.cs",
+      "Line": 68,
+      "Text": "handle disconnects",
+      "Context": "        /// \u003C/summary\u003E\r\n        private void RegisterMessageHandler(RemoteExecutionMessageHandler remoteExecutionMessageHandler)\r\n        {\r\n            // TODO handle disconnects\r\n            remoteExecutionMessageHandler.TaskHandler.ProcessActionPerformed \u002B= ProcessActionPerformed;\r\n            remoteExecutionMessageHandler.FileHandler.ProgressChanged \u002B= SetStatusMessage;\r\n            remoteExecutionMessageHandler.FileHandler.FileTransferUpdated \u002B= FileTransferUpdated;",
+      "StartLine": 65,
+      "EndLine": 71
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "Quasar.Server\\Forms\\FrmRemoteExecution.cs",
+      "Line": 177,
+      "Text": "update documentation",
+      "Context": "            }\r\n        }\r\n\r\n        // TODO: update documentation\r\n        /// \u003Csummary\u003E\r\n        /// Sets the status of the file manager.\r\n        /// \u003C/summary\u003E",
+      "StartLine": 174,
+      "EndLine": 180
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "Quasar.Server\\Forms\\FrmReverseProxy.cs",
+      "Line": 70,
+      "Text": "Handle disconnected clients",
+      "Context": "        /// \u003C/summary\u003E\r\n        /// \u003Cparam name=\u0022client\u0022\u003EThe client which disconnected.\u003C/param\u003E\r\n        /// \u003Cparam name=\u0022connected\u0022\u003ETrue if the client connected, false if disconnected\u003C/param\u003E\r\n        /// TODO: Handle disconnected clients\r\n        private void ClientDisconnected(Client client, bool connected)\r\n        {\r\n            if (!connected)",
+      "StartLine": 67,
+      "EndLine": 73
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "Quasar.Server\\Messages\\FileManagerHandler.cs",
+      "Line": 224,
+      "Text": "Add file size here",
+      "Context": "                LocalPath = localPath,\r\n                RemotePath = remotePath,\r\n                Status = \u0022Pending...\u0022,\r\n                //Size = fileSize, TODO: Add file size here\r\n                TransferredSize = 0\r\n            };\r\n",
+      "StartLine": 221,
+      "EndLine": 227
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "Quasar.Server\\Messages\\FileManagerHandler.cs",
+      "Line": 315,
+      "Text": "blocking sending might not be required, needs further testing",
+      "Context": "                            return;\r\n                        }\r\n\r\n                        // TODO: blocking sending might not be required, needs further testing\r\n                        _client.SendBlocking(new FileTransferChunk\r\n                        {\r\n                            Id = id,",
+      "StartLine": 312,
+      "EndLine": 318
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "Quasar.Server\\Messages\\SystemInformationHandler.cs",
+      "Line": 57,
+      "Text": "Refactor tooltip",
+      "Context": "        {\r\n            OnReport(message.SystemInfos);\r\n\r\n            // TODO: Refactor tooltip\r\n            //if (Settings.ShowToolTip)\r\n            //{\r\n            //    var builder = new StringBuilder();",
+      "StartLine": 54,
+      "EndLine": 60
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "Quasar.Server\\Networking\\QuasarServer.cs",
+      "Line": 144,
+      "Text": "Refactor tooltip",
+      "Context": "            client.Value.ImageIndex = packet.ImageIndex;\r\n            client.Value.EncryptionKey = packet.EncryptionKey;\r\n\r\n            // TODO: Refactor tooltip\r\n            //if (Settings.ShowToolTip)\r\n            //    client.Send(new GetSystemInfo());\r\n",
+      "StartLine": 141,
+      "EndLine": 147
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "Quasar.Client\\Recovery\\Browsers\\ChromiumDecryptor.cs",
+      "Line": 55,
+      "Text": "Replace with .NET-own AES-GCM implementation in .NET Core 3.0\u002B",
+      "Context": "\r\n        private byte[] DecryptAesGcm(byte[] message, byte[] key, int nonSecretPayloadLength)\r\n        {\r\n            // TODO: Replace with .NET-own AES-GCM implementation in .NET Core 3.0\u002B\r\n            const int KEY_BIT_SIZE = 256;\r\n            const int MAC_BIT_SIZE = 128;\r\n            const int NONCE_BIT_SIZE = 96;",
+      "StartLine": 52,
+      "EndLine": 58
+    }
+  ]
+}

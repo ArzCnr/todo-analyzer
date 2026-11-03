@@ -1,0 +1,295 @@
+{
+  "Project": "xoofx/markdig",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "src\\Markdig\\MarkdownExtensions.cs",
+      "Line": 591,
+      "Text": "the extension string should come from the extension itself instead of this hardcoded switch case.",
+      "Context": "            return pipeline;\r\n        }\r\n\r\n        // TODO: the extension string should come from the extension itself instead of this hardcoded switch case.\r\n\r\n        foreach (var extension in extensions.Split(new[] { \u0027\u002B\u0027 }, StringSplitOptions.RemoveEmptyEntries))\r\n        {",
+      "StartLine": 588,
+      "EndLine": 594
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "src\\Markdig\\MarkdownPipeline.cs",
+      "Line": 53,
+      "Text": "Move the log to a better place",
+      "Context": "\r\n    internal InlineParserList InlineParsers { get; }\r\n\r\n    // TODO: Move the log to a better place\r\n    internal TextWriter? DebugLog { get; }\r\n\r\n    internal ProcessDocumentDelegate? DocumentProcessed;",
+      "StartLine": 50,
+      "EndLine": 56
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "src\\Markdig\\MarkdownPipelineBuilder.cs",
+      "Line": 120,
+      "Text": "Review the whole initialization process for extensions",
+      "Context": "            return _pipeline;\r\n        }\r\n\r\n        // TODO: Review the whole initialization process for extensions\r\n        // - It does not prevent a user to modify the pipeline after it has been used\r\n        // - a pipeline is not thread safe.\r\n        // We should find a proper way to make the pipeline safely modifiable/freezable (PipelineBuilder -\u003E Pipeline)",
+      "StartLine": 117,
+      "EndLine": 123
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "src\\Markdig.Tests\\TestDescendantsOrder.cs",
+      "Line": 101,
+      "Text": "implement a recursiveless method",
+      "Context": "\r\n    private static IEnumerable\u003CMarkdownObject\u003E Descendants_Legacy(MarkdownObject markdownObject)\r\n    {\r\n        // TODO: implement a recursiveless method\r\n\r\n        var block = markdownObject as ContainerBlock;\r\n        if (block != null)",
+      "StartLine": 98,
+      "EndLine": 104
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "src\\Markdig.Tests\\TestNormalize.cs",
+      "Line": 135,
+      "Text": "Bug: Throws Exception during emit",
+      "Context": "    {\r\n        /*AssertNormalizeNoTrim(@\u0022\u003Cdiv id=\u0022\u0022foo\u0022\u0022 class=\u0022\u0022bar\r\nbaz\u0022\u0022\u003E\r\n\u003C/ div \u003E\u0022);*/ // TODO: Bug: Throws Exception during emit\r\n    }\r\n\r\n    [Test]",
+      "StartLine": 132,
+      "EndLine": 138
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "src\\Markdig.Tests\\TestPlayParser.cs",
+      "Line": 127,
+      "Text": "Add this test back to the CommonMark specs",
+      "Context": "    [Test]\r\n    public void TestListBug()\r\n    {\r\n        // TODO: Add this test back to the CommonMark specs\r\n        var text = @\u0022- item1\r\n  - item2\r\n    - item3",
+      "StartLine": 124,
+      "EndLine": 130
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "src\\Markdig.Tests\\TestStringSliceList.cs",
+      "Line": 11,
+      "Text": "Add more tests for StringLineGroup",
+      "Context": "[TestFixture]\r\npublic class TestStringSliceList\r\n{\r\n    // TODO: Add more tests for StringLineGroup\r\n\r\n    [Test]\r\n    public void TestStringLineGroupSimple()",
+      "StartLine": 8,
+      "EndLine": 14
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "src\\Markdig\\Helpers\\LinkHelper.cs",
+      "Line": 449,
+      "Text": "specs: is it whitespace or multiple whitespaces?",
+      "Context": "    public static bool TryParseInlineLink(ref StringSlice text, out string? link, out string? title, out SourceSpan linkSpan, out SourceSpan titleSpan)\r\n    {\r\n        // 1. An inline link consists of a link text followed immediately by a left parenthesis (,\r\n        // 2. optional whitespace,  TODO: specs: is it whitespace or multiple whitespaces?\r\n        // 3. an optional link destination,\r\n        // 4. an optional link title separated from the link destination by whitespace,\r\n        // 5. optional whitespace,  TODO: specs: is it whitespace or multiple whitespaces?",
+      "StartLine": 446,
+      "EndLine": 452
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "src\\Markdig\\Helpers\\LinkHelper.cs",
+      "Line": 452,
+      "Text": "specs: is it whitespace or multiple whitespaces?",
+      "Context": "        // 2. optional whitespace,  TODO: specs: is it whitespace or multiple whitespaces?\r\n        // 3. an optional link destination,\r\n        // 4. an optional link title separated from the link destination by whitespace,\r\n        // 5. optional whitespace,  TODO: specs: is it whitespace or multiple whitespaces?\r\n        // 6. and a right parenthesis )\r\n        bool isValid = false;\r\n        var c = text.CurrentChar;",
+      "StartLine": 449,
+      "EndLine": 455
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "src\\Markdig\\Helpers\\LinkHelper.cs",
+      "Line": 542,
+      "Text": "specs: is it whitespace or multiple whitespaces?",
+      "Context": "        out bool urlHasPointyBrackets)\r\n    {\r\n        // 1. An inline link consists of a link text followed immediately by a left parenthesis (,\r\n        // 2. optional whitespace,  TODO: specs: is it whitespace or multiple whitespaces?\r\n        // 3. an optional link destination,\r\n        // 4. an optional link title separated from the link destination by whitespace,\r\n        // 5. optional whitespace,  TODO: specs: is it whitespace or multiple whitespaces?",
+      "StartLine": 539,
+      "EndLine": 545
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "src\\Markdig\\Helpers\\LinkHelper.cs",
+      "Line": 545,
+      "Text": "specs: is it whitespace or multiple whitespaces?",
+      "Context": "        // 2. optional whitespace,  TODO: specs: is it whitespace or multiple whitespaces?\r\n        // 3. an optional link destination,\r\n        // 4. an optional link title separated from the link destination by whitespace,\r\n        // 5. optional whitespace,  TODO: specs: is it whitespace or multiple whitespaces?\r\n        // 6. and a right parenthesis )\r\n        bool isValid = false;\r\n        var c = text.CurrentChar;",
+      "StartLine": 542,
+      "EndLine": 548
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "src\\Markdig\\Helpers\\LinkHelper.cs",
+      "Line": 1127,
+      "Text": "specs unclear. space is strict or relaxed? (includes tabs?)",
+      "Context": "    [MethodImpl(MethodImplOptions.AggressiveInlining)]\r\n    private static bool IsEndOfUri(char c, bool isAutoLink)\r\n    {\r\n        return c == \u0027\\0\u0027 || c.IsSpaceOrTab() || c.IsControl() || (isAutoLink \u0026\u0026 c == \u0027\u003C\u0027); // TODO: specs unclear. space is strict or relaxed? (includes tabs?)\r\n    }\r\n\r\n    /// \u003Csummary\u003E",
+      "StartLine": 1124,
+      "EndLine": 1130
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "src\\Markdig\\Parsers\\BlockParser.cs",
+      "Line": 40,
+      "Text": "Add comment",
+      "Context": "        return false;\r\n    }\r\n\r\n    // TODO: Add comment\r\n    /// \u003Csummary\u003E\r\n    /// Occurs when closed.\r\n    /// \u003C/summary\u003E",
+      "StartLine": 37,
+      "EndLine": 43
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "src\\Markdig\\Parsers\\BlockProcessor.cs",
+      "Line": 402,
+      "Text": "factorize the following code with what is done with GoToColumn",
+      "Context": "            return;\r\n        }\r\n\r\n        // TODO: factorize the following code with what is done with GoToColumn\r\n\r\n        // If we have found the first space, we need to recalculate the correct column\r\n        Line.Start = originalLineStart;",
+      "StartLine": 399,
+      "EndLine": 405
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "src\\Markdig\\Parsers\\ListBlockParser.cs",
+      "Line": 102,
+      "Text": "We remove the thematic break, as it will be created later, but this is inefficient, try to find another way",
+      "Context": "            result = thematicParser.TryOpen(processor);\r\n            if (result.IsBreak())\r\n            {\r\n                // TODO: We remove the thematic break, as it will be created later, but this is inefficient, try to find another way\r\n                var thematicBreak = processor.NewBlocks.Pop();\r\n\r\n                if (processor.TrackTrivia)",
+      "StartLine": 99,
+      "EndLine": 105
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "src\\Markdig\\Parsers\\ListBlockParser.cs",
+      "Line": 115,
+      "Text": "Check with specs, it is not clear that list marker or bullet marker must be followed by at least 1 space",
+      "Context": "        }\r\n\r\n        // 5.2 List items\r\n        // TODO: Check with specs, it is not clear that list marker or bullet marker must be followed by at least 1 space\r\n\r\n        // If we have already a ListItemBlock, we are going to try to append to it\r\n        result = BlockState.None;",
+      "StartLine": 112,
+      "EndLine": 118
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "src\\Markdig\\Parsers\\ThematicBreakParser.cs",
+      "Line": 98,
+      "Text": "should we separate whitespace before/after?",
+      "Context": "            Span = new SourceSpan(startPosition, line.End),\r\n            ThematicChar = breakChar,\r\n            ThematicCharCount = breakCharCount,\r\n            // TODO: should we separate whitespace before/after?\r\n            //BeforeWhitespace = beforeWhitespace,\r\n            //AfterWhitespace = processor.PopBeforeWhitespace(processor.CurrentLineStartPosition),\r\n            Content = new StringSlice(line.Text, processor.TriviaStart, line.End, line.NewLine), //include whitespace for now",
+      "StartLine": 95,
+      "EndLine": 101
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "src\\Markdig\\Syntax\\BlockExtensions.cs",
+      "Line": 16,
+      "Text": "Add test for this code",
+      "Context": "/// \u003C/summary\u003E\r\npublic static class BlockExtensions\r\n{\r\n    // TODO: Add test for this code\r\n\r\n    /// \u003Csummary\u003E\r\n    /// Performs the find block at position operation.",
+      "StartLine": 13,
+      "EndLine": 19
+    },
+    {
+      "Id": 19,
+      "Type": "TODO",
+      "File": "src\\Markdig.Tests\\RoundtripSpecs\\TestUnorderedList.cs",
+      "Line": 56,
+      "Text": "listblock should render newline, apparently last paragraph of last listitem dont have newline",
+      "Context": "        RoundTrip(value);\r\n    }\r\n\r\n    [TestCase(\u0022-     i1\\n\\np\\n\u0022)] // TODO: listblock should render newline, apparently last paragraph of last listitem dont have newline\r\n    [TestCase(\u0022-     i1\\n\\n\\np\\n\u0022)]\r\n    [TestCase(\u0022- i1\\n\\np\u0022)]\r\n    [TestCase(\u0022- i1\\n\\np\\n\u0022)]",
+      "StartLine": 53,
+      "EndLine": 59
+    },
+    {
+      "Id": 20,
+      "Type": "TODO",
+      "File": "src\\Markdig.Tests\\Specs\\DiagramsSpecs.generated.cs",
+      "Line": 89,
+      "Text": "Add other text diagram languages",
+      "Context": "\r\n            TestParser.TestSpec(\u0022\u0060\u0060\u0060nomnoml\\n[example|\\n  propertyA: Int\\n  propertyB: string\\n|\\n  methodA()\\n  methodB()\\n|\\n  [subA]--[subB]\\n  [subA]-:\u003E[sub C]\\n]\\n\u0060\u0060\u0060\u0022, \u0022\u003Cdiv class=\\\u0022nomnoml\\\u0022\u003E[example|\\n  propertyA: Int\\n  propertyB: string\\n|\\n  methodA()\\n  methodB()\\n|\\n  [subA]--[subB]\\n  [subA]-:\u003E[sub C]\\n]\\n\u003C/div\u003E\u0022, \u0022diagrams|advanced\u0022, context: \u0022Example 2\\nSection Extensions / nomnoml diagrams\\n\u0022);\r\n        }\r\n        // TODO: Add other text diagram languages\r\n    }\r\n}",
+      "StartLine": 86,
+      "EndLine": 91
+    },
+    {
+      "Id": 21,
+      "Type": "TODO",
+      "File": "src\\Markdig\\Extensions\\Citations\\CitationExtension.cs",
+      "Line": 42,
+      "Text": "Use an ordered list instead as we don\u0027t know if this specific GetTag has been already added",
+      "Context": "            var emphasisRenderer = renderer.ObjectRenderers.FindExact\u003CEmphasisInlineRenderer\u003E();\r\n            if (emphasisRenderer != null)\r\n            {\r\n                // TODO: Use an ordered list instead as we don\u0027t know if this specific GetTag has been already added\r\n                var previousTag = emphasisRenderer.GetTag;\r\n                emphasisRenderer.GetTag = inline =\u003E GetTag(inline) ?? previousTag(inline);\r\n            }",
+      "StartLine": 39,
+      "EndLine": 45
+    },
+    {
+      "Id": 22,
+      "Type": "TODO",
+      "File": "src\\Markdig\\Extensions\\Hardlines\\SoftlineBreakAsHardlineExtension.cs",
+      "Line": 22,
+      "Text": "We might want more options (like pandoc)",
+      "Context": "    public void Setup(MarkdownPipelineBuilder pipeline)\r\n    {\r\n        // Simply modify the LineBreakInlineParser\r\n        // TODO: We might want more options (like pandoc)\r\n        var parser = pipeline.InlineParsers.Find\u003CLineBreakInlineParser\u003E();\r\n        if (parser != null)\r\n        {",
+      "StartLine": 19,
+      "EndLine": 25
+    },
+    {
+      "Id": 23,
+      "Type": "TODO",
+      "File": "src\\Markdig\\Parsers\\Inlines\\EmphasisInlineParser.cs",
+      "Line": 262,
+      "Text": "Benchmark difference between using List and LinkedList here since there could be a few Remove calls",
+      "Context": "        // The following method is inspired by the \u0022An algorithm for parsing nested emphasis and links\u0022\r\n        // at the end of the CommonMark specs.\r\n\r\n        // TODO: Benchmark difference between using List and LinkedList here since there could be a few Remove calls\r\n\r\n        // Move current_position forward in the delimiter stack (if needed) until\r\n        // we find the first potential closer with delimiter * or _. (This will be the potential closer closest to the beginning of the input \u2013 the first one in parse order.)",
+      "StartLine": 259,
+      "EndLine": 265
+    },
+    {
+      "Id": 24,
+      "Type": "TODO",
+      "File": "src\\Markdig\\Renderers\\Normalize\\CodeBlockRenderer.cs",
+      "Line": 39,
+      "Text": "do we need this causes a empty space and would render html attributes to markdown.",
+      "Context": "                renderer.Write(\u0027 \u0027).Write(fencedCodeBlock.Arguments);\r\n            }\r\n\r\n            /* TODO do we need this causes a empty space and would render html attributes to markdown.\r\n            var attributes = obj.TryGetAttributes();\r\n            if (attributes != null)\r\n            {",
+      "StartLine": 36,
+      "EndLine": 42
+    },
+    {
+      "Id": 25,
+      "Type": "TODO",
+      "File": "src\\Markdig\\Renderers\\Roundtrip\\CodeBlockRenderer.cs",
+      "Line": 48,
+      "Text": "do we need this causes a empty space and would render html attributes to markdown.",
+      "Context": "                renderer.Write(fencedCodeBlock.TriviaAfterArguments);\r\n            }\r\n\r\n            /* TODO do we need this causes a empty space and would render html attributes to markdown.\r\n            var attributes = obj.TryGetAttributes();\r\n            if (attributes != null)\r\n            {",
+      "StartLine": 45,
+      "EndLine": 51
+    },
+    {
+      "Id": 26,
+      "Type": "TODO",
+      "File": "src\\Markdig\\Syntax\\Inlines\\ContainerInline.cs",
+      "Line": 193,
+      "Text": "optimize this",
+      "Context": "        while (child != null)\r\n        {\r\n            var next = child.NextSibling;\r\n            // TODO: optimize this\r\n            child.Remove();\r\n            nextSibling.InsertAfter(child);\r\n            nextSibling = child;",
+      "StartLine": 190,
+      "EndLine": 196
+    },
+    {
+      "Id": 27,
+      "Type": "TODO",
+      "File": "src\\Markdig\\Syntax\\Inlines\\ContainerInline.cs",
+      "Line": 213,
+      "Text": "optimize this",
+      "Context": "        while (child != null)\r\n        {\r\n            var next = child.NextSibling;\r\n            // TODO: optimize this\r\n            child.Remove();\r\n            container.AppendChild(child);\r\n            child = next;",
+      "StartLine": 210,
+      "EndLine": 216
+    },
+    {
+      "Id": 28,
+      "Type": "TODO",
+      "File": "src\\Markdig\\Syntax\\Inlines\\Inline.cs",
+      "Line": 176,
+      "Text": "This part is not efficient as it is using child.Remove()",
+      "Context": "                ? Unsafe.As\u003CContainerInline\u003E(inline)\r\n                : null;\r\n\r\n            // TODO: This part is not efficient as it is using child.Remove()\r\n            // We need a method to quickly move all children without having to mess Next/Prev sibling\r\n            var child = container.FirstChild;\r\n            var lastChild = inline;",
+      "StartLine": 173,
+      "EndLine": 179
+    },
+    {
+      "Id": 29,
+      "Type": "TODO",
+      "File": "src\\Markdig.Tests\\RoundtripSpecs\\Inlines\\TestLinkInline.cs",
+      "Line": 9,
+      "Text": "this is not a link but a paragraph",
+      "Context": "    [TestFixture]\r\n    public class TestLinkInline\r\n    {\r\n        [TestCase(\u0022[a]\u0022)] // TODO: this is not a link but a paragraph\r\n        [TestCase(\u0022[a]()\u0022)]\r\n\r\n        [TestCase(\u0022[](b)\u0022)]",
+      "StartLine": 6,
+      "EndLine": 12
+    }
+  ]
+}

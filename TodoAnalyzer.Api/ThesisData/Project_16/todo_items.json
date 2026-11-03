@@ -1,0 +1,105 @@
+{
+  "Project": "shadowsocksr-backup/shadowsocksr-csharp",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "shadowsocks-csharp\\3rd\\SimpleJson.cs",
+      "Line": 1173,
+      "Text": "implement locking mechanism.",
+      "Context": "        {\r\n            get\r\n            {\r\n                // todo: implement locking mechanism.\r\n                return currentJsonSerializerStrategy ??\r\n                    (currentJsonSerializerStrategy =\r\n#if SIMPLE_JSON_DATACONTRACT",
+      "StartLine": 1170,
+      "EndLine": 1176
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "shadowsocks-csharp\\3rd\\SimpleJson.cs",
+      "Line": 1196,
+      "Text": "implement locking mechanism.",
+      "Context": "        {\r\n            get\r\n            {\r\n                // todo: implement locking mechanism.\r\n                return pocoJsonSerializerStrategy ?? (pocoJsonSerializerStrategy = new PocoJsonSerializerStrategy());\r\n            }\r\n        }",
+      "StartLine": 1193,
+      "EndLine": 1199
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "shadowsocks-csharp\\3rd\\SimpleJson.cs",
+      "Line": 1476,
+      "Text": "implement caching for types",
+      "Context": "        {\r\n            output = null;\r\n\r\n            // todo: implement caching for types\r\n            Type type = input.GetType();\r\n\r\n            if (type.FullName == null)",
+      "StartLine": 1473,
+      "EndLine": 1479
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "shadowsocks-csharp\\Controller\\SystemProxy.cs",
+      "Line": 257,
+      "Text": "not working if contains Chinese",
+      "Context": "\r\n            optionList.Connection = String.IsNullOrEmpty(connName)\r\n                ? IntPtr.Zero // NULL means LAN\r\n                : Marshal.StringToHGlobalAuto(connName); // TODO: not working if contains Chinese\r\n\r\n            optionList.OptionCount = _optionlist.Count;\r\n            optionList.OptionError = 0;",
+      "StartLine": 254,
+      "EndLine": 260
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "shadowsocks-csharp\\Controller\\SystemProxy.cs",
+      "Line": 567,
+      "Text": "this should be moved into views",
+      "Context": "                    catch (Exception e)\r\n                    {\r\n                        Logging.LogUsefulException(e);\r\n                        // TODO this should be moved into views\r\n                        //MessageBox.Show(I18N.GetString(\u0022Failed to update registry\u0022));\r\n                    }\r\n                }",
+      "StartLine": 564,
+      "EndLine": 570
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "shadowsocks-csharp\\3rd\\opendns\\DnsQuery.cs",
+      "Line": 473,
+      "Text": "",
+      "Context": "        }\r\n\r\n        /// \u003Csummary\u003E\r\n        /// TODO:\r\n        /// Gets DNS Servers from TCP/IP Configuration of \r\n        /// network adapter. \r\n        /// \u003C/summary\u003E",
+      "StartLine": 470,
+      "EndLine": 476
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "shadowsocks-csharp\\3rd\\zxing\\BaseLuminanceSource.cs",
+      "Line": 119,
+      "Text": "not implemented yet",
+      "Context": "      }\r\n\r\n      /// \u003Csummary\u003E\r\n      /// TODO: not implemented yet\r\n      /// \u003C/summary\u003E\r\n      /// \u003Creturns\u003E\r\n      /// A rotated version of this object.",
+      "StartLine": 116,
+      "EndLine": 122
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "shadowsocks-csharp\\3rd\\zxing\\BaseLuminanceSource.cs",
+      "Line": 126,
+      "Text": "implement a good 45 degrees rotation without lost of information",
+      "Context": "      /// \u003C/returns\u003E\r\n      public override LuminanceSource rotateCounterClockwise45()\r\n      {\r\n         // TODO: implement a good 45 degrees rotation without lost of information\r\n         return base.rotateCounterClockwise45();\r\n      }\r\n",
+      "StartLine": 123,
+      "EndLine": 129
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "shadowsocks-csharp\\3rd\\opendns\\RR\\ResourceRecord.cs",
+      "Line": 55,
+      "Text": "Return TTL as minutes?",
+      "Context": "\t\t\t\r\n\t\t\tStringBuilder sb = new StringBuilder(); \r\n\t\t\tsb.Append(\u0022Name=\u0022 \u002B Name \u002B \u0022\u0026Type=\u0022 \u002B Type \u002B \u0022\u0026Class=\u0022 \u002B Class \u002B \u0022\u0026TTL=\u0022\u002BTimeToLive); \r\n\t\t\t//TODO: Return TTL as minutes? \r\n\t\t\t//TimeSpan timeSpan = new TimeSpan(0, 0, 0, TimeToLive, 0);\r\n\r\n\t\t\treturn sb.ToString();",
+      "StartLine": 52,
+      "EndLine": 58
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "shadowsocks-csharp\\3rd\\zxing\\common\\GlobalHistogramBinarizer.cs",
+      "Line": 218,
+      "Text": "It might be worth comparing the brightest and darkest pixels seen, rather than the",
+      "Context": "\r\n         // If there is too little contrast in the image to pick a meaningful black point, throw rather\r\n         // than waste time trying to decode the image, and risk false positives.\r\n         // TODO: It might be worth comparing the brightest and darkest pixels seen, rather than the\r\n         // two peaks, to determine the contrast.\r\n         if (secondPeak - firstPeak \u003C= numBuckets \u003E\u003E 4)\r\n         {",
+      "StartLine": 215,
+      "EndLine": 221
+    }
+  ]
+}

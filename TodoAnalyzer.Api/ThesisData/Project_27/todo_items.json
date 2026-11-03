@@ -1,0 +1,315 @@
+{
+  "Project": "genaray/Arch",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "src\\Arch.Samples\\Components.cs",
+      "Line": 14,
+      "Text": "Documentation?",
+      "Context": "/// \u003C/summary\u003E\r\npublic struct Position\r\n{\r\n    // TODO: Documentation?\r\n    public Vector2 Vec2;\r\n}\r\n",
+      "StartLine": 11,
+      "EndLine": 17
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "src\\Arch.Samples\\Components.cs",
+      "Line": 26,
+      "Text": "Documentation?",
+      "Context": "/// \u003C/summary\u003E\r\npublic struct Velocity\r\n{\r\n    // TODO: Documentation?\r\n    public Vector2 Vec2;\r\n}\r\n",
+      "StartLine": 23,
+      "EndLine": 29
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "src\\Arch.Samples\\Components.cs",
+      "Line": 36,
+      "Text": "Documentation?",
+      "Context": "/// \u003C/summary\u003E\r\npublic struct Sprite\r\n{\r\n    // TODO: Documentation?\r\n    public Texture2D Texture2D;\r\n    public Color Color;\r\n}",
+      "StartLine": 33,
+      "EndLine": 39
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "src\\Arch.Tests\\EnumeratorTest.cs",
+      "Line": 9,
+      "Text": "Add tests for query cache",
+      "Context": "\r\nnamespace Arch.Tests;\r\n\r\n// TODO: Add tests for query cache\r\n\r\n/// \u003Csummary\u003E\r\n///     The \u003Csee cref=\u0022EnumeratorTest\u0022/\u003E",
+      "StartLine": 6,
+      "EndLine": 12
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "src\\Arch\\Buffer\\CommandBuffer.cs",
+      "Line": 151,
+      "Text": "Probably just run this if the wrapped entity is negative? To save some overhead?",
+      "Context": "        Size\u002B\u002B;\r\n    }\r\n\r\n    /// TODO : Probably just run this if the wrapped entity is negative? To save some overhead?\r\n    /// \u003Csummary\u003E\r\n    ///     Resolves an \u003Csee cref=\u0022Entity\u0022/\u003E originally either from a \u003Csee cref=\u0022StructuralSparseArray\u0022/\u003E or \u003Csee cref=\u0022SparseArray\u0022/\u003E to its real \u003Csee cref=\u0022Entity\u0022/\u003E.\r\n    ///     This is required since we can also create new entities via this buffer and buffer operations for it. So sometimes there negative entities stored in the arrays and those must then be resolved to its newly created real entity.",
+      "StartLine": 148,
+      "EndLine": 154
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "src\\Arch\\Buffer\\SparseSet.cs",
+      "Line": 174,
+      "Text": "Tight array like in the structural \u0060SparseSet\u0060 to avoid unnecessary iterations!!",
+      "Context": "\r\n\r\n// NOTE: Should this have a more descriptive name? \u0060SparseSet\u0060 sounds too generic for something that\u0027s only for \u0060Entity\u0060s.\r\n// TODO: Tight array like in the structural \u0060SparseSet\u0060 to avoid unnecessary iterations!!\r\n/// \u003Csummary\u003E\r\n///     The \u003Csee cref=\u0022SparseSet\u0022/\u003E class\r\n///     Stores a series of \u003Csee cref=\u0022SparseArray\u0022/\u003E\u0027s and their associated components.",
+      "StartLine": 171,
+      "EndLine": 177
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "src\\Arch\\Core\\Archetype.cs",
+      "Line": 456,
+      "Text": "Store chunk reference in slot?",
+      "Context": "    /// \u003Cparam name=\u0022chunk\u0022\u003EThe chunk in which the \u003Csee cref=\u0022Entity\u0022/\u003E was created in.\u003C/param\u003E\r\n    /// \u003Cparam name=\u0022slot\u0022\u003EThe \u003Csee cref=\u0022Slot\u0022/\u003E in which it was deposited.\u003C/param\u003E\r\n    /// \u003Creturns\u003EThe amount of newly allocated entities in \u003Csee cref=\u0022Chunk\u0022/\u003Es.\u003C/returns\u003E\r\n    internal int Add(Entity entity, out Chunk chunk, out Slot slot)  // TODO: Store chunk reference in slot?\r\n    {\r\n        EntityCount\u002B\u002B;\r\n",
+      "StartLine": 453,
+      "EndLine": 459
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "src\\Arch\\Core\\Archetype.cs",
+      "Line": 889,
+      "Text": "Copy should only copy, add transfer methods and those should modify the destination and source state.",
+      "Context": "        return next;\r\n    }\r\n\r\n    // TODO: Copy should only copy, add transfer methods and those should modify the destination and source state.\r\n    /// \u003Csummary\u003E\r\n    ///     Copies all \u003Csee cref=\u0022Chunks\u0022/\u003E from one \u003Csee cref=\u0022Archetype\u0022/\u003E to another.\r\n    ///     Deterministic, the content of the first \u003Csee cref=\u0022Archetype\u0022/\u003E will be copied to the other \u003Csee cref=\u0022Archetype\u0022/\u003E, attached to its last partial \u003Csee cref=\u0022Chunk\u0022/\u003E.",
+      "StartLine": 886,
+      "EndLine": 892
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "src\\Arch\\Core\\ComponentRegistry.cs",
+      "Line": 69,
+      "Text": "Components should start at 1 instead, since the hash and \u0060Chunk.Has\u0060 would work smoother that way.",
+      "Context": "    }\r\n}\r\n\r\n// TODO: Components should start at 1 instead, since the hash and \u0060Chunk.Has\u0060 would work smoother that way.\r\n/// \u003Csummary\u003E\r\n///     The \u003Csee cref=\u0022ComponentRegistry\u0022/\u003E class, tracks all used components in the project.\r\n///     Those are represented by \u003Csee cref=\u0022ComponentType\u0022/\u003E\u0027s.",
+      "StartLine": 66,
+      "EndLine": 72
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "src\\Arch\\Core\\ComponentRegistry.cs",
+      "Line": 319,
+      "Text": "Check if this still AOT compatible?",
+      "Context": "        return typeof(T).IsValueType ? Unsafe.SizeOf\u003CT\u003E() : IntPtr.Size;\r\n    }\r\n\r\n    /// TODO: Check if this still AOT compatible?\r\n    /// \u003Csummary\u003E\r\n    ///     Returns the size in bytes of the passed type.\r\n    /// \u003C/summary\u003E",
+      "StartLine": 316,
+      "EndLine": 322
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "src\\Arch\\Core\\ComponentRegistry.cs",
+      "Line": 403,
+      "Text": "Find a nicer way? Probably cache hash somewhere in Query or Description instead to avoid calculating it every call?",
+      "Context": "        return !ComponentRegistry.TryGet(type, out var index) ? ComponentRegistry.Add(type) : index;\r\n    }\r\n\r\n    /// TODO : Find a nicer way? Probably cache hash somewhere in Query or Description instead to avoid calculating it every call?\r\n    /// \u003Csummary\u003E\r\n    ///     Calculates the hash code of a \u003Csee cref=\u0022ComponentType\u0022/\u003E array, which is unique for the elements contained in the array.\r\n    ///     The order of the elements does not change the hashcode, so it depends on the elements themselves.",
+      "StartLine": 400,
+      "EndLine": 406
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "src\\Arch\\Core\\Query.cs",
+      "Line": 187,
+      "Text": "Add method that accepts single ComponentType to prevent allocation of signature/array?",
+      "Context": "        return new Enumerator\u003CComponentType\u003E(Components);\r\n    }\r\n\r\n    // TODO: Add method that accepts single ComponentType to prevent allocation of signature/array?\r\n    /// \u003Csummary\u003E\r\n    ///     Put the two together and return them as a new one. Removes duplicates.\r\n    /// \u003C/summary\u003E",
+      "StartLine": 184,
+      "EndLine": 190
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "src\\Arch\\Core\\Query.cs",
+      "Line": 205,
+      "Text": "Add method that accepts single ComponentType to prevent allocation of signature/array?",
+      "Context": "        return result;\r\n    }\r\n\r\n    // TODO: Add method that accepts single ComponentType to prevent allocation of signature/array?\r\n    /// \u003Csummary\u003E\r\n    ///     Put the two together and return them as a new one. Removes duplicates.\r\n    /// \u003C/summary\u003E",
+      "StartLine": 202,
+      "EndLine": 208
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "src\\Arch\\Core\\Query.cs",
+      "Line": 245,
+      "Text": "Use \u002B \u0026 - everywhere instead of add/remove?",
+      "Context": "        return !left.Equals(right);\r\n    }\r\n\r\n    // TODO: Use \u002B \u0026 - everywhere instead of add/remove?\r\n    /// \u003Csummary\u003E\r\n    ///     Adds both \u003Csee cref=\u0022Signature\u0022/\u003Es and creates a new \u003Csee cref=\u0022Signature\u0022/\u003E.\r\n    /// \u003C/summary\u003E",
+      "StartLine": 242,
+      "EndLine": 248
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "src\\Arch\\Core\\World.cs",
+      "Line": 302,
+      "Text": "Find cleaner way to resize the EntityInfo? Let archetype.Create return an amount which is added to Capacity or whatever?",
+      "Context": "        return Create((Signature)types);\r\n    }\r\n\r\n    // TODO: Find cleaner way to resize the EntityInfo? Let archetype.Create return an amount which is added to Capacity or whatever?\r\n    /// \u003Csummary\u003E\r\n    ///     Creates a new \u003Csee cref=\u0022Entity\u0022/\u003E using its given component structure/\u003Csee cref=\u0022Archetype\u0022/\u003E.\r\n    ///     Might resize its target \u003Csee cref=\u0022Archetype\u0022/\u003E and allocate new space if its full.",
+      "StartLine": 299,
+      "EndLine": 305
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "src\\Arch\\Core\\World.cs",
+      "Line": 1152,
+      "Text": "Add entity creation event",
+      "Context": "        }\r\n    }\r\n\r\n    // TODO: Add entity creation event\r\n    /// \u003Csummary\u003E\r\n    ///     Creates a set of \u003Csee cref=\u0022Entity\u0022/\u003Es of a certain \u003Csee cref=\u0022Signature\u0022/\u003E with default values and writes them into a desired \u003Csee cref=\u0022createdEntities\u0022/\u003E.\r\n    /// \u003C/summary\u003E",
+      "StartLine": 1149,
+      "EndLine": 1155
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "src\\Arch\\Templates\\Archetype.Has.cs",
+      "Line": 3,
+      "Text": "Improve source generation by extracting the stringbuilder stuff to own methods",
+      "Context": "\r\n\r\n//TODO: Improve source generation by extracting the stringbuilder stuff to own methods\r\n\r\nusing Arch.Core.Utils;\r\n",
+      "StartLine": 1,
+      "EndLine": 6
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "src\\Arch\\Templates\\Archetype.SetRange.cs",
+      "Line": 3,
+      "Text": "Generated code is slightly outdated, migrate?",
+      "Context": "\r\n\r\n// TODO: Generated code is slightly outdated, migrate?\r\n\r\nusing System;\r\nusing System.Runtime.CompilerServices;",
+      "StartLine": 1,
+      "EndLine": 6
+    },
+    {
+      "Id": 19,
+      "Type": "TODO",
+      "File": "src\\Arch\\Templates\\World.Create.cs",
+      "Line": 3,
+      "Text": "Move create with T0 into world.cs?",
+      "Context": "\r\n\r\n// TODO: Move create with T0 into world.cs?\r\n\r\nusing System;\r\nusing System.Runtime.CompilerServices;",
+      "StartLine": 1,
+      "EndLine": 6
+    },
+    {
+      "Id": 20,
+      "Type": "TODO",
+      "File": "src\\Arch\\Templates\\World.InlineEntityQuery.cs",
+      "Line": 3,
+      "Text": "Move query with T0 into world.cs?",
+      "Context": "\r\n\r\n// TODO: Move query with T0 into world.cs?\r\n\r\nnamespace Arch.Core;\r\npublic partial class World",
+      "StartLine": 1,
+      "EndLine": 6
+    },
+    {
+      "Id": 21,
+      "Type": "TODO",
+      "File": "src\\Arch\\Templates\\World.InlineEntityQueryWithRef.cs",
+      "Line": 3,
+      "Text": "Move query with T0 into world.cs?",
+      "Context": "\r\n\r\n// TODO: Move query with T0 into world.cs?\r\n\r\nnamespace Arch.Core;\r\npublic partial class World",
+      "StartLine": 1,
+      "EndLine": 6
+    },
+    {
+      "Id": 22,
+      "Type": "TODO",
+      "File": "src\\Arch\\Templates\\World.InlineParallelEntityQuery.cs",
+      "Line": 3,
+      "Text": "Move query with T0 into world.cs?",
+      "Context": "\r\n\r\n// TODO: Move query with T0 into world.cs?\r\n\r\nnamespace Arch.Core;\r\npublic partial class World",
+      "StartLine": 1,
+      "EndLine": 6
+    },
+    {
+      "Id": 23,
+      "Type": "TODO",
+      "File": "src\\Arch\\Templates\\World.InlineParallelQuery.cs",
+      "Line": 3,
+      "Text": "Move query with T0 into world.cs?",
+      "Context": "\r\n\r\n// TODO: Move query with T0 into world.cs?\r\n\r\nnamespace Arch.Core;\r\npublic partial class World",
+      "StartLine": 1,
+      "EndLine": 6
+    },
+    {
+      "Id": 24,
+      "Type": "TODO",
+      "File": "src\\Arch\\Templates\\World.InlineQuery.cs",
+      "Line": 3,
+      "Text": "Move query with T0 into world.cs?",
+      "Context": "\r\n\r\n// TODO: Move query with T0 into world.cs?\r\n\r\nnamespace Arch.Core;\r\npublic partial class World",
+      "StartLine": 1,
+      "EndLine": 6
+    },
+    {
+      "Id": 25,
+      "Type": "TODO",
+      "File": "src\\Arch\\Templates\\World.InlineQueryWithRef.cs",
+      "Line": 3,
+      "Text": "Move query with T0 into world.cs?",
+      "Context": "\r\n\r\n// TODO: Move query with T0 into world.cs?\r\n\r\nnamespace Arch.Core;\r\npublic partial class World",
+      "StartLine": 1,
+      "EndLine": 6
+    },
+    {
+      "Id": 26,
+      "Type": "TODO",
+      "File": "src\\Arch\\Templates\\World.ParallelQuery.cs",
+      "Line": 3,
+      "Text": "Move query with T0 into world.cs?",
+      "Context": "\r\n\r\n// TODO: Move query with T0 into world.cs?\r\n\r\nnamespace Arch.Core;\r\npublic partial class World",
+      "StartLine": 1,
+      "EndLine": 6
+    },
+    {
+      "Id": 27,
+      "Type": "TODO",
+      "File": "src\\Arch\\Templates\\World.ParallelQueryWithEntity.cs",
+      "Line": 3,
+      "Text": "Move query with T0 into world.cs?",
+      "Context": "\r\n\r\n// TODO: Move query with T0 into world.cs?\r\n\r\nnamespace Arch.Core;\r\npublic partial class World",
+      "StartLine": 1,
+      "EndLine": 6
+    },
+    {
+      "Id": 28,
+      "Type": "TODO",
+      "File": "src\\Arch\\Templates\\World.Query.cs",
+      "Line": 3,
+      "Text": "Move query with T0 into world.cs?",
+      "Context": "\r\n\r\n// TODO: Move query with T0 into world.cs? \r\n\r\nnamespace Arch.Core;\r\npublic partial class World",
+      "StartLine": 1,
+      "EndLine": 6
+    },
+    {
+      "Id": 29,
+      "Type": "TODO",
+      "File": "src\\Arch\\Core\\Events\\World.Events.cs",
+      "Line": 465,
+      "Text": "Remove creating by activator. Instead we should probably keep two lists. One for object based calls, one for generics.",
+      "Context": "        }\r\n    }\r\n\r\n    /// TODO : Remove creating by activator. Instead we should probably keep two lists. One for object based calls, one for generics.\r\n    /// \u003Csummary\u003E\r\n    ///     Gets all event handlers for a certain component type.\r\n    /// \u003C/summary\u003E",
+      "StartLine": 462,
+      "EndLine": 468
+    },
+    {
+      "Id": 30,
+      "Type": "TODO",
+      "File": "src\\Arch\\Core\\Utils\\BitSet.cs",
+      "Line": 39,
+      "Text": "Update on ClearBit, however clearbit is only used in tests so its fine for now.",
+      "Context": "    /// \u003C/summary\u003E\r\n    private uint[] _bits;\r\n\r\n    /// TODO: Update on ClearBit, however clearbit is only used in tests so its fine for now.\r\n    /// \u003Csummary\u003E\r\n    ///     The highest bit set.\r\n    /// \u003C/summary\u003E",
+      "StartLine": 36,
+      "EndLine": 42
+    },
+    {
+      "Id": 31,
+      "Type": "TODO",
+      "File": "src\\Arch\\Core\\Utils\\BitSet.cs",
+      "Line": 45,
+      "Text": "Update on ClearBit, probably remove \u003Csee cref=\u0022_highestBit\u0022/\u003E in favor?",
+      "Context": "    /// \u003C/summary\u003E\r\n    private int _highestBit;\r\n\r\n    /// TODO: Update on ClearBit, probably remove \u003Csee cref=\u0022_highestBit\u0022/\u003E in favor?\r\n    /// \u003Csummary\u003E\r\n    ///     The maximum \u003Csee cref=\u0022_bits\u0022/\u003E-index current in use.\r\n    /// \u003C/summary\u003E",
+      "StartLine": 42,
+      "EndLine": 48
+    }
+  ]
+}

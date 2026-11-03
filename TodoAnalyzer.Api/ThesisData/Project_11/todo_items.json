@@ -1,0 +1,135 @@
+{
+  "Project": "dotnet/MQTTnet",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "Source\\MQTTnet\\Implementations\\MqttWebSocketChannel.cs",
+      "Line": 227,
+      "Text": "Find a way to add client options to same callback. Problem is that they have a different type.",
+      "Context": "        {\r\n            clientWebSocket.Options.RemoteCertificateValidationCallback = (_, certificate, chain, sslPolicyErrors) =\u003E\r\n            {\r\n                // TODO: Find a way to add client options to same callback. Problem is that they have a different type.\r\n                var context = new MqttClientCertificateValidationEventArgs(certificate, chain, sslPolicyErrors, _options);\r\n                return certificateValidationHandler(context);\r\n            };",
+      "StartLine": 224,
+      "EndLine": 230
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "Source\\MQTTnet.Server\\Events\\PreparingSessionEventArgs.cs",
+      "Line": 14,
+      "Text": "Allow adding of packets to the queue etc.",
+      "Context": "{\r\n    public string Id { get; set; }\r\n\r\n    // TODO: Allow adding of packets to the queue etc.\r\n\r\n    /*\r\n     * The Session State in the Server consists of:",
+      "StartLine": 11,
+      "EndLine": 17
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "Source\\MQTTnet.Server\\Events\\PreparingSessionEventArgs.cs",
+      "Line": 46,
+      "Text": "Use single properties. No entire will message.",
+      "Context": "    //     Gets the last will message.\r\n    //     In MQTT, you use the last will message feature to notify other clients about an ungracefully disconnected client.\r\n    // \u003C/summary\u003E\r\n    // TODO: Use single properties. No entire will message.\r\n    //MqttApplicationMessage WillMessage { get; set; }\r\n}",
+      "StartLine": 43,
+      "EndLine": 48
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "Source\\MQTTnet.Server\\Internal\\MqttClientSessionsManager.cs",
+      "Line": 605,
+      "Text": "This event is not yet final. It can already be used but restoring sessions from storage will be added later!",
+      "Context": "\r\n            if (!connAckPacket.IsSessionPresent)\r\n            {\r\n                // TODO: This event is not yet final. It can already be used but restoring sessions from storage will be added later!\r\n                var preparingSessionEventArgs = new PreparingSessionEventArgs();\r\n                await _eventContainer.PreparingSessionEvent.TryInvokeAsync(preparingSessionEventArgs, _logger).ConfigureAwait(false);\r\n            }",
+      "StartLine": 602,
+      "EndLine": 608
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "Source\\MQTTnet.Server\\Internal\\MqttClientSessionsManager.cs",
+      "Line": 612,
+      "Text": "Consider event here for session takeover to allow manipulation of user properties etc.",
+      "Context": "\r\n            if (oldConnectedClient != null)\r\n            {\r\n                // TODO: Consider event here for session takeover to allow manipulation of user properties etc.\r\n                await oldConnectedClient.StopAsync(new MqttServerClientDisconnectOptions { ReasonCode = MqttDisconnectReasonCode.SessionTakenOver }).ConfigureAwait(false);\r\n\r\n                if (_eventContainer.ClientDisconnectedEvent.HasHandlers)",
+      "StartLine": 609,
+      "EndLine": 615
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "Source\\MQTTnet.Server\\Internal\\MqttClientSessionsManager.cs",
+      "Line": 754,
+      "Text": "Load session items from persisted sessions in the future.",
+      "Context": "\r\n    async Task\u003CValidatingConnectionEventArgs\u003E ValidateConnection(MqttConnectPacket connectPacket, IMqttChannelAdapter channelAdapter, CancellationToken cancellationToken)\r\n    {\r\n        // TODO: Load session items from persisted sessions in the future.\r\n        var sessionItems = new ConcurrentDictionary\u003Cobject, object\u003E();\r\n        var eventArgs = new ValidatingConnectionEventArgs(connectPacket, channelAdapter, sessionItems, cancellationToken);\r\n        await _eventContainer.ValidatingConnectionEvent.InvokeAsync(eventArgs).ConfigureAwait(false);",
+      "StartLine": 751,
+      "EndLine": 757
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "Source\\MQTTnet.Server\\Internal\\MqttConnectedClient.cs",
+      "Line": 156,
+      "Text": "Maybe adding a configuration option is requested in the future.",
+      "Context": "            {\r\n                // From RFC: The Client or Server MAY send a DISCONNECT packet before closing the Network Connection.\r\n                // This library does not sent a DISCONNECT packet for a normal disconnection.\r\n                // TODO: Maybe adding a configuration option is requested in the future.\r\n                if (disconnectOptions != null)\r\n                {\r\n                    if (disconnectOptions.ReasonCode != MqttDisconnectReasonCode.NormalDisconnection || disconnectOptions.UserProperties?.Count \u003E 0 ||",
+      "StartLine": 153,
+      "EndLine": 159
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "Source\\MQTTnet.Server\\Internal\\MqttSession.cs",
+      "Line": 174,
+      "Text": "Keep the bus and only insert pending items again.",
+      "Context": "\r\n    public void Recover()\r\n    {\r\n        // TODO: Keep the bus and only insert pending items again.\r\n        // TODO: Check if packet identifier must be restarted or not.\r\n        // TODO: Recover package identifier.\r\n",
+      "StartLine": 171,
+      "EndLine": 177
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "Source\\MQTTnet.Server\\Internal\\MqttSession.cs",
+      "Line": 175,
+      "Text": "Check if packet identifier must be restarted or not.",
+      "Context": "    public void Recover()\r\n    {\r\n        // TODO: Keep the bus and only insert pending items again.\r\n        // TODO: Check if packet identifier must be restarted or not.\r\n        // TODO: Recover package identifier.\r\n\r\n        /*",
+      "StartLine": 172,
+      "EndLine": 178
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "Source\\MQTTnet.Server\\Internal\\MqttSession.cs",
+      "Line": 176,
+      "Text": "Recover package identifier.",
+      "Context": "    {\r\n        // TODO: Keep the bus and only insert pending items again.\r\n        // TODO: Check if packet identifier must be restarted or not.\r\n        // TODO: Recover package identifier.\r\n\r\n        /*\r\n            The Session state in the Client consists of:",
+      "StartLine": 173,
+      "EndLine": 179
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "Source\\MQTTnet.Tests\\ASP\\MqttConnectionContextTest.cs",
+      "Line": 38,
+      "Text": "Fix test",
+      "Context": "        await Assert.ThrowsExactlyAsync\u003CInvalidOperationException\u003E(() =\u003E ctx.ReceivePacketAsync(CancellationToken.None)).ConfigureAwait(false);\r\n    }\r\n\r\n    // TODO: Fix test\r\n    // [TestMethod]\r\n    // public async Task TestEndpoint()\r\n    // {",
+      "StartLine": 35,
+      "EndLine": 41
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "Source\\MQTTnet.Server\\Internal\\Adapter\\MqttTcpServerListener.cs",
+      "Line": 205,
+      "Text": "Check why this export is needed. Is there something else in the RemoteCertificate as a X509Certificate2???",
+      "Context": "\r\n                clientCertificate = sslStream.RemoteCertificate as X509Certificate2;\r\n\r\n                // TODO: Check why this export is needed. Is there something else in the RemoteCertificate as a X509Certificate2???\r\n                if (clientCertificate == null \u0026\u0026 sslStream.RemoteCertificate != null)\r\n                {\r\n                    #if NET10_0_OR_GREATER",
+      "StartLine": 202,
+      "EndLine": 208
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "Source\\MQTTnet.Server\\Internal\\Formatter\\MqttDisconnectPacketFactory.cs",
+      "Line": 34,
+      "Text": "Not yet supported!",
+      "Context": "            UserProperties = clientDisconnectOptions.UserProperties,\r\n            ReasonString = clientDisconnectOptions.ReasonString,\r\n            ServerReference = clientDisconnectOptions.ServerReference,\r\n            SessionExpiryInterval = 0 // TODO: Not yet supported!\r\n        };\r\n    }\r\n}",
+      "StartLine": 31,
+      "EndLine": 37
+    }
+  ]
+}

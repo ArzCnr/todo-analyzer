@@ -1,0 +1,115 @@
+{
+  "Project": "toddams/RazorLight",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "src\\RazorLight\\TemplatePageBase.cs",
+      "Line": 95,
+      "Text": "pass factory somewhere (was taken from Services)",
+      "Context": "\t\t\t}\r\n\t\t}\r\n\r\n\t\t//TODO: pass factory somewhere (was taken from Services)\r\n\t\tprivate ITagHelperFactory TagHelperFactory\r\n\t\t{\r\n\t\t\tget",
+      "StartLine": 92,
+      "EndLine": 98
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "src\\RazorLight\\TemplatePageBase.cs",
+      "Line": 104,
+      "Text": "replace cache with cached instance",
+      "Context": "\t\t\t\t{\r\n\t\t\t\t\t//var services = ViewContext.HttpContext.RequestServices;\r\n\t\t\t\t\t//_tagHelperFactory = services.GetRequiredService\u003CITagHelperFactory\u003E();\r\n\t\t\t\t\t_tagHelperFactory = new DefaultTagHelperFactory(new DefaultTagHelperActivator(new TypeActivatorCache())); //TODO: replace cache with cached instance\r\n\t\t\t\t}\r\n\r\n\t\t\t\treturn _tagHelperFactory;",
+      "StartLine": 101,
+      "EndLine": 107
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "src\\RazorLight\\TemplatePageBase.cs",
+      "Line": 117,
+      "Text": "replace with services maybe",
+      "Context": "\t\t\t{\r\n\t\t\t\tif (_bufferScope == null)\r\n\t\t\t\t{\r\n\t\t\t\t\t//TODO: replace with services maybe\r\n\t\t\t\t\t//var services = ViewContext.HttpContext.RequestServices;\r\n\t\t\t\t\t//_bufferScope = services.GetRequiredService\u003CIViewBufferScope\u003E();\r\n\t\t\t\t\t_bufferScope = new MemoryPoolViewBufferScope(ArrayPool\u003CViewBufferValue\u003E.Shared, ArrayPool\u003Cchar\u003E.Shared);",
+      "StartLine": 114,
+      "EndLine": 120
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "src\\RazorLight\\Compilation\\RazorTemplateCompiler.cs",
+      "Line": 125,
+      "Text": "PrecompiledViews should be generated from RazorLight.Precompile.csproj but it\u0027s a work in progress.",
+      "Context": "\t\t\t\tif (_precompiledViews.TryGetValue(normalizedKey, out var precompiledView))\r\n\t\t\t\t{\r\n\t\t\t\t\titem = null;\r\n\t\t\t\t\t// TODO: PrecompiledViews should be generated from RazorLight.Precompile.csproj but it\u0027s a work in progress.\r\n\t\t\t\t\t//item = CreatePrecompiledWorkItem(normalizedKey, precompiledView);\r\n\t\t\t\t}\r\n\t\t\t\telse",
+      "StartLine": 122,
+      "EndLine": 128
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "src\\RazorLight\\Instrumentation\\InjectDirective.cs",
+      "Line": 21,
+      "Text": "add description",
+      "Context": "\t\t\t{\r\n\t\t\t\tbuilder.AddTypeToken().AddMemberToken();\r\n\t\t\t\tbuilder.Usage = DirectiveUsage.FileScopedMultipleOccurring;\r\n\t\t\t\tbuilder.Description = \u0022\u0022; //TODO: add description\r\n\t\t\t});\r\n\r\n\t\tpublic static RazorProjectEngineBuilder Register(RazorProjectEngineBuilder builder)",
+      "StartLine": 18,
+      "EndLine": 24
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "src\\RazorLight\\TagHelpers\\DefaultTagHelperActivator.cs",
+      "Line": 36,
+      "Text": "replace serviceCollection",
+      "Context": "\t\t\t\tthrow new ArgumentNullException(nameof(context));\r\n\t\t\t}\r\n\r\n\t\t\t//TODO: replace serviceCollection\r\n\t\t\t//return _typeActivatorCache.CreateInstance\u003CTTagHelper\u003E(\r\n\t\t\t//    context.HttpContext.RequestServices,\r\n\t\t\t//    typeof(TTagHelper));",
+      "StartLine": 33,
+      "EndLine": 39
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "src\\RazorLight\\TagHelpers\\DefaultTagHelperFactory.cs",
+      "Line": 35,
+      "Text": "ViewContextAttribute or PageContextAttribute",
+      "Context": "\t\t\t_activator = activator;\r\n\t\t\t_injectActions = new ConcurrentDictionary\u003CType, PropertyActivator\u003CPageContext\u003E[]\u003E();\r\n\r\n\t\t\t//TODO: ViewContextAttribute or PageContextAttribute\r\n\t\t\t//_getPropertiesToActivate = type =\u003E\r\n\t\t\t//    PropertyActivator\u003CPageContext\u003E.GetPropertiesToActivate(\r\n\t\t\t//        type,",
+      "StartLine": 32,
+      "EndLine": 38
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "src\\RazorLight\\TagHelpers\\DefaultTagHelperFactory.cs",
+      "Line": 72,
+      "Text": "replace IServiceCollection",
+      "Context": "\t\tprivate static void InitializeTagHelper\u003CTTagHelper\u003E(TTagHelper tagHelper, PageContext context)\r\n\t\t\twhere TTagHelper : ITagHelper\r\n\t\t{\r\n\t\t\t//TODO: replace IServiceCollection\r\n\t\t\t//var serviceProvider = context.HttpContext.RequestServices;\r\n\t\t\t//var initializers = serviceProvider.GetService\u003CIEnumerable\u003CITagHelperInitializer\u003CTTagHelper\u003E\u003E\u003E();\r\n",
+      "StartLine": 69,
+      "EndLine": 75
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "src\\RazorLight\\TagHelpers\\ITypeActivatorCache.cs",
+      "Line": 7,
+      "Text": "here IServiceProvider",
+      "Context": "{\r\n\tpublic interface ITypeActivatorCache\r\n\t{\r\n\t\t//TODO: here IServiceProvider\r\n\t\t/// \u003Csummary\u003E\r\n\t\t/// Creates an instance of \u003Ctypeparamref name=\u0022TInstance\u0022/\u003E.\r\n\t\t/// \u003C/summary\u003E",
+      "StartLine": 4,
+      "EndLine": 10
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "tests\\RazorLight.Tests\\Compilation\\RoslynCompilerServiceTest.cs",
+      "Line": 17,
+      "Text": "finish",
+      "Context": "\r\nnamespace RazorLight.Tests.Compilation\r\n{\r\n\t//TODO: finish\r\n\tpublic class RoslynCompilerServiceTest\r\n\t{\r\n\t\tprivate readonly ITestOutputHelper _testOutputHelper;",
+      "StartLine": 14,
+      "EndLine": 20
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "tests\\RazorLight.Tests\\Generation\\RazorSourceGeneratorTest.cs",
+      "Line": 68,
+      "Text": "add tests for imports, etc",
+      "Context": "\t\t\tAssert.Contains(defaultImports, i =\u003E i == \u0022@using System.Linq\u0022);\r\n\t\t}\r\n\r\n\t\t//TODO: add tests for imports, etc\r\n\t\t[Fact]\r\n\t\tpublic void Ensure_Namespaces_Are_Passed()\r\n\t\t{",
+      "StartLine": 65,
+      "EndLine": 71
+    }
+  ]
+}

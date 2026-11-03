@@ -1,0 +1,105 @@
+{
+  "Project": "jimradford/superputty",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "SuperPutty\\dlgEditSession.cs",
+      "Line": 252,
+      "Text": "ImageList is null on initial installation and will throw a nullreference exception when creating a new session and trying to select an image.",
+      "Context": "        {\r\n            if (this.imgPopup == null)\r\n            {\r\n                // TODO: ImageList is null on initial installation and will throw a nullreference exception when creating a new session and trying to select an image.\r\n\r\n                int n = buttonImageSelect.ImageList.Images.Count;\r\n                int x = (int) Math.Floor(Math.Sqrt(n)) \u002B 1;",
+      "StartLine": 249,
+      "EndLine": 255
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "SuperPutty\\dlgFindPutty.cs",
+      "Line": 399,
+      "Text": "- move this to a better place...maybe event handler after opening",
+      "Context": "\r\n                SuperPuTTY.Settings.Save();\r\n\r\n                // @TODO - move this to a better place...maybe event handler after opening\r\n                if (OrigSettingsFolder != SuperPuTTY.Settings.SettingsFolder)\r\n                {\r\n                    SuperPuTTY.LoadLayouts();",
+      "StartLine": 396,
+      "EndLine": 402
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "SuperPutty\\frmSuperPutty.cs",
+      "Line": 1927,
+      "Text": "ImageList is null on initial installation and will throw a nullreference exception when creating a new session and trying to select an image.",
+      "Context": "        {            \r\n            if (this.imgPopup == null)\r\n            {\r\n                // TODO: ImageList is null on initial installation and will throw a nullreference exception when creating a new session and trying to select an image.\r\n\r\n                int n = tsCommands.ImageList.Images.Count;\r\n                int x = (int) Math.Floor(Math.Sqrt(n)) \u002B 1;",
+      "StartLine": 1924,
+      "EndLine": 1930
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "SuperPutty\\PscpTransfer.cs",
+      "Line": 113,
+      "Text": "Need to verify whether or not some of these might be passed through putty from the SSH Server,",
+      "Context": "         * These are from PuTTY Release 0.60. If these change significantly between PuTTY versions\r\n         * we will need a better way of detection.\r\n         * \r\n         * TODO: Need to verify whether or not some of these might be passed through putty from the SSH Server,\r\n         * If they are we\u0027ll need to do some research to support the various ssh server implementations.\r\n         */\r\n        /// \u003Csummary\u003EPutty is asking is to enter our username and or password, which means",
+      "StartLine": 110,
+      "EndLine": 116
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "SuperPutty\\SessionTreeview.cs",
+      "Line": 276,
+      "Text": "implement more later, note delete will be tricky...need a copy of the list",
+      "Context": "                    node.Remove();\r\n                }\r\n            }\r\n            // @TODO: implement more later, note delete will be tricky...need a copy of the list\r\n        }\r\n\r\n        private void treeView1_AfterSelect(object sender, TreeViewEventArgs e)",
+      "StartLine": 273,
+      "EndLine": 279
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "SuperPutty\\SessionTreeview.cs",
+      "Line": 625,
+      "Text": "handle removing folder and nodes in it recursively",
+      "Context": "        {\r\n            bool isRootNode = this.treeView1.SelectedNode != this.nodeRoot;\r\n            this.renameToolStripMenuItem.Enabled = isRootNode;\r\n            // TODO: handle removing folder and nodes in it recursively\r\n            this.removeFolderToolStripMenuItem.Enabled = isRootNode;// \u0026\u0026 this.treeView1.SelectedNode.Nodes.Count == 0;\r\n        }\r\n",
+      "StartLine": 622,
+      "EndLine": 628
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "SuperPutty\\SuperPuTTY.cs",
+      "Line": 354,
+      "Text": "Revisit...this is a work around the sessionId changing in tree",
+      "Context": "                if (!sessionsMap.TryGetValue(sessionId, out session))\r\n                {\r\n                    // no hit by id...so try the list\r\n                    // @TODO: Revisit...this is a work around the sessionId changing in tree\r\n                    foreach (SessionData sd in sessionsList)\r\n                    {\r\n                        if (sd.SessionId == sessionId)",
+      "StartLine": 351,
+      "EndLine": 357
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "SuperPutty\\Gui\\DataGridViewProgressColumn.cs",
+      "Line": 81,
+      "Text": "This column and/or grid rows may need to be autosized depending on their",
+      "Context": "                        }\r\n                    }\r\n                    this.DataGridView.InvalidateColumn(this.Index);\r\n                    // TODO: This column and/or grid rows may need to be autosized depending on their\r\n                    //       autosize settings. Call the autosizing methods to autosize the column, rows, \r\n                    //       column headers / row headers as needed.\r\n                }",
+      "StartLine": 78,
+      "EndLine": 84
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "SuperPutty\\Scp\\PscpClient.cs",
+      "Line": 38,
+      "Text": "Need to verify whether or not some of these might be passed through putty from the SSH Server,",
+      "Context": "         * These are from PuTTY Release 0.60. If these change significantly between PuTTY versions\r\n         * we will need a better way of detection.\r\n         * \r\n         * TODO: Need to verify whether or not some of these might be passed through putty from the SSH Server,\r\n         * If they are we\u0027ll need to do some research to support the various ssh server implementations.\r\n         */\r\n        /// \u003Csummary\u003EPutty is asking is to enter our username and or password, which means",
+      "StartLine": 35,
+      "EndLine": 41
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "SuperPutty\\Scripting\\SendLineCommand.cs",
+      "Line": 35,
+      "Text": "parse the arguments and replace and variables with customized data",
+      "Context": "        /// \u003Creturns\u003EA string containing commands to send with variables replaced with a carriage return sent at the end\u003C/returns\u003E\r\n        internal static CommandData SendLineHandler(string arg)\r\n        {\r\n            // TODO: parse the arguments and replace and variables with customized data\r\n            CommandData data = new CommandData(arg, new KeyEventArgs(Keys.Enter), TimeSpan.FromMilliseconds(50));\r\n            return data;\r\n        }",
+      "StartLine": 32,
+      "EndLine": 38
+    }
+  ]
+}

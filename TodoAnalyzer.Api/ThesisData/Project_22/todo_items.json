@@ -1,0 +1,125 @@
+{
+  "Project": "Cysharp/ZString",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "src\\ZString\\Utf16ValueStringBuilder.cs",
+      "Line": 638,
+      "Text": "Fill Method is too slow.",
+      "Context": "                int padding = width - charsWritten;\r\n                if (width \u003E 0 \u0026\u0026 padding \u003E 0)\r\n                {\r\n                    Append(\u0027 \u0027, padding);  // TODO Fill Method is too slow.\r\n                }\r\n            }\r\n            else // rightJustify",
+      "StartLine": 635,
+      "EndLine": 641
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "src\\ZString\\Utf16ValueStringBuilder.cs",
+      "Line": 649,
+      "Text": "Fill Method is too slow.",
+      "Context": "                    int padding = width - s.Length;\r\n                    if (padding \u003E 0)\r\n                    {\r\n                        Append(\u0027 \u0027, padding);  // TODO Fill Method is too slow.\r\n                    }\r\n\r\n                    Append(s);",
+      "StartLine": 646,
+      "EndLine": 652
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "src\\ZString\\Utf16ValueStringBuilder.cs",
+      "Line": 670,
+      "Text": "Fill Method is too slow.",
+      "Context": "                    int padding = width - charsWritten;\r\n                    if (padding \u003E 0)\r\n                    {\r\n                        Append(\u0027 \u0027, padding);  // TODO Fill Method is too slow.\r\n                    }\r\n\r\n                    Append(s.Slice(0, charsWritten));",
+      "StartLine": 667,
+      "EndLine": 673
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "src\\ZString\\Utf8ValueStringBuilder.cs",
+      "Line": 428,
+      "Text": "Fill Method is too slow.",
+      "Context": "                int padding = width - charsWritten;\r\n                if (width \u003E 0 \u0026\u0026 padding \u003E 0)\r\n                {\r\n                    Append(\u0027 \u0027, padding);  // TODO Fill Method is too slow.\r\n                }\r\n            }\r\n            else // rightJustify",
+      "StartLine": 425,
+      "EndLine": 431
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "src\\ZString\\Utf8ValueStringBuilder.cs",
+      "Line": 439,
+      "Text": "Fill Method is too slow.",
+      "Context": "                    int padding = width - s.Length;\r\n                    if (padding \u003E 0)\r\n                    {\r\n                        Append(\u0027 \u0027, padding);  // TODO Fill Method is too slow.\r\n                    }\r\n\r\n                    Append(s);",
+      "StartLine": 436,
+      "EndLine": 442
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "src\\ZString\\Utf8ValueStringBuilder.cs",
+      "Line": 460,
+      "Text": "Fill Method is too slow.",
+      "Context": "                    int padding = width - charsWritten;\r\n                    if (padding \u003E 0)\r\n                    {\r\n                        Append(\u0027 \u0027, padding);  // TODO Fill Method is too slow.\r\n                    }\r\n\r\n                    s.CopyTo(GetSpan(charsWritten));",
+      "StartLine": 457,
+      "EndLine": 463
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "src\\ZString.Unity\\Assets\\Scripts\\ZString\\Utf16ValueStringBuilder.cs",
+      "Line": 638,
+      "Text": "Fill Method is too slow.",
+      "Context": "                int padding = width - charsWritten;\r\n                if (width \u003E 0 \u0026\u0026 padding \u003E 0)\r\n                {\r\n                    Append(\u0027 \u0027, padding);  // TODO Fill Method is too slow.\r\n                }\r\n            }\r\n            else // rightJustify",
+      "StartLine": 635,
+      "EndLine": 641
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "src\\ZString.Unity\\Assets\\Scripts\\ZString\\Utf16ValueStringBuilder.cs",
+      "Line": 649,
+      "Text": "Fill Method is too slow.",
+      "Context": "                    int padding = width - s.Length;\r\n                    if (padding \u003E 0)\r\n                    {\r\n                        Append(\u0027 \u0027, padding);  // TODO Fill Method is too slow.\r\n                    }\r\n\r\n                    Append(s);",
+      "StartLine": 646,
+      "EndLine": 652
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "src\\ZString.Unity\\Assets\\Scripts\\ZString\\Utf16ValueStringBuilder.cs",
+      "Line": 670,
+      "Text": "Fill Method is too slow.",
+      "Context": "                    int padding = width - charsWritten;\r\n                    if (padding \u003E 0)\r\n                    {\r\n                        Append(\u0027 \u0027, padding);  // TODO Fill Method is too slow.\r\n                    }\r\n\r\n                    Append(s.Slice(0, charsWritten));",
+      "StartLine": 667,
+      "EndLine": 673
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "src\\ZString.Unity\\Assets\\Scripts\\ZString\\Utf8ValueStringBuilder.cs",
+      "Line": 428,
+      "Text": "Fill Method is too slow.",
+      "Context": "                int padding = width - charsWritten;\r\n                if (width \u003E 0 \u0026\u0026 padding \u003E 0)\r\n                {\r\n                    Append(\u0027 \u0027, padding);  // TODO Fill Method is too slow.\r\n                }\r\n            }\r\n            else // rightJustify",
+      "StartLine": 425,
+      "EndLine": 431
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "src\\ZString.Unity\\Assets\\Scripts\\ZString\\Utf8ValueStringBuilder.cs",
+      "Line": 439,
+      "Text": "Fill Method is too slow.",
+      "Context": "                    int padding = width - s.Length;\r\n                    if (padding \u003E 0)\r\n                    {\r\n                        Append(\u0027 \u0027, padding);  // TODO Fill Method is too slow.\r\n                    }\r\n\r\n                    Append(s);",
+      "StartLine": 436,
+      "EndLine": 442
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "src\\ZString.Unity\\Assets\\Scripts\\ZString\\Utf8ValueStringBuilder.cs",
+      "Line": 460,
+      "Text": "Fill Method is too slow.",
+      "Context": "                    int padding = width - charsWritten;\r\n                    if (padding \u003E 0)\r\n                    {\r\n                        Append(\u0027 \u0027, padding);  // TODO Fill Method is too slow.\r\n                    }\r\n\r\n                    s.CopyTo(GetSpan(charsWritten));",
+      "StartLine": 457,
+      "EndLine": 463
+    }
+  ]
+}

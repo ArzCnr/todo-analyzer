@@ -1,0 +1,155 @@
+{
+  "Project": "BepInEx/BepInEx",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "BepInEx.Core\\Paths.cs",
+      "Line": 14,
+      "Text": "Why is this in Paths?",
+      "Context": "/// \u003C/summary\u003E\r\npublic static class Paths\r\n{\r\n    // TODO: Why is this in Paths?\r\n    /// \u003Csummary\u003E\r\n    ///    BepInEx version.\r\n    /// \u003C/summary\u003E",
+      "StartLine": 11,
+      "EndLine": 17
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "BepInEx.Core\\Bootstrap\\BaseChainloader.cs",
+      "Line": 468,
+      "Text": "This is a temporary solution for 3rd party loaders. Instead, this should be done via metaplugins.",
+      "Context": "    /// \u003Creturns\u003EList of loaded plugin infos.\u003C/returns\u003E\r\n    public IList\u003CPluginInfo\u003E LoadPlugins(params string[] pluginsPaths)\r\n    {\r\n        // TODO: This is a temporary solution for 3rd party loaders. Instead, this should be done via metaplugins.\r\n        var plugins = new List\u003CPluginInfo\u003E();\r\n        foreach (var pluginsPath in pluginsPaths)\r\n            plugins.AddRange(DiscoverPluginsFrom(pluginsPath));",
+      "StartLine": 465,
+      "EndLine": 471
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "BepInEx.Core\\Logging\\ILogListener.cs",
+      "Line": 19,
+      "Text": "Right now the filter cannot be updated after the log listener has been attached to the logger.",
+      "Context": "    ///     It is up to the the implementation of \u003Csee cref=\u0022LogEvent\u0022 /\u003E whether the messages are going to be processed or\r\n    ///     discarded.\r\n    /// \u003C/remarks\u003E\r\n    /// TODO: Right now the filter cannot be updated after the log listener has been attached to the logger.\r\n    LogLevel LogLevelFilter { get; }\r\n\r\n    /// \u003Csummary\u003E",
+      "StartLine": 16,
+      "EndLine": 22
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "BepInEx.Preloader.Core\\Patching\\AssemblyPatcher.cs",
+      "Line": 140,
+      "Text": "Add dependency ordering and process attribute filtering",
+      "Context": "\r\n        var patchers = TypeLoader.FindPluginTypes(directory, ToPatcherPlugin, HasPatcherPlugins);\r\n\r\n        // TODO: Add dependency ordering and process attribute filtering\r\n\r\n        foreach (var keyValuePair in patchers)\r\n        {",
+      "StartLine": 137,
+      "EndLine": 143
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "BepInEx.Preloader.Core\\Patching\\AssemblyPatcher.cs",
+      "Line": 326,
+      "Text": "Maybe instead reload the assembly and repatch with other valid patchers?",
+      "Context": "        var patchedAssemblies = new HashSet\u003Cstring\u003E(StringComparer.InvariantCultureIgnoreCase);\r\n        var resolvedAssemblies = new Dictionary\u003Cstring, string\u003E();\r\n\r\n        // TODO: Maybe instead reload the assembly and repatch with other valid patchers?\r\n        var invalidAssemblies = new HashSet\u003Cstring\u003E(StringComparer.InvariantCultureIgnoreCase);\r\n\r\n        Logger.Log(LogLevel.Message, $\u0022Executing {PatcherContext.PatchDefinitions.Count} patch(es)\u0022);",
+      "StartLine": 323,
+      "EndLine": 329
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "BepInEx.Preloader.Core\\Patching\\AssemblyPatcher.cs",
+      "Line": 373,
+      "Text": "Proper name",
+      "Context": "                        if (targetType == null)\r\n                        {\r\n                            Logger\r\n                                .LogWarning($\u0022Unable to find type [{patchDefinition.TargetType.TargetType}] defined in {patchDefinition.MethodInfo.Name}. Skipping patcher\u0022); //TODO: Proper name\r\n                            return false;\r\n                        }\r\n",
+      "StartLine": 370,
+      "EndLine": 376
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "Runtimes\\NET\\BepInEx.NET.Common\\NetChainloader.cs",
+      "Line": 10,
+      "Text": "Remove once proper instance handling exists",
+      "Context": "{\r\n    public class NetChainloader : BaseChainloader\u003CBasePlugin\u003E\r\n    {\r\n        // TODO: Remove once proper instance handling exists\r\n        public static NetChainloader Instance { get; set; }\r\n\r\n        public override void Initialize(string gameExePath = null)",
+      "StartLine": 7,
+      "EndLine": 13
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "Runtimes\\NET\\BepInEx.NET.Framework.Launcher\\NetPreloader.cs",
+      "Line": 133,
+      "Text": "Need full paths for loaded assemblies",
+      "Context": "\r\n            foreach (var loadedAssembly in assemblyPatcher.PatcherContext.LoadedAssemblies)\r\n            {\r\n                // TODO: Need full paths for loaded assemblies\r\n                var assemblyPath = Path.Combine(Paths.GameRootPath, loadedAssembly.Key);\r\n\r\n                Log.LogDebug($\u0022Registering \u0027{assemblyPath}\u0027 as a loaded assembly\u0022);",
+      "StartLine": 130,
+      "EndLine": 136
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "Runtimes\\Unity\\BepInEx.Unity.IL2CPP\\Preloader.cs",
+      "Line": 21,
+      "Text": "This is not needed, maybe remove? (Instance is saved in IL2CPPChainloader itself)",
+      "Context": "\r\n    internal static ManualLogSource Log =\u003E PreloaderLogger.Log;\r\n\r\n    // TODO: This is not needed, maybe remove? (Instance is saved in IL2CPPChainloader itself)\r\n    private static IL2CPPChainloader Chainloader { get; set; }\r\n\r\n    public static void Run()",
+      "StartLine": 18,
+      "EndLine": 24
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "Runtimes\\Unity\\BepInEx.Unity.Mono.Preloader\\UnityPreloaderRunner.cs",
+      "Line": 41,
+      "Text": "Should we crash here if load fails? Can\u0027t use logging at this point",
+      "Context": "            catch (Exception)\r\n            {\r\n                // Suppress error for now\r\n                // TODO: Should we crash here if load fails? Can\u0027t use logging at this point\r\n            }\r\n    }\r\n",
+      "StartLine": 38,
+      "EndLine": 44
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "Runtimes\\Unity\\BepInEx.Unity.IL2CPP\\Hook\\INativeDetour.cs",
+      "Line": 29,
+      "Text": "check and provide an OS accurate provider",
+      "Context": "    public nint TrampolinePtr { get; }\r\n\r\n    private static INativeDetour CreateDefault\u003CT\u003E(nint original, T target) where T : Delegate =\u003E\r\n        // TODO: check and provide an OS accurate provider\r\n        new DobbyDetour(original, target);\r\n\r\n    public static INativeDetour Create\u003CT\u003E(nint original, T target) where T : Delegate",
+      "StartLine": 26,
+      "EndLine": 32
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "Runtimes\\Unity\\BepInEx.Unity.IL2CPP\\Utils\\Il2CppUtils.cs",
+      "Line": 11,
+      "Text": "Check if we can safely initialize this in Chainloader instead",
+      "Context": "\r\ninternal static class Il2CppUtils\r\n{\r\n    // TODO: Check if we can safely initialize this in Chainloader instead\r\n    private static GameObject managerGo;\r\n\r\n    public static Il2CppObjectBase AddComponent(Type t)",
+      "StartLine": 8,
+      "EndLine": 14
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "Runtimes\\Unity\\BepInEx.Unity.Mono\\Bootstrap\\UnityChainloader.cs",
+      "Line": 40,
+      "Text": "Remove once proper instance handling exists",
+      "Context": "\r\n    private string _consoleTitle;\r\n\r\n    // TODO: Remove once proper instance handling exists\r\n    public static UnityChainloader Instance { get; set; }\r\n\r\n    /// \u003Csummary\u003E",
+      "StartLine": 37,
+      "EndLine": 43
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "Runtimes\\Unity\\BepInEx.Unity.Mono\\Bootstrap\\UnityChainloader.cs",
+      "Line": 56,
+      "Text": "Figure out better version obtaining mechanism (e.g. from globalmanagers)",
+      "Context": "    // The issue could be related to BepInEx being compiled against Unity 5.6 version of UnityEngine.dll,\r\n    // but the issue is apparently present with both official Harmony and HarmonyX\r\n    // We specifically prevent inlining to prevent early resolving\r\n    // TODO: Figure out better version obtaining mechanism (e.g. from globalmanagers)\r\n    private static string UnityVersion\r\n    {\r\n        [MethodImpl(MethodImplOptions.NoInlining)]",
+      "StartLine": 53,
+      "EndLine": 59
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "Runtimes\\Unity\\BepInEx.Unity.Mono.Preloader\\RuntimeFixes\\XTermFix.cs",
+      "Line": 33,
+      "Text": "Figure out a way to detect ARM on Unix without running Process.Start",
+      "Context": "        // And since MonoMod\u0027s PlatformHelper (used by DetourHelper.Native) runs Process.Start to determine ARM/x86 platform,\r\n        // this causes a crash owing to TermInfoReader running before it can be patched and fixed\r\n        // Because Doorstop does not support ARM at the moment, we can get away with just forcing x86 detour platform.\r\n        // TODO: Figure out a way to detect ARM on Unix without running Process.Start\r\n        DetourHelper.Native = new DetourNativeX86Platform();\r\n\r\n        var harmony = new Harmony(\u0022com.bepinex.xtermfix\u0022);",
+      "StartLine": 30,
+      "EndLine": 36
+    }
+  ]
+}

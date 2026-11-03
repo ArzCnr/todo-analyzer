@@ -1,0 +1,15 @@
+# Derleme çıktıları (her derlemede yeniden oluşur)
+bin/
+obj/
+
+# Visual Studio'nun kişisel ayarları ve önbelleği
+.vs/
+*.user
+
+# ThesisData: yalnızca JSON çıktıları saklanır
+# Klonlanan kaynak kodlar (içlerinde ayrı .git klasörleri var; Url + CommitSha ile yeniden indirilebilir)
+TodoAnalyzer.Api/ThesisData/*/Source/
+# Geçici klonlar
+TodoAnalyzer.Api/ThesisData/Temp/
+# İş durumu veritabanı (çalışma anı verisi; .db, .db-wal, .db-shm)
+TodoAnalyzer.Api/ThesisData/collection_jobs.db*

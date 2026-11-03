@@ -1,0 +1,235 @@
+{
+  "Project": "dotnet/tye",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Tye.Core\\ApplicationFactory.cs",
+      "Line": 208,
+      "Text": "liveness?",
+      "Context": "                            ProjectReader.ReadAzureFunctionProjectDetails(output, functionBuilder, projectMetadata[configService.Name]);\r\n                        }\r\n\r\n                        // TODO liveness?\r\n                        service = functionBuilder;\r\n                    }\r\n                    else if (!string.IsNullOrEmpty(configService.Project))",
+      "StartLine": 205,
+      "EndLine": 211
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Tye.Core\\ApplicationFactory.cs",
+      "Line": 213,
+      "Text": "Investigate possible null.",
+      "Context": "                    }\r\n                    else if (!string.IsNullOrEmpty(configService.Project))\r\n                    {\r\n                        // TODO: Investigate possible null.\r\n                        var project = new DotnetProjectServiceBuilder(configService.Name!, new FileInfo(configService.ProjectFullPath!), ServiceSource.Configuration);\r\n                        service = project;\r\n",
+      "StartLine": 210,
+      "EndLine": 216
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Tye.Core\\ApplicationFactory.cs",
+      "Line": 383,
+      "Text": "need to figure out binding from host.json file. Supporting http for now.",
+      "Context": "                    else if (configService.Bindings.Count == 0 \u0026\u0026\r\n                        service is AzureFunctionServiceBuilder project3)\r\n                    {\r\n                        // TODO need to figure out binding from host.json file. Supporting http for now.\r\n                        service.Bindings.Add(new BindingBuilder() { Protocol = \u0022http\u0022 });\r\n                    }\r\n                    else",
+      "StartLine": 380,
+      "EndLine": 386
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Tye.Core\\ProjectReader.cs",
+      "Line": 151,
+      "Text": "Parse the name and version manually out of the TargetFramework field if it\u0027s non-null",
+      "Context": "            project.TargetFramework = targetFramework;\r\n            output.WriteDebugLine($\u0022Found target framework: {targetFramework}\u0022);\r\n\r\n            // TODO: Parse the name and version manually out of the TargetFramework field if it\u0027s non-null\r\n            project.TargetFrameworkName = GetMetadataValueOrNull(\u0022_ShortFrameworkIdentifier\u0022) ?? project.TargetFramework.TrimEnd(\u0022.0123456789\u0022.ToCharArray());\r\n            project.TargetFrameworkVersion = GetMetadataValueOrNull(\u0022_ShortFrameworkVersion\u0022) ?? GetMetadataValueOrEmpty(\u0022_TargetFrameworkVersionWithoutV\u0022);\r\n            output.WriteDebugLine($\u0022Parsed target framework name: {project.TargetFrameworkName}\u0022);",
+      "StartLine": 148,
+      "EndLine": 154
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Tye.Core\\ServiceBuilder.cs",
+      "Line": 17,
+      "Text": "this is temporary while refactoring",
+      "Context": "\r\n        public List\u003CBindingBuilder\u003E Bindings { get; } = new List\u003CBindingBuilder\u003E();\r\n\r\n        // TODO: this is temporary while refactoring\r\n        public List\u003CServiceOutput\u003E Outputs { get; } = new List\u003CServiceOutput\u003E();\r\n\r\n        public HashSet\u003Cstring\u003E Dependencies { get; } = new HashSet\u003Cstring\u003E();",
+      "StartLine": 14,
+      "EndLine": 20
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Tye.Hosting\\EventPipeDiagnosticsRunner.cs",
+      "Line": 78,
+      "Text": "Finding the application name requires msbuild knowledge",
+      "Context": "                                var replicaInfo = new ReplicaInfo(\r\n                                    (processes) =\u003E processes.FirstOrDefault(p =\u003E p.Id == process.Pid!.Value),\r\n\r\n                                    // TODO: Finding the application name requires msbuild knowledge\r\n                                    Path.GetFileNameWithoutExtension(process.Service.Status.ProjectFilePath)!,\r\n                                    process.Service.Description.Name,\r\n                                    replica.Name,",
+      "StartLine": 75,
+      "EndLine": 81
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Tye.Hosting\\ProcessRunner.cs",
+      "Line": 88,
+      "Text": "make sure to exclude functions app from implied tye running.",
+      "Context": "                {\r\n                    path = function.FuncExecutablePath!;\r\n                    workingDirectory = new DirectoryInfo(function.FunctionPath).FullName;\r\n                    // todo make sure to exclude functions app from implied tye running.\r\n\r\n                    args = function.Args ?? $\u0022start --build\u0022;\r\n                }",
+      "StartLine": 85,
+      "EndLine": 91
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Tye.Hosting\\ProcessRunner.cs",
+      "Line": 108,
+      "Text": "instead of always building with projects, try building with sln if available.",
+      "Context": "                service.Status.WorkingDirectory = workingDirectory;\r\n                service.Status.Args = args;\r\n\r\n                // TODO instead of always building with projects, try building with sln if available.\r\n                if (service.Status.ProjectFilePath != null \u0026\u0026\r\n                    service.Description.RunInfo is ProjectRunInfo project2 \u0026\u0026\r\n                    project2.Build \u0026\u0026",
+      "StartLine": 105,
+      "EndLine": 111
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Tye.Hosting\\ProcessRunner.cs",
+      "Line": 289,
+      "Text": "clean this up.",
+      "Context": "                        status.Bindings = ports.Select(p =\u003E new ReplicaBinding() { Port = p.Port, ExternalPort = p.ExternalPort, Protocol = p.Protocol }).ToList();\r\n                    }\r\n\r\n                    // TODO clean this up.\r\n                    foreach (var env in environment)\r\n                    {\r\n                        copiedArgs = copiedArgs.Replace($\u0022%{env.Key}%\u0022, env.Value);",
+      "StartLine": 286,
+      "EndLine": 292
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Tye.Hosting.Diagnostics\\LoggingSink.cs",
+      "Line": 42,
+      "Text": "Store this information by logger factory id",
+      "Context": "                var categoryName = (string)traceEvent.PayloadByName(\u0022LoggerName\u0022);\r\n                var argsJson = (string)traceEvent.PayloadByName(\u0022ArgumentsJson\u0022);\r\n\r\n                // TODO: Store this information by logger factory id\r\n                var item = new LogActivityItem(traceEvent.ActivityID, new LogObject(JsonDocument.Parse(argsJson).RootElement));\r\n                if (stack.TryPeek(out var parentId) \u0026\u0026 logActivities.TryGetValue(parentId, out var parentItem))\r\n                {",
+      "StartLine": 39,
+      "EndLine": 45
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Tye.Hosting.Diagnostics\\ReplicaInfo.cs",
+      "Line": 36,
+      "Text": "- this isn\u0027t a great way to pass metrics around.",
+      "Context": "\r\n        public string Replica { get; }\r\n\r\n        // TODO - this isn\u0027t a great way to pass metrics around.\r\n        public ConcurrentDictionary\u003Cstring, string\u003E Metrics { get; }\r\n    }\r\n}",
+      "StartLine": 33,
+      "EndLine": 39
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Tye.Hosting.Diagnostics\\TracingSink.cs",
+      "Line": 328,
+      "Text": "Support Jaegar",
+      "Context": "                return zipkin;\r\n            }\r\n\r\n            // TODO: Support Jaegar\r\n            // TODO: Support ApplicationInsights\r\n            return null;\r\n        }",
+      "StartLine": 325,
+      "EndLine": 331
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Tye.Hosting.Diagnostics\\TracingSink.cs",
+      "Line": 329,
+      "Text": "Support ApplicationInsights",
+      "Context": "            }\r\n\r\n            // TODO: Support Jaegar\r\n            // TODO: Support ApplicationInsights\r\n            return null;\r\n        }\r\n",
+      "StartLine": 326,
+      "EndLine": 332
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "src\\tye-diag-agent\\DiagnosticsMonitor.cs",
+      "Line": 109,
+      "Text": "metrics",
+      "Context": "                                continue;\r\n                            }\r\n\r\n                            // TODO metrics\r\n                            break;\r\n                        }\r\n",
+      "StartLine": 106,
+      "EndLine": 112
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "test\\Test.Infrastructure\\SkipIfDockerNotRunningAttribute.cs",
+      "Line": 17,
+      "Text": "Check performance of this.",
+      "Context": "    {\r\n        public SkipIfDockerNotRunningAttribute()\r\n        {\r\n            // TODO Check performance of this.\r\n            IsMet = ContainerEngine.Default.IsUsable(out string unusableReason) \u0026\u0026 !(RuntimeInformation.IsOSPlatform(OSPlatform.Windows) \u0026\u0026 !string.IsNullOrEmpty(Environment.GetEnvironmentVariable(\u0022AGENT_OS\u0022)));\r\n            SkipReason = $\u0022Container engine not usable: {unusableReason}\u0022;\r\n        }",
+      "StartLine": 14,
+      "EndLine": 20
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Tye.Core\\ConfigModel\\ConfigFactory.cs",
+      "Line": 102,
+      "Text": "consider a more thorough check with xml reading, but at that point, it may be better just to read the project itself.",
+      "Context": "        private static bool ContainsOutputTypeExe(FileInfo projectFile)\r\n        {\r\n            // Note, this will not work if OutputType is on separate lines.\r\n            // TODO consider a more thorough check with xml reading, but at that point, it may be better just to read the project itself.\r\n            var content = File.ReadAllText(projectFile.FullName);\r\n            return content.Contains(\u0022\u003COutputType\u003Eexe\u003C/OutputType\u003E\u0022, StringComparison.OrdinalIgnoreCase);\r\n        }",
+      "StartLine": 99,
+      "EndLine": 105
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Tye.Core\\DockerCompose\\DockerComposeParser.cs",
+      "Line": 51,
+      "Text": "assuming first document.",
+      "Context": "\r\n            var app = new ConfigApplication();\r\n\r\n            // TODO assuming first document.\r\n            var document = _yamlStream.Documents[0];\r\n            var node = document.RootNode;\r\n            ThrowIfNotYamlMapping(node);",
+      "StartLine": 48,
+      "EndLine": 54
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Tye.Core\\DockerCompose\\DockerComposeParser.cs",
+      "Line": 62,
+      "Text": "confirm if these are ever null.",
+      "Context": "\r\n            app.Name ??= NameInferer.InferApplicationName(_fileInfo!);\r\n\r\n            // TODO confirm if these are ever null.\r\n            foreach (var service in app.Services)\r\n            {\r\n                service.Bindings ??= new List\u003CConfigServiceBinding\u003E();",
+      "StartLine": 59,
+      "EndLine": 65
+    },
+    {
+      "Id": 19,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Tye.Core\\DockerCompose\\DockerComposeParser.cs",
+      "Line": 335,
+      "Text": "how to specify protocol with docker compose. Using http for now.",
+      "Context": "                    binding.ContainerPort = int.Parse(portString);\r\n                }\r\n\r\n                // TODO how to specify protocol with docker compose. Using http for now.\r\n                binding.Protocol = \u0022http\u0022;\r\n                service.Bindings.Add(binding);\r\n            }",
+      "StartLine": 332,
+      "EndLine": 338
+    },
+    {
+      "Id": 20,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Tye.Core\\Serialization\\YamlParser.cs",
+      "Line": 55,
+      "Text": "assuming first document.",
+      "Context": "\r\n            var app = new ConfigApplication();\r\n\r\n            // TODO assuming first document.\r\n            var document = _yamlStream.Documents[0];\r\n            var node = document.RootNode;\r\n            ThrowIfNotYamlMapping(node, _fileInfo);",
+      "StartLine": 52,
+      "EndLine": 58
+    },
+    {
+      "Id": 21,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Tye.Core\\Serialization\\YamlParser.cs",
+      "Line": 66,
+      "Text": "confirm if these are ever null.",
+      "Context": "\r\n            app.Name ??= NameInferer.InferApplicationName(_fileInfo!);\r\n\r\n            // TODO confirm if these are ever null.\r\n            foreach (var service in app.Services)\r\n            {\r\n                service.Bindings ??= new List\u003CConfigServiceBinding\u003E();",
+      "StartLine": 63,
+      "EndLine": 69
+    },
+    {
+      "Id": 22,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Tye.Extensions\\Dapr\\DaprExtension.cs",
+      "Line": 262,
+      "Text": "Do we add a means of dynamically using the profile port?",
+      "Context": "                    };\r\n                    proxy.EnvironmentVariables.Add(metricsPort);\r\n\r\n                    // TODO: Do we add a means of dynamically using the profile port?\r\n                    if (serviceConfiguration?.ProfilePort != null)\r\n                    {\r\n                        proxy.Args \u002B= $\u0022 --profile-port %PROFILE_PORT%\u0022;",
+      "StartLine": 259,
+      "EndLine": 265
+    },
+    {
+      "Id": 23,
+      "Type": "TODO",
+      "File": "samples\\azure-functions\\voting\\worker-function\\QueueTrigger.cs",
+      "Line": 29,
+      "Text": "",
+      "Context": "            using (var connection = new NpgsqlConnection(_configuration.GetConnectionString(\u0022postgres\u0022)))\r\n            {\r\n                var vote = JsonSerializer.Deserialize\u003CVote\u003E(data);\r\n                // TODO\r\n                connection.Open();\r\n                await connection.ExecuteAsync(@\u0022CREATE TABLE IF NOT EXISTS votes (\r\n                                                Id VARCHAR(255) NOT NULL UNIQUE,",
+      "StartLine": 26,
+      "EndLine": 32
+    }
+  ]
+}

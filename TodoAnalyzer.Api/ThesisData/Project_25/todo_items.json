@@ -1,0 +1,305 @@
+{
+  "Project": "Tencent/InjectFix",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "Source\\VSProj\\Src\\Builder\\SimpleVirtualMachineBuilder.cs",
+      "Line": 31,
+      "Text": "local init",
+      "Context": "                new Instruction[] // void test()\r\n                {\r\n                    new Instruction {Code = Code.StackSpace, Operand = (1 \u003C\u003C 16) | 2}, // local | maxstack\r\n                    //TODO: local init\r\n                    new Instruction {Code = Code.Ldc_I4, Operand = 0 }, //1\r\n                    new Instruction {Code = Code.Stloc, Operand = 0},   //2\r\n                    new Instruction {Code = Code.Br, Operand =  9}, // 3",
+      "StartLine": 28,
+      "EndLine": 34
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "Source\\VSProj\\Src\\Core\\ObjectClone.cs",
+      "Line": 31,
+      "Text": "\u9700\u8981\u7528\u5230jit\u4E48\uFF1F",
+      "Context": "            //    | BindingFlags.NonPublic);\r\n            //var p = Expression.Parameter(typeof(object), \u0022obj\u0022);\r\n            //var mce = Expression.Call(p, methodInfo);\r\n            //cloneFunc = Expression.Lambda\u003CFunc\u003Cobject, object\u003E\u003E(mce, p).Compile();//TODO: \u9700\u8981\u7528\u5230jit\u4E48\uFF1F\r\n        }\r\n\r\n        public object Clone(object obj)",
+      "StartLine": 28,
+      "EndLine": 34
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "Source\\VSProj\\Src\\Core\\ReflectionMethodInvoker.cs",
+      "Line": 137,
+      "Text": "Delegate\u521B\u5EFA\u7528Delegate.CreateDelegate",
+      "Context": "\r\n                if (isInstantiate || (method.IsConstructor \u0026\u0026 method.DeclaringType.IsValueType))\r\n                {\r\n                    ret = ctor.Invoke(args);//TODO: Delegate\u521B\u5EFA\u7528Delegate.CreateDelegate\r\n                }\r\n                else\r\n                {",
+      "StartLine": 134,
+      "EndLine": 140
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "Source\\VSProj\\Src\\Core\\StackOperation.cs",
+      "Line": 260,
+      "Text": "\u9A8C\u8BC1\u503C\u7C7B\u578Bout\u53C2\u6570\uFF0C\u5BF9\u5E94\u53C2\u6570\u4F4D\u7F6E\u662F\u5426\u53EF\u4EE5\u662Fnull\uFF1F",
+      "Context": "            object[] managedStack, Type type, VirtualMachine virtualMachine, bool valueTypeClone = true)\r\n        {\r\n            //\u672A\u521D\u59CB\u5316\u7684local\u5F15\u7528\u53EF\u80FD\u4F5C\u4E3Aout\u53C2\u6570\u53CD\u5C04\u8C03\u7528\r\n            //TODO: \u9A8C\u8BC1\u503C\u7C7B\u578Bout\u53C2\u6570\uFF0C\u5BF9\u5E94\u53C2\u6570\u4F4D\u7F6E\u662F\u5426\u53EF\u4EE5\u662Fnull\uFF1F\r\n            switch (evaluationStackPointer-\u003EType)\r\n            {\r\n                case ValueType.Integer:",
+      "StartLine": 257,
+      "EndLine": 263
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "Source\\VSProj\\Src\\Core\\VirtualMachine.cs",
+      "Line": 675,
+      "Text": "\u5220\u4E86pc\u4F1A\u6162\uFF0C\u4F46\u624B\u673A\u53EF\u80FD\u4F1A\u5FEB",
+      "Context": "            Value* evaluationStackBase, int argsCount, int methodIndex,\r\n            int refCount = 0, Value** topWriteBack = null)\r\n        {\r\n            if (pc-\u003ECode != Code.StackSpace) //TODO:\u5220\u4E86pc\u4F1A\u6162\uFF0C\u4F46\u624B\u673A\u53EF\u80FD\u4F1A\u5FEB\r\n            {\r\n                throwRuntimeException(new InvalidProgramException(\u0022invalid code!\u0022), topWriteBack == null);\r\n            }",
+      "StartLine": 672,
+      "EndLine": 678
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "Source\\VSProj\\Src\\Core\\VirtualMachine.cs",
+      "Line": 708,
+      "Text": "\u5E38\u7528\u6307\u4EE4\u5E94\u8BE5\u653E\u524D\u9762",
+      "Context": "            //    traceValue = argumentBase \u002B 1;\r\n            //}\r\n\r\n            while (true) //TODO: \u5E38\u7528\u6307\u4EE4\u5E94\u8BE5\u653E\u524D\u9762\r\n            {\r\n                try\r\n                {",
+      "StartLine": 705,
+      "EndLine": 711
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "Source\\VSProj\\Src\\Core\\VirtualMachine.cs",
+      "Line": 973,
+      "Text": "\u5206\u4E3A\u5E26\u8FD4\u56DE\u503C\u548C\u4E0D\u5E26\u8FD4\u56DE\u503C",
+      "Context": "                                evaluationStackPointer\u002B\u002B;\r\n                            }\r\n                            break;\r\n                        case Code.Ret:// 5.5% TODO: \u5206\u4E3A\u5E26\u8FD4\u56DE\u503C\u548C\u4E0D\u5E26\u8FD4\u56DE\u503C\r\n                            {\r\n                                //TODO: \u53EF\u4F18\u5316? \u68C0\u67E5\u5230\u6CA1\u90FD\u662F\u57FA\u672C\u7C7B\u578B\u540E\u6539\u6307\u4EE4\r\n                                ",
+      "StartLine": 970,
+      "EndLine": 976
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "Source\\VSProj\\Src\\Core\\VirtualMachine.cs",
+      "Line": 975,
+      "Text": "\u53EF\u4F18\u5316? \u68C0\u67E5\u5230\u6CA1\u90FD\u662F\u57FA\u672C\u7C7B\u578B\u540E\u6539\u6307\u4EE4",
+      "Context": "                            break;\r\n                        case Code.Ret:// 5.5% TODO: \u5206\u4E3A\u5E26\u8FD4\u56DE\u503C\u548C\u4E0D\u5E26\u8FD4\u56DE\u503C\r\n                            {\r\n                                //TODO: \u53EF\u4F18\u5316? \u68C0\u67E5\u5230\u6CA1\u90FD\u662F\u57FA\u672C\u7C7B\u578B\u540E\u6539\u6307\u4EE4\r\n                                \r\n                                if (topWriteBack != null)\r\n                                {",
+      "StartLine": 972,
+      "EndLine": 978
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "Source\\VSProj\\Src\\Core\\VirtualMachine.cs",
+      "Line": 1218,
+      "Text": "\u901A\u8FC7\u4FEE\u6539\u6307\u4EE4\u4F18\u5316\u6389",
+      "Context": "                                //\u5927\u4E8E1\u7684\u7ACB\u5373\u6570\u548C\u6307\u9488\u8FD0\u7B97\u5728il2cpp\uFF08unity 5.4\uFF09\u6709bug\uFF0C\u90FD\u4F1A\u63091\u7B97\r\n                                Value* a = evaluationStackPointer - 1 - 1;\r\n                                evaluationStackPointer = a;\r\n                                switch (a-\u003EType)//TODO: \u901A\u8FC7\u4FEE\u6539\u6307\u4EE4\u4F18\u5316\u6389\r\n                                {\r\n                                    case ValueType.Long:\r\n                                        *((long*)\u0026evaluationStackPointer-\u003EValue1)",
+      "StartLine": 1215,
+      "EndLine": 1221
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "Source\\VSProj\\Src\\Core\\VirtualMachine.cs",
+      "Line": 1368,
+      "Text": "\u6307\u4EE4\u662F\u5426\u53EF\u4EE5\u7CBE\u7B80\uFF1F\u6BD4\u5982if (a \u003E b) \u53EF\u4EE5\u7B49\u540C\u4E8Eif (b \u003C a)",
+      "Context": "                                ptr-\u003EValue1 = arr.Length;\r\n                            }\r\n                            break;\r\n                        //TODO: \u6307\u4EE4\u662F\u5426\u53EF\u4EE5\u7CBE\u7B80\uFF1F\u6BD4\u5982if (a \u003E b) \u53EF\u4EE5\u7B49\u540C\u4E8Eif (b \u003C a)\r\n                        case Code.Blt: //Blt_S:0.4835447% Blt:0.04465406% \r\n                            {\r\n                                var b = evaluationStackPointer - 1;",
+      "StartLine": 1365,
+      "EndLine": 1371
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "Source\\VSProj\\Src\\Core\\VirtualMachine.cs",
+      "Line": 3655,
+      "Text": "Conv_Ovf_I",
+      "Context": "                            }\r\n                            break;\r\n                        case Code.Conv_Ovf_I4:\r\n                        case Code.Conv_Ovf_I: // TODO: Conv_Ovf_I\r\n                            {\r\n                                var ptr = evaluationStackPointer - 1;\r\n                                int val;",
+      "StartLine": 3652,
+      "EndLine": 3658
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "Source\\VSProj\\Src\\Core\\VirtualMachine.cs",
+      "Line": 3782,
+      "Text": "",
+      "Context": "                                }\r\n                            }\r\n                            break;\r\n                        case Code.Conv_Ovf_I_Un: // TODO:\r\n                        case Code.Conv_Ovf_I4_Un:\r\n                            {\r\n                                var ptr = evaluationStackPointer - 1;",
+      "StartLine": 3779,
+      "EndLine": 3785
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "Source\\VSProj\\Src\\TestDLL\\BaseTest.cs",
+      "Line": 158,
+      "Text": "\u6CDB\u578B\u002B\u5F15\u7528\u53CA\u6570\u7EC4",
+      "Context": "            return \u00226\u0022;\r\n        }\r\n\r\n        //TODO: \u6CDB\u578B\u002B\u5F15\u7528\u53CA\u6570\u7EC4\r\n\r\n        //TODO: \u6CDB\u578B\u5B9E\u53C2\u540C\u65F6\u542B\u51FD\u6570\u6CDB\u578B\u53C2\u6570\u53CA\u7C7B\u6CDB\u578B\u53C2\u6570\r\n",
+      "StartLine": 155,
+      "EndLine": 161
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "Source\\VSProj\\Src\\TestDLL\\BaseTest.cs",
+      "Line": 160,
+      "Text": "\u6CDB\u578B\u5B9E\u53C2\u540C\u65F6\u542B\u51FD\u6570\u6CDB\u578B\u53C2\u6570\u53CA\u7C7B\u6CDB\u578B\u53C2\u6570",
+      "Context": "\r\n        //TODO: \u6CDB\u578B\u002B\u5F15\u7528\u53CA\u6570\u7EC4\r\n\r\n        //TODO: \u6CDB\u578B\u5B9E\u53C2\u540C\u65F6\u542B\u51FD\u6570\u6CDB\u578B\u53C2\u6570\u53CA\u7C7B\u6CDB\u578B\u53C2\u6570\r\n\r\n        //TODO: \u7531\u4E8E\u76EE\u524D\u6CDB\u578B\u51FD\u6570\u4E0D\u89E3\u6790\u6267\u884C\uFF0C\u6240\u4EE5\u6CDB\u578B\u5B9E\u53C2\u5728\u6CDB\u578B\u51FD\u6570\u95F4\u4F20\u9012\u4E0D\u7528\u8003\u8651\uFF0C\u4F46\u540E\u7EED\u5982\u679C\u8981\u652F\u6301\u6CDB\u578B\u51FD\u6570\u7684\u89E3\u6790\u6267\u884C\u7684\u8BDD\uFF0C\u8981\u52A0\u5165\u8FD9\u70B9\u7684\u8003\u8651\r\n",
+      "StartLine": 157,
+      "EndLine": 163
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "Source\\VSProj\\Src\\TestDLL\\BaseTest.cs",
+      "Line": 162,
+      "Text": "\u7531\u4E8E\u76EE\u524D\u6CDB\u578B\u51FD\u6570\u4E0D\u89E3\u6790\u6267\u884C\uFF0C\u6240\u4EE5\u6CDB\u578B\u5B9E\u53C2\u5728\u6CDB\u578B\u51FD\u6570\u95F4\u4F20\u9012\u4E0D\u7528\u8003\u8651\uFF0C\u4F46\u540E\u7EED\u5982\u679C\u8981\u652F\u6301\u6CDB\u578B\u51FD\u6570\u7684\u89E3\u6790\u6267\u884C\u7684\u8BDD\uFF0C\u8981\u52A0\u5165\u8FD9\u70B9\u7684\u8003\u8651",
+      "Context": "\r\n        //TODO: \u6CDB\u578B\u5B9E\u53C2\u540C\u65F6\u542B\u51FD\u6570\u6CDB\u578B\u53C2\u6570\u53CA\u7C7B\u6CDB\u578B\u53C2\u6570\r\n\r\n        //TODO: \u7531\u4E8E\u76EE\u524D\u6CDB\u578B\u51FD\u6570\u4E0D\u89E3\u6790\u6267\u884C\uFF0C\u6240\u4EE5\u6CDB\u578B\u5B9E\u53C2\u5728\u6CDB\u578B\u51FD\u6570\u95F4\u4F20\u9012\u4E0D\u7528\u8003\u8651\uFF0C\u4F46\u540E\u7EED\u5982\u679C\u8981\u652F\u6301\u6CDB\u578B\u51FD\u6570\u7684\u89E3\u6790\u6267\u884C\u7684\u8BDD\uFF0C\u8981\u52A0\u5165\u8FD9\u70B9\u7684\u8003\u8651\r\n\r\n        //public void F\u003CT4\u003E(List\u003CT4\u003E a)\r\n        //{",
+      "StartLine": 159,
+      "EndLine": 165
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "Source\\VSProj\\Src\\TestDLL\\RedirectBaseTest.cs",
+      "Line": 158,
+      "Text": "\u6CDB\u578B\u002B\u5F15\u7528\u53CA\u6570\u7EC4",
+      "Context": "            return \u00226\u0022;\r\n        }\r\n\r\n        //TODO: \u6CDB\u578B\u002B\u5F15\u7528\u53CA\u6570\u7EC4\r\n\r\n        //TODO: \u6CDB\u578B\u5B9E\u53C2\u540C\u65F6\u542B\u51FD\u6570\u6CDB\u578B\u53C2\u6570\u53CA\u7C7B\u6CDB\u578B\u53C2\u6570\r\n",
+      "StartLine": 155,
+      "EndLine": 161
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "Source\\VSProj\\Src\\TestDLL\\RedirectBaseTest.cs",
+      "Line": 160,
+      "Text": "\u6CDB\u578B\u5B9E\u53C2\u540C\u65F6\u542B\u51FD\u6570\u6CDB\u578B\u53C2\u6570\u53CA\u7C7B\u6CDB\u578B\u53C2\u6570",
+      "Context": "\r\n        //TODO: \u6CDB\u578B\u002B\u5F15\u7528\u53CA\u6570\u7EC4\r\n\r\n        //TODO: \u6CDB\u578B\u5B9E\u53C2\u540C\u65F6\u542B\u51FD\u6570\u6CDB\u578B\u53C2\u6570\u53CA\u7C7B\u6CDB\u578B\u53C2\u6570\r\n\r\n        //TODO: \u7531\u4E8E\u76EE\u524D\u6CDB\u578B\u51FD\u6570\u4E0D\u89E3\u6790\u6267\u884C\uFF0C\u6240\u4EE5\u6CDB\u578B\u5B9E\u53C2\u5728\u6CDB\u578B\u51FD\u6570\u95F4\u4F20\u9012\u4E0D\u7528\u8003\u8651\uFF0C\u4F46\u540E\u7EED\u5982\u679C\u8981\u652F\u6301\u6CDB\u578B\u51FD\u6570\u7684\u89E3\u6790\u6267\u884C\u7684\u8BDD\uFF0C\u8981\u52A0\u5165\u8FD9\u70B9\u7684\u8003\u8651\r\n",
+      "StartLine": 157,
+      "EndLine": 163
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "Source\\VSProj\\Src\\TestDLL\\RedirectBaseTest.cs",
+      "Line": 162,
+      "Text": "\u7531\u4E8E\u76EE\u524D\u6CDB\u578B\u51FD\u6570\u4E0D\u89E3\u6790\u6267\u884C\uFF0C\u6240\u4EE5\u6CDB\u578B\u5B9E\u53C2\u5728\u6CDB\u578B\u51FD\u6570\u95F4\u4F20\u9012\u4E0D\u7528\u8003\u8651\uFF0C\u4F46\u540E\u7EED\u5982\u679C\u8981\u652F\u6301\u6CDB\u578B\u51FD\u6570\u7684\u89E3\u6790\u6267\u884C\u7684\u8BDD\uFF0C\u8981\u52A0\u5165\u8FD9\u70B9\u7684\u8003\u8651",
+      "Context": "\r\n        //TODO: \u6CDB\u578B\u5B9E\u53C2\u540C\u65F6\u542B\u51FD\u6570\u6CDB\u578B\u53C2\u6570\u53CA\u7C7B\u6CDB\u578B\u53C2\u6570\r\n\r\n        //TODO: \u7531\u4E8E\u76EE\u524D\u6CDB\u578B\u51FD\u6570\u4E0D\u89E3\u6790\u6267\u884C\uFF0C\u6240\u4EE5\u6CDB\u578B\u5B9E\u53C2\u5728\u6CDB\u578B\u51FD\u6570\u95F4\u4F20\u9012\u4E0D\u7528\u8003\u8651\uFF0C\u4F46\u540E\u7EED\u5982\u679C\u8981\u652F\u6301\u6CDB\u578B\u51FD\u6570\u7684\u89E3\u6790\u6267\u884C\u7684\u8BDD\uFF0C\u8981\u52A0\u5165\u8FD9\u70B9\u7684\u8003\u8651\r\n\r\n        //public void F\u003CT4\u003E(List\u003CT4\u003E a)\r\n        //{",
+      "StartLine": 159,
+      "EndLine": 165
+    },
+    {
+      "Id": 19,
+      "Type": "TODO",
+      "File": "Source\\VSProj\\Src\\Tools\\CodeTranslator.cs",
+      "Line": 205,
+      "Text": "\u66F4\u7406\u60F3\u7684\u505A\u6CD5\u662F\u5265\u79BB\u4E00\u4E2A\u5206\u6790\u4EE3\u7801\u6D41\u7A0B\uFF0C\u4EC5\u5206\u6790\u8981\u751F\u4EA7\u54EA\u4E9B\u9002\u914D\u5668\uFF0C\u53CD\u5411\u9002\u914D\u5668\uFF0C\u53CD\u526A\u88C1\u914D\u7F6E",
+      "Context": "        }\r\n\r\n        //\u5047\u5982\u662F\u6CE8\u5165\u6A21\u5F0F\uFF0C\u800C\u4E14\u8BE5\u51FD\u6570\u914D\u7F6E\u662FIFix\u7684\u8BDD\uFF0C\u4E0D\u9700\u8981\u771F\u7684\u4E3A\u5176\u8BBF\u95EE\u7684\u8D44\u6E90\u5206\u914Did\r\n        //TODO: \u66F4\u7406\u60F3\u7684\u505A\u6CD5\u662F\u5265\u79BB\u4E00\u4E2A\u5206\u6790\u4EE3\u7801\u6D41\u7A0B\uFF0C\u4EC5\u5206\u6790\u8981\u751F\u4EA7\u54EA\u4E9B\u9002\u914D\u5668\uFF0C\u53CD\u5411\u9002\u914D\u5668\uFF0C\u53CD\u526A\u88C1\u914D\u7F6E\r\n        bool doNoAdd(MethodDefinition caller)\r\n        {\r\n            InjectType injectType;",
+      "StartLine": 202,
+      "EndLine": 208
+    },
+    {
+      "Id": 20,
+      "Type": "TODO",
+      "File": "Source\\VSProj\\Src\\Tools\\CodeTranslator.cs",
+      "Line": 759,
+      "Text": "\u5982\u679C\u540E\u7EED\u652F\u6301\u6CDB\u578B\u89E3\u6790\uFF0C\u9700\u8981\u8003\u8651\u8FD9\u5757\u7684\u5B9E\u73B0\uFF0Cxlua\u76EE\u524D\u6CDB\u578B\u76F4\u63A5\u4E0D\u652F\u6301base\u8C03\u7528",
+      "Context": "            {\r\n                try\r\n                {\r\n                    //TODO: \u5982\u679C\u540E\u7EED\u652F\u6301\u6CDB\u578B\u89E3\u6790\uFF0C\u9700\u8981\u8003\u8651\u8FD9\u5757\u7684\u5B9E\u73B0\uFF0Cxlua\u76EE\u524D\u6CDB\u578B\u76F4\u63A5\u4E0D\u652F\u6301base\u8C03\u7528\r\n                    return _findBase(type.BaseType, method);\r\n                }\r\n                catch { }",
+      "StartLine": 756,
+      "EndLine": 762
+    },
+    {
+      "Id": 21,
+      "Type": "TODO",
+      "File": "Source\\VSProj\\Src\\Tools\\CodeTranslator.cs",
+      "Line": 883,
+      "Text": "switch(str)",
+      "Context": "                return true;\r\n            }\r\n\r\n            //TODO: switch(str)\r\n\r\n            return false;\r\n        }",
+      "StartLine": 880,
+      "EndLine": 886
+    },
+    {
+      "Id": 22,
+      "Type": "TODO",
+      "File": "Source\\VSProj\\Src\\Tools\\CodeTranslator.cs",
+      "Line": 1732,
+      "Text": "\uFF1A \u5982\u679C\u751F\u6210\u4EE3\u7801\u505A\u4E86delegate\u7684cache\u600E\u4E48\u529E\u5462\uFF1F",
+      "Context": "                                    });\r\n                                    break;\r\n                                }\r\n                                //TODO\uFF1A \u5982\u679C\u751F\u6210\u4EE3\u7801\u505A\u4E86delegate\u7684cache\u600E\u4E48\u529E\u5462\uFF1F\r\n                                else if (methodIdInfo.Type == CallType.Internal\r\n                                    \u0026\u0026 (isCompilerGenerated(methodToCall as MethodDefinition)\r\n                                    || isNewMethod(methodToCall as MethodDefinition)) )",
+      "StartLine": 1729,
+      "EndLine": 1735
+    },
+    {
+      "Id": 23,
+      "Type": "TODO",
+      "File": "Source\\VSProj\\Src\\Tools\\CodeTranslator.cs",
+      "Line": 1747,
+      "Text": "\uFF1A\u5982\u679C\u95ED\u5305\u542B\u4E0D\u652F\u6301\u7684\u6307\u4EE4\u600E\u4E48\u529E\uFF1F",
+      "Context": "                                    });\r\n                                    break;\r\n                                }\r\n                                else //TODO\uFF1A\u5982\u679C\u95ED\u5305\u542B\u4E0D\u652F\u6301\u7684\u6307\u4EE4\u600E\u4E48\u529E\uFF1F\r\n                                {\r\n                                    code.Add(new Core.Instruction\r\n                                    {",
+      "StartLine": 1744,
+      "EndLine": 1750
+    },
+    {
+      "Id": 24,
+      "Type": "TODO",
+      "File": "Source\\VSProj\\Src\\Tools\\CodeTranslator.cs",
+      "Line": 3338,
+      "Text": "\uFF1A\u865A\u51FD\u6570\u7528base\u5982\u4F55\u5904\u7406\uFF1F\u79C1\u6709\u51FD\u6570\u662F\u5426\u9700\u8981\u4FDD\u7559\u5165\u53E3\uFF1F\u7B80\u5355\u51FD\u6570\uFF08\u6BD4\u5982getter/setter\uFF09\u662F\u5426\u8981\u8F6C\uFF1F",
+      "Context": "        //2\u3001\u4E0D\u8F6C\u7684\u51FD\u6570\u901A\u8FC7\u53CD\u5C04\u8C03\u7528\uFF0C\u5DF2\u8F6C\u51FD\u6570\u8C03\u7528\u5DF2\u8F6C\u51FD\u6570\u5728\u865A\u62DF\u673A\u5185\u90E8\u5B8C\u6210\r\n        //3\u3001\u5DF2\u8F6C\u51FD\u6570\u53EF\u4EE5\u652F\u6301\u76F4\u63A5\u91CD\u5B9A\u5411\u5E76\u5220\u9664\u539F\u5B9E\u73B0\uFF08\u51CF\u5305\u573A\u666F\uFF09\uFF0C\u4EE5\u53CA\u4FDD\u7559\u539F\u5B9E\u73B0\u589E\u52A0\u5207\u6362\u4EE3\u7801\uFF08\u4FEEbug\u573A\u666F\uFF09\r\n        //4\u3001\u5DF2\u8F6C\u51FD\u6570\u9700\u8981\u751F\u6210wrap\r\n        //5\u3001TODO\uFF1A\u865A\u51FD\u6570\u7528base\u5982\u4F55\u5904\u7406\uFF1F\u79C1\u6709\u51FD\u6570\u662F\u5426\u9700\u8981\u4FDD\u7559\u5165\u53E3\uFF1F\u7B80\u5355\u51FD\u6570\uFF08\u6BD4\u5982getter/setter\uFF09\u662F\u5426\u8981\u8F6C\uFF1F\r\n        //6\u3001\u5E94\u8BE5\u4E3A\u57FA\u672C\u503C\u7C7B\u578B\u751F\u6210\u51FA\u5165\u6808\u51FD\u6570\uFF0C\u9632\u6B62\u8FC7\u5927GC\r\n        //7\u3001Callvirt\u5206\u6790\u5176\u662F\u5426\u771F\u7684\u662F\u865A\u51FD\u6570\uFF0C\u865A\u51FD\u6570\u53CD\u5C04\u8C03\u7528\uFF0C\u975E\u865A\u5E76\u4E14\u52A8\u6001\u65B9\u6CD5\u76F4\u63A5\u8C03\u7528\r\n        //8\u3001\u6CDB\u578B\u7B49\u540C\u591A\u4E86\u4E00\u4E2AType[]\u53C2\u6570",
+      "StartLine": 3335,
+      "EndLine": 3341
+    },
+    {
+      "Id": 25,
+      "Type": "TODO",
+      "File": "Source\\VSProj\\Src\\Tools\\CodeTranslator.cs",
+      "Line": 3850,
+      "Text": "\u9884\u5206\u6790\uFF0C\u751F\u6210link.xml\u4E4B\u7C7B\u7684\u6587\u4EF6",
+      "Context": "            }\r\n        }\r\n\r\n        //TODO: \u9884\u5206\u6790\uFF0C\u751F\u6210link.xml\u4E4B\u7C7B\u7684\u6587\u4EF6\r\n        public void Serialize(Stream output)\r\n        {\r\n            using (BinaryWriter writer = new BinaryWriter(output))",
+      "StartLine": 3847,
+      "EndLine": 3853
+    },
+    {
+      "Id": 26,
+      "Type": "TODO",
+      "File": "Source\\VSProj\\Src\\Tools\\CSFix.cs",
+      "Line": 100,
+      "Text": "tranlater\u7684\u540D\u5B57\u4E0D\u592A\u5408\u9002",
+      "Context": "                    }\r\n\r\n                    //\u6CE8\u5165\u903B\u8F91\r\n                    //TODO: tranlater\u7684\u540D\u5B57\u4E0D\u592A\u5408\u9002\r\n                    if (tranlater.Process(assembly, ilfixAassembly, configure, mode)\r\n                        == CodeTranslator.ProcessResult.Processed)\r\n                    {",
+      "StartLine": 97,
+      "EndLine": 103
+    },
+    {
+      "Id": 27,
+      "Type": "TODO",
+      "File": "Source\\VSProj\\Src\\UnitTest\\VirtualMachineTest.cs",
+      "Line": 247,
+      "Text": "\u53CD\u5C04\u8BBF\u95EE\u5B57\u6BB5\u975E\u5E38\u6162",
+      "Context": "        {\r\n            Redirect.RefTypeCounter rtc = new Redirect.RefTypeCounter();\r\n            int c = rtc.Val;\r\n            rtc.Inc();//TODO: \u53CD\u5C04\u8BBF\u95EE\u5B57\u6BB5\u975E\u5E38\u6162\r\n            Assert.AreEqual(rtc.Val, c \u002B 1);\r\n            //var MemberwiseClone = typeof(object).GetMethod(\u0022MemberwiseClone\u0022,\r\n            //    System.Reflection.BindingFlags.Instance | System.Reflection.BindingFlags.NonPublic);",
+      "StartLine": 244,
+      "EndLine": 250
+    },
+    {
+      "Id": 28,
+      "Type": "TODO",
+      "File": "Source\\VSProj\\Src\\UnitTest\\VirtualMachineTest.cs",
+      "Line": 871,
+      "Text": "Conv_U2 Ble_Un Conv_R8 Conv_R4 Bge_Un Conv_I2 Conv_Ovf_I2 Conv_Ovf_I2_Un",
+      "Context": "            Assert.AreEqual(BaseTest.Bgt_Un(float.NaN, 1), Redirect.BaseTest.Bgt_Un(float.NaN, 1));\r\n        }\r\n\r\n        //TODO: Conv_U2 Ble_Un Conv_R8 Conv_R4 Bge_Un Conv_I2 Conv_Ovf_I2 Conv_Ovf_I2_Un\r\n        //Conv_U4 Conv_Ovf_U4 Conv_Ovf_U4_Un\r\n        //Conv_I1 Conv_Ovf_I1 Conv_Ovf_I1_Un\r\n    }",
+      "StartLine": 868,
+      "EndLine": 874
+    },
+    {
+      "Id": 29,
+      "Type": "TODO",
+      "File": "Source\\UnityProj\\Assets\\IFix\\Editor\\ILFixEditor.cs",
+      "Line": 586,
+      "Text": "\u53EA\u652F\u6301Assembly-CSharp.dll\uFF0C\u4F46\u8F83\u65B0\u7248\u672CUnity\u5DF2\u7ECF\u652F\u6301\u591Adll\u62C6\u5206",
+      "Context": "        //1\u3001\u89E3\u6790\u7F16\u8BD1\u53C2\u6570\uFF08\u5904\u7406\u5143\u6587\u4EF6\u4E4B\u5916\u7684\u7F16\u8BD1\u53C2\u6570\uFF09\r\n        //2\u3001\u641C\u7D22\u5DE5\u7A0B\u7684c#\u6E90\u7801\uFF0C\u52A0\u4E0A\u7F16\u8BD1\u53C2\u6570\u7F16\u8BD1\r\n        //3\u3001\u7F16\u8BD1Assembly-CSharp.dll\r\n        //TODO: \u53EA\u652F\u6301Assembly-CSharp.dll\uFF0C\u4F46\u8F83\u65B0\u7248\u672CUnity\u5DF2\u7ECF\u652F\u6301\u591Adll\u62C6\u5206\r\n        //TODO: \u76EE\u524D\u7684\u505A\u6CD5\u633A\u7E41\u7410\u7684\uFF0C\u9700\u8981\u7528\u6237\u53BB\u83B7\u53D6Unity\u7684\u7F16\u8BD1\u547D\u4EE4\u6587\u4EF6\uFF0C\u66F4\u597D\u7684\u505A\u6CD5\u5E94\u8BE5\u662F\u76F4\u63A5\r\n        public static void Compile(string compileArgFile)\r\n        {",
+      "StartLine": 583,
+      "EndLine": 589
+    },
+    {
+      "Id": 30,
+      "Type": "TODO",
+      "File": "Source\\UnityProj\\Assets\\IFix\\Editor\\ILFixEditor.cs",
+      "Line": 587,
+      "Text": "\u76EE\u524D\u7684\u505A\u6CD5\u633A\u7E41\u7410\u7684\uFF0C\u9700\u8981\u7528\u6237\u53BB\u83B7\u53D6Unity\u7684\u7F16\u8BD1\u547D\u4EE4\u6587\u4EF6\uFF0C\u66F4\u597D\u7684\u505A\u6CD5\u5E94\u8BE5\u662F\u76F4\u63A5",
+      "Context": "        //2\u3001\u641C\u7D22\u5DE5\u7A0B\u7684c#\u6E90\u7801\uFF0C\u52A0\u4E0A\u7F16\u8BD1\u53C2\u6570\u7F16\u8BD1\r\n        //3\u3001\u7F16\u8BD1Assembly-CSharp.dll\r\n        //TODO: \u53EA\u652F\u6301Assembly-CSharp.dll\uFF0C\u4F46\u8F83\u65B0\u7248\u672CUnity\u5DF2\u7ECF\u652F\u6301\u591Adll\u62C6\u5206\r\n        //TODO: \u76EE\u524D\u7684\u505A\u6CD5\u633A\u7E41\u7410\u7684\uFF0C\u9700\u8981\u7528\u6237\u53BB\u83B7\u53D6Unity\u7684\u7F16\u8BD1\u547D\u4EE4\u6587\u4EF6\uFF0C\u66F4\u597D\u7684\u505A\u6CD5\u5E94\u8BE5\u662F\u76F4\u63A5\r\n        public static void Compile(string compileArgFile)\r\n        {\r\n#if UNITY_EDITOR_OSX || UNITY_EDITOR_LINUX",
+      "StartLine": 584,
+      "EndLine": 590
+    }
+  ]
+}

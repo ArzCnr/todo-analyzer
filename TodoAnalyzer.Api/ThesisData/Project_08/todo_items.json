@@ -1,0 +1,115 @@
+{
+  "Project": "Cysharp/ZLinq",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "sandbox\\Benchmark\\TestData\\BenchmarkBase\\EnumerableBenchmarkBase.cs",
+      "Line": 11,
+      "Text": "Dynamically adjust elements count based on benchmark type.",
+      "Context": "/// \u003C/summary\u003E\r\npublic abstract class EnumerableBenchmarkBase\u003CT\u003E\r\n{\r\n    // TODO: Dynamically adjust elements count based on benchmark type.\r\n    //[Params([1_000, 10_000, 100_000, 1_000_000])]\r\n    [Params([1_000_000])]\r\n    public int N { get; set; }",
+      "StartLine": 8,
+      "EndLine": 14
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "sandbox\\Benchmark\\TestData\\DataGenerators\\DefaultDataGenerator.cs",
+      "Line": 176,
+      "Text": "Add other types by default. (e.g. List/Dictionary based collections, or Tuple/ValueTuple)",
+      "Context": "                    return array;\r\n                }\r\n\r\n                // TODO: Add other types by default. (e.g. List/Dictionary based collections, or Tuple/ValueTuple)\r\n\r\n                // Other class/struct should be supported by register custom IDataItemGenerator.\r\n                goto default;",
+      "StartLine": 173,
+      "EndLine": 179
+    },
+    {
+      "Id": 3,
+      "Type": "FIXME",
+      "File": "tests\\System.Linq.Tests\\Tests\\System.Linq\\OrderByTests.cs",
+      "Line": 65,
+      "Text": "This will hang with a larger source. Do we want to deal with that case?",
+      "Context": "            Assert.Equal(20, source.OrderBy(i =\u003E i).Count());\r\n        }\r\n\r\n        //FIXME: This will hang with a larger source. Do we want to deal with that case?\r\n        [Fact]\r\n        public void SurviveBadComparerAlwaysReturnsNegative()\r\n        {",
+      "StartLine": 62,
+      "EndLine": 68
+    },
+    {
+      "Id": 4,
+      "Type": "FIXME",
+      "File": "tests\\System.Linq.Tests\\Tests\\System.Linq\\OrderByTests.cs",
+      "Line": 235,
+      "Text": "This will hang with a larger source. Do we want to deal with that case?",
+      "Context": "            Assert.Empty(Enumerable.Empty\u003Cint\u003E().OrderBy(e =\u003E e).ToList());\r\n        }\r\n\r\n        //FIXME: This will hang with a larger source. Do we want to deal with that case?\r\n        [Fact]\r\n        public void SurviveBadComparerAlwaysReturnsPositive()\r\n        {",
+      "StartLine": 232,
+      "EndLine": 238
+    },
+    {
+      "Id": 5,
+      "Type": "FIXME",
+      "File": "tests\\System.Linq.Tests\\Tests\\System.Linq\\OrderTests.cs",
+      "Line": 51,
+      "Text": "This will hang with a larger source. Do we want to deal with that case?",
+      "Context": "            Assert.Equal(20, source.Order().Count());\r\n        }\r\n\r\n        //FIXME: This will hang with a larger source. Do we want to deal with that case?\r\n        [Fact]\r\n        public void SurviveBadComparerAlwaysReturnsNegative()\r\n        {",
+      "StartLine": 48,
+      "EndLine": 54
+    },
+    {
+      "Id": 6,
+      "Type": "FIXME",
+      "File": "tests\\System.Linq.Tests\\Tests\\System.Linq\\OrderTests.cs",
+      "Line": 157,
+      "Text": "This will hang with a larger source. Do we want to deal with that case?",
+      "Context": "            Assert.Empty(Enumerable.Empty\u003Cint\u003E().Order().ToList());\r\n        }\r\n\r\n        //FIXME: This will hang with a larger source. Do we want to deal with that case?\r\n        [Fact]\r\n        public void SurviveBadComparerAlwaysReturnsPositive()\r\n        {",
+      "StartLine": 154,
+      "EndLine": 160
+    },
+    {
+      "Id": 7,
+      "Type": "FIXME",
+      "File": "tests\\System.Linq.Tests\\Tests\\ZLinq\\OrderByTests.cs",
+      "Line": 65,
+      "Text": "This will hang with a larger source. Do we want to deal with that case?",
+      "Context": "            Assert.Equal(20, source.OrderBy(i =\u003E i).Count());\r\n        }\r\n\r\n        //FIXME: This will hang with a larger source. Do we want to deal with that case?\r\n        [Fact]\r\n        public void SurviveBadComparerAlwaysReturnsNegative()\r\n        {",
+      "StartLine": 62,
+      "EndLine": 68
+    },
+    {
+      "Id": 8,
+      "Type": "FIXME",
+      "File": "tests\\System.Linq.Tests\\Tests\\ZLinq\\OrderByTests.cs",
+      "Line": 235,
+      "Text": "This will hang with a larger source. Do we want to deal with that case?",
+      "Context": "            Assert.Empty(Enumerable.Empty\u003Cint\u003E().OrderBy(e =\u003E e).ToList());\r\n        }\r\n\r\n        //FIXME: This will hang with a larger source. Do we want to deal with that case?\r\n        [Fact]\r\n        public void SurviveBadComparerAlwaysReturnsPositive()\r\n        {",
+      "StartLine": 232,
+      "EndLine": 238
+    },
+    {
+      "Id": 9,
+      "Type": "FIXME",
+      "File": "tests\\System.Linq.Tests\\Tests\\ZLinq\\OrderTests.cs",
+      "Line": 51,
+      "Text": "This will hang with a larger source. Do we want to deal with that case?",
+      "Context": "            Assert.Equal(20, source.Order().Count());\r\n        }\r\n\r\n        //FIXME: This will hang with a larger source. Do we want to deal with that case?\r\n        [Fact]\r\n        public void SurviveBadComparerAlwaysReturnsNegative()\r\n        {",
+      "StartLine": 48,
+      "EndLine": 54
+    },
+    {
+      "Id": 10,
+      "Type": "FIXME",
+      "File": "tests\\System.Linq.Tests\\Tests\\ZLinq\\OrderTests.cs",
+      "Line": 157,
+      "Text": "This will hang with a larger source. Do we want to deal with that case?",
+      "Context": "            Assert.Empty(Enumerable.Empty\u003Cint\u003E().Order().ToList());\r\n        }\r\n\r\n        //FIXME: This will hang with a larger source. Do we want to deal with that case?\r\n        [Fact]\r\n        public void SurviveBadComparerAlwaysReturnsPositive()\r\n        {",
+      "StartLine": 154,
+      "EndLine": 160
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "sandbox\\Benchmark\\Benchmarks\\ZLinq\\MicroBenchmarks\\Sinks\\SumBenchmark.cs",
+      "Line": 27,
+      "Text": "BenchmarkDotNet don\u0027t support conditional benchmark with \u0060#if\u0060 condition.",
+      "Context": "#endif\r\n    }\r\n\r\n    // TODO: BenchmarkDotNet don\u0027t support conditional benchmark with \u0060#if\u0060 condition.\r\n    // ZLinq specific benchmark need to be defined to separate namespaces.\r\n\r\n#if !USE_SYSTEM_LINQ",
+      "StartLine": 24,
+      "EndLine": 30
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "Project": "PowerShell/PSReadLine",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "PSReadLine\\Accessibility.cs",
+      "Line": 24,
+      "Text": "Support Linux per https://code.visualstudio.com/docs/configure/accessibility/accessibility",
+      "Context": "                return IsVoiceOverEnabled();\r\n            }\r\n\r\n            // TODO: Support Linux per https://code.visualstudio.com/docs/configure/accessibility/accessibility\r\n            return false;\r\n        }\r\n",
+      "StartLine": 21,
+      "EndLine": 27
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "PSReadLine\\Cmdlets.cs",
+      "Line": 578,
+      "Text": "light vs. dark",
+      "Context": "            var bg = Console.BackgroundColor;\r\n            if (fg == VTColorUtils.UnknownColor || bg == VTColorUtils.UnknownColor)\r\n            {\r\n                // TODO: light vs. dark\r\n                fg = ConsoleColor.Gray;\r\n                bg = ConsoleColor.Black;\r\n            }",
+      "StartLine": 575,
+      "EndLine": 581
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "PSReadLine\\Cmdlets.cs",
+      "Line": 1222,
+      "Text": "light vs. dark",
+      "Context": "            int index = (int) color;\r\n            if (index \u003C 0)\r\n            {\r\n                // TODO: light vs. dark\r\n                if (isBackground)\r\n                {\r\n                    // Don\u0027t change the background - the default (unknown) background",
+      "StartLine": 1219,
+      "EndLine": 1225
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "PSReadLine\\Completion.cs",
+      "Line": 986,
+      "Text": "Shift \u002B Backspace does not fail here?",
+      "Context": "                }\r\n                else if (nextKey == Keys.Backspace)\r\n                {\r\n                    // TODO: Shift \u002B Backspace does not fail here?\r\n                    if (menuStack.Count \u003E 1)\r\n                    {\r\n                        previousSelection = -1;",
+      "StartLine": 983,
+      "EndLine": 989
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "PSReadLine\\Options.cs",
+      "Line": 66,
+      "Text": "- make _killRing smaller",
+      "Context": "            if (options._maximumKillRingCount.HasValue)\r\n            {\r\n                Options.MaximumKillRingCount = options.MaximumKillRingCount;\r\n                // TODO - make _killRing smaller\r\n            }\r\n            if (options._editMode.HasValue)\r\n            {",
+      "StartLine": 63,
+      "EndLine": 69
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "PSReadLine\\Render.cs",
+      "Line": 342,
+      "Text": "There is a rare edge case where the common prefix can be incorrectly",
+      "Context": "                        _console.Write(\u0022\\x1b[0J\u0022);\r\n                    } // Otherwise the previous buffer is a complete prefix and we just write.\r\n\r\n                    // TODO: There is a rare edge case where the common prefix can be incorrectly\r\n                    // calculated because the incoming replacement text matches the text at the current\r\n                    // cursor position. Unfortunately we don\u0027t have a solution yet. For example:\r\n                    //",
+      "StartLine": 339,
+      "EndLine": 345
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "PSReadLine\\Render.cs",
+      "Line": 1116,
+      "Text": "set WindowTop if necessary",
+      "Context": "            _previousRender.UpdateConsoleInfo(bufferWidth, bufferHeight, point.X, point.Y);\r\n            _previousRender.initialY = _initialY;\r\n\r\n            // TODO: set WindowTop if necessary\r\n\r\n            _lastRenderTime.Restart();\r\n            _waitingToRender = false;",
+      "StartLine": 1113,
+      "EndLine": 1119
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "PSReadLine\\Render.cs",
+      "Line": 1844,
+      "Text": "flash prompt? command line?",
+      "Context": "                }\r\n                break;\r\n            case BellStyle.Visual:\r\n                // TODO: flash prompt? command line?\r\n                break;\r\n            }\r\n        }",
+      "StartLine": 1841,
+      "EndLine": 1847
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "test\\CompletionTest.cs",
+      "Line": 1320,
+      "Text": "",
+      "Context": "\r\n            PSConsoleReadLine.GetOptions().ShowToolTips = true;\r\n            _console.Clear();\r\n            // TODO:\r\n        }\r\n\r\n        [SkippableFact]",
+      "StartLine": 1317,
+      "EndLine": 1323
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "test\\HistoryTest.cs",
+      "Line": 1116,
+      "Text": "long search line",
+      "Context": "                    statusColors, \u0022bck-i-search: aa_\u0022)),\r\n                _.Backspace));\r\n\r\n            // TODO: long search line\r\n            // TODO: start with Ctrl\u002Bs\r\n            // TODO: \u0022fast\u0022 typing in search where buffered keys after search is accepted\r\n        }",
+      "StartLine": 1113,
+      "EndLine": 1119
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "test\\HistoryTest.cs",
+      "Line": 1117,
+      "Text": "start with Ctrl\u002Bs",
+      "Context": "                _.Backspace));\r\n\r\n            // TODO: long search line\r\n            // TODO: start with Ctrl\u002Bs\r\n            // TODO: \u0022fast\u0022 typing in search where buffered keys after search is accepted\r\n        }\r\n",
+      "StartLine": 1114,
+      "EndLine": 1120
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "test\\HistoryTest.cs",
+      "Line": 1118,
+      "Text": "\u0022fast\u0022 typing in search where buffered keys after search is accepted",
+      "Context": "\r\n            // TODO: long search line\r\n            // TODO: start with Ctrl\u002Bs\r\n            // TODO: \u0022fast\u0022 typing in search where buffered keys after search is accepted\r\n        }\r\n\r\n        [SkippableFact]",
+      "StartLine": 1115,
+      "EndLine": 1121
+    }
+  ]
+}

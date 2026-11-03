@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="TodoAnalyzer.Api/TodoAnalyzer.Api.csproj" />
+  <Project Path="TodoAnalyzer.Core/TodoAnalyzer.Core.csproj" />
+  <Project Path="TodoAnalyzer.Worker/TodoAnalyzer.Worker.csproj" />
+</Solution>

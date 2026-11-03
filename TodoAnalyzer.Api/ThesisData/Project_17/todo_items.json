@@ -1,0 +1,195 @@
+{
+  "Project": "UnityCommunity/UnityLibrary",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "Assets\\Scripts\\2D\\Follow2D.cs",
+      "Line": 14,
+      "Text": "Make more efficient usage of the vector3 to vector2;",
+      "Context": "/// How to use: Attach it to a GameObject and then assign the target to follow and the variables like offset and speed\r\n/// If it\u0027s not moving check the speed\r\n/// \r\n/// TODO: Make more efficient usage of the vector3 to vector2;\r\n/// \u003C/summary\u003E\r\n/// \r\nnamespace UnityLibrary",
+      "StartLine": 11,
+      "EndLine": 17
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "Assets\\Scripts\\Camera\\SmoothMouseLookAveraged.cs",
+      "Line": 13,
+      "Text": "could use fixed array, or queue",
+      "Context": "    public class SmoothMouseLookAveraged : MonoBehaviour\r\n    {\r\n        [Header(\u0022Info\u0022)]\r\n        private List\u003Cfloat\u003E _rotArrayX = new List\u003Cfloat\u003E(); // TODO: could use fixed array, or queue\r\n        private List\u003Cfloat\u003E _rotArrayY = new List\u003Cfloat\u003E();\r\n        private float rotAverageX;\r\n        private float rotAverageY;",
+      "StartLine": 10,
+      "EndLine": 16
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "Assets\\Scripts\\Editor\\SetPivot.cs",
+      "Line": 12,
+      "Text": "",
+      "Context": " */\r\n\r\n/*\r\n * TODO:\r\n * - Doesn\u0027t work properly with rotated objects.\r\n * - Can\u0027t compensate for the positioning of Mesh Colliders.\r\n * - Need to figure out if the \u0022Instantiating mesh\u0022 error in Editor is a big issue, if not, how to supress it.",
+      "StartLine": 9,
+      "EndLine": 15
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "Assets\\Scripts\\Editor\\ContextMenu\\CreateOutlineForPanelEditor.cs",
+      "Line": 23,
+      "Text": "check that its worlspace canvas",
+      "Context": "                return;\r\n            }\r\n\r\n            // TODO check that its worlspace canvas\r\n\r\n            // get worldspace borders, FIXME get root canvas, instead of parent\r\n            var canvasRect = comp.transform.parent.GetComponent\u003CCanvas\u003E().GetComponent\u003CRectTransform\u003E();",
+      "StartLine": 20,
+      "EndLine": 26
+    },
+    {
+      "Id": 5,
+      "Type": "FIXME",
+      "File": "Assets\\Scripts\\Editor\\ContextMenu\\CreateOutlineForPanelEditor.cs",
+      "Line": 25,
+      "Text": "get root canvas, instead of parent",
+      "Context": "\r\n            // TODO check that its worlspace canvas\r\n\r\n            // get worldspace borders, FIXME get root canvas, instead of parent\r\n            var canvasRect = comp.transform.parent.GetComponent\u003CCanvas\u003E().GetComponent\u003CRectTransform\u003E();\r\n            Vector3[] corners = new Vector3[4];\r\n            canvasRect.GetWorldCorners(corners);",
+      "StartLine": 22,
+      "EndLine": 28
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "Assets\\Scripts\\Editor\\GameObject\\ResetTransform.cs",
+      "Line": 13,
+      "Text": "add multiple object support",
+      "Context": "        [MenuItem(\u0022GameObject/Reset Transform #r\u0022)]\r\n        static public void MoveSceneViewCamera()\r\n        {\r\n            // TODO add multiple object support\r\n            var go = Selection.activeGameObject;\r\n            if (go != null)\r\n            {",
+      "StartLine": 10,
+      "EndLine": 16
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "Assets\\Scripts\\Editor\\GameObject\\ResetTransform.cs",
+      "Line": 17,
+      "Text": "add undo",
+      "Context": "            var go = Selection.activeGameObject;\r\n            if (go != null)\r\n            {\r\n                // TODO: add undo\r\n                go.transform.position = Vector3.zero;\r\n                go.transform.rotation = Quaternion.identity;\r\n                go.transform.localScale = Vector3.one;",
+      "StartLine": 14,
+      "EndLine": 20
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "Assets\\Scripts\\Editor\\Hierarchy\\UnparentMe.cs",
+      "Line": 14,
+      "Text": "add undo",
+      "Context": "        [MenuItem(\u0022GameObject/Unparent #u\u0022)]\r\n        static void UnParent()\r\n        {\r\n            // TODO: add undo\r\n            if (Selection.activeGameObject != null \u0026\u0026 Selection.activeGameObject.transform.parent != null)\r\n            {\r\n                Selection.activeGameObject.transform.parent = Selection.activeGameObject.transform.parent.parent;",
+      "StartLine": 11,
+      "EndLine": 17
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "Assets\\Scripts\\Editor\\Tools\\CopyPasteHelper.cs",
+      "Line": 16,
+      "Text": "need to support shaders folder too",
+      "Context": "    public class CopyPasteHelper : EditorWindow\r\n    {\r\n        // settings: output folder is set as Assets/Scripts/Paste/\r\n        // TODO: need to support shaders folder too\r\n        static string baseFolder = \u0022Scripts\u0022;\r\n        static string subFolder = \u0022Paste\u0022;\r\n",
+      "StartLine": 13,
+      "EndLine": 19
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "Assets\\Scripts\\Editor\\Tools\\CopyPasteHelper.cs",
+      "Line": 41,
+      "Text": "cleanup",
+      "Context": "\r\n        static void PasteToFile()\r\n        {\r\n            // combine paths, TODO: cleanup\r\n            var mainFolder = Application.dataPath \u002B Path.DirectorySeparatorChar \u002B baseFolder \u002B Path.DirectorySeparatorChar;\r\n            var childFolder = subFolder \u002B Path.DirectorySeparatorChar;\r\n",
+      "StartLine": 38,
+      "EndLine": 44
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "Assets\\Scripts\\Editor\\Tools\\CopyPasteHelper.cs",
+      "Line": 65,
+      "Text": "check if its editor script, then place to editor/ folder",
+      "Context": "                return;\r\n            }\r\n\r\n            // TODO: check if its editor script, then place to editor/ folder\r\n\r\n            var fileName = GetFileName(clipboardString);\r\n            var fullPath = mainFolder \u002B childFolder \u002B fileName;",
+      "StartLine": 62,
+      "EndLine": 68
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "Assets\\Scripts\\Editor\\Tools\\CopyPasteHelper.cs",
+      "Line": 70,
+      "Text": "fix line endings (so that there wont be visual studio popup)",
+      "Context": "            var fileName = GetFileName(clipboardString);\r\n            var fullPath = mainFolder \u002B childFolder \u002B fileName;\r\n\r\n            // TODO: fix line endings (so that there wont be visual studio popup)\r\n\r\n            // confirm overwrite dialog\r\n            if (File.Exists(fullPath) == true)",
+      "StartLine": 67,
+      "EndLine": 73
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "Assets\\Scripts\\Editor\\Tools\\CopyPasteHelper.cs",
+      "Line": 75,
+      "Text": "add option to autorename file (and class name)",
+      "Context": "            // confirm overwrite dialog\r\n            if (File.Exists(fullPath) == true)\r\n            {\r\n                // TODO: add option to autorename file (and class name)\r\n                if (EditorUtility.DisplayDialog(\u0022Copy Paste Helper\u0022, \u0022Replace existing file: \u0022 \u002B fullPath, \u0022Replace\u0022, \u0022Cancel\u0022) == false)\r\n                {\r\n                    return;",
+      "StartLine": 72,
+      "EndLine": 78
+    },
+    {
+      "Id": 14,
+      "Type": "FIXME",
+      "File": "Assets\\Scripts\\Editor\\Tools\\CopyPasteHelper.cs",
+      "Line": 88,
+      "Text": "script compilation can fail here if it was bad script, then the lines below wont run?",
+      "Context": "\r\n            AssetDatabase.Refresh();\r\n\r\n            // FIXME: script compilation can fail here if it was bad script, then the lines below wont run?\r\n\r\n            // show-select created asset\r\n            Object newScript = AssetDatabase.LoadAssetAtPath(\u0022Assets\u0022 \u002B Path.DirectorySeparatorChar \u002B baseFolder \u002B Path.DirectorySeparatorChar \u002B subFolder \u002B Path.DirectorySeparatorChar \u002B fileName, typeof(Object));",
+      "StartLine": 85,
+      "EndLine": 91
+    },
+    {
+      "Id": 15,
+      "Type": "FIXME",
+      "File": "Assets\\Scripts\\Editor\\Tools\\CopyPasteHelper.cs",
+      "Line": 94,
+      "Text": "this doesnt work, file is still there but becomes zombie (have to delete through explorer..)",
+      "Context": "            Object newScript = AssetDatabase.LoadAssetAtPath(\u0022Assets\u0022 \u002B Path.DirectorySeparatorChar \u002B baseFolder \u002B Path.DirectorySeparatorChar \u002B subFolder \u002B Path.DirectorySeparatorChar \u002B fileName, typeof(Object));\r\n            EditorGUIUtility.PingObject(newScript);\r\n\r\n            // FIXME: this doesnt work, file is still there but becomes zombie (have to delete through explorer..)\r\n            // Undo.RegisterCreatedObjectUndo(newScript, \u0022CopyPaste Helper object creation\u0022);\r\n        }\r\n",
+      "StartLine": 91,
+      "EndLine": 97
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "Assets\\Scripts\\Editor\\Tools\\CopyPasteHelper.cs",
+      "Line": 166,
+      "Text": "this would fail if name starts without space: \u0027Shader\u0022myshader..\u0027",
+      "Context": "                fileName = \u0022NewShader\u0022;\r\n\r\n                // probably its shader then, get name\r\n                // TODO: this would fail if name starts without space: \u0027Shader\u0022myshader..\u0027\r\n                var classSplit = str.Split(new string[] { \u0022Shader \u0022 }, StringSplitOptions.None);\r\n\r\n                if (classSplit.Length \u003E 0)",
+      "StartLine": 163,
+      "EndLine": 169
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "Assets\\Scripts\\Editor\\Tools\\CopyPasteHelper.cs",
+      "Line": 175,
+      "Text": "this takes the whole shader name string, custom/some/more/here.shader, could take name without path",
+      "Context": "\r\n                    if (shaderNameSplit.Length \u003E 1)\r\n                    {\r\n                        // TODO: this takes the whole shader name string, custom/some/more/here.shader, could take name without path\r\n                        fileName = shaderNameSplit[1];\r\n                    } else\r\n                    {",
+      "StartLine": 172,
+      "EndLine": 178
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "Assets\\Scripts\\Editor\\Tools\\GetSelectedMeshInfo.cs",
+      "Line": 32,
+      "Text": "process all selected gameobjects",
+      "Context": "\r\n        void OnGUI()\r\n        {\r\n            // TODO process all selected gameobjects\r\n            var selection = Selection.activeGameObject;\r\n\r\n            // if have selection",
+      "StartLine": 29,
+      "EndLine": 35
+    },
+    {
+      "Id": 19,
+      "Type": "TODO",
+      "File": "Assets\\Scripts\\Helpers\\Windows\\WindowAlwaysOnTop.cs",
+      "Line": 35,
+      "Text": "save current window pos to player prefs on exit, then can open into same position next time",
+      "Context": "\r\n        void Awake()\r\n        {\r\n            // TODO save current window pos to player prefs on exit, then can open into same position next time\r\n#if !UNITY_EDITOR \u0026\u0026 !UNITY_STANDALONE_LINUX\r\n        Debug.Log(\u0022Make window stay on top\u0022);\r\n        SetWindowPos(GetActiveWindow(), HWND_TOPMOST, 0, 0, 0, 0, TOPMOST_FLAGS);",
+      "StartLine": 32,
+      "EndLine": 38
+    }
+  ]
+}

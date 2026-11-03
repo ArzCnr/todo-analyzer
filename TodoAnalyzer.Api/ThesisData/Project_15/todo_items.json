@@ -1,0 +1,395 @@
+{
+  "Project": "GhostPack/Seatbelt",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "Seatbelt\\Runtime.cs",
+      "Line": 211,
+      "Text": "investigate https://docs.microsoft.com/en-us/previous-versions/windows/desktop/eventlogprov/win32-ntlogevent",
+      "Context": "        }\r\n        public EventLogReader GetEventLogReader(string path, string query)\r\n        {\r\n            // TODO: investigate https://docs.microsoft.com/en-us/previous-versions/windows/desktop/eventlogprov/win32-ntlogevent\r\n\r\n            var eventsQuery = new EventLogQuery(path, PathType.LogName, query) { ReverseDirection = true };\r\n",
+      "StartLine": 208,
+      "EndLine": 214
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "Seatbelt\\Runtime.cs",
+      "Line": 222,
+      "Text": "password specification! https://docs.microsoft.com/en-us/dotnet/api/system.diagnostics.eventing.reader.eventlogsession.-ctor?view=dotnet-plat-ext-3.1#System_Diagnostics_Eventing_Reader_EventLogSession__ctor_System_String_System_String_System_String_System_Security_SecureString_System_Diagnostics_Eventing_Reader_SessionAuthentication_",
+      "Context": "                //    \u0022Domain\u0022,                                  // Domain\r\n                //    \u0022Username\u0022,                                // Username\r\n                //    pw,\r\n                //    SessionAuthentication.Default); // TODO password specification! https://docs.microsoft.com/en-us/dotnet/api/system.diagnostics.eventing.reader.eventlogsession.-ctor?view=dotnet-plat-ext-3.1#System_Diagnostics_Eventing_Reader_EventLogSession__ctor_System_String_System_String_System_String_System_Security_SecureString_System_Diagnostics_Eventing_Reader_SessionAuthentication_\r\n\r\n                var session = new EventLogSession(ComputerName);\r\n                eventsQuery.Session = session;",
+      "StartLine": 219,
+      "EndLine": 225
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "Seatbelt\\Runtime.cs",
+      "Line": 425,
+      "Text": "Return an error DTO",
+      "Context": "            }\r\n            catch (Exception e)\r\n            {\r\n                // TODO: Return an error DTO\r\n                OutputSink.WriteError($\u0022  [!] Terminating exception running command \u0027{command.Command}\u0027: \u0022 \u002B e);\r\n            }\r\n        }",
+      "StartLine": 422,
+      "EndLine": 428
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "Seatbelt\\Interop\\Netapi32.cs",
+      "Line": 226,
+      "Text": "Need to refactor and create separate classes for everywhere this is used",
+      "Context": "        }\r\n\r\n\r\n        // TODO: Need to refactor and create separate classes for everywhere this is used\r\n        public class Principal\r\n        {\r\n            public Principal(string sid, SidNameUse? @class, string user, string domain)",
+      "StartLine": 223,
+      "EndLine": 229
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "Seatbelt\\Commands\\Browser\\ChromiumBookmarksCommand.cs",
+      "Line": 12,
+      "Text": "Listing bookmarks does not account for bookmark folders. It lists folders, but not nested bookmarks/folders inside another folder )",
+      "Context": "\r\nnamespace Seatbelt.Commands.Browser\r\n{\r\n    // TODO: Listing bookmarks does not account for bookmark folders. It lists folders, but not nested bookmarks/folders inside another folder )\r\n    internal class Bookmark\r\n    {\r\n        public Bookmark(string name, string url)",
+      "StartLine": 9,
+      "EndLine": 15
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "Seatbelt\\Commands\\Browser\\ChromiumBookmarksCommand.cs",
+      "Line": 60,
+      "Text": "Account for other profiles",
+      "Context": "\r\n                foreach (string path in paths)\r\n                {\r\n                    // TODO: Account for other profiles\r\n                    var userChromeBookmarkPath = $\u0022{dir}{path}Bookmarks\u0022;\r\n\r\n                    // parses a Chrome bookmarks file",
+      "StartLine": 57,
+      "EndLine": 63
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "Seatbelt\\Commands\\Browser\\ChromiumPresenceCommand.cs",
+      "Line": 31,
+      "Text": "translate the chrome path to a UNC path",
+      "Context": "\r\n            if (!ThisRunTime.ISRemote())\r\n            {\r\n                // TODO: translate the chrome path to a UNC path\r\n                var chromePath = RegistryUtil.GetStringValue(RegistryHive.LocalMachine, @\u0022SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\App Paths\\chrome.exe\u0022, \u0022\u0022);\r\n\r\n                if (chromePath != null)",
+      "StartLine": 28,
+      "EndLine": 34
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "Seatbelt\\Commands\\Misc\\FileInfoCommand.cs",
+      "Line": 11,
+      "Text": "Include filetype custom properties (e.g. Author and last-saved by fields for Word docs)",
+      "Context": "\r\nnamespace Seatbelt.Commands.Windows\r\n{\r\n    // TODO: Include filetype custom properties (e.g. Author and last-saved by fields for Word docs)\r\n    internal class FileInfoCommand : CommandBase\r\n    {\r\n        public override string Command =\u003E \u0022FileInfo\u0022;",
+      "StartLine": 8,
+      "EndLine": 14
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "Seatbelt\\Commands\\Misc\\FileInfoCommand.cs",
+      "Line": 93,
+      "Text": "Account for cases when any of these aren\u0027t null",
+      "Context": "                        continue;\r\n                    }\r\n\r\n                    if (versionInfo != null \u0026\u0026 fileInfo != null \u0026\u0026 security != null)  // TODO: Account for cases when any of these aren\u0027t null \r\n                    {\r\n                        var isDotNet = FileUtil.IsDotNetAssembly(file);\r\n",
+      "StartLine": 90,
+      "EndLine": 96
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "Seatbelt\\Commands\\Misc\\FileInfoCommand.cs",
+      "Line": 158,
+      "Text": "Account for cases when any of these aren\u0027t null",
+      "Context": "                        continue;\r\n                    }\r\n\r\n                    if (directorySecurity != null)  // TODO: Account for cases when any of these aren\u0027t null \r\n                    {\r\n\r\n                        yield return new DirectoryInfoDTO(",
+      "StartLine": 155,
+      "EndLine": 161
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "Seatbelt\\Commands\\Misc\\InterestingFilesCommand.cs",
+      "Line": 24,
+      "Text": "accept patterns on the command line",
+      "Context": "\r\n        public override IEnumerable\u003CCommandDTOBase?\u003E Execute(string[] args)\r\n        {\r\n            // TODO: accept patterns on the command line\r\n\r\n            // returns files (w/ modification dates) that match the given pattern below\r\n            var patterns = new string[]{",
+      "StartLine": 21,
+      "EndLine": 27
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "Seatbelt\\Commands\\Products\\McAfeeConfigsCommand.cs",
+      "Line": 13,
+      "Text": "when remote file searching is worked out... though it might take a while",
+      "Context": "        public override string Command =\u003E \u0022McAfeeConfigs\u0022;\r\n        public override string Description =\u003E \u0022Finds McAfee configuration files\u0022;\r\n        public override CommandGroup[] Group =\u003E new[] { CommandGroup.System };\r\n        public override bool SupportRemote =\u003E false; // TODO when remote file searching is worked out... though it might take a while\r\n\r\n        public McAfeeConfigsCommand(Runtime runtime) : base(runtime)\r\n        {",
+      "StartLine": 10,
+      "EndLine": 16
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "Seatbelt\\Commands\\Products\\McAfeeSiteListCommand.cs",
+      "Line": 51,
+      "Text": "when remote file searching is worked out... though it might take a while",
+      "Context": "        public override string Command =\u003E \u0022McAfeeSiteList\u0022;\r\n        public override string Description =\u003E \u0022Decrypt any found McAfee SiteList.xml configuration files.\u0022;\r\n        public override CommandGroup[] Group =\u003E new[] { CommandGroup.Misc };\r\n        public override bool SupportRemote =\u003E false; // TODO when remote file searching is worked out... though it might take a while\r\n\r\n        public McAfeeSiteListCommand(Runtime runtime) : base(runtime)\r\n        {",
+      "StartLine": 48,
+      "EndLine": 54
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "Seatbelt\\Commands\\Products\\OfficeMRUsCommand.cs",
+      "Line": 29,
+      "Text": "but a bit more complicated",
+      "Context": "        public override string Command =\u003E \u0022OfficeMRUs\u0022;\r\n        public override string Description =\u003E \u0022Office most recently used file list (last 7 days)\u0022;\r\n        public override CommandGroup[] Group =\u003E new[] { CommandGroup.User };\r\n        public override bool SupportRemote =\u003E false; // TODO but a bit more complicated\r\n\r\n        public OfficeMRUsCommand(Runtime runtime) : base(runtime)\r\n        {",
+      "StartLine": 26,
+      "EndLine": 32
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "Seatbelt\\Commands\\Products\\RemoteDesktopConnectionManagerCommand.cs",
+      "Line": 39,
+      "Text": "for remote triage, need to translate local paths to remote paths effectively",
+      "Context": "                if (!File.Exists(userRDManFile))\r\n                    continue;\r\n                \r\n                // TODO: for remote triage, need to translate local paths to remote paths effectively\r\n\r\n                var xmlDoc = new XmlDocument();\r\n                xmlDoc.Load(userRDManFile);",
+      "StartLine": 36,
+      "EndLine": 42
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "Seatbelt\\Commands\\Products\\SysmonCommand.cs",
+      "Line": 12,
+      "Text": "Grab the version of Sysmon from its binary",
+      "Context": "\r\nnamespace Seatbelt.Commands\r\n{\r\n    // TODO: Grab the version of Sysmon from its binary\r\n    internal class SysmonCommand : CommandBase\r\n    {\r\n        public override string Command =\u003E \u0022Sysmon\u0022;",
+      "StartLine": 9,
+      "EndLine": 15
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "Seatbelt\\Commands\\Windows\\AuditPoliciesCommand.cs",
+      "Line": 40,
+      "Text": "remote conversion, need to implement searching for remote files",
+      "Context": "        public override string Command =\u003E \u0022AuditPolicies\u0022;\r\n        public override string Description =\u003E \u0022Enumerates classic and advanced audit policy settings\u0022;\r\n        public override CommandGroup[] Group =\u003E new[] {CommandGroup.System};\r\n        public override bool SupportRemote =\u003E false; // TODO : remote conversion, need to implement searching for remote files\r\n\r\n        // reference - https://github.com/trustedsec/HoneyBadger/blob/master/modules/post/windows/gather/ts_get_policyinfo.rb\r\n",
+      "StartLine": 37,
+      "EndLine": 43
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "Seatbelt\\Commands\\Windows\\AuditPoliciesCommand.cs",
+      "Line": 53,
+      "Text": "Need to implement parsing of this",
+      "Context": "            var searchPath = $\u0022{Environment.GetEnvironmentVariable(\u0022SystemRoot\u0022)}\\\\System32\\\\GroupPolicy\\\\DataStore\\\\0\\\\sysvol\\\\\u0022;\r\n            var sysnativeSearchPath = $\u0022{Environment.GetEnvironmentVariable(\u0022SystemRoot\u0022)}\\\\Sysnative\\\\GroupPolicy\\\\DataStore\\\\0\\\\sysvol\\\\\u0022;\r\n            var files = FindFiles(searchPath, \u0022audit.csv\u0022);\r\n            // var sysnativeFiles = FindFiles(sysnativeSearchPath, \u0022audit.csv\u0022);  // TODO: Need to implement parsing of this\r\n            var classicFiles = FindFiles(searchPath, \u0022GptTmpl.inf\u0022);\r\n\r\n            foreach (var classicFilePath in classicFiles)",
+      "StartLine": 50,
+      "EndLine": 56
+    },
+    {
+      "Id": 19,
+      "Type": "TODO",
+      "File": "Seatbelt\\Commands\\Windows\\AuditPolicyRegistryCommand.cs",
+      "Line": 9,
+      "Text": "If elevated, pull with Windows Audit Policy/Advanced Audit policy",
+      "Context": "\r\nnamespace Seatbelt.Commands.Windows\r\n{\r\n    // TODO: If elevated, pull with Windows Audit Policy/Advanced Audit policy\r\n    internal class AuditPolicyRegistryCommand : CommandBase\r\n    {\r\n        public override string Command =\u003E \u0022AuditPolicyRegistry\u0022;",
+      "StartLine": 6,
+      "EndLine": 12
+    },
+    {
+      "Id": 20,
+      "Type": "TODO",
+      "File": "Seatbelt\\Commands\\Windows\\AuditPolicyRegistryCommand.cs",
+      "Line": 25,
+      "Text": "Expand the audit policy enumeration",
+      "Context": "\r\n        public override IEnumerable\u003CCommandDTOBase?\u003E Execute(string[] args)  \r\n        {\r\n            // TODO: Expand the audit policy enumeration\r\n            var settings = ThisRunTime.GetValues(RegistryHive.LocalMachine, \u0022Software\\\\Microsoft\\\\Windows\\\\CurrentVersion\\\\Policies\\\\System\\\\Audit\u0022);\r\n\r\n            if (settings == null) ",
+      "StartLine": 22,
+      "EndLine": 28
+    },
+    {
+      "Id": 21,
+      "Type": "TODO",
+      "File": "Seatbelt\\Commands\\Windows\\InterestingProcessesCommand.cs",
+      "Line": 27,
+      "Text": "check out https://github.com/harleyQu1nn/AggressorScripts/blob/master/ProcessColor.cna#L10",
+      "Context": "\r\n        public override IEnumerable\u003CCommandDTOBase?\u003E Execute(string[] args)\r\n        {\r\n            // TODO: check out https://github.com/harleyQu1nn/AggressorScripts/blob/master/ProcessColor.cna#L10\r\n\r\n            // from https://github.com/threatexpress/red-team-scripts/blob/master/HostEnum.ps1#L985-L1033\r\n            var defensiveProcesses = new Dictionary\u003Cstring, string\u003E()",
+      "StartLine": 24,
+      "EndLine": 30
+    },
+    {
+      "Id": 22,
+      "Type": "TODO",
+      "File": "Seatbelt\\Commands\\Windows\\InterestingProcessesCommand.cs",
+      "Line": 711,
+      "Text": "additional processes?",
+      "Context": "                { \u0022_avpm\u0022, \u0022UNKNOWN\u0022}\r\n            };\r\n\r\n            // TODO: additional processes?\r\n            var interestingProcesses = new Dictionary\u003Cstring, string\u003E()\r\n            {\r\n                {\u0022cmrcservice\u0022             , \u0022Configuration Manager Remote Control Service\u0022},",
+      "StartLine": 708,
+      "EndLine": 714
+    },
+    {
+      "Id": 23,
+      "Type": "TODO",
+      "File": "Seatbelt\\Commands\\Windows\\InternetSettingsCommand.cs",
+      "Line": 16,
+      "Text": "remote",
+      "Context": "        public override string Command =\u003E \u0022InternetSettings\u0022;\r\n        public override string Description =\u003E \u0022Internet settings including proxy configs and zones configuration\u0022;\r\n        public override CommandGroup[] Group =\u003E new[] { CommandGroup.System };\r\n        public override bool SupportRemote =\u003E false; // TODO remote\r\n\r\n        public InternetSettingsCommand(Runtime runtime) : base(runtime)\r\n        {",
+      "StartLine": 13,
+      "EndLine": 19
+    },
+    {
+      "Id": 24,
+      "Type": "TODO",
+      "File": "Seatbelt\\Commands\\Windows\\LocalGPOCommand.cs",
+      "Line": 31,
+      "Text": "remote",
+      "Context": "        public override string Command =\u003E \u0022LocalGPOs\u0022;\r\n        public override string Description =\u003E \u0022Local Group Policy settings applied to the machine/local users\u0022;\r\n        public override CommandGroup[] Group =\u003E new[] {CommandGroup.System};\r\n        public override bool SupportRemote =\u003E false; // TODO remote\r\n\r\n\r\n        public LocalGPOCommand(Runtime runtime) : base(runtime)",
+      "StartLine": 28,
+      "EndLine": 34
+    },
+    {
+      "Id": 25,
+      "Type": "TODO",
+      "File": "Seatbelt\\Commands\\Windows\\LogonSessionsCommand.cs",
+      "Line": 124,
+      "Text": "Check return value",
+      "Context": "\r\n                for (ulong i = 0; i \u003C count; i\u002B\u002B)\r\n                {\r\n                    // TODO: Check return value\r\n                    ret = LsaGetLogonSessionData(luidPtr, out var sessionData);\r\n                    var data = (SECURITY_LOGON_SESSION_DATA)Marshal.PtrToStructure(sessionData, typeof(SECURITY_LOGON_SESSION_DATA));\r\n",
+      "StartLine": 121,
+      "EndLine": 127
+    },
+    {
+      "Id": 26,
+      "Type": "TODO",
+      "File": "Seatbelt\\Commands\\Windows\\MicrosoftUpdatesCommand.cs",
+      "Line": 18,
+      "Text": "remote? https://stackoverflow.com/questions/15786294/retrieve-windows-update-history-using-wuapilib-from-a-remote-machine",
+      "Context": "        public override CommandGroup[] Group =\u003E new[] { CommandGroup.Misc };\r\n        public override bool SupportRemote =\u003E false;\r\n\r\n        // TODO: remote? https://stackoverflow.com/questions/15786294/retrieve-windows-update-history-using-wuapilib-from-a-remote-machine\r\n\r\n        public MicrosoftUpdateCommand(Runtime runtime) : base(runtime)\r\n        {",
+      "StartLine": 15,
+      "EndLine": 21
+    },
+    {
+      "Id": 27,
+      "Type": "TODO",
+      "File": "Seatbelt\\Commands\\Windows\\PowerShellCommand.cs",
+      "Line": 11,
+      "Text": "Check for the presence of the PSReadline log file",
+      "Context": "\r\nnamespace Seatbelt.Commands.Windows\r\n{\r\n    // TODO: Check for the presence of the PSReadline log file\r\n    internal class PowerShellCommand : CommandBase\r\n    {\r\n        public override string Command =\u003E \u0022PowerShell\u0022;",
+      "StartLine": 8,
+      "EndLine": 14
+    },
+    {
+      "Id": 28,
+      "Type": "TODO",
+      "File": "Seatbelt\\Commands\\Windows\\RDPSessionsCommand.cs",
+      "Line": 74,
+      "Text": "Support other address families",
+      "Context": "                        var address =\r\n                            (WTS_CLIENT_ADDRESS)Marshal.PtrToStructure(addressPtr, typeof(WTS_CLIENT_ADDRESS));\r\n\r\n                        // TODO: Support other address families\r\n                        if (address.AddressFamily == ADDRESS_FAMILY.AF_INET)\r\n                        {\r\n                            var str = string.Join(\u0022.\u0022, address.Address.Skip(2).Take(4).Select(b =\u003E b.ToString()).ToArray());",
+      "StartLine": 71,
+      "EndLine": 77
+    },
+    {
+      "Id": 29,
+      "Type": "TODO",
+      "File": "Seatbelt\\Commands\\Windows\\RDPSessionsCommand.cs",
+      "Line": 114,
+      "Text": "",
+      "Context": "                    }\r\n\r\n                    // Get last input time\r\n                    // Vista / Windows Server 2008\u002B. - Previous versions we need to implement WINSTATIONINFORMATION - TODO\r\n                    long? lastInputTime = null;\r\n                    if (Environment.OSVersion.Version \u003E= new Version(6, 0) \u0026\u0026\r\n                        WTSQuerySessionInformation(server, si.SessionID, WTS_INFO_CLASS.WTSSessionInfo,",
+      "StartLine": 111,
+      "EndLine": 117
+    },
+    {
+      "Id": 30,
+      "Type": "TODO",
+      "File": "Seatbelt\\Commands\\Windows\\RegistryValueCommand.cs",
+      "Line": 12,
+      "Text": "Handle x64 vs x86 hives",
+      "Context": "\r\nnamespace Seatbelt.Commands.Windows\r\n{\r\n    // TODO: Handle x64 vs x86 hives\r\n    internal class RegistryValueCommand : CommandBase\r\n    {\r\n        public override string Command =\u003E \u0022reg\u0022;",
+      "StartLine": 9,
+      "EndLine": 15
+    },
+    {
+      "Id": 31,
+      "Type": "TODO",
+      "File": "Seatbelt\\Commands\\Windows\\RegistryValueCommand.cs",
+      "Line": 18,
+      "Text": "remote, but will take some work",
+      "Context": "        public override string Command =\u003E \u0022reg\u0022;\r\n        public override string Description =\u003E @\u0022Registry key values (HKLM\\Software by default) argument == [Path] [intDepth] [Regex] [boolIgnoreErrors]\u0022;\r\n        public override CommandGroup[] Group =\u003E new[] { CommandGroup.Misc };\r\n        public override bool SupportRemote =\u003E false; // TODO remote, but will take some work\r\n\r\n        public RegistryValueCommand(Runtime runtime) : base(runtime)\r\n        {",
+      "StartLine": 15,
+      "EndLine": 21
+    },
+    {
+      "Id": 32,
+      "Type": "TODO",
+      "File": "Seatbelt\\Commands\\Windows\\ServicesCommand.cs",
+      "Line": 177,
+      "Text": "Parsing binary paths is hard...",
+      "Context": "            }\r\n        }\r\n\r\n        // TODO: Parsing binary paths is hard...\r\n        //  - 1) We don\u0027t account for PATHEXT\r\n        //      - Example image path: C:\\windows\\system32\\cmd\r\n        //  - 2) We don\u0027t account for the PATH environment variable",
+      "StartLine": 174,
+      "EndLine": 180
+    },
+    {
+      "Id": 33,
+      "Type": "TODO",
+      "File": "Seatbelt\\Commands\\Windows\\TokenPrivilegesCommand.cs",
+      "Line": 13,
+      "Text": "Most privileges are disabled by default.  Better to move this to SharpUp?",
+      "Context": "\r\nnamespace Seatbelt.Commands.Windows\r\n{\r\n    // TODO: Most privileges are disabled by default.  Better to move this to SharpUp?\r\n    internal class TokenPrivilegesCommand : CommandBase\r\n    {\r\n        public override string Command =\u003E \u0022TokenPrivileges\u0022;",
+      "StartLine": 10,
+      "EndLine": 16
+    },
+    {
+      "Id": 34,
+      "Type": "TODO",
+      "File": "Seatbelt\\Commands\\Windows\\WindowsCredentialFileCommand.cs",
+      "Line": 42,
+      "Text": "",
+      "Context": "        public override string Command =\u003E \u0022WindowsCredentialFiles\u0022;\r\n        public override string Description =\u003E \u0022Windows credential DPAPI blobs\u0022;\r\n        public override CommandGroup[] Group =\u003E new[] { CommandGroup.User };\r\n        public override bool SupportRemote =\u003E false; // TODO\r\n\r\n        public WindowsCredentialFileCommand(Runtime runtime) : base(runtime)\r\n        {",
+      "StartLine": 39,
+      "EndLine": 45
+    },
+    {
+      "Id": 35,
+      "Type": "TODO",
+      "File": "Seatbelt\\Commands\\Windows\\WMIEventConsumerCommand.cs",
+      "Line": 15,
+      "Text": "remote",
+      "Context": "        public override string Command =\u003E \u0022WMIEventConsumer\u0022;\r\n        public override string Description =\u003E \u0022Lists WMI Event Consumers\u0022;\r\n        public override CommandGroup[] Group =\u003E new[] {CommandGroup.System};\r\n        public override bool SupportRemote =\u003E false; // TODO: remote\r\n\r\n        public WMIEventConsumerCommand(Runtime runtime) : base(runtime)\r\n        {",
+      "StartLine": 12,
+      "EndLine": 18
+    },
+    {
+      "Id": 36,
+      "Type": "TODO",
+      "File": "Seatbelt\\Commands\\Windows\\WMIEventFilterCommand.cs",
+      "Line": 12,
+      "Text": "remote",
+      "Context": "        public override string Command =\u003E \u0022WMIEventFilter\u0022;\r\n        public override string Description =\u003E \u0022Lists WMI Event Filters\u0022;\r\n        public override CommandGroup[] Group =\u003E new[] {CommandGroup.System};\r\n        public override bool SupportRemote =\u003E false; // TODO: remote\r\n\r\n        public WmiEventFilterCommand(Runtime runtime) : base(runtime)\r\n        {",
+      "StartLine": 9,
+      "EndLine": 15
+    },
+    {
+      "Id": 37,
+      "Type": "TODO",
+      "File": "Seatbelt\\Commands\\Windows\\WMIFilterToConsumerBindingCommand.cs",
+      "Line": 12,
+      "Text": "remote",
+      "Context": "        public override string Command =\u003E \u0022WMIFilterBinding\u0022;\r\n        public override string Description =\u003E \u0022Lists WMI Filter to Consumer Bindings\u0022;\r\n        public override CommandGroup[] Group =\u003E new[] {CommandGroup.System};\r\n        public override bool SupportRemote =\u003E false; // TODO: remote\r\n\r\n        public WMIFilterToConsumerBindingCommand(Runtime runtime) : base(runtime)\r\n        {",
+      "StartLine": 9,
+      "EndLine": 15
+    },
+    {
+      "Id": 38,
+      "Type": "TODO",
+      "File": "Seatbelt\\Commands\\Windows\\EventLogs\\LogonEventsCommand.cs",
+      "Line": 13,
+      "Text": "Group unique credentials together like we do with explicit logon events",
+      "Context": "using Seatbelt.Output.TextWriters;\r\nusing static Seatbelt.Interop.Secur32;\r\n\r\n// TODO: Group unique credentials together like we do with explicit logon events\r\nnamespace Seatbelt.Commands.Windows.EventLogs\r\n{\r\n    internal class LogonEventsCommand : CommandBase",
+      "StartLine": 10,
+      "EndLine": 16
+    },
+    {
+      "Id": 39,
+      "Type": "TODO",
+      "File": "Seatbelt\\Commands\\Windows\\EventLogs\\LogonEventsCommand.cs",
+      "Line": 173,
+      "Text": "Move all of this into a Foramtter class",
+      "Context": "            }\r\n\r\n\r\n            // TODO: Move all of this into a Foramtter class\r\n            if (NTLMv1Users.Count \u003E 0 || NTLMv2Users.Count \u003E 0)\r\n            {\r\n                WriteHost(\u0022\\n  Other accounts authenticate to this machine using NTLM! NTLM-relay may be possible\u0022);",
+      "StartLine": 170,
+      "EndLine": 176
+    }
+  ]
+}

@@ -1,0 +1,215 @@
+{
+  "Project": "GhostPack/Rubeus",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "Rubeus\\Asn1\\AsnElt.cs",
+      "Line": 976,
+      "Text": "support constructed BIT STRING values.",
+      "Context": "\t{\r\n\t\tif (Constructed) {\r\n\t\t\t/*\r\n\t\t\t * TODO: support constructed BIT STRING values.\r\n\t\t\t */\r\n\t\t\tthrow new AsnException(\r\n\t\t\t\t\u0022invalid BIT STRING (constructed)\u0022);",
+      "StartLine": 973,
+      "EndLine": 979
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "Rubeus\\lib\\Interop.cs",
+      "Line": 66,
+      "Text": "constrained delegation?",
+      "Context": "            enc_pa_rep = 0x00010000,\r\n            reserved1 = 0x00000001,\r\n            empty = 0x00000000\r\n            // TODO: constrained delegation?\r\n        }\r\n\r\n        // TODO: order flipped? https://github.com/gentilkiwi/kekeo/blob/master/modules/asn1/KerberosV5Spec2.asn#L167-L190",
+      "StartLine": 63,
+      "EndLine": 69
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "Rubeus\\lib\\Interop.cs",
+      "Line": 69,
+      "Text": "order flipped? https://github.com/gentilkiwi/kekeo/blob/master/modules/asn1/KerberosV5Spec2.asn#L167-L190",
+      "Context": "            // TODO: constrained delegation?\r\n        }\r\n\r\n        // TODO: order flipped? https://github.com/gentilkiwi/kekeo/blob/master/modules/asn1/KerberosV5Spec2.asn#L167-L190\r\n        // Correcting some of these from here, which packet captures suggest is correct: https://github.com/dotnet/Kerberos.NET/blob/develop/Kerberos.NET/Entities/Krb/KdcOptions.cs\r\n        [Flags]\r\n        public enum KdcOptions : uint",
+      "StartLine": 66,
+      "EndLine": 72
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "Rubeus\\lib\\LSA.cs",
+      "Line": 148,
+      "Text": "is this needed?",
+      "Context": "                unmanagedAddr, newStructSize, out responsePointer,\r\n                out returnBufferLength, out protocalStatus);\r\n            \r\n            // TODO: is this needed?\r\n            //if (retCode != 0)\r\n            //{\r\n            //    throw new NtException(retCode);",
+      "StartLine": 145,
+      "EndLine": 151
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "Rubeus\\lib\\LSA.cs",
+      "Line": 1564,
+      "Text": "check this code!",
+      "Context": "\r\n            LSA.DisplayTicket(kirbi, 2, false, true);\r\n\r\n            // TODO: check this code!\r\n\r\n            //var kirbiString = Convert.ToBase64String(kirbiBytes);\r\n",
+      "StartLine": 1561,
+      "EndLine": 1567
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "Rubeus\\lib\\krb_structures\\AS_REQ.cs",
+      "Line": 163,
+      "Text": "Insert DHKeyPair parameter also.",
+      "Context": "            return req; \r\n        }\r\n\r\n        //TODO: Insert DHKeyPair parameter also.\r\n        public static AS_REQ NewASReq(string userName, string domain, X509Certificate2 cert, KDCKeyAgreement agreement, Interop.KERB_ETYPE etype, bool verifyCerts = false, string service = null, bool changepw = false, string principalType = \u0022principal\u0022) {\r\n\r\n            // build a new AS-REQ for the given userName, domain, and etype, w/ PA-ENC-TIMESTAMP",
+      "StartLine": 160,
+      "EndLine": 166
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "Rubeus\\lib\\krb_structures\\Authenticator.cs",
+      "Line": 82,
+      "Text": "correct format (UInt32)?",
+      "Context": "            }\r\n\r\n\r\n            // TODO: correct format (UInt32)?\r\n            // cusec                   [4] Microseconds\r\n            AsnElt nonceAsn = AsnElt.MakeInteger(cusec);\r\n            AsnElt nonceSeq = AsnElt.Make(AsnElt.SEQUENCE, new[] { nonceAsn });",
+      "StartLine": 79,
+      "EndLine": 85
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "Rubeus\\lib\\krb_structures\\EncKrbCredPart.cs",
+      "Line": 20,
+      "Text": "defaults for creation",
+      "Context": "    {\r\n        public EncKrbCredPart()\r\n        {\r\n            // TODO: defaults for creation\r\n            ticket_info = new List\u003CKrbCredInfo\u003E();\r\n        }\r\n",
+      "StartLine": 17,
+      "EndLine": 23
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "Rubeus\\lib\\krb_structures\\EncKrbCredPart.cs",
+      "Line": 40,
+      "Text": "handle multiple ticket-infos",
+      "Context": "        {\r\n            // ticket-info     [0] SEQUENCE OF KrbCredInfo\r\n            //  assume just one ticket-info for now\r\n            //  TODO: handle multiple ticket-infos\r\n            AsnElt infoAsn = ticket_info[0].Encode();\r\n            AsnElt seq1 = AsnElt.Make(AsnElt.SEQUENCE, new[] { infoAsn });\r\n            AsnElt seq2 = AsnElt.Make(AsnElt.SEQUENCE, new[] { seq1 });",
+      "StartLine": 37,
+      "EndLine": 43
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "Rubeus\\lib\\krb_structures\\KDC_REQ_BODY.cs",
+      "Line": 127,
+      "Text": "error-checking!",
+      "Context": "\r\n        public AsnElt Encode()\r\n        {\r\n            // TODO: error-checking!\r\n\r\n            List\u003CAsnElt\u003E allNodes = new List\u003CAsnElt\u003E();\r\n",
+      "StartLine": 124,
+      "EndLine": 130
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "Rubeus\\lib\\krb_structures\\KRB_CRED.cs",
+      "Line": 84,
+      "Text": "encode/handle multiple tickets!",
+      "Context": "\r\n\r\n            // tickets         [2] SEQUENCE OF Ticket\r\n            //  TODO: encode/handle multiple tickets!\r\n            AsnElt ticketAsn = tickets[0].Encode();\r\n            AsnElt ticketSeq = AsnElt.Make(AsnElt.SEQUENCE, new AsnElt[] { ticketAsn });\r\n            AsnElt ticketSeq2 = AsnElt.Make(AsnElt.SEQUENCE, new AsnElt[] { ticketSeq });",
+      "StartLine": 81,
+      "EndLine": 87
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "Rubeus\\lib\\krb_structures\\LastReq.cs",
+      "Line": 35,
+      "Text": "implement",
+      "Context": "\r\n        public AsnElt Encode()\r\n        {\r\n            // TODO: implement\r\n            return null;\r\n        }\r\n",
+      "StartLine": 32,
+      "EndLine": 38
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "Rubeus\\lib\\krb_structures\\PA_PK_AS_REP.cs",
+      "Line": 20,
+      "Text": "",
+      "Context": "                    DHRepInfo = new KrbDHRepInfo(asnElt.Sub[0]);\r\n                    break;\r\n\r\n                case 1: //encKeyPack: TODO\r\n                    break;\r\n\r\n                default:",
+      "StartLine": 17,
+      "EndLine": 23
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "Rubeus\\lib\\math\\BigInteger.cs",
+      "Line": 892,
+      "Text": "We should the method in HAC p 604 to do this (14.45)",
+      "Context": "\t\t\t\t// q2 = q1 * constant\r\n\t\t\t\t// q3 = q2 / b^ (k\u002B1), Needs to be accessed with an offset of kPlusOne\r\n\r\n\t\t\t\t// TODO: We should the method in HAC p 604 to do this (14.45)\r\n\t\t\t\tq3 = new BigInteger(Sign.Positive, x.length - kMinusOne \u002B constant.length);\r\n\t\t\t\tKernel.Multiply(x.data, kMinusOne, x.length - kMinusOne, constant.data, 0, constant.length, q3.data, 0);\r\n",
+      "StartLine": 889,
+      "EndLine": 895
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "Rubeus\\lib\\math\\BigInteger.cs",
+      "Line": 1060,
+      "Text": "Make tests for this, not really needed b/c prime stuff",
+      "Context": "#endif\r\n\t\t\t#region Pow Small Base\r\n\r\n\t\t\t// TODO: Make tests for this, not really needed b/c prime stuff\r\n\t\t\t// checks it, but still would be nice\r\n#if true\r\n\t\t\tpublic BigInteger Pow(uint b, BigInteger exp) {",
+      "StartLine": 1057,
+      "EndLine": 1063
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "Rubeus\\lib\\math\\BigInteger.cs",
+      "Line": 2131,
+      "Text": "should we have something here if we can convert to long?",
+      "Context": "\t\t\t\t}\r\n\t\t\t\tif (x == 0) return g;\r\n\r\n\t\t\t\t// TODO: should we have something here if we can convert to long?\r\n\r\n\t\t\t\t//\r\n\t\t\t\t// Now we can just do it with single precision. I am using the binary gcd method,",
+      "StartLine": 2128,
+      "EndLine": 2134
+    },
+    {
+      "Id": 17,
+      "Type": "FIXME",
+      "File": "Rubeus\\lib\\math\\PrimalityTest.cs",
+      "Line": 137,
+      "Text": "- optimization disable for small primes due to bug #81857",
+      "Context": "\t\t\t// Applying optimization from HAC section 4.50 (base == 2)\r\n\t\t\t// not a really random base but an interesting (and speedy) one\r\n\t\t\tBigInteger y = null;\r\n\t\t\t// FIXME - optimization disable for small primes due to bug #81857\r\n\t\t\tif (n.BitCount() \u003E 100)\r\n\t\t\t\ty = mr.Pow(2, r);\r\n",
+      "StartLine": 134,
+      "EndLine": 140
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "Rubeus\\lib\\math\\PrimalityTest.cs",
+      "Line": 209,
+      "Text": "Implement the Lucus test",
+      "Context": "\r\n\t\t#endregion\r\n\r\n\t\t// TODO: Implement the Lucus test\r\n\t\t// TODO: Implement other new primality tests\r\n\t\t// TODO: Implement primality proving\r\n\t}",
+      "StartLine": 206,
+      "EndLine": 212
+    },
+    {
+      "Id": 19,
+      "Type": "TODO",
+      "File": "Rubeus\\lib\\math\\PrimalityTest.cs",
+      "Line": 210,
+      "Text": "Implement other new primality tests",
+      "Context": "\t\t#endregion\r\n\r\n\t\t// TODO: Implement the Lucus test\r\n\t\t// TODO: Implement other new primality tests\r\n\t\t// TODO: Implement primality proving\r\n\t}\r\n}",
+      "StartLine": 207,
+      "EndLine": 213
+    },
+    {
+      "Id": 20,
+      "Type": "TODO",
+      "File": "Rubeus\\lib\\math\\PrimalityTest.cs",
+      "Line": 211,
+      "Text": "Implement primality proving",
+      "Context": "\r\n\t\t// TODO: Implement the Lucus test\r\n\t\t// TODO: Implement other new primality tests\r\n\t\t// TODO: Implement primality proving\r\n\t}\r\n}",
+      "StartLine": 208,
+      "EndLine": 213
+    },
+    {
+      "Id": 21,
+      "Type": "TODO",
+      "File": "Rubeus\\lib\\krb_structures\\pac\\Ndr\\Kerberos_PAC.cs",
+      "Line": 397,
+      "Text": "cache SID as string",
+      "Context": "        }\r\n\r\n        public override string ToString() {\r\n            //TODO: cache SID as string\r\n            BinaryWriter br = new BinaryWriter(new MemoryStream());\r\n            br.Write(Revision);\r\n            br.Write(SubAuthorityCount);",
+      "StartLine": 394,
+      "EndLine": 400
+    }
+  ]
+}

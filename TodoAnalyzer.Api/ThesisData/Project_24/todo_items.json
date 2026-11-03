@@ -1,0 +1,205 @@
+{
+  "Project": "cxfksword/jellyfin-plugin-metashark",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "AnitomySharp\\Anitomy.cs",
+      "Line": 57,
+      "Text": "",
+      "Context": "        /// \u003Cremarks\u003E**\u903B\u8F91\uFF1A**\r\n        /// 1. \u63D0\u53D6\u6587\u4EF6\u6269\u5C55\u540D\uFF1B\r\n        /// 2. \r\n        /// 3. #TODO\r\n        /// \u003C/remarks\u003E\r\n        public static IEnumerable\u003CElement\u003E Parse(string filename, Options options)\r\n        {",
+      "StartLine": 54,
+      "EndLine": 60
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "AnitomySharp\\Keyword.cs",
+      "Line": 403,
+      "Text": "",
+      "Context": "        /// \u003C/summary\u003E\r\n        public bool Identifiable { get; }\r\n        /// \u003Csummary\u003E\r\n        /// \u662F\u5426\u53EF\u68C0\u7D22 #TODO\r\n        /// \r\n        /// \u003Csee cref=\u0022ParserHelper.IsElementCategorySearchable\u0022/\u003E\r\n        /// \u003C/summary\u003E",
+      "StartLine": 400,
+      "EndLine": 406
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "AnitomySharp\\Keyword.cs",
+      "Line": 409,
+      "Text": "",
+      "Context": "        /// \u003C/summary\u003E\r\n        public bool Searchable { get; }\r\n        /// \u003Csummary\u003E\r\n        /// \u662F\u5426\u6709\u6548 #TODO\r\n        /// \u003C/summary\u003E\r\n        public bool Valid { get; }\r\n",
+      "StartLine": 406,
+      "EndLine": 412
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "AnitomySharp\\Parser.cs",
+      "Line": 288,
+      "Text": "match other ElementCategory",
+      "Context": "                    // make sure the new token don\u0027t in Element.ElementCategory\r\n                    // if in or outListRange\r\n                    // return pretoken\r\n                    // TODO match other ElementCategory\r\n                    if ((Token.InListRange(tokenBegin, Tokens) \u0026\u0026 KeywordManager.Contains(Element.ElementCategory.ElementAnimeType, Tokens[tokenBegin].Content.ToUpper()))\r\n                      || tokenBegin == Tokens.Count)\r\n                    {",
+      "StartLine": 285,
+      "EndLine": 291
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "AnitomySharp\\Parser.cs",
+      "Line": 442,
+      "Text": "may not be necessary",
+      "Context": "                // e.g. \u0022[2021 OVA]\u0022\r\n                if(ParseHelper.IsNextTokenContainAnimeType(i)\u0026\u0026!ParseHelper.IsTokenIsolated(i)){}\r\n\r\n                // TODO may not be necessary\r\n                // if (!ParseHelper.IsTokenIsolated(i))\r\n                // {\r\n                //     continue;",
+      "StartLine": 439,
+      "EndLine": 445
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "AnitomySharp\\ParserNumber.cs",
+      "Line": 488,
+      "Text": "",
+      "Context": "        /// \r\n        /// \u5339\u914D\u65E5\u6587\u4E2D\u5E38\u89C1\u987A\u5E8F\u8BCD\r\n        /// \r\n        /// \u7B26\u5408\u8FD9\u79CD\u5339\u914D\u6A21\u5F0F\u7684\uFF0C\u4E00\u822C\u5728\u96C6\u6570\u540E\u90FD\u7D27\u8DDF\u672C\u96C6\u6807\u9898 #TODO\r\n        /// \u003C/summary\u003E\r\n        /// \u003Cparam name=\u0022word\u0022\u003Ethe word\u003C/param\u003E\r\n        /// \u003Cparam name=\u0022token\u0022\u003Ethe token\u003C/param\u003E",
+      "StartLine": 485,
+      "EndLine": 491
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "AnitomySharp\\ParserNumber.cs",
+      "Line": 497,
+      "Text": "",
+      "Context": "        {\r\n            if (string.IsNullOrEmpty(word)) return false;\r\n\r\n            // 1st|2nd|3rd| #TODO\r\n            string regexPattern = @\u0022(\u2160|\u2161|\u2162)\u0022;\r\n            var match = Regex.Match(word, RegexMatchOnlyStart \u002B regexPattern \u002B RegexMatchOnlyEnd, RegexOptions.IgnoreCase);\r\n            if (match.Success)",
+      "StartLine": 494,
+      "EndLine": 500
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "Jellyfin.Plugin.MetaShark\\BoxSetManager.cs",
+      "Line": 27,
+      "Text": "logging",
+      "Context": "    private readonly ICollectionManager _collectionManager;\r\n    private readonly Timer _timer;\r\n    private readonly HashSet\u003Cstring\u003E _queuedTmdbCollection;\r\n    private readonly ILogger\u003CBoxSetManager\u003E _logger; // TODO logging\r\n\r\n    public BoxSetManager(ILibraryManager libraryManager, ICollectionManager collectionManager, ILoggerFactory loggerFactory)\r\n    {",
+      "StartLine": 24,
+      "EndLine": 30
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "Jellyfin.Plugin.MetaShark\\BoxSetManager.cs",
+      "Line": 206,
+      "Text": "what if it crashes? Should it be cleared after it\u0027s done?",
+      "Context": "        _timer.Change(Timeout.Infinite, Timeout.Infinite);\r\n\r\n        var tmdbCollectionNames = _queuedTmdbCollection.ToArray();\r\n        // Clear the queue now, TODO what if it crashes? Should it be cleared after it\u0027s done?\r\n        _queuedTmdbCollection.Clear();\r\n\r\n        var boxSets = GetAllBoxSetsFromLibrary();",
+      "StartLine": 203,
+      "EndLine": 209
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "Jellyfin.Plugin.MetaShark\\Providers\\BaseProvider.cs",
+      "Line": 210,
+      "Text": "\u6709\u5E74\u4EFD\u627E\u4E0D\u5230\uFF0C\u76F4\u63A5\u8FD4\u56DE\uFF0C\u7531\u5176\u4ED6\u63D2\u4EF6\u63A5\u624B\u67E5\u627E\uFF08\u8FD8\u662F\u8FD4\u56DE\u7B2C\u4E00\u4E2A\u597D\uFF1F\uFF1F\uFF1F\uFF1F\uFF09",
+      "Context": "                }\r\n                else\r\n                {\r\n                    // TODO: \u6709\u5E74\u4EFD\u627E\u4E0D\u5230\uFF0C\u76F4\u63A5\u8FD4\u56DE\uFF0C\u7531\u5176\u4ED6\u63D2\u4EF6\u63A5\u624B\u67E5\u627E\uFF08\u8FD8\u662F\u8FD4\u56DE\u7B2C\u4E00\u4E2A\u597D\uFF1F\uFF1F\uFF1F\uFF1F\uFF09\r\n                    return null;\r\n                }\r\n            }",
+      "StartLine": 207,
+      "EndLine": 213
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "Jellyfin.Plugin.MetaShark\\Providers\\BaseProvider.cs",
+      "Line": 498,
+      "Text": "\u6709\u65F6 series name \u4E2D\u4F1A\u5E26\u6709\u5B63\u4FE1\u606F",
+      "Context": "\r\n        public int? GuessSeasonNumberByDirectoryName(string path)\r\n        {\r\n            // TODO: \u6709\u65F6 series name \u4E2D\u4F1A\u5E26\u6709\u5B63\u4FE1\u606F\r\n            // \u5F53\u6CA1\u6709 season \u7EA7\u76EE\u5F55\u65F6\uFF0C\u6216 season \u6587\u4EF6\u5939\u7279\u6B8A\u4E0D\u89C4\u8303\u547D\u540D\u65F6\uFF0C\u4F1A\u89E3\u6790\u4E0D\u5230 seasonNumber\uFF0C\u8FD9\u65F6 path \u4E3A\u7A7A\uFF0C\u76F4\u63A5\u8FD4\u56DE\r\n            if (string.IsNullOrEmpty(path))\r\n            {",
+      "StartLine": 495,
+      "EndLine": 501
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "Jellyfin.Plugin.MetaShark\\Providers\\BaseProvider.cs",
+      "Line": 621,
+      "Text": "\uFF1Ahttp\u8BF7\u6C42\u65F6\uFF0C\u83B7\u53D6\u8BF7\u6C42\u7684host (nginx\u4EE3\u7406/docker\u4E2D\u90E8\u7F72\u65F6\uFF0C\u6CA1\u914D\u7F6E\u900F\u4F20host\u65F6\uFF0C\u672C\u65B9\u5F0F\u4F1A\u6709\u95EE\u9898)",
+      "Context": "                return this.config.DoubanImageProxyBaseUrl.TrimEnd(\u0027/\u0027);\r\n            }\r\n\r\n            // TODO\uFF1Ahttp\u8BF7\u6C42\u65F6\uFF0C\u83B7\u53D6\u8BF7\u6C42\u7684host (nginx\u4EE3\u7406/docker\u4E2D\u90E8\u7F72\u65F6\uFF0C\u6CA1\u914D\u7F6E\u900F\u4F20host\u65F6\uFF0C\u672C\u65B9\u5F0F\u4F1A\u6709\u95EE\u9898)\r\n            // \u9664\u81EA\u52A8\u626B\u63CF\u4E4B\u5916\u90FD\u4F1A\u6267\u884C\u8FD9\u91CC\uFF0C\u4FEE\u6539\u56FE\u7247\u529F\u80FD\u56FE\u7247\u662F\u76F4\u63A5\u4E0B\u8F7D\uFF0C\u4E0D\u8D70\u63D2\u4EF6\u56FE\u7247\u4EE3\u7406\u5904\u7406\u51FD\u6570\uFF0Chost\u62FF\u4E0D\u5230\u5C31\u4E0B\u8F7D\u4E0D\u4E86\r\n            if (Plugin.Instance != null \u0026\u0026 this._httpContextAccessor.HttpContext != null)\r\n            {",
+      "StartLine": 618,
+      "EndLine": 624
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "Jellyfin.Plugin.MetaShark\\Providers\\BoxSetImageProvider.cs",
+      "Line": 62,
+      "Text": "use image languages if All Languages isn\u0027t toggled, but there\u0027s currently no way to get that value in here",
+      "Context": "\r\n            var language = item.GetPreferredMetadataLanguage();\r\n\r\n            // TODO use image languages if All Languages isn\u0027t toggled, but there\u0027s currently no way to get that value in here\r\n            var collection = await this._tmdbApi.GetCollectionAsync(tmdbId, null, null, cancellationToken).ConfigureAwait(false);\r\n\r\n            if (collection?.Images is null)",
+      "StartLine": 59,
+      "EndLine": 65
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "Jellyfin.Plugin.MetaShark\\Providers\\EpisodeProvider.cs",
+      "Line": 163,
+      "Text": "\u4F1A\u5BFC\u81F4\u8986\u76D6\u7528\u6237\u624B\u52A8\u4FEE\u6539\u5143\u6570\u636E\u7684\u5B63\u6570",
+      "Context": "\r\n            // \u6587\u4EF6\u540D\u5E26\u6709\u5B63\u6570\u6570\u636E\u65F6\uFF0C\u4ECE\u6587\u4EF6\u540D\u89E3\u6790\u51FA\u5B63\u6570\u8FDB\u884C\u4FEE\u6B63\r\n            // \u4FEE\u6B63\u6587\u4EF6\u540D\u6709\u7279\u6B8A\u547D\u540D SXXEPXX \u65F6\uFF0C\u9ED8\u8BA4\u89E3\u6790\u5230\u9519\u8BEF\u5B63\u6570\u7684\u95EE\u9898\uFF0C\u5982\u795E\u63A2\u72C4\u4EC1\u6770 Detective.Dee.S01EP01.2006.2160p.WEB-DL.x264.AAC-HQC\r\n            // TODO: \u4F1A\u5BFC\u81F4\u8986\u76D6\u7528\u6237\u624B\u52A8\u4FEE\u6539\u5143\u6570\u636E\u7684\u5B63\u6570\r\n            if (parseResult.ParentIndexNumber.HasValue \u0026\u0026 parseResult.ParentIndexNumber \u003E 0 \u0026\u0026 info.ParentIndexNumber != parseResult.ParentIndexNumber)\r\n            {\r\n                this.Log(\u0022FixSeasonNumber by anitomy. old: {0} new: {1}\u0022, info.ParentIndexNumber, parseResult.ParentIndexNumber);",
+      "StartLine": 160,
+      "EndLine": 166
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "Jellyfin.Plugin.MetaShark\\Providers\\EpisodeProvider.cs",
+      "Line": 208,
+      "Text": "10.11\u6709\u65F6\u7279\u6B8A\u5267\u96C6\u540D\u5982\u3010\u518D\u4E0E\u5929\u6BD4\u9AD8SUPER\u53CC\u8BED\u7248.E04\uFF08\u56FD\u8BED\u6709\u5220\u51CF\uFF09.mp4\u3011\u4E0D\u4F20ParentIndexNumber\uFF0C\u539F\u56E0\u4E0D\u660E",
+      "Context": "            }\r\n\r\n            // \u4FEE\u6B63 season number\r\n            // TODO: 10.11\u6709\u65F6\u7279\u6B8A\u5267\u96C6\u540D\u5982\u3010\u518D\u4E0E\u5929\u6BD4\u9AD8SUPER\u53CC\u8BED\u7248.E04\uFF08\u56FD\u8BED\u6709\u5220\u51CF\uFF09.mp4\u3011\u4E0D\u4F20ParentIndexNumber\uFF0C\u539F\u56E0\u4E0D\u660E\r\n            if (info.ParentIndexNumber is null \u0026\u0026 !isVirtualSeason \u0026\u0026 !string.IsNullOrEmpty(seasonFolderPath))\r\n            {\r\n                var guestSeasonNumber = this._libraryManager.GetSeasonNumberFromPath(seasonFolderPath, null);",
+      "StartLine": 205,
+      "EndLine": 211
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "Jellyfin.Plugin.MetaShark\\Providers\\MovieImageProvider.cs",
+      "Line": 129,
+      "Text": "\uFF1Ajellyfin \u5185\u90E8\u5224\u65AD\u53D6\u54EA\u4E2A\u56FE\u7247\u65F6\uFF0C\u8FD8\u4F1A\u9ED8\u8BA4\u4F7F\u7528 OrderByLanguageDescending \u6392\u5E8F\u4E00\u6B21\uFF0C\u8FD9\u91CC\u6392\u5E8F\u6CA1\u7528",
+      "Context": "                        RatingType = RatingType.Score,\r\n                    }));\r\n\r\n                // TODO\uFF1Ajellyfin \u5185\u90E8\u5224\u65AD\u53D6\u54EA\u4E2A\u56FE\u7247\u65F6\uFF0C\u8FD8\u4F1A\u9ED8\u8BA4\u4F7F\u7528 OrderByLanguageDescending \u6392\u5E8F\u4E00\u6B21\uFF0C\u8FD9\u91CC\u6392\u5E8F\u6CA1\u7528\r\n                return remoteImages.OrderByLanguageDescending(language);\r\n            }\r\n",
+      "StartLine": 126,
+      "EndLine": 132
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "Jellyfin.Plugin.MetaShark\\Providers\\MovieImageProvider.cs",
+      "Line": 235,
+      "Text": "\uFF1Ajellyfin \u5185\u90E8\u5224\u65AD\u53D6\u54EA\u4E2A\u56FE\u7247\u65F6\uFF0C\u8FD8\u4F1A\u9ED8\u8BA4\u4F7F\u7528 OrderByLanguageDescending \u6392\u5E8F\u4E00\u6B21\uFF0C\u8FD9\u91CC\u6392\u5E8F\u6CA1\u7528",
+      "Context": "                }\r\n            }\r\n\r\n            // TODO\uFF1Ajellyfin \u5185\u90E8\u5224\u65AD\u53D6\u54EA\u4E2A\u56FE\u7247\u65F6\uFF0C\u8FD8\u4F1A\u9ED8\u8BA4\u4F7F\u7528 OrderByLanguageDescending \u6392\u5E8F\u4E00\u6B21\uFF0C\u8FD9\u91CC\u6392\u5E8F\u6CA1\u7528\r\n            //       \u9ED8\u8BA4\u56FE\u7247\u4F18\u5148\u7EA7\u662F\uFF1A\u9ED8\u8BA4\u8BED\u8A00 \u003E \u65E0\u8BED\u8A00 \u003E en \u003E \u5176\u4ED6\u8BED\u8A00\r\n            return this.AdjustImageLanguagePriority(list, language, alternativeImageLanguage);\r\n        }",
+      "StartLine": 232,
+      "EndLine": 238
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "Jellyfin.Plugin.MetaShark\\Providers\\MovieProvider.cs",
+      "Line": 294,
+      "Text": "\uFF1A\u63D2\u4EF6\u6682\u65F6\u4E0D\u652F\u6301\u8BBE\u7F6E\u5F71\u7247\u4E3Aextra\u7C7B\u578B\uFF0C\u53EA\u80FD\u76F4\u63A5\u5FFD\u7565\u5904\u7406\uFF08\u6700\u597D\u653Eextras\u76EE\u5F55\uFF09",
+      "Context": "        private MetadataResult\u003CMovie\u003E? HandleExtraType(MovieInfo info)\r\n        {\r\n            // \u7279\u5178\u6216extra\u89C6\u9891\u53EF\u80FD\u548C\u6B63\u7247\u653E\u5728\u540C\u4E00\u76EE\u5F55\r\n            // TODO\uFF1A\u63D2\u4EF6\u6682\u65F6\u4E0D\u652F\u6301\u8BBE\u7F6E\u5F71\u7247\u4E3Aextra\u7C7B\u578B\uFF0C\u53EA\u80FD\u76F4\u63A5\u5FFD\u7565\u5904\u7406\uFF08\u6700\u597D\u653Eextras\u76EE\u5F55\uFF09\r\n            var fileName = Path.GetFileNameWithoutExtension(info.Path) ?? info.Name;\r\n            var parseResult = NameParser.Parse(fileName);\r\n            if (parseResult.IsExtra)",
+      "StartLine": 291,
+      "EndLine": 297
+    },
+    {
+      "Id": 19,
+      "Type": "TODO",
+      "File": "Jellyfin.Plugin.MetaShark\\Providers\\SeriesImageProvider.cs",
+      "Line": 129,
+      "Text": "\uFF1Ajellyfin \u5185\u90E8\u5224\u65AD\u53D6\u54EA\u4E2A\u56FE\u7247\u65F6\uFF0C\u8FD8\u4F1A\u9ED8\u8BA4\u4F7F\u7528 OrderByLanguageDescending \u6392\u5E8F\u4E00\u6B21\uFF0C\u8FD9\u91CC\u6392\u5E8F\u6CA1\u7528",
+      "Context": "                        RatingType = RatingType.Score,\r\n                    }));\r\n\r\n                // TODO\uFF1Ajellyfin \u5185\u90E8\u5224\u65AD\u53D6\u54EA\u4E2A\u56FE\u7247\u65F6\uFF0C\u8FD8\u4F1A\u9ED8\u8BA4\u4F7F\u7528 OrderByLanguageDescending \u6392\u5E8F\u4E00\u6B21\uFF0C\u8FD9\u91CC\u6392\u5E8F\u6CA1\u7528\r\n                return remoteImages.OrderByLanguageDescending(language);\r\n            }\r\n",
+      "StartLine": 126,
+      "EndLine": 132
+    },
+    {
+      "Id": 20,
+      "Type": "TODO",
+      "File": "Jellyfin.Plugin.MetaShark\\Providers\\SeriesImageProvider.cs",
+      "Line": 234,
+      "Text": "\uFF1Ajellyfin \u5185\u90E8\u5224\u65AD\u53D6\u54EA\u4E2A\u56FE\u7247\u65F6\uFF0C\u8FD8\u4F1A\u9ED8\u8BA4\u4F7F\u7528 OrderByLanguageDescending \u6392\u5E8F\u4E00\u6B21\uFF0C\u8FD9\u91CC\u6392\u5E8F\u6CA1\u7528",
+      "Context": "                }\r\n            }\r\n\r\n            // TODO\uFF1Ajellyfin \u5185\u90E8\u5224\u65AD\u53D6\u54EA\u4E2A\u56FE\u7247\u65F6\uFF0C\u8FD8\u4F1A\u9ED8\u8BA4\u4F7F\u7528 OrderByLanguageDescending \u6392\u5E8F\u4E00\u6B21\uFF0C\u8FD9\u91CC\u6392\u5E8F\u6CA1\u7528\r\n            //       \u9ED8\u8BA4\u56FE\u7247\u4F18\u5148\u7EA7\u662F\uFF1A\u9ED8\u8BA4\u8BED\u8A00 \u003E \u65E0\u8BED\u8A00 \u003E en \u003E \u5176\u4ED6\u8BED\u8A00\r\n            return this.AdjustImageLanguagePriority(list, language, alternativeImageLanguage);\r\n        }",
+      "StartLine": 231,
+      "EndLine": 237
+    }
+  ]
+}

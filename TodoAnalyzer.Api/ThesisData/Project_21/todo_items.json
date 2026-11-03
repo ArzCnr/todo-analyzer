@@ -1,0 +1,115 @@
+{
+  "Project": "davidfowl/TodoApp",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "Todo.Api.Tests\\TodoApiTests.cs",
+      "Line": 260,
+      "Text": "item",
+      "Context": "    }\r\n\r\n    /// \u003Csummary\u003E\r\n    /// Check if Admin can update any todo item\r\n    /// \u003C/summary\u003E\r\n    /// \u003Creturns\u003E\u003C/returns\u003E\r\n    [Fact]",
+      "StartLine": 257,
+      "EndLine": 263
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "Todo.Api.Tests\\TodoApiTests.cs",
+      "Line": 286,
+      "Text": "",
+      "Context": "\r\n        var todo = Assert.Single(todos);\r\n\r\n        //Update the todo\r\n        todo.IsComplete = true;\r\n\r\n        var response = await adminClient.PutAsJsonAsync($\u0022/todos/{todo.Id}\u0022, todo);",
+      "StartLine": 283,
+      "EndLine": 289
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "Todo.Api.Tests\\UserApiTests.cs",
+      "Line": 41,
+      "Text": "Follow up on the new errors",
+      "Context": "\r\n        Assert.Equal(\u0022One or more validation errors occurred.\u0022, problemDetails.Title);\r\n        Assert.NotEmpty(problemDetails.Errors);\r\n        // TODO: Follow up on the new errors\r\n        // Assert.Equal(new[] { \u0022The Password field is required.\u0022 }, problemDetails.Errors[\u0022Password\u0022]);\r\n\r\n        response = await client.PostAsJsonAsync(\u0022/users/register\u0022, new UserInfo { Email = \u0022\u0022, Password = \u0022password\u0022 });",
+      "StartLine": 38,
+      "EndLine": 44
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "TodoApp.AppHost\\Extensions.cs",
+      "Line": 31,
+      "Text": "Support passing a connection string",
+      "Context": "        // Install the EF tool\r\n        var install = builder.AddExecutable(\u0022install-ef\u0022, \u0022dotnet\u0022, projectDirectory, \u0022tool\u0022, \u0022install\u0022, \u0022--global\u0022, \u0022dotnet-ef\u0022);\r\n\r\n        // TODO: Support passing a connection string\r\n        return builder.AddExecutable(name, \u0022dotnet\u0022, projectDirectory, \u0022ef\u0022, \u0022database\u0022, \u0022update\u0022, \u0022--no-build\u0022)\r\n            .WaitForCompletion(install);\r\n    }",
+      "StartLine": 28,
+      "EndLine": 34
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "Todo.Api\\Authorization\\CheckCurrentUserAuthHandler.cs",
+      "Line": 28,
+      "Text": "Check user if the user is locked out as well",
+      "Context": "    {\r\n        protected override Task HandleRequirementAsync(AuthorizationHandlerContext context, CheckCurrentUserRequirement requirement)\r\n        {\r\n            // TODO: Check user if the user is locked out as well\r\n            if (currentUser.User is not null)\r\n            {\r\n                context.Succeed(requirement);",
+      "StartLine": 25,
+      "EndLine": 31
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "Todo.Api\\Users\\UsersApi.cs",
+      "Line": 16,
+      "Text": "Add service to service auth between the BFF and this API",
+      "Context": "\r\n        group.WithTags(\u0022Users\u0022);\r\n\r\n        // TODO: Add service to service auth between the BFF and this API\r\n\r\n        group.WithParameterValidation(typeof(ExternalUserInfo));\r\n",
+      "StartLine": 13,
+      "EndLine": 19
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "Todo.Web\\Server\\AuthApi.cs",
+      "Line": 44,
+      "Text": "Support remote logout",
+      "Context": "        {\r\n            await context.SignOutAsync(CookieAuthenticationDefaults.AuthenticationScheme);\r\n\r\n            // TODO: Support remote logout\r\n            // If this is an external login then use it\r\n            //var result = await context.AuthenticateAsync();\r\n            //if (result.Properties?.GetExternalProvider() is string providerName)",
+      "StartLine": 41,
+      "EndLine": 47
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "Todo.Web\\Server\\AuthApi.cs",
+      "Line": 75,
+      "Text": "We should have the user pick a user name to complete the external login dance",
+      "Context": "\r\n                var id = principal.FindFirstValue(ClaimTypes.NameIdentifier)!;\r\n\r\n                // TODO: We should have the user pick a user name to complete the external login dance\r\n                // for now we\u0027ll prefer the email address\r\n                var name = (principal.FindFirstValue(ClaimTypes.Email) ?? principal.Identity?.Name)!;\r\n",
+      "StartLine": 72,
+      "EndLine": 78
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "Todo.Web\\Server\\AuthApi.cs",
+      "Line": 94,
+      "Text": "Handle the failure somehow",
+      "Context": "            // Delete the external cookie\r\n            await context.SignOutAsync(AuthenticationSchemes.ExternalScheme);\r\n\r\n            // TODO: Handle the failure somehow\r\n\r\n            return Results.Redirect(\u0022/\u0022);\r\n        });",
+      "StartLine": 91,
+      "EndLine": 97
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "Todo.Web\\Server\\TodoApi.cs",
+      "Line": 11,
+      "Text": "API translates the authentication cookie between the browser the BFF into an",
+      "Context": "{\r\n    public static RouteGroupBuilder MapTodos(this IEndpointRouteBuilder routes)\r\n    {\r\n        // The todo API translates the authentication cookie between the browser the BFF into an \r\n        // access token that is sent to the todo API. We\u0027re using YARP to forward the request.\r\n\r\n        var group = routes.MapGroup(\u0022/todos\u0022);",
+      "StartLine": 8,
+      "EndLine": 14
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "Todo.Web\\Server\\TodoApi.cs",
+      "Line": 12,
+      "Text": "API. We\u0027re using YARP to forward the request.",
+      "Context": "    public static RouteGroupBuilder MapTodos(this IEndpointRouteBuilder routes)\r\n    {\r\n        // The todo API translates the authentication cookie between the browser the BFF into an \r\n        // access token that is sent to the todo API. We\u0027re using YARP to forward the request.\r\n\r\n        var group = routes.MapGroup(\u0022/todos\u0022);\r\n",
+      "StartLine": 9,
+      "EndLine": 15
+    }
+  ]
+}

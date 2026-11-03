@@ -1,0 +1,155 @@
+{
+  "Project": "danielgerlag/workflow-core",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "src\\WorkflowCore\\Models\\ExecutionPointerCollection.cs",
+      "Line": 101,
+      "Text": "track states in hash table",
+      "Context": "\r\n        public ICollection\u003CExecutionPointer\u003E FindByStatus(PointerStatus status)\r\n        {\r\n            //TODO: track states in hash table\r\n            return _dictionary.Values.Where(x =\u003E x.Status == status).ToList();\r\n        }\r\n",
+      "StartLine": 98,
+      "EndLine": 104
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "src\\WorkflowCore\\Primitives\\SubWorkflowStepBody.cs",
+      "Line": 11,
+      "Text": "What is this supposed to do?",
+      "Context": "    {\r\n        public override ExecutionResult Run(IStepExecutionContext context)\r\n        {\r\n            // TODO: What is this supposed to do?\r\n            throw new NotImplementedException();\r\n        }\r\n    }",
+      "StartLine": 8,
+      "EndLine": 14
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "src\\WorkflowCore\\Services\\WorkflowExecutor.cs",
+      "Line": 224,
+      "Text": "move to own class",
+      "Context": "\r\n        private async Task DetermineNextExecutionTime(WorkflowInstance workflow, WorkflowDefinition def)\r\n        {\r\n            //TODO: move to own class\r\n            workflow.NextExecution = null;\r\n\r\n            if (workflow.Status == WorkflowStatus.Complete)",
+      "StartLine": 221,
+      "EndLine": 227
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "src\\extensions\\WorkflowCore.Users\\Services\\UserTaskReturnBuilder.cs",
+      "Line": 27,
+      "Text": "make more elegant",
+      "Context": "        public IUserTaskBuilder\u003CTData\u003E Do(Action\u003CIWorkflowBuilder\u003CTData\u003E\u003E builder)\r\n        {\r\n            builder.Invoke(WorkflowBuilder);\r\n            Step.Children.Add(Step.Id \u002B 1); //TODO: make more elegant\r\n\r\n            return _referenceBuilder;\r\n        }",
+      "StartLine": 24,
+      "EndLine": 30
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "src\\providers\\WorkflowCore.Persistence.EntityFramework\\Services\\EntityFrameworkPersistenceProvider.cs",
+      "Line": 452,
+      "Text": "add logger",
+      "Context": "                    }\r\n                    catch (Exception)\r\n                    {\r\n                        //TODO: add logger\r\n                    }\r\n                }\r\n            }",
+      "StartLine": 449,
+      "EndLine": 455
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "src\\providers\\WorkflowCore.Persistence.RavenDB\\Services\\RavenDbIndexes.cs",
+      "Line": 7,
+      "Text": "Implement Map for result bind of Index",
+      "Context": "\r\nnamespace WorkflowCore.Persistence.RavenDB.Services\r\n{\r\n\t// TODO:  Implement Map for result bind of Index\r\n\tpublic class WorkflowInstances_Id : AbstractIndexCreationTask\u003CWorkflowInstance\u003E { }\r\n\tpublic class EventSubscriptions_Id : AbstractIndexCreationTask\u003CEventSubscription\u003E { }\r\n\tpublic class Events_Id : AbstractIndexCreationTask\u003CEvent\u003E { }",
+      "StartLine": 4,
+      "EndLine": 10
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "src\\providers\\WorkflowCore.Providers.AWS\\Services\\DynamoPersistenceProvider.cs",
+      "Line": 403,
+      "Text": "",
+      "Context": "\r\n        public Task PersistErrors(IEnumerable\u003CExecutionError\u003E errors, CancellationToken _ = default)\r\n        {\r\n            //TODO\r\n            return Task.CompletedTask;\r\n        }\r\n",
+      "StartLine": 400,
+      "EndLine": 406
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "src\\samples\\WorkflowCore.Sample19\\Middleware\\PollyRetryMiddleware.cs",
+      "Line": 59,
+      "Text": "Come up with way to persist workflow",
+      "Context": "                MaxRetries\r\n            );\r\n\r\n            // TODO: Come up with way to persist workflow\r\n            return Task.CompletedTask;\r\n        }\r\n    }",
+      "StartLine": 56,
+      "EndLine": 62
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "src\\WorkflowCore\\Services\\FluentBuilders\\ParallelStepBuilder.cs",
+      "Line": 34,
+      "Text": "make more elegant",
+      "Context": "            if (lastStep == WorkflowBuilder.LastStep)\r\n                throw new NotSupportedException(\u0022Empty Do block not supported\u0022);\r\n            \r\n            Step.Children.Add(lastStep \u002B 1); //TODO: make more elegant\r\n\r\n            return this;\r\n        }",
+      "StartLine": 31,
+      "EndLine": 37
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "src\\WorkflowCore\\Services\\FluentBuilders\\ReturnStepBuilder.cs",
+      "Line": 27,
+      "Text": "make more elegant",
+      "Context": "        public IStepBuilder\u003CTData, TParentStep\u003E Do(Action\u003CIWorkflowBuilder\u003CTData\u003E\u003E builder)\r\n        {\r\n            builder.Invoke(WorkflowBuilder);\r\n            Step.Children.Add(Step.Id \u002B 1); //TODO: make more elegant\r\n\r\n            return _referenceBuilder;\r\n        }",
+      "StartLine": 24,
+      "EndLine": 30
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "src\\WorkflowCore\\Services\\FluentBuilders\\StepBuilder.cs",
+      "Line": 236,
+      "Text": "filter out circular paths",
+      "Context": "\r\n        private WorkflowStep IterateParents(int id, string name)\r\n        {\r\n            // Todo: filter out circular paths\r\n            var upstream = WorkflowBuilder.GetUpstreamSteps(id);\r\n            foreach (var parent in upstream)\r\n            {",
+      "StartLine": 233,
+      "EndLine": 239
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "src\\WorkflowCore\\Services\\FluentBuilders\\StepBuilder.cs",
+      "Line": 443,
+      "Text": "make more elegant",
+      "Context": "            var stepBuilder = new StepBuilder\u003CTData, Sequence\u003E(WorkflowBuilder, newStep);\r\n            Step.Outcomes.Add(new ValueOutcome { NextStep = newStep.Id });\r\n            builder.Invoke(WorkflowBuilder);\r\n            stepBuilder.Step.Children.Add(stepBuilder.Step.Id \u002B 1); //TODO: make more elegant\r\n\r\n            return stepBuilder;\r\n        }",
+      "StartLine": 440,
+      "EndLine": 446
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "src\\WorkflowCore\\Services\\FluentBuilders\\StepBuilder.cs",
+      "Line": 493,
+      "Text": "make more elegant",
+      "Context": "        public IStepBuilder\u003CTData, TStepBody\u003E Do(Action\u003CIWorkflowBuilder\u003CTData\u003E\u003E builder)\r\n        {\r\n            builder.Invoke(WorkflowBuilder);\r\n            Step.Children.Add(Step.Id \u002B 1); //TODO: make more elegant\r\n\r\n            return this;\r\n        }",
+      "StartLine": 490,
+      "EndLine": 496
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "src\\WorkflowCore\\Services\\FluentBuilders\\StepBuilder.cs",
+      "Line": 542,
+      "Text": "make more elegant",
+      "Context": "            var stepBuilder = new StepBuilder\u003CTData, Sequence\u003E(WorkflowBuilder, newStep);\r\n            Step.CompensationStepId = newStep.Id;\r\n            builder.Invoke(WorkflowBuilder);\r\n            stepBuilder.Step.Children.Add(stepBuilder.Step.Id \u002B 1); //TODO: make more elegant\r\n\r\n            return this;\r\n        }",
+      "StartLine": 539,
+      "EndLine": 545
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "test\\WorkflowCore.UnitTests\\Services\\DefinitionStorage\\DefinitionLoaderTests.cs",
+      "Line": 119,
+      "Text": "make this better",
+      "Context": "\r\n        private bool MatchTestDefinition(WorkflowDefinition def)\r\n        {\r\n            //TODO: make this better\r\n            var step1 = def.Steps.Single(s =\u003E s.ExternalId == \u0022Step1\u0022);\r\n            var step2 = def.Steps.Single(s =\u003E s.ExternalId == \u0022Step2\u0022);\r\n",
+      "StartLine": 116,
+      "EndLine": 122
+    }
+  ]
+}

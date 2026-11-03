@@ -1,0 +1,235 @@
+{
+  "Project": "icsharpcode/AvaloniaILSpy",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "ILSpy.Core\\App.xaml.cs",
+      "Line": 72,
+      "Text": "singleton mode",
+      "Context": "\t\t\t\tcmdArgs = cmdArgs.Select(FullyQualifyPath);\r\n\t\t\t\tstring message = string.Join(Environment.NewLine, cmdArgs);\r\n\t\t\t\tif (!App.CommandLineArguments.NoActivate) {\r\n\t\t\t\t\t//TODO: singleton mode\r\n\t\t\t\t\tDebug.WriteLine(\u0022NoActivate argument not supported\u0022);\r\n\t\t\t\t\t//Environment.Exit(0);\r\n\t\t\t\t}",
+      "StartLine": 69,
+      "EndLine": 75
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "ILSpy.Core\\App.xaml.cs",
+      "Line": 82,
+      "Text": "dispatcher UnhandledException",
+      "Context": "\t\t\tif (alwaysShowErrorBox || !Debugger.IsAttached)\r\n\t\t\t{\r\n\t\t\t\tAppDomain.CurrentDomain.UnhandledException \u002B= ShowErrorBox;\r\n\t\t\t\t//TODO: dispatcher UnhandledException\r\n\t\t\t\t//Dispatcher.CurrentDispatcher.UnhandledException \u002B= Dispatcher_UnhandledException;\r\n\t\t\t}\r\n\t\t\tTaskScheduler.UnobservedTaskException \u002B= DotNet40_UnobservedTaskException;",
+      "StartLine": 79,
+      "EndLine": 85
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "ILSpy.Core\\ILSpyTraceListener.cs",
+      "Line": 34,
+      "Text": "This was debug listeners",
+      "Context": "\t\t[Conditional(\u0022DEBUG\u0022)]\r\n\t\tpublic static void Install()\r\n\t\t{\r\n\t\t\t//TODO: This was debug listeners\r\n\t\t\tTrace.Listeners.Clear();\r\n\t\t\tTrace.Listeners.Add(new ILSpyTraceListener());\r\n\t\t}",
+      "StartLine": 31,
+      "EndLine": 37
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "ILSpy.Core\\LoadedAssembly.cs",
+      "Line": 207,
+      "Text": "use symbol cache, get symbols from microsoft",
+      "Context": "\t\t\t\t\t\treturn;\r\n\t\t\t\t\t}\r\n\r\n\t\t\t\t\t// TODO: use symbol cache, get symbols from microsoft\r\n\t\t\t\t}\r\n\t\t\t} catch (Exception ex) when (ex is BadImageFormatException || ex is COMException) {\r\n\t\t\t\t// Ignore PDB load errors",
+      "StartLine": 204,
+      "EndLine": 210
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "ILSpy.Core\\MainWindow.xaml.cs",
+      "Line": 1007,
+      "Text": "Opens the link in browser.",
+      "Context": "\t\t}\r\n\r\n\t\t/// \u003Csummary\u003E\r\n\t\t/// TODO: Opens the link in browser.\r\n\t\t/// \u003C/summary\u003E\r\n\t\t/// \u003Cparam name=\u0022link\u0022\u003ELink.\u003C/param\u003E\r\n\t\tpublic static void OpenLink(string link)",
+      "StartLine": 1004,
+      "EndLine": 1010
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "ILSpy.Core\\NavigationState.cs",
+      "Line": 47,
+      "Text": "should this care about the view state as well?",
+      "Context": "\r\n\t\tpublic bool Equals(NavigationState other)\r\n\t\t{\r\n\t\t\t// TODO: should this care about the view state as well?\r\n\t\t\treturn this.treeNodes.SetEquals(other.treeNodes);\r\n\t\t}\r\n\t}",
+      "StartLine": 44,
+      "EndLine": 50
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "SharpTreeView\\SharpTreeView.cs",
+      "Line": 287,
+      "Text": "focus on first child",
+      "Context": "\t\t\t\t\t}\r\n\t\t\t\t\tbreak;\r\n\t\t\t\tcase Key.Right:\r\n\t\t\t\t\t// TODO: focus on first child\r\n\t\t\t\t\tif (container != null \u0026\u0026 ItemContainerGenerator.IndexFromContainer(e.Source as IControl) != -1) {\r\n\t\t\t\t\t\tif (!container.Node.IsExpanded \u0026\u0026 container.Node.ShowExpander) {\r\n\t\t\t\t\t\t\tcontainer.Node.IsExpanded = true;",
+      "StartLine": 284,
+      "EndLine": 290
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "ILSpy.Core\\Analyzers\\AnalyzeCommand.cs",
+      "Line": 69,
+      "Text": "focus",
+      "Context": "\r\n\t\tpublic override bool CanExecute(object parameter)\r\n\t\t{\r\n            //TODO: focus\r\n\t\t\t//if (AnalyzerTreeView.Instance.IsKeyboardFocusWithin) {\r\n\t\t\t//\treturn AnalyzerTreeView.Instance.SelectedItems.OfType\u003Cobject\u003E().All(n =\u003E n is IMemberTreeNode);\r\n\t\t\t//} else {",
+      "StartLine": 66,
+      "EndLine": 72
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "ILSpy.Core\\AvalonEdit\\TextMarkerService.cs",
+      "Line": 142,
+      "Text": "change font style",
+      "Context": "\t\t\t\t\t\tif (foregroundBrush != null) {\r\n\t\t\t\t\t\t\telement.TextRunProperties.ForegroundBrush = foregroundBrush;\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t\t// TODO: change font style\r\n\t\t\t\t\t\t//string tf = element.TextRunProperties.Typeface;\r\n\t\t\t\t\t\t//element.TextRunProperties.SetTypeface(new Typeface(\r\n\t\t\t\t\t\t//\ttf.FontFamily,",
+      "StartLine": 139,
+      "EndLine": 145
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "ILSpy.Core\\Commands\\SimpleCommand.cs",
+      "Line": 26,
+      "Text": "",
+      "Context": "{\r\n\tpublic abstract class SimpleCommand : ICommand\r\n\t{\r\n\t\t//TODO:\r\n\t\tpublic event EventHandler CanExecuteChanged;\r\n\t\t//{\r\n\t\t//\tadd { CommandManager.RequerySuggested \u002B= value; }",
+      "StartLine": 23,
+      "EndLine": 29
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "ILSpy.Core\\Images\\Images.cs",
+      "Line": 346,
+      "Text": "image.Freeze()",
+      "Context": "\r\n                }\r\n\r\n                // TODO: image.Freeze()\r\n                return image;\r\n            }\r\n        }",
+      "StartLine": 343,
+      "EndLine": 349
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "ILSpy.Core\\Options\\DisplaySettingsPanel.xaml.cs",
+      "Line": 107,
+      "Text": "filter SymbolFonts",
+      "Context": "\t\t\r\n\t\tstatic FontFamily[] FontLoader()\r\n\t\t{\r\n\t\t\t// TODO: filter SymbolFonts\r\n\t\t\treturn FontManager.Current.GetInstalledFontFamilyNames().Select(x =\u003E new FontFamily(x)).ToArray();\r\n\t\t}\r\n",
+      "StartLine": 104,
+      "EndLine": 110
+    },
+    {
+      "Id": 13,
+      "Type": "FIXME",
+      "File": "ILSpy.Core\\Options\\OptionsDialog.xaml.cs",
+      "Line": 51,
+      "Text": "Ideally, the export provider should be disposed when it\u0027s no longer needed.",
+      "Context": "#endif\r\n\t\t\t// These used to have [ImportMany(..., RequiredCreationPolicy = CreationPolicy.NonShared)], so they use their own\r\n\t\t\t// ExportProvider instance.\r\n\t\t\t// FIXME: Ideally, the export provider should be disposed when it\u0027s no longer needed.\r\n\t\t\tvar ep = App.ExportProviderFactory.CreateExportProvider();\r\n\t\t\tthis.optionPages = ep.GetExports\u003CIControl, IOptionsMetadata\u003E(\u0022OptionPages\u0022).ToArray();\r\n\t\t\tILSpySettings settings = ILSpySettings.Load();",
+      "StartLine": 48,
+      "EndLine": 54
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "ILSpy.Core\\Search\\SearchPane.xaml.cs",
+      "Line": 203,
+      "Text": "movefocus",
+      "Context": "\t\t{\r\n\t\t\tif (e.Key == Key.Down \u0026\u0026 Results.Count \u003E 0) {\r\n\t\t\t\te.Handled = true;\r\n                // TODO: movefocus\r\n\t\t\t\t//listBox.MoveFocus(new TraversalRequest(FocusNavigationDirection.First));\r\n\t\t\t\tlistBox.SelectedIndex = 0;\r\n\t\t\t}",
+      "StartLine": 200,
+      "EndLine": 206
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "ILSpy.Core\\TextView\\DecompilerTextView.xaml.cs",
+      "Line": 117,
+      "Text": "SearchPanel is automatically installed, but have to disable replace mode",
+      "Context": "\t\t\ttextEditor.ShowLineNumbers = true;\r\n\t\t\tDisplaySettingsPanel.CurrentDisplaySettings.PropertyChanged \u002B= CurrentDisplaySettings_PropertyChanged;\r\n\r\n\t\t\t// TODO: SearchPanel is automatically installed, but have to disable replace mode\r\n            // TemplateApplied \u002B= (s,e) =\u003E \r\n\t\t\t\r\n\t\t\tShowLineMargin();",
+      "StartLine": 114,
+      "EndLine": 120
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "ILSpy.Core\\TextView\\FoldingCommands.cs",
+      "Line": 82,
+      "Text": "or use Caret if position is not given?",
+      "Context": "\t\t\tFoldingManager foldingManager = context.TextView.FoldingManager;\r\n\t\t\tif (null == foldingManager)\r\n\t\t\t\treturn;\r\n\t\t\t// TODO: or use Caret if position is not given?\r\n\t\t\tvar posBox = context.Position;\r\n\t\t\tif (null == posBox)\r\n\t\t\t\treturn;",
+      "StartLine": 79,
+      "EndLine": 85
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "ILSpy.Core\\TreeNodes\\AssemblyListTreeNode.cs",
+      "Line": 126,
+      "Text": "show dialog",
+      "Context": "\t\t{\r\n\t\t\tif (file.EndsWith(\u0022.nupkg\u0022)) {\r\n\t\t\t\tLoadedNugetPackage package = new LoadedNugetPackage(file);\r\n\t\t\t\t// TODO: show dialog\r\n\t\t\t\t//var selectionDialog = new NugetPackageBrowserDialog(package);\r\n\t\t\t\t//selectionDialog.Owner = Application.Current.MainWindow;\r\n\t\t\t\t//if (await selectionDialog.ShowDialog\u003Cbool\u003E() != true)",
+      "StartLine": 123,
+      "EndLine": 129
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "ILSpy.Core\\TreeNodes\\AssemblyTreeNode.cs",
+      "Line": 89,
+      "Text": "AVALONIA: add inlines tooltip",
+      "Context": "\t\t\t\tif (LoadedAssembly.HasLoadError)\r\n\t\t\t\t\treturn \u0022Assembly could not be loaded. Click here for details.\u0022;\r\n\r\n                // TODO: AVALONIA: add inlines tooltip\r\n                //if (tooltip == null \u0026\u0026 LoadedAssembly.IsLoaded) {\r\n                //\ttooltip = new TextBlock();\r\n                //\tvar module = LoadedAssembly.GetPEFileOrNull();",
+      "StartLine": 86,
+      "EndLine": 92
+    },
+    {
+      "Id": 19,
+      "Type": "TODO",
+      "File": "ILSpy.Core\\Analyzers\\Builtin\\AttributeAppliedToAnalyzer.cs",
+      "Line": 38,
+      "Text": "DeclSecurity attributes are not supported.",
+      "Context": "            if (!(analyzedSymbol is ITypeDefinition attributeType))\r\n                return Array.Empty\u003CISymbol\u003E();\r\n            var scope = context.GetScopeOf(attributeType);\r\n            // TODO: DeclSecurity attributes are not supported.\r\n            if (!IsBuiltinAttribute(attributeType, out var knownAttribute))\r\n            {\r\n                return HandleCustomAttribute(attributeType, scope);",
+      "StartLine": 35,
+      "EndLine": 41
+    },
+    {
+      "Id": 20,
+      "Type": "TODO",
+      "File": "ILSpy.Core\\Analyzers\\TreeNodes\\AnalyzedEventTreeNode.cs",
+      "Line": 42,
+      "Text": "This way of formatting is not suitable for events which explicitly implement interfaces.",
+      "Context": "\r\n\t\tpublic override object Icon =\u003E EventTreeNode.GetIcon(analyzedEvent);\r\n\r\n\t\t// TODO: This way of formatting is not suitable for events which explicitly implement interfaces.\r\n\t\tpublic override object Text =\u003E prefix \u002B Language.EventToString(analyzedEvent, includeDeclaringTypeName: true, includeNamespace: false, includeNamespaceOfDeclaringTypeName: true);\r\n\r\n\t\tprotected override void LoadChildren()",
+      "StartLine": 39,
+      "EndLine": 45
+    },
+    {
+      "Id": 21,
+      "Type": "TODO",
+      "File": "ILSpy.Core\\Analyzers\\TreeNodes\\AnalyzedPropertyTreeNode.cs",
+      "Line": 40,
+      "Text": "This way of formatting is not suitable for properties which explicitly implement interfaces.",
+      "Context": "\r\n\t\tpublic override object Icon =\u003E PropertyTreeNode.GetIcon(analyzedProperty);\r\n\r\n\t\t// TODO: This way of formatting is not suitable for properties which explicitly implement interfaces.\r\n\t\tpublic override object Text =\u003E prefix \u002B Language.PropertyToString(analyzedProperty, includeNamespace: false, includeDeclaringTypeName: true, includeNamespaceOfDeclaringTypeName: true);\r\n\r\n\t\tprotected override void LoadChildren()",
+      "StartLine": 37,
+      "EndLine": 43
+    },
+    {
+      "Id": 22,
+      "Type": "TODO",
+      "File": "ILSpy.Core\\TreeNodes\\ResourceNodes\\IconResourceEntryNode.cs",
+      "Line": 28,
+      "Text": "support .ico bitmap frames",
+      "Context": "using Mono.Cecil;\r\nusing ICSharpCode.ILSpy.Properties;\r\n\r\n//TODO: support .ico bitmap frames\r\nnamespace ICSharpCode.ILSpy.TreeNodes\r\n{\r\n    //[Export(typeof(IResourceNodeFactory))]",
+      "StartLine": 25,
+      "EndLine": 31
+    },
+    {
+      "Id": 23,
+      "Type": "TODO",
+      "File": "ILSpy.Core\\TreeNodes\\ResourceNodes\\ImageListResourceEntryNode.cs",
+      "Line": 24,
+      "Text": "Support image list",
+      "Context": "using ICSharpCode.Decompiler;\r\nusing ICSharpCode.ILSpy.Properties;\r\n\r\n// TODO: Support image list\r\nnamespace ICSharpCode.ILSpy.TreeNodes\r\n{\r\n\t",
+      "StartLine": 21,
+      "EndLine": 27
+    }
+  ]
+}

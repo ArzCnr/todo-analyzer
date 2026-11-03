@@ -1,0 +1,165 @@
+{
+  "Project": "microsoft/CsWin32",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "src\\CsWin32Generator\\Program.cs",
+      "Line": 528,
+      "Text": "Consider making Generator.GetBannedAPIs or BannedAPIs public if needed",
+      "Context": "                try\r\n                {\r\n                    // Skip banned API check for now since it\u0027s not accessible\r\n                    // TODO: Consider making Generator.GetBannedAPIs or BannedAPIs public if needed\r\n                    if (name.EndsWith(\u0022.*\u0022, StringComparison.Ordinal))\r\n                    {\r\n                        string? moduleName = name.Substring(0, name.Length - 2);",
+      "StartLine": 525,
+      "EndLine": 531
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Windows.CsWin32\\Generator.cs",
+      "Line": 2122,
+      "Text": "",
+      "Context": "        string name = this.Reader.GetString(parameter.Name);\r\n        try\r\n        {\r\n            // TODO:\r\n            // * Notice [Out][RAIIFree] handle producing parameters. Can we make these provide SafeHandle\u0027s?\r\n            bool isReturnOrOutParam = parameter.SequenceNumber == 0 || (parameter.Attributes \u0026 ParameterAttributes.Out) == ParameterAttributes.Out;\r\n            TypeSyntaxAndMarshaling parameterTypeSyntax = parameterInfo.ToTypeSyntax(typeSettings, forElement, parameter.GetCustomAttributes().QualifyWith(this), parameter.Attributes);",
+      "StartLine": 2119,
+      "EndLine": 2125
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Windows.CsWin32\\Generator.FriendlyOverloads.cs",
+      "Line": 442,
+      "Text": "",
+      "Context": "            bool isComOutPtr = this.FindInteropDecorativeAttribute(paramAttributes, \u0022ComOutPtrAttribute\u0022) is not null;\r\n            bool isOut = isComOutPtr || (param.Attributes \u0026 ParameterAttributes.Out) == ParameterAttributes.Out;\r\n\r\n            // TODO:\r\n            // * Review double/triple pointer scenarios.\r\n            //   * Consider CredEnumerateA, which is a \u0022pointer to an array of pointers\u0022 (3-asterisks!). How does FriendlyAttribute improve this, if at all? The memory must be freed through another p/invoke.\r\n            ParameterSyntax externParam = parameters[paramIndex];",
+      "StartLine": 439,
+      "EndLine": 445
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Windows.CsWin32\\Generator.FriendlyOverloads.cs",
+      "Line": 502,
+      "Text": "",
+      "Context": "            IdentifierNameSyntax origName = IdentifierName(externParam.Identifier.ValueText);\r\n\r\n            bool isArray = false;\r\n            bool isNullTerminated = false; // TODO\r\n            bool isCountOfBytes = false;\r\n            short? countParamIndex = null;\r\n            int? countConst = null;",
+      "StartLine": 499,
+      "EndLine": 505
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Windows.CsWin32\\Generator.FriendlyOverloads.cs",
+      "Line": 820,
+      "Text": "add support for in/out size parameters. (e.g. RSGetViewports)",
+      "Context": "                IdentifierNameSyntax localName = IdentifierName(origName \u002B \u0022Local\u0022);\r\n                if (isArray)\r\n                {\r\n                    // TODO: add support for in/out size parameters. (e.g. RSGetViewports)\r\n                    // TODO: add support for lists of pointers via a generated pointer-wrapping struct (e.g. PSSetSamplers)\r\n                    if (!isPointerToPointer \u0026\u0026 TryHandleCountParam(elementType, nullableSource: true))\r\n                    {",
+      "StartLine": 817,
+      "EndLine": 823
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Windows.CsWin32\\Generator.FriendlyOverloads.cs",
+      "Line": 821,
+      "Text": "add support for lists of pointers via a generated pointer-wrapping struct (e.g. PSSetSamplers)",
+      "Context": "                if (isArray)\r\n                {\r\n                    // TODO: add support for in/out size parameters. (e.g. RSGetViewports)\r\n                    // TODO: add support for lists of pointers via a generated pointer-wrapping struct (e.g. PSSetSamplers)\r\n                    if (!isPointerToPointer \u0026\u0026 TryHandleCountParam(elementType, nullableSource: true))\r\n                    {\r\n                        // If we used a Span, we might also want to generate a struct helper.",
+      "StartLine": 818,
+      "EndLine": 824
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Windows.CsWin32\\Generator.FriendlyOverloads.cs",
+      "Line": 833,
+      "Text": "add support for lists of pointers via a generated pointer-wrapping struct",
+      "Context": "                    }\r\n                    else if (countConst.HasValue \u0026\u0026 !isPointerToPointer \u0026\u0026 this.canUseSpan \u0026\u0026 externParam.Type is PointerTypeSyntax)\r\n                    {\r\n                        // TODO: add support for lists of pointers via a generated pointer-wrapping struct\r\n                        signatureChanged = true;\r\n\r\n                        // Accept a span instead of a pointer.",
+      "StartLine": 830,
+      "EndLine": 836
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Windows.CsWin32\\Generator.Struct.cs",
+      "Line": 582,
+      "Text": "support for marshaling structs with arrays. For now emit Type_unmanaged**.",
+      "Context": "        {\r\n            if (this.useSourceGenerators)\r\n            {\r\n                // TODO: support for marshaling structs with arrays. For now emit Type_unmanaged**.\r\n                return (PointerType(ptr3.ElementType.ToTypeSyntax(typeSettings with { AllowMarshaling = false }, GeneratingElement.Field, null).Type), default(SyntaxList\u003CMemberDeclarationSyntax\u003E), marshalAs);\r\n            }\r\n            else",
+      "StartLine": 579,
+      "EndLine": 585
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Windows.CsWin32\\Generator.Struct.cs",
+      "Line": 593,
+      "Text": "support for marshaling structs with pointers to managed types. For now emit Type_unmanaged*.",
+      "Context": "\r\n        if (context.AllowMarshaling \u0026\u0026 this.useSourceGenerators \u0026\u0026 this.IsManagedType(fieldTypeHandleInfo))\r\n        {\r\n            // TODO: support for marshaling structs with pointers to managed types. For now emit Type_unmanaged*.\r\n            return (fieldTypeHandleInfo.ToTypeSyntax(typeSettings with { AllowMarshaling = false }, GeneratingElement.Field, null).Type, default(SyntaxList\u003CMemberDeclarationSyntax\u003E), marshalAs);\r\n        }\r\n",
+      "StartLine": 590,
+      "EndLine": 596
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Windows.CsWin32\\Generator.TypeDef.cs",
+      "Line": 74,
+      "Text": "",
+      "Context": "                }\r\n            }\r\n        }\r\n        else if (SpecialTypeDefNames.Contains(null!/*TODO*/))\r\n        {\r\n            return true;\r\n        }",
+      "StartLine": 71,
+      "EndLine": 77
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Windows.CsWin32\\PointerTypeHandleInfo.cs",
+      "Line": 79,
+      "Text": "We can generate a custom marshaler for this scenario",
+      "Context": "                // Source generators can\u0027t handle array of native delegates so generate as pointer.\r\n                if (elementTypeDetails.Type is FunctionPointerTypeSyntax)\r\n                {\r\n                    // TODO: We can generate a custom marshaler for this scenario\r\n                    return new TypeSyntaxAndMarshaling(PointerType(elementTypeDetails.Type));\r\n                }\r\n",
+      "StartLine": 76,
+      "EndLine": 82
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Windows.CsWin32\\SimpleSyntaxFactory.cs",
+      "Line": 125,
+      "Text": "fill in more properties to match the original",
+      "Context": "            return null;\r\n        }\r\n\r\n        // TODO: fill in more properties to match the original\r\n        return MarshalAs(\r\n            marshalAs.Value,\r\n            marshalAs.ArraySubType,",
+      "StartLine": 122,
+      "EndLine": 128
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "test\\GenerationSandbox.Tests\\BasicTests.cs",
+      "Line": 59,
+      "Text": "write code that sets/gets memory on the inner struct (e.g. videoStandard).",
+      "Context": "        DISPLAYCONFIG_VIDEO_SIGNAL_INFO i = default;\r\n        i.pixelRate = 5;\r\n\r\n        // TODO: write code that sets/gets memory on the inner struct (e.g. videoStandard).\r\n    }\r\n\r\n    ////[Fact]",
+      "StartLine": 56,
+      "EndLine": 62
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "test\\Microsoft.Windows.CsWin32.Tests\\COMTests.cs",
+      "Line": 1093,
+      "Text": "Check \u0022GetResourceAllocationInfo\u0022",
+      "Context": "\r\n        var methods = this.FindGeneratedMethod(\u0022GetSize\u0022);\r\n\r\n        // TODO: Check \u0022GetResourceAllocationInfo\u0022\r\n    }\r\n\r\n    /// \u003Csummary\u003E",
+      "StartLine": 1090,
+      "EndLine": 1096
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "test\\Microsoft.Windows.CsWin32.Tests\\InlineArrayTests.cs",
+      "Line": 21,
+      "Text": "we need to test",
+      "Context": "        this.compilation = this.starterCompilations[tfm];\r\n        this.generator = this.CreateGenerator(new GeneratorOptions { AllowMarshaling = allowMarshaling, MultiTargetingFriendlyAPIs = multitargetingAPIs });\r\n\r\n        // TODO we need to test\r\n        // another IEquatable primitive,\r\n        // a non-IEquatable primitive (e.g. IntPtr before .NET 5),\r\n        // and a custom managed.",
+      "StartLine": 18,
+      "EndLine": 24
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "test\\Microsoft.Windows.CsWin32.Tests\\InlineArrayTests.cs",
+      "Line": 25,
+      "Text": "code here",
+      "Context": "        // another IEquatable primitive,\r\n        // a non-IEquatable primitive (e.g. IntPtr before .NET 5),\r\n        // and a custom managed.\r\n        //// TODO: code here\r\n\r\n        Assert.True(this.generator.TryGenerate(api, CancellationToken.None));\r\n        this.CollectGeneratedCode(this.generator);",
+      "StartLine": 22,
+      "EndLine": 28
+    }
+  ]
+}

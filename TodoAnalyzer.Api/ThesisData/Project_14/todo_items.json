@@ -1,0 +1,135 @@
+{
+  "Project": "BililiveRecorder/BililiveRecorder",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "BililiveRecorder.Cli\\Program.cs",
+      "Line": 372,
+      "Text": "\u4FEE\u590D\u8FD9\u91CC Dispose \u4E4B\u540E\u4E0D\u4F1A\u505C\u6B62\u623F\u95F4\u7EE7\u7EED\u521D\u59CB\u5316",
+      "Context": "            finally\r\n            {\r\n                recorder?.Dispose();\r\n                // TODO \u4FEE\u590D\u8FD9\u91CC Dispose \u4E4B\u540E\u4E0D\u4F1A\u505C\u6B62\u623F\u95F4\u7EE7\u7EED\u521D\u59CB\u5316\r\n            }\r\n            await Task.Delay(1000 * 3).ConfigureAwait(false);\r\n            return 0;",
+      "StartLine": 369,
+      "EndLine": 375
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "BililiveRecorder.Core\\Recorder.cs",
+      "Line": 186,
+      "Text": "",
+      "Context": "                    _ = Task.Run(async () =\u003E await this.basicWebhookV2.SendStreamEndedAsync(new StreamEndedEventArgs(room)).ConfigureAwait(false));\r\n                }\r\n            }\r\n            // TODO\r\n            // throw new NotImplementedException();\r\n        }\r\n",
+      "StartLine": 183,
+      "EndLine": 189
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "BililiveRecorder.Web\\FakeRecorderForWeb.cs",
+      "Line": 45,
+      "Text": "dispose managed state (managed objects)",
+      "Context": "            {\r\n                if (disposing)\r\n                {\r\n                    // TODO: dispose managed state (managed objects)\r\n                }\r\n\r\n                // TODO: free unmanaged resources (unmanaged objects) and override finalizer",
+      "StartLine": 42,
+      "EndLine": 48
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "BililiveRecorder.Web\\FakeRecorderForWeb.cs",
+      "Line": 48,
+      "Text": "free unmanaged resources (unmanaged objects) and override finalizer",
+      "Context": "                    // TODO: dispose managed state (managed objects)\r\n                }\r\n\r\n                // TODO: free unmanaged resources (unmanaged objects) and override finalizer\r\n                // TODO: set large fields to null\r\n                this.disposedValue = true;\r\n            }",
+      "StartLine": 45,
+      "EndLine": 51
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "BililiveRecorder.Web\\FakeRecorderForWeb.cs",
+      "Line": 49,
+      "Text": "set large fields to null",
+      "Context": "                }\r\n\r\n                // TODO: free unmanaged resources (unmanaged objects) and override finalizer\r\n                // TODO: set large fields to null\r\n                this.disposedValue = true;\r\n            }\r\n        }",
+      "StartLine": 46,
+      "EndLine": 52
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "BililiveRecorder.Web\\FakeRecorderForWeb.cs",
+      "Line": 54,
+      "Text": "override finalizer only if \u0027Dispose(bool disposing)\u0027 has code to free unmanaged resources",
+      "Context": "            }\r\n        }\r\n\r\n        // // TODO: override finalizer only if \u0027Dispose(bool disposing)\u0027 has code to free unmanaged resources\r\n        // ~FakeRecorderForWeb()\r\n        // {\r\n        //     // Do not change this code. Put cleanup code in \u0027Dispose(bool disposing)\u0027 method",
+      "StartLine": 51,
+      "EndLine": 57
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "BililiveRecorder.Web\\Startup.cs",
+      "Line": 31,
+      "Text": "\u51CF\u5C11\u5F15\u7528\u7684\u4F9D\u8D56\u6570\u91CF",
+      "Context": "{\r\n    public class Startup\r\n    {\r\n        // TODO \u51CF\u5C11\u5F15\u7528\u7684\u4F9D\u8D56\u6570\u91CF\r\n\r\n        public Startup(IConfiguration configuration, IWebHostEnvironment environment)\r\n        {",
+      "StartLine": 28,
+      "EndLine": 34
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "BililiveRecorder.Web\\Startup.cs",
+      "Line": 50,
+      "Text": "\u6539 Optional\u003CT\u003E",
+      "Context": "            // GraphQL API \u4F7F\u7528 Newtonsoft.Json \u4F1A\u540C\u6B65\u8C03\u7528 System.IO.StreamReader.Peek\r\n            // \u6765\u6E90\u662F GraphQL.Server.Transports.AspNetCore.NewtonsoftJson.GraphQLRequestDeserializer.DeserializeFromJsonBodyAsync\r\n            // System.Text.Json \u4E0D\u4F7F\u7528\u6784\u9020\u51FD\u6570\u4F20\u5C5E\u6027\uFF0C\u6240\u4EE5\u65E0\u6CD5\u521B\u5EFA Optional\u003CT\u003E \uFF08\u9700\u8981\u52A0 attribute\uFF0C\u56DE\u5934\u6539\uFF09\r\n            // TODO \u6539 Optional\u003CT\u003E\r\n            services.Configure\u003CKestrelServerOptions\u003E(o =\u003E o.AllowSynchronousIO = true);\r\n\r\n            // \u5982\u679C IRecorder \u6CA1\u6709\u88AB\u6CE8\u518C\u8FC7\u624D\u4F1A\u6DFB\u52A0\uFF0C\u6A21\u62DF\u8C03\u8BD5\u7528",
+      "StartLine": 47,
+      "EndLine": 53
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "BililiveRecorder.Flv\\Writer\\FlvProcessingContextWriter.cs",
+      "Line": 50,
+      "Text": "disk speed detection",
+      "Context": "            if (this.state == WriterState.Invalid)\r\n                throw new InvalidOperationException(\u0022FlvProcessingContextWriter is in a invalid state.\u0022);\r\n\r\n            // TODO disk speed detection\r\n            //if (!await this.semaphoreSlim.WaitAsync(1000 * 5).ConfigureAwait(false))\r\n            //{\r\n            //    this.state = WriterState.Invalid;",
+      "StartLine": 47,
+      "EndLine": 53
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "BililiveRecorder.WPF\\Converters\\ClipEnabledToBooleanConverter.cs",
+      "Line": 13,
+      "Text": "fix me",
+      "Context": "        {\r\n            return false;\r\n            // return !(value is EnabledFeature v) || (EnabledFeature.RecordOnly != v);\r\n            // TODO fix me\r\n        }\r\n\r\n        public object ConvertBack(object value, Type targetType, object parameter, CultureInfo culture)",
+      "StartLine": 10,
+      "EndLine": 16
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "BililiveRecorder.WPF\\Pages\\RootPage.xaml.cs",
+      "Line": 33,
+      "Text": "",
+      "Context": "        private static readonly ILogger logger = Log.ForContext\u003CRootPage\u003E();\r\n\r\n        internal static string? CommandArgumentRecorderPath = null;\r\n        internal static bool CommandArgumentFirstRun = false; // TODO\r\n        internal static bool CommandArgumentAskPath = false;\r\n        internal static bool CommandArgumentHide = false;\r\n",
+      "StartLine": 30,
+      "EndLine": 36
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "BililiveRecorder.Core\\Scripting\\Runtime\\JintConsole.cs",
+      "Line": 91,
+      "Text": "Add call stack support",
+      "Context": "            return result;\r\n        }\r\n\r\n        // TODO: Add call stack support\r\n        // Workaround: use \u0060new Error().stack\u0060 in js side\r\n        // ref: https://github.com/sebastienros/jint/discussions/1115\r\n",
+      "StartLine": 88,
+      "EndLine": 94
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "BililiveRecorder.Flv\\Pipeline\\Rules\\HandleNewHeaderRule.cs",
+      "Line": 140,
+      "Text": "use memory provider",
+      "Context": "                DecideSplit(ref lastAudioHeader, ref currentAudioHeader, ref split_file);\r\n\r\n                if (currentVideoHeader != null)\r\n                    context.SessionItems[VIDEO_HEADER_KEY] = currentVideoHeader.Clone(); // TODO use memory provider\r\n                if (currentAudioHeader != null)\r\n                    context.SessionItems[AUDIO_HEADER_KEY] = currentAudioHeader.Clone();\r\n",
+      "StartLine": 137,
+      "EndLine": 143
+    }
+  ]
+}

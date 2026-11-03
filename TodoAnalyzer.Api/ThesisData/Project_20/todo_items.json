@@ -1,0 +1,335 @@
+{
+  "Project": "borisdj/EFCore.BulkExtensions",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "EFCore.BulkExtensions.Core\\DbContextBulkTransactionGraphUtil.cs",
+      "Line": 105,
+      "Text": "Fix the code to make it work for all situations (pull/1934)",
+      "Context": "                }\r\n\r\n                // We also have to set the foreign keys of potential dependents of owned types that are in the same table as this one\r\n                // TODO: Fix the code to make it work for all situations (pull/1934)\r\n                /*\r\n                foreach (var ng in graphNodesGroupedByType.Where(ng =\u003E\r\n                    context.DbContext.Model.FindEntityType(ng.Key) is { } entityType",
+      "StartLine": 102,
+      "EndLine": 108
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "EFCore.BulkExtensions.Core\\TableInfo.cs",
+      "Line": 230,
+      "Text": "Consider Hash",
+      "Context": "        {\r\n            // 8 chars of Guid as tableNameSufix to avoid same name collision with other tables\r\n            TempTableSufix \u002B= Guid.NewGuid().ToString()[..8];\r\n            // TODO Consider Hash                                                             \r\n        }\r\n        TempTableName = sourceTableName ?? $\u0022{TableName}{TempTableSufix}\u0022;\r\n",
+      "StartLine": 227,
+      "EndLine": 233
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "EFCore.BulkExtensions.Core\\TableInfo.cs",
+      "Line": 468,
+      "Text": "Does Shadow ForeignKey Property aways contain only one ForgeignKey?",
+      "Context": "\r\n            if (property.IsShadowProperty() \u0026\u0026 property.IsForeignKey())\r\n            {\r\n                // TODO: Does Shadow ForeignKey Property aways contain only one ForgeignKey? \r\n                var navigationProperty = property.GetContainingForeignKeys().FirstOrDefault()?.DependentToPrincipal?.PropertyInfo;\r\n                if (navigationProperty is not null)\r\n                {",
+      "StartLine": 465,
+      "EndLine": 471
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "EFCore.BulkExtensions.Core\\TableInfo.cs",
+      "Line": 595,
+      "Text": "Optimize",
+      "Context": "                }\r\n            }\r\n\r\n            if (HasOwnedTypes)  // Support owned entity property update. TODO: Optimize\r\n            {\r\n                foreach (var navigationProperty in OwnedRegularTypesDict.Values.ToList())\r\n                {",
+      "StartLine": 592,
+      "EndLine": 598
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "EFCore.BulkExtensions.Core\\TableInfo.cs",
+      "Line": 904,
+      "Text": "Consider making it Config-urable",
+      "Context": "    public static string GetUniquePropertyValues(object entity, List\u003Cstring\u003E propertiesNames, Dictionary\u003Cstring, FastProperty\u003E fastPropertyDict)\r\n    {\r\n        StringBuilder uniqueBuilder = new(1024);\r\n        string delimiter = \u0022_\u0022; // TODO: Consider making it Config-urable\r\n        foreach (var propertyName in propertiesNames)\r\n        {\r\n            var property = fastPropertyDict[propertyName].Get(entity);",
+      "StartLine": 901,
+      "EndLine": 907
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "EFCore.BulkExtensions.Core\\TableInfo.cs",
+      "Line": 980,
+      "Text": "change (issue 1027)",
+      "Context": "\r\n            existingEntitiesDict.TryGetValue(uniqueProperyValues, out T? existingEntity);\r\n            bool isPostgreSql = context.Database.ProviderName?.EndsWith(SqlType.PostgreSql.ToString(), StringComparison.InvariantCultureIgnoreCase) ?? false;\r\n            if (existingEntity == null \u0026\u0026 isPostgreSql \u0026\u0026 i \u003C existingEntities.Count \u0026\u0026 entities.Count() == existingEntities.Count) // \u0026\u0026 entities.Count == existingEntities.Count conf fix for READ. TODO change (issue 1027)\r\n            {\r\n                existingEntity = existingEntities.ElementAt(i); // TODO check if BinaryImport with COPY on Postgres preserves order\r\n            }",
+      "StartLine": 977,
+      "EndLine": 983
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "EFCore.BulkExtensions.Core\\TableInfo.cs",
+      "Line": 982,
+      "Text": "check if BinaryImport with COPY on Postgres preserves order",
+      "Context": "            bool isPostgreSql = context.Database.ProviderName?.EndsWith(SqlType.PostgreSql.ToString(), StringComparison.InvariantCultureIgnoreCase) ?? false;\r\n            if (existingEntity == null \u0026\u0026 isPostgreSql \u0026\u0026 i \u003C existingEntities.Count \u0026\u0026 entities.Count() == existingEntities.Count) // \u0026\u0026 entities.Count == existingEntities.Count conf fix for READ. TODO change (issue 1027)\r\n            {\r\n                existingEntity = existingEntities.ElementAt(i); // TODO check if BinaryImport with COPY on Postgres preserves order\r\n            }\r\n            if (existingEntity != null)\r\n            {",
+      "StartLine": 979,
+      "EndLine": 985
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "EFCore.BulkExtensions.Core\\TableInfo.cs",
+      "Line": 995,
+      "Text": "Shadow FK property update",
+      "Context": "                    }\r\n                    else\r\n                    {\r\n                        //TODO: Shadow FK property update\r\n                    }\r\n                }\r\n            }",
+      "StartLine": 992,
+      "EndLine": 998
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "EFCore.BulkExtensions.Core\\TableInfo.cs",
+      "Line": 1122,
+      "Text": "Consider removing",
+      "Context": "            var compiled = EF.CompileQuery(expression); // instead using Compiled queries\r\n            existingEntities = compiled(context).ToList();\r\n        }\r\n        else // TODO: Consider removing\r\n        {\r\n            Expression\u003CFunc\u003CDbContext, IEnumerable\u003E\u003E expression = GetQueryExpression(type, sqlSelect, false);\r\n            var compiled = EF.CompileQuery(expression); // instead using Compiled queries",
+      "StartLine": 1119,
+      "EndLine": 1125
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "EFCore.BulkExtensions.Tests\\EFCoreBulkTest.cs",
+      "Line": 345,
+      "Text": "Custom UpdateBy column not working",
+      "Context": "        context.BulkUpdate(entities3);\r\n        Assert.Equal(\u0022UPDATED\u0022, context.Items.Where(a =\u003E a.Name == \u0022Name 1\u0022).AsNoTracking().FirstOrDefault()?.Description);\r\n\r\n        // TODO Custom UpdateBy column not working\r\n        entities4.AddRange(context.Items.Where(a =\u003E a.ItemId \u003E= 3 \u0026\u0026 a.ItemId \u003C= 4).AsNoTracking());\r\n        foreach (var entity in entities4)\r\n        {",
+      "StartLine": 342,
+      "EndLine": 348
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "EFCore.BulkExtensions.Tests\\EFCoreBulkTestAtypical.cs",
+      "Line": 568,
+      "Text": "",
+      "Context": "        }\r\n        else\r\n        {\r\n            //context.ChangeLogs.BatchDelete(); // TODO\r\n            context.BulkDelete(context.ChangeLogs.ToList());\r\n        }\r\n",
+      "StartLine": 565,
+      "EndLine": 571
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "EFCore.BulkExtensions.Tests\\EFCoreBulkTestAtypical.cs",
+      "Line": 641,
+      "Text": "",
+      "Context": "        }\r\n        else\r\n        {\r\n            //context.ChangeLogs.BatchDelete(); // TODO\r\n            context.BulkDelete(context.ChangeLogs.ToList());\r\n        }\r\n",
+      "StartLine": 638,
+      "EndLine": 644
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "EFCore.BulkExtensions.Tests\\EFCoreBulkTestAtypical.cs",
+      "Line": 700,
+      "Text": "",
+      "Context": "        }\r\n        else\r\n        {\r\n            //context.ChangeLogs.BatchDelete(); // TODO\r\n            context.BulkDelete(context.ItemLinks.ToList());\r\n        }\r\n        //context.BulkDelete(context.Items.ToList()); // On table with FK Truncate does not work",
+      "StartLine": 697,
+      "EndLine": 703
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "EFCore.BulkExtensions.Tests\\TestContext.cs",
+      "Line": 376,
+      "Text": "add new test",
+      "Context": "        // [Timestamp] alternative:\r\n        //modelBuilder.Entity\u003CDocument\u003E().Property(x =\u003E x.RowVersion).HasColumnType(\u0022timestamp\u0022).ValueGeneratedOnAddOrUpdate().HasConversion(new NumberToBytesConverter\u003Culong\u003E()).IsConcurrencyToken();\r\n\r\n        //modelBuilder.Entity\u003CItem\u003E().HasQueryFilter(p =\u003E p.Description != \u00221234\u0022); // For testing Global Filter // TODO add new test\r\n    }\r\n}\r\n",
+      "StartLine": 373,
+      "EndLine": 379
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "EFCore.BulkExtensions.Core\\Batch\\BatchUtil.cs",
+      "Line": 488,
+      "Text": "I believe the EF query builder inserts constant expressions directly into the SQL.",
+      "Context": "\r\n        if (expression is ConstantExpression constantExpression)\r\n        {\r\n            // TODO: I believe the EF query builder inserts constant expressions directly into the SQL.\r\n            // This should probably match that behavior for the update body\r\n            AddSqlParameter(context, sqlColumns, sqlParameters, rootTypeTableInfo, columnName, constantExpression.Value);\r\n            return;",
+      "StartLine": 485,
+      "EndLine": 491
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "EFCore.BulkExtensions.Core\\SqlAdapters\\SqlQueryBuilder.cs",
+      "Line": 69,
+      "Text": "(optionaly) if CalculateStats = True but SetOutputIdentity = False then Columns could be ommited from Create and from MergeOutput",
+      "Context": "    /// \u003Creturns\u003E\u003C/returns\u003E\r\n    public virtual string CreateTableCopy(string existingTableName, string newTableName, TableInfo tableInfo, bool isOutputTable = false)\r\n    {\r\n        // TODO: (optionaly) if CalculateStats = True but SetOutputIdentity = False then Columns could be ommited from Create and from MergeOutput\r\n        List\u003Cstring\u003E columnsNames = (isOutputTable ? tableInfo.OutputPropertyColumnNamesDict\r\n                                                   : tableInfo.PropertyColumnNamesDict\r\n                                                   ).Values.ToList();",
+      "StartLine": 66,
+      "EndLine": 72
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "EFCore.BulkExtensions.Core\\Util\\GenericsHelpers.cs",
+      "Line": 44,
+      "Text": "Check all options(ComputedAndDefaultValuesTest) and consider optimisation",
+      "Context": "\r\n    internal static IEnumerable\u003Cstring\u003E? GetPropertiesWithDefaultValue\u003CT\u003E(this IEnumerable\u003CT\u003E values, Type type, TableInfo tableInfo) where T : class\r\n    {\r\n        //var result = values.SelectMany(x =\u003E x.GetPropertiesDefaultValue(type)).ToList().Distinct(); // TODO: Check all options(ComputedAndDefaultValuesTest) and consider optimisation\r\n        var result = values.FirstOrDefault()?.GetPropertiesDefaultValue(type, tableInfo)?.Distinct();\r\n        return result;\r\n    }",
+      "StartLine": 41,
+      "EndLine": 47
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "EFCore.BulkExtensions.Core\\Util\\GraphUtil.cs",
+      "Line": 114,
+      "Text": "Fix the code to make it work for all situations {also in class DbContextBulkTransactionGraphUtil} (pull/1934)",
+      "Context": "            nestedDependency.Dependents.Add((graphEntity, navigation.Inverse ?? navigation));\r\n        }\r\n        //if (!navigation.IsOnDependent)\r\n        // TODO: Fix the code to make it work for all situations {also in class DbContextBulkTransactionGraphUtil} (pull/1934)\r\n        else\r\n        {\r\n            graphDependency.Dependents.Add((navigationValue, navigation));",
+      "StartLine": 111,
+      "EndLine": 117
+    },
+    {
+      "Id": 19,
+      "Type": "TODO",
+      "File": "EFCore.BulkExtensions.GBase\\SqlAdapters\\GBase\\GBaseAdapter.cs",
+      "Line": 70,
+      "Text": "use OneByOne mode to make it strong.",
+      "Context": "\r\n            bool insertOneByOne = false;\r\n            var command = GetGBaseCommand(context, type, entities, tableInfo, connection, transaction);\r\n            // TODO: use OneByOne mode to make it strong.\r\n            foreach (GbsParameter param in command.Parameters)\r\n            {\r\n                if (param.GbsType == GbsType.Guid)",
+      "StartLine": 67,
+      "EndLine": 73
+    },
+    {
+      "Id": 20,
+      "Type": "TODO",
+      "File": "EFCore.BulkExtensions.GBase\\SqlAdapters\\GBase\\GBaseAdapter.cs",
+      "Line": 841,
+      "Text": "change IF clause to check for NavigationProperties, optimise, integrate with same code segment from LoadData method",
+      "Context": "            }\r\n            if (!isShadowProperty)\r\n            {\r\n                if (propertyColumn.Key.Contains(\u0027.\u0027)) // ToDo: change IF clause to check for NavigationProperties, optimise, integrate with same code segment from LoadData method\r\n                {\r\n                    var ownedPropertyNameList = propertyColumn.Key.Split(\u0027.\u0027);\r\n                    var ownedPropertyName = ownedPropertyNameList[0];",
+      "StartLine": 838,
+      "EndLine": 844
+    },
+    {
+      "Id": 21,
+      "Type": "TODO",
+      "File": "EFCore.BulkExtensions.GBase\\SqlAdapters\\GBase\\GBaseAdapter.cs",
+      "Line": 881,
+      "Text": "change IF clause to check for NavigationProperties, optimise, integrate with same code segment from LoadData method",
+      "Context": "            }\r\n            if (!isShadowProperty)\r\n            {\r\n                if (propertyColumn.Key.Contains(\u0027.\u0027)) // ToDo: change IF clause to check for NavigationProperties, optimise, integrate with same code segment from LoadData method\r\n                {\r\n                    var ownedPropertyNameList = propertyColumn.Key.Split(\u0027.\u0027);\r\n                    var ownedPropertyName = ownedPropertyNameList[0];",
+      "StartLine": 878,
+      "EndLine": 884
+    },
+    {
+      "Id": 22,
+      "Type": "TODO",
+      "File": "EFCore.BulkExtensions.GBase\\SqlAdapters\\GBase\\GBaseAdapter.cs",
+      "Line": 1189,
+      "Text": "Check if can be optimized",
+      "Context": "\r\n                    columnsDict[columnName] = propertyValue == null\r\n                        ? null\r\n                        : foreignKeyShadowProperty.FindFirstPrincipal()?.PropertyInfo?.GetValue(propertyValue); // TODO Check if can be optimized\r\n                }\r\n                else if (entityNavigationOwnedDict.ContainsKey(property.Name) \u0026\u0026 !tableInfo.LoadOnlyPKColumn)\r\n                {",
+      "StartLine": 1186,
+      "EndLine": 1192
+    },
+    {
+      "Id": 23,
+      "Type": "TODO",
+      "File": "EFCore.BulkExtensions.MySql\\SqlAdapters\\MySql\\MySqlAdapter.cs",
+      "Line": 696,
+      "Text": "Hamdling special types",
+      "Context": "                    propertyValue = tableInfo.ConvertibleColumnConverterDict[columnName].ConvertToProvider.Invoke(propertyValue);\r\n                }\r\n\r\n                //TODO: Hamdling special types\r\n\r\n                if (tableInfo.HasSpatialType \u0026\u0026 propertyValue is Geometry geometryValue)\r\n                {",
+      "StartLine": 693,
+      "EndLine": 699
+    },
+    {
+      "Id": 24,
+      "Type": "TODO",
+      "File": "EFCore.BulkExtensions.MySql\\SqlAdapters\\MySql\\MySqlAdapter.cs",
+      "Line": 717,
+      "Text": "Try to optimize",
+      "Context": "                    {\r\n                        continue; // BulkRead\r\n                    };\r\n                    columnsDict[columnName] = propertyValue != null ? foreignKeyShadowProperty.FindFirstPrincipal()?.PropertyInfo?.GetValue(propertyValue) // TODO Try to optimize\r\n                                                                    : propertyValue;\r\n                }\r\n                else if (entityNavigationOwnedDict.ContainsKey(property.Name) \u0026\u0026 !tableInfo.LoadOnlyPKColumn)",
+      "StartLine": 714,
+      "EndLine": 720
+    },
+    {
+      "Id": 25,
+      "Type": "TODO",
+      "File": "EFCore.BulkExtensions.MySql\\SqlAdapters\\MySql\\MySqlQueryBuilder.cs",
+      "Line": 209,
+      "Text": "When Column is string without defined max length, it should be UNIQUE (\u0060Name\u0060(255)); otherwise exception: BLOB/TEXT column \u0027Name\u0027 used in key specification without a key length\u0027",
+      "Context": "        var uniqueConstrainName = GetUniqueConstrainName(tableInfo);\r\n\r\n        var uniqueColumnNames = tableInfo.PrimaryKeysPropertyColumnNameDict.Values.ToList();\r\n        var uniqueColumnNamesComma = string.Join(\u0022,\u0022, uniqueColumnNames); // TODO When Column is string without defined max length, it should be UNIQUE (\u0060Name\u0060(255)); otherwise exception: BLOB/TEXT column \u0027Name\u0027 used in key specification without a key length\u0027\r\n        uniqueColumnNamesComma = \u0022\u0060\u0022 \u002B uniqueColumnNamesComma;\r\n        uniqueColumnNamesComma = uniqueColumnNamesComma.Replace(\u0022,\u0022, \u0022\u0060, \u0060\u0022);\r\n        var uniqueColumnNamesFormated = uniqueColumnNamesComma.TrimEnd(\u0027,\u0027);",
+      "StartLine": 206,
+      "EndLine": 212
+    },
+    {
+      "Id": 26,
+      "Type": "TODO",
+      "File": "EFCore.BulkExtensions.Oracle\\SqlAdapters\\Oracle\\OracleAdapter.cs",
+      "Line": 585,
+      "Text": "Try to optimize",
+      "Context": "                        continue; // BulkRead\r\n                    };\r\n                    columnsDict[columnName] = propertyValue != null ? \r\n                        foreignKeyShadowProperty.FindFirstPrincipal()?.PropertyInfo?.GetValue(propertyValue) // TODO Try to optimize\r\n                        : propertyValue;\r\n                }\r\n                else if (entityNavigationOwnedDict.ContainsKey(property.Name) \u0026\u0026 !tableInfo.LoadOnlyPKColumn)",
+      "StartLine": 582,
+      "EndLine": 588
+    },
+    {
+      "Id": 27,
+      "Type": "TODO",
+      "File": "EFCore.BulkExtensions.Oracle\\SqlAdapters\\Oracle\\OracleQueryBuilder.cs",
+      "Line": 229,
+      "Text": "When Column is string without defined max length, it should be UNIQUE (\u0060Name\u0060(255)); otherwise exception: BLOB/TEXT column \u0027Name\u0027 used in key specification without a key length\u0027",
+      "Context": "        var uniqueConstrainName = GetUniqueConstrainName(tableInfo);\r\n\r\n        var uniqueColumnNames = tableInfo.PrimaryKeysPropertyColumnNameDict.Values.ToList();\r\n        var uniqueColumnNamesComma = string.Join(\u0022,\u0022, uniqueColumnNames); // TODO When Column is string without defined max length, it should be UNIQUE (\u0060Name\u0060(255)); otherwise exception: BLOB/TEXT column \u0027Name\u0027 used in key specification without a key length\u0027\r\n        uniqueColumnNamesComma \u002B= uniqueColumnNamesComma;\r\n        //uniqueColumnNamesComma \u002B= uniqueColumnNamesComma.Replace(\u0022,\u0022, \u0022\u0060, \u0060\u0022);\r\n        var uniqueColumnNamesFormated = uniqueColumnNamesComma.TrimEnd(\u0027,\u0027);",
+      "StartLine": 226,
+      "EndLine": 232
+    },
+    {
+      "Id": 28,
+      "Type": "TODO",
+      "File": "EFCore.BulkExtensions.PostgreSql\\SqlAdapters\\PostgreSql\\PostgreSqlAdapter.cs",
+      "Line": 87,
+      "Text": "Try get JSON options from connection (fallback to default), then serialize to JSON manually",
+      "Context": "                    // User should configure JSON options on NpgsqlDataSourceBuilder\r\n                    // See: https://www.npgsql.org/doc/types/json.html?tabs=datasource#poco-mapping\r\n                    \r\n                    // TODO: Try get JSON options from connection (fallback to default), then serialize to JSON manually\r\n                    // However it doesn\u0027t seem to be possible to get the JsonSerializerSettings from the connection currently.\r\n                    var columnType = tableInfo.OwnedJsonTypesDict.ContainsKey(propertyColumnName) \r\n                        ? \u0022jsonb\u0022 ",
+      "StartLine": 84,
+      "EndLine": 90
+    },
+    {
+      "Id": 29,
+      "Type": "TODO",
+      "File": "EFCore.BulkExtensions.Sqlite\\SqlAdapters\\Sqlite\\SqliteAdapter.cs",
+      "Line": 431,
+      "Text": "change IF clause to check for NavigationProperties, optimise, integrate with same code segment from LoadData method",
+      "Context": "            object? value = null;\r\n            if (!isShadowProperty)\r\n            {\r\n                if (propertyColumn.Key.Contains(\u0027.\u0027)) // ToDo: change IF clause to check for NavigationProperties, optimise, integrate with same code segment from LoadData method\r\n                {\r\n                    var ownedPropertyNameList = propertyColumn.Key.Split(\u0027.\u0027);\r\n                    var ownedPropertyName = ownedPropertyNameList[0];",
+      "StartLine": 428,
+      "EndLine": 434
+    },
+    {
+      "Id": 30,
+      "Type": "TODO",
+      "File": "EFCore.BulkExtensions.SqlServer\\SqlAdapters\\SqlServer\\SqlServerAdapter.cs",
+      "Line": 343,
+      "Text": "Consider refactor and integrate with TimeStampPropertyName, also check for Calculated props.",
+      "Context": "\r\n            var sqlSelectJoinTable = SqlQueryBuilder.SelectJoinTable(tableInfo);\r\n\r\n            tableInfo.PropertyColumnNamesDict = previousPropertyColumnNamesDict; // TODO Consider refactor and integrate with TimeStampPropertyName, also check for Calculated props.\r\n                                                                                 // Output only PropertisToInclude and for getting Id with SetOutputIdentity\r\n            if (tableInfo.TimeStampPropertyName != null \u0026\u0026 !tableInfo.PropertyColumnNamesDict.ContainsKey(tableInfo.TimeStampPropertyName) \u0026\u0026 tableInfo.TimeStampColumnName is not null)\r\n            {",
+      "StartLine": 340,
+      "EndLine": 346
+    },
+    {
+      "Id": 31,
+      "Type": "TODO",
+      "File": "EFCore.BulkExtensions.SqlServer\\SqlAdapters\\SqlServer\\SqlServerAdapter.cs",
+      "Line": 795,
+      "Text": "Check if can be optimized",
+      "Context": "                    };\r\n                    columnsDict[columnName] = propertyValue == null\r\n                        ? null\r\n                        : foreignKeyShadowProperty.FindFirstPrincipal()?.PropertyInfo?.GetValue(propertyValue); // TODO Check if can be optimized\r\n                }\r\n                else if (entityNavigationOwnedDict.ContainsKey(property.Name) \u0026\u0026 !tableInfo.OwnedJsonTypesDict.ContainsKey(property.Name) \u0026\u0026 !tableInfo.LoadOnlyPKColumn)\r\n                {",
+      "StartLine": 792,
+      "EndLine": 798
+    },
+    {
+      "Id": 32,
+      "Type": "TODO",
+      "File": "EFCore.BulkExtensions.SqlServer\\SqlAdapters\\SqlServer\\SqlServerAdapter.cs",
+      "Line": 845,
+      "Text": "if Diff",
+      "Context": "                         tableInfo.BulkConfig.OperationType != OperationType.Read \u0026\u0026\r\n                        !tableInfo.LoadOnlyPKColumn)\r\n                {\r\n                    var columnName = property.Name; // TODO if Diff\r\n                    var jsonPropertyValue = tableInfo.FastPropertyDict[columnName].Get(entity!);\r\n                    columnsDict[columnName] = (jsonPropertyValue is null) ? null : System.Text.Json.JsonSerializer.Serialize(jsonPropertyValue);\r\n                }",
+      "StartLine": 842,
+      "EndLine": 848
+    },
+    {
+      "Id": 33,
+      "Type": "TODO",
+      "File": "EFCore.BulkExtensions.SqlServer\\SqlAdapters\\SqlServer\\SqlServerAdapter.cs",
+      "Line": 851,
+      "Text": "change for regular Shadow props to work even without this config",
+      "Context": "                }\r\n            }\r\n\r\n            if (tableInfo.BulkConfig.EnableShadowProperties) // TODO change for regular Shadow props to work even without this config\r\n            {\r\n                foreach (var shadowPropertyName in shadowPropertyColumnNamesDict.Keys)\r\n                {",
+      "StartLine": 848,
+      "EndLine": 854
+    }
+  ]
+}

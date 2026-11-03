@@ -1,0 +1,185 @@
+{
+  "Project": "de4dot/de4dot",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "de4dot.blocks\\Blocks.cs",
+      "Line": 209,
+      "Text": "Send this message to the log",
+      "Context": "\t\t\t\t\tscopeBlock.RepartitionBlocks();\r\n\t\t\t\t}\r\n\t\t\t\tcatch (NullReferenceException) {\r\n\t\t\t\t\t//TODO: Send this message to the log\r\n\t\t\t\t\tConsole.WriteLine(\u0022Null ref exception! Invalid metadata token in code? Method: {0:X8}: {1}\u0022, method.MDToken.Raw, method.FullName);\r\n\t\t\t\t\treturn;\r\n\t\t\t\t}",
+      "StartLine": 206,
+      "EndLine": 212
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "de4dot.code\\AssemblyResolver.cs",
+      "Line": 51,
+      "Text": "cache.Clear();",
+      "Context": "\t\t}\r\n\r\n\t\tpublic void ClearAll() {\r\n\t\t\t//TODO: cache.Clear();\r\n\t\t\t//TODO: resetSearchPaths();\r\n\t\t}\r\n",
+      "StartLine": 48,
+      "EndLine": 54
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "de4dot.code\\AssemblyResolver.cs",
+      "Line": 52,
+      "Text": "resetSearchPaths();",
+      "Context": "\r\n\t\tpublic void ClearAll() {\r\n\t\t\t//TODO: cache.Clear();\r\n\t\t\t//TODO: resetSearchPaths();\r\n\t\t}\r\n\r\n\t\tstatic void AddOtherSearchPaths(IList\u003Cstring\u003E paths) {",
+      "StartLine": 49,
+      "EndLine": 55
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "AssemblyData\\methodsrewriter\\CodeGenerator.cs",
+      "Line": 316,
+      "Text": "",
+      "Context": "\t\t\t\tilg.Emit(opcode, checked((byte)((IVariable)instr.Operand).Index));\r\n\t\t\t\tbreak;\r\n\r\n\t\t\tcase OperandType.InlineSig:\t//TODO:\r\n\t\t\tdefault:\r\n\t\t\t\tthrow new ApplicationException($\u0022Unknown OperandType {instr.OpCode.OperandType}\u0022);\r\n\t\t\t}",
+      "StartLine": 313,
+      "EndLine": 319
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "AssemblyData\\methodsrewriter\\MModule.cs",
+      "Line": 119,
+      "Text": "Use module.GetMethod(token) to get .cctor method",
+      "Context": "\t\t\tforeach (var m in module.GetMethods(flags))\r\n\t\t\t\ttmpTokenToGlobalMethod[m.MetadataToken] = m;\r\n\t\t\tforeach (var m in moduleType.Methods) {\r\n\t\t\t\tif (m.Name == \u0022.cctor\u0022)\t//TODO: Use module.GetMethod(token) to get .cctor method\r\n\t\t\t\t\tcontinue;\r\n\t\t\t\tvar token = (int)m.MDToken.Raw;\r\n\t\t\t\ttokenToGlobalMethod[token] = new MMethod(tmpTokenToGlobalMethod[token], m);",
+      "StartLine": 116,
+      "EndLine": 122
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "de4dot.blocks\\cflow\\Real8Value.cs",
+      "Line": 135,
+      "Text": "",
+      "Context": "\t\t\treturn Bool3.Unknown;\r\n\t\t}\r\n\r\n\t\tpublic static Bool3 CompareGt_Un(Real8Value a, Real8Value b) =\u003E Bool3.Unknown;//TODO:\r\n\r\n\t\tpublic static Bool3 CompareGe(Real8Value a, Real8Value b) {\r\n\t\t\tif (a.IsValid \u0026\u0026 b.IsValid)",
+      "StartLine": 132,
+      "EndLine": 138
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "de4dot.blocks\\cflow\\Real8Value.cs",
+      "Line": 143,
+      "Text": "",
+      "Context": "\t\t\treturn Bool3.Unknown;\r\n\t\t}\r\n\r\n\t\tpublic static Bool3 CompareGe_Un(Real8Value a, Real8Value b) =\u003E Bool3.Unknown;//TODO:\r\n\r\n\t\tpublic static Bool3 CompareLe(Real8Value a, Real8Value b) {\r\n\t\t\tif (a.IsValid \u0026\u0026 b.IsValid)",
+      "StartLine": 140,
+      "EndLine": 146
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "de4dot.blocks\\cflow\\Real8Value.cs",
+      "Line": 151,
+      "Text": "",
+      "Context": "\t\t\treturn Bool3.Unknown;\r\n\t\t}\r\n\r\n\t\tpublic static Bool3 CompareLe_Un(Real8Value a, Real8Value b) =\u003E Bool3.Unknown;//TODO:\r\n\r\n\t\tpublic static Bool3 CompareLt(Real8Value a, Real8Value b) {\r\n\t\t\tif (a.IsValid \u0026\u0026 b.IsValid)",
+      "StartLine": 148,
+      "EndLine": 154
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "de4dot.blocks\\cflow\\Real8Value.cs",
+      "Line": 159,
+      "Text": "",
+      "Context": "\t\t\treturn Bool3.Unknown;\r\n\t\t}\r\n\r\n\t\tpublic static Bool3 CompareLt_Un(Real8Value a, Real8Value b) =\u003E Bool3.Unknown;//TODO:\r\n\t\tpublic static Bool3 CompareTrue(Real8Value a) =\u003E Bool3.Unknown;\r\n\t\tpublic static Bool3 CompareFalse(Real8Value a) =\u003E Bool3.Unknown;\r\n",
+      "StartLine": 156,
+      "EndLine": 162
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "de4dot.code\\deobfuscators\\TypesRestorer.cs",
+      "Line": 338,
+      "Text": "For better results, these should be checked:",
+      "Context": "\t\t\t\t\tAddMethodArgType(method, GetParameter(methodParams, pushedArgs.GetEnd(0)), instr.Operand as IField);\r\n\t\t\t\t\tbreak;\r\n\r\n\t\t\t\t//TODO: For better results, these should be checked:\r\n\t\t\t\tcase Code.Starg:\r\n\t\t\t\tcase Code.Starg_S:\r\n",
+      "StartLine": 335,
+      "EndLine": 341
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "de4dot.code\\deobfuscators\\TypesRestorer.cs",
+      "Line": 580,
+      "Text": "Return false for now. We don\u0027t know whether the Var is a Var in",
+      "Context": "\r\n\t\t\t\tcase ElementType.Var:\r\n\t\t\t\tcase ElementType.MVar:\r\n\t\t\t\t\t// TODO: Return false for now. We don\u0027t know whether the Var is a Var in\r\n\t\t\t\t\t// this type or from some other type.\r\n\t\t\t\t\treturn false;\r\n",
+      "StartLine": 577,
+      "EndLine": 583
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "de4dot.code\\deobfuscators\\TypesRestorer.cs",
+      "Line": 614,
+      "Text": "",
+      "Context": "\t\t\t\treturn b;\r\n\t\t\tif (DotNetUtils.IsDelegate(b) \u0026\u0026 DotNetUtils.DerivesFromDelegate(module.Find(a.ToTypeDefOrRef())))\r\n\t\t\t\treturn a;\r\n\t\t\treturn null;\t//TODO:\r\n\t\t}\r\n\t}\r\n",
+      "StartLine": 611,
+      "EndLine": 617
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "de4dot.code\\deobfuscators\\Confuser\\ConstantsDecrypterV18.cs",
+      "Line": 770,
+      "Text": "Only remove its code",
+      "Context": "\t\t\tif (installMethod == null)\r\n\t\t\t\treturn;\r\n\r\n\t\t\t//TODO: Only remove its code\r\n\t\t\tinstallMethod.Body.Instructions.Clear();\r\n\t\t\tinstallMethod.Body.Instructions.Add(Instruction.Create(OpCodes.Ret));\r\n\t\t}",
+      "StartLine": 767,
+      "EndLine": 773
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "de4dot.code\\deobfuscators\\Agile_NET\\vm\\CilOperandInstructionRestorer.cs",
+      "Line": 70,
+      "Text": "Ldelem",
+      "Context": "\t\t\t\t\t\tcase ElementType.R4: newOpCode = OpCodes.Ldelem_R4; break;\r\n\t\t\t\t\t\tcase ElementType.R8: newOpCode = OpCodes.Ldelem_R8; break;\r\n\t\t\t\t\t\tdefault:             newOpCode = OpCodes.Ldelem_Ref; break;\r\n\t\t\t\t\t\t//TODO: Ldelem\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t}\r\n\t\t\t\t\tbreak;",
+      "StartLine": 67,
+      "EndLine": 73
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "de4dot.code\\deobfuscators\\Agile_NET\\vm\\CilOperandInstructionRestorer.cs",
+      "Line": 99,
+      "Text": "Stelem",
+      "Context": "\t\t\t\t\t\tcase ElementType.R4: newOpCode = OpCodes.Stelem_R4; break;\r\n\t\t\t\t\t\tcase ElementType.R8: newOpCode = OpCodes.Stelem_R8; break;\r\n\t\t\t\t\t\tdefault: newOpCode = OpCodes.Stelem_Ref; break;\r\n\t\t\t\t\t\t//TODO: Stelem\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t}\r\n\t\t\t\t\tbreak;",
+      "StartLine": 96,
+      "EndLine": 102
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "de4dot.code\\deobfuscators\\dotNET_Reactor\\v4\\EncryptedResource.cs",
+      "Line": 448,
+      "Text": "Support re-encryption",
+      "Context": "\t\t\t}\r\n\r\n\t\t\tpublic byte[] Encrypt(byte[] data) {\r\n\t\t\t\t//TODO: Support re-encryption\r\n\t\t\t\tLogger.e(\u0022Re-encryption is not supported. Assembly will probably crash at runtime.\u0022);\r\n\t\t\t\treturn (byte[])data.Clone();\r\n\t\t\t}",
+      "StartLine": 445,
+      "EndLine": 451
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "de4dot.code\\deobfuscators\\dotNET_Reactor\\v4\\MethodsDecrypter.cs",
+      "Line": 63,
+      "Text": "Not in unknown DNR version with jitter support",
+      "Context": "\t\tpublic void Find() {\r\n\t\t\tvar additionalTypes = new string[] {\r\n\t\t\t\t\u0022System.IntPtr\u0022,\r\n//\t\t\t\t\u0022System.Reflection.Assembly\u0022,\t\t//TODO: Not in unknown DNR version with jitter support\r\n\t\t\t};\r\n\t\t\tvar checkedMethods = new Dictionary\u003CIMethod, bool\u003E(MethodEqualityComparer.CompareDeclaringTypes);\r\n\t\t\tvar callCounter = new CallCounter();",
+      "StartLine": 60,
+      "EndLine": 66
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "de4dot.code\\SharpZipLib\\Zip\\Compression\\Inflater.cs",
+      "Line": 888,
+      "Text": "This should be a long?",
+      "Context": "\t\t/// The number of bytes of the input which have not been processed.\r\n\t\t/// \u003C/returns\u003E\r\n\t\tpublic int RemainingInput {\r\n\t\t\t// TODO: This should be a long?\r\n\t\t\tget {\r\n\t\t\t\treturn input.AvailableBytes;\r\n\t\t\t}",
+      "StartLine": 885,
+      "EndLine": 891
+    }
+  ]
+}

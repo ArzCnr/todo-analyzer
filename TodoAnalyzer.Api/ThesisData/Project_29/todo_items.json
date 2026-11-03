@@ -1,0 +1,155 @@
+{
+  "Project": "Unity-Technologies/VolumetricLighting",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "Assets\\AreaLight\\Scripts\\AreaLight.cs",
+      "Line": 134,
+      "Text": "Make the bounds tight around the shape of the light. Right now they\u0027re just tight around",
+      "Context": "\t\tif (m_Size != m_CurrentSize || m_Angle != m_CurrentAngle)\r\n\t\t{\r\n\t\t\t// Set the bounds of the mesh to large, so that they drive rendering of the entire light\r\n\t\t\t// TODO: Make the bounds tight around the shape of the light. Right now they\u0027re just tight around\r\n\t\t\t// the shadow frustum, which is fine if the shadows are enable (ok, maybe far plane should be more clever),\r\n\t\t\t// but doesn\u0027t make sense if shadows are disabled.\r\n\t\t\tm_SourceMesh.bounds = GetFrustumBounds();",
+      "StartLine": 131,
+      "EndLine": 137
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "Assets\\AreaLight\\Scripts\\AreaLight.cs",
+      "Line": 165,
+      "Text": "This is just a very rough guess. Need to properly calculate the surface emission",
+      "Context": "\t\tif(!Init())\r\n\t\t\treturn;\r\n\r\n\t\t// TODO: This is just a very rough guess. Need to properly calculate the surface emission\r\n\t\t// intensity based on light\u0027s intensity.\r\n\t\tColor color = new Color(\r\n\t\t\tMathf.GammaToLinearSpace(m_Color.r),",
+      "StartLine": 162,
+      "EndLine": 168
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "Assets\\AreaLight\\Scripts\\AreaLight.Direct.cs",
+      "Line": 93,
+      "Text": "Make the light render as quad if it intersects both near and far plane.",
+      "Context": "\t\tSetUpLUTs();\r\n\r\n\t\t// Needed as we\u0027re using the vert_deferred vertex shader from UnityDeferredLibrary.cginc\r\n\t\t// TODO: Make the light render as quad if it intersects both near and far plane.\r\n\t\t// (Also missing: rendering as front faces when near doesn\u0027t intersect, stencil optimisations)\r\n\t\tbuf.SetGlobalFloat(\u0022_LightAsQuad\u0022, 0);\r\n\t\t",
+      "StartLine": 90,
+      "EndLine": 96
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "Assets\\AreaLight\\Scripts\\AreaLight.Shadow.cs",
+      "Line": 88,
+      "Text": "Check if it\u0027s a bug.",
+      "Context": "\t\tm_ShadowmapCamera.targetTexture = m_Shadowmap;\r\n\r\n\t\t// Clear. RenderWithShader() should clear too, but it doesn\u0027t.\r\n\t\t// TODO: Check if it\u0027s a bug.\r\n\t\tm_ShadowmapCamera.cullingMask = 0;\r\n\t\tm_ShadowmapCamera.Render();\r\n\t\tm_ShadowmapCamera.cullingMask = m_ShadowCullingMask;",
+      "StartLine": 85,
+      "EndLine": 91
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "Assets\\AreaLight\\Scripts\\AreaLight.Shadow.cs",
+      "Line": 207,
+      "Text": "bug report",
+      "Context": "\t}\r\n\r\n\t// Normally would\u0027ve used Graphics.Blit(), but it breaks picking in the scene view.\r\n\t// TODO: bug report\r\n\tvoid Blur(RenderTexture src, RenderTexture dst, int pass)\r\n\t{\r\n\t\tRenderTexture.active = dst;",
+      "StartLine": 204,
+      "EndLine": 210
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "Assets\\TubeLight\\Scripts\\TubeLight.cs",
+      "Line": 158,
+      "Text": "lazy for now, should draw a tight capsule",
+      "Context": "\r\n\t\tfloat range = m_Range \u002B m_Radius;\r\n\r\n\t\t// TODO: lazy for now, should draw a tight capsule\r\n\t\trange \u002B= 0.5f * m_Length;\r\n\t\trange *= 1.02f;\r\n",
+      "StartLine": 155,
+      "EndLine": 161
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "Assets\\TubeLight\\Scripts\\TubeLight.cs",
+      "Line": 201,
+      "Text": "This is just a very rough guess. Need to properly calculate the surface emission",
+      "Context": "\t\tif(!Init())\r\n\t\t\treturn;\r\n\r\n\t\t// TODO: This is just a very rough guess. Need to properly calculate the surface emission\r\n\t\t// intensity based on light\u0027s intensity.\r\n\t\tm_props.SetVector(\u0022_EmissionColor\u0022, m_Color * Mathf.Sqrt(m_Intensity) * 2.0f);\r\n\t\tm_SourceRenderer.SetPropertyBlock(m_props);",
+      "StartLine": 198,
+      "EndLine": 204
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "Assets\\TubeLight\\Scripts\\TubeLight.cs",
+      "Line": 240,
+      "Text": "lazy for now, should draw a tight capsule",
+      "Context": "\t\tSetShadowPlaneVectors(buf);\r\n\r\n\t\tfloat range = m_Range \u002B m_Radius;\r\n\t\t// TODO: lazy for now, should draw a tight capsule\r\n\t\trange \u002B= 0.5f * m_Length;\r\n\t\trange *= 1.02f;\r\n\t\trange /= m_Radius;",
+      "StartLine": 237,
+      "EndLine": 243
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "Assets\\TubeLight\\Scripts\\TubeLight.cs",
+      "Line": 318,
+      "Text": "Looks like this changed the name. Find a more robust way to use the icon.",
+      "Context": "\r\n\tvoid OnDrawGizmos()\r\n\t{\r\n\t\t// TODO: Looks like this changed the name. Find a more robust way to use the icon.\r\n        // Gizmos.DrawIcon(transform.position, \u0022PointLight Gizmo_MIP0.png\u0022, true);\r\n    }\r\n",
+      "StartLine": 315,
+      "EndLine": 321
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "Assets\\VolumetricFog\\Scripts\\FogLight.DirectionalShadow.cs",
+      "Line": 62,
+      "Text": "get the real size of the shadowmap",
+      "Context": "\t\tGraphics.SetRandomWriteTarget(2, m_ShadowParamsCB);\r\n\t\tm_BufGrabShadowParams.DrawProcedural(Matrix4x4.identity, m_CopyShadowParamsMaterial, 0, MeshTopology.Points, 1);\r\n\r\n\t\t// TODO: get the real size of the shadowmap\r\n\t\tint startRes = 4096;\r\n\t\t// To make things easier, blurred shadowmap is at most half the size of the regular.\r\n\t\tint targetRes = Mathf.Min((int)m_ShadowmapRes, startRes/2);",
+      "StartLine": 59,
+      "EndLine": 65
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "Assets\\VolumetricFog\\Scripts\\VolumetricFog.cs",
+      "Line": 225,
+      "Text": "try a constant buffer with setfloats instead for perf",
+      "Context": "\t\t\tj\u002B\u002B;\r\n\t\t}\r\n\r\n\t\t// TODO: try a constant buffer with setfloats instead for perf\r\n\t\tm_PointLightParamsCB.SetData(m_PointLightParams);\r\n\t\tm_InjectLightingAndDensity.SetBuffer(kernel, \u0022_PointLights\u0022, m_PointLightParamsCB);\r\n\t}",
+      "StartLine": 222,
+      "EndLine": 228
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "Assets\\VolumetricFog\\Scripts\\VolumetricFog.cs",
+      "Line": 435,
+      "Text": "if above fails, disable shadows",
+      "Context": "\t\t}\r\n\r\n\t\tm_DirectionalLight.SetUpDirectionalShadowmapForSampling(m_DirectionalLight.m_Shadows, m_InjectLightingAndDensity, kernel);\r\n\t\t// TODO: if above fails, disable shadows\r\n\r\n\t\tLight light = m_DirectionalLight.light;\r\n\t\tVector4 color = light.color;",
+      "StartLine": 432,
+      "EndLine": 438
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "Assets\\VolumetricFog\\Scripts\\VolumetricFog.cs",
+      "Line": 463,
+      "Text": "Not quite correct yet.",
+      "Context": "\t\tSetFrustumRays();\r\n\t\t\r\n\t\t// Compensate for more light and density being injected in per world space meter when near and far are closer.\r\n\t\t// TODO: Not quite correct yet.\r\n\t\tfloat depthCompensation = (farClip - nearClip) * 0.01f;\r\n\t\tm_InjectLightingAndDensity.SetFloat(\u0022_Density\u0022, m_GlobalDensityMult * 0.128f * depthCompensation);\r\n\t\tm_InjectLightingAndDensity.SetFloat(\u0022_Intensity\u0022, m_GlobalIntensityMult);",
+      "StartLine": 460,
+      "EndLine": 466
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "Assets\\VolumetricFog\\Scripts\\VolumetricFog.cs",
+      "Line": 564,
+      "Text": "This shouldn\u0027t be needed. Is it because the shader doesn\u0027t have the Property block?",
+      "Context": "\r\n\t\tInitMaterial(ref m_ApplyToOpaqueMaterial, m_ApplyToOpaqueShader);\r\n\r\n\t\t// TODO: This shouldn\u0027t be needed. Is it because the shader doesn\u0027t have the Property block?\r\n\t\tm_ApplyToOpaqueMaterial.SetTexture(\u0022_MainTex\u0022, src);\r\n\r\n\t\tSetUpGlobalFogSamplingUniforms(src.width, src.height);",
+      "StartLine": 561,
+      "EndLine": 567
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "Assets\\VolumetricFog\\Scripts\\VolumetricFog.cs",
+      "Line": 589,
+      "Text": "viewporttoworldpoint inverts the clip-to-world matrix every time without caching it.",
+      "Context": "\r\n\tVector3 ViewportToLocalPoint(Camera c, Transform t, Vector3 p)\r\n\t{\r\n\t\t// TODO: viewporttoworldpoint inverts the clip-to-world matrix every time without caching it.\r\n\t\treturn t.InverseTransformPoint(c.ViewportToWorldPoint(p));\r\n\t}\r\n",
+      "StartLine": 586,
+      "EndLine": 592
+    }
+  ]
+}
