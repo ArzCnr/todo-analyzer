@@ -1,6 +1,7 @@
 
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
+using TodoAnalyzer.Core.Llm;
 using TodoAnalyzer.Core.Messaging;
 using TodoAnalyzer.Core.Options;
 using TodoAnalyzer.Core.Services;
@@ -35,10 +36,14 @@ namespace TodoAnalyzer.Core
             services.Configure<RabbitMqOptions>(
                 configuration.GetSection(RabbitMqOptions.SectionName));
 
+            services.Configure<OllamaOptions>(
+                configuration.GetSection(OllamaOptions.SectionName));
+
             services.AddScoped<DatasetService>();
             services.AddScoped<TodoScannerService>();
             services.AddScoped<RepositoryAnalysisService>();
             services.AddHttpClient<GitHubRepositoryService>();
+            services.AddHttpClient<OllamaClient>();
             services.AddScoped<GitHubCollectionService>();
             services.AddScoped<DatasetManifestService>();
 
