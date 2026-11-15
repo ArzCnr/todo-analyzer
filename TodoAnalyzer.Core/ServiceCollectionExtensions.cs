@@ -46,9 +46,11 @@ namespace TodoAnalyzer.Core
             services.AddHttpClient<OllamaClient>();
             services.AddScoped<GitHubCollectionService>();
             services.AddScoped<DatasetManifestService>();
+            services.AddScoped<TodoEvaluationService>();
 
             // Durum tutmaz, her işlemde yeni bağlantı açar; tek örnek yeterli.
             services.AddSingleton<ICollectionJobStore, SqliteCollectionJobStore>();
+            services.AddSingleton<ILlmEvaluationStore, SqliteLlmEvaluationStore>();
 
             // Tek connection/channel paylaşılır; bağlantı ilk mesajda açılır.
             services.AddSingleton<ICollectionJobPublisher, RabbitMqCollectionJobPublisher>();

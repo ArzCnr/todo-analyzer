@@ -13,3 +13,5 @@ TodoAnalyzer.Api/ThesisData/*/Source/
 TodoAnalyzer.Api/ThesisData/Temp/
 # İş durumu veritabanı (çalışma anı verisi; .db, .db-wal, .db-shm)
 TodoAnalyzer.Api/ThesisData/collection_jobs.db*
+# LLM sonuç veritabanı (sonuçlar CSV olarak dışa aktarılıp commit edilecek)
+TodoAnalyzer.Api/ThesisData/llm_evaluations.db*
