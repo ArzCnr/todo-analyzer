@@ -6,10 +6,10 @@ using TodoAnalyzer.Core.Options;
 
 namespace TodoAnalyzer.Core.Messaging
 {
-    // ICollectionJobPublisher'ın RabbitMQ uygulaması.
-    // Singleton olarak kaydedilir: uygulama boyunca tek connection ve tek channel kullanılır.
-    public sealed class RabbitMqCollectionJobPublisher
-        : ICollectionJobPublisher, IAsyncDisposable
+    // ICollectionJobPublisher ve IEvaluationJobPublisher'ın RabbitMQ uygulaması.
+    // Singleton olarak kaydedilir: iki kuyruk için de tek connection ve tek channel kullanılır.
+    public sealed class RabbitMqJobPublisher
+        : ICollectionJobPublisher, IEvaluationJobPublisher, IAsyncDisposable
     {
         private readonly RabbitMqOptions _options;
 
@@ -20,14 +20,38 @@ namespace TodoAnalyzer.Core.Messaging
         private IConnection? _connection;
         private IChannel? _channel;
 
-        public RabbitMqCollectionJobPublisher(IOptions<RabbitMqOptions> options)
+        public RabbitMqJobPublisher(IOptions<RabbitMqOptions> options)
         {
             _options = options.Value;
         }
 
-        public async Task PublishAsync(
+        public Task PublishAsync(
             CollectionJobMessage message,
             CancellationToken cancellationToken = default)
+        {
+            return PublishToQueueAsync(
+                _options.QueueName,
+                message.JobId,
+                message,
+                cancellationToken);
+        }
+
+        public Task PublishAsync(
+            EvaluationJobMessage message,
+            CancellationToken cancellationToken = default)
+        {
+            return PublishToQueueAsync(
+                _options.EvaluationQueueName,
+                message.JobId,
+                message,
+                cancellationToken);
+        }
+
+        private async Task PublishToQueueAsync<TMessage>(
+            string queueName,
+            string messageId,
+            TMessage message,
+            CancellationToken cancellationToken)
         {
             await _lock.WaitAsync(cancellationToken);
 
@@ -43,15 +67,15 @@ namespace TodoAnalyzer.Core.Messaging
                     // Mesaj diske yazılır; RabbitMQ yeniden başlasa da kaybolmaz.
                     Persistent = true,
                     ContentType = "application/json",
-                    MessageId = message.JobId
+                    MessageId = messageId
                 };
 
                 // Publisher confirms açık olduğu için bu çağrı, RabbitMQ mesajı
                 // aldığını onaylayana kadar bekler; onaylanmazsa istisna fırlatır.
                 await channel.BasicPublishAsync(
-                    exchange: "",                   // Default exchange.
-                    routingKey: _options.QueueName, // Aynı adı taşıyan kuyruğa iletilir.
-                    mandatory: true,                // Kuyruk yoksa mesaj sessizce kaybolmasın.
+                    exchange: "",              // Default exchange.
+                    routingKey: queueName,     // Aynı adı taşıyan kuyruğa iletilir.
+                    mandatory: true,           // Kuyruk yoksa mesaj sessizce kaybolmasın.
                     basicProperties: properties,
                     body: body,
                     cancellationToken: cancellationToken);
@@ -93,6 +117,11 @@ namespace TodoAnalyzer.Core.Messaging
                 cancellationToken);
 
             await RabbitMqTopology.DeclareCollectionQueueAsync(
+                _channel,
+                _options,
+                cancellationToken);
+
+            await RabbitMqTopology.DeclareEvaluationQueueAsync(
                 _channel,
                 _options,
                 cancellationToken);

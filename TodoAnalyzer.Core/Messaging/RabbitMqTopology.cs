@@ -14,8 +14,25 @@ namespace TodoAnalyzer.Core.Messaging
             RabbitMqOptions options,
             CancellationToken cancellationToken = default)
         {
+            return DeclareDurableQueueAsync(channel, options.QueueName, cancellationToken);
+        }
+
+        public static Task DeclareEvaluationQueueAsync(
+            IChannel channel,
+            RabbitMqOptions options,
+            CancellationToken cancellationToken = default)
+        {
+            return DeclareDurableQueueAsync(channel, options.EvaluationQueueName, cancellationToken);
+        }
+
+        // İki kuyruk da aynı ayarlarla tanımlanır.
+        private static Task DeclareDurableQueueAsync(
+            IChannel channel,
+            string queueName,
+            CancellationToken cancellationToken)
+        {
             return channel.QueueDeclareAsync(
-                queue: options.QueueName,
+                queue: queueName,
                 durable: true,      // RabbitMQ yeniden başlasa da kuyruk kalır.
                 exclusive: false,   // Başka bağlantılar (Worker) da kullanabilir.
                 autoDelete: false,  // Son consumer ayrılınca kuyruk silinmesin.

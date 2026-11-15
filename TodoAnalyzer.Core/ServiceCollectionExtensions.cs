@@ -51,9 +51,13 @@ namespace TodoAnalyzer.Core
             // Durum tutmaz, her işlemde yeni bağlantı açar; tek örnek yeterli.
             services.AddSingleton<ICollectionJobStore, SqliteCollectionJobStore>();
             services.AddSingleton<ILlmEvaluationStore, SqliteLlmEvaluationStore>();
+            services.AddSingleton<IEvaluationJobStore, SqliteEvaluationJobStore>();
 
             // Tek connection/channel paylaşılır; bağlantı ilk mesajda açılır.
-            services.AddSingleton<ICollectionJobPublisher, RabbitMqCollectionJobPublisher>();
+            // İki arayüz aynı nesneyi gösterir (forwarding); ayrı kayıt iki ayrı bağlantı açardı.
+            services.AddSingleton<RabbitMqJobPublisher>();
+            services.AddSingleton<ICollectionJobPublisher>(sp => sp.GetRequiredService<RabbitMqJobPublisher>());
+            services.AddSingleton<IEvaluationJobPublisher>(sp => sp.GetRequiredService<RabbitMqJobPublisher>());
 
             return services;
         }

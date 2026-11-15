@@ -19,5 +19,8 @@ namespace TodoAnalyzer.Core.Options
 
         // Toplama işlerinin gönderildiği kuyruk.
         public string QueueName { get; set; } = "collection-jobs";
+
+        // Toplu LLM değerlendirme işlerinin gönderildiği kuyruk.
+        public string EvaluationQueueName { get; set; } = "evaluation-jobs";
     }
 }
