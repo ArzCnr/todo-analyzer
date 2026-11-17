@@ -23,6 +23,11 @@ namespace TodoAnalyzer.Core.Models
 
         public int Line { get; set; }
 
+        // Değerlendirilen yorumun metni ve modele gönderilen kod bağlamı (incelemeyi kolaylaştırmak için).
+        public string CommentText { get; set; } = "";
+
+        public string CodeContext { get; set; } = "";
+
         // Model ve prompt bilgisi (tekrar üretilebilirlik için).
         public string Model { get; set; } = "";
 

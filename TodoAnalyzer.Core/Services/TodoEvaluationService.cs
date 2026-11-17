@@ -187,6 +187,8 @@ namespace TodoAnalyzer.Core.Services
                 ItemType = entry.Item.Type,
                 FilePath = entry.Item.File,
                 Line = entry.Item.Line,
+                CommentText = entry.Item.Text ?? "",
+                CodeContext = entry.Item.Context ?? "",
                 Model = result.Model,
                 ModelDigest = modelInfo.Digest,
                 PromptVersion = TodoEvaluationPrompt.Version,

@@ -13,7 +13,7 @@ namespace TodoAnalyzer.Core.Services
     {
         private const string SelectColumns =
             """
-            Id, RunId, ProjectFolder, ProjectName, ItemId, ItemType, FilePath, Line,
+            Id, RunId, ProjectFolder, ProjectName, ItemId, ItemType, FilePath, Line, CommentText, CodeContext,
             Model, ModelDigest, PromptVersion, Success, Error, Category, Priority, Rationale, RawResponse,
             TotalDurationMs, LoadDurationMs, PromptEvalDurationMs, EvalDurationMs,
             PromptTokens, OutputTokens, WallDurationMs, CreatedAtUtc
@@ -82,12 +82,12 @@ namespace TodoAnalyzer.Core.Services
             command.CommandText =
                 """
                 INSERT INTO LlmEvaluations (
-                    RunId, ProjectFolder, ProjectName, ItemId, ItemType, FilePath, Line,
+                    RunId, ProjectFolder, ProjectName, ItemId, ItemType, FilePath, Line, CommentText, CodeContext,
                     Model, ModelDigest, PromptVersion, Success, Error, Category, Priority, Rationale, RawResponse,
                     TotalDurationMs, LoadDurationMs, PromptEvalDurationMs, EvalDurationMs,
                     PromptTokens, OutputTokens, WallDurationMs, CreatedAtUtc)
                 VALUES (
-                    $runId, $projectFolder, $projectName, $itemId, $itemType, $filePath, $line,
+                    $runId, $projectFolder, $projectName, $itemId, $itemType, $filePath, $line, $commentText, $codeContext,
                     $model, $modelDigest, $promptVersion, $success, $error, $category, $priority, $rationale, $rawResponse,
                     $totalDurationMs, $loadDurationMs, $promptEvalDurationMs, $evalDurationMs,
                     $promptTokens, $outputTokens, $wallDurationMs, $createdAtUtc)
@@ -97,6 +97,8 @@ namespace TodoAnalyzer.Core.Services
                     ItemType = excluded.ItemType,
                     FilePath = excluded.FilePath,
                     Line = excluded.Line,
+                    CommentText = excluded.CommentText,
+                    CodeContext = excluded.CodeContext,
                     ModelDigest = excluded.ModelDigest,
                     Success = excluded.Success,
                     Error = excluded.Error,
@@ -121,6 +123,8 @@ namespace TodoAnalyzer.Core.Services
             command.Parameters.AddWithValue("$itemType", evaluation.ItemType);
             command.Parameters.AddWithValue("$filePath", evaluation.FilePath);
             command.Parameters.AddWithValue("$line", evaluation.Line);
+            command.Parameters.AddWithValue("$commentText", evaluation.CommentText);
+            command.Parameters.AddWithValue("$codeContext", evaluation.CodeContext);
             command.Parameters.AddWithValue("$model", evaluation.Model);
             command.Parameters.AddWithValue("$modelDigest", DbValue(evaluation.ModelDigest));
             command.Parameters.AddWithValue("$promptVersion", evaluation.PromptVersion);
@@ -192,6 +196,8 @@ namespace TodoAnalyzer.Core.Services
                     ItemType             TEXT NOT NULL,
                     FilePath             TEXT NOT NULL,
                     Line                 INTEGER NOT NULL,
+                    CommentText          TEXT NOT NULL,
+                    CodeContext          TEXT NOT NULL,
                     Model                TEXT NOT NULL,
                     ModelDigest          TEXT NULL,
                     PromptVersion        TEXT NOT NULL,
@@ -263,6 +269,8 @@ namespace TodoAnalyzer.Core.Services
                 ItemType = reader.GetString(reader.GetOrdinal("ItemType")),
                 FilePath = reader.GetString(reader.GetOrdinal("FilePath")),
                 Line = reader.GetInt32(reader.GetOrdinal("Line")),
+                CommentText = reader.GetString(reader.GetOrdinal("CommentText")),
+                CodeContext = reader.GetString(reader.GetOrdinal("CodeContext")),
                 Model = reader.GetString(reader.GetOrdinal("Model")),
                 ModelDigest = GetNullableString("ModelDigest"),
                 PromptVersion = reader.GetString(reader.GetOrdinal("PromptVersion")),
