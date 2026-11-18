@@ -13,6 +13,9 @@ builder.Services.AddTodoAnalyzerCore(
 
 builder.Services.AddHostedService<CollectionJobConsumer>();
 
+// Toplu LLM değerlendirme işlerini (evaluation-jobs kuyruğu) dinler.
+builder.Services.AddHostedService<EvaluationJobConsumer>();
+
 var host = builder.Build();
 
 // Temp klasörünü yalnızca klonlamayı yapan Worker kullanır.
