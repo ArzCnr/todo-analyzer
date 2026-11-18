@@ -52,6 +52,7 @@ namespace TodoAnalyzer.Core
             services.AddSingleton<ICollectionJobStore, SqliteCollectionJobStore>();
             services.AddSingleton<ILlmEvaluationStore, SqliteLlmEvaluationStore>();
             services.AddSingleton<IEvaluationJobStore, SqliteEvaluationJobStore>();
+            services.AddSingleton<IResourceSampleStore, SqliteResourceSampleStore>();
 
             // Tek connection/channel paylaşılır; bağlantı ilk mesajda açılır.
             // İki arayüz aynı nesneyi gösterir (forwarding); ayrı kayıt iki ayrı bağlantı açardı.
