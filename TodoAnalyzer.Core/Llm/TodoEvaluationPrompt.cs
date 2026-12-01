@@ -7,10 +7,13 @@ namespace TodoAnalyzer.Core.Llm
     // her sonuç hangi prompt sürümüyle üretildiğini bu değerle saklar.
     public static class TodoEvaluationPrompt
     {
-        public const string Version = "v1";
+        // v2: "Technical Debt" kategorisi "Maintainability" olarak yeniden adlandırıldı.
+        // Tüm yorumlar zaten teknik borç (SATD) kabul edildiği için alt türlerden birine
+        // yine "teknik borç" demek çelişkiliydi. Kategori tanımı değişmedi.
+        public const string Version = "v2";
 
         public static readonly string[] Categories =
-            { "Security", "Bug", "Data Integrity", "Performance", "Technical Debt", "Feature" };
+            { "Security", "Bug", "Data Integrity", "Performance", "Maintainability", "Feature" };
 
         // Sıralı ölçek: Low < Medium < High < Critical (ağırlıklı Kappa için sıra önemli).
         public static readonly string[] Priorities =
@@ -26,13 +29,13 @@ namespace TodoAnalyzer.Core.Llm
 
             Categories
             Choose the category by the underlying concern or risk, not by the kind of code change needed
-            (e.g. replacing an API call to close a security gap is Security, not Technical Debt).
+            (e.g. replacing an API call to close a security gap is Security, not Maintainability).
 
             Security       - access control, permissions, secrets, input validation, vulnerabilities
             Bug            - incorrect behavior, possible crash or exception, null handling, wrong results
             Data Integrity - data loss, corruption, inconsistent or unsaved state, missing cleanup of stored data
             Performance    - speed, memory usage, scalability
-            Technical Debt - code structure, API design, cleanup, tests or documentation, without changing behavior
+            Maintainability - code structure, API design, cleanup, tests or documentation, without changing behavior
             Feature        - missing or incomplete functionality
 
             Priority

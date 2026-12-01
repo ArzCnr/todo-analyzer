@@ -14,8 +14,20 @@ namespace TodoAnalyzer.Core.Services
 
         private readonly string _datasetPath;
 
-        private const int TargetProjectCount = 30;
+        private const int TargetProjectCount = 200;
         private const int MinimumTodoFixmeCount = 10;
+
+        // GitHub araması tek sorguda en fazla 1000 sonuç verir.
+        // Arama yüksekten düşüğe yıldız aralıklarına bölünür; böylece daha fazla adaya
+        // ulaşılır ve "yıldız sayısına göre azalan" sıralama korunur.
+        // Son aralık 5'ten başlar: en az 5 yıldız kriteri değişmez.
+        private static readonly string[] StarRanges =
+        {
+            ">=10000", "5000..9999", "3000..4999", "2000..2999",
+            "1500..1999", "1000..1499", "700..999", "500..699",
+            "400..499", "300..399", "250..299", "200..249", "100..199",
+            "50..99", "20..49", "5..19"
+        };
 
         public GitHubCollectionService(
             GitHubRepositoryService githubService,
@@ -39,6 +51,15 @@ namespace TodoAnalyzer.Core.Services
             Directory.CreateDirectory(tempRoot);
 
             var manifest = await _manifestService.LoadAsync(cancellationToken);
+
+            // Hedef artırıldıysa (örneğin 30'dan 200'e), eski "tamamlandı" işareti kaldırılır
+            // ve toplama mevcut projelerin üzerine devam eder.
+            if (manifest.IsComplete && manifest.Projects.Count < TargetProjectCount)
+            {
+                manifest.IsComplete = false;
+            }
+
+            manifest.TargetProjectCount = TargetProjectCount;
 
             if (manifest.IsComplete)
             {
@@ -66,72 +87,81 @@ namespace TodoAnalyzer.Core.Services
                 .ToHashSet(StringComparer.OrdinalIgnoreCase);
 
             int scannedCount = 0;
-            int lastPage = 0;
+            int pagesRead = 0;
 
-            for (int page = 1;
-                 page <= GitHubRepositoryService.MaxPageCount
-                 && acceptedCount < TargetProjectCount;
-                 page++)
+            foreach (var starsRange in StarRanges)
             {
-                cancellationToken.ThrowIfCancellationRequested();
+                if (acceptedCount >= TargetProjectCount)
+                {
+                    break;
+                }
 
-                var candidates = await _githubService.GetRepositoriesAsync(
-                    page,
-                    cancellationToken);
-
-                lastPage = page;
-
-                Console.WriteLine(
-                    $"GitHub sayfa {page}: alınan aday proje sayısı: {candidates.Count}");
-
-                foreach (var repository in candidates)
+                for (int page = 1;
+                     page <= GitHubRepositoryService.MaxPageCount
+                     && acceptedCount < TargetProjectCount;
+                     page++)
                 {
                     cancellationToken.ThrowIfCancellationRequested();
 
-                    if (acceptedCount >= TargetProjectCount)
+                    var candidates = await _githubService.GetRepositoriesAsync(
+                        starsRange,
+                        page,
+                        cancellationToken);
+
+                    pagesRead++;
+
+                    Console.WriteLine(
+                        $"GitHub [{starsRange}] sayfa {page}: alınan aday proje sayısı: {candidates.Count}");
+
+                    foreach (var repository in candidates)
+                    {
+                        cancellationToken.ThrowIfCancellationRequested();
+
+                        if (acceptedCount >= TargetProjectCount)
+                        {
+                            break;
+                        }
+
+                        if (existingProjects.Contains(repository.Name)
+                            || permanentlyRejected.Contains(repository.Name))
+                        {
+                            continue;
+                        }
+
+                        Console.WriteLine(
+                            $"ADAY İŞLENİYOR: {repository.Name} " +
+                            $"(kabul edilen: {acceptedCount}/{TargetProjectCount})");
+
+                        scannedCount++;
+
+                        bool isAccepted = await ProcessCandidateAsync(
+                            repository,
+                            tempRoot,
+                            manifest,
+                            cancellationToken);
+
+                        if (isAccepted)
+                        {
+                            acceptedCount++;
+                            existingProjects.Add(repository.Name);
+
+                            Console.WriteLine(
+                                $"Proje kabul edildi: {repository.Name} " +
+                                $"({acceptedCount}/{TargetProjectCount})");
+                        }
+                        else
+                        {
+                            permanentlyRejected.UnionWith(manifest.RejectedProjects
+                                .Where(p => p.Reason == RejectionReasons.InsufficientTodoFixme)
+                                .Select(p => p.Name));
+                        }
+                    }
+
+                    // Bu aralığın son sayfasına ulaşıldı; sonraki yıldız aralığına geç.
+                    if (candidates.Count < GitHubRepositoryService.PageSize)
                     {
                         break;
                     }
-
-                    if (existingProjects.Contains(repository.Name)
-                        || permanentlyRejected.Contains(repository.Name))
-                    {
-                        continue;
-                    }
-
-                    Console.WriteLine(
-                        $"ADAY İŞLENİYOR: {repository.Name} " +
-                        $"(kabul edilen: {acceptedCount}/{TargetProjectCount})");
-
-                    scannedCount++;
-
-                    bool isAccepted = await ProcessCandidateAsync(
-                        repository,
-                        tempRoot,
-                        manifest,
-                        cancellationToken);
-
-                    if (isAccepted)
-                    {
-                        acceptedCount++;
-                        existingProjects.Add(repository.Name);
-
-                        Console.WriteLine(
-                            $"Proje kabul edildi: {repository.Name} " +
-                            $"({acceptedCount}/{TargetProjectCount})");
-                    }
-                    else
-                    {
-                        permanentlyRejected.UnionWith(manifest.RejectedProjects
-                            .Where(p => p.Reason == RejectionReasons.InsufficientTodoFixme)
-                            .Select(p => p.Name));
-                    }
-                }
-
-                // Son sayfaya ulaşıldı; GitHub'da başka aday yok.
-                if (candidates.Count < GitHubRepositoryService.PageSize)
-                {
-                    break;
                 }
             }
 
@@ -143,7 +173,7 @@ namespace TodoAnalyzer.Core.Services
 
             return manifest.IsComplete
                 ? $"Hedef tamamlandı: {acceptedCount} uygun proje mevcut."
-                : $"Aday listesi tükendi ({lastPage} sayfa, bu çalıştırmada " +
+                : $"Aday listesi tükendi ({pagesRead} sayfa, bu çalıştırmada " +
                   $"{scannedCount} aday tarandı). Uygun proje sayısı: " +
                   $"{acceptedCount}/{TargetProjectCount}.";
         }

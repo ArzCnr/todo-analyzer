@@ -21,11 +21,15 @@ public class RepositoriesController : ControllerBase
         _analysisService = analysisService;
     }
 
+    // Örnek: GET api/repositories?starsRange=5000..9999&page=1
+    // Varsayılan ">=5", toplamadaki en geniş yıldız koşuluyla aynıdır.
     [HttpGet]
-    public async Task<IActionResult> GetRepositories()
+    public async Task<IActionResult> GetRepositories(
+        [FromQuery] string starsRange = ">=5",
+        [FromQuery] int page = 1)
     {
         var repositories =
-            await _repositoryService.GetRepositoriesAsync();
+            await _repositoryService.GetRepositoriesAsync(starsRange, page);
 
         return Ok(repositories);
     }
@@ -35,7 +39,7 @@ public class RepositoriesController : ControllerBase
     public async Task<IActionResult> TestClone()
     {
         var repositories =
-            await _repositoryService.GetRepositoriesAsync();
+            await _repositoryService.GetRepositoriesAsync(">=5");
 
         if (repositories.Count == 0)
         {

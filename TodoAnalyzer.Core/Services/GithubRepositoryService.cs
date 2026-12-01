@@ -37,7 +37,10 @@ public class GitHubRepositoryService
         }
     }
 
+    // starsRange: GitHub yıldız koşulu, örneğin ">=10000" veya "5000..9999".
+    // Arama 1000 sonuçla sınırlı olduğu için toplama, aramayı yıldız aralıklarına böler.
     public async Task<List<Repository>> GetRepositoriesAsync(
+        string starsRange,
         int page = 1,
         CancellationToken cancellationToken = default)
     {
@@ -48,7 +51,7 @@ public class GitHubRepositoryService
 
         var url =
             "https://api.github.com/search/repositories" +
-            "?q=language:C%23+size:100..10000+stars:>=5+fork:false" +
+            $"?q=language:C%23+size:100..10000+stars:{starsRange}+fork:false" +
             "&sort=stars" +
             "&order=desc" +
             $"&per_page={PageSize}" +
@@ -67,6 +70,23 @@ public class GitHubRepositoryService
             await JsonDocument.ParseAsync(
                 stream,
                 cancellationToken: cancellationToken);
+
+        // Aralığın ilk sayfasında toplam sonuç sayısını göster.
+        // 1000'den fazlaysa bu aralıkta yalnızca en çok yıldızlı 1000 proje görülebilir.
+        if (page == 1)
+        {
+            int totalCount = document.RootElement.GetProperty("total_count").GetInt32();
+
+            Console.WriteLine(
+                $"Yıldız aralığı {starsRange}: GitHub'da {totalCount} proje.");
+
+            if (totalCount > PageSize * MaxPageCount)
+            {
+                Console.WriteLine(
+                    $"UYARI: {starsRange} aralığında {PageSize * MaxPageCount}'den fazla sonuç var; " +
+                    "yalnızca en çok yıldızlı ilk kısmı incelenebilir.");
+            }
+        }
 
         var repositories = new List<Repository>();
 

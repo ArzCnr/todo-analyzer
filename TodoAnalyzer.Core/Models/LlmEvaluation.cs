@@ -48,6 +48,10 @@ namespace TodoAnalyzer.Core.Models
 
         public string? RawResponse { get; set; }
 
+        // Modele gönderilen isteğin birebir JSON metni (sistem + kullanıcı mesajı, şema, ayarlar).
+        // Bu sütun eklenmeden önce kaydedilen satırlarda boştur (NULL).
+        public string? RequestJson { get; set; }
+
         // Ollama metrikleri (milisaniye) ve token sayıları.
         public double? TotalDurationMs { get; set; }
 

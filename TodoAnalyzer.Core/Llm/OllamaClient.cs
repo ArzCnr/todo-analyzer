@@ -1,6 +1,7 @@
 
 using System.Diagnostics;
 using System.Net.Http.Json;
+using System.Text;
 using System.Text.Json;
 using System.Text.Json.Serialization;
 using Microsoft.Extensions.Options;
@@ -54,14 +55,21 @@ namespace TodoAnalyzer.Core.Llm
                 }
             };
 
-            var result = new OllamaEvaluationResult { Model = model };
+            // İstek önce metne çevrilir; aynı metin hem gönderilir hem kaydedilir.
+            // Böylece veritabanındaki istek, modele giden istekle birebir aynıdır.
+            // Web seçenekleri, daha önce kullanılan PostAsJsonAsync ile aynı JSON'u üretir.
+            string requestJson = JsonSerializer.Serialize(request, JsonSerializerOptions.Web);
+
+            var result = new OllamaEvaluationResult { Model = model, RequestJson = requestJson };
             var stopwatch = Stopwatch.StartNew();
 
             try
             {
-                using var response = await _httpClient.PostAsJsonAsync(
+                using var content = new StringContent(requestJson, Encoding.UTF8, "application/json");
+
+                using var response = await _httpClient.PostAsync(
                     "api/chat",
-                    request,
+                    content,
                     cancellationToken);
 
                 string body = await response.Content.ReadAsStringAsync(cancellationToken);

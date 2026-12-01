@@ -21,6 +21,10 @@ namespace TodoAnalyzer.Core.Llm
         // Modelin ham cevabı; "model gerçekte ne dedi?" sorusu için saklanır.
         public string? RawResponse { get; set; }
 
+        // Ollama'ya gönderilen isteğin birebir JSON metni (model, ayarlar, şema, sistem ve kullanıcı mesajı);
+        // "modele gerçekte ne soruldu?" sorusu için saklanır.
+        public string? RequestJson { get; set; }
+
         // Ollama metrikleri (nanosaniyeden milisaniyeye çevrilmiş).
         public double? TotalDurationMs { get; set; }
 

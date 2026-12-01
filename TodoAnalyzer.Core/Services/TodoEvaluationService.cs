@@ -198,6 +198,7 @@ namespace TodoAnalyzer.Core.Services
                 Priority = result.Priority,
                 Rationale = result.Rationale,
                 RawResponse = result.RawResponse,
+                RequestJson = result.RequestJson,
                 TotalDurationMs = result.TotalDurationMs,
                 LoadDurationMs = result.LoadDurationMs,
                 PromptEvalDurationMs = result.PromptEvalDurationMs,

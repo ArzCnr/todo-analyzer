@@ -14,7 +14,7 @@ namespace TodoAnalyzer.Core.Services
         private const string SelectColumns =
             """
             Id, RunId, ProjectFolder, ProjectName, ItemId, ItemType, FilePath, Line, CommentText, CodeContext,
-            Model, ModelDigest, PromptVersion, Success, Error, Category, Priority, Rationale, RawResponse,
+            Model, ModelDigest, PromptVersion, Success, Error, Category, Priority, Rationale, RawResponse, RequestJson,
             TotalDurationMs, LoadDurationMs, PromptEvalDurationMs, EvalDurationMs,
             PromptTokens, OutputTokens, WallDurationMs, CreatedAtUtc
             """;
@@ -83,12 +83,12 @@ namespace TodoAnalyzer.Core.Services
                 """
                 INSERT INTO LlmEvaluations (
                     RunId, ProjectFolder, ProjectName, ItemId, ItemType, FilePath, Line, CommentText, CodeContext,
-                    Model, ModelDigest, PromptVersion, Success, Error, Category, Priority, Rationale, RawResponse,
+                    Model, ModelDigest, PromptVersion, Success, Error, Category, Priority, Rationale, RawResponse, RequestJson,
                     TotalDurationMs, LoadDurationMs, PromptEvalDurationMs, EvalDurationMs,
                     PromptTokens, OutputTokens, WallDurationMs, CreatedAtUtc)
                 VALUES (
                     $runId, $projectFolder, $projectName, $itemId, $itemType, $filePath, $line, $commentText, $codeContext,
-                    $model, $modelDigest, $promptVersion, $success, $error, $category, $priority, $rationale, $rawResponse,
+                    $model, $modelDigest, $promptVersion, $success, $error, $category, $priority, $rationale, $rawResponse, $requestJson,
                     $totalDurationMs, $loadDurationMs, $promptEvalDurationMs, $evalDurationMs,
                     $promptTokens, $outputTokens, $wallDurationMs, $createdAtUtc)
                 ON CONFLICT (ProjectFolder, ItemId, Model, PromptVersion) DO UPDATE SET
@@ -106,6 +106,7 @@ namespace TodoAnalyzer.Core.Services
                     Priority = excluded.Priority,
                     Rationale = excluded.Rationale,
                     RawResponse = excluded.RawResponse,
+                    RequestJson = excluded.RequestJson,
                     TotalDurationMs = excluded.TotalDurationMs,
                     LoadDurationMs = excluded.LoadDurationMs,
                     PromptEvalDurationMs = excluded.PromptEvalDurationMs,
@@ -134,6 +135,7 @@ namespace TodoAnalyzer.Core.Services
             command.Parameters.AddWithValue("$priority", DbValue(evaluation.Priority));
             command.Parameters.AddWithValue("$rationale", DbValue(evaluation.Rationale));
             command.Parameters.AddWithValue("$rawResponse", DbValue(evaluation.RawResponse));
+            command.Parameters.AddWithValue("$requestJson", DbValue(evaluation.RequestJson));
             command.Parameters.AddWithValue("$totalDurationMs", DbValue(evaluation.TotalDurationMs));
             command.Parameters.AddWithValue("$loadDurationMs", DbValue(evaluation.LoadDurationMs));
             command.Parameters.AddWithValue("$promptEvalDurationMs", DbValue(evaluation.PromptEvalDurationMs));
@@ -207,6 +209,7 @@ namespace TodoAnalyzer.Core.Services
                     Priority             TEXT NULL,
                     Rationale            TEXT NULL,
                     RawResponse          TEXT NULL,
+                    RequestJson          TEXT NULL,
                     TotalDurationMs      REAL NULL,
                     LoadDurationMs       REAL NULL,
                     PromptEvalDurationMs REAL NULL,
@@ -220,6 +223,31 @@ namespace TodoAnalyzer.Core.Services
                 """;
 
             command.ExecuteNonQuery();
+
+            // Tablo bu sütun eklenmeden önce oluşturulduysa sütunu sonradan ekle.
+            // Mevcut satırlar silinmez; eski satırlarda RequestJson boş (NULL) kalır.
+            AddColumnIfMissing(connection, "RequestJson", "TEXT NULL");
+        }
+
+        private static void AddColumnIfMissing(
+            SqliteConnection connection,
+            string columnName,
+            string columnDefinition)
+        {
+            var check = connection.CreateCommand();
+            check.CommandText =
+                "SELECT COUNT(*) FROM pragma_table_info('LlmEvaluations') WHERE name = $name;";
+            check.Parameters.AddWithValue("$name", columnName);
+
+            long count = (long)check.ExecuteScalar()!;
+
+            if (count == 0)
+            {
+                var alter = connection.CreateCommand();
+                alter.CommandText =
+                    $"ALTER TABLE LlmEvaluations ADD COLUMN {columnName} {columnDefinition};";
+                alter.ExecuteNonQuery();
+            }
         }
 
         private async Task<SqliteConnection> OpenAsync(
@@ -280,6 +308,7 @@ namespace TodoAnalyzer.Core.Services
                 Priority = GetNullableString("Priority"),
                 Rationale = GetNullableString("Rationale"),
                 RawResponse = GetNullableString("RawResponse"),
+                RequestJson = GetNullableString("RequestJson"),
                 TotalDurationMs = GetNullableDouble("TotalDurationMs"),
                 LoadDurationMs = GetNullableDouble("LoadDurationMs"),
                 PromptEvalDurationMs = GetNullableDouble("PromptEvalDurationMs"),
