@@ -1,0 +1,10 @@
+{
+  "Name": "grpc/grpc-dotnet",
+  "Url": "https://github.com/grpc/grpc-dotnet",
+  "Stars": 4485,
+  "SizeKb": 9923,
+  "CsFileCount": 831,
+  "TodoCount": 22,
+  "FixmeCount": 0,
+  "TotalTodoFixme": 22
+}

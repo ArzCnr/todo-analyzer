@@ -1,0 +1,345 @@
+{
+  "Project": "friflo/Friflo.Engine.ECS",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "src\\Hub\\StoreSync.cs",
+      "Line": 50,
+      "Text": "enable synchronous queries in MemoryDatabase",
+      "Context": "    public List\u003Cstring\u003E LoadEntities()\r\n    {\r\n        var query = client.entities.QueryAll();\r\n        client.SyncTasks().Wait(); // todo enable synchronous queries in MemoryDatabase\r\n        return ConvertDataEntities(query.Result);\r\n    }\r\n    ",
+      "StartLine": 47,
+      "EndLine": 53
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "src\\ECS\\Archetype\\StructHeap.generic.cs",
+      "Line": 132,
+      "Text": "avoid boxing within typeMapper, T is struct",
+      "Context": "    \r\n    internal override void Read(ObjectReader reader, int compIndex, JsonValue json) {\r\n        var mapper = (TypeMapper\u003CT\u003E)reader.TypeCache.GetTypeMapper(typeof(T));\r\n        components[compIndex] = reader.ReadMapper(mapper, json);  // todo avoid boxing within typeMapper, T is struct\r\n    }\r\n    \r\n    internal override  void UpdateIndex (Entity entity) {",
+      "StartLine": 129,
+      "EndLine": 135
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "src\\ECS\\Base\\CopyScriptUtils.cs",
+      "Line": 13,
+      "Text": "",
+      "Context": "\r\ninternal static class CopyScriptUtils\r\n{\r\n    [UnconditionalSuppressMessage(\u0022ReflectionAnalysis\u0022, \u0022IL2090\u0022, Justification = \u0022TODO\u0022)] // TODO\r\n    internal static CopyScript\u003CTScript\u003E CreateCopyScript\u003CTScript\u003E()\r\n    {\r\n        const BindingFlags flags    = BindingFlags.Static | BindingFlags.NonPublic | BindingFlags.Public | BindingFlags.InvokeMethod;",
+      "StartLine": 10,
+      "EndLine": 16
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "src\\ECS\\Base\\CopyValueUtils.cs",
+      "Line": 24,
+      "Text": "",
+      "Context": "\r\ninternal static class CopyValueUtils\r\n{\r\n    [UnconditionalSuppressMessage(\u0022ReflectionAnalysis\u0022, \u0022IL2090\u0022, Justification = \u0022TODO\u0022)] // TODO\r\n    internal static CopyValue\u003CTComponent\u003E CreateCopyValue\u003CTComponent\u003E()\r\n    {\r\n        const BindingFlags flags = BindingFlags.Static | BindingFlags.NonPublic | BindingFlags.Public | BindingFlags.InvokeMethod;",
+      "StartLine": 21,
+      "EndLine": 27
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "src\\ECS\\Base\\SchemaType.cs",
+      "Line": 124,
+      "Text": "- add test assertion EntityName is a blittable type",
+      "Context": "        types.Add(typeof(DBNull),           blittable);\r\n    }\r\n    \r\n    // todo - add test assertion EntityName is a blittable type \r\n    internal static BlittableType GetBlittableType(Type type, bool isBaseType)\r\n    {\r\n        // if (type.Name == \u0022CycleClass\u0022) { _ = 42; }",
+      "StartLine": 121,
+      "EndLine": 127
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "src\\ECS\\Query\\QueryEntities.cs",
+      "Line": 70,
+      "Text": "may use a pooled EntityList",
+      "Context": "            }\r\n            return;\r\n        }\r\n        EntityList entityList = ToEntityList(); // TODO may use a pooled EntityList\r\n        foreach (var entity in entityList) {\r\n            store.ApplyBatchTo(batch, entity.Id);\r\n        }",
+      "StartLine": 67,
+      "EndLine": 73
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "src\\ECS\\Serialize\\ComponentWriter.cs",
+      "Line": 102,
+      "Text": "remove byte[] allocation",
+      "Context": "        int count = 0;\r\n        foreach (var component in components)\r\n        {\r\n            var key     = Encoding.UTF8.GetBytes(component.key); // todo remove byte[] allocation\r\n            var data    = JsonUtils.JsonValueToBytes(component.value);\r\n            var start   = writer.json.end;\r\n            writer.MemberBytes(key, data);",
+      "StartLine": 99,
+      "EndLine": 105
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "src\\ECS\\Serialize\\DataEntitySerializer.cs",
+      "Line": 25,
+      "Text": "use global TypeStore",
+      "Context": "    public DataEntitySerializer()\r\n    {\r\n        dataEntity      = new DataEntity();      \r\n        objectWriter    = new (new TypeStore()) {  // todo use global TypeStore\r\n            Pretty              = true,\r\n            WriteNullMembers    = false\r\n        };",
+      "StartLine": 22,
+      "EndLine": 28
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "src\\ECS.Boost\\Chunk\\Extensions.1.cs",
+      "Line": 41,
+      "Text": "use arr.AsSpan()[..length]; to avoid usage of unsafe code as recommended by paperClip",
+      "Context": "        var start       = entities.Start;\r\n        var length      = entities.Length;\r\n        \r\n        // TODO use arr.AsSpan()[..length]; to avoid usage of unsafe code as recommended by paperClip\r\n        /* var spanIds     = entities.Archetype.EntityIds                   [start..length];\r\n        var span1       = new Span\u003CT1\u003E(chunks.Chunk1.ArchetypeComponents)[start..length];\r\n        for (int i = 0; i \u003C length; i\u002B\u002B) {",
+      "StartLine": 38,
+      "EndLine": 44
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "src\\ECS\\Collections\\ExplorerItem\\ExplorerItem.cs",
+      "Line": 58,
+      "Text": "remove",
+      "Context": "    public              bool    IsExpanded      { get =\u003E isExpanded;  set =\u003E SetExpanded(value);         }\r\n    public              string  DebugTreeName   =\u003E tree.debugName;\r\n    \r\n    public              bool    flag;           // todo remove\r\n    \r\n    public   override   string  ToString()      =\u003E GetString();\r\n    #endregion",
+      "StartLine": 55,
+      "EndLine": 61
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "src\\ECS\\Collections\\ExplorerItem\\ExplorerItem.cs",
+      "Line": 126,
+      "Text": "add Entity.RemoveChild(int index)",
+      "Context": "    \r\n    private void RemoveChildEntityAt(int index) {\r\n        var child = entity.ChildEntities[index];   // called by TreeDataGrid \r\n        entity.RemoveChild(child);  // todo add Entity.RemoveChild(int index)\r\n    }\r\n    \r\n    // ReSharper disable twice UnusedParameter.Local",
+      "StartLine": 123,
+      "EndLine": 129
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "src\\ECS\\Entity\\Store\\NodeTree.cs",
+      "Line": 233,
+      "Text": "fix",
+      "Context": "            return;\r\n        }\r\n        // case: no registered childNodesChanged handlers   =\u003E assign new child ids at once\r\n        if (newChildIds.Length == 0) { // todo fix\r\n            return;\r\n        }\r\n        ref var node = ref GetTreeNodeRef(parent);",
+      "StartLine": 230,
+      "EndLine": 236
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "src\\ECS\\Index\\Indexes\\EntityIndex.cs",
+      "Line": 53,
+      "Text": "check if it necessary to make a copy of linkingEntityIds - e.g. by stackalloc",
+      "Context": "    internal void RemoveLinksWithTarget(int targetId)\r\n    {\r\n        entityMap.TryGetValue(targetId, out var idArray);\r\n        // TODO check if it necessary to make a copy of linkingEntityIds - e.g. by stackalloc \r\n        var linkingEntityIds  = idArray.GetSpan(idHeap, store);\r\n        foreach (int linkingEntityId in linkingEntityIds)\r\n        {",
+      "StartLine": 50,
+      "EndLine": 56
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "src\\ECS\\Index\\Utils\\ComponentIndexUtils.cs",
+      "Line": 22,
+      "Text": "",
+      "Context": "    /// \u003Csee cref=\u0022ValueStructIndex{TIndexedComponent,TValue}\u0022/\u003E\r\n    /// \u003Csee cref=\u0022ValueClassIndex{TIndexedComponent,TValue}\u0022/\u003E\r\n    /// \u003Csee cref=\u0022EntityIndex{TIndexedComponent}\u0022/\u003E\r\n    [UnconditionalSuppressMessage(\u0022ReflectionAnalysis\u0022, \u0022IL2080\u0022, Justification = \u0022TODO\u0022)] // TODO\r\n    internal static AbstractComponentIndex CreateComponentIndex(EntityStore store, ComponentType componentType)\r\n    {\r\n        var flags   = BindingFlags.Instance | BindingFlags.Public | BindingFlags.NonPublic | BindingFlags.CreateInstance;",
+      "StartLine": 19,
+      "EndLine": 25
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "src\\ECS\\Index\\Utils\\ComponentIndexUtils.cs",
+      "Line": 41,
+      "Text": "",
+      "Context": "        return index;\r\n    }\r\n    \r\n    [UnconditionalSuppressMessage(\u0022ReflectionAnalysis\u0022, \u0022IL2070\u0022, Justification = \u0022TODO\u0022)] // TODO\r\n    internal static Type GetIndexType(Type componentType, out Type valueType)\r\n    {\r\n        var interfaces = componentType.GetInterfaces();",
+      "StartLine": 38,
+      "EndLine": 44
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "src\\ECS\\Index\\Utils\\ComponentIndexUtils.cs",
+      "Line": 59,
+      "Text": "",
+      "Context": "        return null;\r\n    }\r\n    \r\n    [UnconditionalSuppressMessage(\u0022ReflectionAnalysis\u0022, \u0022IL2055\u0022, Justification = \u0022TODO\u0022)] // TODO\r\n    [UnconditionalSuppressMessage(\u0022ReflectionAnalysis\u0022, \u0022IL2065\u0022, Justification = \u0022TODO\u0022)] // TODO\r\n    [UnconditionalSuppressMessage(\u0022ReflectionAnalysis\u0022, \u0022IL2070\u0022, Justification = \u0022TODO\u0022)] // TODO\r\n    [UnconditionalSuppressMessage(\u0022ReflectionAnalysis\u0022, \u0022IL3050\u0022, Justification = \u0022TODO\u0022)] // TODO",
+      "StartLine": 56,
+      "EndLine": 62
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "src\\ECS\\Index\\Utils\\ComponentIndexUtils.cs",
+      "Line": 60,
+      "Text": "",
+      "Context": "    }\r\n    \r\n    [UnconditionalSuppressMessage(\u0022ReflectionAnalysis\u0022, \u0022IL2055\u0022, Justification = \u0022TODO\u0022)] // TODO\r\n    [UnconditionalSuppressMessage(\u0022ReflectionAnalysis\u0022, \u0022IL2065\u0022, Justification = \u0022TODO\u0022)] // TODO\r\n    [UnconditionalSuppressMessage(\u0022ReflectionAnalysis\u0022, \u0022IL2070\u0022, Justification = \u0022TODO\u0022)] // TODO\r\n    [UnconditionalSuppressMessage(\u0022ReflectionAnalysis\u0022, \u0022IL3050\u0022, Justification = \u0022TODO\u0022)] // TODO\r\n    private static Type MakeIndexType(Type valueType, Type componentType)",
+      "StartLine": 57,
+      "EndLine": 63
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "src\\ECS\\Index\\Utils\\ComponentIndexUtils.cs",
+      "Line": 61,
+      "Text": "",
+      "Context": "    \r\n    [UnconditionalSuppressMessage(\u0022ReflectionAnalysis\u0022, \u0022IL2055\u0022, Justification = \u0022TODO\u0022)] // TODO\r\n    [UnconditionalSuppressMessage(\u0022ReflectionAnalysis\u0022, \u0022IL2065\u0022, Justification = \u0022TODO\u0022)] // TODO\r\n    [UnconditionalSuppressMessage(\u0022ReflectionAnalysis\u0022, \u0022IL2070\u0022, Justification = \u0022TODO\u0022)] // TODO\r\n    [UnconditionalSuppressMessage(\u0022ReflectionAnalysis\u0022, \u0022IL3050\u0022, Justification = \u0022TODO\u0022)] // TODO\r\n    private static Type MakeIndexType(Type valueType, Type componentType)\r\n    {",
+      "StartLine": 58,
+      "EndLine": 64
+    },
+    {
+      "Id": 19,
+      "Type": "TODO",
+      "File": "src\\ECS\\Index\\Utils\\ComponentIndexUtils.cs",
+      "Line": 62,
+      "Text": "",
+      "Context": "    [UnconditionalSuppressMessage(\u0022ReflectionAnalysis\u0022, \u0022IL2055\u0022, Justification = \u0022TODO\u0022)] // TODO\r\n    [UnconditionalSuppressMessage(\u0022ReflectionAnalysis\u0022, \u0022IL2065\u0022, Justification = \u0022TODO\u0022)] // TODO\r\n    [UnconditionalSuppressMessage(\u0022ReflectionAnalysis\u0022, \u0022IL2070\u0022, Justification = \u0022TODO\u0022)] // TODO\r\n    [UnconditionalSuppressMessage(\u0022ReflectionAnalysis\u0022, \u0022IL3050\u0022, Justification = \u0022TODO\u0022)] // TODO\r\n    private static Type MakeIndexType(Type valueType, Type componentType)\r\n    {\r\n        if (valueType == typeof(Entity)) {",
+      "StartLine": 59,
+      "EndLine": 65
+    },
+    {
+      "Id": 20,
+      "Type": "TODO",
+      "File": "src\\ECS\\Index\\Utils\\IndexedValueUtils.cs",
+      "Line": 13,
+      "Text": "",
+      "Context": "\r\ninternal static class IndexedValueUtils\r\n{\r\n    [UnconditionalSuppressMessage(\u0022ReflectionAnalysis\u0022, \u0022IL3050\u0022, Justification = \u0022TODO\u0022)] // TODO\r\n    internal static GetIndexedValue\u003CTComponent,TValue\u003E CreateGetValue\u003CTComponent,TValue\u003E()\r\n        where TComponent : struct\r\n    {",
+      "StartLine": 10,
+      "EndLine": 16
+    },
+    {
+      "Id": 21,
+      "Type": "TODO",
+      "File": "src\\ECS\\Relations\\Internal\\AbstractEntityRelations.cs",
+      "Line": 80,
+      "Text": "",
+      "Context": "    /// Call constructors of\u003Cbr/\u003E\r\n    /// \u003Csee cref=\u0022GenericEntityRelations{TRelation,TKey}\u0022/\u003E\r\n    /// \u003Csee cref=\u0022EntityLinkRelations{TRelation}\u0022/\u003E\r\n    [UnconditionalSuppressMessage(\u0022ReflectionAnalysis\u0022, \u0022IL2080\u0022, Justification = \u0022TODO\u0022)] // TODO\r\n    private static AbstractEntityRelations CreateEntityRelations(EntityStoreBase store, ComponentType componentType)\r\n    {\r\n        var heap        = componentType.CreateHeap();",
+      "StartLine": 77,
+      "EndLine": 83
+    },
+    {
+      "Id": 22,
+      "Type": "TODO",
+      "File": "src\\ECS\\Relations\\Internal\\RelationTypeUtils.cs",
+      "Line": 12,
+      "Text": "",
+      "Context": "\r\ninternal static class RelationTypeUtils\r\n{\r\n    [UnconditionalSuppressMessage(\u0022ReflectionAnalysis\u0022, \u0022IL2070\u0022, Justification = \u0022TODO\u0022)] // TODO\r\n    internal static Type GetEntityRelationsType(Type componentType, out Type keyType)\r\n    {\r\n        var interfaces = componentType.GetInterfaces();",
+      "StartLine": 9,
+      "EndLine": 15
+    },
+    {
+      "Id": 23,
+      "Type": "TODO",
+      "File": "src\\ECS\\Relations\\Internal\\RelationTypeUtils.cs",
+      "Line": 30,
+      "Text": "",
+      "Context": "        return null;\r\n    }\r\n    \r\n    [UnconditionalSuppressMessage(\u0022ReflectionAnalysis\u0022, \u0022IL2055\u0022, Justification = \u0022TODO\u0022)] // TODO\r\n    [UnconditionalSuppressMessage(\u0022ReflectionAnalysis\u0022, \u0022IL2070\u0022, Justification = \u0022TODO\u0022)] // TODO\r\n    [UnconditionalSuppressMessage(\u0022ReflectionAnalysis\u0022, \u0022IL3050\u0022, Justification = \u0022TODO\u0022)] // TODO\r\n    private static Type MakeIndexType(Type componentType, Type keyType)",
+      "StartLine": 27,
+      "EndLine": 33
+    },
+    {
+      "Id": 24,
+      "Type": "TODO",
+      "File": "src\\ECS\\Relations\\Internal\\RelationTypeUtils.cs",
+      "Line": 31,
+      "Text": "",
+      "Context": "    }\r\n    \r\n    [UnconditionalSuppressMessage(\u0022ReflectionAnalysis\u0022, \u0022IL2055\u0022, Justification = \u0022TODO\u0022)] // TODO\r\n    [UnconditionalSuppressMessage(\u0022ReflectionAnalysis\u0022, \u0022IL2070\u0022, Justification = \u0022TODO\u0022)] // TODO\r\n    [UnconditionalSuppressMessage(\u0022ReflectionAnalysis\u0022, \u0022IL3050\u0022, Justification = \u0022TODO\u0022)] // TODO\r\n    private static Type MakeIndexType(Type componentType, Type keyType)\r\n    {",
+      "StartLine": 28,
+      "EndLine": 34
+    },
+    {
+      "Id": 25,
+      "Type": "TODO",
+      "File": "src\\ECS\\Relations\\Internal\\RelationTypeUtils.cs",
+      "Line": 32,
+      "Text": "",
+      "Context": "    \r\n    [UnconditionalSuppressMessage(\u0022ReflectionAnalysis\u0022, \u0022IL2055\u0022, Justification = \u0022TODO\u0022)] // TODO\r\n    [UnconditionalSuppressMessage(\u0022ReflectionAnalysis\u0022, \u0022IL2070\u0022, Justification = \u0022TODO\u0022)] // TODO\r\n    [UnconditionalSuppressMessage(\u0022ReflectionAnalysis\u0022, \u0022IL3050\u0022, Justification = \u0022TODO\u0022)] // TODO\r\n    private static Type MakeIndexType(Type componentType, Type keyType)\r\n    {\r\n        if (keyType == typeof(Entity)) {",
+      "StartLine": 29,
+      "EndLine": 35
+    },
+    {
+      "Id": 26,
+      "Type": "TODO",
+      "File": "src\\ECS\\Relations\\Internal\\RelationUtils.cs",
+      "Line": 13,
+      "Text": "",
+      "Context": "\r\ninternal static class RelationUtils\r\n{\r\n    [UnconditionalSuppressMessage(\u0022ReflectionAnalysis\u0022, \u0022IL3050\u0022, Justification = \u0022TODO\u0022)] // TODO\r\n    internal static GetRelationKey\u003CTRelation, TKey\u003E CreateGetRelationKey\u003CTRelation, TKey\u003E()\r\n        where TRelation : struct, IRelation\r\n    {",
+      "StartLine": 10,
+      "EndLine": 16
+    },
+    {
+      "Id": 27,
+      "Type": "TODO",
+      "File": "src\\ECS\\Relations\\Links\\EntityLinkRelations.cs",
+      "Line": 85,
+      "Text": "check if it necessary to make a copy of idSpan - e.g. by stackalloc",
+      "Context": "        version\u002B\u002B;\r\n        linkEntityMap.TryGetValue(targetId, out var sourceIds);\r\n        var sourceIdSpan = sourceIds.GetSpan(linkIdsHeap, store);\r\n        // TODO check if it necessary to make a copy of idSpan - e.g. by stackalloc\r\n        foreach (var sourceId in sourceIdSpan) {\r\n            var target = new Entity(store, targetId);\r\n            RemoveRelation(sourceId, target);",
+      "StartLine": 82,
+      "EndLine": 88
+    },
+    {
+      "Id": 28,
+      "Type": "TODO",
+      "File": "src\\Tests\\ECS\\Collections\\Test_ExplorerItem.cs",
+      "Line": 56,
+      "Text": "",
+      "Context": "        // --- floating entity becomes treeNode\r\n        root.AddChild(floating4);\r\n        AreEqual(4, root.ChildIds[1]);\r\n        // AreEqual(TreeMembership.treeNode, floating4.TreeMembership); // todo\r\n        var floating4Item = tree.GetItemById(floating4.Id);\r\n        floating4Item.CollectionChanged \u002B= (_, args) =\u003E throw new InvalidOperationException($\u0022unexpected event: {args}\u0022);\r\n        floating4.RemoveChild(floating5);   // fires no event as floating5 has no corresponding ExplorerItem",
+      "StartLine": 53,
+      "EndLine": 59
+    },
+    {
+      "Id": 29,
+      "Type": "FIXME",
+      "File": "src\\Tests\\ECS\\Relations\\Test_Relations_GitHub_13.cs",
+      "Line": 8,
+      "Text": "https://github.com/friflo/Friflo.Engine.ECS/issues/13\u0022)]",
+      "Context": "namespace Tests.ECS.Relations\r\n{\r\n    // https://github.com/friflo/Friflo.Engine.ECS/issues/13\r\n    // [Ignore(\u0022FIXME https://github.com/friflo/Friflo.Engine.ECS/issues/13\u0022)]\r\n    public static class Test_Relations_GitHub_13\r\n    {\r\n        [Test]",
+      "StartLine": 5,
+      "EndLine": 11
+    },
+    {
+      "Id": 30,
+      "Type": "TODO",
+      "File": "src\\apps\\Editor.UI\\UI\\Explorer\\ExplorerTreeDataGrid.cs",
+      "Line": 112,
+      "Text": "fix",
+      "Context": "        }\r\n        var targetModel     = cx.targetModel;\r\n        var newSelection    = TreeIndexPaths.Create(targetModel, indexes);\r\n        // newSelection.UpdateIndexPaths(indexes); todo fix\r\n        SelectItems(newSelection, SelectionView.First, 1);\r\n    }\r\n    ",
+      "StartLine": 109,
+      "EndLine": 115
+    },
+    {
+      "Id": 31,
+      "Type": "TODO",
+      "File": "src\\apps\\Editor.UI\\UI\\Inspector\\InspectorObserver.cs",
+      "Line": 183,
+      "Text": "- instance is a struct -\u003E avoid boxing",
+      "Context": "                item = new ComponentItem(component, panel, fields.ToArray());\r\n                componentMap.Add(componentType, item);\r\n            }          \r\n            var instance = EntityUtils.GetEntityComponent(entity, componentType); // todo - instance is a struct -\u003E avoid boxing\r\n            ComponentField.SetComponentFields(item.fields, entity, instance);\r\n            item.inspectorComponent.Entity = entity;\r\n            ",
+      "StartLine": 180,
+      "EndLine": 186
+    },
+    {
+      "Id": 32,
+      "Type": "TODO",
+      "File": "src\\apps\\Editor.UI\\UI\\Panels\\TestPanel.axaml.cs",
+      "Line": 13,
+      "Text": "check exception using true",
+      "Context": "\r\npublic partial class TestPanel : PanelControl\r\n{\r\n    public static readonly StyledProperty\u003Cbool\u003E   ExplorerProperty  = AP.Register\u003CTestPanel, bool\u003E(nameof(Explorer), true); // todo check exception using true\r\n\r\n    public  bool  Explorer  { get =\u003E GetValue(ExplorerProperty);  set =\u003E SetValue(ExplorerProperty, value); }\r\n",
+      "StartLine": 10,
+      "EndLine": 16
+    },
+    {
+      "Id": 33,
+      "Type": "TODO",
+      "File": "src\\apps\\Editor.UI\\UI\\Inspector\\Components\\ComponentField.cs",
+      "Line": 43,
+      "Text": "use shared TypeStore",
+      "Context": "\r\n    #endregion\r\n    \r\n    private static readonly TypeStore TypeStore = new TypeStore(); // todo  use shared TypeStore\r\n    \r\n    private ComponentField(string name, ComponentType componentType, Type type, int index, Var.Member member) {\r\n        this.name           = name;",
+      "StartLine": 40,
+      "EndLine": 46
+    },
+    {
+      "Id": 34,
+      "Type": "TODO",
+      "File": "src\\apps\\Editor.UI\\UI\\Inspector\\Components\\ComponentField.cs",
+      "Line": 345,
+      "Text": "",
+      "Context": "        }\r\n        if (type == typeof(float)) {\r\n            _ = 1;\r\n            // todo\r\n        }\r\n        throw new NotImplementedException($\u0022SetComponentString() type: {type.Name}\u0022);\r\n    }",
+      "StartLine": 342,
+      "EndLine": 348
+    }
+  ]
+}

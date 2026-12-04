@@ -1,0 +1,215 @@
+{
+  "Project": "scriban/scriban",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "src\\Scriban\\ScribanAsync.generated.cs",
+      "Line": 899,
+      "Text": "use a TLS cache",
+      "Context": "                return binaryExpression;\r\n            }\r\n\r\n            // TODO: use a TLS cache\r\n            var iterator = new BinaryExpressionIterator();\r\n            // a b c / d \u002B e\r\n            // stack will contain:",
+      "StartLine": 896,
+      "EndLine": 902
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "src\\Scriban\\ScribanAsync.generated.cs",
+      "Line": 2112,
+      "Text": "use thread local",
+      "Context": "            context.PushPipeArguments();\r\n            try\r\n            {\r\n                var builder = new System.Text.StringBuilder(); // TODO: use thread local\r\n                foreach (var scriptExpression in Parts)\r\n                {\r\n                    var value = await context.EvaluateAsync(scriptExpression).ConfigureAwait(false);",
+      "StartLine": 2109,
+      "EndLine": 2115
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "src\\Scriban.AsyncCodeGen\\Program.cs",
+      "Line": 318,
+      "Text": "Doesn\u0027t support nested classes",
+      "Context": "\r\n                    var typeDecl = (TypeDeclarationSyntax)asyncTypeSymbol.DeclaringSyntaxReferences[0].GetSyntax();\r\n\r\n                    // TODO: Doesn\u0027t support nested classes\r\n                    if (typeDecl.Modifiers.All(x =\u003E x.Text != \u0022partial\u0022))\r\n                    {\r\n                        var rootSyntax = typeDecl.SyntaxTree.GetRoot();",
+      "StartLine": 315,
+      "EndLine": 321
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "src\\Scriban.DelegateCodeGen\\Program.cs",
+      "Line": 286,
+      "Text": "Handle params",
+      "Context": "                        text.Append(\u0022___Opt\u0022);\r\n                    }\r\n                }\r\n                // TODO: Handle params\r\n            }\r\n            if (mode != SignatureMode.Name)\r\n            {",
+      "StartLine": 283,
+      "EndLine": 289
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "src\\Scriban.Tests\\TestLexer.cs",
+      "Line": 16,
+      "Text": "Add parse invalid number",
+      "Context": "    public class TestLexer\r\n    {\r\n        // TOOD: Add parse invalid character\r\n        // TODO: Add parse invalid number\r\n        // TODO: Add parse invalid escape in string\r\n        // TODO: Add parse unexpected eof in string\r\n        // TODO: Add tests for FrontMatterMarker",
+      "StartLine": 13,
+      "EndLine": 19
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "src\\Scriban.Tests\\TestLexer.cs",
+      "Line": 17,
+      "Text": "Add parse invalid escape in string",
+      "Context": "    {\r\n        // TOOD: Add parse invalid character\r\n        // TODO: Add parse invalid number\r\n        // TODO: Add parse invalid escape in string\r\n        // TODO: Add parse unexpected eof in string\r\n        // TODO: Add tests for FrontMatterMarker\r\n",
+      "StartLine": 14,
+      "EndLine": 20
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "src\\Scriban.Tests\\TestLexer.cs",
+      "Line": 18,
+      "Text": "Add parse unexpected eof in string",
+      "Context": "        // TOOD: Add parse invalid character\r\n        // TODO: Add parse invalid number\r\n        // TODO: Add parse invalid escape in string\r\n        // TODO: Add parse unexpected eof in string\r\n        // TODO: Add tests for FrontMatterMarker\r\n\r\n        [Test]",
+      "StartLine": 15,
+      "EndLine": 21
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "src\\Scriban.Tests\\TestLexer.cs",
+      "Line": 19,
+      "Text": "Add tests for FrontMatterMarker",
+      "Context": "        // TODO: Add parse invalid number\r\n        // TODO: Add parse invalid escape in string\r\n        // TODO: Add parse unexpected eof in string\r\n        // TODO: Add tests for FrontMatterMarker\r\n\r\n        [Test]\r\n        public void ParseRaw()",
+      "StartLine": 16,
+      "EndLine": 22
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "src\\Scriban.Tests\\TestLexer.cs",
+      "Line": 916,
+      "Text": "Add testd",
+      "Context": "            Assert.False((bool)lexer.HasErrors);\r\n            var tokens = Enumerable.ToList\u003CToken\u003E(lexer);\r\n\r\n            // TODO Add testd\r\n        }\r\n\r\n        private void VerifySimpleTokens(Dictionary\u003Cstring, TokenType\u003E simpleTokens, bool isLiquid = false)",
+      "StartLine": 913,
+      "EndLine": 919
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "src\\Scriban\\Functions\\ObjectFunctions.cs",
+      "Line": 380,
+      "Text": "rewrite this in a major version with TemplateContext.GetTypeName",
+      "Context": "        /// \u003C/remarks\u003E\r\n        public static string? Typeof(object? value)\r\n        {\r\n            // TODO: rewrite this in a major version with TemplateContext.GetTypeName\r\n            if (value is null)\r\n            {\r\n                return null;",
+      "StartLine": 377,
+      "EndLine": 383
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "src\\Scriban\\Functions\\StringFunctions.cs",
+      "Line": 146,
+      "Text": "could be more optimized by adding range",
+      "Context": "                }\r\n                else if (builder is not null)\r\n                {\r\n                    // TODO: could be more optimized by adding range\r\n                    builder.Append(c);\r\n                }\r\n            }",
+      "StartLine": 143,
+      "EndLine": 149
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "src\\Scriban\\Parsing\\Parser.Statements.Liquid.cs",
+      "Line": 103,
+      "Text": "",
+      "Context": "                    {\r\n                        nextStatement = false;\r\n\r\n                        // unit test: TODO\r\n                        LogError(startToken, \u0022A \u0060when\u0060 condition must be preceded by another \u0060when\u0060/\u0060else\u0060/\u0060case\u0060 condition\u0022);\r\n                    }\r\n                    hasEnd = true;",
+      "StartLine": 100,
+      "EndLine": 106
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "src\\Scriban\\Parsing\\Parser.Statements.Scriban.cs",
+      "Line": 65,
+      "Text": "",
+      "Context": "                    {\r\n                        nextStatement = false;\r\n\r\n                        // unit test: TODO\r\n                        LogError(startToken, \u0022A \u0060when\u0060 condition must be preceded by another \u0060when\u0060/\u0060else\u0060/\u0060case\u0060 condition\u0022);\r\n                    }\r\n                    hasEnd = true;",
+      "StartLine": 62,
+      "EndLine": 68
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "src\\Scriban\\Runtime\\DelegateCustomFunction.cs",
+      "Line": 210,
+      "Text": "optimize arguments allocations",
+      "Context": "        [UnconditionalSuppressMessage(\u0022AOT\u0022, \u0022IL3050\u0022, Justification = \u0022Array element type is known from the method\u0027s parameter type at import time.\u0022)]\r\n        private object?[] PrepareArguments(TemplateContext context, ScriptNode? callerContext, ScriptArray scriptArguments, ref Array? paramsArguments)\r\n        {\r\n            // TODO: optimize arguments allocations\r\n            var reflectArgs = context.GetOrCreateReflectionArguments(Parameters.Length);\r\n            var callerSpan = callerContext?.Span ?? context.CurrentSpan;\r\n",
+      "StartLine": 207,
+      "EndLine": 213
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "src\\Scriban\\Syntax\\ScientificFunctionCallRewriter.cs",
+      "Line": 35,
+      "Text": "use a TLS cache",
+      "Context": "                return binaryExpression;\r\n            }\r\n\r\n            // TODO: use a TLS cache\r\n            var iterator = new BinaryExpressionIterator();\r\n            // a b c / d \u002B e\r\n            // stack will contain:",
+      "StartLine": 32,
+      "EndLine": 38
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "src\\Scriban\\Syntax\\ScriptNodeExtensions.cs",
+      "Line": 33,
+      "Text": "could be optimized with a stack",
+      "Context": "                var child = node.GetChildren(i);\r\n                if (child is not null)\r\n                {\r\n                    // TODO: could be optimized with a stack\r\n                    var first = FindFirstTerminal(child);\r\n                    if (first is not null)\r\n                    {",
+      "StartLine": 30,
+      "EndLine": 36
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "src\\Scriban\\Syntax\\ScriptNodeExtensions.cs",
+      "Line": 58,
+      "Text": "could be optimized with a stack",
+      "Context": "                var child = node.GetChildren(i);\r\n                if (child is not null)\r\n                {\r\n                    // TODO: could be optimized with a stack\r\n                    var last = FindLastTerminal(child);\r\n                    if (last is not null)\r\n                    {",
+      "StartLine": 55,
+      "EndLine": 61
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "src\\Scriban\\Syntax\\ScriptStringSlice.cs",
+      "Line": 96,
+      "Text": "optimize with Span for \u003E= netstandard 2.1",
+      "Context": "            {\r\n                if (FullText is null) return 0;\r\n\r\n                // TODO: optimize with Span for \u003E= netstandard 2.1\r\n                var hashCode = Length;\r\n                for (int i = Index; i \u003C Length; i\u002B\u002B)\r\n                {",
+      "StartLine": 93,
+      "EndLine": 99
+    },
+    {
+      "Id": 19,
+      "Type": "TODO",
+      "File": "src\\Scriban\\Runtime\\Accessors\\ListAccessor.cs",
+      "Line": 55,
+      "Text": "If the array doesn\u0027t support null value, we shoud add a default value or throw an error?",
+      "Context": "            for (int i = list.Count; i \u003C= index; i\u002B\u002B)\r\n            {\r\n                context.StepLoop(span);\r\n                // TODO: If the array doesn\u0027t support null value, we shoud add a default value or throw an error?\r\n                list.Add(null);\r\n            }\r\n",
+      "StartLine": 52,
+      "EndLine": 58
+    },
+    {
+      "Id": 20,
+      "Type": "TODO",
+      "File": "src\\Scriban\\Syntax\\Expressions\\ScriptInterpolatedStringExpression.cs",
+      "Line": 39,
+      "Text": "use thread local",
+      "Context": "            context.PushPipeArguments();\r\n            try\r\n            {\r\n                var builder = new System.Text.StringBuilder(); // TODO: use thread local\r\n                foreach (var scriptExpression in Parts)\r\n                {\r\n                    var value = context.Evaluate(scriptExpression);",
+      "StartLine": 36,
+      "EndLine": 42
+    },
+    {
+      "Id": 21,
+      "Type": "TODO",
+      "File": "src\\Scriban\\Syntax\\Statements\\ScriptFunction.cs",
+      "Line": 273,
+      "Text": "could be provided as a generic version",
+      "Context": "\r\n        /// \u003Csummary\u003E\r\n        /// Finds a \u003Csee cref=\u0022ScriptReturnStatement\u0022/\u003E in a tree.\r\n        /// TODO: could be provided as a generic version\r\n        /// \u003C/summary\u003E\r\n        private class FindRetVisitor : ScriptVisitor\r\n        {",
+      "StartLine": 270,
+      "EndLine": 276
+    }
+  ]
+}

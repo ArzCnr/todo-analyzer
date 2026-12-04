@@ -1,0 +1,165 @@
+{
+  "Project": "bitsadmin/nopowershell",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "Source\\NoPowerShell\\Commands\\PSCommand.cs",
+      "Line": 300,
+      "Text": "Currently simply overwrites the value if it is already set",
+      "Context": "        /// \u003C/summary\u003E\r\n        private int AssignIntArgumentValue(string[] userArguments, ArgumentList supportedArguments, int currentIndex, IntegerArgument intArg)\r\n        {\r\n            // TODO: Currently simply overwrites the value if it is already set\r\n            // Example: Get-ChildItem -Depth 1 -Depth 2\r\n            intArg.Value = Convert.ToInt32(userArguments[\u002B\u002BcurrentIndex]);\r\n",
+      "StartLine": 297,
+      "EndLine": 303
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "Source\\NoPowerShell\\HelperClasses\\DNSHelper.cs",
+      "Line": 1047,
+      "Text": "",
+      "Context": "                    // https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-dnsp/3fd41adc-c69e-407b-979e-721251403132\r\n                    //else if (RecordType == DnsHelper.DnsRecordType.DNS_TYPE_NS)\r\n                    //{\r\n                    //    // TODO\r\n                    //}\r\n                    else\r\n                    {",
+      "StartLine": 1044,
+      "EndLine": 1050
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "Source\\NoPowerShell\\HelperClasses\\WmiHelper.cs",
+      "Line": 116,
+      "Text": ", it should be possible to provide more arguments",
+      "Context": "\r\n            // Invoke the method\r\n            object[] methodArgs = new object[paramCount];\r\n            methodArgs[0] = methodArguments; // TODO, it should be possible to provide more arguments\r\n            object returnValue = mgmtClass.InvokeMethod(methodName, methodArgs);\r\n\r\n            // Store the ReturnValue",
+      "StartLine": 113,
+      "EndLine": 119
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "Source\\NoPowerShell\\Commands\\ActiveDirectory\\GetADComputerCommand.cs",
+      "Line": 61,
+      "Text": "allow more types of filters",
+      "Context": "            // -Filter *\r\n            else if (filledFilter)\r\n            {\r\n                // TODO: allow more types of filters\r\n                if (filter != \u0022*\u0022)\r\n                    throw new NoPowerShellException(\u0022Currently only * filter is supported\u0022);\r\n",
+      "StartLine": 58,
+      "EndLine": 64
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "Source\\NoPowerShell\\Commands\\ActiveDirectory\\GetADGroupCommand.cs",
+      "Line": 63,
+      "Text": "allow more types of filters",
+      "Context": "            // -Filter *\r\n            else if (filledFilter)\r\n            {\r\n                // TODO: allow more types of filters\r\n                if (filter != \u0022*\u0022)\r\n                    throw new NoPowerShellException(\u0022Currently only * filter is supported\u0022);\r\n",
+      "StartLine": 60,
+      "EndLine": 66
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "Source\\NoPowerShell\\Commands\\ActiveDirectory\\GetADUserCommand.cs",
+      "Line": 60,
+      "Text": "allow more types of filters",
+      "Context": "            // -Filter *\r\n            else if (filledFilter)\r\n            {\r\n                // TODO: allow more types of filters\r\n                if (filter != \u0022*\u0022)\r\n                    throw new NoPowerShellException(\u0022Currently only * filter is supported\u0022);\r\n",
+      "StartLine": 57,
+      "EndLine": 63
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "Source\\NoPowerShell\\Commands\\DnsClient\\ResolveDnsNameCommand.cs",
+      "Line": 75,
+      "Text": "",
+      "Context": "                {\r\n                    new StringArgument(\u0022Name\u0022),\r\n                    new StringArgument(\u0022Type\u0022, \u0022A\u0022)\r\n                    // TODO:\r\n                    //new StringArgument(\u0022Server\u0022, true),\r\n                };\r\n            }",
+      "StartLine": 72,
+      "EndLine": 78
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "Source\\NoPowerShell\\Commands\\Management\\GetComputerInfoCommand.cs",
+      "Line": 34,
+      "Text": "",
+      "Context": "            // OS Version\r\n            string strOsVersion = string.Format(\u0022{0} Build {1}\u0022,\r\n                wmiOS[\u0022Version\u0022],\r\n                /* wmiInfo[\u0022CSDVersion\u0022],*/ // TODO\r\n                wmiOS[\u0022BuildNumber\u0022]);\r\n\r\n            // Original Install Date",
+      "StartLine": 31,
+      "EndLine": 37
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "Source\\NoPowerShell\\Commands\\Management\\GetComputerInfoCommand.cs",
+      "Line": 115,
+      "Text": "",
+      "Context": "                    { \u0022System Directory\u0022, wmiOS[\u0022SystemDirectory\u0022] },\r\n                    { \u0022Boot Device\u0022, wmiOS[\u0022BootDevice\u0022] },\r\n                    { \u0022System Locale\u0022, wmiOS[\u0022OSLanguage\u0022] },\r\n                    { \u0022Input Locale\u0022, wmiOS[\u0022OSLanguage\u0022] }, // TODO\r\n                    { \u0022Time Zone\u0022, sTimeZone}, // TODO\r\n                    { \u0022Total Physical Memory\u0022, wmiOS[\u0022TotalVisibleMemorySize\u0022] },\r\n                    { \u0022Available Physical Memory\u0022, wmiOS[\u0022FreePhysicalMemory\u0022] },",
+      "StartLine": 112,
+      "EndLine": 118
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "Source\\NoPowerShell\\Commands\\Management\\GetComputerInfoCommand.cs",
+      "Line": 116,
+      "Text": "",
+      "Context": "                    { \u0022Boot Device\u0022, wmiOS[\u0022BootDevice\u0022] },\r\n                    { \u0022System Locale\u0022, wmiOS[\u0022OSLanguage\u0022] },\r\n                    { \u0022Input Locale\u0022, wmiOS[\u0022OSLanguage\u0022] }, // TODO\r\n                    { \u0022Time Zone\u0022, sTimeZone}, // TODO\r\n                    { \u0022Total Physical Memory\u0022, wmiOS[\u0022TotalVisibleMemorySize\u0022] },\r\n                    { \u0022Available Physical Memory\u0022, wmiOS[\u0022FreePhysicalMemory\u0022] },\r\n                    { \u0022Virtual Memory: Max Size\u0022, wmiOS[\u0022TotalVirtualMemorySize\u0022] },",
+      "StartLine": 113,
+      "EndLine": 119
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "Source\\NoPowerShell\\Commands\\Management\\GetComputerInfoCommand.cs",
+      "Line": 121,
+      "Text": "",
+      "Context": "                    { \u0022Available Physical Memory\u0022, wmiOS[\u0022FreePhysicalMemory\u0022] },\r\n                    { \u0022Virtual Memory: Max Size\u0022, wmiOS[\u0022TotalVirtualMemorySize\u0022] },\r\n                    { \u0022Virtual Memory: Available\u0022, wmiOS[\u0022FreeVirtualMemory\u0022] },\r\n                    { \u0022Virtual Memory: In Use\u0022, \u0022[not implemented]\u0022 }, // TODO\r\n                    { \u0022Page File Location(s)\u0022, sPageFile },\r\n                    { \u0022Domain\u0022, wmiCS[\u0022Domain\u0022] },\r\n                    { \u0022Logon Server\u0022, Environment.GetEnvironmentVariable(\u0022LOGONSERVER\u0022) }, // TODO: Win32_NTDomain",
+      "StartLine": 118,
+      "EndLine": 124
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "Source\\NoPowerShell\\Commands\\Management\\GetComputerInfoCommand.cs",
+      "Line": 124,
+      "Text": "Win32_NTDomain",
+      "Context": "                    { \u0022Virtual Memory: In Use\u0022, \u0022[not implemented]\u0022 }, // TODO\r\n                    { \u0022Page File Location(s)\u0022, sPageFile },\r\n                    { \u0022Domain\u0022, wmiCS[\u0022Domain\u0022] },\r\n                    { \u0022Logon Server\u0022, Environment.GetEnvironmentVariable(\u0022LOGONSERVER\u0022) }, // TODO: Win32_NTDomain\r\n                    { \u0022Hotfix(s)\u0022, string.Join(\u0022, \u0022, hotfixes.ToArray()) },\r\n                    { \u0022Network Card(s)\u0022, \u0022[not implemented]\u0022 }, // TODO\r\n                    { \u0022Hyper-V Requirements\u0022, \u0022[not implemented]\u0022 } // TODO",
+      "StartLine": 121,
+      "EndLine": 127
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "Source\\NoPowerShell\\Commands\\Management\\GetComputerInfoCommand.cs",
+      "Line": 126,
+      "Text": "",
+      "Context": "                    { \u0022Domain\u0022, wmiCS[\u0022Domain\u0022] },\r\n                    { \u0022Logon Server\u0022, Environment.GetEnvironmentVariable(\u0022LOGONSERVER\u0022) }, // TODO: Win32_NTDomain\r\n                    { \u0022Hotfix(s)\u0022, string.Join(\u0022, \u0022, hotfixes.ToArray()) },\r\n                    { \u0022Network Card(s)\u0022, \u0022[not implemented]\u0022 }, // TODO\r\n                    { \u0022Hyper-V Requirements\u0022, \u0022[not implemented]\u0022 } // TODO\r\n                }\r\n            );",
+      "StartLine": 123,
+      "EndLine": 129
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "Source\\NoPowerShell\\Commands\\Management\\GetComputerInfoCommand.cs",
+      "Line": 127,
+      "Text": "",
+      "Context": "                    { \u0022Logon Server\u0022, Environment.GetEnvironmentVariable(\u0022LOGONSERVER\u0022) }, // TODO: Win32_NTDomain\r\n                    { \u0022Hotfix(s)\u0022, string.Join(\u0022, \u0022, hotfixes.ToArray()) },\r\n                    { \u0022Network Card(s)\u0022, \u0022[not implemented]\u0022 }, // TODO\r\n                    { \u0022Hyper-V Requirements\u0022, \u0022[not implemented]\u0022 } // TODO\r\n                }\r\n            );\r\n            ",
+      "StartLine": 124,
+      "EndLine": 130
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "Source\\NoPowerShell\\Commands\\Management\\GetItemPropertyValueCommand.cs",
+      "Line": 42,
+      "Text": "",
+      "Context": "            //     \\\r\n            //     ..\\\r\n            //     D:\\\r\n            else // TODO\r\n                throw new NoPowerShellException(\u0022At this moment Get-ItemPropertyValue only supports registry.\u0022);\r\n\r\n            return _results;",
+      "StartLine": 39,
+      "EndLine": 45
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "Source\\NoPowerShell\\Commands\\NetTCPIP\\TestNetConnectionCommand.cs",
+      "Line": 99,
+      "Text": "",
+      "Context": "                    { \u0022ComputerName\u0022, computerName },\r\n                    { \u0022RemoteAddress\u0022, address},\r\n                    { \u0022RemotePort\u0022, port.ToString() },\r\n                    //{ \u0022InterfaceAlias\u0022, string.Empty }, // TODO\r\n                    { \u0022SourceAddress\u0022, localAddress },\r\n                    { \u0022TcpTestSucceeded\u0022, connected ? \u0022True\u0022 : \u0022False\u0022 }\r\n                });",
+      "StartLine": 96,
+      "EndLine": 102
+    }
+  ]
+}

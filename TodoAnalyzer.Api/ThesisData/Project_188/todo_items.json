@@ -1,0 +1,125 @@
+{
+  "Project": "bbradson/Performance-Fish",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "Source\\PerformanceFish\\GenTypesPatches.cs",
+      "Line": 29,
+      "Text": "replace with finalizer",
+      "Context": "\t\tpublic static void Prefix() =\u003E Monitor.Enter(Lock);\r\n\r\n\t\t[MethodImpl(MethodImplOptions.AggressiveInlining)]\r\n\t\tpublic static void Postfix() =\u003E Monitor.Exit(Lock); // TODO: replace with finalizer\r\n\t}\r\n\r\n\tpublic sealed class AllTypesWithAttribute : FishPrepatch",
+      "StartLine": 26,
+      "EndLine": 32
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "Source\\PerformanceFish\\LogPatches.cs",
+      "Line": 20,
+      "Text": "FIX",
+      "Context": "\tpublic const string PERFORMANCE_FISH_WELCOME_MESSAGE = \u0022Performance Fish!!!\u0022;\r\n\tpublic const string PERFORMANCE_FISH_WELCOME_STACKTRACE = \u0022UwU\u0022;\r\n\t\r\n\t// This breaks my FishStash somehow // TODO: FIX\r\n\t// public sealed class LogVersionNumberPatch : FishPrepatch\r\n\t// {\r\n\t// \tpublic override MethodBase MethodBase { get; } = methodof(Root.CheckGlobalInit);",
+      "StartLine": 17,
+      "EndLine": 23
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "Source\\PerformanceFish\\ThingFilterPatches.cs",
+      "Line": 232,
+      "Text": "figure out what this was meant for",
+      "Context": "\r\n\t\t\tDefs.ReplaceContentsWith(allowedDefs);\r\n\r\n\t\t\tSortDefs(Defs); // TODO: figure out what this was meant for\r\n\t\t\t\r\n\t\t\tSetDirty(false, tickOffset \u002B Defs.Count \u002B (key.disallowedSpecialFilters?.Count ?? 0));\r\n\t\t}",
+      "StartLine": 229,
+      "EndLine": 235
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "Source\\PerformanceFish\\Cache\\ByReference.cs",
+      "Line": 644,
+      "Text": "Fix ReflectionCaching:CustomAttributeCache causing crashes when not used with standard dictionaries",
+      "Context": "\tpublic T3 Third;\r\n\tpublic int HashCode;\r\n\t\r\n\t// TODO: Fix ReflectionCaching:CustomAttributeCache causing crashes when not used with standard dictionaries\r\n\t\r\n\tprivate static readonly object _valueInitializerLock = new();\r\n",
+      "StartLine": 641,
+      "EndLine": 647
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "Source\\PerformanceFish\\Cache\\ByReference.cs",
+      "Line": 1010,
+      "Text": "Figure out why this behaves differently compared to FishTables on ReflectionCaching:CustomAttributeCache",
+      "Context": "\tpublic T3 Third;\r\n\tpublic int HashCode;\r\n\t\r\n\t// TODO: Figure out why this behaves differently compared to FishTables on ReflectionCaching:CustomAttributeCache\r\n\t\r\n\tprivate static readonly object _valueInitializerLock = new();\r\n",
+      "StartLine": 1007,
+      "EndLine": 1013
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "Source\\PerformanceFish\\Hauling\\StoreUtilityPrepatches.cs",
+      "Line": 189,
+      "Text": "figure out why this happens",
+      "Context": "\r\n\t\t\t\t\tif (districts.Length \u003E 1 \u0026\u0026 slotGroupCell.GetSlotGroup(map) != district.Parent)\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\tdistrict.Parent.ResetAndRemakeDistricts(); // TODO: figure out why this happens\r\n\t\t\t\t\t\tgoto StartOfDistrictLoop;\r\n\t\t\t\t\t}\r\n\t\t\t\t\t",
+      "StartLine": 186,
+      "EndLine": 192
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "Source\\PerformanceFish\\Prepatching\\PrepatchManager.cs",
+      "Line": 36,
+      "Text": "fix unity logger breaking when getting here",
+      "Context": "\t\t\r\n\t\tvar gasFields = module.GetTypeDefinition(typeof(Gas))!.Fields;\r\n\t\tif (gasFields.Any(static field =\u003E field.Name == VERIFICATION_FIELD_NAME))\r\n\t\t{ // TODO: fix unity logger breaking when getting here\r\n\t\t\tUnityEngine.Debug.Log(\u0022Detected second prepatch attempt. This is known to happen after using \u0022\r\n\t\t\t\t\u002B \u0022Prepatcher\u0027s mod manager. Cancelling and restarting now to prevent issues\u0022);\r\n\t\t\tGenCommandLine.Restart();",
+      "StartLine": 33,
+      "EndLine": 39
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "Source\\PerformanceFish\\System\\ReflectionCaching.cs",
+      "Line": 682,
+      "Text": "find the best constructor",
+      "Context": "\t\t// \t\t\t\t\tparametersAreAssignable = false;\r\n\t\t// \t\t\t}\r\n\t\t//\r\n\t\t// \t\t\tif (!parametersAreAssignable) // TODO: find the best constructor\r\n\t\t// \t\t\t\tcontinue;\r\n\t\t// \t\t\t\r\n\t\t// \t\t\tmethodInvokerTasks.Add(MethodInvokers",
+      "StartLine": 679,
+      "EndLine": 685
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "Source\\PerformanceFish\\System\\ReflectionCaching.cs",
+      "Line": 699,
+      "Text": "Toggle this when actually testing",
+      "Context": "\t\t// }\r\n\t}\r\n\r\n\t// public static class Test // TODO: Toggle this when actually testing\r\n\t// {\r\n\t// \t[MethodImpl(MethodImplOptions.AggressiveInlining)]\r\n\t// \tpublic static bool GetValue(FieldInfo __instance, object? obj, ref object? __result)",
+      "StartLine": 696,
+      "EndLine": 702
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "Source\\PerformanceFish\\System\\ReflectionCaching.cs",
+      "Line": 864,
+      "Text": "verify that this is actually correct",
+      "Context": "\t\t\t\t\t\tinfo.FieldType.IsNullable() ? nameof(UnboxNullableSafely) : nameof(UnboxSafely),\r\n\t\t\t\t\t\t[typeof(object)],\r\n\t\t\t\t\t\t[\r\n\t\t\t\t\t\t\tinfo.FieldType.IsNullable() // TODO: verify that this is actually correct\r\n\t\t\t\t\t\t\t\t? Nullable.GetUnderlyingType(info.FieldType)\r\n\t\t\t\t\t\t\t\t: info.FieldType\r\n\t\t\t\t\t\t]));",
+      "StartLine": 861,
+      "EndLine": 867
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "Source\\PerformanceFish\\System\\ReflectionCaching.cs",
+      "Line": 927,
+      "Text": "fix",
+      "Context": "\t{\r\n\t\tpublic sealed class Invoke_Patch : FishPatch\r\n\t\t{\r\n\t\t\tpublic override bool DefaultState =\u003E false; // TODO: fix\r\n\r\n\t\t\tpublic override string Description { get; }\r\n\t\t\t\t= \u0022Optimizes the Invoke method by compiling specialized cached delegates. Disabled by default due to \u0022",
+      "StartLine": 924,
+      "EndLine": 930
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "Source\\PerformanceFish\\System\\ReflectionCaching.cs",
+      "Line": 942,
+      "Text": "remove",
+      "Context": "\t\t\t{\r\n\t\t\t\tref var cache = ref MethodInvokers.GetOrAddReference(__instance.MethodHandle);\r\n\r\n\t\t\t\t// if (cache.Dirty) // TODO: remove\r\n\t\t\t\t// {\r\n\t\t\t\t// \tif (OnStartup.State.Initialized)\r\n\t\t\t\t// \t{",
+      "StartLine": 939,
+      "EndLine": 945
+    }
+  ]
+}

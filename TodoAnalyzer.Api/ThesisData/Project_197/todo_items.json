@@ -1,0 +1,575 @@
+{
+  "Project": "Zonciu/Box2DSharp",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "src\\World.cs",
+      "Line": 474,
+      "Text": "testing",
+      "Context": "\r\n            // The data in the solvers sets all comes from the block allocator so no\r\n            // need to destroy the set contents.\r\n            // todo testing\r\n            var setCapacity = world.SolverSetArray.Count;\r\n            for (var i = 0; i \u003C setCapacity; \u002B\u002Bi)\r\n            {",
+      "StartLine": 471,
+      "EndLine": 477
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "src\\World.cs",
+      "Line": 650,
+      "Text": "Pool",
+      "Context": "                return;\r\n            }\r\n\r\n            // todo Pool\r\n            var contactSims = B2ArrayPool\u003CContactSim\u003E.Shared.Rent(contactCount); // new ContactSim[contactCount];\r\n\r\n            int contactIndex = 0;",
+      "StartLine": 647,
+      "EndLine": 653
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "src\\World.cs",
+      "Line": 914,
+      "Text": "would be useful to still process collision while paused",
+      "Context": "\r\n            if (timeStep == 0.0f)\r\n            {\r\n                // todo would be useful to still process collision while paused\r\n                return;\r\n            }\r\n",
+      "StartLine": 911,
+      "EndLine": 917
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "src\\World.cs",
+      "Line": 1141,
+      "Text": "this has varying order for moving shapes, causing flicker when overlapping shapes are moving",
+      "Context": "            return true;\r\n        };\r\n\r\n        // todo this has varying order for moving shapes, causing flicker when overlapping shapes are moving\r\n        // solution: display order by shape id modulus 3, keep 3 buckets in GLSolid* and flush in 3 passes.\r\n        private static void DrawWithBounds(World world, DebugDrawBase draw)\r\n        {",
+      "StartLine": 1138,
+      "EndLine": 1144
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "src\\World.cs",
+      "Line": 1227,
+      "Text": "testing",
+      "Context": "                            }\r\n                            else\r\n                            {\r\n                                // todo testing\r\n                                edgeIndex \u002B= 0;\r\n                            }\r\n",
+      "StartLine": 1224,
+      "EndLine": 1230
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "src\\World.cs",
+      "Line": 1319,
+      "Text": "testing",
+      "Context": "                            }\r\n                            else\r\n                            {\r\n                                // todo testing\r\n                                edgeIndex \u002B= 0;\r\n                            }\r\n",
+      "StartLine": 1316,
+      "EndLine": 1322
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "src\\World.cs",
+      "Line": 1342,
+      "Text": "it seems bounds drawing is fast enough for regular usage",
+      "Context": "                return;\r\n            }\r\n\r\n            // todo it seems bounds drawing is fast enough for regular usage\r\n            if (draw.UseDrawingBounds)\r\n            {\r\n                DrawWithBounds(world, draw);",
+      "StartLine": 1339,
+      "EndLine": 1345
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "src\\Body\\Body.cs",
+      "Line": 26,
+      "Text": "maybe move this to the body sim",
+      "Context": "\r\n        public int ContactCount;\r\n\r\n        // todo maybe move this to the body sim\r\n        public int HeadShapeId;\r\n\r\n        public int ShapeCount;",
+      "StartLine": 23,
+      "EndLine": 29
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "src\\Body\\Body.cs",
+      "Line": 483,
+      "Text": "what about sensors?",
+      "Context": "            return body.ContactCount;\r\n        }\r\n\r\n        // todo what about sensors?\r\n        // todo sample needed\r\n        public static int GetContactData(BodyId bodyId, ContactData[] contactData, int capacity)\r\n        {",
+      "StartLine": 480,
+      "EndLine": 486
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "src\\Body\\Body.cs",
+      "Line": 484,
+      "Text": "sample needed",
+      "Context": "        }\r\n\r\n        // todo what about sensors?\r\n        // todo sample needed\r\n        public static int GetContactData(BodyId bodyId, ContactData[] contactData, int capacity)\r\n        {\r\n            var world = World.GetWorldLocked(bodyId.World0);",
+      "StartLine": 481,
+      "EndLine": 487
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "src\\Body\\BodySim.cs",
+      "Line": 11,
+      "Text": "better to have transform in sim or in base body? Try both!",
+      "Context": "    public class BodySim\r\n    {\r\n        /// \u003Csummary\u003E\r\n        /// todo better to have transform in sim or in base body? Try both!\r\n        /// transform for body origin\r\n        /// \u521A\u4F53\u539F\u70B9\u7684\u4F4D\u7F6E\u3001\u89D2\u5EA6\r\n        /// \u003C/summary\u003E",
+      "StartLine": 8,
+      "EndLine": 14
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "src\\Body\\BodySim.cs",
+      "Line": 96,
+      "Text": "eliminate",
+      "Context": "\r\n        /// \u003Csummary\u003E\r\n        /// \u9AD8\u901F\u521A\u4F53\u6807\u8BC6\r\n        /// todo eliminate\r\n        /// \u003C/summary\u003E\r\n        public bool IsFast;\r\n",
+      "StartLine": 93,
+      "EndLine": 99
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "src\\Collision\\DynamicTree.cs",
+      "Line": 141,
+      "Text": "avoid building freelist?",
+      "Context": "                B2ArrayPool\u003CTreeNode\u003E.Shared.Return(oldNodes, true);\r\n\r\n                // Build a linked list for the free list. The parent pointer becomes the \u0022next\u0022 pointer.\r\n                // todo avoid building freelist?\r\n                for (var i = NodeCount; i \u003C NodeCapacity - 1; \u002B\u002Bi)\r\n                {\r\n                    Nodes[i].Next = i \u002B 1;",
+      "StartLine": 138,
+      "EndLine": 144
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "src\\Collision\\DynamicTree.cs",
+      "Line": 1454,
+      "Text": "SIMD?",
+      "Context": "                return count / 2;\r\n            }\r\n\r\n            // todo SIMD?\r\n            Vec2 lowerBound = centers[0];\r\n            Vec2 upperBound = centers[0];\r\n",
+      "StartLine": 1451,
+      "EndLine": 1457
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "src\\Collision\\DynamicTree.cs",
+      "Line": 1746,
+      "Text": "use a node growth metric instead of simply enlarged to reduce rebuild size and frequency",
+      "Context": "            // Gather all proxy nodes that have grown and all internal nodes that haven\u0027t grown. Both are\r\n            // considered leaves in the tree rebuild.\r\n            // Free all internal nodes that have grown.\r\n            // todo use a node growth metric instead of simply enlarged to reduce rebuild size and frequency\r\n            // this should be weighed against b2_aabbMargin\r\n            while (true)\r\n            {",
+      "StartLine": 1743,
+      "EndLine": 1749
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "src\\Collision\\DynamicTree.cs",
+      "Line": 1869,
+      "Text": "could be union with child index",
+      "Context": "\r\n            /// \u003Csummary\u003E\r\n            /// User data\r\n            /// todo could be union with child index\r\n            /// \u003C/summary\u003E\r\n            [FieldOffset(36)]\r\n            public int UserData; // 4",
+      "StartLine": 1866,
+      "EndLine": 1872
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "src\\Collision\\ManifoldFunc.cs",
+      "Line": 356,
+      "Text": "vLower can be very close to vUpper, reduce to one point?",
+      "Context": "                vUpper = v21;\r\n            }\r\n\r\n            // todo vLower can be very close to vUpper, reduce to one point?\r\n\r\n            float separationLower = B2Math.Dot(B2Math.Sub(vLower, v11), normal);\r\n            float separationUpper = B2Math.Dot(B2Math.Sub(vUpper, v11), normal);",
+      "StartLine": 353,
+      "EndLine": 359
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "src\\Collision\\ManifoldFunc.cs",
+      "Line": 591,
+      "Text": "this means edge clipping needs to handle slightly non-overlapping edges.",
+      "Context": "            Manifold manifold = new();\r\n\r\n            // Using slop here to ensure vertex-vertex normal vectors can be safely normalized\r\n            // todo this means edge clipping needs to handle slightly non-overlapping edges.\r\n            if (separationA \u003E 0.1f * Core.LinearSlop || separationB \u003E 0.1f * Core.LinearSlop)\r\n            {\r\n                // Polygons are disjoint. Find closest points between reference edge and incident edge",
+      "StartLine": 588,
+      "EndLine": 594
+    },
+    {
+      "Id": 19,
+      "Type": "TODO",
+      "File": "src\\Collision\\ManifoldFunc.cs",
+      "Line": 896,
+      "Text": "vLower can be very close to vUpper, reduce to one point?",
+      "Context": "                vUpper = b1;\r\n            }\r\n\r\n            // todo vLower can be very close to vUpper, reduce to one point?\r\n\r\n            float separationLower = B2Math.Dot(B2Math.Sub(vLower, a1), normal);\r\n            float separationUpper = B2Math.Dot(B2Math.Sub(vUpper, a1), normal);",
+      "StartLine": 893,
+      "EndLine": 899
+    },
+    {
+      "Id": 20,
+      "Type": "TODO",
+      "File": "src\\Collision\\ManifoldPoint.cs",
+      "Line": 48,
+      "Text": "not sure this is needed",
+      "Context": "        ///  The maximum normal impulse applied during sub-stepping\r\n        /// \u003C/summary\u003E\r\n        /// \u003Csummary\u003E\r\n        ///  todo not sure this is needed\r\n        /// \u003C/summary\u003E\r\n        public float MaxNormalImpulse;\r\n",
+      "StartLine": 45,
+      "EndLine": 51
+    },
+    {
+      "Id": 21,
+      "Type": "TODO",
+      "File": "src\\Contact\\ConstraintGraph.cs",
+      "Line": 38,
+      "Text": "Rename Dispose",
+      "Context": "            Colors[Core.OverflowIndex] = new GraphColor();\r\n        }\r\n\r\n        // todo Rename Dispose\r\n        public void DestroyGraph()\r\n        {\r\n            for (var i = 0; i \u003C Core.GraphColorCount; \u002B\u002Bi)",
+      "StartLine": 35,
+      "EndLine": 41
+    },
+    {
+      "Id": 22,
+      "Type": "TODO",
+      "File": "src\\Contact\\ConstraintGraph.cs",
+      "Line": 56,
+      "Text": "maybe kinematic bodies should not go into graph",
+      "Context": "\r\n        // Contacts are always created as non-touching. They get cloned into the constraint\r\n        // graph once they are found to be touching.\r\n        // todo maybe kinematic bodies should not go into graph\r\n        public static void AddContactToGraph(World world, ContactSim contactSim, Contact contact)\r\n        {\r\n            Debug.Assert(contactSim.Manifold.PointCount \u003E 0);",
+      "StartLine": 53,
+      "EndLine": 59
+    },
+    {
+      "Id": 23,
+      "Type": "TODO",
+      "File": "src\\Contact\\ConstraintGraph.cs",
+      "Line": 136,
+      "Text": "perhaps skip this if the contact is already awake",
+      "Context": "                ContactSim newContact = color.Contacts.AddContact();\r\n                contactSim.CopyTo(newContact);\r\n\r\n                // todo perhaps skip this if the contact is already awake\r\n\r\n                if (staticA)\r\n                {",
+      "StartLine": 133,
+      "EndLine": 139
+    },
+    {
+      "Id": 24,
+      "Type": "TODO",
+      "File": "src\\Contact\\Contact.cs",
+      "Line": 631,
+      "Text": "make relative for all",
+      "Context": "        }\r\n    }\r\n\r\n    // todo make relative for all\r\n    // typedef b2Manifold b2ManifoldFcn(in b2Shape shapeA, in b2Shape shapeB, b2Transform xfB, ref b2DistanceCache cache);\r\n}",
+      "StartLine": 628,
+      "EndLine": 633
+    },
+    {
+      "Id": 25,
+      "Type": "TODO",
+      "File": "src\\Contact\\ContactFlags.cs",
+      "Line": 58,
+      "Text": "this is not used, perhaps have b2Body_GetSensorContactData()",
+      "Context": "        ContactSensorFlag = 0x0000004,\r\n\r\n        // Set when a sensor is touching\r\n        // todo this is not used, perhaps have b2Body_GetSensorContactData()\r\n        ContactSensorTouchingFlag = 0x00000008,\r\n\r\n        // This contact wants sensor events",
+      "StartLine": 55,
+      "EndLine": 61
+    },
+    {
+      "Id": 26,
+      "Type": "TODO",
+      "File": "src\\Contact\\ContactSim.cs",
+      "Line": 42,
+      "Text": "for conveyor belts",
+      "Context": "        public float Restitution;\r\n\r\n        /// \u003Csummary\u003E\r\n        /// todo for conveyor belts\r\n        /// \u003C/summary\u003E\r\n        public float TangentSpeed;\r\n",
+      "StartLine": 39,
+      "EndLine": 45
+    },
+    {
+      "Id": 27,
+      "Type": "TODO",
+      "File": "src\\Contact\\ContactSolver.cs",
+      "Line": 562,
+      "Text": "should this be stored?",
+      "Context": "                        float impulse = -cp.NormalMass * (vn \u002B restitution * cp.RelativeVelocity);\r\n\r\n                        // clamp the accumulated impulse\r\n                        // todo should this be stored?\r\n                        float newImpulse = Math.Max(cp.NormalImpulse \u002B impulse, 0.0f);\r\n                        impulse = newImpulse - cp.NormalImpulse;\r\n                        cp.NormalImpulse = newImpulse;",
+      "StartLine": 559,
+      "EndLine": 565
+    },
+    {
+      "Id": 28,
+      "Type": "TODO",
+      "File": "src\\Solver\\Island.cs",
+      "Line": 595,
+      "Text": "we can assume all islands are awake here",
+      "Context": "        }\r\n\r\n        // Merge an island into its root island.\r\n        // todo we can assume all islands are awake here\r\n        public static void MergeIsland(World world, Island island)\r\n        {\r\n            Debug.Assert(island.ParentIsland != Core.NullIndex);",
+      "StartLine": 592,
+      "EndLine": 598
+    },
+    {
+      "Id": 29,
+      "Type": "TODO",
+      "File": "src\\Solver\\Island.cs",
+      "Line": 710,
+      "Text": "this might be faster if b2IslandSim held the connectivity data",
+      "Context": "        /// Iterate over all awake islands and merge any that need merging\r\n        /// Islands that get merged into a root island will be removed from the awake island array\r\n        /// and returned to the pool.\r\n        /// todo this might be faster if b2IslandSim held the connectivity data\r\n        /// \u003C/summary\u003E\r\n        /// \u003Cparam name=\u0022world\u0022\u003E\u003C/param\u003E\r\n        public static void MergeAwakeIslands(World world)",
+      "StartLine": 707,
+      "EndLine": 713
+    },
+    {
+      "Id": 30,
+      "Type": "TODO",
+      "File": "src\\Solver\\Solver.cs",
+      "Line": 546,
+      "Text": "consider using the cycle counter as well",
+      "Context": "\r\n                ExecuteStage(stage, context, previousSyncIndex, syncIndex, 0);\r\n\r\n                // todo consider using the cycle counter as well\r\n                while (Interlocked.CompareExchange(ref stage.CompletionCount, 0, 0) != blockCount)\r\n                {\r\n                    Pause();",
+      "StartLine": 543,
+      "EndLine": 549
+    },
+    {
+      "Id": 31,
+      "Type": "TODO",
+      "File": "src\\Solver\\Solver.cs",
+      "Line": 808,
+      "Text": "this may lead to pauses for scenarios where pre-solve would disable collision",
+      "Context": "        }\r\n\r\n        /// \u003Csummary\u003E\r\n        /// todo this may lead to pauses for scenarios where pre-solve would disable collision\r\n        /// \u003C/summary\u003E\r\n        private static readonly TreeQueryCallbackFcn _continuousQueryCallback = (int proxyId, int shapeId, object context) =\u003E\r\n        {",
+      "StartLine": 805,
+      "EndLine": 811
+    },
+    {
+      "Id": 32,
+      "Type": "TODO",
+      "File": "src\\Solver\\Solver.cs",
+      "Line": 957,
+      "Text": "consider moving shape list to body sim",
+      "Context": "\r\n            bool isBullet = fastBodySim.IsBullet;\r\n\r\n            // todo consider moving shape list to body sim\r\n            world.BodyArray.CheckIndex(fastBodySim.BodyId);\r\n            var fastBody = world.BodyArray[fastBodySim.BodyId];\r\n            int shapeId = fastBody.HeadShapeId;",
+      "StartLine": 954,
+      "EndLine": 960
+    },
+    {
+      "Id": 33,
+      "Type": "TODO",
+      "File": "src\\Solver\\Solver.cs",
+      "Line": 1305,
+      "Text": "Pool",
+      "Context": "                int contactSimLength = Core.SimdWidth * simdContactCount;\r\n\r\n                // \u4F7F\u7528SIMD\u8BA1\u7B97\u7684\u5168\u90E8\u63A5\u89E6\u70B9\u4EFF\u771F\u6570\u636E\r\n                // todo Pool\r\n                ContactSim[] contacts = B2ArrayPool\u003CContactSim\u003E.Shared.Rent(contactSimLength);\r\n\r\n                // Gather joint pointers for easy parallel-for traversal.",
+      "StartLine": 1302,
+      "EndLine": 1308
+    },
+    {
+      "Id": 34,
+      "Type": "TODO",
+      "File": "src\\Solver\\Solver.cs",
+      "Line": 1314,
+      "Text": "Pool",
+      "Context": "\r\n                //int simdConstraintSize = b2GetContactConstraintSIMDByteCount();\r\n                // \u63A5\u89E6\u70B9\u4EFF\u771F\u6570\u636ESIMD\u5206\u6279\u6570\u7EC4\r\n                // todo Pool\r\n                ContactConstraintSIMD[] simdContactConstraints = B2ArrayPool\u003CContactConstraintSIMD\u003E.Shared.Rent(simdContactCount);\r\n                ArrayHelper.FillFromPool(simdContactConstraints, 0, simdContactCount);\r\n",
+      "StartLine": 1311,
+      "EndLine": 1317
+    },
+    {
+      "Id": 35,
+      "Type": "TODO",
+      "File": "src\\Solver\\Solver.cs",
+      "Line": 1748,
+      "Text": "perhaps optimize this with a bitset",
+      "Context": "            t1 = Stopwatch.GetTimestamp();\r\n\r\n            // Report hit events\r\n            // todo perhaps optimize this with a bitset\r\n            {\r\n                Debug.Assert((world.ContactHitArray).Count == 0);\r\n",
+      "StartLine": 1745,
+      "EndLine": 1751
+    },
+    {
+      "Id": 36,
+      "Type": "TODO",
+      "File": "src\\Solver\\SolverBlock.cs",
+      "Line": 19,
+      "Text": "consider false sharing of this atomic",
+      "Context": "        public short BlockType; // b2SolverBlockType\r\n\r\n        /// \u003Csummary\u003E\r\n        /// Atomic index, todo consider false sharing of this atomic \r\n        /// \u003C/summary\u003E\r\n        public int SyncIndex;\r\n    }",
+      "StartLine": 16,
+      "EndLine": 22
+    },
+    {
+      "Id": 37,
+      "Type": "TODO",
+      "File": "src\\Solver\\SolverStage.cs",
+      "Line": 18,
+      "Text": "consider false sharing of this atomic",
+      "Context": "        public int ColorIndex;\r\n\r\n        /// \u003Csummary\u003E\r\n        /// Atomic, todo consider false sharing of this atomic\r\n        /// \u003C/summary\u003E\r\n        public int CompletionCount;\r\n    }",
+      "StartLine": 15,
+      "EndLine": 21
+    },
+    {
+      "Id": 38,
+      "Type": "TODO",
+      "File": "src\\Solver\\StepContext.cs",
+      "Line": 154,
+      "Text": "padding to prevent false sharing",
+      "Context": "        /// \u003C/summary\u003E\r\n        public bool EnableWarmStarting;\r\n\r\n        // todo padding to prevent false sharing\r\n        //public char dummy1[64];\r\n\r\n        /// \u003Csummary\u003E",
+      "StartLine": 151,
+      "EndLine": 157
+    },
+    {
+      "Id": 39,
+      "Type": "TODO",
+      "File": "test\\Testbed.Abstractions\\TestSettings.cs",
+      "Line": 5,
+      "Text": "add camera and Draw and remove globals",
+      "Context": "\r\nnamespace Testbed.Abstractions\r\n{\r\n    // todo add camera and Draw and remove globals\r\n    [DataContract]\r\n    public class Settings\r\n    {",
+      "StartLine": 2,
+      "EndLine": 8
+    },
+    {
+      "Id": 40,
+      "Type": "TODO",
+      "File": "src\\Collision\\Geometry\\BroadPhase.cs",
+      "Line": 22,
+      "Text": "perhaps just a move set?\u003Cbr/\u003E",
+      "Context": "\r\n        /// \u003Csummary\u003E\r\n        /// The move set and array are used to track shapes that have moved significantly and need a pair query for new contacts. The array has a deterministic order.\u003Cbr/\u003E\r\n        /// todo perhaps just a move set?\u003Cbr/\u003E\r\n        /// todo implement a 32bit hash set for faster lookup\u003Cbr/\u003E\r\n        /// todo moveSet can grow quite large on the first time step and remain large\u003Cbr/\u003E\r\n        /// \u79FB\u52A8\u96C6\u5408\uFF0C\u7528\u4E8E\u8DDF\u8E2A\u6709\u660E\u663E\u79FB\u52A8\u7684\u5F62\u72B6\uFF0C\u9700\u8981\u7ED9\u65B0\u63A5\u89E6\u70B9\u521B\u5EFA\u914D\u5BF9\u67E5\u8BE2\uFF0C\u5177\u6709\u786E\u5B9A\u7684\u987A\u5E8F\u3002\u5176\u5185\u5BB9\u662FProxyKey\uFF0C\u5305\u542B\u4E86ShapeId\u548CBodyType\u003Cbr/\u003E",
+      "StartLine": 19,
+      "EndLine": 25
+    },
+    {
+      "Id": 41,
+      "Type": "TODO",
+      "File": "src\\Collision\\Geometry\\BroadPhase.cs",
+      "Line": 23,
+      "Text": "implement a 32bit hash set for faster lookup\u003Cbr/\u003E",
+      "Context": "        /// \u003Csummary\u003E\r\n        /// The move set and array are used to track shapes that have moved significantly and need a pair query for new contacts. The array has a deterministic order.\u003Cbr/\u003E\r\n        /// todo perhaps just a move set?\u003Cbr/\u003E\r\n        /// todo implement a 32bit hash set for faster lookup\u003Cbr/\u003E\r\n        /// todo moveSet can grow quite large on the first time step and remain large\u003Cbr/\u003E\r\n        /// \u79FB\u52A8\u96C6\u5408\uFF0C\u7528\u4E8E\u8DDF\u8E2A\u6709\u660E\u663E\u79FB\u52A8\u7684\u5F62\u72B6\uFF0C\u9700\u8981\u7ED9\u65B0\u63A5\u89E6\u70B9\u521B\u5EFA\u914D\u5BF9\u67E5\u8BE2\uFF0C\u5177\u6709\u786E\u5B9A\u7684\u987A\u5E8F\u3002\u5176\u5185\u5BB9\u662FProxyKey\uFF0C\u5305\u542B\u4E86ShapeId\u548CBodyType\u003Cbr/\u003E\r\n        /// todo \u5C1D\u8BD5\u4F7F\u7528SortedSet\u6765\u5408\u5E76MoveSet\u548CMoveArray",
+      "StartLine": 20,
+      "EndLine": 26
+    },
+    {
+      "Id": 42,
+      "Type": "TODO",
+      "File": "src\\Collision\\Geometry\\BroadPhase.cs",
+      "Line": 24,
+      "Text": "moveSet can grow quite large on the first time step and remain large\u003Cbr/\u003E",
+      "Context": "        /// The move set and array are used to track shapes that have moved significantly and need a pair query for new contacts. The array has a deterministic order.\u003Cbr/\u003E\r\n        /// todo perhaps just a move set?\u003Cbr/\u003E\r\n        /// todo implement a 32bit hash set for faster lookup\u003Cbr/\u003E\r\n        /// todo moveSet can grow quite large on the first time step and remain large\u003Cbr/\u003E\r\n        /// \u79FB\u52A8\u96C6\u5408\uFF0C\u7528\u4E8E\u8DDF\u8E2A\u6709\u660E\u663E\u79FB\u52A8\u7684\u5F62\u72B6\uFF0C\u9700\u8981\u7ED9\u65B0\u63A5\u89E6\u70B9\u521B\u5EFA\u914D\u5BF9\u67E5\u8BE2\uFF0C\u5177\u6709\u786E\u5B9A\u7684\u987A\u5E8F\u3002\u5176\u5185\u5BB9\u662FProxyKey\uFF0C\u5305\u542B\u4E86ShapeId\u548CBodyType\u003Cbr/\u003E\r\n        /// todo \u5C1D\u8BD5\u4F7F\u7528SortedSet\u6765\u5408\u5E76MoveSet\u548CMoveArray\r\n        /// \u003C/summary\u003E",
+      "StartLine": 21,
+      "EndLine": 27
+    },
+    {
+      "Id": 43,
+      "Type": "TODO",
+      "File": "src\\Collision\\Geometry\\BroadPhase.cs",
+      "Line": 26,
+      "Text": "\u5C1D\u8BD5\u4F7F\u7528SortedSet\u6765\u5408\u5E76MoveSet\u548CMoveArray",
+      "Context": "        /// todo implement a 32bit hash set for faster lookup\u003Cbr/\u003E\r\n        /// todo moveSet can grow quite large on the first time step and remain large\u003Cbr/\u003E\r\n        /// \u79FB\u52A8\u96C6\u5408\uFF0C\u7528\u4E8E\u8DDF\u8E2A\u6709\u660E\u663E\u79FB\u52A8\u7684\u5F62\u72B6\uFF0C\u9700\u8981\u7ED9\u65B0\u63A5\u89E6\u70B9\u521B\u5EFA\u914D\u5BF9\u67E5\u8BE2\uFF0C\u5177\u6709\u786E\u5B9A\u7684\u987A\u5E8F\u3002\u5176\u5185\u5BB9\u662FProxyKey\uFF0C\u5305\u542B\u4E86ShapeId\u548CBodyType\u003Cbr/\u003E\r\n        /// todo \u5C1D\u8BD5\u4F7F\u7528SortedSet\u6765\u5408\u5E76MoveSet\u548CMoveArray\r\n        /// \u003C/summary\u003E\r\n        public readonly B2HashSet MoveSet;\r\n",
+      "StartLine": 23,
+      "EndLine": 29
+    },
+    {
+      "Id": 44,
+      "Type": "TODO",
+      "File": "src\\Collision\\Geometry\\BroadPhase.cs",
+      "Line": 34,
+      "Text": "these could be in the step context\u003Cbr/\u003E",
+      "Context": "\r\n        /// \u003Csummary\u003E\r\n        /// These are the results from the pair query and are used to create new contacts in deterministic order.\u003Cbr/\u003E\r\n        /// todo these could be in the step context\u003Cbr/\u003E\r\n        /// \u914D\u5BF9\u67E5\u8BE2\u7684\u7ED3\u679C\uFF0C\u7528\u4E8E\u6309\u786E\u5B9A\u987A\u5E8F\u521B\u5EFA\u65B0\u63A5\u89E6\u70B9\r\n        /// \u003C/summary\u003E\r\n        public MoveResult[] MoveResults;",
+      "StartLine": 31,
+      "EndLine": 37
+    },
+    {
+      "Id": 45,
+      "Type": "TODO",
+      "File": "src\\Collision\\Geometry\\BroadPhase.cs",
+      "Line": 52,
+      "Text": "pairSet can grow quite large on the first time step and remain large",
+      "Context": "        //public int MovePairIndex;\r\n\r\n        // Tracks shape pairs that have a b2Contact\r\n        // todo pairSet can grow quite large on the first time step and remain large\r\n        public readonly B2HashSet PairSet;\r\n\r\n        /// \u003Csummary\u003E",
+      "StartLine": 49,
+      "EndLine": 55
+    },
+    {
+      "Id": 46,
+      "Type": "TODO",
+      "File": "src\\Collision\\Geometry\\BroadPhase.cs",
+      "Line": 132,
+      "Text": "if I can iterate the move set then I don\u0027t need the moveArray",
+      "Context": "            if (found)\r\n            {\r\n                // Purge from move buffer. Linear search.\r\n                // todo if I can iterate the move set then I don\u0027t need the moveArray\r\n                var count = MoveArray.Count;\r\n                for (var i = 0; i \u003C count; \u002B\u002Bi)\r\n                {",
+      "StartLine": 129,
+      "EndLine": 135
+    },
+    {
+      "Id": 47,
+      "Type": "TODO",
+      "File": "src\\Collision\\Geometry\\BroadPhase.cs",
+      "Line": 353,
+      "Text": "per thread to eliminate atomic?",
+      "Context": "                }\r\n            }\r\n\r\n            // todo per thread to eliminate atomic?\r\n            //var pairIndex = Interlocked.Add(ref bp.MovePairIndex, 1);\r\n\r\n            // MovePair pair;",
+      "StartLine": 350,
+      "EndLine": 356
+    },
+    {
+      "Id": 48,
+      "Type": "TODO",
+      "File": "src\\Collision\\Geometry\\BroadPhase.cs",
+      "Line": 457,
+      "Text": "these could be in the step context",
+      "Context": "                return;\r\n            }\r\n\r\n            // todo these could be in the step context\r\n            bp.MoveResults = B2ArrayPool\u003CMoveResult\u003E.Shared.Rent(moveCount);\r\n            bp.MoveResultCount = moveCount;\r\n",
+      "StartLine": 454,
+      "EndLine": 460
+    },
+    {
+      "Id": 49,
+      "Type": "TODO",
+      "File": "src\\Collision\\Geometry\\DistanceFunc.cs",
+      "Line": 111,
+      "Text": "try not copying",
+      "Context": "        }\r\n\r\n        // GJK using Voronoi regions (Christer Ericson) and Barycentric coordinates.\r\n        // todo try not copying\r\n        public static DistanceProxy MakeProxy(Span\u003CVec2\u003E vertices, int count, float radius)\r\n        {\r\n            count = Math.Min(count, Core.MaxPolygonVertices);",
+      "StartLine": 108,
+      "EndLine": 114
+    },
+    {
+      "Id": 50,
+      "Type": "TODO",
+      "File": "src\\Collision\\Geometry\\DistanceFunc.cs",
+      "Line": 640,
+      "Text": "this is failing when used to raycast a box",
+      "Context": "        /// GJK-raycast\r\n        /// Algorithm by Gino van den Bergen.\r\n        /// \u0022Smooth Mesh Contacts with GJK\u0022 in Game Physics Pearls. 2010\r\n        /// todo this is failing when used to raycast a box\r\n        /// todo this converges slowly with a radius\r\n        /// \u003C/summary\u003E\r\n        /// \u003Cparam name=\u0022input\u0022\u003E\u003C/param\u003E",
+      "StartLine": 637,
+      "EndLine": 643
+    },
+    {
+      "Id": 51,
+      "Type": "TODO",
+      "File": "src\\Collision\\Geometry\\DistanceFunc.cs",
+      "Line": 641,
+      "Text": "this converges slowly with a radius",
+      "Context": "        /// Algorithm by Gino van den Bergen.\r\n        /// \u0022Smooth Mesh Contacts with GJK\u0022 in Game Physics Pearls. 2010\r\n        /// todo this is failing when used to raycast a box\r\n        /// todo this converges slowly with a radius\r\n        /// \u003C/summary\u003E\r\n        /// \u003Cparam name=\u0022input\u0022\u003E\u003C/param\u003E\r\n        /// \u003Creturns\u003E\u003C/returns\u003E",
+      "StartLine": 638,
+      "EndLine": 644
+    },
+    {
+      "Id": 52,
+      "Type": "TODO",
+      "File": "src\\Collision\\Geometry\\DistanceFunc.cs",
+      "Line": 771,
+      "Text": "use more accurate segment perpendicular",
+      "Context": "                }\r\n\r\n                // Get search direction.\r\n                // todo use more accurate segment perpendicular\r\n                v = ComputeSimplexClosestPoint(ref simplex);\r\n\r\n                // Iteration count is equated to the number of support point calls.",
+      "StartLine": 768,
+      "EndLine": 774
+    },
+    {
+      "Id": 53,
+      "Type": "TODO",
+      "File": "src\\Collision\\Geometry\\Shape.cs",
+      "Line": 539,
+      "Text": "maybe compute this on shape creation",
+      "Context": "\r\n        /// \u003Csummary\u003E\r\n        /// \u83B7\u53D6\u5F62\u72B6\u5468\u957F\r\n        /// todo maybe compute this on shape creation\r\n        /// \u003C/summary\u003E\r\n        /// \u003Creturns\u003E\u003C/returns\u003E\r\n        public float GetShapePerimeter()",
+      "StartLine": 536,
+      "EndLine": 542
+    },
+    {
+      "Id": 54,
+      "Type": "TODO",
+      "File": "src\\Collision\\Geometry\\Shape.cs",
+      "Line": 1256,
+      "Text": "sample needed",
+      "Context": "            return body.ContactCount;\r\n        }\r\n\r\n        // todo sample needed\r\n        public static int GetContactData(ShapeId shapeId, Span\u003CContactData\u003E contactData, int capacity)\r\n        {\r\n            var world = World.GetWorldLocked(shapeId.World0);",
+      "StartLine": 1253,
+      "EndLine": 1259
+    },
+    {
+      "Id": 55,
+      "Type": "TODO",
+      "File": "test\\Testbed\\Render\\GLPoints.cs",
+      "Line": 127,
+      "Text": "instead of flushing, keep a growable array of data",
+      "Context": "        }\r\n    }\r\n\r\n    // todo instead of flushing, keep a growable array of data\r\n    // this will prevent sorting problems.\r\n\r\n    public void AddPoint(Vector2 v, float size, Color4 c)",
+      "StartLine": 124,
+      "EndLine": 130
+    },
+    {
+      "Id": 56,
+      "Type": "TODO",
+      "File": "test\\Testbed.Samples\\Bodies\\BodyTypeSample.cs",
+      "Line": 91,
+      "Text": "joint\u4E0D\u8FD0\u52A8",
+      "Context": "            shapeDef.Density = 2.0f;\r\n            Shape.CreatePolygonShape(PlatformId, shapeDef, box);\r\n\r\n            // todo joint\u4E0D\u8FD0\u52A8\r\n            RevoluteJointDef revoluteDef = RevoluteJointDef.DefaultRevoluteJointDef();\r\n            Vec2 pivot = (-2.0f, 5.0f);\r\n            revoluteDef.BodyIdA = AttachmentId;",
+      "StartLine": 88,
+      "EndLine": 94
+    },
+    {
+      "Id": 57,
+      "Type": "TODO",
+      "File": "test\\Testbed.Samples\\Events\\SensorEvent.cs",
+      "Line": 273,
+      "Text": "destroy mouse joint if necessary",
+      "Context": "            }\r\n        }\r\n\r\n        // todo destroy mouse joint if necessary\r\n\r\n        // Safely destroy rings that hit the bottom sensor\r\n        for (int i = 0; i \u003C Count; \u002B\u002Bi)",
+      "StartLine": 270,
+      "EndLine": 276
+    }
+  ]
+}

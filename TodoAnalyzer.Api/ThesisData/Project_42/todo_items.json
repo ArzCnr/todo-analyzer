@@ -1,0 +1,155 @@
+{
+  "Project": "samhocevar/wincompose",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "FIXME",
+      "File": "src\\wincompose\\Composer.cs",
+      "Line": 317,
+      "Text": "if a sequence was in progress, maybe print it!",
+      "Context": "        // Escape cancels the current sequence\r\n        if (is_keydown \u0026\u0026 CurrentState == State.Sequence \u0026\u0026 key.VirtualKey == VK.ESCAPE)\r\n        {\r\n            // FIXME: if a sequence was in progress, maybe print it!\r\n            ResetSequence();\r\n            Logger.Debug(\u0022No longer composing (state: {0})\u0022, m_state);\r\n            return true;",
+      "StartLine": 314,
+      "EndLine": 320
+    },
+    {
+      "Id": 2,
+      "Type": "FIXME",
+      "File": "src\\wincompose\\Composer.cs",
+      "Line": 378,
+      "Text": "we don\u2019t properly support compose keys that also normally",
+      "Context": "\r\n        // If this is the compose key again, replace its value with our custom\r\n        // virtual key.\r\n        // FIXME: we don\u2019t properly support compose keys that also normally\r\n        // print stuff, such as \u0060.\r\n        if (key == CurrentComposeKey\r\n             || (Settings.AlwaysCompose.Value \u0026\u0026 Settings.ComposeKeys.Value.Contains(key)))",
+      "StartLine": 375,
+      "EndLine": 381
+    },
+    {
+      "Id": 3,
+      "Type": "FIXME",
+      "File": "src\\wincompose\\Composer.cs",
+      "Line": 542,
+      "Text": "At this point we know the key can\u2019t be part of a valid",
+      "Context": "            }\r\n        }\r\n\r\n        // FIXME: At this point we know the key can\u2019t be part of a valid\r\n        // sequence, but this should not be a hard error if the key is a\r\n        // modifier key.\r\n        OnInvalidSequence();",
+      "StartLine": 539,
+      "EndLine": 545
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "src\\wincompose\\Composer.cs",
+      "Line": 563,
+      "Text": "PowerPoint (\u0022PP(7|97|9|10)FrameClass\u0022)",
+      "Context": "        // a space character, then go left, insert our actual symbol, then\r\n        // go right and backspace.\r\n        // These are the actual window class names for Outlook and Word\u2026\r\n        // TODO: PowerPoint (\u0022PP(7|97|9|10)FrameClass\u0022)\r\n        bool use_office_hack = KeyboardLayout.Window.IsOffice\r\n                                \u0026\u0026 Settings.InsertZwsp.Value;\r\n",
+      "StartLine": 560,
+      "EndLine": 566
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "src\\wincompose\\Composer.cs",
+      "Line": 660,
+      "Text": "make this work with key combinations, too!",
+      "Context": "\r\n    /// \u003Csummary\u003E\r\n    /// Allows other parts of the program to capture a key.\r\n    /// TODO: make this work with key combinations, too!\r\n    /// \u003C/summary\u003E\r\n    public static event Action\u003CKey\u003E Captured;\r\n",
+      "StartLine": 657,
+      "EndLine": 663
+    },
+    {
+      "Id": 6,
+      "Type": "FIXME",
+      "File": "src\\wincompose\\Composer.cs",
+      "Line": 666,
+      "Text": "what if the key is e.g. left arrow?",
+      "Context": "\r\n    private static void OnInvalidSequence()\r\n    {\r\n        // FIXME: what if the key is e.g. left arrow?\r\n        var printable = string.Join(\u0022\u0022, m_sequence.Where(k =\u003E k.IsPrintable)\r\n                                                  .Select(k =\u003E k.PrintableResult));\r\n",
+      "StartLine": 663,
+      "EndLine": 669
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "src\\wincompose\\Composer.cs",
+      "Line": 744,
+      "Text": "we probably want \u0022Disabled\u0022 as another possible state",
+      "Context": "        /// more likely for a key combination such as Alt-Tab or Ctrl-Esc.\r\n        /// \u003C/summary\u003E\r\n        KeyCombination,\r\n        // TODO: we probably want \u0022Disabled\u0022 as another possible state\r\n    };\r\n\r\n    public static State CurrentState",
+      "StartLine": 741,
+      "EndLine": 747
+    },
+    {
+      "Id": 8,
+      "Type": "FIXME",
+      "File": "src\\wincompose\\Log.cs",
+      "Line": 37,
+      "Text": "would a Logging.MessageReceived event be more elegant?",
+      "Context": "{\r\n    // Override the CollectionChanged event so that we can track listeners and call\r\n    // their delegates in the correct thread.\r\n    // FIXME: would a Logging.MessageReceived event be more elegant?\r\n    public override event NotifyCollectionChangedEventHandler CollectionChanged\r\n    {\r\n        add",
+      "StartLine": 34,
+      "EndLine": 40
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "src\\wincompose\\Stats.cs",
+      "Line": 59,
+      "Text": "",
+      "Context": "\r\n    public static void DumpStats()\r\n    {\r\n        /* TODO */\r\n    }\r\n\r\n    private static Dictionary\u003CKey, int\u003E m_key_stats",
+      "StartLine": 56,
+      "EndLine": 62
+    },
+    {
+      "Id": 10,
+      "Type": "FIXME",
+      "File": "src\\wincompose\\misc\\CompressedResource.cs",
+      "Line": 19,
+      "Text": "deprecate this class once it is properly exposed by Emoji.Wpf",
+      "Context": "\r\nnamespace WinCompose\r\n{\r\n    // FIXME: deprecate this class once it is properly exposed by Emoji.Wpf\r\n    internal class GZipResourceStream : StreamReader\r\n    {\r\n        public GZipResourceStream(string name)",
+      "StartLine": 16,
+      "EndLine": 22
+    },
+    {
+      "Id": 11,
+      "Type": "FIXME",
+      "File": "src\\wincompose\\settings\\Settings.cs",
+      "Line": 362,
+      "Text": "couldn\u0027t we accept any compose key?",
+      "Context": "        // Tree of all known sequences\r\n        private static SequenceTree m_sequences = new SequenceTree();\r\n\r\n        // FIXME: couldn\u0027t we accept any compose key?\r\n        private static readonly KeySequence m_valid_compose_keys = new KeySequence\r\n        {\r\n           new Key(VK.DISABLED),",
+      "StartLine": 359,
+      "EndLine": 365
+    },
+    {
+      "Id": 12,
+      "Type": "FIXME",
+      "File": "src\\wincompose\\ui\\CategoryViewModel.cs",
+      "Line": 39,
+      "Text": "this does not work well because selection does not expand to the left",
+      "Context": "\r\n        /// \u003Csummary\u003E\r\n        /// If category does not have children, offset it to the left to make it look nicer\r\n        /// FIXME: this does not work well because selection does not expand to the left\r\n        /// margin\u2019s boundary, use another technique one day\u2026\r\n        /// \u003C/summary\u003E\r\n        //public Thickness Margin =\u003E new Thickness(Children.Count \u003E 0 ? 4 : -16, 0, 0, 0);",
+      "StartLine": 36,
+      "EndLine": 42
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "src\\wincompose\\ui\\RootViewModel.cs",
+      "Line": 68,
+      "Text": "optimize me",
+      "Context": "                    emoji_viewmodel.IsEmpty = false;\r\n                }\r\n\r\n                // TODO: optimize me\r\n                if (desc.Utf32 != -1)\r\n                {\r\n                    foreach (var kv in sorted_categories)",
+      "StartLine": 65,
+      "EndLine": 71
+    },
+    {
+      "Id": 14,
+      "Type": "FIXME",
+      "File": "src\\wincompose\\ui\\SettingsWindowViewModel.cs",
+      "Line": 60,
+      "Text": "this settings value should be a Key, not a KeySequence",
+      "Context": "\r\n        public Key SelectedLedKey\r\n        {\r\n            // FIXME: this settings value should be a Key, not a KeySequence\r\n            get =\u003E Settings.LedKey.Value[0];\r\n            set =\u003E Settings.LedKey.Value = new KeySequence() { value };\r\n        }",
+      "StartLine": 57,
+      "EndLine": 63
+    },
+    {
+      "Id": 15,
+      "Type": "FIXME",
+      "File": "src\\wincompose\\ui\\SettingsWindowViewModel.cs",
+      "Line": 154,
+      "Text": "this could be refactored into NotificationIcon.xaml.cs",
+      "Context": "\r\n        private static void OnRestartCommandExecuted(object parameter)\r\n        {\r\n            // FIXME: this could be refactored into NotificationIcon.xaml.cs\r\n            Application.Current.Exit \u002B= (s, e) =\u003E Process.Start(Application.ResourceAssembly.Location);\r\n            Application.Current.Shutdown();\r\n        }",
+      "StartLine": 151,
+      "EndLine": 157
+    }
+  ]
+}

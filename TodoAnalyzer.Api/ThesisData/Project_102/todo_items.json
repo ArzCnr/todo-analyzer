@@ -1,0 +1,425 @@
+{
+  "Project": "AnyListen/YaVipCore",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "FIXME",
+      "File": "FishMusic\\FishMusic\\TagLib\\ByteVectorList.cs",
+      "Line": 102,
+      "Text": "This is not used, but if it is a faster",
+      "Context": "\t\t\tif (item == null)\r\n\t\t\t\tthrow new ArgumentNullException (\u0022item\u0022);\r\n\t\t\t\r\n\t\t\t// FIXME: This is not used, but if it is a faster\r\n\t\t\t// method could be used.\r\n\t\t\tint i = 0;\r\n\t\t\tfor(; i \u003C Count; i\u002B\u002B) {",
+      "StartLine": 99,
+      "EndLine": 105
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "FishMusic\\FishMusic\\TagLib\\File.cs",
+      "Line": 910,
+      "Text": "(1) previous partial match",
+      "Context": "\t\t\tfor (buffer = ReadBlock (read_size); buffer.Count \u003E 0;\r\n\t\t\t\tbuffer = ReadBlock (read_size)) {\r\n\t\t\t\t\r\n\t\t\t\t// TODO: (1) previous partial match\r\n\t\t\t\t\r\n\t\t\t\t// (2) pattern contained in current buffer\r\n\t\t\t\t",
+      "StartLine": 907,
+      "EndLine": 913
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "FishMusic\\FishMusic\\ViewModel\\ViewModelLocator.cs",
+      "Line": 84,
+      "Text": "Clear the ViewModels",
+      "Context": "\r\n        public static void Cleanup()\r\n        {\r\n            // TODO Clear the ViewModels\r\n        }\r\n    }\r\n}",
+      "StartLine": 81,
+      "EndLine": 87
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "FishMusic\\FishMusic\\TagLib\\Audible\\Tag.cs",
+      "Line": 81,
+      "Text": "can we read from file",
+      "Context": "\t\t/// \u003C/exception\u003E\r\n\t\tpublic Tag (File file, long position)\r\n\t\t{\r\n\t\t\t// TODO: can we read from file\r\n\t\t}\r\n\t\t\r\n\t\t/// \u003Csummary\u003E",
+      "StartLine": 78,
+      "EndLine": 84
+    },
+    {
+      "Id": 5,
+      "Type": "FIXME",
+      "File": "FishMusic\\FishMusic\\TagLib\\Gif\\File.cs",
+      "Line": 463,
+      "Text": "Since File.Find is still buggy, the following call does not work to find the end of the",
+      "Context": "\t\t\t\tlong data_start = Tell;\r\n\r\n\t\t\t\t// start of trailer start\r\n\t\t\t\t// FIXME: Since File.Find is still buggy, the following call does not work to find the end of the\r\n\t\t\t\t// XMP data. Therfore, we use here a different way for now.\r\n\t\t\t\t//long xmp_trailer_start = Find (new ByteVector (0x00), data_start);\r\n",
+      "StartLine": 460,
+      "EndLine": 466
+    },
+    {
+      "Id": 6,
+      "Type": "FIXME",
+      "File": "FishMusic\\FishMusic\\TagLib\\Id3v2\\Frame.cs",
+      "Line": 273,
+      "Text": "Implement compression.",
+      "Context": "\t\t\tif ((Flags \u0026 FrameFlags.Encryption) != 0)\r\n\t\t\t\tfront_data.Add (encryption_id);\r\n\t\t\t\r\n\t\t\t// FIXME: Implement compression.\r\n\t\t\tif ((Flags \u0026 FrameFlags.Compression) != 0)\r\n\t\t\t\tthrow new NotImplementedException (\r\n\t\t\t\t\t\u0022Compression not yet supported\u0022);",
+      "StartLine": 270,
+      "EndLine": 276
+    },
+    {
+      "Id": 7,
+      "Type": "FIXME",
+      "File": "FishMusic\\FishMusic\\TagLib\\Id3v2\\Frame.cs",
+      "Line": 278,
+      "Text": "Implement encryption.",
+      "Context": "\t\t\t\tthrow new NotImplementedException (\r\n\t\t\t\t\t\u0022Compression not yet supported\u0022);\r\n\t\t\t\r\n\t\t\t// FIXME: Implement encryption.\r\n\t\t\tif ((Flags \u0026 FrameFlags.Encryption) != 0)\r\n\t\t\t\tthrow new NotImplementedException (\r\n\t\t\t\t\t\u0022Encryption not yet supported\u0022);",
+      "StartLine": 275,
+      "EndLine": 281
+    },
+    {
+      "Id": 8,
+      "Type": "FIXME",
+      "File": "FishMusic\\FishMusic\\TagLib\\Id3v2\\Frame.cs",
+      "Line": 483,
+      "Text": "Implement encryption.",
+      "Context": "\t\t\t\tdata_length -= (data.Count - before_length);\r\n\t\t\t}\r\n\t\t\t\r\n\t\t\t// FIXME: Implement encryption.\r\n\t\t\tif ((Flags \u0026 FrameFlags.Encryption) != 0)\r\n\t\t\t\tthrow new NotImplementedException ();\r\n\t\t\t",
+      "StartLine": 480,
+      "EndLine": 486
+    },
+    {
+      "Id": 9,
+      "Type": "FIXME",
+      "File": "FishMusic\\FishMusic\\TagLib\\Id3v2\\Frame.cs",
+      "Line": 487,
+      "Text": "Implement compression.",
+      "Context": "\t\t\tif ((Flags \u0026 FrameFlags.Encryption) != 0)\r\n\t\t\t\tthrow new NotImplementedException ();\r\n\t\t\t\r\n\t\t\t// FIXME: Implement compression.\r\n\t\t\tif ((Flags \u0026 FrameFlags.Compression) != 0)\r\n\t\t\t\tthrow new NotImplementedException ();\r\n\t\t\t/*",
+      "StartLine": 484,
+      "EndLine": 490
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "FishMusic\\FishMusic\\TagLib\\Id3v2\\FrameFactory.cs",
+      "Line": 187,
+      "Text": "Support Compression.",
+      "Context": "\t\t\t\t\tversion);\r\n\t\t\t}\r\n\t\t\t\r\n\t\t\t// TODO: Support Compression.\r\n\t\t\tif ((header.Flags \u0026 FrameFlags.Compression) != 0)\r\n\t\t\t\tthrow new System.NotImplementedException ();\r\n\t\t\t",
+      "StartLine": 184,
+      "EndLine": 190
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "FishMusic\\FishMusic\\TagLib\\Id3v2\\FrameFactory.cs",
+      "Line": 191,
+      "Text": "Support Encryption.",
+      "Context": "\t\t\tif ((header.Flags \u0026 FrameFlags.Compression) != 0)\r\n\t\t\t\tthrow new System.NotImplementedException ();\r\n\t\t\t\r\n\t\t\t// TODO: Support Encryption.\r\n\t\t\tif ((header.Flags \u0026 FrameFlags.Encryption) != 0)\r\n\t\t\t\tthrow new System.NotImplementedException ();\r\n\t\t\t",
+      "StartLine": 188,
+      "EndLine": 194
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "FishMusic\\FishMusic\\TagLib\\Id3v2\\Tag.cs",
+      "Line": 667,
+      "Text": "Render the extended header.",
+      "Context": "\t\t\t\r\n\t\t\tByteVector tag_data = new ByteVector ();\r\n\t\t\t\r\n\t\t\t// TODO: Render the extended header.\r\n\t\t\theader.Flags \u0026= ~HeaderFlags.ExtendedHeader;\r\n\t\t\t\r\n\t\t\t// Loop through the frames rendering them and adding",
+      "StartLine": 664,
+      "EndLine": 670
+    },
+    {
+      "Id": 13,
+      "Type": "FIXME",
+      "File": "FishMusic\\FishMusic\\TagLib\\IFD\\IFDReader.cs",
+      "Line": 428,
+      "Text": "create correct type.",
+      "Context": "\t\t\t}\r\n\r\n\r\n\t\t\t// FIXME: create correct type.\r\n\t\t\tif (offset \u003E max_offset)\r\n\t\t\t\treturn new UndefinedIFDEntry (tag, new ByteVector ());\r\n",
+      "StartLine": 425,
+      "EndLine": 431
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "FishMusic\\FishMusic\\TagLib\\IFD\\IFDReader.cs",
+      "Line": 530,
+      "Text": "We should ignore unreadable values, erroring for now until we have sufficient coverage.",
+      "Context": "\t\t\t\treturn null;\r\n\t\t\t}\r\n\r\n\t\t\t// TODO: We should ignore unreadable values, erroring for now until we have sufficient coverage.\r\n\t\t\tthrow new NotImplementedException (String.Format (\u0022Unknown type/count {0}/{1} ({2})\u0022, type, count, offset));\r\n\t\t}\r\n",
+      "StartLine": 527,
+      "EndLine": 533
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "FishMusic\\FishMusic\\TagLib\\IFD\\IFDReader.cs",
+      "Line": 871,
+      "Text": "the max_offset value is not correct here. However, some nikon files have offsets to a sub-ifd",
+      "Context": "\r\n\t\t\t\t\tif (magic == 42) {\r\n\r\n\t\t\t\t\t\t// TODO: the max_offset value is not correct here. However, some nikon files have offsets to a sub-ifd\r\n\t\t\t\t\t\t// (preview image) which are not stored with the other makernote data. Therfore, we keep the max_offset\r\n\t\t\t\t\t\t// for now. (It is just an upper bound for some checks. So if it is too big, it doesn\u0027t matter)\r\n\t\t\t\t\t\tvar reader =",
+      "StartLine": 868,
+      "EndLine": 874
+    },
+    {
+      "Id": 16,
+      "Type": "FIXME",
+      "File": "FishMusic\\FishMusic\\TagLib\\Jpeg\\File.cs",
+      "Line": 227,
+      "Text": "don\u0027t know how to create IPTCIIM tags",
+      "Context": "\t\t\t}\r\n\t\t\tif (type == TagTypes.IPTCIIM \u0026\u0026 create)\r\n\t\t\t  {\r\n\t\t\t    // FIXME: don\u0027t know how to create IPTCIIM tags\r\n\t\t\t    return base.GetTag (type, false);\r\n\t\t\t  }\r\n",
+      "StartLine": 224,
+      "EndLine": 230
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "FishMusic\\FishMusic\\TagLib\\Jpeg\\File.cs",
+      "Line": 537,
+      "Text": "if both IPTC-IIM and XMP metadata is contained in a file, we should read",
+      "Context": "\t\t/// \u003C/remarks\u003E\r\n\t\tprivate void ReadAPP13Segment (ushort length)\r\n\t\t{\r\n\t\t\t// TODO: if both IPTC-IIM and XMP metadata is contained in a file, we should read\r\n\t\t\t// a IPTC-IIM checksum and compare that with the checksum built over the IIM block.\r\n\t\t\t// Depending on the result we should prefer the information from XMP or IIM.\r\n\t\t\t// Right now we always prefer XMP.",
+      "StartLine": 534,
+      "EndLine": 540
+    },
+    {
+      "Id": 18,
+      "Type": "FIXME",
+      "File": "FishMusic\\FishMusic\\TagLib\\Jpeg\\File.cs",
+      "Line": 615,
+      "Text": "store endianess and use it here",
+      "Context": "\t\t\tuint first_ifd_offset = 8;\r\n\r\n\t\t\t// Render IFD0\r\n\t\t\t// FIXME: store endianess and use it here\r\n\t\t\tvar renderer = new IFDRenderer (true, exif.Structure, first_ifd_offset);\r\n\t\t\tByteVector exif_data = renderer.Render ();\r\n",
+      "StartLine": 612,
+      "EndLine": 618
+    },
+    {
+      "Id": 19,
+      "Type": "FIXME",
+      "File": "FishMusic\\FishMusic\\TagLib\\Jpeg\\File.cs",
+      "Line": 752,
+      "Text": "according to specs, height could be 0 here, and should be retrieved from the DNL marker",
+      "Context": "\t\t\tbyte p = ReadBlock (1)[0];\t//precision\r\n#pragma warning restore 219\r\n\r\n\t\t\t//FIXME: according to specs, height could be 0 here, and should be retrieved from the DNL marker\r\n\t\t\theight = ReadBlock (2).ToUShort ();\r\n\t\t\twidth = ReadBlock (2).ToUShort ();\r\n\t\t}",
+      "StartLine": 749,
+      "EndLine": 755
+    },
+    {
+      "Id": 20,
+      "Type": "TODO",
+      "File": "FishMusic\\FishMusic\\TagLib\\Mpeg4\\File.cs",
+      "Line": 55,
+      "Text": "Add support for ID3v2 tags.",
+      "Context": "\t\t///    Contains the combined tag.\r\n\t\t/// \u003C/summary\u003E\r\n\t\t/// \u003Cremarks\u003E\r\n\t\t///    TODO: Add support for ID3v2 tags.\r\n\t\t/// \u003C/remarks\u003E\r\n\t\tprivate CombinedTag tag;\r\n\t\t",
+      "StartLine": 52,
+      "EndLine": 58
+    },
+    {
+      "Id": 21,
+      "Type": "TODO",
+      "File": "FishMusic\\FishMusic\\TagLib\\Mpeg4\\File.cs",
+      "Line": 387,
+      "Text": "Support Id3v2 boxes!!!",
+      "Context": "\t\t/// \u003C/param\u003E\r\n\t\tprivate void Read (ReadStyle propertiesStyle)\r\n\t\t{\r\n\t\t\t// TODO: Support Id3v2 boxes!!!\r\n\t\t\ttag = new CombinedTag ();\r\n\t\t\tMode = AccessMode.Read;\r\n\t\t\ttry {",
+      "StartLine": 384,
+      "EndLine": 390
+    },
+    {
+      "Id": 22,
+      "Type": "TODO",
+      "File": "FishMusic\\FishMusic\\TagLib\\Ogg\\Paginator.cs",
+      "Line": 163,
+      "Text": "Document this method, in the mean time, there",
+      "Context": "\t\t\t// If you don\u0027t understand this, you\u0027re not alone.\r\n\t\t\t// It is confusing as Hell.\r\n\t\t\t\r\n\t\t\t// TODO: Document this method, in the mean time, there\r\n\t\t\t// is always http://xiph.org/ogg/doc/framing.html\r\n\t\t\t\r\n\t\t\tif (pages_read == 0) {",
+      "StartLine": 160,
+      "EndLine": 166
+    },
+    {
+      "Id": 23,
+      "Type": "TODO",
+      "File": "FishMusic\\FishMusic\\TagLib\\Png\\File.cs",
+      "Line": 731,
+      "Text": "check uint size.",
+      "Context": "\t\t\t// render the XMP data itself\r\n\t\t\tByteVector xmp_data = xmp.Render ();\r\n\r\n\t\t\t// TODO check uint size.\r\n\t\t\tchunk.Add (ByteVector.FromUInt ((uint) xmp_data.Count \u002B (uint) XMP_CHUNK_HEADER.Length));\r\n\t\t\tchunk.Add (iTXt_CHUNK_TYPE);\r\n\t\t\tchunk.Add (XMP_CHUNK_HEADER);",
+      "StartLine": 728,
+      "EndLine": 734
+    },
+    {
+      "Id": 24,
+      "Type": "TODO",
+      "File": "FishMusic\\FishMusic\\TagLib\\Xmp\\XmpNode.cs",
+      "Line": 109,
+      "Text": "do not return a list, because it can be modified elsewhere",
+      "Context": "\t\t///    The children of the current instance.\r\n\t\t/// \u003C/value\u003E\r\n\t\tpublic List\u003CXmpNode\u003E Children {\r\n\t\t\t// TODO: do not return a list, because it can be modified elsewhere\r\n\t\t\tget { return children ?? new List\u003CXmpNode\u003E (); }\r\n\t\t}\r\n",
+      "StartLine": 106,
+      "EndLine": 112
+    },
+    {
+      "Id": 25,
+      "Type": "TODO",
+      "File": "FishMusic\\FishMusic\\TagLib\\Xmp\\XmpNode.cs",
+      "Line": 275,
+      "Text": "what is with the qualifiers ?",
+      "Context": "\t\t{\r\n\t\t\tvisitor.Visit (this);\r\n\r\n\t\t\t// TODO: what is with the qualifiers ?\r\n\t\t\t// either add them to be also visited, or add a comment\r\n\t\t\tif (children != null) {\r\n\t\t\t\tforeach (XmpNode child in children) {",
+      "StartLine": 272,
+      "EndLine": 278
+    },
+    {
+      "Id": 26,
+      "Type": "TODO",
+      "File": "FishMusic\\FishMusic\\TagLib\\Xmp\\XmpNode.cs",
+      "Line": 321,
+      "Text": "Add all qualifiers.",
+      "Context": "\r\n\t\t\t} else if (Type == XmpNodeType.Bag) {\r\n\t\t\t\tvar node = XmpTag.CreateNode (parent.OwnerDocument, Name, Namespace);\r\n\t\t\t\t// TODO: Add all qualifiers.\r\n\t\t\t\tif (QualifierCount \u003E 0)\r\n\t\t\t\t\tthrow new NotImplementedException ();\r\n\t\t\t\tvar bag = XmpTag.CreateNode (parent.OwnerDocument, XmpTag.BAG_URI, XmpTag.RDF_NS);",
+      "StartLine": 318,
+      "EndLine": 324
+    },
+    {
+      "Id": 27,
+      "Type": "TODO",
+      "File": "FishMusic\\FishMusic\\TagLib\\Xmp\\XmpNode.cs",
+      "Line": 332,
+      "Text": "Add all qualifiers.",
+      "Context": "\r\n\t\t\t} else if (Type == XmpNodeType.Alt) {\r\n\t\t\t\tvar node = XmpTag.CreateNode (parent.OwnerDocument, Name, Namespace);\r\n\t\t\t\t// TODO: Add all qualifiers.\r\n\t\t\t\tif (QualifierCount \u003E 0)\r\n\t\t\t\t\tthrow new NotImplementedException ();\r\n\t\t\t\tvar bag = XmpTag.CreateNode (parent.OwnerDocument, XmpTag.ALT_URI, XmpTag.RDF_NS);",
+      "StartLine": 329,
+      "EndLine": 335
+    },
+    {
+      "Id": 28,
+      "Type": "TODO",
+      "File": "FishMusic\\FishMusic\\TagLib\\Xmp\\XmpNode.cs",
+      "Line": 343,
+      "Text": "Add all qualifiers.",
+      "Context": "\r\n\t\t\t} else if (Type == XmpNodeType.Seq) {\r\n\t\t\t\tvar node = XmpTag.CreateNode (parent.OwnerDocument, Name, Namespace);\r\n\t\t\t\t// TODO: Add all qualifiers.\r\n\t\t\t\tif (QualifierCount \u003E 0)\r\n\t\t\t\t\tthrow new NotImplementedException ();\r\n\t\t\t\tvar bag = XmpTag.CreateNode (parent.OwnerDocument, XmpTag.SEQ_URI, XmpTag.RDF_NS);",
+      "StartLine": 340,
+      "EndLine": 346
+    },
+    {
+      "Id": 29,
+      "Type": "TODO",
+      "File": "FishMusic\\FishMusic\\TagLib\\Xmp\\XmpTag.cs",
+      "Line": 1053,
+      "Text": "This should be a proper check to see if it is a nodeElement",
+      "Context": "\r\n\t\t\tpublic void Visit (XmpNode node)\r\n\t\t\t{\r\n\t\t\t\t// TODO: This should be a proper check to see if it is a nodeElement\r\n\t\t\t\tif (node.Namespace == XmpTag.RDF_NS \u0026\u0026 node.Name == XmpTag.LI_URI)\r\n\t\t\t\t\treturn;\r\n",
+      "StartLine": 1050,
+      "EndLine": 1056
+    },
+    {
+      "Id": 30,
+      "Type": "TODO",
+      "File": "FishMusic\\FishMusic\\TagLib\\Xmp\\XmpTag.cs",
+      "Line": 1133,
+      "Text": "use correct parsing",
+      "Context": "\t\t/// \u003C/value\u003E\r\n\t\tpublic override DateTime? DateTime {\r\n\t\t\tget {\r\n\t\t\t\t// TODO: use correct parsing\r\n\t\t\t\ttry {\r\n\t\t\t\t\treturn System.DateTime.Parse (GetTextNode (XAP_NS, \u0022CreateDate\u0022));\r\n\t\t\t\t} catch {}",
+      "StartLine": 1130,
+      "EndLine": 1136
+    },
+    {
+      "Id": 31,
+      "Type": "TODO",
+      "File": "FishMusic\\FishMusic\\TagLib\\Xmp\\XmpTag.cs",
+      "Line": 1141,
+      "Text": "write correct format",
+      "Context": "\t\t\t\treturn null;\r\n\t\t\t}\r\n\t\t\tset {\r\n\t\t\t\t// TODO: write correct format\r\n\t\t\t\tSetTextNode (XAP_NS, \u0022CreateDate\u0022, value != null ? value.ToString () : null);\r\n\t\t\t}\r\n\t\t}",
+      "StartLine": 1138,
+      "EndLine": 1144
+    },
+    {
+      "Id": 32,
+      "Type": "TODO",
+      "File": "FishMusic\\FishMusic\\TagLib\\IFD\\Makernotes\\Nikon3MakernoteReader.cs",
+      "Line": 100,
+      "Text": "handle JPEGInterchangeFormat and JPEGInterchangeFormatLength correctly",
+      "Context": "\t\t\tif (tag == (ushort) Nikon3MakerNoteEntryTag.Preview) {\r\n\t\t\t\t// SubIFD with Preview Image\r\n\t\t\t\t// The entry itself is usually a long\r\n\t\t\t\t// TODO: handle JPEGInterchangeFormat and JPEGInterchangeFormatLength correctly\r\n\r\n\t\t\t\t// The preview field contains a long with an offset to an IFD\r\n\t\t\t\t// that contains the preview image. We need to be careful",
+      "StartLine": 97,
+      "EndLine": 103
+    },
+    {
+      "Id": 33,
+      "Type": "FIXME",
+      "File": "FishMusic\\FishMusic\\TagLib\\Image\\NoMetadata\\File.cs",
+      "Line": 50,
+      "Text": "Not supported yet!",
+      "Context": "\t[SupportedMimeType(\u0022taglib/svg\u0022, \u0022svg\u0022)]\r\n\t[SupportedMimeType(\u0022taglib/svgz\u0022, \u0022svgz\u0022)]\r\n\t[SupportedMimeType(\u0022image/svg\u002Bxml\u0022)]\r\n\t[SupportedMimeType(\u0022taglib/kdc\u0022, \u0022kdc\u0022)]    // FIXME: Not supported yet!\r\n\t[SupportedMimeType(\u0022taglib/orf\u0022, \u0022orf\u0022)]    // FIXME: Not supported yet!\r\n\t[SupportedMimeType(\u0022taglib/srf\u0022, \u0022srf\u0022)]    // FIXME: Not supported yet!\r\n\t[SupportedMimeType(\u0022taglib/crw\u0022, \u0022crw\u0022)]    // FIXME: Not supported yet!",
+      "StartLine": 47,
+      "EndLine": 53
+    },
+    {
+      "Id": 34,
+      "Type": "FIXME",
+      "File": "FishMusic\\FishMusic\\TagLib\\Image\\NoMetadata\\File.cs",
+      "Line": 51,
+      "Text": "Not supported yet!",
+      "Context": "\t[SupportedMimeType(\u0022taglib/svgz\u0022, \u0022svgz\u0022)]\r\n\t[SupportedMimeType(\u0022image/svg\u002Bxml\u0022)]\r\n\t[SupportedMimeType(\u0022taglib/kdc\u0022, \u0022kdc\u0022)]    // FIXME: Not supported yet!\r\n\t[SupportedMimeType(\u0022taglib/orf\u0022, \u0022orf\u0022)]    // FIXME: Not supported yet!\r\n\t[SupportedMimeType(\u0022taglib/srf\u0022, \u0022srf\u0022)]    // FIXME: Not supported yet!\r\n\t[SupportedMimeType(\u0022taglib/crw\u0022, \u0022crw\u0022)]    // FIXME: Not supported yet!\r\n\t[SupportedMimeType(\u0022taglib/mrw\u0022, \u0022mrw\u0022)]    // FIXME: Not supported yet!",
+      "StartLine": 48,
+      "EndLine": 54
+    },
+    {
+      "Id": 35,
+      "Type": "FIXME",
+      "File": "FishMusic\\FishMusic\\TagLib\\Image\\NoMetadata\\File.cs",
+      "Line": 52,
+      "Text": "Not supported yet!",
+      "Context": "\t[SupportedMimeType(\u0022image/svg\u002Bxml\u0022)]\r\n\t[SupportedMimeType(\u0022taglib/kdc\u0022, \u0022kdc\u0022)]    // FIXME: Not supported yet!\r\n\t[SupportedMimeType(\u0022taglib/orf\u0022, \u0022orf\u0022)]    // FIXME: Not supported yet!\r\n\t[SupportedMimeType(\u0022taglib/srf\u0022, \u0022srf\u0022)]    // FIXME: Not supported yet!\r\n\t[SupportedMimeType(\u0022taglib/crw\u0022, \u0022crw\u0022)]    // FIXME: Not supported yet!\r\n\t[SupportedMimeType(\u0022taglib/mrw\u0022, \u0022mrw\u0022)]    // FIXME: Not supported yet!\r\n\t[SupportedMimeType(\u0022taglib/raf\u0022, \u0022raf\u0022)]    // FIXME: Not supported yet!",
+      "StartLine": 49,
+      "EndLine": 55
+    },
+    {
+      "Id": 36,
+      "Type": "FIXME",
+      "File": "FishMusic\\FishMusic\\TagLib\\Image\\NoMetadata\\File.cs",
+      "Line": 53,
+      "Text": "Not supported yet!",
+      "Context": "\t[SupportedMimeType(\u0022taglib/kdc\u0022, \u0022kdc\u0022)]    // FIXME: Not supported yet!\r\n\t[SupportedMimeType(\u0022taglib/orf\u0022, \u0022orf\u0022)]    // FIXME: Not supported yet!\r\n\t[SupportedMimeType(\u0022taglib/srf\u0022, \u0022srf\u0022)]    // FIXME: Not supported yet!\r\n\t[SupportedMimeType(\u0022taglib/crw\u0022, \u0022crw\u0022)]    // FIXME: Not supported yet!\r\n\t[SupportedMimeType(\u0022taglib/mrw\u0022, \u0022mrw\u0022)]    // FIXME: Not supported yet!\r\n\t[SupportedMimeType(\u0022taglib/raf\u0022, \u0022raf\u0022)]    // FIXME: Not supported yet!\r\n\t[SupportedMimeType(\u0022taglib/x3f\u0022, \u0022x3f\u0022)]    // FIXME: Not supported yet!",
+      "StartLine": 50,
+      "EndLine": 56
+    },
+    {
+      "Id": 37,
+      "Type": "FIXME",
+      "File": "FishMusic\\FishMusic\\TagLib\\Image\\NoMetadata\\File.cs",
+      "Line": 54,
+      "Text": "Not supported yet!",
+      "Context": "\t[SupportedMimeType(\u0022taglib/orf\u0022, \u0022orf\u0022)]    // FIXME: Not supported yet!\r\n\t[SupportedMimeType(\u0022taglib/srf\u0022, \u0022srf\u0022)]    // FIXME: Not supported yet!\r\n\t[SupportedMimeType(\u0022taglib/crw\u0022, \u0022crw\u0022)]    // FIXME: Not supported yet!\r\n\t[SupportedMimeType(\u0022taglib/mrw\u0022, \u0022mrw\u0022)]    // FIXME: Not supported yet!\r\n\t[SupportedMimeType(\u0022taglib/raf\u0022, \u0022raf\u0022)]    // FIXME: Not supported yet!\r\n\t[SupportedMimeType(\u0022taglib/x3f\u0022, \u0022x3f\u0022)]    // FIXME: Not supported yet!\r\n\tpublic class File : TagLib.Image.File",
+      "StartLine": 51,
+      "EndLine": 57
+    },
+    {
+      "Id": 38,
+      "Type": "FIXME",
+      "File": "FishMusic\\FishMusic\\TagLib\\Image\\NoMetadata\\File.cs",
+      "Line": 55,
+      "Text": "Not supported yet!",
+      "Context": "\t[SupportedMimeType(\u0022taglib/srf\u0022, \u0022srf\u0022)]    // FIXME: Not supported yet!\r\n\t[SupportedMimeType(\u0022taglib/crw\u0022, \u0022crw\u0022)]    // FIXME: Not supported yet!\r\n\t[SupportedMimeType(\u0022taglib/mrw\u0022, \u0022mrw\u0022)]    // FIXME: Not supported yet!\r\n\t[SupportedMimeType(\u0022taglib/raf\u0022, \u0022raf\u0022)]    // FIXME: Not supported yet!\r\n\t[SupportedMimeType(\u0022taglib/x3f\u0022, \u0022x3f\u0022)]    // FIXME: Not supported yet!\r\n\tpublic class File : TagLib.Image.File\r\n\t{",
+      "StartLine": 52,
+      "EndLine": 58
+    },
+    {
+      "Id": 39,
+      "Type": "FIXME",
+      "File": "FishMusic\\FishMusic\\TagLib\\Image\\NoMetadata\\File.cs",
+      "Line": 56,
+      "Text": "Not supported yet!",
+      "Context": "\t[SupportedMimeType(\u0022taglib/crw\u0022, \u0022crw\u0022)]    // FIXME: Not supported yet!\r\n\t[SupportedMimeType(\u0022taglib/mrw\u0022, \u0022mrw\u0022)]    // FIXME: Not supported yet!\r\n\t[SupportedMimeType(\u0022taglib/raf\u0022, \u0022raf\u0022)]    // FIXME: Not supported yet!\r\n\t[SupportedMimeType(\u0022taglib/x3f\u0022, \u0022x3f\u0022)]    // FIXME: Not supported yet!\r\n\tpublic class File : TagLib.Image.File\r\n\t{\r\n",
+      "StartLine": 53,
+      "EndLine": 59
+    },
+    {
+      "Id": 40,
+      "Type": "TODO",
+      "File": "FishMusic\\FishMusic\\TagLib\\Mpeg4\\Boxes\\IsoVisualSampleEntry.cs",
+      "Line": 91,
+      "Text": "What are the children anyway?",
+      "Context": "\t\t\theight = file.ReadBlock (2).ToUShort ();\r\n\t\t\t\r\n\t\t\t/*\r\n\t\t\tTODO: What are the children anyway?\r\n\t\t\tchildren = LoadChildren (file);\r\n\t\t\t*/\r\n\t\t}",
+      "StartLine": 88,
+      "EndLine": 94
+    },
+    {
+      "Id": 41,
+      "Type": "FIXME",
+      "File": "FishMusic\\FishMusic\\TagLib\\Tiff\\Rw2\\IFDReader.cs",
+      "Line": 96,
+      "Text": "JpgFromRaw",
+      "Context": "\t\t/// \u003C/returns\u003E\r\n\t\tprotected override IFDEntry ParseIFDEntry (ushort tag, ushort type, uint count, long base_offset, uint offset) {\r\n\t\t\tif (tag == 0x002e \u0026\u0026 !seen_jpgfromraw) {\r\n\t\t\t\t// FIXME: JpgFromRaw\r\n\r\n\t\t\t\tfile.Seek (base_offset \u002B offset, SeekOrigin.Begin);\r\n\t\t\t\tvar data = file.ReadBlock ((int) count);",
+      "StartLine": 93,
+      "EndLine": 99
+    },
+    {
+      "Id": 42,
+      "Type": "TODO",
+      "File": "FishMusic\\FishMusic\\TagLib\\Tiff\\Rw2\\IFDTag.cs",
+      "Line": 51,
+      "Text": "The value in JPGFromRAW should probably be used as well.",
+      "Context": "\t\t///    \u003Cpara\u003EPanasonic stores these in a somewhat unstandard location.\u003C/para\u003E\r\n\t\t/// \u003C/remarks\u003E\r\n\t\tpublic override uint? ISOSpeedRatings {\r\n\t\t\t// TODO: The value in JPGFromRAW should probably be used as well.\r\n\t\t\tget {\r\n\t\t\t\treturn Structure.GetLongValue (0, (ushort) PanasonicMakerNoteEntryTag.ISO);\r\n\t\t\t}",
+      "StartLine": 48,
+      "EndLine": 54
+    }
+  ]
+}

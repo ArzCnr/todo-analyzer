@@ -1,0 +1,185 @@
+{
+  "Project": "alelievr/NodeGraphProcessor",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "Assets\\Examples\\ConditionalGraph\\ConditionalProcessor.cs",
+      "Line": 111,
+      "Text": "maxExecutionTimeMS",
+      "Context": "\t\t\twhile(nodeToExecute.Count \u003E 0)\r\n\t\t\t{\r\n\t\t\t\tvar node = nodeToExecute.Pop();\r\n\t\t\t\t// TODO: maxExecutionTimeMS\r\n\t\r\n\t\t\t\t// In case the node is conditional, then we need to execute it\u0027s non-conditional dependencies first\r\n\t\t\t\tif(node is IConditionalNode \u0026\u0026 !skipConditionalHandling.Contains(node))",
+      "StartLine": 108,
+      "EndLine": 114
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "Assets\\Examples\\ConditionalGraph\\ConditionalProcessor.cs",
+      "Line": 116,
+      "Text": ", move to the cache:",
+      "Context": "\t\t\t\t// In case the node is conditional, then we need to execute it\u0027s non-conditional dependencies first\r\n\t\t\t\tif(node is IConditionalNode \u0026\u0026 !skipConditionalHandling.Contains(node))\r\n\t\t\t\t{\r\n\t\t\t\t\t// Gather non-conditional deps: TODO, move to the cache:\r\n\t\t\t\t\tif(nodeDependenciesGathered.Contains(node))\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t// Execute the conditional node:",
+      "StartLine": 113,
+      "EndLine": 119
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "Assets\\com.alelievr.NodeGraphProcessor\\Editor\\Views\\BaseGraphView.cs",
+      "Line": 1137,
+      "Text": "do not disconnect them if the connected port is the same than the old connected",
+      "Context": "\t\t\t{\r\n\t\t\t\tforeach (var edge in edgeViews.Where(ev =\u003E ev.input == e.input).ToList())\r\n\t\t\t\t{\r\n\t\t\t\t\t// TODO: do not disconnect them if the connected port is the same than the old connected\r\n\t\t\t\t\tDisconnectView(edge);\r\n\t\t\t\t}\r\n\t\t\t}",
+      "StartLine": 1134,
+      "EndLine": 1140
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "Assets\\com.alelievr.NodeGraphProcessor\\Editor\\Views\\BaseGraphView.cs",
+      "Line": 1146,
+      "Text": "do not disconnect them if the connected port is the same than the old connected",
+      "Context": "\t\t\t{\r\n\t\t\t\tforeach (var edge in edgeViews.Where(ev =\u003E ev.output == e.output).ToList())\r\n\t\t\t\t{\r\n\t\t\t\t\t// TODO: do not disconnect them if the connected port is the same than the old connected\r\n\t\t\t\t\tDisconnectView(edge);\r\n\t\t\t\t}\r\n\t\t\t}",
+      "StartLine": 1143,
+      "EndLine": 1149
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "Assets\\com.alelievr.NodeGraphProcessor\\Editor\\Views\\BaseGraphView.cs",
+      "Line": 1372,
+      "Text": "add exposed properties to this list",
+      "Context": "\t\t\tforeach (var nodeMenuItem in NodeProvider.GetNodeMenuEntries(graph))\r\n\t\t\t\tyield return nodeMenuItem;\r\n\r\n\t\t\t// TODO: add exposed properties to this list\r\n\t\t}\r\n\r\n\t\tpublic RelayNodeView AddRelayNode(PortView inputPort, PortView outputPort, Vector2 position)",
+      "StartLine": 1369,
+      "EndLine": 1375
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "Assets\\com.alelievr.NodeGraphProcessor\\Editor\\Views\\BaseNodeView.cs",
+      "Line": 984,
+      "Text": "a function to force to reload the custom behavior ports (if we want to do a button to add ports for example)",
+      "Context": "\t\t\tonPortDisconnected?.Invoke(port);\r\n\t\t}\r\n\r\n\t\t// TODO: a function to force to reload the custom behavior ports (if we want to do a button to add ports for example)\r\n\r\n\t\tpublic virtual void OnRemoved() {}\r\n\t\tpublic virtual void OnCreated() {}",
+      "StartLine": 981,
+      "EndLine": 987
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "Assets\\com.alelievr.NodeGraphProcessor\\Editor\\Views\\BaseNodeView.cs",
+      "Line": 1166,
+      "Text": "actual code",
+      "Context": "\r\n\t\tvoid UpdatePortsForField(string fieldName)\r\n\t\t{\r\n\t\t\t// TODO: actual code\r\n\t\t\tRefreshPorts();\r\n\t\t}\r\n",
+      "StartLine": 1163,
+      "EndLine": 1169
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "Assets\\com.alelievr.NodeGraphProcessor\\Editor\\Views\\BaseStackNodeView.cs",
+      "Line": 37,
+      "Text": "write the context menu for stack node",
+      "Context": "        /// \u003Cinheritdoc /\u003E\r\n        protected override void OnSeparatorContextualMenuEvent(ContextualMenuPopulateEvent evt, int separatorIndex)\r\n        {\r\n            // TODO: write the context menu for stack node\r\n        }\r\n\r\n        /// \u003Csummary\u003E",
+      "StartLine": 34,
+      "EndLine": 40
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "Assets\\com.alelievr.NodeGraphProcessor\\Editor\\Views\\CreateNodeMenuWindow.cs",
+      "Line": 13,
+      "Text": "replace this by the new UnityEditor.Searcher package",
+      "Context": "\r\nnamespace GraphProcessor\r\n{\r\n    // TODO: replace this by the new UnityEditor.Searcher package\r\n    class CreateNodeMenuWindow : ScriptableObject, ISearchWindowProvider\r\n    {\r\n        BaseGraphView   graphView;",
+      "StartLine": 10,
+      "EndLine": 16
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "Assets\\com.alelievr.NodeGraphProcessor\\Editor\\Views\\ExposedParameterFieldFactory.cs",
+      "Line": 94,
+      "Text": "see if we can replace this with an event",
+      "Context": "            VisualElement view = new VisualElement();\r\n            view.Add(settingsField);\r\n\r\n            // TODO: see if we can replace this with an event\r\n            oldParameterSettings[parameter] = parameter.settings;\r\n            view.Add(new IMGUIContainer(() =\u003E\r\n            {",
+      "StartLine": 91,
+      "EndLine": 97
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "Assets\\com.alelievr.NodeGraphProcessor\\Editor\\Views\\RelayNodeView.cs",
+      "Line": 27,
+      "Text": "check if there is a relay node in the inputs that have pack option and toggle visibility of these options:",
+      "Context": "\r\n\tpublic override void BuildContextualMenu(ContextualMenuPopulateEvent evt)\r\n\t{\r\n\t\t// TODO: check if there is a relay node in the inputs that have pack option and toggle visibility of these options:\r\n\t\tevt.menu.AppendAction(\u0022Pack Input\u0022, TogglePackInput, PackInputStatus);\r\n\t\tevt.menu.AppendAction(\u0022Unpack Output\u0022, ToggleUnpackOutput, UnpackOutputStatus);\r\n\t\tbase.BuildContextualMenu(evt);",
+      "StartLine": 24,
+      "EndLine": 30
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "Assets\\com.alelievr.NodeGraphProcessor\\Runtime\\Elements\\BaseNode.cs",
+      "Line": 418,
+      "Text": "",
+      "Context": "\t\t\t\tfinalPorts.Add(portData.identifier);\r\n\t\t\t}\r\n\r\n\t\t\t// TODO\r\n\t\t\t// Remove only the ports that are no more in the list\r\n\t\t\tif (nodePorts != null)\r\n\t\t\t{",
+      "StartLine": 415,
+      "EndLine": 421
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "Assets\\com.alelievr.NodeGraphProcessor\\Runtime\\Elements\\RelayNode.cs",
+      "Line": 146,
+      "Text": "function",
+      "Context": "\t\t\t\tidentifier = packIdentifier,\r\n\t\t\t\tdisplayType = inputType.type,\r\n\t\t\t\tacceptMultipleEdges = true,\r\n\t\t\t\tsizeInPixel = Mathf.Min(k_MaxPortSize, Mathf.Max(underlyingPortData.Count, 1) \u002B 7), // TODO: function\r\n\t\t\t};\r\n\r\n\t\t\t// We still keep the packed data as output when unpacking just in case we want to continue the relay after unpacking",
+      "StartLine": 143,
+      "EndLine": 149
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "Assets\\com.alelievr.NodeGraphProcessor\\Runtime\\Graph\\BaseGraph.cs",
+      "Line": 268,
+      "Text": "do not disconnect them if the connected port is the same than the old connected",
+      "Context": "\t\t\t{\r\n\t\t\t\tforeach (var e in inputPort.GetEdges().ToList())\r\n\t\t\t\t{\r\n\t\t\t\t\t// TODO: do not disconnect them if the connected port is the same than the old connected\r\n\t\t\t\t\tDisconnect(e);\r\n\t\t\t\t}\r\n\t\t\t}",
+      "StartLine": 265,
+      "EndLine": 271
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "Assets\\com.alelievr.NodeGraphProcessor\\Runtime\\Graph\\BaseGraph.cs",
+      "Line": 277,
+      "Text": "do not disconnect them if the connected port is the same than the old connected",
+      "Context": "\t\t\t{\r\n\t\t\t\tforeach (var e in outputPort.GetEdges().ToList())\r\n\t\t\t\t{\r\n\t\t\t\t\t// TODO: do not disconnect them if the connected port is the same than the old connected\r\n\t\t\t\t\tDisconnect(e);\r\n\t\t\t\t}\r\n\t\t\t}",
+      "StartLine": 274,
+      "EndLine": 280
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "Assets\\com.alelievr.NodeGraphProcessor\\Runtime\\Processing\\JobGraphProcessor.cs",
+      "Line": 62,
+      "Text": "call the onSchedule on the current node",
+      "Context": "\t\t\t\tfor (int j = 0; j \u003C dependenciesCount; j\u002B\u002B)\r\n\t\t\t\t\tdep = JobHandle.CombineDependencies(dep, scheduledHandles[schedule.dependencies[j]]);\r\n\r\n\t\t\t\t// TODO: call the onSchedule on the current node\r\n\t\t\t\t// JobHandle currentJob = schedule.node.OnSchedule(dep);\r\n\t\t\t\t// scheduledHandles[schedule.node] = currentJob;\r\n\t\t\t}",
+      "StartLine": 59,
+      "EndLine": 65
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "Assets\\com.alelievr.NodeGraphProcessor\\Runtime\\Processing\\TypeAdapter.cs",
+      "Line": 20,
+      "Text": "turn this back into an interface when we have C# 8",
+      "Context": "    /// }\r\n    /// \u003C/code\u003E\r\n    /// \u003C/summary\u003E\r\n    public abstract class ITypeAdapter // TODO: turn this back into an interface when we have C# 8\r\n    {\r\n        public virtual IEnumerable\u003C(Type, Type)\u003E GetIncompatibleTypes() { yield break; }\r\n    }",
+      "StartLine": 17,
+      "EndLine": 23
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "Assets\\Examples\\DefaultNodes\\Nodes\\CustomPortsNode.cs",
+      "Line": 14,
+      "Text": "custom function for this one",
+      "Context": "\tpublic List\u003C float \u003E       \tinputs;\r\n\r\n\t[Output]\r\n\tpublic List\u003C float \u003E\t\toutputs; // TODO: custom function for this one\r\n\r\n\tList\u003C object \u003E\t\t\t\tvalues = new List\u003C object \u003E();\r\n",
+      "StartLine": 11,
+      "EndLine": 17
+    }
+  ]
+}

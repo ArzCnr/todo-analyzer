@@ -1,0 +1,145 @@
+{
+  "Project": "icsharpcode/AvalonEdit",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "ICSharpCode.AvalonEdit.Sample\\ImageElementGenerator.cs",
+      "Line": 93,
+      "Text": "add some kind of cache to avoid reloading the image whenever the",
+      "Context": "\t\t\r\n\t\tBitmapImage LoadBitmap(string fileName)\r\n\t\t{\r\n\t\t\t// TODO: add some kind of cache to avoid reloading the image whenever the\r\n\t\t\t// VisualLine is reconstructed\r\n\t\t\ttry {\r\n\t\t\t\tstring fullFileName = Path.Combine(basePath, fileName);",
+      "StartLine": 90,
+      "EndLine": 96
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "ICSharpCode.AvalonEdit\\Document\\LineNode.cs",
+      "Line": 43,
+      "Text": "a possible optimization would be to combine \u0027totalLength\u0027 and the small fields into a single uint.",
+      "Context": "\t\t// apparently the JIT only optimizes for memory when there are at least three small fields.\r\n\t\t// Currently, DocumentLine takes 36 bytes on x86 (8 byte object overhead, 3 pointers, 3 ints, and another DWORD\r\n\t\t// for the small fields).\r\n\t\t// TODO: a possible optimization would be to combine \u0027totalLength\u0027 and the small fields into a single uint.\r\n\t\t// delimiterSize takes only two bits, the two bools take another two bits; so there\u0027s still \r\n\t\t// 28 bits left for totalLength. 268435455 characters per line should be enough for everyone :)\r\n",
+      "StartLine": 40,
+      "EndLine": 46
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "ICSharpCode.AvalonEdit\\Document\\TextSegmentCollection.cs",
+      "Line": 969,
+      "Text": "check if collection was modified during enumeration",
+      "Context": "\t\t\t\tTextSegment current = root.LeftMost;\r\n\t\t\t\twhile (current != null) {\r\n\t\t\t\t\tyield return (T)current;\r\n\t\t\t\t\t// TODO: check if collection was modified during enumeration\r\n\t\t\t\t\tcurrent = current.Successor;\r\n\t\t\t\t}\r\n\t\t\t}",
+      "StartLine": 966,
+      "EndLine": 972
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "ICSharpCode.AvalonEdit\\Editing\\CaretNavigationCommandHandler.cs",
+      "Line": 392,
+      "Text": "could \u0027IsAtEnd\u0027 help here?",
+      "Context": "\t\t\t\tdouble yPos = targetVisualLine.GetTextLineVisualYPosition(targetLine, VisualYPosition.LineMiddle);\r\n\t\t\t\tint newVisualColumn = targetVisualLine.GetVisualColumn(new Point(xPos, yPos), enableVirtualSpace);\r\n\r\n\t\t\t\t// prevent wrapping to the next line; TODO: could \u0027IsAtEnd\u0027 help here?\r\n\t\t\t\tint targetLineStartCol = targetVisualLine.GetTextLineVisualStartColumn(targetLine);\r\n\t\t\t\tif (newVisualColumn \u003E= targetLineStartCol \u002B targetLine.Length) {\r\n\t\t\t\t\tif (newVisualColumn \u003C= targetVisualLine.VisualLength)",
+      "StartLine": 389,
+      "EndLine": 395
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "ICSharpCode.AvalonEdit\\Editing\\RectangleSelection.cs",
+      "Line": 370,
+      "Text": "might not work in all cases, but single \\r line endings are really rare today.",
+      "Context": "\t\t\t\tthrow new ArgumentNullException(\u0022textArea\u0022);\r\n\t\t\tif (text == null)\r\n\t\t\t\tthrow new ArgumentNullException(\u0022text\u0022);\r\n\t\t\tint newLineCount = text.Count(c =\u003E c == \u0027\\n\u0027); // TODO might not work in all cases, but single \\r line endings are really rare today.\r\n\t\t\tTextLocation endLocation = new TextLocation(startPosition.Line \u002B newLineCount, startPosition.Column);\r\n\t\t\tif (endLocation.Line \u003C= textArea.Document.LineCount) {\r\n\t\t\t\tint endOffset = textArea.Document.GetOffset(endLocation);",
+      "StartLine": 367,
+      "EndLine": 373
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "ICSharpCode.AvalonEdit\\Folding\\FoldingManager.cs",
+      "Line": 205,
+      "Text": "returns the longest folding instead of any folding at the first position after startOffset",
+      "Context": "\t\t/// \u003C/summary\u003E\r\n\t\tpublic FoldingSection GetNextFolding(int startOffset)\r\n\t\t{\r\n\t\t\t// TODO: returns the longest folding instead of any folding at the first position after startOffset\r\n\t\t\treturn foldings.FindFirstSegmentWithStartAfter(startOffset);\r\n\t\t}\r\n",
+      "StartLine": 202,
+      "EndLine": 208
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "ICSharpCode.AvalonEdit\\Highlighting\\HtmlRichTextWriter.cs",
+      "Line": 215,
+      "Text": "",
+      "Context": "\t\t/// \u003Cinheritdoc/\u003E\r\n\t\tpublic override void BeginSpan(FontFamily fontFamily)\r\n\t\t{\r\n\t\t\tBeginUnhandledSpan(); // TODO\r\n\t\t}\r\n\r\n\t\t/// \u003Cinheritdoc/\u003E",
+      "StartLine": 212,
+      "EndLine": 218
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "ICSharpCode.AvalonEdit\\Highlighting\\RichTextModelWriter.cs",
+      "Line": 101,
+      "Text": "",
+      "Context": "\t\t/// \u003Cinheritdoc/\u003E\r\n\t\tpublic override void BeginSpan(FontFamily fontFamily)\r\n\t\t{\r\n\t\t\tBeginUnhandledSpan(); // TODO\r\n\t\t}\r\n\r\n\t\t/// \u003Cinheritdoc/\u003E",
+      "StartLine": 98,
+      "EndLine": 104
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "ICSharpCode.AvalonEdit\\Rendering\\HeightTree.cs",
+      "Line": 34,
+      "Text": "Optimize this. This tree takes a lot of memory.",
+      "Context": "\t/// \u003C/summary\u003E\r\n\tsealed class HeightTree : ILineTracker, IDisposable\r\n\t{\r\n\t\t// TODO: Optimize this. This tree takes a lot of memory.\r\n\t\t// (56 bytes for HeightTreeNode\r\n\t\t// We should try to get rid of the dictionary and find height nodes per index. (DONE!)\r\n\t\t// And we might do much better by compressing lines with the same height into a single node.",
+      "StartLine": 31,
+      "EndLine": 37
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "ICSharpCode.AvalonEdit\\Rendering\\TextView.cs",
+      "Line": 173,
+      "Text": "put redraw into background so that other input events can be handled before the redraw.",
+      "Context": "\t\tprotected virtual bool ReceiveWeakEvent(Type managerType, object sender, EventArgs e)\r\n\t\t{\r\n\t\t\tif (managerType == typeof(TextDocumentWeakEventManager.Changing)) {\r\n\t\t\t\t// TODO: put redraw into background so that other input events can be handled before the redraw.\r\n\t\t\t\t// Unfortunately the \u0022easy\u0022 approach (just use DispatcherPriority.Background) here makes the editor twice as slow because\r\n\t\t\t\t// the caret position change forces an immediate redraw, and the text input then forces a background redraw.\r\n\t\t\t\t// When fixing this, make sure performance on the SharpDevelop \u0022type text in C# comment\u0022 stress test doesn\u0027t get significantly worse.",
+      "StartLine": 170,
+      "EndLine": 176
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "ICSharpCode.AvalonEdit\\Rendering\\TextView.cs",
+      "Line": 775,
+      "Text": "EnsureVisualLines() ?",
+      "Context": "\t\t/// \u003C/summary\u003E\r\n\t\tpublic VisualLine GetVisualLine(int documentLineNumber)\r\n\t\t{\r\n\t\t\t// TODO: EnsureVisualLines() ?\r\n\t\t\tforeach (VisualLine visualLine in allVisualLines) {\r\n\t\t\t\tDebug.Assert(visualLine.IsDisposed == false);\r\n\t\t\t\tint start = visualLine.FirstDocumentLine.LineNumber;",
+      "StartLine": 772,
+      "EndLine": 778
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "ICSharpCode.AvalonEdit\\Rendering\\TextView.cs",
+      "Line": 1743,
+      "Text": "change this method to also work outside the visible range -",
+      "Context": "\t\t/// \u003C/summary\u003E\r\n\t\tpublic VisualLine GetVisualLineFromVisualTop(double visualTop)\r\n\t\t{\r\n\t\t\t// TODO: change this method to also work outside the visible range -\r\n\t\t\t// required to make GetPosition work as expected!\r\n\t\t\tEnsureVisualLines();\r\n\t\t\tforeach (VisualLine vl in this.VisualLines) {",
+      "StartLine": 1740,
+      "EndLine": 1746
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "ICSharpCode.AvalonEdit\\Utils\\RichTextWriter.cs",
+      "Line": 28,
+      "Text": "This class (and derived classes) is currently unused; decide whether to keep it.",
+      "Context": "\r\nnamespace ICSharpCode.AvalonEdit.Utils\r\n{\r\n\t// TODO: This class (and derived classes) is currently unused; decide whether to keep it.\r\n\t// (until this is decided, keep the class internal)\r\n\r\n\t/// \u003Csummary\u003E",
+      "StartLine": 25,
+      "EndLine": 31
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "ICSharpCode.AvalonEdit\\Utils\\RopeNode.cs",
+      "Line": 443,
+      "Text": "implement this more efficiently?",
+      "Context": "\t\t\t\tresult.length \u002B= count;\r\n\t\t\t\treturn result;\r\n\t\t\t} else if (height == 0) {\r\n\t\t\t\t// TODO: implement this more efficiently?\r\n\t\t\t\treturn Insert(offset, CreateFromArray(array, arrayIndex, count));\r\n\t\t\t} else {\r\n\t\t\t\t// this is a concat node (both leafs and function nodes are handled by the case above)",
+      "StartLine": 440,
+      "EndLine": 446
+    }
+  ]
+}

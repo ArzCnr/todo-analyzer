@@ -1,0 +1,135 @@
+{
+  "Project": "lukebuehler/CShell",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "Src\\CShell.Completion\\CSharpCompletion.cs",
+      "Line": 83,
+      "Text": "this is buggy because if two classes are evaluated seperately, the original file will overwrite it",
+      "Context": "            if (string.IsNullOrEmpty(sourceFile))\r\n                return;\r\n            //see if it contains the word class, enum or struct\r\n            //todo: this is buggy because if two classes are evaluated seperately, the original file will overwrite it\r\n            // if the file is a script we should try to extract the class name and use it as the file name. sciptname \u002B class\r\n            // we can probably use the AST for that.\r\n            if (input.Contains(\u0022class \u0022) || input.Contains(\u0022enum \u0022) || input.Contains(\u0022struct \u0022))",
+      "StartLine": 80,
+      "EndLine": 86
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "Src\\CShell.Completion\\CSharpCompletion.cs",
+      "Line": 308,
+      "Text": "this path reference seems brittle",
+      "Context": "                return new XmlDocumentationProvider(localPath);\r\n\r\n            //if it\u0027s a .NET framework assembly it\u0027s in one of following folders\r\n            //TODO: this path reference seems brittle\r\n            var netPath = Path.Combine(@\u0022C:\\Program Files (x86)\\Reference Assemblies\\Microsoft\\Framework\\.NETFramework\\v4.0\u0022, xmlFileName);\r\n            if (File.Exists(netPath))\r\n                return new XmlDocumentationProvider(netPath);",
+      "StartLine": 305,
+      "EndLine": 311
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "Src\\CShell.Sinks.Chart\\ChartSink.cs",
+      "Line": 12,
+      "Text": "",
+      "Context": "\r\nnamespace CShell.Sinks.Charting\r\n{\r\n    //todo:\r\n    //void PlotMultiple(IEnumerable\u003CIEnumerable\u003E yss, string seriesName = null, string chartType = \u0022Line\u0022);\r\n    //ability to choose color\r\n",
+      "StartLine": 9,
+      "EndLine": 15
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "Src\\CShell.Completion\\DataItems\\OverrideCompletionData.cs",
+      "Line": 37,
+      "Text": "this is never called, on completion",
+      "Context": "        }\r\n\r\n        #region Complete Override\r\n        //TODO: this is never called, on completion\r\n        public void XXXComplete(ICSharpCode.AvalonEdit.Editing.TextArea textArea, ICSharpCode.AvalonEdit.Document.ISegment completionSegment, EventArgs insertionRequestEventArgs)\r\n        {\r\n            if (declarationBegin \u003E completionSegment.Offset)",
+      "StartLine": 34,
+      "EndLine": 40
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "Src\\CShell.Sinks.Xhtml\\XhtmlDumper\\BasicXhtmlRenderer.cs",
+      "Line": 5,
+      "Text": "should be called GeneralXhtmlRenderer",
+      "Context": "\r\nnamespace CShell.Sinks.Xhtml.XhtmlDumper\r\n{\r\n    //todo: should be called GeneralXhtmlRenderer\r\n    public sealed class BasicXhtmlRenderer : IXhtmlRenderer\r\n    {\r\n        public bool Render(object o, string description, int depth, XhtmlTextWriter writer)",
+      "StartLine": 2,
+      "EndLine": 8
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "Src\\CShell.Sinks.Xhtml\\XhtmlDumper\\ObjectXhtmlRenderer.cs",
+      "Line": 186,
+      "Text": "optional date time formatting",
+      "Context": "            else if (valueType == typeof(DateTime) ||\r\n                valueType == typeof(DateTimeOffset))\r\n            {\r\n                //todo: optional date time formatting\r\n                writer.Write(value);\r\n            }\r\n            else if (IsSimpleType(valueType))",
+      "StartLine": 183,
+      "EndLine": 189
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "Src\\CShell.Core\\Framework\\Controls\\LayoutInitializer.cs",
+      "Line": 26,
+      "Text": "this should use two steps: first, try to add to existing \u0022LayoutAnchorablePane\u0022 if not create layoutAnchorGroup like below",
+      "Context": "                    {\r\n                        case PaneLocation.Left:\r\n                        {\r\n                            //TODO: this should use two steps: first, try to add to existing \u0022LayoutAnchorablePane\u0022 if not create layoutAnchorGroup like below\r\n                            var layoutAnchorSide = layout.Descendents().OfType\u003CLayoutAnchorSide\u003E().First(side =\u003E side.Side == AnchorSide.Left);\r\n                            var layoutAnchorGroup = new LayoutAnchorGroup();\r\n                            layoutAnchorGroup.InsertChildAt(0, anchorableToShow);",
+      "StartLine": 23,
+      "EndLine": 29
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "Src\\CShell.Core\\Framework\\Services\\IReplOutput.cs",
+      "Line": 26,
+      "Text": "move to IReplScripExecutor?",
+      "Context": "        Color ErrorColor { get; set; }\r\n        void ResetColor();\r\n\r\n        //TODO: move to IReplScripExecutor?\r\n        IEnumerable\u003Cstring\u003E SuppressedWarnings { get; }\r\n        void SuppressWarning(string warningCode);\r\n        void ShowWarning(string warningCode);",
+      "StartLine": 23,
+      "EndLine": 29
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "Src\\CShell\\Modules\\Repl\\Controls\\CSRepl.xaml.cs",
+      "Line": 235,
+      "Text": "implement repl buffer!",
+      "Context": "\r\n        }\r\n\r\n        //TODO: implement repl buffer!\r\n        public int BufferLength { get; set; }\r\n        #endregion\r\n",
+      "StartLine": 232,
+      "EndLine": 238
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "Src\\CShell\\Modules\\Repl\\Controls\\CSRepl.xaml.cs",
+      "Line": 252,
+      "Text": "call execute ASYNC",
+      "Context": "            evaluationsRunning\u002B\u002B;\r\n            var input = partialCommand \u002B Environment.NewLine \u002B command;\r\n            input = input.Trim();\r\n            //todo: call execute ASYNC\r\n            Task.Run(()=\u003EreplExecutor.Execute(input));\r\n        }\r\n",
+      "StartLine": 249,
+      "EndLine": 255
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "Src\\CShell\\Modules\\Repl\\Controls\\CSRepl.xaml.cs",
+      "Line": 288,
+      "Text": "is this the right method?",
+      "Context": "                if (IsEvaluating)\r\n                {\r\n                    WriteLine(\u0022[Interrupting]\u0022, TextType.Repl);\r\n                    replExecutor.Terminate();//TODO: is this the right method?\r\n                }\r\n                return;\r\n            }",
+      "StartLine": 285,
+      "EndLine": 291
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "Src\\CShell\\Modules\\Shell\\ViewModels\\ShellViewModel.cs",
+      "Line": 181,
+      "Text": "check if there are any unsaved documents and handle that properly first.",
+      "Context": "            //this is a bit tricky,\r\n            // for the async close process to have enough time BEFORE the app closes we need to first cancel the close \r\n            // and then continue once the closing of the workspace is complete, and all of this in an async matter.\r\n            // TODO: check if there are any unsaved documents and handle that properly first.\r\n            if (!closing)\r\n            {\r\n                e.Cancel = true;",
+      "StartLine": 178,
+      "EndLine": 184
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "Src\\CShell\\Modules\\Shell\\Views\\ShellView.xaml.cs",
+      "Line": 52,
+      "Text": "this is not working yet with multiple screens",
+      "Context": "                    WindowState = windowState;\r\n                }\r\n\r\n                //TODO: this is not working yet with multiple screens\r\n                //Size it to fit the current screen\r\n                //SizeToFit();\r\n                //Move the window at least partially into view",
+      "StartLine": 49,
+      "EndLine": 55
+    }
+  ]
+}

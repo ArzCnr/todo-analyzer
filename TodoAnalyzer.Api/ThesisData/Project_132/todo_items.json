@@ -1,0 +1,1805 @@
+{
+  "Project": "inthehand/32feet",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "InTheHand.IOBluetooth\\StructsAndEnums.cs",
+      "Line": 866,
+      "Text": "where is this used?",
+      "Context": "        Lmp = 3\r\n    }\r\n\r\n    // TODO: where is this used?\r\n    public enum BluetoothL2CapChannel : uint\r\n    {\r\n        Null = 0,",
+      "StartLine": 863,
+      "EndLine": 869
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "InTheHand.Net.Bluetooth\\BluetoothListener.cs",
+      "Line": 246,
+      "Text": "dispose managed state (managed objects).",
+      "Context": "            {\r\n                if (disposing)\r\n                {\r\n                    // TODO: dispose managed state (managed objects).\r\n                }\r\n\r\n                if (Active)",
+      "StartLine": 243,
+      "EndLine": 249
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "InTheHand.Net.Bluetooth\\BluetoothListener.cs",
+      "Line": 251,
+      "Text": "free unmanaged resources (unmanaged objects) and override a finalizer below.",
+      "Context": "\r\n                if (Active)\r\n                    Stop();\r\n                // TODO: free unmanaged resources (unmanaged objects) and override a finalizer below.\r\n                // TODO: set large fields to null.\r\n\r\n                disposedValue = true;",
+      "StartLine": 248,
+      "EndLine": 254
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "InTheHand.Net.Bluetooth\\BluetoothListener.cs",
+      "Line": 252,
+      "Text": "set large fields to null.",
+      "Context": "                if (Active)\r\n                    Stop();\r\n                // TODO: free unmanaged resources (unmanaged objects) and override a finalizer below.\r\n                // TODO: set large fields to null.\r\n\r\n                disposedValue = true;\r\n            }",
+      "StartLine": 249,
+      "EndLine": 255
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "InTheHand.Net.Bluetooth\\BluetoothListener.cs",
+      "Line": 258,
+      "Text": "override a finalizer only if Dispose(bool disposing) above has code to free unmanaged resources.",
+      "Context": "            }\r\n        }\r\n\r\n        // TODO: override a finalizer only if Dispose(bool disposing) above has code to free unmanaged resources.\r\n        // ~BluetoothListener()\r\n        // {\r\n        //   // Do not change this code. Put cleanup code in Dispose(bool disposing) above.",
+      "StartLine": 255,
+      "EndLine": 261
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "InTheHand.Net.Bluetooth\\BluetoothListener.cs",
+      "Line": 270,
+      "Text": "uncomment the following line if the finalizer is overridden above.",
+      "Context": "        {\r\n            // Do not change this code. Put cleanup code in Dispose(bool disposing) above.\r\n            Dispose(true);\r\n            // TODO: uncomment the following line if the finalizer is overridden above.\r\n            // GC.SuppressFinalize(this);\r\n        }\r\n        #endregion",
+      "StartLine": 267,
+      "EndLine": 273
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "InTheHand.Net.Obex\\ObexClient.cs",
+      "Line": 82,
+      "Text": "dispose managed state (managed objects)",
+      "Context": "            {\r\n                if (disposing)\r\n                {\r\n                    // TODO: dispose managed state (managed objects)\r\n                    _stream?.Dispose();\r\n                    _stream = null;\r\n                }",
+      "StartLine": 79,
+      "EndLine": 85
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "InTheHand.Net.Obex\\ObexClient.cs",
+      "Line": 87,
+      "Text": "free unmanaged resources (unmanaged objects) and override finalizer",
+      "Context": "                    _stream = null;\r\n                }\r\n\r\n                // TODO: free unmanaged resources (unmanaged objects) and override finalizer\r\n                // TODO: set large fields to null\r\n                disposedValue = true;\r\n            }",
+      "StartLine": 84,
+      "EndLine": 90
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "InTheHand.Net.Obex\\ObexClient.cs",
+      "Line": 88,
+      "Text": "set large fields to null",
+      "Context": "                }\r\n\r\n                // TODO: free unmanaged resources (unmanaged objects) and override finalizer\r\n                // TODO: set large fields to null\r\n                disposedValue = true;\r\n            }\r\n        }",
+      "StartLine": 85,
+      "EndLine": 91
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "InTheHand.Net.Obex\\ObexClient.cs",
+      "Line": 93,
+      "Text": "override finalizer only if \u0027Dispose(bool disposing)\u0027 has code to free unmanaged resources",
+      "Context": "            }\r\n        }\r\n\r\n        // // TODO: override finalizer only if \u0027Dispose(bool disposing)\u0027 has code to free unmanaged resources\r\n        // ~ObexClient()\r\n        // {\r\n        //     // Do not change this code. Put cleanup code in \u0027Dispose(bool disposing)\u0027 method",
+      "StartLine": 90,
+      "EndLine": 96
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "InTheHand.Net.Obex\\ObexWebRequest.cs",
+      "Line": 943,
+      "Text": "Need a method to return name header in response",
+      "Context": "                        }\r\n                        else if((ObexHeader)receivePacket2[0] == ObexHeader.Name)\r\n                        {\r\n                            //TODO: Need a method to return name header in response\r\n                            validObexHeader = true;\r\n                        }\r\n",
+      "StartLine": 940,
+      "EndLine": 946
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "InTheHand.Net.Bluetooth\\Sdp\\LanguageBaseItem.cs",
+      "Line": 359,
+      "Text": "(( ?IETF EncodingId as enum ))",
+      "Context": "        /// \u003C/summary\u003E\r\n        public ServiceAttributeId AttributeIdBase { get { return m_baseAttrId; } }\r\n\r\n        //TODO (( ?IETF EncodingId as enum ))\r\n        /// \u003Csummary\u003E\r\n        /// Get the IETF Charset identifier for this language.\r\n        /// \u003C/summary\u003E",
+      "StartLine": 356,
+      "EndLine": 362
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "InTheHand.Net.Bluetooth\\Sdp\\LanguageBaseItem.cs",
+      "Line": 451,
+      "Text": "LanguageBaseItem.GetEncoding--NotImplementedException rather than NotSupportedException?",
+      "Context": "                    return enc;\r\n                }\r\n            }\r\n            //TODO LanguageBaseItem.GetEncoding--NotImplementedException rather than NotSupportedException?\r\n            throw new NotSupportedException(\r\n                string.Format(System.Globalization.CultureInfo.InvariantCulture,\r\n                    ErrorMsgFormatUnrecognizedEncodingId,",
+      "StartLine": 448,
+      "EndLine": 454
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "InTheHand.Net.Bluetooth\\Sdp\\MapServiceClassToAttributeIdList.cs",
+      "Line": 72,
+      "Text": "((GetServiceClassSpecificAttributeIdEnumDefiningType--foreach (ServiceElement curIdElem in idElements) {))",
+      "Context": "                goto InvalidRecord;\r\n            }\r\n            ServiceElement[] idElements = element.GetValueAsElementArray();\r\n            //TODO ((GetServiceClassSpecificAttributeIdEnumDefiningType--foreach (ServiceElement curIdElem in idElements) {))\r\n            if (idElements.Length != 0) {\r\n                ServiceElement curIdElem = idElements[0];\r\n                Type enumType = GetAttributeIdEnumType(curIdElem);",
+      "StartLine": 69,
+      "EndLine": 75
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "InTheHand.Net.Bluetooth\\Sdp\\ServiceElement.cs",
+      "Line": 690,
+      "Text": "((Could have GetValueAsUuid16/32. Check subtype, but convert to short form if is Bluetooth Based.))",
+      "Context": "            }\r\n        }\r\n\r\n        //TODO ((Could have GetValueAsUuid16/32. Check subtype, but convert to short form if is Bluetooth Based.))\r\n\r\n        //------------------------\r\n",
+      "StartLine": 687,
+      "EndLine": 693
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "InTheHand.Net.Bluetooth\\Sdp\\ServiceRecordCreator.cs",
+      "Line": 209,
+      "Text": "If the \u0027Guid\u0027 holds a \u0027Bluetooth-based\u0027 UUID, then should we write the short form?",
+      "Context": "                } else if (element.ElementType == ElementType.Uuid32) {\r\n                    WriteUInt32(element, (UInt32)element.Value, buf, ref offset, out totalLength);\r\n                } else {\r\n                    //TODO If the \u0027Guid\u0027 holds a \u0027Bluetooth-based\u0027 UUID, then should we write the short form?\r\n                    byte[] bytes;\r\n                    System.Diagnostics.Debug.Assert(element.ElementType == ElementType.Uuid128);\r\n                    Guid hostGuid = (Guid)element.Value;",
+      "StartLine": 206,
+      "EndLine": 212
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "InTheHand.Net.Bluetooth\\Sdp\\ServiceRecordHelper.cs",
+      "Line": 77,
+      "Text": "GetRfcommChannelElement(ServiceAttribute attr) Could be public -\u003E Tests!",
+      "Context": "            return null;\r\n        }\r\n\r\n        // TODO GetRfcommChannelElement(ServiceAttribute attr) Could be public -\u003E Tests!\r\n        internal static ServiceElement GetChannelElement(ServiceAttribute attr,\r\n            BluetoothProtocolDescriptorType proto,\r\n            out bool? isSimpleRfcomm)",
+      "StartLine": 74,
+      "EndLine": 80
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "InTheHand.Net.Bluetooth\\Sdp\\ServiceRecordsParser.cs",
+      "Line": 170,
+      "Text": "Set the source bytes on the record in the case where they\u0027re offset in the buffer.",
+      "Context": "            ServiceRecord result = new ServiceRecord(children);\r\n            if (offset == 0) {\r\n                result.SetSourceBytes(buffer);\r\n                //TODO Set the source bytes on the record in the case where they\u0027re offset in the buffer.\r\n            }\r\n            return result;\r\n        }",
+      "StartLine": 167,
+      "EndLine": 173
+    },
+    {
+      "Id": 19,
+      "Type": "TODO",
+      "File": "InTheHand.Net.Bluetooth\\Sdp\\ServiceRecordsParser.cs",
+      "Line": 567,
+      "Text": "ParseContent ENDIAN!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!",
+      "Context": "            ElementTypeDescriptor etd, SizeIndex dbgSizeIndex,\r\n            int contentLength, int contentOffset)\r\n        {\r\n            //TODO ParseContent ENDIAN!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!\r\n            Debug.Assert(offset == 0, \u0022NOT offset == 0, is: \u0022 \u002B contentOffset);\r\n            Debug.Assert(length == buffer.Length, \u0022NOT length == buffer.Length...\u0022);\r\n            Debug.Assert(contentOffset == 0, \u0022NOT contentOffset == 0, is: \u0022 \u002B contentOffset);",
+      "StartLine": 564,
+      "EndLine": 570
+    },
+    {
+      "Id": 20,
+      "Type": "TODO",
+      "File": "InTheHand.Net.Bluetooth\\Sdp\\ServiceRecordsParser.cs",
+      "Line": 732,
+      "Text": "Make these swap to Host Order....???",
+      "Context": "            return ReadFieldUInt64(networkOrder, buffer, offset, length);\r\n        }\r\n\r\n        //TODO Make these swap to Host Order....???\r\n        private static byte[] ReadArray_Content(byte[] buffer, int offset, int length)\r\n        {\r\n            int contentOffset = 0;",
+      "StartLine": 729,
+      "EndLine": 735
+    },
+    {
+      "Id": 21,
+      "Type": "TODO",
+      "File": "InTheHand.Net.Bluetooth\\Sdp\\ServiceRecordUtilities.cs",
+      "Line": 331,
+      "Text": "(( DumpLanguageBaseAttributeIdList, use ParseListFromElementSequence ))",
+      "Context": "                if (id == AttributeIds.UniversalAttributeId.AdditionalProtocolDescriptorLists) {\r\n                    DumpAdditionalProtocolDescriptorLists(writer, 0, attr.Value);\r\n                }\r\n                //TODO (( DumpLanguageBaseAttributeIdList, use ParseListFromElementSequence ))\r\n                firstAttr = false;\r\n            }//for\r\n        }",
+      "StartLine": 328,
+      "EndLine": 334
+    },
+    {
+      "Id": 22,
+      "Type": "TODO",
+      "File": "Legacy\\ITH.Net.Personal.FX2.Tests\\IrdaNet.cs",
+      "Line": 801,
+      "Text": "Tests IrDAAddress.[Try-]Parse, more...",
+      "Context": "            readonly IrDAAddress AddressB = new IrDAAddress(unchecked((int)0xFEDC00FF));\r\n\r\n\r\n            // TODO Tests IrDAAddress.[Try-]Parse, more...\r\n\r\n            [Test]\r\n            [ExpectedException(typeof(System.FormatException), ExpectedMessage = \u0022irdaString is not a valid IrDA address.\u0022)]",
+      "StartLine": 798,
+      "EndLine": 804
+    },
+    {
+      "Id": 23,
+      "Type": "TODO",
+      "File": "Legacy\\ITH.Net.Personal.FX2.Tests\\ObexReqTests.cs",
+      "Line": 696,
+      "Text": "Assert.AreEqual.... for InTheHand.Net.Tests.ObexRequest.NewWholeProcessTests.DoTest",
+      "Context": "                \u0022Bad truncateWrites value; is greater than normal result!\u0022);\r\n            MemoryStream ourRequests = InternalDoTest(ObexMethod.Put, filename, data, CannedResponses, null, out dummy, restrictReadsToSingleBytes, truncateWrites);\r\n            //\r\n            //TODO Assert.AreEqual.... for InTheHand.Net.Tests.ObexRequest.NewWholeProcessTests.DoTest\r\n            Assert.AreEqual(ExpectedRequests, ourRequests.ToArray(), \u0022Requests\u0022);\r\n        }\r\n",
+      "StartLine": 693,
+      "EndLine": 699
+    },
+    {
+      "Id": 24,
+      "Type": "TODO",
+      "File": "Legacy\\ITH.Net.Personal.FX2.Tests\\ObexReqTests.cs",
+      "Line": 735,
+      "Text": "Assert.AreEqual.... for InTheHand.Net.Tests.ObexRequest.NewWholeProcessTests.DoTest",
+      "Context": "                \u0022Bad truncateWrites value; is greater than normal result!\u0022);\r\n            MemoryStream ourRequests = InternalDoTest(ObexMethod.Get, filename, null, CannedResponses, getData0, out getDataLen, restrictReadsToSingleBytes, truncateWrites);\r\n            //\r\n            //TODO Assert.AreEqual.... for InTheHand.Net.Tests.ObexRequest.NewWholeProcessTests.DoTest\r\n            Assert.AreEqual(ExpectedRequests, ourRequests.ToArray(), name \u002B \u0022Requests\u0022);\r\n            byte[] getData = new byte[getDataLen];\r\n            Array.Copy(getData0, 0, getData, 0, getData.Length);",
+      "StartLine": 732,
+      "EndLine": 738
+    },
+    {
+      "Id": 25,
+      "Type": "TODO",
+      "File": "InTheHand.BluetoothLE\\Platforms\\Windows\\BluetoothDevice.windows.cs",
+      "Line": 283,
+      "Text": "dispose managed state (managed objects)",
+      "Context": "            {\r\n                if (disposing)\r\n                {\r\n                    // TODO: dispose managed state (managed objects)\r\n                }\r\n\r\n                DisposeAllNativeObjects();",
+      "StartLine": 280,
+      "EndLine": 286
+    },
+    {
+      "Id": 26,
+      "Type": "TODO",
+      "File": "InTheHand.Net.Bluetooth\\Platforms\\Android\\BluetoothRadio.android.cs",
+      "Line": 109,
+      "Text": "Determine if setting ScanMode is possible",
+      "Context": "                        break;\r\n\r\n                    default:\r\n                        // TODO: Determine if setting ScanMode is possible\r\n                        if (!_adapter.IsEnabled)\r\n                            _adapter.Enable();\r\n",
+      "StartLine": 106,
+      "EndLine": 112
+    },
+    {
+      "Id": 27,
+      "Type": "TODO",
+      "File": "InTheHand.Net.Bluetooth\\Platforms\\iOS\\BluetoothClient.iOS.cs",
+      "Line": 67,
+      "Text": "provide mapping support for multiple protocol strings",
+      "Context": "        {\r\n            _accessory = address.Accessory;\r\n            _accessory.Disconnected \u002B= _accessory_Disconnected;\r\n            // TODO: provide mapping support for multiple protocol strings\r\n            if (BluetoothServiceProtocolMapping.TryGetProtocolForUuid(service, out var protocol))\r\n            {\r\n                _session = new EASession(_accessory, protocol);",
+      "StartLine": 64,
+      "EndLine": 70
+    },
+    {
+      "Id": 28,
+      "Type": "TODO",
+      "File": "InTheHand.Net.Bluetooth\\Platforms\\Linux\\BluetoothDeviceInfo.linux.cs",
+      "Line": 70,
+      "Text": "- for properties we use update the cached values",
+      "Context": "            foreach (var change in propertyChanges.Changed)\r\n            {\r\n                Console.WriteLine($\u0022{change.Key} {change.Value}\u0022);\r\n                //TODO - for properties we use update the cached values\r\n            }\r\n        }\r\n",
+      "StartLine": 67,
+      "EndLine": 73
+    },
+    {
+      "Id": 29,
+      "Type": "TODO",
+      "File": "InTheHand.Net.Bluetooth\\Platforms\\Linux\\BluetoothListener.linux.cs",
+      "Line": 31,
+      "Text": "Implement SDP publishing",
+      "Context": "\r\n        public void Start()\r\n        {\r\n            //TODO: Implement SDP publishing\r\n\r\n            endPoint = new BluetoothEndPoint(BluetoothAddress.None, ServiceUuid, 0);\r\n",
+      "StartLine": 28,
+      "EndLine": 34
+    },
+    {
+      "Id": 30,
+      "Type": "TODO",
+      "File": "InTheHand.Net.Bluetooth\\Platforms\\Win32\\Win32BluetoothAuthentication.cs",
+      "Line": 98,
+      "Text": "dispose managed state (managed objects).",
+      "Context": "\r\n                if (disposing)\r\n                {\r\n                    // TODO: dispose managed state (managed objects).\r\n                }\r\n\r\n                if(_handle != IntPtr.Zero)",
+      "StartLine": 95,
+      "EndLine": 101
+    },
+    {
+      "Id": 31,
+      "Type": "TODO",
+      "File": "InTheHand.Net.Bluetooth\\Platforms\\Win32\\Win32Socket.cs",
+      "Line": 23,
+      "Text": "find a way of using this just for MONO and a \u0022bare\u0022 Socket for .NET",
+      "Context": "        private int _socket = 0;\r\n        private Socket _listener;\r\n\r\n        // TODO: find a way of using this just for MONO and a \u0022bare\u0022 Socket for .NET\r\n        public Win32Socket() : base(AddressFamily.InterNetwork, SocketType.Stream, ProtocolType.Unspecified)\r\n        {\r\n            // AF_BT, Type_Stream, Protocol_Rfcomm",
+      "StartLine": 20,
+      "EndLine": 26
+    },
+    {
+      "Id": 32,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Net.Personal\\Net\\BluetoothEndPoint.cs",
+      "Line": 320,
+      "Text": "(Include Service and Port in the GetHashCode)",
+      "Context": "        /// \u003Creturns\u003EA hash code for the current object.\u003C/returns\u003E\r\n        public override int GetHashCode()\r\n        {\r\n            // TODO (Include Service and Port in the GetHashCode)\r\n            return this.Address.GetHashCode();\r\n        }\r\n        #endregion",
+      "StartLine": 317,
+      "EndLine": 323
+    },
+    {
+      "Id": 33,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Net.Personal\\Net\\IrDAEndPoint.cs",
+      "Line": 255,
+      "Text": "(Include ServiceName in the GetHashCode)",
+      "Context": "        /// \u003Creturns\u003EA hash code for the current object.\u003C/returns\u003E\r\n        public override int GetHashCode()\r\n\t\t{\r\n            // TODO (Include ServiceName in the GetHashCode)\r\n\t\t\treturn this.Address.GetHashCode();\r\n        }\r\n        #endregion",
+      "StartLine": 252,
+      "EndLine": 258
+    },
+    {
+      "Id": 34,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Net.Personal\\Net\\ObexWebRequest.cs",
+      "Line": 105,
+      "Text": "-1 is the \u0022not set\u0022 value for ConnectionId see OBEX13.pdf section 2.2.11, 0 is a valid value!",
+      "Context": "\r\n\r\n        private ushort remoteMaxPacket = 0x400;\r\n        private int connectionId = 0; // TODO -1 is the \u0022not set\u0022 value for ConnectionId see OBEX13.pdf section 2.2.11, 0 is a valid value!\r\n\r\n        private static class SchemeNames\r\n        {",
+      "StartLine": 102,
+      "EndLine": 108
+    },
+    {
+      "Id": 35,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Net.Personal\\Net.Bluetooth\\BluetoothComponent.cs",
+      "Line": 58,
+      "Text": "!!!! Add to public stack factory",
+      "Context": "        {\r\n        }\r\n\r\n        //TODO !!!! Add to public stack factory\r\n\r\n        /// \u003Csummary\u003E\r\n        /// Initializes a new instance of the \u003Csee cref=\u0022T:InTheHand.Net.Bluetooth.BluetoothComponent\u0022/\u003E class.",
+      "StartLine": 55,
+      "EndLine": 61
+    },
+    {
+      "Id": 36,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Net.Personal\\Net.Bluetooth\\BluetoothSecurity.cs",
+      "Line": 37,
+      "Text": "PairRequest XmlDocs for XP and CE pre 5.0.",
+      "Context": "\r\n        //--------\r\n\r\n        //TODO PairRequest XmlDocs for XP and CE pre 5.0.\r\n        /// \u003Csummary\u003E\r\n        /// Intiates pairing for a remote device.\r\n        /// \u003C/summary\u003E",
+      "StartLine": 34,
+      "EndLine": 40
+    },
+    {
+      "Id": 37,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Net.Personal\\Net.Bluetooth\\BluetoothWin32Events.cs",
+      "Line": 364,
+      "Text": "MUST be on UI thread!! form.Dispose();",
+      "Context": "            } finally {\r\n                if (!success) {\r\n                    if (_form != null) {\r\n                        //TODO MUST be on UI thread!! form.Dispose();\r\n                        //form = null;\r\n                    }\r\n                }",
+      "StartLine": 361,
+      "EndLine": 367
+    },
+    {
+      "Id": 38,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Net.Personal\\Net.Bluetooth\\NullBtListener.cs",
+      "Line": 75,
+      "Text": "move to base class.  Maybe also make \u0027virtual\u0027 AddSimpleServiceRecord method.",
+      "Context": "            AddCustomServiceRecord(ref fullServiceRecord, livePort);\r\n        }\r\n\r\n        //TODO move to base class.  Maybe also make \u0027virtual\u0027 AddSimpleServiceRecord method.\r\n        static ServiceRecord CreateSimpleServiceRecord(Guid serviceClass, string serviceName)\r\n        {\r\n            ServiceRecordBuilder bldr = new ServiceRecordBuilder();",
+      "StartLine": 72,
+      "EndLine": 78
+    },
+    {
+      "Id": 39,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Net.Personal\\Net.Bluetooth.BlueSoleil\\BluesoleilClient.cs",
+      "Line": 59,
+      "Text": "Kill DeviceDiscovery etc",
+      "Context": "            if (disposing) {\r\n                if (_stream != null) _stream.Close();\r\n            }\r\n            // TODO Kill DeviceDiscovery etc\r\n        }\r\n\r\n        //----",
+      "StartLine": 56,
+      "EndLine": 62
+    },
+    {
+      "Id": 40,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Net.Personal\\Net.Bluetooth.BlueSoleil\\BluesoleilClient.cs",
+      "Line": 323,
+      "Text": "who handles closing the connection if opening the port fails",
+      "Context": "            int liveCount = _factory.AddConnection(hConn, strm);\r\n            Debug.WriteLine(string.Format(CultureInfo.InvariantCulture,\r\n                \u0022BlueSoleilClient.Connect LiveConns count: {0}.\u0022, liveCount));\r\n            // TODO who handles closing the connection if opening the port fails\r\n        }\r\n\r\n        private ISerialPortWrapper CreateSerialPort()",
+      "StartLine": 320,
+      "EndLine": 326
+    },
+    {
+      "Id": 41,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Net.Personal\\Net.Bluetooth.BlueSoleil\\BluesoleilDeviceInfo.cs",
+      "Line": 162,
+      "Text": "re-read paired, connected, etc...",
+      "Context": "        public void Refresh()\r\n        {\r\n            _cachedName = null;\r\n            // TODO re-read paired, connected, etc...\r\n        }\r\n\r\n        public UInt32 Handle",
+      "StartLine": 159,
+      "EndLine": 165
+    },
+    {
+      "Id": 42,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Net.Personal\\Net.Bluetooth.BlueSoleil\\BluesoleilDeviceInfo.cs",
+      "Line": 187,
+      "Text": "BluesoleilDeviceInfo: if user called Refresh only use Btsdk_UpdateRemoteDeviceName.",
+      "Context": "                    BtSdkError ret;\r\n                    byte[] arr = new byte[500]; // (BTSDK_DEVNAME_LEN = 64)\r\n                    UInt16 len = checked((UInt16)arr.Length);\r\n                    // TODO BluesoleilDeviceInfo: if user called Refresh only use Btsdk_UpdateRemoteDeviceName.\r\n                    ret = _factory.Api.Btsdk_GetRemoteDeviceName(_hDev, arr, ref len);\r\n                    if (ret == BtSdkError.OPERATION_FAILURE) {\r\n                        // Name not known, contact the device to ask.",
+      "StartLine": 184,
+      "EndLine": 190
+    },
+    {
+      "Id": 43,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Net.Personal\\Net.Bluetooth.BlueSoleil\\BluesoleilSecurity.cs",
+      "Line": 84,
+      "Text": "Do we have to wait here for completion???",
+      "Context": "            try {\r\n                if (pin != null) SetPin(hDev, pin);\r\n                BtSdkError ret = _factory.Api.Btsdk_PairDevice(hDev);\r\n                // TODO Do we have to wait here for completion???\r\n                return (ret == BtSdkError.OK);\r\n            } finally {\r\n                if (pin != null) RevokePin(hDev);",
+      "StartLine": 81,
+      "EndLine": 87
+    },
+    {
+      "Id": 44,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Net.Personal\\Net.Bluetooth.BlueSoleil\\BlueSoleilSerialPortNetworkStream.cs",
+      "Line": 105,
+      "Text": "SerialPortNetworkStream.Connected, result based on last IO.",
+      "Context": "        {\r\n            get\r\n            {\r\n                // TODO SerialPortNetworkStream.Connected, result based on last IO.\r\n                return _state == State.Connected;\r\n            }\r\n        }",
+      "StartLine": 102,
+      "EndLine": 108
+    },
+    {
+      "Id": 45,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Net.Personal\\Net.Bluetooth.BlueSoleil\\BluesoleilUtils.cs",
+      "Line": 30,
+      "Text": "! Match BlueSoleil error codes to SocketExceptions.",
+      "Context": "                return;\r\n            SocketError? sockErr = null;\r\n            switch (ret) {\r\n                // TODO ! Match BlueSoleil error codes to SocketExceptions.\r\n                // Note need different errors for GetServiceRecords, handle here or in GSR itself?\r\n                case BtSdkError.PAGE_TIMEOUT:\r\n                    sockErr = SocketError.TimedOut;",
+      "StartLine": 27,
+      "EndLine": 33
+    },
+    {
+      "Id": 46,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Net.Personal\\Net.Bluetooth.BlueZ\\BluezL2capEndPoint.cs",
+      "Line": 47,
+      "Text": "! Test on L2CAP",
+      "Context": "        {\r\n            int port;\r\n            // Win32 uses -1 for \u0027auto assign\u0027 but BlueZ uses 0.\r\n            if (serverEP.Port == -1) { // TODO ! Test on L2CAP\r\n                port = 0;\r\n                //TODO } else if (serverEP.Port \u003E BluetoothEndPoint.MaxScn PSM!!) {\r\n                //    // BlueZ doesn\u0027t complain in this case!  Do\u0027t know what it does...",
+      "StartLine": 44,
+      "EndLine": 50
+    },
+    {
+      "Id": 47,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Net.Personal\\Net.Bluetooth.BlueZ\\BluezL2capEndPoint.cs",
+      "Line": 49,
+      "Text": "} else if (serverEP.Port \u003E BluetoothEndPoint.MaxScn PSM!!) {",
+      "Context": "            // Win32 uses -1 for \u0027auto assign\u0027 but BlueZ uses 0.\r\n            if (serverEP.Port == -1) { // TODO ! Test on L2CAP\r\n                port = 0;\r\n                //TODO } else if (serverEP.Port \u003E BluetoothEndPoint.MaxScn PSM!!) {\r\n                //    // BlueZ doesn\u0027t complain in this case!  Do\u0027t know what it does...\r\n                //    throw new SocketException((int)SocketError.AddressNotAvailable);\r\n            } else {",
+      "StartLine": 46,
+      "EndLine": 52
+    },
+    {
+      "Id": 48,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Net.Personal\\Net.Bluetooth.BlueZ\\BluezRadio.cs",
+      "Line": 1,
+      "Text": "---------------------------------------------REMOVE ALL OTHER CHANGES AND COMMIT Name PROPERTY CHANGES.",
+      "Context": "//TODO ---------------------------------------------REMOVE ALL OTHER CHANGES AND COMMIT Name PROPERTY CHANGES.\r\n// 32feet.NET - Personal Area Networking for .NET\r\n//\r\n// InTheHand.Net.Bluetooth.BlueZ.BluezRadio",
+      "StartLine": 1,
+      "EndLine": 4
+    },
+    {
+      "Id": 49,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Net.Personal\\Net.Bluetooth.BlueZ\\BluezRfcommEndPoint.cs",
+      "Line": 43,
+      "Text": "! Test on L2CAP",
+      "Context": "        {\r\n            int port;\r\n            // Win32 uses -1 for \u0027auto assign\u0027 but BlueZ uses 0.\r\n            if (serverEP.Port == -1) { // TODO ! Test on L2CAP\r\n                port = 0;\r\n                //TODO } else if (serverEP.Port \u003E BluetoothEndPoint.MaxScn PSM!!) {\r\n                //    // BlueZ doesn\u0027t complain in this case!  Do\u0027t know what it does...",
+      "StartLine": 40,
+      "EndLine": 46
+    },
+    {
+      "Id": 50,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Net.Personal\\Net.Bluetooth.BlueZ\\BluezRfcommEndPoint.cs",
+      "Line": 45,
+      "Text": "} else if (serverEP.Port \u003E BluetoothEndPoint.MaxScn PSM!!) {",
+      "Context": "            // Win32 uses -1 for \u0027auto assign\u0027 but BlueZ uses 0.\r\n            if (serverEP.Port == -1) { // TODO ! Test on L2CAP\r\n                port = 0;\r\n                //TODO } else if (serverEP.Port \u003E BluetoothEndPoint.MaxScn PSM!!) {\r\n                //    // BlueZ doesn\u0027t complain in this case!  Do\u0027t know what it does...\r\n                //    throw new SocketException((int)SocketError.AddressNotAvailable);\r\n            } else {",
+      "StartLine": 42,
+      "EndLine": 48
+    },
+    {
+      "Id": 51,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Net.Personal\\Net.Bluetooth.Factory\\CommonBluetoothInquiry.cs",
+      "Line": 256,
+      "Text": "? InquiryTimeout_Runner: If power resumed then restart the timeout",
+      "Context": "            bool completed = args._ar.AsyncWaitHandle.WaitOne(args.InquiryLengthAsMiliseconds(), false);\r\n            if (completed)\r\n                return;\r\n            // TODO ? InquiryTimeout_Runner: If power resumed then restart the timeout\r\n            lock (_lockInquiry) {\r\n                if (args._ar.IsCompleted) // It won the race to enter the lock.\r\n                    return;",
+      "StartLine": 253,
+      "EndLine": 259
+    },
+    {
+      "Id": 52,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Net.Personal\\Net.Bluetooth.Factory\\CommonBluetoothListener.cs",
+      "Line": 497,
+      "Text": "! arSac.SetAsCompleted(port._error, true);",
+      "Context": "                    // Just complete the port as before, lets do some more testing\r\n                    // before we re-raise the error.\r\n                    Debug.Fail(\u0022BABC should raise port._error: \u0022 \u002B port._error);\r\n                    //TODO ! arSac.SetAsCompleted(port._error, true);\r\n                    arSac.SetAsCompleted(port._port, true);\r\n                } else {\r\n                    arSac.SetAsCompleted(port._port, true);",
+      "StartLine": 494,
+      "EndLine": 500
+    },
+    {
+      "Id": 53,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Net.Personal\\Net.Bluetooth.Factory\\CommonBluetoothListener.cs",
+      "Line": 542,
+      "Text": "(Active check?)",
+      "Context": "\r\n        public BluetoothEndPoint LocalEndPoint\r\n        {\r\n            get { return m_liveLocalEP; } // TODO (Active check?)\r\n        }\r\n\r\n        public ServiceClass ServiceClass",
+      "StartLine": 539,
+      "EndLine": 545
+    },
+    {
+      "Id": 54,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Net.Personal\\Net.Bluetooth.Factory\\CommonBluetoothListener.cs",
+      "Line": 556,
+      "Text": "Test me, was: (m_sdpService != null)",
+      "Context": "            get { return m_serviceName; }\r\n            set\r\n            {\r\n                if (m_ServiceRecordAdded) { // TODO Test me, was: (m_sdpService != null)\r\n                    throw new InvalidOperationException(\u0022Can not change ServiceName when started.\u0022);\r\n                }\r\n                if (m_manualServiceRecord) {",
+      "StartLine": 553,
+      "EndLine": 559
+    },
+    {
+      "Id": 55,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Net.Personal\\Net.Bluetooth.Factory\\CommonDiscoveryBluetoothClient.cs",
+      "Line": 40,
+      "Text": "Abort/Disallow device discovery",
+      "Context": "\r\n        protected virtual void Dispose(bool disposing)\r\n        {\r\n            // TODO Abort/Disallow device discovery\r\n        }\r\n\r\n        //----------------------------------------",
+      "StartLine": 37,
+      "EndLine": 43
+    },
+    {
+      "Id": 56,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Net.Personal\\Net.Bluetooth.Factory\\CommonRfcommStream.cs",
+      "Line": 69,
+      "Text": "?",
+      "Context": "        // so we should do the same.  So m_state reports the live state, and this\r\n        // property reports the user-visible connected state.\r\n        bool m_connected;\r\n        protected/*TODO?*/ object _lockKey = new object();\r\n        BluetoothAddress m_remoteAddress;\r\n        // Connect\r\n        BluetoothAddress m_addressToConnect;",
+      "StartLine": 66,
+      "EndLine": 72
+    },
+    {
+      "Id": 57,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Net.Personal\\Net.Bluetooth.Factory\\CommonRfcommStream.cs",
+      "Line": 285,
+      "Text": "SetAsC on same thread (only on user/finalizer thread though).",
+      "Context": "                            }\r\n                        }//lock\r\n                        // Do we need to abort these when being Finalized? XXXXXXXXXXXXXXXXXX\r\n                        // TODO SetAsC on same thread (only on user/finalizer thread though).\r\n                        AbortReads_WithEof(readsToAbort);\r\n                        AbortWrites_AsPeerClose(writesToAbort);\r\n                        if (connectToAbort != null) {",
+      "StartLine": 282,
+      "EndLine": 288
+    },
+    {
+      "Id": 58,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Net.Personal\\Net.Bluetooth.Factory\\CommonRfcommStream.cs",
+      "Line": 695,
+      "Text": "!! Make this DoPortClose(disposing: true)",
+      "Context": "            // ports have been create\u0027d/OpenServer\u0027d, so close immmediately.\r\n            if (m_state_ != State.PeerDidClose) { // Don\u0027t know whether its ok to call twice...\r\n                // i.e. Debug.Assert(m_state_ == State.Connected);\r\n                // TODO !! Make this DoPortClose(disposing: true)\r\n                //   Was mistakenly set to false at first use in r62686.\r\n                DoPortClose(false);\r\n            }",
+      "StartLine": 692,
+      "EndLine": 698
+    },
+    {
+      "Id": 59,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Net.Personal\\Net.Bluetooth.Factory\\CommonRfcommStream.cs",
+      "Line": 799,
+      "Text": "Check high-water mark and set SetFlowControl.",
+      "Context": "                m_receivedData.Enqueue(buffer);\r\n                System.Diagnostics.Debug.Assert(m_amountInReadBuffers \u003E= 0);\r\n                m_amountInReadBuffers \u002B= buffer.Length;\r\n                // TODO Check high-water mark and set SetFlowControl.\r\n            }//lock\r\n            // Free any waiting reads.\r\n            int readLen;",
+      "StartLine": 796,
+      "EndLine": 802
+    },
+    {
+      "Id": 60,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Net.Personal\\Net.Bluetooth.Factory\\CommonRfcommStream.cs",
+      "Line": 851,
+      "Text": "Check low-water mark and clear SetFlowControl",
+      "Context": "            }\r\n            m_amountInReadBuffers -= returnedLen;\r\n            System.Diagnostics.Debug.Assert(m_amountInReadBuffers \u003E= 0, \u0022m_amountInReadBuffers: \u0022 \u002B m_amountInReadBuffers);\r\n            // TODO Check low-water mark and clear SetFlowControl\r\n            return returnedLen;\r\n        }\r\n",
+      "StartLine": 848,
+      "EndLine": 854
+    },
+    {
+      "Id": 61,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Net.Personal\\Net.Bluetooth.Factory\\CommonRfcommStream.cs",
+      "Line": 866,
+      "Text": "Add parameter checking",
+      "Context": "\r\n        public override int Read(byte[] buffer, int offset, int count)\r\n        {\r\n            // TODO Add parameter checking\r\n            EnsureOpenForRead();\r\n            IAsyncResult ar;\r\n            lock (_lockKey) {",
+      "StartLine": 863,
+      "EndLine": 869
+    },
+    {
+      "Id": 62,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Net.Personal\\Net.Bluetooth.Factory\\CommonRfcommStream.cs",
+      "Line": 889,
+      "Text": "Add parameter checking",
+      "Context": "\r\n        public override IAsyncResult BeginRead(byte[] buffer, int offset, int count, AsyncCallback callback, object state)\r\n        {\r\n            // TODO Add parameter checking\r\n            EnsureOpenForRead();\r\n            AsyncResult\u003Cint, BeginReadParameters\u003E sacAr; // Call SetAsCompleted outside the lock.\r\n            int readLen;",
+      "StartLine": 886,
+      "EndLine": 892
+    },
+    {
+      "Id": 63,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Net.Personal\\Net.Bluetooth.Factory\\CommonRfcommStream.cs",
+      "Line": 1115,
+      "Text": "(?Use distinct errors for different abort reasons network/timeout/radio off).",
+      "Context": "            m_arWriteQueue.Clear();\r\n        }\r\n\r\n        // TODO (?Use distinct errors for different abort reasons network/timeout/radio off).\r\n        void AbortWrites_AsPeerClose(IList\u003CWriteAsyncResult\u003E all)\r\n        {\r\n            foreach (WriteAsyncResult ar in all) {",
+      "StartLine": 1112,
+      "EndLine": 1118
+    },
+    {
+      "Id": 64,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Net.Personal\\Net.Bluetooth.Factory\\IBluetoothRadio.cs",
+      "Line": 22,
+      "Text": "",
+      "Context": "        RadioMode Mode { get; set; }\r\n        //\r\n        RadioModes Modes { get; }\r\n        //TODO\r\n        void SetMode(bool? connectable, bool? discoverable);\r\n        //\r\n        string Name { get; set; }",
+      "StartLine": 19,
+      "EndLine": 25
+    },
+    {
+      "Id": 65,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Net.Personal\\Net.Bluetooth.Msft\\BTH_LOCAL_VERSION.cs",
+      "Line": 27,
+      "Text": "Actually is the BTH_LOCAL_VERSION class entirely unused and should be removed?",
+      "Context": "\t\t\treturn new BluetoothVersion(hci_version, hci_revision, lmp_version, lmp_subversion, manufacturer, lmp_features);\r\n\t\t}\r\n\r\n        // TODO Actually is the BTH_LOCAL_VERSION class entirely unused and should be removed?\r\n        // Fake #ctor to stop CFv1 compiler warnings.\r\n        private BTH_LOCAL_VERSION(double fakeCtorToStopCf1CompilerWarnings)\r\n        {",
+      "StartLine": 24,
+      "EndLine": 30
+    },
+    {
+      "Id": 66,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Net.Personal\\Net.Bluetooth.Msft\\SocketBluetoothClient.cs",
+      "Line": 383,
+      "Text": "?Change \u0022while(...maxDevices)\u0022 usage on WIN32?",
+      "Context": "            hBlob.Free();\r\n            hBib.Free();\r\n\r\n            // TODO ?Change \u0022while(...maxDevices)\u0022 usage on WIN32?\r\n            while (discoveredDevices \u003C maxDevices \u0026\u0026 lookupresult != -1) {\r\n                markTime(\u0022Next\u0022);\r\n#if NETCF",
+      "StartLine": 380,
+      "EndLine": 386
+    },
+    {
+      "Id": 67,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Net.Personal\\Net.Bluetooth.Msft\\SocketBluetoothClient.cs",
+      "Line": 1067,
+      "Text": "??? m_optionHelper.Dispose();",
+      "Context": "                            this.Client = null;\r\n                        }\r\n                    }\r\n                    // TODO ??? m_optionHelper.Dispose();\r\n                }\r\n\r\n                cleanedUp = true;",
+      "StartLine": 1064,
+      "EndLine": 1070
+    },
+    {
+      "Id": 68,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Net.Personal\\Net.Bluetooth.Msft\\WindowsBluetoothSecurity.cs",
+      "Line": 144,
+      "Text": "PairRequest XmlDocs for XP and CE pre 5.0.",
+      "Context": "\r\n\r\n        #region Pair Request\r\n        //TODO PairRequest XmlDocs for XP and CE pre 5.0.\r\n        /// \u003Csummary\u003E\r\n        /// Intiates pairing for a remote device.\r\n        /// \u003C/summary\u003E",
+      "StartLine": 141,
+      "EndLine": 147
+    },
+    {
+      "Id": 69,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Net.Personal\\Net.Bluetooth.StonestreetOne\\BluetopiaDeviceInfo.cs",
+      "Line": 127,
+      "Text": "re-read paired, connected, etc...",
+      "Context": "        {\r\n            _cachedName = null;\r\n            _hasRealName = false;\r\n            // TODO re-read paired, connected, etc...\r\n        }\r\n\r\n        //----",
+      "StartLine": 124,
+      "EndLine": 130
+    },
+    {
+      "Id": 70,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Net.Personal\\Net.Bluetooth.StonestreetOne\\BluetopiaFactory.cs",
+      "Line": 304,
+      "Text": "ThreadPool??? -- need to copy first if so.",
+      "Context": "                if (GAP_Event_Data.Event_Data_Type == StackConsts.GAP_Event_Type.Inquiry_Entry_Result) {\r\n                    gapInquiryEntryEventData = (Structs.GAP_Inquiry_Entry_Event_Data)Marshal.PtrToStructure(\r\n                        GAP_Event_Data.pData, typeof(Structs.GAP_Inquiry_Entry_Event_Data));\r\n                    // TODO ThreadPool??? -- need to copy first if so.\r\n                    HandleInquiryResultInd(gapInquiryEntryEventData);\r\n                } else {\r\n                    gapInquiryEventData = (Structs.GAP_Inquiry_Event_Data)Marshal.PtrToStructure(",
+      "StartLine": 301,
+      "EndLine": 307
+    },
+    {
+      "Id": 71,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Net.Personal\\Net.Bluetooth.StonestreetOne\\BluetopiaFactory.cs",
+      "Line": 309,
+      "Text": "ThreadPool??? -- need to copy first if so.",
+      "Context": "                } else {\r\n                    gapInquiryEventData = (Structs.GAP_Inquiry_Event_Data)Marshal.PtrToStructure(\r\n                        GAP_Event_Data.pData, typeof(Structs.GAP_Inquiry_Event_Data));\r\n                    // TODO ThreadPool??? -- need to copy first if so.\r\n                    HandleInquiryCompleteInd(gapInquiryEventData);\r\n                }\r\n            }",
+      "StartLine": 306,
+      "EndLine": 312
+    },
+    {
+      "Id": 72,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Net.Personal\\Net.Bluetooth.StonestreetOne\\BluetopiaFactory.cs",
+      "Line": 487,
+      "Text": "ThreadPool??? but need to marshal data._Remote_Name first.",
+      "Context": "            if (data._Remote_Name_Status != 0) {\r\n                return;\r\n            }\r\n            // TODO ThreadPool??? but need to marshal data._Remote_Name first.\r\n            List\u003CBluetopiaDeviceInfo\u003E queryList;\r\n            lock (_lockDevices) {\r\n                var got = _nameQueryList.TryGetValue(addr, out queryList);",
+      "StartLine": 484,
+      "EndLine": 490
+    },
+    {
+      "Id": 73,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Net.Personal\\Net.Bluetooth.StonestreetOne\\BluetopiaListener.cs",
+      "Line": 90,
+      "Text": "move to base class.  Maybe also make \u0027virtual\u0027 AddSimpleServiceRecord method.",
+      "Context": "            AddCustomServiceRecord(ref fullServiceRecord, livePort);\r\n        }\r\n\r\n        //TODO move to base class.  Maybe also make \u0027virtual\u0027 AddSimpleServiceRecord method.\r\n        static ServiceRecord CreateSimpleServiceRecord(Guid serviceClass, string serviceName)\r\n        {\r\n            ServiceRecordBuilder bldr = new ServiceRecordBuilder();",
+      "StartLine": 87,
+      "EndLine": 93
+    },
+    {
+      "Id": 74,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Net.Personal\\Net.Bluetooth.StonestreetOne\\BluetopiaPacketDebug.cs",
+      "Line": 205,
+      "Text": "write the correct maximum snapshot length.",
+      "Context": "        //    0x04,0, //  -\u0022-\r\n        //    0,0,0,0, // thiszone -- we\u0027ll use UTC\r\n        //    0,0,0,0, // sigfigs -- not used\r\n        //    0xFF,0xFF,0,0, // TODO write the correct maximum snapshot length.\r\n        //    // http://www.tcpdump.org/linktypes.html\r\n        //    //LINKTYPE_BLUETOOTH_HCI_H4 187 DLT_BLUETOOTH_HCI_H4 Bluetooth HCI UART transport layer; the frame contains an HCI packet indicator byte, as specified by Volume 4, part A of the Core Version 4.0 of the Bluetooth specifications, followed by an HCI packet of the specified packet type, as specified by Volume 2, Part E of the same document.  \r\n        //    0xBB,0,0,0, // LINKTYPE_BLUETOOTH_HCI_H4 = 187 = 0xBB",
+      "StartLine": 202,
+      "EndLine": 208
+    },
+    {
+      "Id": 75,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Net.Personal\\Net.Bluetooth.StonestreetOne\\BluetopiaRfcommStream.cs",
+      "Line": 342,
+      "Text": "OK to do SPP_Data_Read in callback???!!!!",
+      "Context": "\r\n        private void HandleEventRead(Structs.SPP_Event_Data eventData)\r\n        {\r\n            // TODO OK to do SPP_Data_Read in callback???!!!!\r\n            var data = (Structs.SPP_Data_Indication_Data)\r\n                Marshal.PtrToStructure(eventData.pEventData,\r\n                    typeof(Structs.SPP_Data_Indication_Data));",
+      "StartLine": 339,
+      "EndLine": 345
+    },
+    {
+      "Id": 76,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Net.Personal\\Net.Bluetooth.StonestreetOne\\BluetopiaSecurity.cs",
+      "Line": 124,
+      "Text": "null PIN",
+      "Context": "        public bool PairRequest(BluetoothAddress device, string pin)\r\n        {\r\n            // Verify and store the pin\r\n            // TODO null PIN\r\n            PinPairItem pairItem = SetPinPairItem_willLock(device, pin);\r\n            // Add event etc.\r\n            ManualResetEvent waitComplete;",
+      "StartLine": 121,
+      "EndLine": 127
+    },
+    {
+      "Id": 77,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Net.Personal\\Net.Bluetooth.StonestreetOne\\BluetopiaUtils.cs",
+      "Line": 76,
+      "Text": "! Match BlueSoleil error codes to SocketExceptions.",
+      "Context": "            SocketError err = SocketError.NotSocket;\r\n\r\n            switch (ret) {\r\n                // TODO ! Match BlueSoleil error codes to SocketExceptions.\r\n                // Note need different errors for GetServiceRecords, handle here or in GSR itself?\r\n                case BluetopiaError.INVALID_PARAMETER:\r\n                case BluetopiaError.INVALID_BLUETOOTH_STACK_ID:",
+      "StartLine": 73,
+      "EndLine": 79
+    },
+    {
+      "Id": 78,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Net.Personal\\Net.Bluetooth.StonestreetOne\\NativeMethods.cs",
+      "Line": 76,
+      "Text": "[Obsolete(\u0022GAP_Query_Remote_Device_Name_Ex\u0022)]",
+      "Context": "\r\n        [SuppressMessage(\u0022Microsoft.Performance\u0022, \u0022CA1811:AvoidUncalledPrivateCode\u0022)]\r\n        [DllImport(LibraryName)]\r\n        // TODO: [Obsolete(\u0022GAP_Query_Remote_Device_Name_Ex\u0022)]\r\n        internal static extern BluetopiaError HCI_Remote_Name_Request(\r\n            uint BluetoothStackID, BD_ADDR_BY_VALUE BD_ADDR,\r\n            byte Page_Scan_Repetition_Mode, byte Page_Scan_Mode, ushort Clock_Offset,",
+      "StartLine": 73,
+      "EndLine": 79
+    },
+    {
+      "Id": 79,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Net.Personal\\Net.Bluetooth.StonestreetOne\\Structs.cs",
+      "Line": 671,
+      "Text": "SPP_SDP_Service_Record: Delete memory if failure in initialisation...",
+      "Context": "                // so we have to marshal it ourselves.\r\n                var so = Marshal.SizeOf(typeof(SDP_UUID_Entry));\r\n                var pUuids = Marshal.AllocHGlobal(so * SDPUUIDEntries.Length);\r\n                // TODO SPP_SDP_Service_Record: Delete memory if failure in initialisation...\r\n                var pDst = pUuids;\r\n                for (int i = 0; i \u003C SDPUUIDEntries.Length; \u002B\u002Bi) {\r\n                    Marshal.StructureToPtr(SDPUUIDEntries[i], pDst, false);",
+      "StartLine": 668,
+      "EndLine": 674
+    },
+    {
+      "Id": 80,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Net.Personal\\Net.Bluetooth.StonestreetOne\\Structs.cs",
+      "Line": 963,
+      "Text": "union",
+      "Context": "            internal byte FakeAtUnionPositionD;\r\n            internal byte FakeAtUnionPositionE;\r\n            internal byte FakeAtUnionPositionF;\r\n            //TODO union\r\n            //{\r\n            //   Byte_t                         UnsignedInteger1Byte;\r\n            //   Word_t                         UnsignedInteger2Bytes;",
+      "StartLine": 960,
+      "EndLine": 966
+    },
+    {
+      "Id": 81,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Net.Personal\\Net.Bluetooth.Widcomm\\L2CapPort.cs",
+      "Line": 143,
+      "Text": "Presumably this is allowed on the Widcomm thread??",
+      "Context": "\r\n        public void Accept()\r\n        {\r\n            // TODO Presumably this is allowed on the Widcomm thread??\r\n            bool success = WidcommL2CapClient.NativeMethods.L2CapConn_Accept(m_pPort);\r\n            Debug.Assert(success, \u0022L2CapConn_Accept fail.\u0022);\r\n        }",
+      "StartLine": 140,
+      "EndLine": 146
+    },
+    {
+      "Id": 82,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Net.Personal\\Net.Bluetooth.Widcomm\\WidcommBluetoothDeviceInfo.cs",
+      "Line": 194,
+      "Text": "Can use CBtIf::IsConnected to update this.",
+      "Context": "            //m_valid = false;\r\n            // Seems no way to read just the device name.  Read from Registry at least?\r\n            m_cachedName = null;\r\n            // TODO Can use CBtIf::IsConnected to update this.\r\n            // m_remDevInfo.b_connected = ...\r\n        }\r\n",
+      "StartLine": 191,
+      "EndLine": 197
+    },
+    {
+      "Id": 83,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Net.Personal\\Net.Bluetooth.Widcomm\\WidcommBluetoothDeviceInfo.cs",
+      "Line": 283,
+      "Text": "throw new NotSupportedException(\u0022Should be called on BDI wrapper class.\u0022);",
+      "Context": "        public override bool Equals(object obj)\r\n        {\r\n            Debug.Fail(\u0022Who\u0027s calling Equals on IBdi?!\u0022);\r\n            //TODO throw new NotSupportedException(\u0022Should be called on BDI wrapper class.\u0022);\r\n            return base.Equals(obj);\r\n        }\r\n",
+      "StartLine": 280,
+      "EndLine": 286
+    },
+    {
+      "Id": 84,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Net.Personal\\Net.Bluetooth.Widcomm\\WidcommBluetoothListener.cs",
+      "Line": 92,
+      "Text": "(Remove this before release).",
+      "Context": "            Debug.Assert(IsDisposed, \u0022NOT IsDisposed, but just set it so!\u0022);\r\n            if (rfCommIf == null) {\r\n                //Debug.Fail(\u0022WidcommBluetoothListener not started (disposing: \u0022 \u002B\r\n                //    disposing \u002B \u0022).\u0022); // TODO (Remove this before release).\r\n                return;\r\n            }\r\n            rfCommIf.Dispose(disposing);",
+      "StartLine": 89,
+      "EndLine": 95
+    },
+    {
+      "Id": 85,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Net.Personal\\Net.Bluetooth.Widcomm\\WidcommBtIf.cs",
+      "Line": 737,
+      "Text": "should be ASCII??",
+      "Context": "            byte[] pinUtf8;\r\n            byte[] pinUtf16; // As seen used in WM sample with CString::GetBuffer().\r\n            if (passphrase != null) {\r\n                // TODO should be ASCII??\r\n                pinUtf8 = Encoding.UTF8.GetBytes(passphrase \u002B \u0022\\0\u0022);\r\n                pinUtf16 = Encoding.Unicode.GetBytes(passphrase \u002B \u0022\\0\u0022);\r\n            } else {",
+      "StartLine": 734,
+      "EndLine": 740
+    },
+    {
+      "Id": 86,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Net.Personal\\Net.Bluetooth.Widcomm\\WidcommL2CapClient.cs",
+      "Line": 193,
+      "Text": "change to byte[]",
+      "Context": "            [DllImport(WidcommNativeBits.WidcommDll)]\r\n            [return: MarshalAs(UnmanagedType.Bool)]\r\n            internal static extern bool L2CapIf_SetSecurityLevel(PL2CapIf pObj,\r\n                // TODO change to byte[]\r\n                string p_service_name, BTM_SEC security_level,\r\n                [MarshalAs(UnmanagedType.Bool)] bool is_server);\r\n            [DllImport(WidcommNativeBits.WidcommDll)]",
+      "StartLine": 190,
+      "EndLine": 196
+    },
+    {
+      "Id": 87,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Net.Personal\\Net.Bluetooth.Widcomm\\WidcommL2CapListener.cs",
+      "Line": 52,
+      "Text": "if (bep.Port \u003C BluetoothEndPoint.MinPsm || bep.Port \u003E BluetoothEndPoint.MaxPsm)",
+      "Context": "        //----\r\n        protected override void VerifyPortIsInRange(BluetoothEndPoint bep)\r\n        {\r\n            //TODO if (bep.Port \u003C BluetoothEndPoint.MinPsm || bep.Port \u003E BluetoothEndPoint.MaxPsm)\r\n            //    throw new ArgumentOutOfRangeException(\u0022bep\u0022, \u0022Channel Number must be in the range xxx1 to xxx30.\u0022);\r\n        }\r\n",
+      "StartLine": 49,
+      "EndLine": 55
+    },
+    {
+      "Id": 88,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Net.Personal\\Net.Bluetooth.Widcomm\\WidcommL2CapListener.cs",
+      "Line": 111,
+      "Text": "(Remove this before release).",
+      "Context": "            Debug.Assert(IsDisposed, \u0022NOT IsDisposed, but just set it so!\u0022);\r\n            if (rfCommIf == null) {\r\n                //Debug.Fail(\u0022WidcommBluetoothListener not started (disposing: \u0022 \u002B\r\n                //    disposing \u002B \u0022).\u0022); // TODO (Remove this before release).\r\n                return;\r\n            }\r\n            // HACK !! skipping l2capif.Dispose/Destroy/CL2CapIf.Destroy !!\u0022);",
+      "StartLine": 108,
+      "EndLine": 114
+    },
+    {
+      "Id": 89,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Net.Personal\\Net.Bluetooth.Widcomm\\WidcommPlaying.cs",
+      "Line": 75,
+      "Text": "(Remove this manual way after some time)",
+      "Context": "        public WidcommPlaying()\r\n        {\r\n            var f2 = BluetoothFactory.GetTheFactoryOfTypeOrDefault\u003CWidcommBluetoothFactory\u003E();\r\n            // TODO (Remove this manual way after some time)\r\n            foreach (BluetoothFactory f in BluetoothFactory.Factories) {\r\n                WidcommBluetoothFactory wf = f as WidcommBluetoothFactory;\r\n                if (wf != null) {",
+      "StartLine": 72,
+      "EndLine": 78
+    },
+    {
+      "Id": 90,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Net.Personal\\Net.Bluetooth.Widcomm\\WidcommPortSingleThreader.cs",
+      "Line": 57,
+      "Text": "?if (_ended) throw new InvalidOperationException(\u0022Not running!\u0022);",
+      "Context": "                Debug.Assert(Thread.CurrentThread != m_thread);\r\n            }\r\n            command.SetRunner(this);\r\n            //TODO ?if (_ended) throw new InvalidOperationException(\u0022Not running!\u0022);\r\n            lock (m_actions) {\r\n                m_actions.Enqueue(command);\r\n#if NETCF",
+      "StartLine": 54,
+      "EndLine": 60
+    },
+    {
+      "Id": 91,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Net.Personal\\Net.Bluetooth.Widcomm\\WidcommPortSingleThreader.cs",
+      "Line": 136,
+      "Text": "Pool ManualResetEvent instances in WidcommPortSingleThreader.",
+      "Context": "\r\n        internal abstract class StCommand\r\n        {\r\n            // TODO Pool ManualResetEvent instances in WidcommPortSingleThreader.\r\n            ManualResetEvent _complete = new ManualResetEvent(false);\r\n            Exception _error;\r\n            WidcommPortSingleThreader _runner;",
+      "StartLine": 133,
+      "EndLine": 139
+    },
+    {
+      "Id": 92,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Net.Personal\\Net.Bluetooth.Widcomm\\WidcommRfcommStream.cs",
+      "Line": 25,
+      "Text": "! Make \u0027sealed\u0027 WidcommRfcommStream",
+      "Context": "\r\nnamespace InTheHand.Net.Bluetooth.Widcomm\r\n{\r\n    // TODO ! Make \u0027sealed\u0027 WidcommRfcommStream\r\n    /*\r\n     * 1. Rename WidcommRfcommStream to WidcommRfcommStreamBase\r\n     * 2. Recompile including Tests!",
+      "StartLine": 22,
+      "EndLine": 28
+    },
+    {
+      "Id": 93,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Net.Personal\\Net.Bluetooth.Widcomm\\WidcommRfcommStream.cs",
+      "Line": 375,
+      "Text": "Destroy old port!",
+      "Context": "                    Debug.Assert(addressToConnect != null, \u0022addressToConnect != null\u0022);\r\n                    bool didPair = Bond(addressToConnect, passcodeToTry);\r\n                    if (didPair) {\r\n                        //TODO Destroy old port!\r\n                        SetPort(m_factory.GetWidcommRfcommPort());\r\n                        PORT_RETURN_CODE ret = m_port.OpenClient(ocScn, WidcommUtils.FromBluetoothAddress(addressToConnect));\r\n                        Utils.MiscUtils.Trace_WriteLine(\u0022OpenClient/AB ret: {0}=0x{0:X}\u0022, ret);",
+      "StartLine": 372,
+      "EndLine": 378
+    },
+    {
+      "Id": 94,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Net.Personal\\Net.Bluetooth.Widcomm\\WidcommRfcommStream.cs",
+      "Line": 413,
+      "Text": "? BOND_RETURN_CODE.FAIL -\u003E Report this in the exception?",
+      "Context": "                case BOND_RETURN_CODE.SUCCESS:\r\n                    return true;\r\n                case BOND_RETURN_CODE.FAIL:\r\n                    // TODO ? BOND_RETURN_CODE.FAIL -\u003E Report this in the exception?\r\n                    return false;\r\n                case BOND_RETURN_CODE.ALREADY_BONDED:\r\n                    // (BTW:\u0022maintained for compatibility\u0022)",
+      "StartLine": 410,
+      "EndLine": 416
+    },
+    {
+      "Id": 95,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Net.Personal\\Net.Bluetooth.Widcomm\\WidcommRfcommStream.cs",
+      "Line": 422,
+      "Text": "? BOND_RETURN_CODE.BAD_PARAMETER -\u003E Report this in the exception?",
+      "Context": "                    // What is this??\r\n                    return false;\r\n                case BOND_RETURN_CODE.BAD_PARAMETER:\r\n                    // TODO ? BOND_RETURN_CODE.BAD_PARAMETER -\u003E Report this in the exception?\r\n                    return false;\r\n                case BOND_RETURN_CODE.NO_BT_SERVER:\r\n                default:",
+      "StartLine": 419,
+      "EndLine": 425
+    },
+    {
+      "Id": 96,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Net.Personal\\Net.Bluetooth.Widcomm\\WidcommSppClient.cs",
+      "Line": 154,
+      "Text": "SyncCtx.Post",
+      "Context": "                    default:\r\n                        break;\r\n                }\r\n                // TODO SyncCtx.Post\r\n                ThreadPool.QueueUserWorkItem(Event_Runner,\r\n                    new PortStatusChangedEventArgs(\r\n                        state == SPP_STATE_CODE.CONNECTED, _comPortName, _addr));",
+      "StartLine": 151,
+      "EndLine": 157
+    },
+    {
+      "Id": 97,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Net.Personal\\Net.Bluetooth.Widcomm\\WidcommSppClient.cs",
+      "Line": 204,
+      "Text": "Move these into the native-event handler.",
+      "Context": "                    WidcommSppSocketExceptions.SocketError_Misc,\r\n                    \u0022CreatePort did not complete (cpn).\u0022);\r\n            //\r\n            // TODO Move these into the native-event handler.\r\n            //string comPort = MakePortName(_statusComPort.Value);\r\n            //_comNum = _statusComPort.Value;\r\n            //_comPortName = comPort;",
+      "StartLine": 201,
+      "EndLine": 207
+    },
+    {
+      "Id": 98,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Net.Personal\\Net.Bluetooth.Widcomm\\WidcommStBtIf.cs",
+      "Line": 162,
+      "Text": "implement me!!! SetDeviceConnectableDiscoverable",
+      "Context": "\r\n        public void SetDeviceConnectableDiscoverable(bool connectable, bool forPairedOnly, bool discoverable)\r\n        {\r\n            //TODO implement me!!! SetDeviceConnectableDiscoverable\r\n            //Debug.Fail(\u0022implement me!!!\u0022);\r\n            _child.SetDeviceConnectableDiscoverable(connectable, forPairedOnly, discoverable);\r\n        }",
+      "StartLine": 159,
+      "EndLine": 165
+    },
+    {
+      "Id": 99,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Net.Personal\\Net.Bluetooth_Sdp2\\LanguageBaseItem.cs",
+      "Line": 364,
+      "Text": "(( ?IETF EncodingId as enum ))",
+      "Context": "        /// \u003C/summary\u003E\r\n        public ServiceAttributeId AttributeIdBase { get { return m_baseAttrId; } }\r\n\r\n        //TODO (( ?IETF EncodingId as enum ))\r\n        /// \u003Csummary\u003E\r\n        /// Get the IETF Charset identifier for this language.\r\n        /// \u003C/summary\u003E",
+      "StartLine": 361,
+      "EndLine": 367
+    },
+    {
+      "Id": 100,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Net.Personal\\Net.Bluetooth_Sdp2\\LanguageBaseItem.cs",
+      "Line": 457,
+      "Text": "LanguageBaseItem.GetEncoding--NotImplementedException rather than NotSupportedException?",
+      "Context": "                    return enc;\r\n                }\r\n            }\r\n            //TODO LanguageBaseItem.GetEncoding--NotImplementedException rather than NotSupportedException?\r\n            throw new NotSupportedException(\r\n                String.Format(System.Globalization.CultureInfo.InvariantCulture,\r\n                    ErrorMsgFormatUnrecognizedEncodingId,",
+      "StartLine": 454,
+      "EndLine": 460
+    },
+    {
+      "Id": 101,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Net.Personal\\Net.Bluetooth_Sdp2\\MapServiceClassToAttributeIdList.cs",
+      "Line": 73,
+      "Text": "((GetServiceClassSpecificAttributeIdEnumDefiningType--foreach (ServiceElement curIdElem in idElements) {))",
+      "Context": "                goto InvalidRecord;\r\n            }\r\n            ServiceElement[] idElements = element.GetValueAsElementArray();\r\n            //TODO ((GetServiceClassSpecificAttributeIdEnumDefiningType--foreach (ServiceElement curIdElem in idElements) {))\r\n            if (idElements.Length != 0) {\r\n                ServiceElement curIdElem = idElements[0];\r\n                Type enumType = GetAttributeIdEnumType(curIdElem);",
+      "StartLine": 70,
+      "EndLine": 76
+    },
+    {
+      "Id": 102,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Net.Personal\\Net.Bluetooth_Sdp2\\ServiceElement.cs",
+      "Line": 731,
+      "Text": "((Could have GetValueAsUuid16/32. Check subtype, but convert to short form if is Bluetooth Based.))",
+      "Context": "            }\r\n        }\r\n\r\n        //TODO ((Could have GetValueAsUuid16/32. Check subtype, but convert to short form if is Bluetooth Based.))\r\n\r\n        //------------------------\r\n",
+      "StartLine": 728,
+      "EndLine": 734
+    },
+    {
+      "Id": 103,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Net.Personal\\Net.Bluetooth_Sdp2\\ServiceRecord.cs",
+      "Line": 301,
+      "Text": "public void Add(ServiceAttributeId id, ServiceElement value)",
+      "Context": "        //    Add(unchecked((ServiceAttributeId)id), value);\r\n        //}\r\n\r\n        //TODO public void Add(ServiceAttributeId id, ServiceElement value)\r\n        //{\r\n        //    m_attributes.Add(new ServiceAttribute(id, value));\r\n        //}",
+      "StartLine": 298,
+      "EndLine": 304
+    },
+    {
+      "Id": 104,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Net.Personal\\Net.Bluetooth_Sdp2\\ServiceRecordCreator.cs",
+      "Line": 210,
+      "Text": "If the \u0027Guid\u0027 holds a \u0027Bluetooth-based\u0027 UUID, then should we write the short form?",
+      "Context": "                } else if (element.ElementType == ElementType.Uuid32) {\r\n                    WriteUInt32(element, (UInt32)element.Value, buf, ref offset, out totalLength);\r\n                } else {\r\n                    //TODO If the \u0027Guid\u0027 holds a \u0027Bluetooth-based\u0027 UUID, then should we write the short form?\r\n                    byte[] bytes;\r\n                    System.Diagnostics.Debug.Assert(element.ElementType == ElementType.Uuid128);\r\n                    Guid hostGuid = (Guid)element.Value;",
+      "StartLine": 207,
+      "EndLine": 213
+    },
+    {
+      "Id": 105,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Net.Personal\\Net.Bluetooth_Sdp2\\ServiceRecordHelper.cs",
+      "Line": 90,
+      "Text": "GetRfcommChannelElement(ServiceAttribute attr) Could be public -\u003E Tests!",
+      "Context": "            return null;\r\n        }\r\n\r\n        // TODO GetRfcommChannelElement(ServiceAttribute attr) Could be public -\u003E Tests!\r\n        internal static ServiceElement GetChannelElement(ServiceAttribute attr,\r\n            BluetoothProtocolDescriptorType proto,\r\n#if !V1",
+      "StartLine": 87,
+      "EndLine": 93
+    },
+    {
+      "Id": 106,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Net.Personal\\Net.Bluetooth_Sdp2\\ServiceRecordsParser.cs",
+      "Line": 80,
+      "Text": "((public AllowAnySizeForUnknownTypeDescriptorElements))",
+      "Context": "            get; set;\r\n        }\r\n\r\n        //TODO ((public AllowAnySizeForUnknownTypeDescriptorElements))      \r\n        //    bool AllowAnySizeForUnknownTypeDescriptorElements\r\n        //{\r\n        //    [System.Diagnostics.DebuggerStepThrough]",
+      "StartLine": 77,
+      "EndLine": 83
+    },
+    {
+      "Id": 107,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Net.Personal\\Net.Bluetooth_Sdp2\\ServiceRecordsParser.cs",
+      "Line": 188,
+      "Text": "Set the source bytes on the record in the case where they\u0027re offset in the buffer.",
+      "Context": "            ServiceRecord result = new ServiceRecord(children);\r\n            if (offset == 0) {\r\n                result.SetSourceBytes(buffer);\r\n                //TODO Set the source bytes on the record in the case where they\u0027re offset in the buffer.\r\n            }\r\n            return result;\r\n        }",
+      "StartLine": 185,
+      "EndLine": 191
+    },
+    {
+      "Id": 108,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Net.Personal\\Net.Bluetooth_Sdp2\\ServiceRecordsParser.cs",
+      "Line": 651,
+      "Text": "ParseContent ENDIAN!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!",
+      "Context": "            ElementTypeDescriptor etd, SizeIndex dbgSizeIndex,\r\n            int contentLength, int contentOffset)\r\n        {\r\n            //TODO ParseContent ENDIAN!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!\r\n            Debug.Assert(offset == 0, \u0022NOT offset == 0, is: \u0022 \u002B contentOffset);\r\n            Debug.Assert(length == buffer.Length, \u0022NOT length == buffer.Length...\u0022);\r\n            Debug.Assert(contentOffset == 0, \u0022NOT contentOffset == 0, is: \u0022 \u002B contentOffset);",
+      "StartLine": 648,
+      "EndLine": 654
+    },
+    {
+      "Id": 109,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Net.Personal\\Net.Bluetooth_Sdp2\\ServiceRecordsParser.cs",
+      "Line": 826,
+      "Text": "Make these swap to Host Order....???",
+      "Context": "            return ReadFieldUInt64(networkOrder, buffer, offset, length);\r\n        }\r\n\r\n        //TODO Make these swap to Host Order....???\r\n        private static byte[] ReadArray_Content(byte[] buffer, int offset, int length)\r\n        {\r\n            int contentOffset = 0;",
+      "StartLine": 823,
+      "EndLine": 829
+    },
+    {
+      "Id": 110,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Net.Personal\\Net.Bluetooth_Sdp2\\ServiceRecordUtilities.cs",
+      "Line": 330,
+      "Text": "(( DumpLanguageBaseAttributeIdList, use ParseListFromElementSequence ))",
+      "Context": "                if (id == AttributeIds.UniversalAttributeId.AdditionalProtocolDescriptorLists) {\r\n                    DumpAdditionalProtocolDescriptorLists(writer, 0, attr.Value);\r\n                }\r\n                //TODO (( DumpLanguageBaseAttributeIdList, use ParseListFromElementSequence ))\r\n                firstAttr = false;\r\n            }//for\r\n        }",
+      "StartLine": 327,
+      "EndLine": 333
+    },
+    {
+      "Id": 111,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Net.Personal\\Net.Bluetooth_Sdp2\\ServiceRecordUtilities.cs",
+      "Line": 597,
+      "Text": "! What exception thrown by UTF8Encoding on NETCF?",
+      "Context": "                    }\r\n                    writer.WriteLine(\u0022{0} (guessing UTF-8): \u0027{1}\u0027\u0022, element.ElementType, hack);\r\n                } catch (\r\n                    // TODO ! What exception thrown by UTF8Encoding on NETCF?\r\n#if ! WinCE\r\n                    System.Text.DecoderFallbackException\r\n#else",
+      "StartLine": 594,
+      "EndLine": 600
+    },
+    {
+      "Id": 112,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Net.Personal\\Net.Sockets\\BluetoothClient.cs",
+      "Line": 893,
+      "Text": "#if DEBUG",
+      "Context": "            //\r\n            foreach (IBluetoothDeviceInfo cur in knownDevices) {\r\n                bool debug_contains = false;\r\n                //TODO #if DEBUG\r\n                foreach (IBluetoothDeviceInfo curMerged in merged) {\r\n                    if (BluetoothDeviceInfo.EqualsIBDI(curMerged, cur)) {\r\n                        debug_contains = true;",
+      "StartLine": 890,
+      "EndLine": 896
+    },
+    {
+      "Id": 113,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Net.Personal\\Net.Sockets\\BluetoothDeviceInfo.cs",
+      "Line": 45,
+      "Text": "make this a throw",
+      "Context": "        //--------\r\n        internal void Merge(IBluetoothDeviceInfo other) // used by BluetoothClient.DiscoverDevicesMerge etc\r\n        {\r\n            // TODO make this a throw\r\n            Debug.Assert(this.DeviceAddress.Equals(other.DeviceAddress), \u0022diff.addresses!\u0022);\r\n            m_impl.Merge(other);\r\n        }",
+      "StartLine": 42,
+      "EndLine": 48
+    },
+    {
+      "Id": 114,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Net.Personal\\Net.Sockets\\BluetoothListener.cs",
+      "Line": 1022,
+      "Text": "????public void SetPin(string pin)",
+      "Context": "        ///// \u003C/summary\u003E\r\n        ///// \u003Cparam name=\u0022pin\u0022\u003EPIN which must be composed of 1 to 16 ASCII characters.\u003C/param\u003E\r\n        ///// \u003Cremarks\u003EAssigning null (Nothing in VB) or an empty String will revoke the PIN.\u003C/remarks\u003E\r\n        //TODO ????public void SetPin(string pin)\r\n        //{\r\n        //    m_impl.SetPin(pin);\r\n        //}",
+      "StartLine": 1019,
+      "EndLine": 1025
+    },
+    {
+      "Id": 115,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Net.Personal\\Utils\\PairStream.cs",
+      "Line": 102,
+      "Text": "PairStream override more?",
+      "Context": "            _out.EndWrite(asyncResult);\r\n        }\r\n\r\n        //TODO PairStream override more?\r\n    }\r\n}",
+      "StartLine": 99,
+      "EndLine": 104
+    },
+    {
+      "Id": 116,
+      "Type": "TODO",
+      "File": "Legacy\\ITH.Net.Personal.FX2.Tests\\MsftBt\\AuthEventArgsTests.cs",
+      "Line": 124,
+      "Text": "Test mutation protection",
+      "Context": "            } catch (ArgumentException) { }\r\n            Assert.AreEqual(null, e.Confirm);\r\n            //\r\n            // TODO Test mutation protection\r\n        }\r\n\r\n        [Test]",
+      "StartLine": 121,
+      "EndLine": 127
+    },
+    {
+      "Id": 117,
+      "Type": "TODO",
+      "File": "Legacy\\ITH.Net.Personal.FX2.Tests\\Sdp2\\RecordAccess.cs",
+      "Line": 55,
+      "Text": "((((test disabled for TryGetAttributeById)))",
+      "Context": "            //\r\n            Assert.IsFalse(record.Contains(UniversalAttributeId.ServiceRecordHandle));\r\n            //\r\n            //TODO ((((test disabled for TryGetAttributeById)))\r\n            //bool found = record.TryGetAttributeById(UniversalAttributeId.ServiceRecordHandle, out attr);\r\n            //Assert.IsFalse(found);\r\n            try {",
+      "StartLine": 52,
+      "EndLine": 58
+    },
+    {
+      "Id": 118,
+      "Type": "TODO",
+      "File": "Legacy\\ITH.Net.Personal.FX2.Tests\\Sdp2\\RecordAccess.cs",
+      "Line": 386,
+      "Text": "RecordAccess_MultipleItems: StringMultiLangs",
+      "Context": "            attr = record.GetAttributeById(UniversalAttributeId.ServiceRecordState);\r\n        }\r\n\r\n        //TODO RecordAccess_MultipleItems: StringMultiLangs\r\n\r\n    }//class\r\n",
+      "StartLine": 383,
+      "EndLine": 389
+    },
+    {
+      "Id": 119,
+      "Type": "TODO",
+      "File": "Legacy\\ITH.Net.Personal.FX2.Tests\\Sdp2\\SdpCreatorTests.cs",
+      "Line": 406,
+      "Text": "((public void OneInt64()",
+      "Context": "        }\r\n\r\n        //[Test]\r\n        //TODO ((public void OneInt64()\r\n        //{\r\n        //    byte[] buf = new byte[1024];\r\n        //    IList_ServiceAttribute attrs = new List_ServiceAttribute();",
+      "StartLine": 403,
+      "EndLine": 409
+    },
+    {
+      "Id": 120,
+      "Type": "TODO",
+      "File": "Legacy\\ITH.Net.Personal.FX2.Tests\\Sdp2\\ServiceRecordBuilderTests.cs",
+      "Line": 32,
+      "Text": "causes Dump to crash!!",
+      "Context": "        }\r\n\r\n\r\n        //TODO causes Dump to crash!!\r\n        //AttrId: 0x0004\r\n        //ElementSequence\r\n        //    Uuid16: 0x1101",
+      "StartLine": 29,
+      "EndLine": 35
+    },
+    {
+      "Id": 121,
+      "Type": "TODO",
+      "File": "Legacy\\ITH.Net.Personal.FX2.Tests\\Widcomm\\EventFirer.cs",
+      "Line": 69,
+      "Text": "TargetInvocationException tex",
+      "Context": "                ar.BeginParameters.dlgt(ar.BeginParameters.port, ar.BeginParameters.eventId);\r\n            } catch (Exception ex) {\r\n                ar.SetAsCompleted(ex, false);\r\n                /* TODO TargetInvocationException tex\r\n                        = new System.Reflection.TargetInvocationException(ex);\r\n                    ar.SetAsCompleted(tex, false);\r\n                 */",
+      "StartLine": 66,
+      "EndLine": 72
+    },
+    {
+      "Id": 122,
+      "Type": "TODO",
+      "File": "Legacy\\ITH.Net.Personal.FX2.Tests\\Widcomm\\SdpDiscoveryRecordsTest.cs",
+      "Line": 77,
+      "Text": "Assert.AreEqual(1, rcds.Length, \u0022len Yes ObexProto\u0022);",
+      "Context": "            rcds = Call_GetServiceRecords(BluetoothService.RFCommProtocol, arr);\r\n            Assert.AreEqual(1, rcds.Length, \u0022len Yes RFCOMM proto\u0022);\r\n            rcds = Call_GetServiceRecords(BluetoothService.ObexProtocol, arr);\r\n            // TODO Assert.AreEqual(1, rcds.Length, \u0022len Yes ObexProto\u0022);\r\n            Assert.AreEqual(0, rcds.Length, \u0022SHOULD BE----\u003E len Yes ObexProto\u0022);\r\n            //----\r\n            arr = CreateTestRecords1Sdp();",
+      "StartLine": 74,
+      "EndLine": 80
+    },
+    {
+      "Id": 123,
+      "Type": "TODO",
+      "File": "Legacy\\ITH.Net.Personal.FX2.Tests\\Widcomm\\SdpDiscoveryRecordsTest.cs",
+      "Line": 136,
+      "Text": "Assert.AreEqual(2, rcds.Length, \u0022len 2 ObexProto\u0022);",
+      "Context": "            Assert.AreEqual(5, ServiceRecordHelper.GetRfcommChannelNumber(rcds[1]), \u0022OPP SCN\u0022);\r\n            //--\r\n            rcds = Call_GetServiceRecords(BluetoothService.ObexProtocol, arr);\r\n            // TODO Assert.AreEqual(2, rcds.Length, \u0022len 2 ObexProto\u0022);\r\n            Assert.AreEqual(0, rcds.Length, \u0022SHOULD BE----\u003E len 2 ObexProto\u0022);\r\n        }\r\n",
+      "StartLine": 133,
+      "EndLine": 139
+    },
+    {
+      "Id": 124,
+      "Type": "TODO",
+      "File": "Legacy\\ITH.Net.Personal.FX2.Tests\\Widcomm\\WidcommBluetoothClientCommsTest.cs",
+      "Line": 123,
+      "Text": "(REMOVED throw new NotImplementedException();)",
+      "Context": "\r\n            public void StopInquiry()\r\n            {\r\n                //TODO (REMOVED throw new NotImplementedException();)\r\n            }\r\n\r\n            //----",
+      "StartLine": 120,
+      "EndLine": 126
+    },
+    {
+      "Id": 125,
+      "Type": "TODO",
+      "File": "Legacy\\ITH.Net.Personal.FX2.Tests\\Widcomm\\WidcommBluetoothClientCommsTest.cs",
+      "Line": 500,
+      "Text": "Assert.IsInstanceOfType(typeof(ObjectDisposedException), ex);",
+      "Context": "            try {\r\n                Stream strm = cli.GetStream();\r\n            } catch (Exception) {\r\n                // TODO Assert.IsInstanceOfType(typeof(ObjectDisposedException), ex);\r\n            }\r\n            try {\r\n                BeginConnect(strmRfcomm, new BluetoothEndPoint(addrA, BluetoothService.Wap, 5), null, null);",
+      "StartLine": 497,
+      "EndLine": 503
+    },
+    {
+      "Id": 126,
+      "Type": "TODO",
+      "File": "Legacy\\ITH.Net.Personal.FX2.Tests\\Widcomm\\WidcommBluetoothClientCommsTest.cs",
+      "Line": 623,
+      "Text": "Assert.AreEqual(99, ((SocketException)ex).ErrorCode, \u0022ErrorCode\u0022 \u002B \u0022 @BeginConnect 2\u0022);",
+      "Context": "                Assert.Fail(\u0022should have thrown\u0022 \u002B \u0022 @BeginConnect 2\u0022);\r\n            } catch (Exception ex) {\r\n                Assert.IsInstanceOfType(typeof(SocketException), ex);\r\n                //TODO Assert.AreEqual(99, ((SocketException)ex).ErrorCode, \u0022ErrorCode\u0022 \u002B \u0022 @BeginConnect 2\u0022);\r\n            }\r\n            //\r\n            // Failure from failure event.",
+      "StartLine": 620,
+      "EndLine": 626
+    },
+    {
+      "Id": 127,
+      "Type": "TODO",
+      "File": "Legacy\\ITH.Net.Personal.FX2.Tests\\Widcomm\\WidcommBluetoothClientCommsTest.cs",
+      "Line": 639,
+      "Text": "Assert.AreEqual(99, ((SocketException)ex).ErrorCode, \u0022ErrorCode\u0022 \u002B \u0022 @BeginConnect 2\u0022);",
+      "Context": "                Assert.Fail(\u0022should have thrown\u0022 \u002B \u0022 @EndConnect 3\u0022);\r\n            } catch (Exception ex) {\r\n                Assert.IsInstanceOfType(typeof(SocketException), ex);\r\n                //TODO Assert.AreEqual(99, ((SocketException)ex).ErrorCode, \u0022ErrorCode\u0022 \u002B \u0022 @BeginConnect 2\u0022);\r\n            }\r\n            //\r\n            // Call BeginConnect twice without EndConnect in between!",
+      "StartLine": 636,
+      "EndLine": 642
+    },
+    {
+      "Id": 128,
+      "Type": "TODO",
+      "File": "Legacy\\ITH.Net.Personal.FX2.Tests\\Widcomm\\WidcommBluetoothClientCommsTest.cs",
+      "Line": 850,
+      "Text": "Assert.AreEqual(99, ((SocketException)ex).ErrorCode, \u0022ErrorCode\u0022 \u002B \u0022 @BeginConnect 2\u0022);",
+      "Context": "                Assert.Fail(\u0022should have thrown\u0022 \u002B \u0022 @BeginConnect 2\u0022);\r\n            } catch (SocketException ex) {\r\n                Assert.IsInstanceOfType(typeof(SocketException), ex);\r\n                //TODO Assert.AreEqual(99, ((SocketException)ex).ErrorCode, \u0022ErrorCode\u0022 \u002B \u0022 @BeginConnect 2\u0022);\r\n            }\r\n        }\r\n",
+      "StartLine": 847,
+      "EndLine": 853
+    },
+    {
+      "Id": 129,
+      "Type": "TODO",
+      "File": "Legacy\\ITH.Net.Personal.FX2.Tests\\Widcomm\\WidcommBluetoothClientCommsTest.cs",
+      "Line": 884,
+      "Text": "Assert.AreEqual(99, ((SocketException)ex).ErrorCode, \u0022ErrorCode\u0022 \u002B \u0022 @BeginConnect 2\u0022);",
+      "Context": "                Assert.Fail(\u0022should have thrown\u0022 \u002B \u0022 @EndConnect 3\u0022);\r\n            } catch (Exception ex) {\r\n                Assert.IsInstanceOfType(typeof(SocketException), ex);\r\n                //TODO Assert.AreEqual(99, ((SocketException)ex).ErrorCode, \u0022ErrorCode\u0022 \u002B \u0022 @BeginConnect 2\u0022);\r\n            }\r\n            firer.Complete(); // any exceptions?\r\n        }",
+      "StartLine": 881,
+      "EndLine": 887
+    },
+    {
+      "Id": 130,
+      "Type": "TODO",
+      "File": "Legacy\\ITH.Net.Personal.FX2.Tests\\Widcomm\\WidcommBluetoothClientCommsTest.cs",
+      "Line": 920,
+      "Text": "?// Call BeginConnect twice without EndConnect in between, but first has completed!",
+      "Context": "                Assert.IsInstanceOfType(typeof(InvalidOperationException), ex);\r\n            }\r\n            //\r\n            //TODO ?// Call BeginConnect twice without EndConnect in between, but first has completed!\r\n            //Create_BluetoothClient(out port, out cli, out strm);\r\n            //port.SetOpenClientResult(PORT_RETURN_CODE.SUCCESS);\r\n            //ar = cli.BeginConnect(bep, null, null);",
+      "StartLine": 917,
+      "EndLine": 923
+    },
+    {
+      "Id": 131,
+      "Type": "TODO",
+      "File": "Legacy\\ITH.Net.Personal.FX2.Tests\\Widcomm\\WidcommBluetoothClientInquiryTest.cs",
+      "Line": 244,
+      "Text": "maximum length name?248/7",
+      "Context": "        static readonly byte[] _devclassXXXX = { 0x02, 0x01, 0x04 };\r\n        static readonly byte[] _widcommDeviceNameA ={ (byte)\u0027d\u0027, (byte)\u0027e\u0027, (byte)\u0027v\u0027, (byte)\u0027A\u0027 };\r\n        static readonly byte[] _widcommDeviceNameB ={ (byte)\u0027d\u0027, (byte)\u0027e\u0027, (byte)\u0027v\u0027, 0xC3, 0x89 };\r\n        // TODO maximum length name?248/7\r\n\r\n        public static byte[] WidcommAddressA { get { return Clone(WidcommBluetoothClientInquiryTest._widcommAddressA); } }\r\n        public static byte[] WidcommAddressB { get { return Clone(WidcommBluetoothClientInquiryTest._widcommAddressB); } }",
+      "StartLine": 241,
+      "EndLine": 247
+    },
+    {
+      "Id": 132,
+      "Type": "TODO",
+      "File": "Legacy\\ITH.Net.Personal.FX2.Tests\\Widcomm\\WidcommBluetoothClientInquiryTest.cs",
+      "Line": 273,
+      "Text": "Assert DeviceClass etc etc.",
+      "Context": "            Assert.AreEqual(NameA, devices[0].DeviceName, \u0022nameA\u0022);\r\n            Assert.AreEqual(AddressB, devices[1].DeviceAddress, \u0022addrB\u0022);\r\n            Assert.AreEqual(NameB, devices[1].DeviceName, \u0022nameB\u0022);\r\n            // TODO Assert DeviceClass etc etc.\r\n            Assert.AreEqual(CodXXXXSvcClass, devices[0].ClassOfDevice.Service, \u0022codSvcA\u0022);\r\n            Assert.AreEqual(CodXXXXDeviceClass, devices[0].ClassOfDevice.Device, \u0022codDevA\u0022);\r\n            Assert.AreEqual(CodXXXX, devices[0].ClassOfDevice.Value, \u0022codA\u0022);",
+      "StartLine": 270,
+      "EndLine": 276
+    },
+    {
+      "Id": 133,
+      "Type": "TODO",
+      "File": "Legacy\\ITH.Net.Personal.FX2.Tests\\Widcomm\\WidcommBluetoothClientInquiryTest.cs",
+      "Line": 592,
+      "Text": "! Need test with \u0027remembered\u0027 devices...",
+      "Context": "        }\r\n\r\n#if !NETCF\r\n        // TODO ! Need test with \u0027remembered\u0027 devices...\r\n\r\n        [Test]\r\n        public void Ebap_TwoWithSecondNameEvent()",
+      "StartLine": 589,
+      "EndLine": 595
+    },
+    {
+      "Id": 134,
+      "Type": "TODO",
+      "File": "Legacy\\ITH.Net.Personal.FX2.Tests\\Widcomm\\WidcommBluetoothListenerTest.cs",
+      "Line": 170,
+      "Text": "port1.AssertCloseCalledOnce(\u0022second acceptor closed\u0022);",
+      "Context": "                //\r\n                Assert.IsTrue(cli.Connected, \u0022cli.Connected\u0022);\r\n                //TODOAssert.AreEqual(0, f.queueIRfCommPort.Count, \u0022Used both ports\u0022);\r\n                //TODO port1.AssertCloseCalledOnce(\u0022second acceptor closed\u0022);\r\n                cli.Close();\r\n                port0.AssertCloseCalledOnce(\u0022first accepted connection now closed\u0022);\r\n                //",
+      "StartLine": 167,
+      "EndLine": 173
+    },
+    {
+      "Id": 135,
+      "Type": "TODO",
+      "File": "Legacy\\ITH.Net.Personal.FX2.Tests\\Widcomm\\WidcommBluetoothListenerTest.cs",
+      "Line": 214,
+      "Text": "! Assert.IsTrue(cli.Connected, \u0022cli.Connected\u0022);",
+      "Context": "            BluetoothClient cli = lsnr.EndAcceptBluetoothClient(ar);\r\n            lsnr.Stop();\r\n            //\r\n            //TODO ! Assert.IsTrue(cli.Connected, \u0022cli.Connected\u0022);\r\n            Assert.AreEqual(0, f.queueIRfCommPort.Count, \u0022Used both ports\u0022);\r\n            port1.AssertCloseCalledOnce(\u0022second acceptor closed\u0022);\r\n            //",
+      "StartLine": 211,
+      "EndLine": 217
+    },
+    {
+      "Id": 136,
+      "Type": "TODO",
+      "File": "Legacy\\ITH.Net.Personal.FX2.Tests\\Widcomm\\WidcommBluetoothWritePartials.cs",
+      "Line": 187,
+      "Text": "remove duplicates",
+      "Context": "            port.AssertWrittenContent(\u002220 of 30\u0022, First(Data30, 20));\r\n            Assert.IsFalse(ar.IsCompleted, \u0022IsComplete before empty event(s)\u0022);\r\n            port.NewEvent(EventThatFreesPendingWrite);\r\n            port.NewEvent(EventThatFreesPendingWrite); // TODO remove duplicates\r\n            port.NewEvent(EventThatFreesPendingWrite);\r\n            port.NewEvent(EventThatFreesPendingWrite);\r\n            Assert.IsTrue(ar.IsCompleted, \u0022IsComplete after empty event(s)\u0022);",
+      "StartLine": 184,
+      "EndLine": 190
+    },
+    {
+      "Id": 137,
+      "Type": "TODO",
+      "File": "Legacy\\ITH.Net.Personal.FX2.Tests\\Widcomm\\WidcommBluetoothWritePartials.cs",
+      "Line": 209,
+      "Text": "remove duplicates",
+      "Context": "            Assert.IsFalse(ar1.IsCompleted, \u0022Twice--IsComplete before #4\u0022);\r\n            Assert.IsFalse(ar2.IsCompleted, \u0022Twice--IsComplete before #5\u0022);\r\n            port.NewEvent(EventThatFreesPendingWrite);\r\n            port.NewEvent(EventThatFreesPendingWrite); // TODO remove duplicates\r\n            port.NewEvent(EventThatFreesPendingWrite);\r\n            port.NewEvent(EventThatFreesPendingWrite);\r\n            Assert.IsTrue(ar1.IsCompleted, \u0022IsComplete after empty event(s)\u0022);",
+      "StartLine": 206,
+      "EndLine": 212
+    },
+    {
+      "Id": 138,
+      "Type": "TODO",
+      "File": "Legacy\\ITH.Net.Personal.FX2.Tests\\Widcomm\\WidcommBluetoothWritePartials.cs",
+      "Line": 227,
+      "Text": "remove duplicates",
+      "Context": "            Assert.IsFalse(ar.IsCompleted, \u0022long/offset--IsComplete before #1\u0022);\r\n            port.AssertWrittenContent(\u002230_offset5\u0022, SplitToLimits(Data30)[0]);\r\n            port.NewEvent(EventThatFreesPendingWrite);\r\n            port.NewEvent(EventThatFreesPendingWrite); // TODO remove duplicates\r\n            port.NewEvent(EventThatFreesPendingWrite);\r\n            port.NewEvent(EventThatFreesPendingWrite);\r\n            Assert.IsTrue(ar.IsCompleted, \u002230/offset--IsComplete after empty event(s)\u0022);",
+      "StartLine": 224,
+      "EndLine": 230
+    },
+    {
+      "Id": 139,
+      "Type": "TODO",
+      "File": "Legacy\\ITH.Net.Personal.FX2.Tests\\Widcomm\\WidcommBluetoothWritePartials.cs",
+      "Line": 243,
+      "Text": "remove duplicates",
+      "Context": "            ar = strm.BeginWrite(data30_OffsetOver16k, newOffset, Data30.Length, null, null);\r\n            Assert.IsFalse(ar.IsCompleted, \u0022long/offset--IsComplete before #1\u0022);\r\n            port.NewEvent(EventThatFreesPendingWrite);\r\n            port.NewEvent(EventThatFreesPendingWrite); // TODO remove duplicates\r\n            port.NewEvent(EventThatFreesPendingWrite);\r\n            port.NewEvent(EventThatFreesPendingWrite);\r\n            Assert.IsTrue(ar.IsCompleted, \u0022long/offset--IsComplete after empty event(s)\u0022);",
+      "StartLine": 240,
+      "EndLine": 246
+    },
+    {
+      "Id": 140,
+      "Type": "TODO",
+      "File": "Legacy\\ITH.Net.Personal.FX2.Tests\\Widcomm\\WidcommBluetoothWritePartials.cs",
+      "Line": 259,
+      "Text": "remove duplicates",
+      "Context": "            ar = strm.BeginWrite(dataOver16K_writer, 0, dataOver16K_writer.Length, null, null);\r\n            Assert.IsFalse(ar.IsCompleted, \u0022dataOver16K--IsComplete before #1\u0022);\r\n            port.NewEvent(EventThatFreesPendingWrite);\r\n            port.NewEvent(EventThatFreesPendingWrite); // TODO remove duplicates\r\n            port.NewEvent(EventThatFreesPendingWrite);\r\n            port.NewEvent(EventThatFreesPendingWrite);\r\n            port.NewEvent(EventThatFreesPendingWrite);",
+      "StartLine": 256,
+      "EndLine": 262
+    },
+    {
+      "Id": 141,
+      "Type": "TODO",
+      "File": "Legacy\\ITH.Net.Personal.FX2.Tests\\Widcomm\\WidcommBluetoothWritePartials.cs",
+      "Line": 322,
+      "Text": "\u0027Long\u0027, large non-zero offset.",
+      "Context": "                        strm.Write(Data50_offset5, Data50_offset5_Offset, dataA.Length);\r\n                        port.AssertWrittenContentAndClear(\u002250_offset5\u0022, dataA);\r\n                        port.ClearWrittenContent();     */\r\n            // TODO \u0027Long\u0027, large non-zero offset.\r\n            //int newOffset = UInt16.MaxValue \u002B 20;\r\n            //byte[] data30_OffsetOver16k = ShiftToOffset(dataA, newOffset);\r\n            //strm.Write(data30_OffsetOver16k, newOffset, dataA.Length);",
+      "StartLine": 319,
+      "EndLine": 325
+    },
+    {
+      "Id": 142,
+      "Type": "TODO",
+      "File": "Legacy\\ITH.Net.Personal.FX2.Tests\\Widcomm\\WidcommBluetoothWritePartials.cs",
+      "Line": 348,
+      "Text": "remove duplicates",
+      "Context": "            Assert.IsFalse(ar.IsCompleted, \u0022dataOver16K--IsComplete before #1\u0022);\r\n            Thread.Sleep(200); // do we have to wrry that the Write thread not been called yet\r\n            port.NewEvent(EventThatFreesPendingWrite);\r\n            port.NewEvent(EventThatFreesPendingWrite); // TODO remove duplicates\r\n            port.NewEvent(EventThatFreesPendingWrite);\r\n            port.NewEvent(EventThatFreesPendingWrite);\r\n            port.NewEvent(EventThatFreesPendingWrite);",
+      "StartLine": 345,
+      "EndLine": 351
+    },
+    {
+      "Id": 143,
+      "Type": "TODO",
+      "File": "Legacy\\ITH.Net.Personal.FX2.Tests\\Widcomm\\WidcommCommsTimeoutTests.cs",
+      "Line": 199,
+      "Text": ", and allow write of some data).",
+      "Context": "        abstract protected void Create(out Stream peer, out ISocketPortBuffers socketBuffer);\r\n\r\n        /// \u003Csummary\u003E\r\n        /// So we can have the RfcommPort/Socket receive more data (TODO , and allow write of some data).\r\n        /// \u003C/summary\u003E\r\n        public interface ISocketPortBuffers : IDisposable\r\n        {",
+      "StartLine": 196,
+      "EndLine": 202
+    },
+    {
+      "Id": 144,
+      "Type": "TODO",
+      "File": "Legacy\\Samples\\BluetoothRemote\\RemoteControlForm.cs",
+      "Line": 37,
+      "Text": "Add any constructor code after InitializeComponent call",
+      "Context": "\t\t\tInitializeComponent();\r\n\r\n\t\t\t//\r\n\t\t\t// TODO: Add any constructor code after InitializeComponent call\r\n\t\t\t//\r\n\t\t}\r\n\t\t/// \u003Csummary\u003E",
+      "StartLine": 34,
+      "EndLine": 40
+    },
+    {
+      "Id": 145,
+      "Type": "TODO",
+      "File": "Legacy\\Testing\\ConsoleMenuTesting\\BluetoothTesting.cs",
+      "Line": 202,
+      "Text": "public void ExceptionNative()",
+      "Context": "        }\r\n\r\n        //[MenuItem, SubMenu(\u0022TEST\u0022)]\r\n        //TODO public void ExceptionNative()\r\n        //{\r\n        //    IntPtr p = new IntPtr(1);\r\n        //    var o = Marshal.PtrToStructure(p, typeof(Int64));",
+      "StartLine": 199,
+      "EndLine": 205
+    },
+    {
+      "Id": 146,
+      "Type": "TODO",
+      "File": "Legacy\\Testing\\ConsoleMenuTesting\\BluetoothTesting.cs",
+      "Line": 365,
+      "Text": "Should BluetoothPublicFactory have a Primary/AllRadios property?",
+      "Context": "        BluetoothRadio m_factoryRadio;\r\n        BluetoothPublicFactory m_factory;\r\n\r\n        // TODO Should BluetoothPublicFactory have a Primary/AllRadios property?\r\n        /// \u003Csummary\u003E\r\n        /// --can return null--\r\n        /// \u003C/summary\u003E",
+      "StartLine": 362,
+      "EndLine": 368
+    },
+    {
+      "Id": 147,
+      "Type": "TODO",
+      "File": "Legacy\\Testing\\ConsoleMenuTesting\\ConsoleMenu.cs",
+      "Line": 186,
+      "Text": "Console.WriteLine(\u0022Nulling peer stream.\u0022);",
+      "Context": "            Console.WriteLine(\u0022Letting Finalizers run...\u0022);\r\n            BluetoothTesting.RunFinalizersAfterGc_();\r\n            //\r\n            //// TODO Console.WriteLine(\u0022Nulling peer stream.\u0022);\r\n            //peer = null;\r\n            //Console.WriteLine(\u0022Letting Finalizers run...\u0022);\r\n            //BluetoothTesting.RunFinalizersAfterGc_();",
+      "StartLine": 183,
+      "EndLine": 189
+    },
+    {
+      "Id": 148,
+      "Type": "TODO",
+      "File": "Legacy\\Testing\\GtkMenuTesting\\WindowConsole.cs",
+      "Line": 94,
+      "Text": "mi.Enabled -= enabled;",
+      "Context": "            var mi = new MenuItem(label);\r\n            mi.Activated \u002B= (o, e) =\u003E Console.WriteLine(\u0022[clicked: \u0022 \u002B label \u002B \u0022]\u0022);\r\n            mi.Activated \u002B= handler;\r\n            //TODO mi.Enabled -= enabled;\r\n            return mi;\r\n        }\r\n",
+      "StartLine": 91,
+      "EndLine": 97
+    },
+    {
+      "Id": 149,
+      "Type": "TODO",
+      "File": "Legacy\\Testing\\GtkMenuTesting\\WindowConsole.cs",
+      "Line": 115,
+      "Text": "this.tb.Disposed \u002B= new EventHandler(tb_Disposed);",
+      "Context": "        {\r\n            _parent = window;\r\n            this.tb = tb;\r\n            //TODO this.tb.Disposed \u002B= new EventHandler(tb_Disposed);\r\n            this.labelPause = labelPause;\r\n            this.parentMenu = parentMenu;\r\n            //",
+      "StartLine": 112,
+      "EndLine": 118
+    },
+    {
+      "Id": 150,
+      "Type": "TODO",
+      "File": "Legacy\\Testing\\GtkMenuTesting\\WindowConsole.cs",
+      "Line": 237,
+      "Text": "replace with SynchronizationContext.Current.Send",
+      "Context": "            }\r\n            if (DoInvokeRequired(c)) {\r\n                // WAS WinForms: c.Invoke(dlgt);\r\n                // TODO replace with SynchronizationContext.Current.Send\r\n                using (var ev = new System.Threading.ManualResetEvent(false)) {\r\n                    EventHandler dlgt2 = delegate {\r\n                        try {",
+      "StartLine": 234,
+      "EndLine": 240
+    },
+    {
+      "Id": 151,
+      "Type": "TODO",
+      "File": "Legacy\\Testing\\GtkMenuTesting\\WindowConsole.cs",
+      "Line": 329,
+      "Text": "Block Return/Enter",
+      "Context": "                _label = new Label();\r\n                _label.Wrap = true;\r\n                VBox.PackStart(_label, true, true, 5);\r\n                _tv = new TextView(); // TODO Block Return/Enter\r\n                VBox.PackStart(_tv, false, false, 5);\r\n                VBox.ShowAll();\r\n                //",
+      "StartLine": 326,
+      "EndLine": 332
+    },
+    {
+      "Id": 152,
+      "Type": "TODO",
+      "File": "Legacy\\Testing\\GtkMenuTesting\\WindowConsole.cs",
+      "Line": 366,
+      "Text": "",
+      "Context": "\r\n        string SafeReadBluetoothAddress(string prompt, string title)\r\n        {\r\n#if true || NETCF //TODO\r\n            return SafeReadLine(prompt, title);\r\n#else\r\n            string txt = \u0022eeeeeeh\u0022;",
+      "StartLine": 363,
+      "EndLine": 369
+    },
+    {
+      "Id": 153,
+      "Type": "TODO",
+      "File": "Legacy\\Testing\\GtkMenuTesting\\WindowConsole.cs",
+      "Line": 583,
+      "Text": "this.labelPause.SendToBack();",
+      "Context": "\r\n        private void SetupPauseControls()\r\n        {\r\n            //TODO this.labelPause.SendToBack();\r\n            ShowPause(false, null);\r\n        }\r\n",
+      "StartLine": 580,
+      "EndLine": 586
+    },
+    {
+      "Id": 154,
+      "Type": "TODO",
+      "File": "Legacy\\Testing\\GtkMenuTesting\\WindowConsole.cs",
+      "Line": 605,
+      "Text": "replace with SynchronizationContext.Current.Post",
+      "Context": "            };\r\n            if (DoInvokeRequired(tb)) {\r\n                // WAS WinForms: this.tb.BeginInvoke(dlgt);\r\n                // TODO replace with SynchronizationContext.Current.Post\r\n                Application.Invoke(dlgt);\r\n            } else {\r\n                dlgt(null, null);",
+      "StartLine": 602,
+      "EndLine": 608
+    },
+    {
+      "Id": 155,
+      "Type": "TODO",
+      "File": "Legacy\\Testing\\GtkMenuTesting\\WindowConsole.cs",
+      "Line": 714,
+      "Text": "[minor]",
+      "Context": "        }\r\n\r\n        //----\r\n#if false \u0026\u0026 !NETCF //TODO [minor]\r\n        AutoCompleteStringCollection _knownAddresses;\r\n\r\n        private string _knownAddressesPath",
+      "StartLine": 711,
+      "EndLine": 717
+    },
+    {
+      "Id": 156,
+      "Type": "TODO",
+      "File": "Legacy\\Widcomm\\BlueSoleilTests\\BlueSoleilServiceRecordTests.cs",
+      "Line": 31,
+      "Text": "Add constructor logic here",
+      "Context": "        public BlueSoleilServiceRecordTests()\r\n        {\r\n            //\r\n            // TODO: Add constructor logic here\r\n            //\r\n        }\r\n",
+      "StartLine": 28,
+      "EndLine": 34
+    },
+    {
+      "Id": 157,
+      "Type": "TODO",
+      "File": "Samples\\BluetoothClientApp\\BluetoothClientApp.UWP\\App.xaml.cs",
+      "Line": 59,
+      "Text": "Load state from previously suspended application",
+      "Context": "\r\n                if (e.PreviousExecutionState == ApplicationExecutionState.Terminated)\r\n                {\r\n                    //TODO: Load state from previously suspended application\r\n                }\r\n\r\n                // Place the frame in the current Window",
+      "StartLine": 56,
+      "EndLine": 62
+    },
+    {
+      "Id": 158,
+      "Type": "TODO",
+      "File": "Samples\\BluetoothClientApp\\BluetoothClientApp.UWP\\App.xaml.cs",
+      "Line": 97,
+      "Text": "Save application state and stop any background activity",
+      "Context": "        private void OnSuspending(object sender, SuspendingEventArgs e)\r\n        {\r\n            var deferral = e.SuspendingOperation.GetDeferral();\r\n            //TODO: Save application state and stop any background activity\r\n            deferral.Complete();\r\n        }\r\n    }",
+      "StartLine": 94,
+      "EndLine": 100
+    },
+    {
+      "Id": 159,
+      "Type": "TODO",
+      "File": "Samples\\RfcommXamarinForms\\RfcommXamarinForms.UWP\\App.xaml.cs",
+      "Line": 59,
+      "Text": "Load state from previously suspended application",
+      "Context": "\r\n                if (e.PreviousExecutionState == ApplicationExecutionState.Terminated)\r\n                {\r\n                    //TODO: Load state from previously suspended application\r\n                }\r\n\r\n                // Place the frame in the current Window",
+      "StartLine": 56,
+      "EndLine": 62
+    },
+    {
+      "Id": 160,
+      "Type": "TODO",
+      "File": "Samples\\RfcommXamarinForms\\RfcommXamarinForms.UWP\\App.xaml.cs",
+      "Line": 97,
+      "Text": "Save application state and stop any background activity",
+      "Context": "        private void OnSuspending(object sender, SuspendingEventArgs e)\r\n        {\r\n            var deferral = e.SuspendingOperation.GetDeferral();\r\n            //TODO: Save application state and stop any background activity\r\n            deferral.Complete();\r\n        }\r\n    }",
+      "StartLine": 94,
+      "EndLine": 100
+    },
+    {
+      "Id": 161,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Devices.Bluetooth\\Platforms\\android\\RfcommServiceProvider.Android.cs",
+      "Line": 40,
+      "Text": "only trap thread cancellation here",
+      "Context": "                }\r\n                catch\r\n                {\r\n                    //TODO: only trap thread cancellation here\r\n                }\r\n            });\r\n        }",
+      "StartLine": 37,
+      "EndLine": 43
+    },
+    {
+      "Id": 162,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Devices.Bluetooth\\Platforms\\ios\\DevicePickeriOS.cs",
+      "Line": 24,
+      "Text": "register EAAccessoryManager notifications so handle can be triggered when device picked",
+      "Context": "        {\r\n            s_current = this;\r\n\r\n            // TODO: register EAAccessoryManager notifications so handle can be triggered when device picked\r\n            EAAccessoryManager.SharedAccessoryManager.RegisterForLocalNotifications();\r\n            EAAccessoryManager.SharedAccessoryManager.AddObserver(EAAccessoryManager.DidConnectNotification, global::Foundation.NSKeyValueObservingOptions.New, (c) =\u003E {\r\n                global::System.Diagnostics.Debug.WriteLine(c.NewValue.ToString());",
+      "StartLine": 21,
+      "EndLine": 27
+    },
+    {
+      "Id": 163,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Devices.Bluetooth\\Platforms\\uap\\DevicePickerUap.cs",
+      "Line": 96,
+      "Text": "this compiles but does it behave?",
+      "Context": "#endif\r\n            });\r\n\r\n            // TODO: this compiles but does it behave?\r\n            t.Wait();\r\n\r\n            return t.Result;",
+      "StartLine": 93,
+      "EndLine": 99
+    },
+    {
+      "Id": 164,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Devices.Bluetooth\\Platforms\\win32\\RfcommServiceProviderWin32.cs",
+      "Line": 36,
+      "Text": "Publish SDP record",
+      "Context": "                {\r\n                    _listenerSocket.Listen(1);\r\n\r\n                    // TODO: Publish SDP record\r\n\r\n                    while (_listenerSocket != null)\r\n                    {                        ",
+      "StartLine": 33,
+      "EndLine": 39
+    },
+    {
+      "Id": 165,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Devices.Bluetooth\\Platforms\\win32\\RfcommServiceProviderWin32.cs",
+      "Line": 46,
+      "Text": "only trap thread cancellation here",
+      "Context": "                }\r\n                catch\r\n                {\r\n                    //TODO: only trap thread cancellation here\r\n                }\r\n            });\r\n        }",
+      "StartLine": 43,
+      "EndLine": 49
+    },
+    {
+      "Id": 166,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Devices.Bluetooth\\Platforms\\win32\\RfcommServiceProviderWin32.cs",
+      "Line": 55,
+      "Text": "remove SDP record",
+      "Context": "        {\r\n            if (_listenerSocket != null)\r\n            {\r\n                // TODO: remove SDP record\r\n\r\n                _listenerSocket.Close();\r\n                _listenerSocket = null;",
+      "StartLine": 52,
+      "EndLine": 58
+    },
+    {
+      "Id": 167,
+      "Type": "TODO",
+      "File": "Legacy\\InTheHand.Net.Personal\\Windows\\Forms\\BackgroundWorker.cs",
+      "Line": 304,
+      "Text": "put this in a queue to preserve the userState if the client code call ReportProgress in quick succession",
+      "Context": "\t\t#region Private Methods\r\n\t\t// Async(ThreadPool) called by ReportProgress for reporting progress\r\n\t\tprivate void ProgressHelper(object o){\r\n\t\t\tmProgressArgs = (ProgressChangedEventArgs)o;//TODO put this in a queue to preserve the userState if the client code call ReportProgress in quick succession\r\n\t\t\tmGuiMarshaller.Invoke(new System.EventHandler(TellThemOnGuiProgress));\t\t\t\r\n\t\t}\r\n\t\t// ControlInvoked by ProgressHelper for raising progress",
+      "StartLine": 301,
+      "EndLine": 307
+    },
+    {
+      "Id": 168,
+      "Type": "TODO",
+      "File": "Legacy\\Samples\\BluetoothChat2\\Chat2Device\\Form1Core.cs",
+      "Line": 53,
+      "Text": "Check radio?",
+      "Context": "                MessageBox.Show(msg);\r\n                throw new InvalidOperationException(msg, ex);\r\n            }\r\n            // TODO Check radio?\r\n            //\r\n            // Always run server?\r\n            StartListener();",
+      "StartLine": 50,
+      "EndLine": 56
+    },
+    {
+      "Id": 169,
+      "Type": "TODO",
+      "File": "Legacy\\Samples\\BluetoothFormsApp\\BluetoothFormsApp.UWP\\App.xaml.cs",
+      "Line": 59,
+      "Text": "Load state from previously suspended application",
+      "Context": "\r\n                if (e.PreviousExecutionState == ApplicationExecutionState.Terminated)\r\n                {\r\n                    //TODO: Load state from previously suspended application\r\n                }\r\n\r\n                // Place the frame in the current Window",
+      "StartLine": 56,
+      "EndLine": 62
+    },
+    {
+      "Id": 170,
+      "Type": "TODO",
+      "File": "Legacy\\Samples\\BluetoothFormsApp\\BluetoothFormsApp.UWP\\App.xaml.cs",
+      "Line": 97,
+      "Text": "Save application state and stop any background activity",
+      "Context": "        private void OnSuspending(object sender, SuspendingEventArgs e)\r\n        {\r\n            var deferral = e.SuspendingOperation.GetDeferral();\r\n            //TODO: Save application state and stop any background activity\r\n            deferral.Complete();\r\n        }\r\n    }",
+      "StartLine": 94,
+      "EndLine": 100
+    },
+    {
+      "Id": 171,
+      "Type": "TODO",
+      "File": "Legacy\\Samples\\BluetoothRemote\\DesktopListener\\ListenerForm.cs",
+      "Line": 36,
+      "Text": "Add any constructor code after InitializeComponent call",
+      "Context": "\t\t\tInitializeComponent();\r\n\r\n\t\t\t//\r\n\t\t\t// TODO: Add any constructor code after InitializeComponent call\r\n\t\t\t//\r\n\t\t}\r\n",
+      "StartLine": 33,
+      "EndLine": 39
+    },
+    {
+      "Id": 172,
+      "Type": "TODO",
+      "File": "Legacy\\Samples\\ObjectPush\\DesktopListener\\ListenerForm.cs",
+      "Line": 34,
+      "Text": "Add any constructor code after InitializeComponent call",
+      "Context": "\t\t\tInitializeComponent();\r\n\r\n\t\t\t//\r\n\t\t\t// TODO: Add any constructor code after InitializeComponent call\r\n\t\t\t//\r\n            InTheHand.Net.Bluetooth.BluetoothRadio br = InTheHand.Net.Bluetooth.BluetoothRadio.PrimaryRadio;\r\n            if (br == null) {",
+      "StartLine": 31,
+      "EndLine": 37
+    },
+    {
+      "Id": 173,
+      "Type": "TODO",
+      "File": "Legacy\\Samples\\ObjectPush\\ObjectPushApplication\\ObjectPushForm.cs",
+      "Line": 41,
+      "Text": "Add any constructor code after InitializeComponent call",
+      "Context": "\t\t\tInitializeComponent();\r\n\r\n\t\t\t//\r\n\t\t\t// TODO: Add any constructor code after InitializeComponent call\r\n\t\t\t//\r\n\t\t\t//InTheHand.Net.Bluetooth.Broadcom.BtIf i = new InTheHand.Net.Bluetooth.Broadcom.BtIf();\r\n",
+      "StartLine": 38,
+      "EndLine": 44
+    },
+    {
+      "Id": 174,
+      "Type": "TODO",
+      "File": "Legacy\\Widcomm\\BlueSoleilTests\\AlanJMcF.BlueSoleil.Tests\\BsConnCloseTest.cs",
+      "Line": 116,
+      "Text": "This should be \u0027true\u0027 -- till an I/O op fails: AssertIsOpen(conn, true, \u0022after\u0022);",
+      "Context": "            }\r\n            AssertIsOpen(conn, true, \u0022before\u0022);\r\n            conn.Close(); // ************\r\n            // TODO This should be \u0027true\u0027 -- till an I/O op fails: AssertIsOpen(conn, true, \u0022after\u0022);\r\n            AssertIsOpen(conn, false, \u0022after\u0022);\r\n            for (int i = 0; i \u003C arList.Length; \u002B\u002Bi) {\r\n                TestsApmUtils.SafeNoHangWaitShort(arList[i], \u0022after: completed [\u0022 \u002B i \u002B \u0022]\u0022);",
+      "StartLine": 113,
+      "EndLine": 119
+    },
+    {
+      "Id": 175,
+      "Type": "TODO",
+      "File": "Legacy\\Widcomm\\BlueSoleilTests\\AlanJMcF.BlueSoleil.Tests\\BsConnCloseTest.cs",
+      "Line": 180,
+      "Text": "This should be \u0027true\u0027 -- till an I/O op fails: AssertIsOpen(conn, true, \u0022after\u0022);",
+      "Context": "            //}\r\n            AssertIsOpen(conn, true, \u0022before\u0022);\r\n            conn.Close(); // ************\r\n            // TODO This should be \u0027true\u0027 -- till an I/O op fails: AssertIsOpen(conn, true, \u0022after\u0022);\r\n            AssertIsOpen(conn, false, \u0022after\u0022);\r\n            //Thread.Sleep(WeeWait);\r\n            //for (int i = 0; i \u003C arList.Length; \u002B\u002Bi) {",
+      "StartLine": 177,
+      "EndLine": 183
+    },
+    {
+      "Id": 176,
+      "Type": "TODO",
+      "File": "Legacy\\Widcomm\\BlueSoleilTests\\AlanJMcF.BlueSoleil.Tests\\BsConnCloseTest.cs",
+      "Line": 235,
+      "Text": "This should be \u0027true\u0027 -- till an I/O op fails: AssertIsOpen(conn, true, \u0022after\u0022);",
+      "Context": "            }\r\n            AssertIsOpen(conn, true, \u0022before\u0022);\r\n            RaiseNetworkClose(conn, api); // ************\r\n            // TODO This should be \u0027true\u0027 -- till an I/O op fails: AssertIsOpen(conn, true, \u0022after\u0022);\r\n            AssertIsOpen(conn, false, \u0022after\u0022);\r\n            for (int i = 0; i \u003C arList.Length; \u002B\u002Bi) {\r\n                TestsApmUtils.SafeNoHangWaitShort(arList[i], \u0022after: completed [\u0022 \u002B i \u002B \u0022]\u0022);",
+      "StartLine": 232,
+      "EndLine": 238
+    },
+    {
+      "Id": 177,
+      "Type": "TODO",
+      "File": "Legacy\\Widcomm\\BlueSoleilTests\\AlanJMcF.BlueSoleil.Tests\\BsConnCloseTest.cs",
+      "Line": 280,
+      "Text": "This should be \u0027true\u0027 -- till an I/O op fails: AssertIsOpen(conn, true, \u0022after\u0022);",
+      "Context": "            //}\r\n            AssertIsOpen(conn, true, \u0022before\u0022);\r\n            RaiseNetworkClose(conn, api); // ************\r\n            // TODO This should be \u0027true\u0027 -- till an I/O op fails: AssertIsOpen(conn, true, \u0022after\u0022);\r\n            AssertIsOpen(conn, false, \u0022after\u0022);\r\n            //Thread.Sleep(WeeWait);\r\n            //for (int i = 0; i \u003C arList.Length; \u002B\u002Bi) {",
+      "StartLine": 277,
+      "EndLine": 283
+    },
+    {
+      "Id": 178,
+      "Type": "TODO",
+      "File": "Legacy\\Widcomm\\BlueSoleilTests\\AlanJMcF.BlueSoleil.Tests\\BsConnectTests.cs",
+      "Line": 144,
+      "Text": "...HandleConnectionEventInd(hConn, StackConsts.ConnectionEventType.DISC_CFM, IntPtr.Zero)",
+      "Context": "            Expect.Once.On(api).Method(\u0022Btsdk_Disconnect\u0022)\r\n                .WithAnyArguments()\r\n                .Will(Return.Value(BtSdkError.OK));\r\n            //TODO...HandleConnectionEventInd(hConn, StackConsts.ConnectionEventType.DISC_CFM, IntPtr.Zero)\r\n            //\r\n            try {\r\n                cli.Connect(new BluetoothEndPoint(AddrA, BluetoothService.Wap));",
+      "StartLine": 141,
+      "EndLine": 147
+    },
+    {
+      "Id": 179,
+      "Type": "TODO",
+      "File": "Legacy\\Widcomm\\BlueSoleilTests\\AlanJMcF.BlueSoleil.Tests\\BsConnectTests.cs",
+      "Line": 183,
+      "Text": "...HandleConnectionEventInd(hConn, StackConsts.ConnectionEventType.DISC_CFM, IntPtr.Zero)",
+      "Context": "            Expect.Once.On(api).Method(\u0022Btsdk_GetClientPort\u0022)\r\n                .WithAnyArguments()\r\n                .Will(Return.Value(getCOM));\r\n            //TODO...HandleConnectionEventInd(hConn, StackConsts.ConnectionEventType.DISC_CFM, IntPtr.Zero)\r\n            //\r\n            cli.Connect(new BluetoothEndPoint(AddrA, BluetoothService.Wap));\r\n            //",
+      "StartLine": 180,
+      "EndLine": 186
+    },
+    {
+      "Id": 180,
+      "Type": "TODO",
+      "File": "Legacy\\Widcomm\\BlueSoleilTests\\AlanJMcF.BlueSoleil.Tests\\TestSerialPortWrapper.cs",
+      "Line": 31,
+      "Text": "DataReceived",
+      "Context": "        {\r\n            add\r\n            {\r\n                //TODO DataReceived\r\n            }\r\n            remove { throw new NotImplementedException(); }\r\n        }",
+      "StartLine": 28,
+      "EndLine": 34
+    }
+  ]
+}

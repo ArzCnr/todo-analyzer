@@ -1,0 +1,425 @@
+{
+  "Project": "Azure/AzureNamingTool",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "src\\Attributes\\RateFilter.cs",
+      "Line": 39,
+      "Text": "Modernize - AdminLogService.PostItem(new AdminLogMessage() { Title = \u0022ERROR\u0022, Message = ex.Message });",
+      "Context": "            }\r\n            catch (Exception)\r\n            {\r\n                // TODO: Modernize - AdminLogService.PostItem(new AdminLogMessage() { Title = \u0022ERROR\u0022, Message = ex.Message });\r\n            }\r\n        }\r\n",
+      "StartLine": 36,
+      "EndLine": 42
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "src\\Helpers\\CacheHelper.cs",
+      "Line": 34,
+      "Text": "Modernize helper - AdminLogService.PostItem(new AdminLogMessage() { Title = \u0022ERROR\u0022, Message = ex.Message });",
+      "Context": "                }\r\n            }\r\n            catch (Exception) {\r\n                // TODO: Modernize helper - AdminLogService.PostItem(new AdminLogMessage() { Title = \u0022ERROR\u0022, Message = ex.Message });\r\n                return null;\r\n            }\r\n        }",
+      "StartLine": 31,
+      "EndLine": 37
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "src\\Helpers\\CacheHelper.cs",
+      "Line": 57,
+      "Text": "Modernize helper - AdminLogService.PostItem(new AdminLogMessage() { Title = \u0022ERROR\u0022, Message = ex.Message });",
+      "Context": "                memoryCache.Set(cachekey, cachedata, cacheItemPolicy);\r\n            }\r\n            catch (Exception) {\r\n                // TODO: Modernize helper - AdminLogService.PostItem(new AdminLogMessage() { Title = \u0022ERROR\u0022, Message = ex.Message });\r\n            }\r\n        }\r\n",
+      "StartLine": 54,
+      "EndLine": 60
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "src\\Helpers\\CacheHelper.cs",
+      "Line": 73,
+      "Text": "Modernize helper - AdminLogService.PostItem(new AdminLogMessage() { Title = \u0022ERROR\u0022, Message = ex.Message });",
+      "Context": "                memoryCache.Remove(cachekey);\r\n            }\r\n            catch (Exception) {\r\n                // TODO: Modernize helper - AdminLogService.PostItem(new AdminLogMessage() { Title = \u0022ERROR\u0022, Message = ex.Message });\r\n            }\r\n        }\r\n",
+      "StartLine": 70,
+      "EndLine": 76
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "src\\Helpers\\CacheHelper.cs",
+      "Line": 94,
+      "Text": "Modernize helper - AdminLogService.PostItem(new AdminLogMessage() { Title = \u0022ERROR\u0022, Message = ex.Message });",
+      "Context": "                }\r\n            }\r\n            catch (Exception) {\r\n                // TODO: Modernize helper - AdminLogService.PostItem(new AdminLogMessage() { Title = \u0022ERROR\u0022, Message = ex.Message });\r\n                data.Append(\u0022\u003Cp\u003E\u003Cspan class=\\\u0022fw-bold\\\u0022\u003ENo data currently cached.\u003C/span\u003E\u003C/p\u003E\u0022);\r\n            }\r\n            return data.ToString();",
+      "StartLine": 91,
+      "EndLine": 97
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "src\\Helpers\\CacheHelper.cs",
+      "Line": 115,
+      "Text": "Modernize helper - AdminLogService.PostItem(new AdminLogMessage() { Title = \u0022ERROR\u0022, Message = ex.Message });",
+      "Context": "                }\r\n            }\r\n            catch (Exception) {\r\n                // TODO: Modernize helper - AdminLogService.PostItem(new AdminLogMessage() { Title = \u0022ERROR\u0022, Message = ex.Message });\r\n            }\r\n        }\r\n    }",
+      "StartLine": 112,
+      "EndLine": 118
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "src\\Helpers\\ConfigurationHelper.cs",
+      "Line": 130,
+      "Text": "Modernize helper - AdminLogService.PostItem(new AdminLogMessage() { Title = \u0022ERROR\u0022, Message = ex.Message });",
+      "Context": "                }\r\n            }\r\n            catch (Exception) {\r\n                // TODO: Modernize helper - AdminLogService.PostItem(new AdminLogMessage() { Title = \u0022ERROR\u0022, Message = ex.Message });\r\n            }\r\n            return value;\r\n        }",
+      "StartLine": 127,
+      "EndLine": 133
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "src\\Helpers\\ConfigurationHelper.cs",
+      "Line": 159,
+      "Text": "Modernize helper - AdminLogService.PostItem(new AdminLogMessage() { Title = \u0022ERROR\u0022, Message = ex.Message });",
+      "Context": "                CacheHelper.SetCacheObject(key, valueoriginal);\r\n            }\r\n            catch (Exception) {\r\n                // TODO: Modernize helper - AdminLogService.PostItem(new AdminLogMessage() { Title = \u0022ERROR\u0022, Message = ex.Message });\r\n            }\r\n        }\r\n",
+      "StartLine": 156,
+      "EndLine": 162
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "src\\Helpers\\ConfigurationHelper.cs",
+      "Line": 200,
+      "Text": "Modernize helper - AdminLogService.PostItem(new AdminLogMessage() { Title = \u0022ERROR\u0022, Message = ex.Message });",
+      "Context": "                }\r\n            }\r\n            catch (Exception) {\r\n                // TODO: Modernize helper - AdminLogService.PostItem(new AdminLogMessage() { Title = \u0022ERROR\u0022, Message = ex.Message });\r\n            }\r\n        }\r\n",
+      "StartLine": 197,
+      "EndLine": 203
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "src\\Helpers\\ConfigurationHelper.cs",
+      "Line": 256,
+      "Text": "Modernize helper - AdminLogService.PostItem(new AdminLogMessage() { Title = \u0022ERROR\u0022, Message = ex.Message });",
+      "Context": "                state.SetAppTheme(config.AppTheme!);\r\n            }\r\n            catch (Exception) {\r\n                // TODO: Modernize helper - AdminLogService.PostItem(new AdminLogMessage() { Title = \u0022ERROR\u0022, Message = ex.Message });\r\n            }\r\n        }\r\n",
+      "StartLine": 253,
+      "EndLine": 259
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "src\\Helpers\\ConfigurationHelper.cs",
+      "Line": 309,
+      "Text": "Modernize helper - AdminLogService.PostItem(new AdminLogMessage() { Title = \u0022ERROR\u0022, Message = \u0022Connectivity Check Failed:\u0022 \u002B response.ReasonPhrase });",
+      "Context": "                            }\r\n                            else\r\n                            {\r\n                                // TODO: Modernize helper - AdminLogService.PostItem(new AdminLogMessage() { Title = \u0022ERROR\u0022, Message = \u0022Connectivity Check Failed:\u0022 \u002B response.ReasonPhrase });\r\n                            }\r\n                        }\r\n                    }",
+      "StartLine": 306,
+      "EndLine": 312
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "src\\Helpers\\ConfigurationHelper.cs",
+      "Line": 324,
+      "Text": "Modernize helper - AdminLogService.PostItem(new AdminLogMessage() { Title = \u0022ERROR\u0022, Message = \u0022There was a problem verifying connectivty. Error: \u0022 \u002B ex.Message });",
+      "Context": "                }\r\n            }\r\n            catch (Exception) {\r\n                // TODO: Modernize helper - AdminLogService.PostItem(new AdminLogMessage() { Title = \u0022ERROR\u0022, Message = \u0022There was a problem verifying connectivty. Error: \u0022 \u002B ex.Message });\r\n            }\r\n\r\n            // Set the result to cache",
+      "StartLine": 321,
+      "EndLine": 327
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "src\\Helpers\\ConfigurationHelper.cs",
+      "Line": 373,
+      "Text": "Modernize helper - AdminLogService.PostItem(new AdminLogMessage() { Title = \u0022ERROR\u0022, Message = ex.Message });",
+      "Context": "                }\r\n            }\r\n            catch (Exception) {\r\n                // TODO: Modernize helper - AdminLogService.PostItem(new AdminLogMessage() { Title = \u0022ERROR\u0022, Message = ex.Message });\r\n            }\r\n            return items;\r\n        }",
+      "StartLine": 370,
+      "EndLine": 376
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "src\\Helpers\\ConfigurationHelper.cs",
+      "Line": 455,
+      "Text": "Modernize helper - AdminLogService.PostItem(new AdminLogMessage() { Title = \u0022ERROR\u0022, Message = ex.Message });",
+      "Context": "                CacheHelper.SetCacheObject(typeof(T).Name, data);\r\n            }\r\n            catch (Exception) {\r\n                // TODO: Modernize helper - AdminLogService.PostItem(new AdminLogMessage() { Title = \u0022ERROR\u0022, Message = ex.Message });\r\n            }\r\n        }\r\n",
+      "StartLine": 452,
+      "EndLine": 458
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "src\\Helpers\\ConfigurationHelper.cs",
+      "Line": 497,
+      "Text": "Modernize helper - AdminLogService.PostItem(new AdminLogMessage() { Title = \u0022ERROR\u0022, Message = ex.Message });",
+      "Context": "                versiondata = await GeneralHelper.DownloadString(\u0022https://raw.githubusercontent.com/mspnp/AzureNamingTool/main/src/configurationfileversions.json\u0022);\r\n            }\r\n            catch (Exception) {\r\n                // TODO: Modernize helper - AdminLogService.PostItem(new AdminLogMessage() { Title = \u0022ERROR\u0022, Message = ex.Message });\r\n            }\r\n            return versiondata;\r\n        }",
+      "StartLine": 494,
+      "EndLine": 500
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "src\\Helpers\\ConfigurationHelper.cs",
+      "Line": 522,
+      "Text": "Modernize helper - AdminLogService.PostItem(new AdminLogMessage() { Title = \u0022ERROR\u0022, Message = ex.Message });",
+      "Context": "                }\r\n            }\r\n            catch (Exception) {\r\n                // TODO: Modernize helper - AdminLogService.PostItem(new AdminLogMessage() { Title = \u0022ERROR\u0022, Message = ex.Message });\r\n            }\r\n            return versiondatajson;\r\n        }",
+      "StartLine": 519,
+      "EndLine": 525
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "src\\Helpers\\ConfigurationHelper.cs",
+      "Line": 568,
+      "Text": "Modernize helper - AdminLogService.PostItem(new AdminLogMessage() { Title = \u0022ERROR\u0022, Message = ex.Message });",
+      "Context": "                }\r\n            }\r\n            catch (Exception) {\r\n                // TODO: Modernize helper - AdminLogService.PostItem(new AdminLogMessage() { Title = \u0022ERROR\u0022, Message = ex.Message });\r\n            }\r\n            return versiondata;\r\n        }",
+      "StartLine": 565,
+      "EndLine": 571
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "src\\Helpers\\ConfigurationHelper.cs",
+      "Line": 614,
+      "Text": "Modernize helper - AdminLogService.PostItem(new AdminLogMessage() { Title = \u0022ERROR\u0022, Message = ex.Message });",
+      "Context": "                    }\r\n                }\r\n                catch (Exception) {\r\n                    // TODO: Modernize helper - AdminLogService.PostItem(new AdminLogMessage() { Title = \u0022ERROR\u0022, Message = ex.Message });\r\n                }\r\n            }\r\n        }",
+      "StartLine": 611,
+      "EndLine": 617
+    },
+    {
+      "Id": 19,
+      "Type": "TODO",
+      "File": "src\\Helpers\\ConfigurationHelper.cs",
+      "Line": 652,
+      "Text": "Modernize helper - AdminLogService.PostItem(new AdminLogMessage() { Title = \u0022ERROR\u0022, Message = ex.Message });",
+      "Context": "                result = true;\r\n            }\r\n            catch (Exception) {\r\n                // TODO: Modernize helper - AdminLogService.PostItem(new AdminLogMessage() { Title = \u0022ERROR\u0022, Message = ex.Message });\r\n            }\r\n            return result;\r\n        }",
+      "StartLine": 649,
+      "EndLine": 655
+    },
+    {
+      "Id": 20,
+      "Type": "TODO",
+      "File": "src\\Helpers\\ConfigurationHelper.cs",
+      "Line": 692,
+      "Text": "Modernize helper - AdminLogService.PostItem(new AdminLogMessage() { Title = \u0022ERROR\u0022, Message = ex.Message });",
+      "Context": "                return result;\r\n            }\r\n            catch (Exception) {\r\n                // TODO: Modernize helper - AdminLogService.PostItem(new AdminLogMessage() { Title = \u0022ERROR\u0022, Message = ex.Message });\r\n            }\r\n            return result;\r\n        }",
+      "StartLine": 689,
+      "EndLine": 695
+    },
+    {
+      "Id": 21,
+      "Type": "TODO",
+      "File": "src\\Helpers\\ConfigurationHelper.cs",
+      "Line": 711,
+      "Text": "Modernize helper - AdminLogService.PostItem(new AdminLogMessage() { Title = \u0022ERROR\u0022, Message = ex.Message });",
+      "Context": "\r\n            }\r\n            catch (Exception) {\r\n                // TODO: Modernize helper - AdminLogService.PostItem(new AdminLogMessage() { Title = \u0022ERROR\u0022, Message = ex.Message });\r\n                return null;\r\n            }\r\n        }",
+      "StartLine": 708,
+      "EndLine": 714
+    },
+    {
+      "Id": 22,
+      "Type": "TODO",
+      "File": "src\\Helpers\\ConfigurationHelper.cs",
+      "Line": 770,
+      "Text": "Modernize helper - AdminLogService.PostItem(new AdminLogMessage() { Title = \u0022ERROR\u0022, Message = ex.Message });",
+      "Context": "                }\r\n            }\r\n            catch (Exception) {\r\n                // TODO: Modernize helper - AdminLogService.PostItem(new AdminLogMessage() { Title = \u0022ERROR\u0022, Message = ex.Message });\r\n            }\r\n            return alert;\r\n        }",
+      "StartLine": 767,
+      "EndLine": 773
+    },
+    {
+      "Id": 23,
+      "Type": "TODO",
+      "File": "src\\Helpers\\ConfigurationHelper.cs",
+      "Line": 795,
+      "Text": "Modernize helper - AdminLogService.PostItem(new AdminLogMessage() { Title = \u0022ERROR\u0022, Message = ex.Message });",
+      "Context": "                SetAppSetting(\u0022DismissedAlerts\u0022, string.Join(\u0022,\u0022, dismissedalerts));\r\n            }\r\n            catch (Exception) {\r\n                // TODO: Modernize helper - AdminLogService.PostItem(new AdminLogMessage() { Title = \u0022ERROR\u0022, Message = ex.Message });\r\n            }\r\n        }\r\n",
+      "StartLine": 792,
+      "EndLine": 798
+    },
+    {
+      "Id": 24,
+      "Type": "TODO",
+      "File": "src\\Helpers\\ConfigurationHelper.cs",
+      "Line": 818,
+      "Text": "Modernize helper - AdminLogService.PostItem(new AdminLogMessage() { Title = \u0022INFORMATION\u0022, Message = \u0022Generated Name (\u0022 \u002B generatedName.ResourceName \u002B \u0022) successfully posted to webhook!\u0022 });",
+      "Context": "                if (response.IsSuccessStatusCode)\r\n                {\r\n                    result = true;\r\n                    // TODO: Modernize helper - AdminLogService.PostItem(new AdminLogMessage() { Title = \u0022INFORMATION\u0022, Message = \u0022Generated Name (\u0022 \u002B generatedName.ResourceName \u002B \u0022) successfully posted to webhook!\u0022 });\r\n                }\r\n                else\r\n                {",
+      "StartLine": 815,
+      "EndLine": 821
+    },
+    {
+      "Id": 25,
+      "Type": "TODO",
+      "File": "src\\Helpers\\ConfigurationHelper.cs",
+      "Line": 822,
+      "Text": "Modernize helper - AdminLogService.PostItem(new AdminLogMessage() { Title = \u0022INFORMATION\u0022, Message = \u0022Generated Name (\u0022 \u002B generatedName.ResourceName \u002B \u0022) not successfully posted to webhook! \u0022 \u002B response.ReasonPhrase });",
+      "Context": "                }\r\n                else\r\n                {\r\n                    // TODO: Modernize helper - AdminLogService.PostItem(new AdminLogMessage() { Title = \u0022INFORMATION\u0022, Message = \u0022Generated Name (\u0022 \u002B generatedName.ResourceName \u002B \u0022) not successfully posted to webhook! \u0022 \u002B response.ReasonPhrase });\r\n                }\r\n            }\r\n            catch (Exception) {",
+      "StartLine": 819,
+      "EndLine": 825
+    },
+    {
+      "Id": 26,
+      "Type": "TODO",
+      "File": "src\\Helpers\\ConfigurationHelper.cs",
+      "Line": 826,
+      "Text": "Modernize helper - AdminLogService.PostItem(new AdminLogMessage() { Title = \u0022INFORMATION\u0022, Message = \u0022Generated Name (\u0022 \u002B generatedName.ResourceName \u002B \u0022) not successfully posted to webhook! \u0022 \u002B ex.Message });",
+      "Context": "                }\r\n            }\r\n            catch (Exception) {\r\n                // TODO: Modernize helper - AdminLogService.PostItem(new AdminLogMessage() { Title = \u0022INFORMATION\u0022, Message = \u0022Generated Name (\u0022 \u002B generatedName.ResourceName \u002B \u0022) not successfully posted to webhook! \u0022 \u002B ex.Message });\r\n            }\r\n            return result;\r\n        }",
+      "StartLine": 823,
+      "EndLine": 829
+    },
+    {
+      "Id": 27,
+      "Type": "TODO",
+      "File": "src\\Helpers\\ConfigurationHelper.cs",
+      "Line": 856,
+      "Text": "Modernize helper - AdminLogService.PostItem(new AdminLogMessage() { Title = \u0022ERROR\u0022, Message = ex.Message });",
+      "Context": "                return result;\r\n            }\r\n            catch (Exception) {\r\n                // TODO: Modernize helper - AdminLogService.PostItem(new AdminLogMessage() { Title = \u0022ERROR\u0022, Message = ex.Message });\r\n            }\r\n            return result;\r\n        }",
+      "StartLine": 853,
+      "EndLine": 859
+    },
+    {
+      "Id": 28,
+      "Type": "TODO",
+      "File": "src\\Helpers\\ConfigurationHelper.cs",
+      "Line": 944,
+      "Text": "Modernize helper - AdminLogService.PostItem(new AdminLogMessage() { Title = \u0022ERROR\u0022, Message = ex.Message });",
+      "Context": "                }\r\n            }\r\n            catch (Exception) {\r\n                // TODO: Modernize helper - AdminLogService.PostItem(new AdminLogMessage() { Title = \u0022ERROR\u0022, Message = ex.Message });\r\n            }\r\n        }\r\n",
+      "StartLine": 941,
+      "EndLine": 947
+    },
+    {
+      "Id": 29,
+      "Type": "TODO",
+      "File": "src\\Helpers\\ConfigurationHelper.cs",
+      "Line": 964,
+      "Text": "Modernize helper - AdminLogService.PostItem(new AdminLogMessage() { Title = \u0022ERROR\u0022, Message = ex.Message });",
+      "Context": "                return result;\r\n            }\r\n            catch (Exception) {\r\n                // TODO: Modernize helper - AdminLogService.PostItem(new AdminLogMessage() { Title = \u0022ERROR\u0022, Message = ex.Message });\r\n            }\r\n            return result;\r\n        }",
+      "StartLine": 961,
+      "EndLine": 967
+    },
+    {
+      "Id": 30,
+      "Type": "TODO",
+      "File": "src\\Helpers\\FileSystemHelper.cs",
+      "Line": 108,
+      "Text": "Modernize helper - AdminLogService.PostItem(new AdminLogMessage() { Title = \u0022ERROR\u0022, Message = ex.Message });",
+      "Context": "                return \u0022Config updated.\u0022;\r\n            }\r\n            catch (Exception ex) {\r\n                // TODO: Modernize helper - AdminLogService.PostItem(new AdminLogMessage() { Title = \u0022ERROR\u0022, Message = ex.Message });\r\n                return ex;\r\n            }\r\n        }",
+      "StartLine": 105,
+      "EndLine": 111
+    },
+    {
+      "Id": 31,
+      "Type": "TODO",
+      "File": "src\\Helpers\\FileSystemHelper.cs",
+      "Line": 135,
+      "Text": "Modernize helper - AdminLogService.PostItem(new AdminLogMessage() { Title = \u0022ERROR\u0022, Message = ex.Message });",
+      "Context": "                }\r\n            }\r\n            catch (Exception) {\r\n                // TODO: Modernize helper - AdminLogService.PostItem(new AdminLogMessage() { Title = \u0022ERROR\u0022, Message = ex.Message });\r\n            }\r\n            return result;\r\n        }",
+      "StartLine": 132,
+      "EndLine": 138
+    },
+    {
+      "Id": 32,
+      "Type": "TODO",
+      "File": "src\\Helpers\\GeneralHelper.cs",
+      "Line": 34,
+      "Text": "Modernize helper - AdminLogService.PostItem(new AdminLogMessage() { Title = \u0022ERROR\u0022, Message = ex.Message });",
+      "Context": "                return SourceData!.GetType()!.GetProperty(propName)!.GetValue(SourceData, null);\r\n            }\r\n            catch (Exception) {\r\n                // TODO: Modernize helper - AdminLogService.PostItem(new AdminLogMessage() { Title = \u0022ERROR\u0022, Message = ex.Message });\r\n                return null;\r\n            }\r\n        }",
+      "StartLine": 31,
+      "EndLine": 37
+    },
+    {
+      "Id": 33,
+      "Type": "TODO",
+      "File": "src\\Helpers\\GeneralHelper.cs",
+      "Line": 123,
+      "Text": "Modernize helper - AdminLogService.PostItem(new AdminLogMessage() { Title = \u0022ERROR\u0022, Message = ex.Message });",
+      "Context": "                data = await httpClient.GetStringAsync(url);\r\n            }\r\n            catch (Exception) {\r\n                // TODO: Modernize helper - AdminLogService.PostItem(new AdminLogMessage() { Title = \u0022ERROR\u0022, Message = ex.Message });\r\n                data = \u0022\u0022;\r\n            }\r\n            return data;",
+      "StartLine": 120,
+      "EndLine": 126
+    },
+    {
+      "Id": 34,
+      "Type": "TODO",
+      "File": "src\\Helpers\\GeneralHelper.cs",
+      "Line": 208,
+      "Text": "Modernize helper - AdminLogService.PostItem(new AdminLogMessage() { Title = \u0022ERROR\u0022, Message = ex.Message });",
+      "Context": "                }\r\n            }\r\n            catch (Exception) {\r\n                // TODO: Modernize helper - AdminLogService.PostItem(new AdminLogMessage() { Title = \u0022ERROR\u0022, Message = ex.Message });\r\n            }\r\n            return returntype;\r\n        }",
+      "StartLine": 205,
+      "EndLine": 211
+    },
+    {
+      "Id": 35,
+      "Type": "TODO",
+      "File": "src\\Helpers\\IdentityHelper.cs",
+      "Line": 68,
+      "Text": "Modernize helper - AdminLogService.PostItem(new AdminLogMessage() { Title = \u0022ERROR\u0022, Message = ex.Message });",
+      "Context": "                }\r\n            }\r\n            catch (Exception) {\r\n                // TODO: Modernize helper - AdminLogService.PostItem(new AdminLogMessage() { Title = \u0022ERROR\u0022, Message = ex.Message });\r\n            }\r\n            return currentuser;\r\n        }",
+      "StartLine": 65,
+      "EndLine": 71
+    },
+    {
+      "Id": 36,
+      "Type": "TODO",
+      "File": "src\\Helpers\\ModalHelper.cs",
+      "Line": 53,
+      "Text": "Modernize helper - AdminLogService.PostItem(new AdminLogMessage() { Title = \u0022ERROR\u0022, Message = ex.Message });",
+      "Context": "                }\r\n            }\r\n            catch (Exception) {\r\n                // TODO: Modernize helper - AdminLogService.PostItem(new AdminLogMessage() { Title = \u0022ERROR\u0022, Message = ex.Message });\r\n            }\r\n            return response;\r\n        }",
+      "StartLine": 50,
+      "EndLine": 56
+    },
+    {
+      "Id": 37,
+      "Type": "TODO",
+      "File": "src\\Helpers\\ModalHelper.cs",
+      "Line": 102,
+      "Text": "Modernize helper - AdminLogService.PostItem(new AdminLogMessage() { Title = \u0022ERROR\u0022, Message = ex.Message });",
+      "Context": "                }\r\n            }\r\n            catch (Exception) {\r\n                // TODO: Modernize helper - AdminLogService.PostItem(new AdminLogMessage() { Title = \u0022ERROR\u0022, Message = ex.Message });\r\n            }\r\n            return response;\r\n        }",
+      "StartLine": 99,
+      "EndLine": 105
+    },
+    {
+      "Id": 38,
+      "Type": "TODO",
+      "File": "src\\Helpers\\ModalHelper.cs",
+      "Line": 146,
+      "Text": "Modernize helper - AdminLogService.PostItem(new AdminLogMessage() { Title = \u0022ERROR\u0022, Message = ex.Message });",
+      "Context": "                }\r\n            }\r\n            catch (Exception) {\r\n                // TODO: Modernize helper - AdminLogService.PostItem(new AdminLogMessage() { Title = \u0022ERROR\u0022, Message = ex.Message });\r\n            }\r\n        }\r\n",
+      "StartLine": 143,
+      "EndLine": 149
+    },
+    {
+      "Id": 39,
+      "Type": "TODO",
+      "File": "src\\Helpers\\ModalHelper.cs",
+      "Line": 204,
+      "Text": "Modernize helper - AdminLogService.PostItem(new AdminLogMessage() { Title = \u0022ERROR\u0022, Message = ex.Message });",
+      "Context": "                }\r\n            }\r\n            catch (Exception) {\r\n                // TODO: Modernize helper - AdminLogService.PostItem(new AdminLogMessage() { Title = \u0022ERROR\u0022, Message = ex.Message });\r\n            }\r\n            return response;\r\n        }",
+      "StartLine": 201,
+      "EndLine": 207
+    },
+    {
+      "Id": 40,
+      "Type": "TODO",
+      "File": "src\\Helpers\\ModalHelper.cs",
+      "Line": 258,
+      "Text": "Modernize helper - AdminLogService.PostItem(new AdminLogMessage() { Title = \u0022ERROR\u0022, Message = ex.Message });",
+      "Context": "                }\r\n            }\r\n            catch (Exception) {\r\n                // TODO: Modernize helper - AdminLogService.PostItem(new AdminLogMessage() { Title = \u0022ERROR\u0022, Message = ex.Message });\r\n            }\r\n            return response;\r\n        }",
+      "StartLine": 255,
+      "EndLine": 261
+    },
+    {
+      "Id": 41,
+      "Type": "TODO",
+      "File": "src\\Helpers\\ValidationHelper.cs",
+      "Line": 84,
+      "Text": "Modernize helper - AdminLogService.PostItem(new AdminLogMessage() { Title = \u0022ERROR\u0022, Message = ex.Message });",
+      "Context": "                }\r\n            }\r\n            catch (Exception) {\r\n                // TODO: Modernize helper - AdminLogService.PostItem(new AdminLogMessage() { Title = \u0022ERROR\u0022, Message = ex.Message });\r\n            }\r\n            return valid;\r\n        }",
+      "StartLine": 81,
+      "EndLine": 87
+    },
+    {
+      "Id": 42,
+      "Type": "TODO",
+      "File": "src\\Helpers\\ValidationHelper.cs",
+      "Line": 272,
+      "Text": "Modernize helper - AdminLogService.PostItem(new AdminLogMessage() { Title = \u0022ERROR\u0022, Message = ex.Message });",
+      "Context": "                response.Message = sbMessage.ToString();\r\n            }\r\n            catch (Exception) {\r\n                // TODO: Modernize helper - AdminLogService.PostItem(new AdminLogMessage() { Title = \u0022ERROR\u0022, Message = ex.Message });\r\n                response.Valid = false;\r\n                response.Name = name;\r\n                response.Message = \u0022There was a problem validating the name.\u0022;",
+      "StartLine": 269,
+      "EndLine": 275
+    }
+  ]
+}

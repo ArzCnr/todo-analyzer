@@ -1,0 +1,125 @@
+{
+  "Project": "S7NetPlus/s7netplus",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "S7.Net\\COTP.cs",
+      "Line": 48,
+      "Text": "Handle other PDUTypes",
+      "Context": "                        Array.Copy(tPKT.Data, HeaderLength \u002B 1, Data, 0, Data.Length);\r\n                        return;\r\n                    }\r\n                    //TODO: Handle other PDUTypes\r\n                }\r\n                Data = new byte[0];\r\n            }",
+      "StartLine": 45,
+      "EndLine": 51
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "S7.Net\\PLC.cs",
+      "Line": 306,
+      "Text": "free unmanaged resources (unmanaged objects) and override a finalizer below.",
+      "Context": "                    Close();\r\n                }\r\n\r\n                // TODO: free unmanaged resources (unmanaged objects) and override a finalizer below.\r\n                // TODO: set large fields to null.\r\n\r\n                disposedValue = true;",
+      "StartLine": 303,
+      "EndLine": 309
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "S7.Net\\PLC.cs",
+      "Line": 307,
+      "Text": "set large fields to null.",
+      "Context": "                }\r\n\r\n                // TODO: free unmanaged resources (unmanaged objects) and override a finalizer below.\r\n                // TODO: set large fields to null.\r\n\r\n                disposedValue = true;\r\n            }",
+      "StartLine": 304,
+      "EndLine": 310
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "S7.Net\\PLC.cs",
+      "Line": 313,
+      "Text": "override a finalizer only if Dispose(bool disposing) above has code to free unmanaged resources.",
+      "Context": "            }\r\n        }\r\n\r\n        // TODO: override a finalizer only if Dispose(bool disposing) above has code to free unmanaged resources.\r\n        // ~Plc() {\r\n        //   // Do not change this code. Put cleanup code in Dispose(bool disposing) above.\r\n        //   Dispose(false);",
+      "StartLine": 310,
+      "EndLine": 316
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "S7.Net\\PLC.cs",
+      "Line": 324,
+      "Text": "uncomment the following line if the finalizer is overridden above.",
+      "Context": "        {\r\n            // Do not change this code. Put cleanup code in Dispose(bool disposing) above.\r\n            Dispose(true);\r\n            // TODO: uncomment the following line if the finalizer is overridden above.\r\n            // GC.SuppressFinalize(this);\r\n        }\r\n        #endregion",
+      "StartLine": 321,
+      "EndLine": 327
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "S7.Net\\PlcAsynchronous.cs",
+      "Line": 94,
+      "Text": "check if this should not rather be UInt16.",
+      "Context": "            if (s7data.Length \u003C 20)\r\n                throw new WrongNumberOfBytesException(\u0022Not enough data received in response to Communication Setup\u0022);\r\n\r\n            // TODO: check if this should not rather be UInt16.\r\n            MaxPDUSize = s7data[18] * 256 \u002B s7data[19];\r\n        }\r\n",
+      "StartLine": 91,
+      "EndLine": 97
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "S7.Net\\PlcSynchronous.cs",
+      "Line": 213,
+      "Text": "Figure out how to use MaxPDUSize here",
+      "Context": "            int localIndex = 0;\r\n            while (value.Length \u003E 0)\r\n            {\r\n                //TODO: Figure out how to use MaxPDUSize here\r\n                //Snap7 seems to choke on PDU sizes above 256 even if snap7\r\n                //replies with bigger PDU size in connection setup.\r\n                var maxToWrite = Math.Min(value.Length, MaxPDUSize - 28);//TODO tested only when the MaxPDUSize is 480",
+      "StartLine": 210,
+      "EndLine": 216
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "S7.Net\\PlcSynchronous.cs",
+      "Line": 216,
+      "Text": "tested only when the MaxPDUSize is 480",
+      "Context": "                //TODO: Figure out how to use MaxPDUSize here\r\n                //Snap7 seems to choke on PDU sizes above 256 even if snap7\r\n                //replies with bigger PDU size in connection setup.\r\n                var maxToWrite = Math.Min(value.Length, MaxPDUSize - 28);//TODO tested only when the MaxPDUSize is 480\r\n                WriteBytesWithASingleRequest(dataType, db, startByteAdr \u002B localIndex, value.Slice(0, maxToWrite));\r\n                value = value.Slice(maxToWrite);\r\n                localIndex \u002B= maxToWrite;",
+      "StartLine": 213,
+      "EndLine": 219
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "S7.Net.UnitTest\\S7NetTestsSync.cs",
+      "Line": 1136,
+      "Text": "free unmanaged resources (unmanaged objects) and override a finalizer below.",
+      "Context": "                    plc.Close();\r\n                }\r\n\r\n                // TODO: free unmanaged resources (unmanaged objects) and override a finalizer below.\r\n                // TODO: set large fields to null.\r\n\r\n                disposedValue = true;",
+      "StartLine": 1133,
+      "EndLine": 1139
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "S7.Net.UnitTest\\S7NetTestsSync.cs",
+      "Line": 1137,
+      "Text": "set large fields to null.",
+      "Context": "                }\r\n\r\n                // TODO: free unmanaged resources (unmanaged objects) and override a finalizer below.\r\n                // TODO: set large fields to null.\r\n\r\n                disposedValue = true;\r\n            }",
+      "StartLine": 1134,
+      "EndLine": 1140
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "S7.Net.UnitTest\\S7NetTestsSync.cs",
+      "Line": 1143,
+      "Text": "override a finalizer only if Dispose(bool disposing) above has code to free unmanaged resources.",
+      "Context": "            }\r\n        }\r\n\r\n        // TODO: override a finalizer only if Dispose(bool disposing) above has code to free unmanaged resources.\r\n        // ~S7NetTests() {\r\n        //   // Do not change this code. Put cleanup code in Dispose(bool disposing) above.\r\n        //   Dispose(false);",
+      "StartLine": 1140,
+      "EndLine": 1146
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "S7.Net.UnitTest\\S7NetTestsSync.cs",
+      "Line": 1154,
+      "Text": "uncomment the following line if the finalizer is overridden above.",
+      "Context": "        {\r\n            // Do not change this code. Put cleanup code in Dispose(bool disposing) above.\r\n            Dispose(true);\r\n            // TODO: uncomment the following line if the finalizer is overridden above.\r\n            // GC.SuppressFinalize(this);\r\n        }\r\n        #endregion",
+      "StartLine": 1151,
+      "EndLine": 1157
+    }
+  ]
+}

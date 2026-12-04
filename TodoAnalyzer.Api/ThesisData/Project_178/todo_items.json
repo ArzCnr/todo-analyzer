@@ -1,0 +1,315 @@
+{
+  "Project": "john-h-k/MathSharp",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "sources\\MathSharp\\Attributes\\HfaAttribute.cs",
+      "Line": 5,
+      "Text": "for analyzer",
+      "Context": "\r\nnamespace MathSharp.Attributes\r\n{\r\n    // TODO for analyzer\r\n    /// \u003Csummary\u003E\r\n    /// Indicates a type is desired to be a Homogeneous Float Aggregate type,\r\n    /// which consists of up to and including 4 identical floating point types, either",
+      "StartLine": 2,
+      "EndLine": 8
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "sources\\MathSharp\\Attributes\\HvaAttribute.cs",
+      "Line": 6,
+      "Text": "for analyzer",
+      "Context": "\r\nnamespace MathSharp.Attributes\r\n{\r\n    // TODO for analyzer\r\n    /// \u003Csummary\u003E\r\n    /// Indicates a type is desired to be a Homogeneous Vector Aggregate type,\r\n    /// which consists of up to and including 4 identical vector types,",
+      "StartLine": 3,
+      "EndLine": 9
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "sources\\MathSharp\\Matrix\\MatrixStorageTypes.cs",
+      "Line": 54,
+      "Text": "Use Unsafe.SkipInit\u003CT\u003E(out T)",
+      "Context": "\r\n        public unsafe Matrix4x4F(Vector4F e1, Vector4F e2, Vector4F e3, Vector4F e4)\r\n        {\r\n            fixed (void* p = \u0026this) { } // TODO Use Unsafe.SkipInit\u003CT\u003E(out T)\r\n            Unsafe.As\u003Cfloat, Vector4F\u003E(ref Unsafe.AsRef(in E11)) = e1;\r\n            Unsafe.As\u003Cfloat, Vector4F\u003E(ref Unsafe.AsRef(in E21)) = e2;\r\n            Unsafe.As\u003Cfloat, Vector4F\u003E(ref Unsafe.AsRef(in E31)) = e3;",
+      "StartLine": 51,
+      "EndLine": 57
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "sources\\MathSharp\\Quaternion\\Quaternion.cs",
+      "Line": 145,
+      "Text": "2D and 4D transform quaternion methods",
+      "Context": "            return result;\r\n        }\r\n        \r\n        // TODO 2D and 4D transform quaternion methods\r\n\r\n        public static Vector128\u003Cfloat\u003E Transform3D(Vector128\u003Cfloat\u003E value, Vector128\u003Cfloat\u003E quaternion)\r\n        {",
+      "StartLine": 142,
+      "EndLine": 148
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "sources\\MathSharp\\Matrix\\MatrixSingle\\MatrixOperations.cs",
+      "Line": 221,
+      "Text": "use Unsafe.SkipInit\u003CT\u003E(out T)",
+      "Context": "\r\n        public static unsafe bool Decompose(MatrixSingle matrix, out Vector128\u003Cfloat\u003E scale, out Vector128\u003Cfloat\u003E rotation, out Vector128\u003Cfloat\u003E translation)\r\n        {\r\n            // TODO use Unsafe.SkipInit\u003CT\u003E(out T)\r\n            scale = default;\r\n\r\n            translation = matrix._v3;",
+      "StartLine": 218,
+      "EndLine": 224
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "sources\\MathSharp\\Vector\\Shared\\ComparisonResults.cs",
+      "Line": 158,
+      "Text": "I am too lazy/have not had time to benchmark \u0027\u0026\u0027 (branchless) vs \u0027\u0026\u0026\u0027 here",
+      "Context": "        public static bool AreMixed(this Vector128\u003Cfloat\u003E vector)\r\n        {\r\n            var mask = MoveMask(vector);\r\n            // TODO I am too lazy/have not had time to benchmark \u0027\u0026\u0027 (branchless) vs \u0027\u0026\u0026\u0027 here\r\n            return mask != 0 \u0026 mask != 0b_1111;\r\n        }\r\n",
+      "StartLine": 155,
+      "EndLine": 161
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "sources\\MathSharp\\Vector\\Shared\\IsSupported.cs",
+      "Line": 36,
+      "Text": "ARM",
+      "Context": "        /// \u003Csummary\u003E\r\n        /// Whether \u003Csee cref=\u0022Vector64{T}\u0022/\u003E is hardware accelerated in any way\r\n        /// \u003C/summary\u003E\r\n        public static bool IsVector64HwAccelerated =\u003E false; // TODO ARM\r\n\r\n        /// \u003Csummary\u003E\r\n        /// Whether \u003Csee cref=\u0022Vector128{T}\u0022/\u003E is hardware accelerated in any way",
+      "StartLine": 33,
+      "EndLine": 39
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "sources\\MathSharp\\Vector\\Shared\\IsSupported.cs",
+      "Line": 41,
+      "Text": "ARM",
+      "Context": "        /// \u003Csummary\u003E\r\n        /// Whether \u003Csee cref=\u0022Vector128{T}\u0022/\u003E is hardware accelerated in any way\r\n        /// \u003C/summary\u003E\r\n        public static bool IsVector128HwAccelerated =\u003E Sse.IsSupported; // TODO ARM\r\n\r\n        /// \u003Csummary\u003E\r\n        /// Whether \u003Csee cref=\u0022Vector256{T}\u0022/\u003E is hardware accelerated in any way",
+      "StartLine": 38,
+      "EndLine": 44
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "sources\\MathSharp\\Vector\\Shared\\IsSupported.cs",
+      "Line": 46,
+      "Text": "ARM",
+      "Context": "        /// \u003Csummary\u003E\r\n        /// Whether \u003Csee cref=\u0022Vector256{T}\u0022/\u003E is hardware accelerated in any way\r\n        /// \u003C/summary\u003E\r\n        public static bool IsVector256HwAccelerated =\u003E Avx.IsSupported; // TODO ARM\r\n\r\n        /// \u003Csummary\u003E\r\n        /// Represents the size, in bits, of a vectorSize",
+      "StartLine": 43,
+      "EndLine": 49
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "sources\\MathSharp\\Vector\\VectorFloatingPoint\\VectorDouble\\BasicMaths.cs",
+      "Line": 217,
+      "Text": "is this semantically equivalent to \u0027roundps\u0027?",
+      "Context": "\r\n            static Vector256\u003Cdouble\u003E SoftwareFallback(Vector256\u003Cdouble\u003E vector)\r\n            {\r\n                // TODO is this semantically equivalent to \u0027roundps\u0027?\r\n                return Vector256.Create(\r\n                    Math.Round(X(vector)),\r\n                    Math.Round(Y(vector)),",
+      "StartLine": 214,
+      "EndLine": 220
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "sources\\MathSharp\\Vector\\VectorFloatingPoint\\VectorDouble\\Conversions.cs",
+      "Line": 243,
+      "Text": "is this path better than Avx path or the same?",
+      "Context": "        {\r\n            if (Avx2.IsSupported)\r\n            {\r\n                // TODO is this path better than Avx path or the same?\r\n                return Avx2.BroadcastScalarToVector256(scalar.GetLower());\r\n            }\r\n            else if (Avx.IsSupported)",
+      "StartLine": 240,
+      "EndLine": 246
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "sources\\MathSharp\\Vector\\VectorFloatingPoint\\VectorDouble\\VectorOperations.cs",
+      "Line": 323,
+      "Text": "reuse vectors (minimal register usage) - potentially prevent any stack spilling",
+      "Context": "\r\n                return Avx.And(resultNonMaskedW, DoubleConstants.MaskW);\r\n\r\n                // TODO reuse vectors (minimal register usage) - potentially prevent any stack spilling\r\n            }\r\n\r\n            return Cross3D_Software(left, right);",
+      "StartLine": 320,
+      "EndLine": 326
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "sources\\MathSharp\\Vector\\VectorFloatingPoint\\VectorDouble\\VectorOperations.cs",
+      "Line": 336,
+      "Text": "",
+      "Context": "        /// \u003Cparam name=\u0022two\u0022\u003EThe second input vector.\u003C/param\u003E\r\n        /// \u003Cparam name=\u0022three\u0022\u003EThe third input vector.\u003C/param\u003E\r\n        /// \u003Creturns\u003EThe dot product of the two input vectors.\u003C/returns\u003E\r\n        // TODO \r\n        [MethodImpl(MaxOpt)]\r\n        public static Vector256\u003Cdouble\u003E Cross4D(Vector256\u003Cdouble\u003E one, Vector256\u003Cdouble\u003E two, Vector256\u003Cdouble\u003E three)\r\n        {",
+      "StartLine": 333,
+      "EndLine": 339
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "sources\\MathSharp\\Vector\\VectorFloatingPoint\\VectorSingle\\BasicMaths.cs",
+      "Line": 300,
+      "Text": "We should provide a symmetric alternative to this",
+      "Context": "\r\n        // Neither this or Min have symmetry with MathF/Math, where NaN is propagated - here, it is discarded, and also with \u002B0/-0, where with MathF/Math, \u002B0 is returned over -0,\r\n        // - here, the second op is returned irrelevant of value if both are \u002B0/-0\r\n        // TODO We should provide a symmetric alternative to this\r\n\r\n        [MethodImpl(MaxOpt)]\r\n        public static Vector128\u003Cfloat\u003E Max(Vector128\u003Cfloat\u003E left, Vector128\u003Cfloat\u003E right)",
+      "StartLine": 297,
+      "EndLine": 303
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "sources\\MathSharp\\Vector\\VectorFloatingPoint\\VectorSingle\\BasicMaths.cs",
+      "Line": 313,
+      "Text": "Neither this or Min have symmetry with MathF/Math, where NaN is propagated - here, it is discarded. We should provide a symmetric alternative to this",
+      "Context": "            return Max_Software(left, right);\r\n        }\r\n\r\n        // TODO Neither this or Min have symmetry with MathF/Math, where NaN is propagated - here, it is discarded. We should provide a symmetric alternative to this\r\n\r\n        [MethodImpl(MaxOpt)]\r\n        public static Vector128\u003Cfloat\u003E Min(Vector128\u003Cfloat\u003E left, Vector128\u003Cfloat\u003E right)",
+      "StartLine": 310,
+      "EndLine": 316
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "sources\\MathSharp\\Vector\\VectorFloatingPoint\\VectorSingle\\BasicMaths.cs",
+      "Line": 360,
+      "Text": "accelerate with SSE",
+      "Context": "            {\r\n                return Sse41.RoundToNearestInteger(vector);\r\n            }\r\n            // TODO accelerate with SSE\r\n\r\n            return SoftwareFallback(vector);\r\n",
+      "StartLine": 357,
+      "EndLine": 363
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "sources\\MathSharp\\Vector\\VectorFloatingPoint\\VectorSingle\\BasicMaths.cs",
+      "Line": 366,
+      "Text": "is this semantically equivalent to \u0027roundps\u0027?",
+      "Context": "\r\n            static Vector128\u003Cfloat\u003E SoftwareFallback(Vector128\u003Cfloat\u003E vector)\r\n            {\r\n                // TODO is this semantically equivalent to \u0027roundps\u0027?\r\n                return Vector128.Create(\r\n                    MathF.Round(X(vector)),\r\n                    MathF.Round(Y(vector)),",
+      "StartLine": 363,
+      "EndLine": 369
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "sources\\MathSharp\\Vector\\VectorFloatingPoint\\VectorSingle\\Conversions.cs",
+      "Line": 159,
+      "Text": "use Unsafe.SkipInit\u003CT\u003E(out T);",
+      "Context": "        [MethodImpl(MaxOpt)]\r\n        public static void ToVector4D(this Vector128\u003Cfloat\u003E vector, out float destination)\r\n        {\r\n            fixed (void* _ = \u0026destination) { } // TODO use Unsafe.SkipInit\u003CT\u003E(out T);\r\n            Unsafe.As\u003Cfloat, Vector128\u003Cfloat\u003E\u003E(ref destination) = vector;\r\n        }\r\n",
+      "StartLine": 156,
+      "EndLine": 162
+    },
+    {
+      "Id": 19,
+      "Type": "TODO",
+      "File": "sources\\MathSharp\\Vector\\VectorFloatingPoint\\VectorSingle\\Conversions.cs",
+      "Line": 267,
+      "Text": "is path better than Avx path or the same?",
+      "Context": "        {\r\n            if (Avx2.IsSupported)\r\n            {\r\n                // TODO is path better than Avx path or the same?\r\n                return Avx2.BroadcastScalarToVector128(scalar);\r\n            }\r\n            else if (Avx.IsSupported)",
+      "StartLine": 264,
+      "EndLine": 270
+    },
+    {
+      "Id": 20,
+      "Type": "TODO",
+      "File": "sources\\MathSharp\\Vector\\VectorFloatingPoint\\VectorSingle\\VectorOperations.cs",
+      "Line": 308,
+      "Text": "reuse vectors (minimal register usage) - potentially prevent any stack spilling",
+      "Context": "\r\n                return Sse.And(resultNonMaskedW, SingleConstants.MaskW);\r\n\r\n                // TODO reuse vectors (minimal register usage) - potentially prevent any stack spilling\r\n            }\r\n\r\n            return Cross3D_Software(left, right);",
+      "StartLine": 305,
+      "EndLine": 311
+    },
+    {
+      "Id": 21,
+      "Type": "TODO",
+      "File": "sources\\MathSharp\\Vector\\VectorFloatingPoint\\VectorSingle\\VectorOperations.cs",
+      "Line": 314,
+      "Text": "",
+      "Context": "            return Cross3D_Software(left, right);\r\n        }\r\n\r\n        // TODO \r\n        [MethodImpl(MaxOpt)]\r\n        public static Vector128\u003Cfloat\u003E Cross4D(Vector128\u003Cfloat\u003E one, Vector128\u003Cfloat\u003E two, Vector128\u003Cfloat\u003E three)\r\n        {",
+      "StartLine": 311,
+      "EndLine": 317
+    },
+    {
+      "Id": 22,
+      "Type": "TODO",
+      "File": "tests\\MathSharp.UnitTests\\VectorTests\\VectorDouble\\BitOperationsTests\\And.cs",
+      "Line": 37,
+      "Text": "wtf",
+      "Context": "        }\r\n\r\n        [Theory]\r\n        // TODO wtf\r\n#pragma warning disable xUnit1019\r\n        [MemberData(nameof(Data))]\r\n#pragma warning enable xUnit1019",
+      "StartLine": 34,
+      "EndLine": 40
+    },
+    {
+      "Id": 23,
+      "Type": "TODO",
+      "File": "tests\\MathSharp.UnitTests\\VectorTests\\VectorDouble\\BitOperationsTests\\AndNot.cs",
+      "Line": 38,
+      "Text": "wtf",
+      "Context": "        }\r\n\r\n        [Theory]\r\n        // TODO wtf\r\n#pragma warning disable xUnit1019\r\n        [MemberData(nameof(Data))]\r\n#pragma warning enable xUnit1019",
+      "StartLine": 35,
+      "EndLine": 41
+    },
+    {
+      "Id": 24,
+      "Type": "TODO",
+      "File": "tests\\MathSharp.UnitTests\\VectorTests\\VectorDouble\\BitOperationsTests\\Not.cs",
+      "Line": 33,
+      "Text": "wtf",
+      "Context": "        }\r\n\r\n        [Theory]\r\n        // TODO wtf\r\n#pragma warning disable xUnit1019\r\n        [MemberData(nameof(Data))]\r\n#pragma warning enable xUnit1019",
+      "StartLine": 30,
+      "EndLine": 36
+    },
+    {
+      "Id": 25,
+      "Type": "TODO",
+      "File": "tests\\MathSharp.UnitTests\\VectorTests\\VectorDouble\\BitOperationsTests\\Or.cs",
+      "Line": 38,
+      "Text": "wtf",
+      "Context": "        }\r\n\r\n        [Theory]\r\n        // TODO wtf\r\n#pragma warning disable xUnit1019\r\n        [MemberData(nameof(Data))]\r\n#pragma warning enable xUnit1019",
+      "StartLine": 35,
+      "EndLine": 41
+    },
+    {
+      "Id": 26,
+      "Type": "TODO",
+      "File": "tests\\MathSharp.UnitTests\\VectorTests\\VectorDouble\\BitOperationsTests\\Xor.cs",
+      "Line": 38,
+      "Text": "wtf",
+      "Context": "        }\r\n\r\n        [Theory]\r\n        // TODO wtf\r\n#pragma warning disable xUnit1019\r\n        [MemberData(nameof(Data))]\r\n#pragma warning enable xUnit1019",
+      "StartLine": 35,
+      "EndLine": 41
+    },
+    {
+      "Id": 27,
+      "Type": "TODO",
+      "File": "tests\\MathSharp.UnitTests\\VectorTests\\VectorSingle\\BitOperationsTests\\And.cs",
+      "Line": 38,
+      "Text": "wtf",
+      "Context": "        }\r\n\r\n        [Theory]\r\n        // TODO wtf\r\n#pragma warning disable xUnit1019\r\n        [MemberData(nameof(Data))]\r\n#pragma warning restore xUnit1019",
+      "StartLine": 35,
+      "EndLine": 41
+    },
+    {
+      "Id": 28,
+      "Type": "TODO",
+      "File": "tests\\MathSharp.UnitTests\\VectorTests\\VectorSingle\\BitOperationsTests\\AndNot.cs",
+      "Line": 39,
+      "Text": "wtf",
+      "Context": "        }\r\n\r\n        [Theory]\r\n        // TODO wtf\r\n#pragma warning disable xUnit1019\r\n        [MemberData(nameof(Data))]\r\n#pragma warning enable xUnit1019",
+      "StartLine": 36,
+      "EndLine": 42
+    },
+    {
+      "Id": 29,
+      "Type": "TODO",
+      "File": "tests\\MathSharp.UnitTests\\VectorTests\\VectorSingle\\BitOperationsTests\\Not.cs",
+      "Line": 33,
+      "Text": "wtf",
+      "Context": "        }\r\n\r\n        [Theory]\r\n        // TODO wtf\r\n#pragma warning disable xUnit1019\r\n        [MemberData(nameof(Data))]\r\n#pragma warning enable xUnit1019",
+      "StartLine": 30,
+      "EndLine": 36
+    },
+    {
+      "Id": 30,
+      "Type": "TODO",
+      "File": "tests\\MathSharp.UnitTests\\VectorTests\\VectorSingle\\BitOperationsTests\\Or.cs",
+      "Line": 38,
+      "Text": "wtf",
+      "Context": "        }\r\n\r\n        [Theory]\r\n        // TODO wtf\r\n#pragma warning disable xUnit1019\r\n        [MemberData(nameof(Data))]\r\n#pragma warning enable xUnit1019",
+      "StartLine": 35,
+      "EndLine": 41
+    },
+    {
+      "Id": 31,
+      "Type": "TODO",
+      "File": "tests\\MathSharp.UnitTests\\VectorTests\\VectorSingle\\BitOperationsTests\\Xor.cs",
+      "Line": 38,
+      "Text": "wtf",
+      "Context": "        }\r\n\r\n        [Theory]\r\n        // TODO wtf\r\n#pragma warning disable xUnit1019\r\n        [MemberData(nameof(Data))]\r\n#pragma warning enable xUnit1019",
+      "StartLine": 35,
+      "EndLine": 41
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "Project": "microsoft/VisualStudioUninstaller",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "UninstallerTests\\ConfigurationManagerSupportTests.cs",
+      "Line": 18,
+      "Text": "Add constructor logic here",
+      "Context": "        public ConfigurationManagerSupportTests()\r\n        {\r\n            //\r\n            // TODO: Add constructor logic here\r\n            //\r\n        }\r\n",
+      "StartLine": 15,
+      "EndLine": 21
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "UninstallerTests\\Uninstall_WrapperTests.cs",
+      "Line": 17,
+      "Text": "Add constructor logic here",
+      "Context": "        public Uninstall_WrapperTests()\r\n        {\r\n            //\r\n            // TODO: Add constructor logic here\r\n            //\r\n        }\r\n",
+      "StartLine": 14,
+      "EndLine": 20
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "UninstallerTests\\Uninstall_WrapperTests.cs",
+      "Line": 65,
+      "Text": "Add test logic here",
+      "Context": "        public void TestMethod1()\r\n        {\r\n            //\r\n            // TODO: Add test logic here\r\n            //\r\n        }\r\n    }",
+      "StartLine": 62,
+      "EndLine": 68
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "src\\VS.ConfigurationManager\\Bundle.cs",
+      "Line": 18,
+      "Text": "do these vars need to be static?",
+      "Context": "        private const string PackageCacheValue = @\u0022Package Cache\u0022;\r\n        private const string AppName = \u0022Bundle\u0022;\r\n\r\n        // TODO: do these vars need to be static?\r\n        private string Temp\r\n        {\r\n            get",
+      "StartLine": 15,
+      "EndLine": 21
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "src\\VS.ConfigurationManager\\Bundle.cs",
+      "Line": 57,
+      "Text": "Refactor constructors to use defaults.",
+      "Context": "\r\n        private System.Guid bundleid;\r\n\r\n        // TODO: Refactor constructors to use defaults.\r\n\r\n        /// \u003Csummary\u003EBundle creation forcing variables to be set.\u003C/summary\u003E\r\n        public Bundle()",
+      "StartLine": 54,
+      "EndLine": 60
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "src\\VS.ConfigurationManager\\Bundle.cs",
+      "Line": 115,
+      "Text": "does this need to be static.",
+      "Context": "            _installed = Directory.Exists(LocalInstallLocation) ? true : false;\r\n        }\r\n\r\n        // TODO: does this need to be static.\r\n        static private void SetObjectVariables()\r\n        {\r\n        }",
+      "StartLine": 112,
+      "EndLine": 118
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "src\\VS.ConfigurationManager.Support\\ElevationDetection.cs",
+      "Line": 44,
+      "Text": "Exception/ Exception Log",
+      "Context": "                {\r\n                    Logger.Log(\u0022Lower OS found (\u003C 6.0 revision or not Win32 NT)\u0022, Logger.MessageLevel.Information, AppName);\r\n                    Level = false;\r\n                    // Todo: Exception/ Exception Log\r\n                }\r\n                else\r\n                {",
+      "StartLine": 41,
+      "EndLine": 47
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "src\\VS.ConfigurationManager.Support\\ElevationDetection.cs",
+      "Line": 52,
+      "Text": "\u0022Exception Log / Exception\u0022",
+      "Context": "                    {\r\n                        Logger.Log(\u0022Not part of the Administrator role\u0022, Logger.MessageLevel.Information, AppName);\r\n                        Level = false;\r\n                        // Todo: \u0022Exception Log / Exception\u0022\r\n                    }\r\n                    else\r\n                    {",
+      "StartLine": 49,
+      "EndLine": 55
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "src\\VS.ConfigurationManager.Support\\Logger.cs",
+      "Line": 183,
+      "Text": "GetCaller frame is returning method names that do not appear to be correct in the log",
+      "Context": "\r\n        private static StackFrame GetCaller()\r\n        {\r\n            // TODO: GetCaller frame is returning method names that do not appear to be correct in the log\r\n\r\n            // Get our own, current namespace name.\r\n            _ThisAssembly = String.IsNullOrEmpty(_ThisAssembly) ? new StackFrame(0).GetMethod().DeclaringType.ToString() : _ThisAssembly;",
+      "StartLine": 180,
+      "EndLine": 186
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "src\\VS.ConfigurationManager.Support\\Utility.cs",
+      "Line": 191,
+      "Text": "uncomment the following line if the finalizer is overridden above.",
+      "Context": "        {\r\n            // Do not change this code. Put cleanup code in Dispose(bool disposing) above.\r\n            Dispose(true);\r\n            // TODO: uncomment the following line if the finalizer is overridden above.\r\n            GC.SuppressFinalize(this);\r\n        }\r\n",
+      "StartLine": 188,
+      "EndLine": 194
+    }
+  ]
+}

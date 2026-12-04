@@ -1,0 +1,335 @@
+{
+  "Project": "AvaloniaUI/AvaloniaEdit",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "src\\AvaloniaEdit\\RoutedCommand.cs",
+      "Line": 88,
+      "Text": "",
+      "Context": "            Execute(parameter, _inputElement);\r\n        }\r\n\r\n        // TODO\r\n        event EventHandler ICommand.CanExecuteChanged\r\n        {\r\n            add { }",
+      "StartLine": 85,
+      "EndLine": 91
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "src\\AvaloniaEdit\\TextEditor.cs",
+      "Line": 1102,
+      "Text": "load",
+      "Context": "            if (fileName == null)\r\n                throw new ArgumentNullException(nameof(fileName));\r\n\r\n            // TODO:load\r\n            //using (FileStream fs = new FileStream(fileName, FileMode.Open, FileAccess.Read, FileShare.Read))\r\n            //{\r\n            //    Load(fs);",
+      "StartLine": 1099,
+      "EndLine": 1105
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "src\\AvaloniaEdit\\TextEditor.cs",
+      "Line": 1156,
+      "Text": "save",
+      "Context": "        {\r\n            if (fileName == null)\r\n                throw new ArgumentNullException(nameof(fileName));\r\n            // TODO: save\r\n            //using (FileStream fs = new FileStream(fileName, FileMode.Create, FileAccess.Write, FileShare.None))\r\n            //{\r\n            //    Save(fs);",
+      "StartLine": 1153,
+      "EndLine": 1159
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "src\\AvaloniaEdit.Demo\\MainWindow.axaml.cs",
+      "Line": 136,
+      "Text": "VS Code didn\u0027t seem to have a border but it might be nice to have that option. For now just make it the same..",
+      "Context": "                    brush =\u003E\r\n                    {\r\n                        Editor.TextArea.TextView.CurrentLineBackground = brush;\r\n                        Editor.TextArea.TextView.CurrentLineBorder = new Pen(brush); // Todo: VS Code didn\u0027t seem to have a border but it might be nice to have that option. For now just make it the same..\r\n                    }))\r\n            {\r\n                Editor.TextArea.TextView.SetDefaultHighlightLineColors();",
+      "StartLine": 133,
+      "EndLine": 139
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "src\\AvaloniaEdit.Demo\\MainWindow.axaml.cs",
+      "Line": 142,
+      "Text": "looks like the margin doesn\u0027t have a active line highlight, would be a nice addition",
+      "Context": "                Editor.TextArea.TextView.SetDefaultHighlightLineColors();\r\n            }\r\n\r\n            //Todo: looks like the margin doesn\u0027t have a active line highlight, would be a nice addition\r\n            if (!ApplyBrushAction(e, \u0022editorLineNumber.foreground\u0022,\r\n                    brush =\u003E Editor.LineNumbersForeground = brush))\r\n            {",
+      "StartLine": 139,
+      "EndLine": 145
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "src\\AvaloniaEdit.Demo\\MainWindow.axaml.cs",
+      "Line": 256,
+      "Text": "delete elements using back key",
+      "Context": "\r\n        private void ClearControlButton_Click(object sender, RoutedEventArgs e)\r\n        {\r\n            //TODO: delete elements using back key\r\n            _generator.controls.Clear();\r\n            Editor.TextArea.TextView.Redraw();\r\n        }",
+      "StartLine": 253,
+      "EndLine": 259
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "src\\AvaloniaEdit\\CodeCompletion\\CompletionWindowBase.cs",
+      "Line": 374,
+      "Text": "check if needed",
+      "Context": "            this.VerticalOffset = position.Y;\r\n        }\r\n\r\n        // TODO: check if needed\r\n        ///// \u003Cinheritdoc/\u003E\r\n        //protected override void OnRenderSizeChanged(SizeChangedInfo sizeInfo)\r\n        //{",
+      "StartLine": 371,
+      "EndLine": 377
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "src\\AvaloniaEdit\\CodeCompletion\\OverloadInsightWindow.cs",
+      "Line": 69,
+      "Text": "UpdateLayout();",
+      "Context": "                }\r\n                if (e.Handled)\r\n                {\r\n                    // TODO: UpdateLayout();\r\n                    UpdatePosition();\r\n                }\r\n            }",
+      "StartLine": 66,
+      "EndLine": 72
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "src\\AvaloniaEdit\\Document\\DocumentLine.LineNode.cs",
+      "Line": 38,
+      "Text": "a possible optimization would be to combine \u0027totalLength\u0027 and the small fields into a single uint.",
+      "Context": "        // apparently the JIT only optimizes for memory when there are at least three small fields.\r\n        // Currently, DocumentLine takes 36 bytes on x86 (8 byte object overhead, 3 pointers, 3 ints, and another DWORD\r\n        // for the small fields).\r\n        // TODO: a possible optimization would be to combine \u0027totalLength\u0027 and the small fields into a single uint.\r\n        // delimiterSize takes only two bits, the two bools take another two bits; so there\u0027s still \r\n        // 28 bits left for totalLength. 268435455 characters per line should be enough for everyone :)\r\n",
+      "StartLine": 35,
+      "EndLine": 41
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "src\\AvaloniaEdit\\Document\\TextSegmentCollection.cs",
+      "Line": 1047,
+      "Text": "check if collection was modified during enumeration",
+      "Context": "                while (current != null)\r\n                {\r\n                    yield return (T)current;\r\n                    // TODO: check if collection was modified during enumeration\r\n                    current = current.Successor;\r\n                }\r\n            }",
+      "StartLine": 1044,
+      "EndLine": 1050
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "src\\AvaloniaEdit\\Editing\\Caret.cs",
+      "Line": 535,
+      "Text": "win32 caret",
+      "Context": "                if (visualLine != null)\r\n                {\r\n                    var caretRect = _textArea.OverstrikeMode ? CalcCaretOverstrikeRectangle(visualLine) : CalcCaretRectangle(visualLine);\r\n                    // TODO: win32 caret\r\n                    // Create Win32 caret so that Windows knows where our managed caret is. This is necessary for\r\n                    // features like \u0027Follow text editing\u0027 in the Windows Magnifier.\r\n                    //if (!hasWin32Caret) {",
+      "StartLine": 532,
+      "EndLine": 538
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "src\\AvaloniaEdit\\Editing\\Caret.cs",
+      "Line": 563,
+      "Text": "win32 caret",
+      "Context": "            _visible = false;\r\n            if (_hasWin32Caret)\r\n            {\r\n                // TODO: win32 caret\r\n                //Win32.DestroyCaret();\r\n                _hasWin32Caret = false;\r\n            }",
+      "StartLine": 560,
+      "EndLine": 566
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "src\\AvaloniaEdit\\Editing\\CaretLayer.cs",
+      "Line": 72,
+      "Text": "",
+      "Context": "\r\n        private void StartBlinkAnimation()\r\n        {\r\n            // TODO\r\n            var blinkTime = TimeSpan.FromMilliseconds(500); //Win32.CaretBlinkTime;\r\n            _blink = true; // the caret should visible initially\r\n                          // This is important if blinking is disabled (system reports a negative blinkTime)",
+      "StartLine": 69,
+      "EndLine": 75
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "src\\AvaloniaEdit\\Editing\\CaretNavigationCommandHandler.cs",
+      "Line": 452,
+      "Text": "could \u0027IsAtEnd\u0027 help here?",
+      "Context": "                var yPos = targetVisualLine.GetTextLineVisualYPosition(targetLine, VisualYPosition.LineMiddle);\r\n                var newVisualColumn = targetVisualLine.GetVisualColumn(new Point(xPos, yPos), enableVirtualSpace);\r\n\r\n                // prevent wrapping to the next line; TODO: could \u0027IsAtEnd\u0027 help here?\r\n                var targetLineStartCol = targetVisualLine.GetTextLineVisualStartColumn(targetLine);\r\n                if (newVisualColumn \u003E= targetLineStartCol \u002B targetLine.Length)\r\n                {",
+      "StartLine": 449,
+      "EndLine": 455
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "src\\AvaloniaEdit\\Editing\\EditingCommandHandler.cs",
+      "Line": 461,
+      "Text": "formats",
+      "Context": "            // Ensure we use the appropriate newline sequence for the OS\r\n            text = TextUtilities.NormalizeNewLines(text, Environment.NewLine);\r\n\r\n            // TODO: formats\r\n            //DataObject data = new DataObject();\r\n            //if (ConfirmDataFormat(textArea, data, DataFormats.UnicodeText))\r\n            //    data.SetText(text);",
+      "StartLine": 458,
+      "EndLine": 464
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "src\\AvaloniaEdit\\Editing\\EditingCommandHandler.cs",
+      "Line": 767,
+      "Text": "culture",
+      "Context": "\r\n        private static string InvertCase(string text)\r\n        {\r\n            // TODO: culture\r\n            //var culture = CultureInfo.CurrentCulture;\r\n            var buffer = text.ToCharArray();\r\n            for (var i = 0; i \u003C buffer.Length; \u002B\u002Bi)",
+      "StartLine": 764,
+      "EndLine": 770
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "src\\AvaloniaEdit\\Editing\\RectangleSelection.cs",
+      "Line": 368,
+      "Text": "might not work in all cases, but single \\r line endings are really rare today.",
+      "Context": "                throw new ArgumentNullException(nameof(textArea));\r\n            if (text == null)\r\n                throw new ArgumentNullException(nameof(text));\r\n            var newLineCount = text.AsEnumerable().Count(c =\u003E c == \u0027\\n\u0027); // TODO might not work in all cases, but single \\r line endings are really rare today.\r\n            var endLocation = new TextLocation(startPosition.Line \u002B newLineCount, startPosition.Column);\r\n            if (endLocation.Line \u003C= textArea.Document.LineCount)\r\n            {",
+      "StartLine": 365,
+      "EndLine": 371
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "src\\AvaloniaEdit\\Editing\\Selection.cs",
+      "Line": 223,
+      "Text": "html",
+      "Context": "            }\r\n        }\r\n\r\n        // TODO: html\r\n        /// \u003Csummary\u003E\r\n        /// Creates a HTML fragment for the selected text.\r\n        /// \u003C/summary\u003E",
+      "StartLine": 220,
+      "EndLine": 226
+    },
+    {
+      "Id": 19,
+      "Type": "TODO",
+      "File": "src\\AvaloniaEdit\\Editing\\TextArea.cs",
+      "Line": 113,
+      "Text": "",
+      "Context": "            DefaultInputHandler = new TextAreaDefaultInputHandler(this);\r\n            ActiveInputHandler = DefaultInputHandler;\r\n\r\n            // TODO\r\n            //textView.GetObservable(TextBlock.FontSizeProperty).Subscribe(_ =\u003E\r\n            //{\r\n            //    TextView.SetScrollOffset(new Vector(_offset.X, _offset.Y * TextView.DefaultLineHeight));",
+      "StartLine": 110,
+      "EndLine": 116
+    },
+    {
+      "Id": 20,
+      "Type": "TODO",
+      "File": "src\\AvaloniaEdit\\Editing\\TextArea.cs",
+      "Line": 839,
+      "Text": "check this",
+      "Context": "            {\r\n                if (string.IsNullOrEmpty(e.Text) || e.Text == \u0022\\x1b\u0022 || e.Text == \u0022\\b\u0022 || e.Text == \u0022\\u007f\u0022)\r\n                {\r\n                    // TODO: check this\r\n                    // ASCII 0x1b = ESC.\r\n                    // produces a TextInput event with that old ASCII control char\r\n                    // when Escape is pressed. We\u0027ll just ignore it.",
+      "StartLine": 836,
+      "EndLine": 842
+    },
+    {
+      "Id": 21,
+      "Type": "TODO",
+      "File": "src\\AvaloniaEdit\\Folding\\FoldingManager.cs",
+      "Line": 194,
+      "Text": "returns the longest folding instead of any folding at the first position after startOffset",
+      "Context": "        /// \u003C/summary\u003E\r\n        public FoldingSection GetNextFolding(int startOffset)\r\n        {\r\n            // TODO: returns the longest folding instead of any folding at the first position after startOffset\r\n            return _foldings.FindFirstSegmentWithStartAfter(startOffset);\r\n        }\r\n",
+      "StartLine": 191,
+      "EndLine": 197
+    },
+    {
+      "Id": 22,
+      "Type": "TODO",
+      "File": "src\\AvaloniaEdit\\Highlighting\\HtmlClipboard.cs",
+      "Line": 100,
+      "Text": "html",
+      "Context": "                var highlightedLine = highlighter != null ? highlighter.HighlightLine(line.LineNumber) : new HighlightedLine(document, line);\r\n                if (html.Length \u003E 0)\r\n                    html.AppendLine(\u0022\u003Cbr\u003E\u0022);\r\n                // TODO: html\r\n                var s = SimpleSegment.GetOverlap(segment, line);\r\n                html.Append(highlightedLine.ToHtml(s.Offset, s.EndOffset, options));\r\n                line = line.NextLine;",
+      "StartLine": 97,
+      "EndLine": 103
+    },
+    {
+      "Id": 23,
+      "Type": "TODO",
+      "File": "src\\AvaloniaEdit\\Highlighting\\HtmlRichTextWriter.cs",
+      "Line": 223,
+      "Text": "",
+      "Context": "\t\t/// \u003Cinheritdoc/\u003E\r\n\t\tpublic override void BeginSpan(FontFamily fontFamily)\r\n\t\t{\r\n\t\t\tBeginUnhandledSpan(); // TODO\r\n\t\t}\r\n\t\r\n\t\t/// \u003Cinheritdoc/\u003E",
+      "StartLine": 220,
+      "EndLine": 226
+    },
+    {
+      "Id": 24,
+      "Type": "TODO",
+      "File": "src\\AvaloniaEdit\\Highlighting\\RichTextModelWriter.cs",
+      "Line": 98,
+      "Text": "",
+      "Context": "//\t\t/// \u003Cinheritdoc/\u003E\r\n//\t\tpublic override void BeginSpan(FontFamily fontFamily)\r\n//\t\t{\r\n//\t\t\tBeginUnhandledSpan(); // TODO\r\n//\t\t}\r\n\t\t\r\n//\t\t/// \u003Cinheritdoc/\u003E",
+      "StartLine": 95,
+      "EndLine": 101
+    },
+    {
+      "Id": 25,
+      "Type": "TODO",
+      "File": "src\\AvaloniaEdit\\Rendering\\HeightTree.cs",
+      "Line": 33,
+      "Text": "Optimize this. This tree takes alot of memory.",
+      "Context": "\t/// \u003C/summary\u003E\r\n   internal sealed class HeightTree : ILineTracker, IDisposable\r\n\t{\r\n\t\t// TODO: Optimize this. This tree takes alot of memory.\r\n\t\t// (56 bytes for HeightTreeNode\r\n\t\t// We should try to get rid of the dictionary and find height nodes per index. (DONE!)\r\n\t\t// And we might do much better by compressing lines with the same height into a single node.",
+      "StartLine": 30,
+      "EndLine": 36
+    },
+    {
+      "Id": 26,
+      "Type": "TODO",
+      "File": "src\\AvaloniaEdit\\Rendering\\TextView.cs",
+      "Line": 746,
+      "Text": "EnsureVisualLines() ?",
+      "Context": "        /// \u003C/summary\u003E\r\n        public VisualLine GetVisualLine(int documentLineNumber)\r\n        {\r\n            // TODO: EnsureVisualLines() ?\r\n            foreach (var visualLine in _allVisualLines)\r\n            {\r\n                Debug.Assert(visualLine.IsDisposed == false);",
+      "StartLine": 743,
+      "EndLine": 749
+    },
+    {
+      "Id": 27,
+      "Type": "TODO",
+      "File": "src\\AvaloniaEdit\\Rendering\\TextView.cs",
+      "Line": 1729,
+      "Text": "change this method to also work outside the visible range -",
+      "Context": "        /// \u003C/summary\u003E\r\n        public VisualLine GetVisualLineFromVisualTop(double visualTop)\r\n        {\r\n            // TODO: change this method to also work outside the visible range -\r\n            // required to make GetPosition work as expected!\r\n            EnsureVisualLines();\r\n            foreach (var vl in VisualLines)",
+      "StartLine": 1726,
+      "EndLine": 1732
+    },
+    {
+      "Id": 28,
+      "Type": "TODO",
+      "File": "src\\AvaloniaEdit\\Rendering\\TextView.cs",
+      "Line": 2039,
+      "Text": "",
+      "Context": "                return false;\r\n            }\r\n\r\n            // TODO:\r\n            // Convert rectangle into our coordinate space.\r\n            //var childTransform = target.TransformToVisual(this);\r\n            //rectangle = childTransform.Value(rectangle);",
+      "StartLine": 2036,
+      "EndLine": 2042
+    },
+    {
+      "Id": 29,
+      "Type": "TODO",
+      "File": "src\\AvaloniaEdit\\Rendering\\VisualLine.cs",
+      "Line": 830,
+      "Text": "can inherit from Layoutable, but dev tools crash",
+      "Context": "        }\r\n    }\r\n\r\n    // TODO: can inherit from Layoutable, but dev tools crash\r\n    internal sealed class VisualLineDrawingVisual : Control\r\n    {\r\n        public VisualLine VisualLine { get; }",
+      "StartLine": 827,
+      "EndLine": 833
+    },
+    {
+      "Id": 30,
+      "Type": "TODO",
+      "File": "src\\AvaloniaEdit\\Utils\\FileReader.cs",
+      "Line": 269,
+      "Text": "Encoding.ASCII",
+      "Context": "            switch (state)\r\n            {\r\n                case ASCII:\r\n                    // TODO: Encoding.ASCII\r\n                    return new StreamReader(fs, IsAsciiCompatible(defaultEncoding) ? RemoveBom(defaultEncoding) : Encoding.UTF8);\r\n                case Error:\r\n                    // When the file seems to be non-UTF8,",
+      "StartLine": 266,
+      "EndLine": 272
+    },
+    {
+      "Id": 31,
+      "Type": "TODO",
+      "File": "src\\AvaloniaEdit\\Utils\\RichTextWriter.cs",
+      "Line": 28,
+      "Text": "This class (and derived classes) is currently unused; decide whether to keep it.",
+      "Context": "\r\nnamespace AvaloniaEdit.Utils\r\n{\r\n\t// TODO: This class (and derived classes) is currently unused; decide whether to keep it.\r\n\t// (until this is decided, keep the class internal)\r\n\r\n\t/// \u003Csummary\u003E",
+      "StartLine": 25,
+      "EndLine": 31
+    },
+    {
+      "Id": 32,
+      "Type": "TODO",
+      "File": "src\\AvaloniaEdit\\Utils\\RopeNode.cs",
+      "Line": 515,
+      "Text": "implement this more efficiently?",
+      "Context": "            }\r\n            if (Height == 0)\r\n            {\r\n                // TODO: implement this more efficiently?\r\n                return Insert(offset, CreateFromArray(array, arrayIndex, count));\r\n            }\r\n            {",
+      "StartLine": 512,
+      "EndLine": 518
+    },
+    {
+      "Id": 33,
+      "Type": "TODO",
+      "File": "src\\AvaloniaEdit\\Utils\\ValueStringBuilder_1.cs",
+      "Line": 8,
+      "Text": "this version is only compatible with .NET 11.0 or greater",
+      "Context": "\r\n#nullable enable\r\n\r\n// TODO: this version is only compatible with .NET 11.0 or greater\r\n#if NET11_0_OR_GREATER\r\n\r\nusing System;",
+      "StartLine": 5,
+      "EndLine": 11
+    }
+  ]
+}

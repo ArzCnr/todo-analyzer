@@ -1,0 +1,105 @@
+{
+  "Project": "jxlpzqc/TMSpeech",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "src\\TMSpeech\\Program.cs",
+      "Line": 40,
+      "Text": "\u5F53\u524D\u7A97\u53E3\u4F1A\u5361\u6B7B\uFF0C\u7B49\u5F8510\u79D2\u5C55\u793A\u62A5\u9519\u540E\u9000\u51FA\u3002\u5982\u4F55\u9632\u6B62\u5361\u6B7B\uFF1F",
+      "Context": "        catch (Exception e)\r\n        {\r\n            Debug.WriteLine($\u0022\u4E3B\u7EBF\u7A0B unhandled exception: {e.Message}\u0022);\r\n            // TODO \u5F53\u524D\u7A97\u53E3\u4F1A\u5361\u6B7B\uFF0C\u7B49\u5F8510\u79D2\u5C55\u793A\u62A5\u9519\u540E\u9000\u51FA\u3002\u5982\u4F55\u9632\u6B62\u5361\u6B7B\uFF1F\r\n            MessageBoxManager.GetMessageBoxStandard(\u0022\u4E25\u91CD\u9519\u8BEF\u0022, $\u0022\u672A\u6355\u83B7\u7684\u5F02\u5E38\uFF1A\\n{e.Message}\\n{e.StackTrace}\\n\u8BF7\u5C06\u65E5\u5FD7\u63D0\u4EA4\u5230Github Issue\uFF0C10s\u540E\u5E94\u7528\u5C06\u9000\u51FA\\n\u65E5\u5FD7\u6587\u4EF6\u4F4D\u7F6E\uFF1A{Directory.GetCurrentDirectory()}\\\\{LogFileName}\u0022).ShowAsync().Wait(10000);\r\n        }\r\n    }",
+      "StartLine": 37,
+      "EndLine": 43
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "src\\TMSpeech.Core\\JobManager.cs",
+      "Line": 312,
+      "Text": "unable to save existing text.",
+      "Context": "            // Clear text when stopped\r\n            var emptyTextArg = new SpeechEventArgs();\r\n            emptyTextArg.Text = new TextInfo(string.Empty);\r\n            // OnSentenceDone(emptyTextArg); // TODO unable to save existing text.\r\n            OnTextChanged(emptyTextArg);\r\n\r\n            _timer?.Dispose();",
+      "StartLine": 309,
+      "EndLine": 315
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "src\\TMSpeech.GUI\\App.axaml.cs",
+      "Line": 79,
+      "Text": "Implement single view platform initialization",
+      "Context": "        }\r\n        else if (ApplicationLifetime is ISingleViewApplicationLifetime singleViewPlatform)\r\n        {\r\n            // TODO: Implement single view platform initialization\r\n            // singleViewPlatform.MainView = new CaptionView();\r\n        }\r\n",
+      "StartLine": 76,
+      "EndLine": 82
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "src\\TMSpeech\\Services\\NotificationService.cs",
+      "Line": 66,
+      "Text": "OSX once implemented/stable",
+      "Context": "        }\r\n        else\r\n        {\r\n            //TODO: OSX once implemented/stable\r\n            manager = null;\r\n            return builder;\r\n        }",
+      "StartLine": 63,
+      "EndLine": 69
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "src\\TMSpeech\\Services\\NotificationService.cs",
+      "Line": 71,
+      "Text": "Any better way of doing this?",
+      "Context": "            return builder;\r\n        }\r\n\r\n        //TODO Any better way of doing this?\r\n        manager.Initialize().GetAwaiter().GetResult();\r\n\r\n        var manager_ = manager;",
+      "StartLine": 68,
+      "EndLine": 74
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "src\\TMSpeech.Core\\Plugins\\PluginManager.cs",
+      "Line": 78,
+      "Text": "print error message to user",
+      "Context": "                        Debug.WriteLine($\u0022Kill process now and disable this plugin next startup\u0022);\r\n                    }\r\n\r\n                    //TODO: print error message to user\r\n                    Debug.WriteLine(\u0022Unhandled exception, exit now\u0022);\r\n                    Debug.WriteLine(ex);\r\n                    //Environment.Exit(16);",
+      "StartLine": 75,
+      "EndLine": 81
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "src\\TMSpeech.GUI\\Controls\\AutoGrid.cs",
+      "Line": 32,
+      "Text": "Implement in AvaloniaUI",
+      "Context": "\r\n            o.SetValue(property, value);\r\n            return true;\r\n            //TODO: Implement in AvaloniaUI\r\n            /*\r\n            if (AvaloniaPropertyHelper.GetValueSource(o, property).BaseValueSource == BaseValueSource.Default)\r\n            {",
+      "StartLine": 29,
+      "EndLine": 35
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "src\\TMSpeech.GUI\\Views\\MainWindow.axaml.cs",
+      "Line": 59,
+      "Text": "Implement for other platforms",
+      "Context": "        }\r\n        else\r\n        {\r\n            // TODO: Implement for other platforms\r\n        }\r\n    }\r\n",
+      "StartLine": 56,
+      "EndLine": 62
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "src\\TMSpeech.Core\\Services\\AutoUpdate\\AutoUpdateManager.cs",
+      "Line": 19,
+      "Text": "implement it",
+      "Context": "{\r\n    public UpdateInfo? CheckUpdate()\r\n    {\r\n        // TODO: implement it\r\n        return null;\r\n    }\r\n}",
+      "StartLine": 16,
+      "EndLine": 22
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "src\\TMSpeech.Core\\Services\\Resource\\ResourceManager.cs",
+      "Line": 78,
+      "Text": "concurrency problem?",
+      "Context": "    {\r\n        if (_localCache == null || dismissCache)\r\n        {\r\n            // TODO: concurrency problem?\r\n            await RealGetLocalResources();\r\n        }\r\n",
+      "StartLine": 75,
+      "EndLine": 81
+    }
+  ]
+}

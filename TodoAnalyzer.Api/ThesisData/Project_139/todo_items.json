@@ -1,0 +1,405 @@
+{
+  "Project": "microsoft/Mobius",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "csharp\\AdapterTest\\DataFrameTest.cs",
+      "Line": 25,
+      "Text": "- complete impl",
+      "Context": "    [TestFixture]\r\n    public class DataFrameTest\r\n    {\r\n        //TODO - complete impl\r\n\r\n        private static Mock\u003CIDataFrameProxy\u003E mockDataFrameProxy;\r\n",
+      "StartLine": 22,
+      "EndLine": 28
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "csharp\\AdapterTest\\PayloadHelperTest.cs",
+      "Line": 343,
+      "Text": "",
+      "Context": "\r\n        internal static DateTime ReadDate(Stream s)\r\n        {\r\n            // TODO\r\n            return default(DateTime);\r\n        }\r\n",
+      "StartLine": 340,
+      "EndLine": 346
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "csharp\\AdapterTest\\PayloadHelperTest.cs",
+      "Line": 349,
+      "Text": "",
+      "Context": "\r\n        internal static DateTime ReadTime(Stream s)\r\n        {\r\n            // TODO\r\n            return default(DateTime);\r\n        }\r\n",
+      "StartLine": 346,
+      "EndLine": 352
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "csharp\\AdapterTest\\SparkConfTest.cs",
+      "Line": 23,
+      "Text": "- complete impl",
+      "Context": "    [TestFixture]\r\n    public class SparkConfTest\r\n    {\r\n        //TODO - complete impl\r\n\r\n        [Test]\r\n        public void TestSparkConfMethods()",
+      "StartLine": 20,
+      "EndLine": 26
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "csharp\\AdapterTest\\SparkContextTest.cs",
+      "Line": 24,
+      "Text": "- complete impl",
+      "Context": "    [TestFixture]\r\n    public class SparkContextTest\r\n    {\r\n        //TODO - complete impl\r\n\r\n        [Test]\r\n        public void TestSparkContextConstructor()",
+      "StartLine": 21,
+      "EndLine": 27
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "csharp\\WorkerTest\\WorkerTest.cs",
+      "Line": 678,
+      "Text": "verification should not depends on the output of worker",
+      "Context": "\r\n                Assert.AreEqual(100, count);\r\n\r\n                // TODO verification should not depends on the output of worker\r\n                // we postpone the test of assertMessage after worker exit\r\n                assertMessage = \u0022num_broadcast_variables: \u0022 \u002B (broadcastVariablesToAdd.Length \u002B broadcastVariablesToDelete.Length);\r\n            }",
+      "StartLine": 675,
+      "EndLine": 681
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "csharp\\AdapterTest\\Mocks\\MockConfigurationService.cs",
+      "Line": 16,
+      "Text": "",
+      "Context": "namespace AdapterTest.Mocks\r\n{\r\n    //Fakes is not supported in AppVeyor (CI that will probably be used with CSharpSpark in GitHub)\r\n    //Using custom implementation of mock for now. Replace with Moq or similiar framework //TODO\r\n    internal class MockConfigurationService : IConfigurationService\r\n    {\r\n        internal void InjectCSharpSparkWorkerPath(string path)",
+      "StartLine": 13,
+      "EndLine": 19
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "csharp\\Perf\\Microsoft.Spark.CSharp\\FreebaseDeletionsBenchmark.cs",
+      "Line": 112,
+      "Text": "- add perf suite for subquery",
+      "Context": "            var maxValue = maxArray.First();\r\n            var maxDeletions = PerfBenchmark.SqlContext.Sql(\u0022select * from freebasedeletions where \u0060count(_c1)\u0060 = \u0022 \u002B maxValue.Get(0));\r\n            maxDeletions.Show();\r\n            //TODO - add perf suite for subquery\r\n\r\n            stopwatch.Stop();\r\n            PerfBenchmark.ExecutionTimeList.Add(stopwatch.Elapsed);",
+      "StartLine": 109,
+      "EndLine": 115
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "csharp\\Samples\\Microsoft.Spark.CSharp\\DataFrameSamples.cs",
+      "Line": 1421,
+      "Text": "- fix this behavior is different than older versions of Spark",
+      "Context": "            var newNumPartitions = newDataFrame.MapPartitions(iters =\u003E new int[] { iters.Count() }).Count();\r\n            Console.WriteLine(\u0022After coalesce, numPartitions: {0}\u0022, newNumPartitions);\r\n\r\n            //TODO - fix this behavior is different than older versions of Spark\r\n            //if (SparkCLRSamples.Configuration.IsValidationEnabled)\r\n            //{\r\n            //    Assert.IsTrue(numPartitions == newNumPartitions * 2);",
+      "StartLine": 1418,
+      "EndLine": 1424
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "csharp\\Samples\\Microsoft.Spark.CSharp\\DStreamSamples.cs",
+      "Line": 130,
+      "Text": "automate kafka service",
+      "Context": "        /// \u003Csummary\u003E\r\n        /// start a local kafka service and create a \u0027test\u0027 topic with some data before running this sample\r\n        /// e.g. create 2 partitions with 100 messages which will be repartitioned into 10 RDD partitions\r\n        /// TODO: automate kafka service\r\n        /// \u003C/summary\u003E\r\n        [Sample(\u0022experimental\u0022)]\r\n        internal static void DStreamDirectKafkaWithRepartitionSample()",
+      "StartLine": 127,
+      "EndLine": 133
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "csharp\\Samples\\Microsoft.Spark.CSharp\\Program.cs",
+      "Line": 63,
+      "Text": "- add instructions to terminate java process",
+      "Context": "                ConsoleWriteLine(\u0022Completed running samples. Calling SparkContext.Stop() to tear down ...\u0022);\r\n                //following comment is necessary due to known issue in Spark. See https://issues.apache.org/jira/browse/SPARK-8333\r\n                ConsoleWriteLine(\u0022If this program (SparkCLRSamples.exe) does not terminate in 10 seconds, please manually terminate java process launched by this program!!!\u0022);\r\n                //TODO - add instructions to terminate java process\r\n                SparkContext.Stop();\r\n            }\r\n",
+      "StartLine": 60,
+      "EndLine": 66
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "csharp\\Worker\\Microsoft.Spark.CSharp\\Worker.cs",
+      "Line": 215,
+      "Text": "- complete the impl",
+      "Context": "\r\n        private static void ProcessIncludesItems(Stream networkStream)\r\n        {\r\n            // fetch names of includes - not used //TODO - complete the impl\r\n            int numberOfIncludesItems = SerDe.ReadInt(networkStream);\r\n            logger.LogDebug(\u0022num_includes: \u0022 \u002B numberOfIncludesItems);\r\n",
+      "StartLine": 212,
+      "EndLine": 218
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "csharp\\Adapter\\Microsoft.Spark.CSharp\\Core\\PairRDDFunctions.cs",
+      "Line": 333,
+      "Text": "add control over map-side aggregation",
+      "Context": "        }\r\n\r\n        /// \u003Csummary\u003E\r\n        /// # TODO: add control over map-side aggregation\r\n        /// Generic function to combine the elements for each key using a custom\r\n        /// set of aggregation functions.\r\n        /// ",
+      "StartLine": 330,
+      "EndLine": 336
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "csharp\\Adapter\\Microsoft.Spark.CSharp\\Core\\PipelinedRDD.cs",
+      "Line": 30,
+      "Text": "- give generic types a better id",
+      "Context": "        internal CSharpWorkerFunc workerFunc;\r\n        internal bool preservesPartitioning;\r\n\r\n        //TODO - give generic types a better id\r\n        /// \u003Csummary\u003E\r\n        /// Return a new RDD by applying a function to each partition of this RDD,\r\n        /// while tracking the index of the original partition.",
+      "StartLine": 27,
+      "EndLine": 33
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "csharp\\Adapter\\Microsoft.Spark.CSharp\\Core\\Profiler.cs",
+      "Line": 12,
+      "Text": "- complete the impl",
+      "Context": "\r\nnamespace Microsoft.Spark.CSharp.Core\r\n{\r\n    //TODO - complete the impl\r\n    /// \u003Csummary\u003E\r\n    /// A class represents a profiler\r\n    /// \u003C/summary\u003E",
+      "StartLine": 9,
+      "EndLine": 15
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "csharp\\Adapter\\Microsoft.Spark.CSharp\\Sql\\Catalog.cs",
+      "Line": 33,
+      "Text": "Enable these convenience functions if needed",
+      "Context": "            get { return catalogProxy.CurrentDatabase; }\r\n        }\r\n\r\n        // TODO Enable these convenience functions if needed\r\n        /*\r\n        public List\u003CDatabase\u003E GetDatabasesList()\r\n        {",
+      "StartLine": 30,
+      "EndLine": 36
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "csharp\\Adapter\\Microsoft.Spark.CSharp\\Sql\\DataFrame.cs",
+      "Line": 178,
+      "Text": "- add this method if needed to convert Row to collection of T",
+      "Context": "            return Rdd.Collect(info).Cast\u003CRow\u003E();\r\n        }\r\n\r\n        //TODO - add this method if needed to convert Row to collection of T\r\n        //public IEnumerable\u003CT\u003E Collect\u003CT\u003E()\r\n        //{\r\n        //    throw new NotImplementedException();",
+      "StartLine": 175,
+      "EndLine": 181
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "csharp\\Adapter\\Microsoft.Spark.CSharp\\Sql\\DataFrame.cs",
+      "Line": 207,
+      "Text": "- GetQueryExecution is called in JVM twice if extendd = true - fix that",
+      "Context": "        /// Prints the plans (logical and physical) to the console for debugging purposes\r\n        /// \u003C/summary\u003E\r\n        /// \u003Cparam name=\u0022extended\u0022\u003Eif true prints both query plan and execution plan; otherwise just prints query plan\u003C/param\u003E\r\n        public void Explain(bool extended = false) //TODO - GetQueryExecution is called in JVM twice if extendd = true - fix that\r\n        {\r\n            Console.WriteLine(dataFrameProxy.GetQueryExecution());\r\n            if (extended)",
+      "StartLine": 204,
+      "EndLine": 210
+    },
+    {
+      "Id": 19,
+      "Type": "TODO",
+      "File": "csharp\\Adapter\\Microsoft.Spark.CSharp\\Sql\\DataFrame.cs",
+      "Line": 372,
+      "Text": "need aliasing for self join",
+      "Context": "        /// \u003Cparam name=\u0022otherDataFrame\u0022\u003EDataFrame to join with\u003C/param\u003E\r\n        /// \u003Cparam name=\u0022joinColumnName\u0022\u003EColumn to join with.\u003C/param\u003E\r\n        /// \u003Creturns\u003EJoined DataFrame\u003C/returns\u003E\r\n        public DataFrame Join(DataFrame otherDataFrame, string joinColumnName) // TODO: need aliasing for self join\r\n        {\r\n            return new DataFrame(\r\n                dataFrameProxy.Join(otherDataFrame.dataFrameProxy, joinColumnName),",
+      "StartLine": 369,
+      "EndLine": 375
+    },
+    {
+      "Id": 20,
+      "Type": "TODO",
+      "File": "csharp\\Adapter\\Microsoft.Spark.CSharp\\Sql\\DataFrame.cs",
+      "Line": 385,
+      "Text": "need aliasing for self join",
+      "Context": "        /// \u003Cparam name=\u0022otherDataFrame\u0022\u003EDataFrame to join with\u003C/param\u003E\r\n        /// \u003Cparam name=\u0022joinColumnNames\u0022\u003EColumns to join with.\u003C/param\u003E\r\n        /// \u003Creturns\u003EJoined DataFrame\u003C/returns\u003E\r\n        public DataFrame Join(DataFrame otherDataFrame, string[] joinColumnNames) // TODO: need aliasing for self join\r\n        {\r\n            return new DataFrame(\r\n                dataFrameProxy.Join(otherDataFrame.dataFrameProxy, joinColumnNames),",
+      "StartLine": 382,
+      "EndLine": 388
+    },
+    {
+      "Id": 21,
+      "Type": "TODO",
+      "File": "csharp\\Adapter\\Microsoft.Spark.CSharp\\Sql\\SparkSession.cs",
+      "Line": 32,
+      "Text": "- refactor",
+      "Context": "        internal ISparkSessionProxy SparkSessionProxy\r\n        {\r\n            get { return sparkSessionProxy; } \r\n            //setter is used only for testing...//TODO - refactor\r\n            set { sparkSessionProxy = value; }\r\n        }\r\n",
+      "StartLine": 29,
+      "EndLine": 35
+    },
+    {
+      "Id": 22,
+      "Type": "TODO",
+      "File": "csharp\\Adapter\\Microsoft.Spark.CSharp\\Sql\\SqlContext.cs",
+      "Line": 60,
+      "Text": "- remove this constructor after fixing unit tests that reference this",
+      "Context": "            this.sparkContext = sparkContext;\r\n        }\r\n\r\n        //TODO - remove this constructor after fixing unit tests that reference this\r\n        internal SqlContext(SparkContext sparkContext, ISqlContextProxy sqlContextProxy)\r\n        {\r\n            this.sparkContext = sparkContext;",
+      "StartLine": 57,
+      "EndLine": 63
+    },
+    {
+      "Id": 23,
+      "Type": "TODO",
+      "File": "csharp\\Adapter\\Microsoft.Spark.CSharp\\Sql\\Types.cs",
+      "Line": 90,
+      "Text": "",
+      "Context": "\t\t\t\t\t}\r\n\t\t\t\t\tif (type.ToString() == \u0022udt\u0022)\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t// TODO\r\n\t\t\t\t\t\tthrow new NotImplementedException();\r\n\t\t\t\t\t}\r\n\t\t\t\t}",
+      "StartLine": 87,
+      "EndLine": 93
+    },
+    {
+      "Id": 24,
+      "Type": "TODO",
+      "File": "csharp\\Adapter\\Microsoft.Spark.CSharp\\Sql\\Types.cs",
+      "Line": 96,
+      "Text": "validate more JTokenType other than Object",
+      "Context": "\t\t\t\t}\r\n\t\t\t\tthrow new ArgumentException(string.Format(\u0022Could not parse data type: {0}\u0022, type));\r\n\t\t\t}\r\n\t\t\telse // {name: age, type: bigint,...} // TODO: validate more JTokenType other than Object\r\n\t\t\t{\r\n\t\t\t\treturn ParseAtomicType(json);\r\n\t\t\t}",
+      "StartLine": 93,
+      "EndLine": 99
+    },
+    {
+      "Id": 25,
+      "Type": "TODO",
+      "File": "csharp\\Adapter\\Microsoft.Spark.CSharp\\Sql\\Types.cs",
+      "Line": 508,
+      "Text": "this part may have some problems, not verified",
+      "Context": "\t\t\t\t\t\t}\r\n\r\n\t\t\t\t\t\treturn new RowImpl(valueOfArray,\r\n\t\t\t\t\t\t\telementType as StructType ?? convertArrayTypeToStructTypeFunc(elementType, valueOfArray.Length)).Values; // TODO: this part may have some problems, not verified\r\n\t\t\t\t\t};\r\n\t\t\t\t}\r\n\t\t\t\telse if (field.DataType is MapType)",
+      "StartLine": 505,
+      "EndLine": 511
+    },
+    {
+      "Id": 26,
+      "Type": "TODO",
+      "File": "csharp\\Adapter\\Microsoft.Spark.CSharp\\Sql\\Types.cs",
+      "Line": 513,
+      "Text": "",
+      "Context": "\t\t\t\t}\r\n\t\t\t\telse if (field.DataType is MapType)\r\n\t\t\t\t{\r\n\t\t\t\t\t//TODO\r\n\t\t\t\t\tthrow new NotImplementedException();\r\n\t\t\t\t}\r\n\t\t\t\telse if (field.DataType is StructType)",
+      "StartLine": 510,
+      "EndLine": 516
+    },
+    {
+      "Id": 27,
+      "Type": "TODO",
+      "File": "csharp\\Adapter\\Microsoft.Spark.CSharp\\Sql\\UdfRegistration.cs",
+      "Line": 31,
+      "Text": "- the following section is a copy of the same functionality in SQLContext..refactoring needed",
+      "Context": "            this.udfRegistrationProxy = udfRegistrationProxy;\r\n        }\r\n\r\n        //TODO - the following section is a copy of the same functionality in SQLContext..refactoring needed\r\n        #region UDF Registration\r\n        /// \u003Csummary\u003E\r\n        /// Register UDF with no input argument, e.g:",
+      "StartLine": 28,
+      "EndLine": 34
+    },
+    {
+      "Id": 28,
+      "Type": "TODO",
+      "File": "csharp\\Adapter\\Microsoft.Spark.CSharp\\Streaming\\Kafka.cs",
+      "Line": 180,
+      "Text": "move to scala and merge into DynamicPartitionKafkaRDD.getPartitions to remove above limitation",
+      "Context": "\r\n        /// \u003Csummary\u003E\r\n        /// topics should contain only one topic if choose to repartitions to a configured numPartitions\r\n        /// TODO: move to scala and merge into DynamicPartitionKafkaRDD.getPartitions to remove above limitation\r\n        /// \u003C/summary\u003E\r\n        /// \u003Cparam name=\u0022ssc\u0022\u003E\u003C/param\u003E\r\n        /// \u003Cparam name=\u0022topics\u0022\u003E\u003C/param\u003E",
+      "StartLine": 177,
+      "EndLine": 183
+    },
+    {
+      "Id": 29,
+      "Type": "FIXME",
+      "File": "csharp\\Adapter\\Microsoft.Spark.CSharp\\Streaming\\MapWithStateDStream.cs",
+      "Line": 347,
+      "Text": "set timingOut to true for those timeouted keys",
+      "Context": "        [NonSerialized]\r\n        internal bool defined = false;\r\n        [NonSerialized]\r\n        internal bool timingOut = false; // FIXME: set timingOut to true for those timeouted keys\r\n        [NonSerialized]\r\n        internal bool updated = false;\r\n        [NonSerialized]",
+      "StartLine": 344,
+      "EndLine": 350
+    },
+    {
+      "Id": 30,
+      "Type": "TODO",
+      "File": "csharp\\Adapter\\Microsoft.Spark.CSharp\\Interop\\Ipc\\JvmBridge.cs",
+      "Line": 83,
+      "Text": "- add boolean instead of int in the backend",
+      "Context": "                    s.Flush();\r\n\r\n                    var isMethodCallFailed = SerDe.ReadInt(s);\r\n                    //TODO - add boolean instead of int in the backend\r\n                    if (isMethodCallFailed != 0)\r\n                    {\r\n                        var jvmFullStackTrace = SerDe.ReadString(s);",
+      "StartLine": 80,
+      "EndLine": 86
+    },
+    {
+      "Id": 31,
+      "Type": "TODO",
+      "File": "csharp\\Adapter\\Microsoft.Spark.CSharp\\Interop\\Ipc\\JvmBridge.cs",
+      "Line": 94,
+      "Text": "- add support for other types",
+      "Context": "                    }\r\n\r\n                    var typeAsChar = Convert.ToChar(s.ReadByte());\r\n                    switch (typeAsChar) //TODO - add support for other types\r\n                    {\r\n                        case \u0027n\u0027:\r\n                            break;",
+      "StartLine": 91,
+      "EndLine": 97
+    },
+    {
+      "Id": 32,
+      "Type": "TODO",
+      "File": "csharp\\Adapter\\Microsoft.Spark.CSharp\\Interop\\Ipc\\PayloadHelper.cs",
+      "Line": 122,
+      "Text": "- Count() will traverse the collection - change interface?",
+      "Context": "                    else if (parameter is IEnumerable\u003Cbyte[]\u003E)\r\n                    {\r\n                        paramtersBytes.Add(GetTypeId(typeof(byte[])));\r\n                        paramtersBytes.Add(SerDe.ToBytes(((IEnumerable\u003Cbyte[]\u003E)parameter).Count())); //TODO - Count() will traverse the collection - change interface?\r\n                        foreach (var byteArray in (IEnumerable\u003Cbyte[]\u003E)parameter)\r\n                        {\r\n                            paramtersBytes.Add(SerDe.ToBytes(byteArray.Length));",
+      "StartLine": 119,
+      "EndLine": 125
+    },
+    {
+      "Id": 33,
+      "Type": "TODO",
+      "File": "csharp\\Adapter\\Microsoft.Spark.CSharp\\Interop\\Ipc\\PayloadHelper.cs",
+      "Line": 132,
+      "Text": "- Count() will traverse the collection - change interface?",
+      "Context": "                    else if (parameter is IEnumerable\u003Cstring\u003E)\r\n                    {\r\n                        paramtersBytes.Add(GetTypeId(typeof(string)));\r\n                        paramtersBytes.Add(SerDe.ToBytes(((IEnumerable\u003Cstring\u003E)parameter).Count())); //TODO - Count() will traverse the collection - change interface?\r\n                        paramtersBytes.AddRange(from stringVal in (IEnumerable\u003Cstring\u003E)parameter select ToPayloadBytes(stringVal));\r\n                    }\r\n                    else if (parameter is IEnumerable\u003CJvmObjectReference\u003E)",
+      "StartLine": 129,
+      "EndLine": 135
+    },
+    {
+      "Id": 34,
+      "Type": "TODO",
+      "File": "csharp\\Adapter\\Microsoft.Spark.CSharp\\Interop\\Ipc\\PayloadHelper.cs",
+      "Line": 138,
+      "Text": "- Count() will traverse the collection - change interface?",
+      "Context": "                    else if (parameter is IEnumerable\u003CJvmObjectReference\u003E)\r\n                    {\r\n                        paramtersBytes.Add(GetTypeId(typeof(JvmObjectReference)));\r\n                        paramtersBytes.Add(SerDe.ToBytes(((IEnumerable\u003CJvmObjectReference\u003E)parameter).Count())); //TODO - Count() will traverse the collection - change interface?\r\n                        paramtersBytes.AddRange(from jObj in (IEnumerable\u003CJvmObjectReference\u003E)parameter select ToPayloadBytes(jObj.Id));\r\n                    }\r\n                    else if (IsDictionary(parameter.GetType()))",
+      "StartLine": 135,
+      "EndLine": 141
+    },
+    {
+      "Id": 35,
+      "Type": "TODO",
+      "File": "csharp\\Adapter\\Microsoft.Spark.CSharp\\Interop\\Ipc\\PayloadHelper.cs",
+      "Line": 182,
+      "Text": "- support other types",
+      "Context": "            return paramtersBytes.SelectMany(byteArray =\u003E byteArray).ToArray();\r\n        }\r\n\r\n        internal static byte[] GetTypeId(Type type) //TODO - support other types\r\n        {\r\n            if (type == typeof(int))\r\n            {",
+      "StartLine": 179,
+      "EndLine": 185
+    },
+    {
+      "Id": 36,
+      "Type": "TODO",
+      "File": "csharp\\Adapter\\Microsoft.Spark.CSharp\\Interop\\Ipc\\SerDe.cs",
+      "Line": 44,
+      "Text": "- add ToBytes() for other types",
+      "Context": "/// \u003Csummary\u003E\r\n    /// Serialization and Deserialization of data types between JVM and CLR\r\n    /// \u003C/summary\u003E\r\n    public class SerDe //TODO - add ToBytes() for other types\r\n    {\r\n        /// \u003Csummary\u003E\r\n        /// The total number of read",
+      "StartLine": 41,
+      "EndLine": 47
+    },
+    {
+      "Id": 37,
+      "Type": "TODO",
+      "File": "csharp\\Adapter\\Microsoft.Spark.CSharp\\Proxy\\Ipc\\CatalogIpcProxy.cs",
+      "Line": 58,
+      "Text": "- implement",
+      "Context": "\r\n        public DataFrame CreateExternalTable(string tableName, string source, Dictionary\u003Cstring, string\u003E options)\r\n        {\r\n            throw new NotImplementedException(); //TODO - implement\r\n        }\r\n\r\n        public DataFrame CreateExternalTable(string tableName, string path, string source)",
+      "StartLine": 55,
+      "EndLine": 61
+    },
+    {
+      "Id": 38,
+      "Type": "TODO",
+      "File": "csharp\\Adapter\\Microsoft.Spark.CSharp\\Proxy\\Ipc\\CatalogIpcProxy.cs",
+      "Line": 72,
+      "Text": "- implement",
+      "Context": "\r\n        public DataFrame CreateExternalTable(string tableName, string source, StructType schema, Dictionary\u003Cstring, string\u003E options)\r\n        {\r\n            throw new NotImplementedException(); //TODO - implement\r\n        }\r\n\r\n        public void DropTempTable(string tableName)",
+      "StartLine": 69,
+      "EndLine": 75
+    },
+    {
+      "Id": 39,
+      "Type": "TODO",
+      "File": "csharp\\Adapter\\Microsoft.Spark.CSharp\\Proxy\\Ipc\\SqlContextIpcProxy.cs",
+      "Line": 47,
+      "Text": "parameter Dictionary\u003Cstring, string\u003E options is not used right now - it is meant to be passed on to data sources",
+      "Context": "\r\n        public IDataFrameProxy ReadDataFrame(string path, StructType schema, Dictionary\u003Cstring, string\u003E options)\r\n        {\r\n            //TODO parameter Dictionary\u003Cstring, string\u003E options is not used right now - it is meant to be passed on to data sources\r\n            return new DataFrameIpcProxy(\r\n                        new JvmObjectReference(\r\n                               SparkCLRIpcProxy.JvmBridge.CallStaticJavaMethod(\u0022org.apache.spark.sql.api.csharp.SQLUtils\u0022, \u0022loadDF\u0022, new object[] { jvmSqlContextReference, path, (schema.StructTypeProxy as StructTypeIpcProxy).JvmStructTypeReference }).ToString()",
+      "StartLine": 44,
+      "EndLine": 50
+    },
+    {
+      "Id": 40,
+      "Type": "TODO",
+      "File": "csharp\\Adapter\\Microsoft.Spark.CSharp\\Proxy\\Ipc\\StreamingContextIpcProxy.cs",
+      "Line": 84,
+      "Text": "We don\u0027t know whether accumulator variable is used before restart. We just start accumuator server for safety.",
+      "Context": "\r\n        private void StartAccumulatorServer(SparkContext sparkContext)\r\n        {\r\n            // TODO: We don\u0027t know whether accumulator variable is used before restart. We just start accumuator server for safety.\r\n            sparkContext.StartAccumulatorServer();\r\n        }\r\n",
+      "StartLine": 81,
+      "EndLine": 87
+    }
+  ]
+}

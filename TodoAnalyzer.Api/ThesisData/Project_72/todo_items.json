@@ -1,0 +1,265 @@
+{
+  "Project": "badamczewski/PowerUp",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "src\\PowerUp.Watcher\\AssemblyWriter.cs",
+      "Line": 243,
+      "Text": "Most of this stuff is done when we\u0027re populating guides",
+      "Context": "\r\n                //\r\n                // Guide not found, append whitespace.\r\n                // @TODO: Most of this stuff is done when we\u0027re populating guides\r\n                // This loop should be as simple as possible.\r\n                //\r\n                if (block == \u0027\\0\u0027) wsCount\u002B\u002B;",
+      "StartLine": 240,
+      "EndLine": 246
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "src\\PowerUp.Watcher\\AssemblyWriter.cs",
+      "Line": 298,
+      "Text": "@NOTE: For now let\u0027s stick to an unmodified version of DiffPlex should we need something extra we",
+      "Context": "            //\r\n            // This lib is seriously cool and you should use it; here\u0027s the link: https://github.com/mmanela/diffplex\r\n            // \r\n            // @TODO @NOTE: For now let\u0027s stick to an unmodified version of DiffPlex should we need something extra we\r\n            // can add it later.\r\n            //\r\n            var df = DiffPlex.DiffBuilder.SideBySideDiffBuilder.Diff(",
+      "StartLine": 295,
+      "EndLine": 301
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "src\\PowerUp.Watcher\\AssemblyWriter.cs",
+      "Line": 561,
+      "Text": "Obviously we need code flow analyzer, it can be simple but we need to track each register used",
+      "Context": "                // Since we don\u0027t have any code flow analyzer let\u0027s do a poor version for now ... and do a simple mov\r\n                // detector once we realize that we just loaded the type from MT.\r\n                //\r\n                // @TODO: Obviously we need code flow analyzer, it can be simple but we need to track each register used\r\n                // and it\u0027s value; What we are doing here is super silly...\r\n                //\r\n                lhs = FormatArgument(instruction.Arguments[0].AltValue);",
+      "StartLine": 558,
+      "EndLine": 564
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "src\\PowerUp.Watcher\\CppWatcher.cs",
+      "Line": 179,
+      "Text": "This is a temp solution to a tailing binary dump of the",
+      "Context": "                {\r\n                    lineBuilder.Clear();\r\n                    //\r\n                    // @TODO This is a temp solution to a tailing binary dump of the \r\n                    // method that we should not even parse.\r\n                    //\r\n                    if (inst.Instruction == null) continue;",
+      "StartLine": 176,
+      "EndLine": 182
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "src\\PowerUp.Watcher\\CSharpWatcher.cs",
+      "Line": 152,
+      "Text": "@DESIGN: Not sure if I like this.",
+      "Context": "\r\n\r\n        //\r\n        // @TODO @DESIGN: Not sure if I like this.\r\n        // All watchers should be albe to run on any installed runtime and this should\r\n        // be a dynamic process (the user should be albe to use a command flag)\r\n        // ",
+      "StartLine": 149,
+      "EndLine": 155
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "src\\PowerUp.Watcher\\CSharpWatcher.cs",
+      "Line": 670,
+      "Text": "Append to Console and Writer.",
+      "Context": "                    }\r\n                    catch \r\n                    { \r\n                        //@TODO Append to Console and Writer.\r\n                    }\r\n                    //\r\n                    // @TODO this is bad design, we should be using the string builder",
+      "StartLine": 667,
+      "EndLine": 673
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "src\\PowerUp.Watcher\\CSharpWatcher.cs",
+      "Line": 673,
+      "Text": "this is bad design, we should be using the string builder",
+      "Context": "                        //@TODO Append to Console and Writer.\r\n                    }\r\n                    //\r\n                    // @TODO this is bad design, we should be using the string builder\r\n                    // all the way without switching to string in between.\r\n                    //\r\n                    var line = methodLines[lineIdx];",
+      "StartLine": 670,
+      "EndLine": 676
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "src\\PowerUp.Watcher\\CSharpWatcher.cs",
+      "Line": 802,
+      "Text": ", @NOTE: This map is curently used to just go from X86 \u003C-\u003E C#",
+      "Context": "                    \r\n                    //\r\n                    // Get IL \u003C-\u003E Code Map.\r\n                    // @TODO, @NOTE: This map is curently used to just go from X86 \u003C-\u003E C#\r\n                    // for IL Source Code Map we are using a DebugInfo provider, which does the \r\n                    // same thing but it\u0027s a part of the ReflectionDisassembler (IL Decompiler) API\r\n                    // which we do not control.",
+      "StartLine": 799,
+      "EndLine": 805
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "src\\PowerUp.Watcher\\CSharpWatcher.cs",
+      "Line": 952,
+      "Text": "@NOTE: For some unknown reason the PGO version is always slower than the Optimized",
+      "Context": "                                    // Now we should have the optimal version of the code.\r\n                                    // Add it to the list.\r\n                                    // \r\n                                    // @TODO @NOTE: For some unknown reason the PGO version is always slower than the Optimized\r\n                                    // version of the code, even when having a much better codegen.\r\n                                    // I don\u0027t know why this happend but we need to investigate this.\r\n                                    //",
+      "StartLine": 949,
+      "EndLine": 955
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "src\\PowerUp.Watcher\\FSharpWatcher.cs",
+      "Line": 559,
+      "Text": "this is bad design, we should be using the string builder",
+      "Context": "                    if (inst.Type == InstructionType.Code \u0026\u0026 unit.Options.ShowSourceMaps == false) continue;\r\n\r\n                    //\r\n                    // @TODO this is bad design, we should be using the string builder\r\n                    // all the way without switching to string in between.\r\n                    //\r\n                    var line = methodLines[lineIdx];",
+      "StartLine": 556,
+      "EndLine": 562
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "src\\PowerUp.Watcher\\FSharpWatcher.cs",
+      "Line": 643,
+      "Text": ", @NOTE: This map is curently used to just go from X86 \u003C-\u003E F#",
+      "Context": "\r\n                //\r\n                // Get IL \u003C-\u003E Code Map.\r\n                // @TODO, @NOTE: This map is curently used to just go from X86 \u003C-\u003E F#\r\n                // for IL Source Code Map we are using a DebugInfo provider, which does the \r\n                // same thing but it\u0027s a part of the ReflectionDisassembler (IL Decompiler) API\r\n                // which we do not control.",
+      "StartLine": 640,
+      "EndLine": 646
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "src\\PowerUp.Watcher\\GOWatcher.cs",
+      "Line": 198,
+      "Text": "This is a temp solution to a tailing binary dump of the",
+      "Context": "                {\r\n                    lineBuilder.Clear();\r\n                    //\r\n                    // @TODO This is a temp solution to a tailing binary dump of the \r\n                    // method that we should not even parse.\r\n                    //\r\n                    if (inst.Instruction == null) continue;",
+      "StartLine": 195,
+      "EndLine": 201
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "src\\PowerUp.Watcher\\GOWatcher.cs",
+      "Line": 399,
+      "Text": "Most of this stuff is done when we\u0027re populating guides",
+      "Context": "\r\n                //\r\n                // Guide not found, append whitespace.\r\n                // @TODO: Most of this stuff is done when we\u0027re populating guides\r\n                // This loop should be as simple as possible.\r\n                //\r\n                if (block == \u0027\\0\u0027) wsCount\u002B\u002B;",
+      "StartLine": 396,
+      "EndLine": 402
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "src\\PowerUp.Watcher\\GOWatcher.cs",
+      "Line": 517,
+      "Text": "this has off by X errors.",
+      "Context": "                        index\u002B\u002B;\r\n                        decompiledMethod.Instructions.Add(inst);\r\n                        //\r\n                        // @TODO this has off by X errors.\r\n                        // We need to parse header lines and read the correct\r\n                        // value(s) from there. Remove as soon as more pressing issues\r\n                        // are dealth with.",
+      "StartLine": 514,
+      "EndLine": 520
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "src\\PowerUp.Watcher\\RustWatcher.cs",
+      "Line": 171,
+      "Text": "This is a temp solution to a tailing binary dump of the",
+      "Context": "                {\r\n                    lineBuilder.Clear();\r\n                    //\r\n                    // @TODO This is a temp solution to a tailing binary dump of the \r\n                    // method that we should not even parse.\r\n                    //\r\n                    if (inst.Instruction == null) continue;",
+      "StartLine": 168,
+      "EndLine": 174
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "src\\PowerUp.Watcher\\WatcherUtils.cs",
+      "Line": 218,
+      "Text": "BA Move this to it\u0027s own class once we expose more complex options",
+      "Context": "            return path;\r\n        }\r\n        //\r\n        // @TODO: BA Move this to it\u0027s own class once we expose more complex options\r\n        // and parsing.\r\n        //\r\n        public static CompilationOptions SetCommandOptions(string code, CompilationOptions optionsToSet)",
+      "StartLine": 215,
+      "EndLine": 221
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "src\\PowerUp.Core\\Compilation\\CodeRewriter.cs",
+      "Line": 123,
+      "Text": "Make more roboust and later change to per process run benchmark",
+      "Context": "                            // We need at least ~100 ms of run time to be able to determine\r\n                            // what\u0027s the call time.\r\n                            //\r\n                            // @TODO: Make more roboust and later change to per process run benchmark\r\n                            // this will allow for correct perf mesurements, otherwise all benchmark results\r\n                            // are meh ...\r\n                            //",
+      "StartLine": 120,
+      "EndLine": 126
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "src\\PowerUp.Core\\Decompilation\\CSharpDecompiler.cs",
+      "Line": 170,
+      "Text": "@NOTE We curently don\u0027t need to resolve anything, any unresolved",
+      "Context": "        // Assembly resolver will resolve references to other libraries, \r\n        // and load symbols if needed. \r\n        //\r\n        // @TODO @NOTE We curently don\u0027t need to resolve anything, any unresolved\r\n        // references are simply prefixed with a global or left with a comment that the\r\n        // decompiler could not resolve it, but as of now it hasn\u0027t been a problem.\r\n        //",
+      "StartLine": 167,
+      "EndLine": 173
+    },
+    {
+      "Id": 19,
+      "Type": "TODO",
+      "File": "src\\PowerUp.Core\\Decompilation\\ILToCodeMapProvider.cs",
+      "Line": 92,
+      "Text": "Collect this information and log it to console in watcher.",
+      "Context": "                        // Quick JIT Methods have sequence points that are out of bounds\r\n                        // which will create problems with decompilation.\r\n                        // Do Nothing.\r\n                        // @TODO: Collect this information and log it to console in watcher.\r\n                        //\r\n                    }\r\n                    methodMaps.Add(methodMap);",
+      "StartLine": 89,
+      "EndLine": 95
+    },
+    {
+      "Id": 20,
+      "Type": "TODO",
+      "File": "src\\PowerUp.Core\\Decompilation\\JITDecompiler.cs",
+      "Line": 340,
+      "Text": "/ @NOTE: In theory this could be better since now we have access to tireded",
+      "Context": "                // Method Desc (MD) and extracting the Method Table (MT), this will allow us the extract\r\n                // the code data header.\r\n                //\r\n                // @TODO / @NOTE: In theory this could be better since now we have access to tireded \r\n                // metadata, which should be somewhere in the code header (JITType field)\r\n                //                  \r\n                var sos = runtime.DacLibrary.SOSDacInterface;",
+      "StartLine": 337,
+      "EndLine": 343
+    },
+    {
+      "Id": 21,
+      "Type": "TODO",
+      "File": "src\\PowerUp.Core\\Decompilation\\JITExtensions.cs",
+      "Line": 202,
+      "Text": "Multiple JIT attribute handling is not yet done.",
+      "Context": "                // So if we provide JIT[typeof(int)] JIT[typeof(string)] we are compiling not one,\r\n                // but two methods. \r\n                //\r\n                // @TODO Multiple JIT attribute handling is not yet done.\r\n                //\r\n                if (type.Name == \u0022JITAttribute\u0022)\r\n                {",
+      "StartLine": 199,
+      "EndLine": 205
+    },
+    {
+      "Id": 22,
+      "Type": "TODO",
+      "File": "src\\PowerUp.Core\\Decompilation\\JITExtensions.cs",
+      "Line": 250,
+      "Text": "Multiple JIT attribute handling is not yet done.",
+      "Context": "                    // So if we provide JIT[typeof(int)] JIT[typeof(string)] we are compiling not one,\r\n                    // but two methods. \r\n                    //\r\n                    // @TODO Multiple JIT attribute handling is not yet done.\r\n                    //\r\n                    if(type.Name == \u0022JITAttribute\u0022)\r\n                    {",
+      "StartLine": 247,
+      "EndLine": 253
+    },
+    {
+      "Id": 23,
+      "Type": "TODO",
+      "File": "src\\PowerUp.Watcher\\Console\\ConsoleParser.cs",
+      "Line": 10,
+      "Text": "Pershaps we should move it to core?",
+      "Context": "namespace PowerUp.Watcher\r\n{\r\n    //\r\n    // @TODO Pershaps we should move it to core?\r\n    //\r\n\r\n    /// \u003Csummary\u003E",
+      "StartLine": 7,
+      "EndLine": 13
+    },
+    {
+      "Id": 24,
+      "Type": "TODO",
+      "File": "src\\PowerUp.Core\\Compilation\\IL\\ILCompiler.cs",
+      "Line": 327,
+      "Text": "31.08.21 BA; this is very basic, and needs to be improved,",
+      "Context": "        private Type StringToType(string typeInfo)\r\n        {\r\n            //\r\n            // @TODO 31.08.21 BA; this is very basic, and needs to be improved,\r\n            // but we are ok with this.\r\n            //\r\n            Type returnType = null;",
+      "StartLine": 324,
+      "EndLine": 330
+    },
+    {
+      "Id": 25,
+      "Type": "TODO",
+      "File": "src\\PowerUp.Core\\Compilation\\IL\\ILParser.cs",
+      "Line": 37,
+      "Text": "30.08 BA Improve this.",
+      "Context": "\r\n            //\r\n            // For now let\u0027s just parse methods;\r\n            // @TODO: 30.08 BA Improve this.\r\n            // \r\n            var result = new ILParseResult();\r\n            ILClass @class = new ILClass();",
+      "StartLine": 34,
+      "EndLine": 40
+    },
+    {
+      "Id": 26,
+      "Type": "TODO",
+      "File": "src\\PowerUp.Core\\Compilation\\IL\\ILParser.cs",
+      "Line": 174,
+      "Text": "31.08.21 BA Expand this.",
+      "Context": "                    // - (LABEL1, LABEL2)\r\n\r\n                    //\r\n                    // @TODO 31.08.21 BA Expand this.\r\n                    //\r\n\r\n                    // Array, Call, or Type",
+      "StartLine": 171,
+      "EndLine": 177
+    }
+  ]
+}

@@ -1,0 +1,234 @@
+=== TUMU (n=9091) ===
+KATEGORI  Cohen kappa=0.390 [0.375,0.406] po=0.613 pe=0.365 kmax=0.904 PABAK=0.536  -> zayıf-orta (fair)
+ONCELIK nom  kappa=0.170 [0.154,0.187] po=0.550 pe=0.458 -> çok zayıf (slight) kmax=0.702
+ONCELIK lin  kappa=0.233 [0.217,0.248] po=0.839 pe=0.790 -> zayıf-orta (fair)
+ONCELIK quad kappa=0.320 [0.302,0.338] po=0.939 pe=0.910 -> zayıf-orta (fair)
+
+=== BOS YORUMLAR HARIC (n=8470) ===
+KATEGORI  Cohen kappa=0.411 [0.395,0.427] po=0.624 pe=0.362 kmax=0.922 PABAK=0.549  -> orta (moderate)
+ONCELIK nom  kappa=0.169 [0.152,0.187] po=0.565 pe=0.477 -> çok zayıf (slight) kmax=0.695
+ONCELIK lin  kappa=0.239 [0.224,0.256] po=0.847 pe=0.799 -> zayıf-orta (fair)
+ONCELIK quad kappa=0.339 [0.322,0.357] po=0.944 pe=0.915 -> zayıf-orta (fair)
+
+=== SADECE BOS YORUMLAR (n=621) ===
+KATEGORI  Cohen kappa=0.108 [0.059,0.160] po=0.461 pe=0.395 kmax=0.446 PABAK=0.353  -> çok zayıf (slight)
+ONCELIK nom  kappa=0.081 [0.040,0.122] po=0.353 pe=0.296 -> çok zayıf (slight) kmax=0.298
+ONCELIK lin  kappa=0.067 [0.030,0.105] po=0.726 pe=0.706 -> çok zayıf (slight)
+ONCELIK quad kappa=0.052 [0.005,0.101] po=0.870 pe=0.862 -> çok zayıf (slight)
+
+=== SADECE TODO (n=8569) ===
+KATEGORI  Cohen kappa=0.392 [0.375,0.407] po=0.611 pe=0.360 kmax=0.896 PABAK=0.533  -> zayıf-orta (fair)
+ONCELIK nom  kappa=0.169 [0.153,0.186] po=0.545 pe=0.453 -> çok zayıf (slight) kmax=0.695
+ONCELIK lin  kappa=0.232 [0.217,0.248] po=0.837 pe=0.787 -> zayıf-orta (fair)
+ONCELIK quad kappa=0.320 [0.302,0.338] po=0.938 pe=0.908 -> zayıf-orta (fair)
+
+=== KATEGORI BAZINDA (bire-karsi-digerleri) ===
+Maintainability kappa=0.339 ikisi=3581 sadeceQwen=1670 sadeceLlama=1301 pozitifUyum=0.707
+Bug             kappa=0.347 ikisi=637 sadeceQwen=717 sadeceLlama=847 pozitifUyum=0.449
+Feature         kappa=0.415 ikisi=689 sadeceQwen=658 sadeceLlama=703 pozitifUyum=0.503
+Performance     kappa=0.633 ikisi=508 sadeceQwen=331 sadeceLlama=185 pozitifUyum=0.663
+Security        kappa=0.594 ikisi=94 sadeceQwen=82 sadeceLlama=43 pozitifUyum=0.601
+Data Integrity  kappa=0.186 ikisi=64 sadeceQwen=60 sadeceLlama=439 pozitifUyum=0.204
+
+=== PROJE BAZINDA ===
+Project_01                               n= 17 katK=  0.155 katUyum=0.47 oncQK=  0.176 oncUyum=0.93
+Project_02                               n= 15 katK= -0.071 katUyum=0.73 oncQK=  0.490 oncUyum=0.96
+Project_03                               n=100 katK=  0.379 katUyum=0.72 oncQK=  0.428 oncUyum=0.96
+Project_04                               n= 18 katK=  0.100 katUyum=0.50 oncQK=  0.127 oncUyum=0.82
+Project_05                               n= 19 katK=  0.174 katUyum=0.58 oncQK=  0.204 oncUyum=0.96
+Project_06                               n= 15 katK=  0.406 katUyum=0.73 oncQK=  0.426 oncUyum=0.93
+Project_07                               n= 29 katK=  0.451 katUyum=0.66 oncQK=  0.522 oncUyum=0.96
+Project_08                               n= 11 katK=  0.761 katUyum=0.91 oncQK=  0.607 oncUyum=0.96
+Project_09                               n= 21 katK=  0.241 katUyum=0.43 oncQK=  0.082 oncUyum=0.92
+Project_10                               n= 23 katK=  0.367 katUyum=0.61 oncQK=  0.184 oncUyum=0.95
+Project_100                              n= 45 katK=  0.103 katUyum=0.44 oncQK=  0.313 oncUyum=0.95
+Project_101                              n= 15 katK=  0.524 katUyum=0.73 oncQK=  0.000 oncUyum=0.96
+Project_102                              n= 42 katK=  0.421 katUyum=0.60 oncQK=  0.231 oncUyum=0.93
+Project_103                              n= 34 katK=  0.292 katUyum=0.62 oncQK= -0.118 oncUyum=0.94
+Project_104                              n= 11 katK=  0.627 katUyum=0.82 oncQK= -0.058 oncUyum=0.90
+Project_105                              n= 18 katK=  0.617 katUyum=0.89 oncQK=  0.333 oncUyum=0.98
+Project_106                              n= 12 katK=  0.429 katUyum=0.67 oncQK=  0.241 oncUyum=0.91
+Project_107                              n= 33 katK=  0.433 katUyum=0.61 oncQK=  0.217 oncUyum=0.88
+Project_108                              n= 12 katK=  0.446 katUyum=0.75 oncQK=  0.069 oncUyum=0.92
+Project_109                              n= 10 katK=  0.474 katUyum=0.70 oncQK=  0.000 oncUyum=0.93
+Project_11                               n= 13 katK=  0.150 katUyum=0.46 oncQK=  0.291 oncUyum=0.95
+Project_110                              n=331 katK=  0.366 katUyum=0.62 oncQK=  0.211 oncUyum=0.94
+Project_111                              n= 48 katK=  0.500 katUyum=0.75 oncQK=  0.244 oncUyum=0.96
+Project_112                              n= 24 katK=  0.516 katUyum=0.71 oncQK=  0.257 oncUyum=0.94
+Project_113                              n= 44 katK=  0.279 katUyum=0.52 oncQK=  0.114 oncUyum=0.95
+Project_114                              n= 19 katK=  0.309 katUyum=0.68 oncQK=  0.036 oncUyum=0.92
+Project_115                              n= 34 katK=  0.203 katUyum=0.56 oncQK=  0.142 oncUyum=0.88
+Project_116                              n= 12 katK=  0.104 katUyum=0.58 oncQK=  0.127 oncUyum=0.93
+Project_117                              n= 10 katK=  0.394 katUyum=0.60 oncQK=  0.545 oncUyum=0.96
+Project_118                              n= 11 katK=  0.582 katUyum=0.73 oncQK= -0.138 oncUyum=0.97
+Project_119                              n= 10 katK= -0.176 katUyum=0.60 oncQK=  0.130 oncUyum=0.96
+Project_12                               n= 22 katK=    NaN katUyum=1.00 oncQK= -0.114 oncUyum=0.92
+Project_120                              n= 11 katK=  0.304 katUyum=0.55 oncQK=  0.548 oncUyum=0.97
+Project_121                              n= 28 katK=  0.312 katUyum=0.64 oncQK=  0.243 oncUyum=0.90
+Project_122                              n= 73 katK=  0.329 katUyum=0.68 oncQK=  0.315 oncUyum=0.95
+Project_123                              n= 12 katK= -0.029 katUyum=0.50 oncQK= -0.345 oncUyum=0.88
+Project_124                              n= 23 katK=  0.042 katUyum=0.61 oncQK= -0.020 oncUyum=0.94
+Project_125                              n= 24 katK=  0.281 katUyum=0.54 oncQK=  0.488 oncUyum=0.95
+Project_126                              n= 23 katK=  0.563 katUyum=0.74 oncQK=  0.636 oncUyum=0.96
+Project_127                              n= 13 katK= -0.238 katUyum=0.38 oncQK=  0.165 oncUyum=0.94
+Project_128                              n= 16 katK=  0.647 katUyum=0.81 oncQK=  0.179 oncUyum=0.97
+Project_129                              n= 32 katK=  0.368 katUyum=0.66 oncQK=  0.299 oncUyum=0.94
+Project_13                               n= 19 katK=  0.274 katUyum=0.68 oncQK=  0.000 oncUyum=0.94
+Project_130                              n= 57 katK=  0.488 katUyum=0.63 oncQK=  0.362 oncUyum=0.94
+Project_131                              n=334 katK=  0.363 katUyum=0.73 oncQK=  0.325 oncUyum=0.92
+Project_132                              n=180 katK=  0.287 katUyum=0.61 oncQK=  0.326 oncUyum=0.93
+Project_133                              n= 36 katK=  0.410 katUyum=0.64 oncQK=  0.405 oncUyum=0.94
+Project_134                              n= 39 katK=  0.562 katUyum=0.67 oncQK=  0.121 oncUyum=0.90
+Project_135                              n= 39 katK=  0.674 katUyum=0.77 oncQK=  0.397 oncUyum=0.94
+Project_136                              n= 10 katK=  0.200 katUyum=0.40 oncQK=  0.355 oncUyum=0.91
+Project_137                              n= 31 katK=  0.383 katUyum=0.65 oncQK=  0.145 oncUyum=0.91
+Project_138                              n= 94 katK=  0.262 katUyum=0.55 oncQK=  0.298 oncUyum=0.94
+Project_139                              n= 40 katK=  0.481 katUyum=0.65 oncQK=  0.250 oncUyum=0.93
+Project_14                               n= 13 katK=  0.621 katUyum=0.77 oncQK=  0.343 oncUyum=0.96
+Project_140                              n= 12 katK=  0.556 katUyum=0.67 oncQK=    NaN oncUyum=1.00
+Project_141                              n= 15 katK=  0.371 katUyum=0.60 oncQK=  0.167 oncUyum=0.93
+Project_142                              n= 19 katK=  0.459 katUyum=0.63 oncQK=  0.395 oncUyum=0.94
+Project_143                              n= 65 katK=  0.370 katUyum=0.54 oncQK=  0.290 oncUyum=0.93
+Project_144                              n= 13 katK=  0.264 katUyum=0.54 oncQK=  0.198 oncUyum=0.91
+Project_145                              n=110 katK=  0.456 katUyum=0.66 oncQK=  0.527 oncUyum=0.96
+Project_146                              n= 14 katK=  0.592 katUyum=0.79 oncQK=  0.553 oncUyum=0.98
+Project_147                              n= 31 katK=  0.055 katUyum=0.29 oncQK= -0.021 oncUyum=0.92
+Project_148                              n= 10 katK=  0.552 katUyum=0.70 oncQK=  0.074 oncUyum=0.94
+Project_149                              n= 20 katK=  0.494 katUyum=0.80 oncQK=  0.304 oncUyum=0.96
+Project_15                               n= 39 katK=  0.342 katUyum=0.59 oncQK=  0.362 oncUyum=0.95
+Project_150                              n= 23 katK=  0.451 katUyum=0.65 oncQK=  0.447 oncUyum=0.97
+Project_151                              n= 27 katK=  0.875 katUyum=0.96 oncQK=  0.315 oncUyum=0.96
+Project_152                              n= 41 katK=  0.122 katUyum=0.56 oncQK=  0.040 oncUyum=0.90
+Project_153                              n= 11 katK=  0.566 katUyum=0.73 oncQK=  0.108 oncUyum=0.94
+Project_154                              n=399 katK=  0.400 katUyum=0.55 oncQK=  0.357 oncUyum=0.93
+Project_155                              n= 39 katK=  0.099 katUyum=0.38 oncQK=  0.104 oncUyum=0.92
+Project_156                              n= 46 katK=  0.359 katUyum=0.67 oncQK=  0.235 oncUyum=0.92
+Project_157                              n= 10 katK=  0.574 katUyum=0.80 oncQK=  0.194 oncUyum=0.94
+Project_158                              n= 15 katK=  0.146 katUyum=0.40 oncQK=  0.063 oncUyum=0.93
+Project_159                              n= 34 katK=  0.403 katUyum=0.62 oncQK=  0.299 oncUyum=0.94
+Project_16                               n= 10 katK=  0.667 katUyum=0.80 oncQK=  0.394 oncUyum=0.96
+Project_160                              n= 11 katK=  0.323 katUyum=0.64 oncQK=  0.083 oncUyum=0.92
+Project_161                              n= 15 katK=  0.618 katUyum=0.73 oncQK=  0.211 oncUyum=0.91
+Project_162                              n= 98 katK=  0.172 katUyum=0.54 oncQK=  0.236 oncUyum=0.90
+Project_163                              n= 54 katK=  0.299 katUyum=0.48 oncQK=  0.446 oncUyum=0.94
+Project_164                              n= 53 katK=  0.301 katUyum=0.53 oncQK=  0.305 oncUyum=0.95
+Project_165                              n=277 katK=  0.246 katUyum=0.49 oncQK=  0.242 oncUyum=0.92
+Project_166                              n= 62 katK=  0.261 katUyum=0.47 oncQK=  0.082 oncUyum=0.90
+Project_167                              n= 45 katK=  0.363 katUyum=0.82 oncQK=  0.184 oncUyum=0.94
+Project_168                              n= 12 katK=  0.429 katUyum=0.75 oncQK=  0.286 oncUyum=0.95
+Project_169                              n= 46 katK=  0.254 katUyum=0.57 oncQK=  0.130 oncUyum=0.90
+Project_17                               n= 19 katK=  0.464 katUyum=0.63 oncQK=  0.483 oncUyum=0.95
+Project_170                              n= 15 katK=  0.211 katUyum=0.60 oncQK=  0.242 oncUyum=0.93
+Project_171                              n= 13 katK=  0.458 katUyum=0.69 oncQK= -0.061 oncUyum=0.93
+Project_172                              n= 16 katK=  0.040 katUyum=0.44 oncQK=  0.280 oncUyum=0.94
+Project_173                              n= 22 katK=  0.516 katUyum=0.73 oncQK=  0.300 oncUyum=0.91
+Project_174                              n= 28 katK=  0.589 katUyum=0.82 oncQK=  0.041 oncUyum=0.92
+Project_175                              n= 39 katK=  0.159 katUyum=0.46 oncQK=  0.346 oncUyum=0.96
+Project_176                              n= 98 katK=  0.491 katUyum=0.65 oncQK=  0.383 oncUyum=0.95
+Project_177                              n= 10 katK= -0.034 katUyum=0.40 oncQK=  0.138 oncUyum=0.94
+Project_178                              n= 31 katK=  0.422 katUyum=0.71 oncQK=  0.708 oncUyum=0.97
+Project_179                              n=555 katK=  0.385 katUyum=0.63 oncQK=  0.363 oncUyum=0.94
+Project_18                               n= 12 katK=  0.621 katUyum=0.75 oncQK= -0.125 oncUyum=0.92
+Project_180                              n= 13 katK=  0.645 katUyum=0.77 oncQK=  0.345 oncUyum=0.90
+Project_181                              n= 13 katK=  0.708 katUyum=0.85 oncQK=  0.500 oncUyum=0.97
+Project_182                              n= 15 katK=  0.694 katUyum=0.87 oncQK=  0.332 oncUyum=0.92
+Project_183                              n= 13 katK= -0.150 katUyum=0.23 oncQK= -0.000 oncUyum=0.97
+Project_184                              n= 39 katK=  0.385 katUyum=0.54 oncQK=  0.027 oncUyum=0.93
+Project_185                              n= 14 katK=  0.600 katUyum=0.71 oncQK=  0.049 oncUyum=0.91
+Project_186                              n= 17 katK=  0.440 katUyum=0.65 oncQK=  0.506 oncUyum=0.95
+Project_187                              n=274 katK=  0.391 katUyum=0.59 oncQK=  0.242 oncUyum=0.93
+Project_188                              n= 12 katK=  0.226 katUyum=0.50 oncQK=  0.591 oncUyum=0.94
+Project_189                              n= 33 katK=  0.377 katUyum=0.55 oncQK=  0.227 oncUyum=0.94
+Project_19                               n= 88 katK=  0.461 katUyum=0.61 oncQK=  0.250 oncUyum=0.94
+Project_190                              n= 25 katK=  0.175 katUyum=0.44 oncQK=  0.376 oncUyum=0.92
+Project_191                              n= 43 katK=  0.334 katUyum=0.65 oncQK=  0.244 oncUyum=0.93
+Project_192                              n= 49 katK=  0.460 katUyum=0.61 oncQK= -0.118 oncUyum=0.91
+Project_193                              n= 13 katK= -0.114 katUyum=0.31 oncQK=  0.667 oncUyum=0.96
+Project_194                              n= 61 katK=  0.532 katUyum=0.75 oncQK=  0.174 oncUyum=0.92
+Project_195                              n= 23 katK=  0.138 katUyum=0.43 oncQK=  0.102 oncUyum=0.94
+Project_196                              n= 14 katK=  0.455 katUyum=0.57 oncQK=  0.276 oncUyum=0.95
+Project_197                              n= 57 katK=  0.628 katUyum=0.77 oncQK=  0.332 oncUyum=0.94
+Project_198                              n= 42 katK=    NaN katUyum=1.00 oncQK=  0.000 oncUyum=0.99
+Project_199                              n=109 katK=  0.028 katUyum=0.28 oncQK=  0.275 oncUyum=0.94
+Project_20                               n= 33 katK=  0.283 katUyum=0.52 oncQK=  0.330 oncUyum=0.95
+Project_200                              n=341 katK= -0.016 katUyum=0.54 oncQK=  0.133 oncUyum=0.99
+Project_21                               n= 11 katK=  0.488 katUyum=0.64 oncQK=  0.778 oncUyum=0.96
+Project_22                               n= 12 katK=    NaN katUyum=1.00 oncQK=    NaN oncUyum=1.00
+Project_23                               n= 16 katK=  0.065 katUyum=0.44 oncQK=  0.286 oncUyum=0.97
+Project_24                               n= 20 katK= -0.017 katUyum=0.40 oncQK=  0.375 oncUyum=0.96
+Project_25                               n= 30 katK=  0.299 katUyum=0.57 oncQK=  0.480 oncUyum=0.96
+Project_26                               n= 10 katK=  0.324 katUyum=0.50 oncQK=  0.590 oncUyum=0.94
+Project_27                               n= 31 katK=  0.468 katUyum=0.74 oncQK=  0.255 oncUyum=0.96
+Project_28                               n= 23 katK=  0.267 katUyum=0.52 oncQK=  0.148 oncUyum=0.93
+Project_29                               n= 15 katK=  0.455 katUyum=0.60 oncQK=  0.242 oncUyum=0.96
+Project_30                               n= 11 katK=  0.064 katUyum=0.64 oncQK= -0.222 oncUyum=0.90
+Project_31                               n= 13 katK=  0.333 katUyum=0.54 oncQK=  0.077 oncUyum=0.91
+Project_32                               n= 22 katK=  0.635 katUyum=0.77 oncQK=  0.337 oncUyum=0.94
+Project_33                               n= 21 katK=  0.388 katUyum=0.57 oncQK=  0.154 oncUyum=0.94
+Project_34                               n= 10 katK=  0.000 katUyum=0.70 oncQK=  0.333 oncUyum=0.96
+Project_35                               n= 12 katK=  0.446 katUyum=0.75 oncQK= -0.083 oncUyum=0.88
+Project_36                               n= 11 katK=  0.020 katUyum=0.18 oncQK= -0.196 oncUyum=0.90
+Project_37                               n= 28 katK=  0.052 katUyum=0.61 oncQK=  0.319 oncUyum=0.96
+Project_38                               n= 20 katK=  0.483 katUyum=0.65 oncQK=  0.380 oncUyum=0.92
+Project_39                               n=126 katK=  0.283 katUyum=0.57 oncQK=  0.146 oncUyum=0.93
+Project_40                               n= 16 katK= -0.081 katUyum=0.69 oncQK= -0.235 oncUyum=0.85
+Project_41                               n= 13 katK=  0.000 katUyum=0.85 oncQK=  0.081 oncUyum=0.94
+Project_42                               n= 15 katK=  0.082 katUyum=0.40 oncQK=  0.000 oncUyum=0.90
+Project_43                               n= 12 katK=  0.250 katUyum=0.67 oncQK=  0.652 oncUyum=0.96
+Project_44                               n= 80 katK=  0.306 katUyum=0.54 oncQK=  0.272 oncUyum=0.95
+Project_45                               n= 32 katK=  0.503 katUyum=0.62 oncQK=  0.283 oncUyum=0.94
+Project_46                               n= 24 katK=  0.256 katUyum=0.54 oncQK=  0.308 oncUyum=0.94
+Project_47                               n= 18 katK=  0.447 katUyum=0.61 oncQK=  0.514 oncUyum=0.96
+Project_48                               n= 10 katK=  0.818 katUyum=0.90 oncQK=  0.286 oncUyum=0.94
+Project_49                               n=328 katK=  0.334 katUyum=0.67 oncQK=  0.279 oncUyum=0.95
+Project_50                               n= 15 katK=  0.167 katUyum=0.67 oncQK=  0.286 oncUyum=0.96
+Project_51                               n= 17 katK=  0.538 katUyum=0.65 oncQK=  0.178 oncUyum=0.92
+Project_52                               n= 75 katK=  0.244 katUyum=0.45 oncQK=  0.338 oncUyum=0.92
+Project_53                               n= 18 katK=  0.262 katUyum=0.44 oncQK=  0.170 oncUyum=0.92
+Project_54                               n= 11 katK=  0.400 katUyum=0.73 oncQK=  0.108 oncUyum=0.97
+Project_55                               n= 18 katK=  0.132 katUyum=0.39 oncQK=  0.400 oncUyum=0.94
+Project_56                               n= 60 katK=  0.399 katUyum=0.58 oncQK=  0.262 oncUyum=0.93
+Project_57                               n= 15 katK=  0.118 katUyum=0.60 oncQK=  0.634 oncUyum=0.99
+Project_58                               n= 20 katK=  0.424 katUyum=0.80 oncQK= -0.263 oncUyum=0.93
+Project_59                               n= 11 katK=  0.389 katUyum=0.64 oncQK=  0.195 oncUyum=0.94
+Project_60                               n= 53 katK=  0.226 katUyum=0.66 oncQK=  0.457 oncUyum=0.95
+Project_61                               n= 16 katK=  0.471 katUyum=0.75 oncQK=  0.158 oncUyum=0.96
+Project_62                               n= 14 katK=  0.485 katUyum=0.64 oncQK=  0.167 oncUyum=0.92
+Project_63                               n= 11 katK= -0.128 katUyum=0.64 oncQK=  0.214 oncUyum=0.96
+Project_64                               n= 10 katK=  0.375 katUyum=0.80 oncQK=  0.000 oncUyum=0.93
+Project_65                               n=267 katK=  0.396 katUyum=0.58 oncQK=  0.246 oncUyum=0.96
+Project_66                               n= 13 katK=  0.286 katUyum=0.62 oncQK=  0.123 oncUyum=0.91
+Project_67                               n= 18 katK=  0.217 katUyum=0.61 oncQK=  0.091 oncUyum=0.94
+Project_68                               n= 11 katK=  0.722 katUyum=0.82 oncQK=  0.154 oncUyum=0.96
+Project_69                               n= 11 katK=  1.000 katUyum=1.00 oncQK=  0.043 oncUyum=0.96
+Project_70                               n= 15 katK=  0.196 katUyum=0.60 oncQK= -0.304 oncUyum=0.94
+Project_71                               n= 10 katK=  0.615 katUyum=0.70 oncQK=  0.273 oncUyum=0.91
+Project_72                               n= 26 katK=  0.375 katUyum=0.73 oncQK=  0.534 oncUyum=0.97
+Project_73                               n= 12 katK=  0.221 katUyum=0.58 oncQK=  0.129 oncUyum=0.92
+Project_74                               n= 83 katK=  0.531 katUyum=0.66 oncQK=  0.256 oncUyum=0.91
+Project_75                               n= 52 katK=  0.367 katUyum=0.56 oncQK=  0.496 oncUyum=0.97
+Project_76                               n= 61 katK=  0.419 katUyum=0.59 oncQK=  0.592 oncUyum=0.96
+Project_77                               n= 10 katK=  0.306 katUyum=0.50 oncQK=  0.474 oncUyum=0.93
+Project_78                               n= 48 katK=  0.659 katUyum=0.77 oncQK=  0.050 oncUyum=0.90
+Project_79                               n= 23 katK=  0.386 katUyum=0.61 oncQK=  0.584 oncUyum=0.97
+Project_80                               n= 44 katK=  0.162 katUyum=0.50 oncQK=  0.267 oncUyum=0.92
+Project_81                               n= 10 katK=  0.000 katUyum=0.90 oncQK= -0.176 oncUyum=0.91
+Project_82                               n= 46 katK=  0.082 katUyum=0.46 oncQK=  0.183 oncUyum=0.91
+Project_83                               n= 21 katK=  0.278 katUyum=0.52 oncQK=  0.294 oncUyum=0.94
+Project_84                               n= 55 katK=  0.253 katUyum=0.91 oncQK=  0.000 oncUyum=0.97
+Project_85                               n= 17 katK=  0.114 katUyum=0.35 oncQK=  0.308 oncUyum=0.94
+Project_86                               n= 22 katK=  0.385 katUyum=0.55 oncQK=  0.154 oncUyum=0.93
+Project_87                               n= 10 katK=  0.565 katUyum=0.70 oncQK=  0.662 oncUyum=0.90
+Project_88                               n= 31 katK=  0.065 katUyum=0.32 oncQK=  0.093 oncUyum=0.92
+Project_89                               n= 33 katK=  0.517 katUyum=0.70 oncQK=  0.515 oncUyum=0.96
+Project_90                               n= 14 katK=  0.344 katUyum=0.57 oncQK= -0.055 oncUyum=0.91
+Project_91                               n= 62 katK=  0.301 katUyum=0.55 oncQK=  0.242 oncUyum=0.93
+Project_92                               n= 19 katK=  0.424 katUyum=0.68 oncQK=  0.159 oncUyum=0.97
+Project_93                               n=210 katK=  0.453 katUyum=0.68 oncQK=  0.419 oncUyum=0.95
+Project_94                               n= 63 katK=  0.546 katUyum=0.68 oncQK=  0.405 oncUyum=0.95
+Project_95                               n= 11 katK=  0.185 katUyum=0.64 oncQK=  0.233 oncUyum=0.91
+Project_96                               n= 17 katK=  0.124 katUyum=0.41 oncQK=  0.667 oncUyum=0.95
+Project_97                               n=203 katK=  0.445 katUyum=0.66 oncQK=  0.282 oncUyum=0.94
+Project_98                               n= 49 katK=  0.528 katUyum=0.82 oncQK=  0.132 oncUyum=0.93
+Project_99                               n= 40 katK=  0.273 katUyum=0.47 oncQK=  0.120 oncUyum=0.87
+Medyan katK=0.368 min=-0.238 max=1.000; medyan oncQK=0.243 min=-0.345 max=0.778

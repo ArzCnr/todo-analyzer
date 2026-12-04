@@ -8,13 +8,14 @@ var cmd = c.CreateCommand(); cmd.CommandText = """
 SELECT q.ProjectFolder, q.ItemType, q.CommentText, q.Category, q.Priority, l.Category, l.Priority
 FROM LlmEvaluations q JOIN LlmEvaluations l
   ON l.ProjectFolder=q.ProjectFolder AND l.ItemId=q.ItemId AND l.Model='llama3.1:latest'
-WHERE q.Model='qwen2.5-coder:7b' AND q.Success=1 AND l.Success=1
+WHERE q.Model='qwen2.5-coder:7b' AND q.PromptVersion='v2'
+  AND l.PromptVersion='v2' AND q.Success=1 AND l.Success=1
 """;
 var rows = new List<(string P,string T,bool Empty,string QC,string QP,string LC,string LP)>();
 using (var r = cmd.ExecuteReader()) while (r.Read())
   rows.Add((r.GetString(0), r.GetString(1), string.IsNullOrWhiteSpace(r.GetString(2)), r.GetString(3), r.GetString(4), r.GetString(5), r.GetString(6)));
 
-string[] cats = {"Technical Debt","Bug","Feature","Performance","Security","Data Integrity"};
+string[] cats = {"Maintainability","Bug","Feature","Performance","Security","Data Integrity"};
 string[] pris = {"Low","Medium","High","Critical"};
 
 // w(i,j): agreement weight. nominal: 1 if i==j; linear: 1-|i-j|/(k-1); quadratic: 1-((i-j)/(k-1))^2

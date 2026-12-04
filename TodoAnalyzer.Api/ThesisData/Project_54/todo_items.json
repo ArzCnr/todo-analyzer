@@ -1,0 +1,115 @@
+{
+  "Project": "Unity-Technologies/AssetBundles-Browser",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "Editor\\BundleDetailList.cs",
+      "Line": 59,
+      "Text": "this is a bit unresponsive here in large projects, see if can be better elsewhere",
+      "Context": "        {\r\n            get\r\n            {\r\n                // TODO this is a bit unresponsive here in large projects, see if can be better elsewhere\r\n                Event e = Event.current;\r\n                if( e.alt \u0026\u0026 e.type == EventType.MouseDown )\r\n                    m_DisplayAlt = !m_DisplayAlt;",
+      "StartLine": 56,
+      "EndLine": 62
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "Editor\\MessageList.cs",
+      "Line": 65,
+      "Text": "- cleanup formatting issues and switch to HelpBox",
+      "Context": "\r\n                GUI.Box(new Rect(0, runningHeight, m_Dimensions.x, height), content, m_Style[index]);\r\n                GUI.DrawTexture(new Rect(0, runningHeight, 32f, 32f), message.icon);\r\n                //TODO - cleanup formatting issues and switch to HelpBox\r\n                //EditorGUI.HelpBox(new Rect(0, runningHeight, m_dimensions.x, height), message.message, (MessageType)message.severity);\r\n\r\n                counter\u002B\u002B;",
+      "StartLine": 62,
+      "EndLine": 68
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "Editor\\AssetBundleModel\\ABModel.cs",
+      "Line": 74,
+      "Text": "- look into EditorApplication callback functions.",
+      "Context": "            bool shouldRepaint = false;\r\n            ExecuteAssetMove(false);     //this should never do anything. just a safety check.\r\n\r\n            //TODO - look into EditorApplication callback functions.\r\n            \r\n            int size = s_BundlesToUpdate.Count;\r\n            if (size \u003E 0)",
+      "StartLine": 71,
+      "EndLine": 77
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "Editor\\AssetBundleModel\\ABModel.cs",
+      "Line": 742,
+      "Text": "- switch local cache server on and utilize this method to stay up to date.",
+      "Context": "            return new HashSet\u003Cstring\u003E();\r\n        }\r\n        \r\n        //TODO - switch local cache server on and utilize this method to stay up to date.\r\n        //static List\u003Cstring\u003E m_importedAssets = new List\u003Cstring\u003E();\r\n        //static List\u003Cstring\u003E m_deletedAssets = new List\u003Cstring\u003E();\r\n        //static List\u003CKeyValuePair\u003Cstring, string\u003E\u003E m_movedAssets = new List\u003CKeyValuePair\u003Cstring, string\u003E\u003E();",
+      "StartLine": 739,
+      "EndLine": 745
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "Editor\\AssetBundleModel\\ABModelAssetInfo.cs",
+      "Line": 100,
+      "Text": "- maybe there\u0027s a way to ask the AssetDatabase for this size info.",
+      "Context": "                m_AssetName = value;\r\n                m_DisplayName = System.IO.Path.GetFileNameWithoutExtension(m_AssetName);\r\n\r\n                //TODO - maybe there\u0027s a way to ask the AssetDatabase for this size info.\r\n                System.IO.FileInfo fileInfo = new System.IO.FileInfo(m_AssetName);\r\n                if (fileInfo.Exists)\r\n                    fileSize = fileInfo.Length;",
+      "StartLine": 97,
+      "EndLine": 103
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "Editor\\AssetBundleModel\\ABModelAssetInfo.cs",
+      "Line": 167,
+      "Text": "- refine the parent list to only include those in the current asset list",
+      "Context": "\r\n            if (System.String.IsNullOrEmpty(m_BundleName) \u0026\u0026 m_Parents.Count \u003E 0)\r\n            {\r\n                //TODO - refine the parent list to only include those in the current asset list\r\n                var message = displayName \u002B \u0022\\n\u0022 \u002B \u0022Is auto included in bundle(s) due to parent(s): \\n\u0022;\r\n                foreach (var parent in m_Parents)\r\n                {",
+      "StartLine": 164,
+      "EndLine": 170
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "Editor\\AssetBundleModel\\ABModelAssetInfo.cs",
+      "Line": 219,
+      "Text": "- not sure this refreshes enough. need to build tests around that.",
+      "Context": "        List\u003CAssetInfo\u003E m_dependencies = null;\r\n        internal List\u003CAssetInfo\u003E GetDependencies()\r\n        {\r\n            //TODO - not sure this refreshes enough. need to build tests around that.\r\n            if (m_dependencies == null)\r\n            {\r\n                m_dependencies = new List\u003CAssetInfo\u003E();",
+      "StartLine": 216,
+      "EndLine": 222
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "Editor\\AssetBundleModel\\ABModelBundleInfo.cs",
+      "Line": 700,
+      "Text": "- fix that.",
+      "Context": "                    result = true;\r\n                }\r\n            }\r\n            else //this doesn\u0027t cover the super weird case of including a folder and some explicit assets. TODO - fix that.\r\n            {\r\n                var myUniqueAssets = new HashSet\u003Cstring\u003E();\r\n                var otherUniqueAssets = new HashSet\u003Cstring\u003E(other.m_ConcreteAssets.Select(x =\u003E x.displayName));",
+      "StartLine": 697,
+      "EndLine": 703
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "Editor\\InspectTab\\AssetBundleInspectTab.cs",
+      "Line": 177,
+      "Text": "- FileUtil.GetProjectRelativePath??",
+      "Context": "            var newPath = EditorUtility.OpenFilePanelWithFilters(\u0022Bundle Folder\u0022, string.Empty, new string[] { });\r\n            if (!string.IsNullOrEmpty(newPath))\r\n            {\r\n                var gamePath = System.IO.Path.GetFullPath(\u0022.\u0022);//TODO - FileUtil.GetProjectRelativePath??\r\n                gamePath = gamePath.Replace(\u0022\\\\\u0022, \u0022/\u0022);\r\n                if (newPath.StartsWith(gamePath))\r\n                    newPath = newPath.Remove(0, gamePath.Length \u002B 1);",
+      "StartLine": 174,
+      "EndLine": 180
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "Editor\\InspectTab\\AssetBundleInspectTab.cs",
+      "Line": 188,
+      "Text": "- this is largely copied from BuildTab, should maybe be shared code.",
+      "Context": "            }\r\n        }\r\n\r\n        //TODO - this is largely copied from BuildTab, should maybe be shared code.\r\n        private void BrowseForFolder(string folderPath = null)\r\n        {\r\n           folderPath = EditorUtility.OpenFolderPanel(\u0022Bundle Folder\u0022, string.Empty, string.Empty);",
+      "StartLine": 185,
+      "EndLine": 191
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "Editor\\InspectTab\\AssetBundleInspectTab.cs",
+      "Line": 194,
+      "Text": "- FileUtil.GetProjectRelativePath??",
+      "Context": "           folderPath = EditorUtility.OpenFolderPanel(\u0022Bundle Folder\u0022, string.Empty, string.Empty);\r\n            if (!string.IsNullOrEmpty(folderPath))\r\n            {\r\n                var gamePath = System.IO.Path.GetFullPath(\u0022.\u0022);//TODO - FileUtil.GetProjectRelativePath??\r\n                gamePath = gamePath.Replace(\u0022\\\\\u0022, \u0022/\u0022);\r\n                if (folderPath.Length \u003E gamePath.Length \u0026\u0026 folderPath.StartsWith(gamePath))\r\n                    folderPath = folderPath.Remove(0, gamePath.Length \u002B 1);",
+      "StartLine": 191,
+      "EndLine": 197
+    }
+  ]
+}

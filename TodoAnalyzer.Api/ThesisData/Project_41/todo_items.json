@@ -1,0 +1,135 @@
+{
+  "Project": "netwrix/pingcastle",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "PingCastle\\NativeMethods.cs",
+      "Line": 515,
+      "Text": "Determine if this is redundant as we would always be running on Windows?",
+      "Context": "\r\n        public string[] SplitArguments(string commandLine)\r\n        {\r\n            // TODO: Determine if this is redundant as we would always be running on Windows?\r\n            //        We might always use the SplitArgsWindows method?\r\n            if (Environment.OSVersion.Platform == PlatformID.Win32NT)\r\n            {",
+      "StartLine": 512,
+      "EndLine": 518
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "PingCastle\\Tasks.cs",
+      "Line": 427,
+      "Text": "remove this functionality (unused ?) or add AAD support",
+      "Context": "\r\n            if (!string.IsNullOrEmpty(Settings.sharepointdirectory))\r\n            {\r\n                // TODO: remove this functionality (unused ?) or add AAD support\r\n                foreach (string domain in xmlreports.Keys)\r\n                {\r\n                    UploadToWebsite(HealthcheckData.GetMachineReadableFileName(domain, dateReports.ContainsKey(domain) ? dateReports[domain] : DateTime.Now), xmlreports[domain]);",
+      "StartLine": 424,
+      "EndLine": 430
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "PingCastle\\ADWS\\WindowsFileConnection.cs",
+      "Line": 194,
+      "Text": "Remove this method and chase down all calls to ensure impersonation is handled correctly.",
+      "Context": "            // .NET 8 does not support thread-level impersonation (no Impersonate() method).\r\n            // Impersonation now must be scoped to individual operations via RunImpersonatedIfNeeded().\r\n\r\n            // TODO: Remove this method and chase down all calls to ensure impersonation is handled correctly.\r\n        }\r\n    }\r\n}",
+      "StartLine": 191,
+      "EndLine": 197
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "PingCastle\\Healthcheck\\HealthcheckAnalyzer.cs",
+      "Line": 53,
+      "Text": "Currently Hard-coded until we break apart the Windows-specific parts.",
+      "Context": "        private readonly IWindowsNativeMethods _nativeMethods;\r\n        private readonly IAccountDataProcessor _accountProcessor = new AccountDataProcessor();\r\n\r\n        // TODO : Currently Hard-coded until we break apart the Windows-specific parts.\r\n        private readonly IIdentityProvider _identityProvider;\r\n        private readonly Smb2ProtocolTest _smb2Test;\r\n",
+      "StartLine": 50,
+      "EndLine": 56
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "PingCastleCommon\\Healthcheck\\AccountDataProcessor.cs",
+      "Line": 30,
+      "Text": "place to refactoring",
+      "Context": "                return false;\r\n            }\r\n\r\n            // TODO: place to refactoring\r\n            // Count of all accounts.\r\n            data.AddWithoutDetail(null);\r\n",
+      "StartLine": 27,
+      "EndLine": 33
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "PingCastleCommon\\Report\\ReportCloud.cs",
+      "Line": 1222,
+      "Text": "tenant branding",
+      "Context": "            AddEndTable();\r\n\r\n            GenerateSubSection(\u0022Business card\u0022);\r\n            // todo: tenant branding \r\n            Add(@\u0022\u003Cdiv class=\u0027card\u0027\u003E\r\n  \u003Cdiv class=\u0027card-body\u0027\u003E\r\n\u003Ch5 class=\u0027card-title\u0027\u003E\u0022);",
+      "StartLine": 1219,
+      "EndLine": 1225
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "PingCastleCommon\\Report\\ReportHealthCheckRules.cs",
+      "Line": 18,
+      "Text": "When we get DI working here, inject IResourceManagerProvider",
+      "Context": "\r\n        public ReportHealthCheckRules()\r\n        {\r\n            // TODO: When we get DI working here, inject IResourceManagerProvider\r\n            IResourceManagerProvider resourceManagerProvider = new ResourceManagerProvider();\r\n            _resourceManager = resourceManagerProvider.GetHealthCheckRuleResourceManager();\r\n        }",
+      "StartLine": 15,
+      "EndLine": 21
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "PingCastleCommon\\Report\\ReportHealthCheckSingle.cs",
+      "Line": 1302,
+      "Text": "there is no link between laps int list and its tooltip, they only connection is the shared index.",
+      "Context": "                        var lapsServer = new List\u003Cint\u003E();\r\n                        var tooltipServer = new List\u003Cstring\u003E();\r\n\r\n                        // ToDo: there is no link between laps int list and its tooltip, they only connection is the shared index.\r\n                        // It\u0027s probably worth changing it to a connected structure that would contain Legacy LAPS number, Windows LAPS number and the tooltip (or data for its generation)\r\n                        // Like at least Class LAPSData (int LegacyLAPS, int WindowsLAPS, string Tooltip)\r\n                        foreach (var os in Report.OperatingSystemVersion)",
+      "StartLine": 1299,
+      "EndLine": 1305
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "PingCastleCommon\\Scanners\\startupScanner.cs",
+      "Line": 12,
+      "Text": "Is this code live or dead?",
+      "Context": "\r\nnamespace PingCastle.Scanners\r\n{\r\n    // TODO: Is this code live or dead?\r\n\r\n    public class startupScanner : ScannerBase\r\n    {",
+      "StartLine": 9,
+      "EndLine": 15
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "PingCastle\\Graph\\Database\\LiveDataStorage.cs",
+      "Line": 45,
+      "Text": "- to be removed",
+      "Context": "\r\n    public interface IDataStorage\r\n    {\r\n        // TODO - to be removed\r\n        // used to store various information about the domain in general (its FQDN, its SID, ...)\r\n        Dictionary\u003Cstring, string\u003E GetDatabaseInformation();\r\n",
+      "StartLine": 42,
+      "EndLine": 48
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "PingCastle\\Graph\\Export\\RelationFactory.cs",
+      "Line": 584,
+      "Text": "msi !!!",
+      "Context": "                    AnalyzeGPOItem(adws, gpoPath, applyTo, \u0022Registry.pol\u0022, \u0022Configuration file whose settings are copied to the registry\u0022, null);\r\n                }\r\n\r\n                // TODO: msi !!!\r\n            }\r\n            catch (UnauthorizedAccessException)\r\n            {",
+      "StartLine": 581,
+      "EndLine": 587
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "PingCastleCommon\\Graph\\Database\\LiveDataStorage.cs",
+      "Line": 43,
+      "Text": "- to be removed",
+      "Context": "\r\n    public interface IDataStorage\r\n    {\r\n        // TODO - to be removed\r\n        // used to store various information about the domain in general (its FQDN, its SID, ...)\r\n        Dictionary\u003Cstring, string\u003E GetDatabaseInformation();\r\n",
+      "StartLine": 40,
+      "EndLine": 46
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "PingCastleCommon\\Healthcheck\\Rules\\HeatlcheckRuleAnomalyUnixPassword.cs",
+      "Line": 14,
+      "Text": "ask a new mitre subtechnique ?",
+      "Context": "    [RuleModel(\u0022A-UnixPwd\u0022, RiskRuleCategory.Anomalies, RiskModelCategory.PasswordRetrieval)]\r\n    [RuleComputation(RuleComputationType.TriggerOnPresence, 0)]\r\n    [RuleDurANSSI(3, \u0022reversible_password\u0022, \u0022Accounts with passwords stored using reversible encryption\u0022)]\r\n    // TODO: ask a new mitre subtechnique ?\r\n    [RuleMitreAttackTechnique(MitreAttackTechnique.UnsecuredCredentials)]\r\n    public class HeatlcheckRuleAnomalyUnixPassword : RuleBase\u003CHealthcheckData\u003E\r\n    {",
+      "StartLine": 11,
+      "EndLine": 17
+    }
+  ]
+}

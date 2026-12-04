@@ -1,0 +1,125 @@
+{
+  "Project": "nptr/msstyleEditor",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "libmsstyle\\PropertyStream.cs",
+      "Line": 71,
+      "Text": "convert?",
+      "Context": "                        for (int i = 0; i \u003C numColors; \u002B\u002Bi)\r\n                        {\r\n                            int colorref = BitConverter.ToInt32(data, cursor);\r\n                            list.Add(Color.FromArgb(colorref)); // TODO: convert?\r\n                            cursor \u002B= 4;\r\n                        }\r\n",
+      "StartLine": 68,
+      "EndLine": 74
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "libmsstyle\\StyleProperty.cs",
+      "Line": 277,
+      "Text": "need style ref. here to print the actual font name",
+      "Context": "\t\t\t\tcase IDENTIFIER.DISKSTREAM:\r\n\t\t\t\t\treturn GetValue().ToString();\r\n\t\t\t\tcase IDENTIFIER.FONT:\r\n\t\t\t\t\treturn GetValue().ToString(); // TODO: need style ref. here to print the actual font name\r\n\t\t\t\tcase IDENTIFIER.INT:\r\n\t\t\t\tcase IDENTIFIER.SIZE:\r\n\t\t\t\t\treturn GetValue().ToString();",
+      "StartLine": 274,
+      "EndLine": 280
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "libmsstyle\\VisualStylePartMap.cs",
+      "Line": 1207,
+      "Text": "Use base class map (BCMAP) instead of relying on the naming",
+      "Context": "        public static List\u003CVisualStylePartEntry\u003E Find(string className, Platform platform)\r\n        {\r\n            //\r\n            // TODO: Use base class map (BCMAP) instead of relying on the naming\r\n            //\r\n\r\n            if (className.Contains(\u0022Toolbar\u0022))   // Toolbar is often inherited, so find it first. It also has to be caught before \u0022Button\u0022, ",
+      "StartLine": 1204,
+      "EndLine": 1210
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "msstyleEditorSharp\\IThemeManager2.cs",
+      "Line": 26,
+      "Text": "complete interface definition",
+      "Context": "        int RefreshAsync(int hwnd, int unk);\r\n        int RefreshComplete();\r\n        int GetThemeCount(IntPtr cnt);\r\n        // TODO: complete interface definition\r\n    }\r\n}",
+      "StartLine": 23,
+      "EndLine": 28
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "msstyleEditorSharp\\Dialogs\\ImageView.cs",
+      "Line": 51,
+      "Text": "remove this hack..",
+      "Context": "                if (value == Color.White) whiteToolStripMenuItem.Checked = true;\r\n                if (value == Color.LightGray) greyToolStripMenuItem.Checked = true;\r\n                if (value == Color.Black) blackToolStripMenuItem.Checked = true;\r\n                if (value == Color.MediumVioletRed) // TODO: remove this hack..\r\n                {\r\n                    checkerToolStripMenuItem.Checked = true;\r\n                    imageControl.Background = ImageControl.BackgroundStyle.Chessboard;",
+      "StartLine": 48,
+      "EndLine": 54
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "msstyleEditorSharp\\Dialogs\\MainWindow.cs",
+      "Line": 279,
+      "Text": "ugly code..",
+      "Context": "            // reset image selector\r\n            m_imageView.SetActiveTabs(0, imgProps.Count);\r\n\r\n            // TODO: ugly code..\r\n            var renderer = new PartRenderer(m_style, part);\r\n            m_renderView.Image = renderer.RenderPreview();\r\n        }",
+      "StartLine": 276,
+      "EndLine": 282
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "msstyleEditorSharp\\Dialogs\\MainWindow.cs",
+      "Line": 742,
+      "Text": "update image view?",
+      "Context": "                }\r\n\r\n                m_style.QueueResourceUpdate(m_selectedImage.ResourceId, m_selectedImage.Type, tempFile);\r\n                // TODO: update image view?\r\n            }\r\n        }\r\n",
+      "StartLine": 739,
+      "EndLine": 745
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "msstyleEditorSharp\\Dialogs\\PropertyView.cs",
+      "Line": 97,
+      "Text": "test this",
+      "Context": "            var newProp = dlg.ShowDialog();\r\n            if (newProp != null)\r\n            {\r\n                // Add the prop where requested. TODO: test this\r\n                newProp.Header.classID = m_class.ClassId;\r\n                newProp.Header.partID = m_part.PartId;\r\n                newProp.Header.stateID = m_state.StateId;",
+      "StartLine": 94,
+      "EndLine": 100
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "msstyleEditorSharp\\PropView\\EnumFlagCheckedListBox.cs",
+      "Line": 20,
+      "Text": "Add any initialization after the InitForm call",
+      "Context": "            // This call is required by the Windows.Forms Form Designer.\r\n            InitializeComponent();\r\n\r\n            // TODO: Add any initialization after the InitForm call\r\n\r\n        }\r\n",
+      "StartLine": 17,
+      "EndLine": 23
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "System.Windows.Forms.Ribbon\\Classes\\RibbonMouseSensor.cs",
+      "Line": 166,
+      "Text": "Sensing can be limitated by the \u003Csee cref=\u0022ItemsLimit\u0022/\u003E property",
+      "Context": "        /// Gets the collection of items this sensor affects.\r\n        /// \u003C/summary\u003E\r\n \r\n        /////@Todo: Sensing can be limitated by the \u003Csee cref=\u0022ItemsLimit\u0022/\u003E property\r\n        public List\u003CRibbonItem\u003E Items { get; }\r\n\r\n        /// \u003Csummary\u003E",
+      "StartLine": 163,
+      "EndLine": 169
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "System.Windows.Forms.Ribbon\\Classes\\Designers\\RibbonDesigner.cs",
+      "Line": 171,
+      "Text": "Didn\u0027t work",
+      "Context": "\r\n        private void AssignEventHandler()\r\n        {\r\n            //TODO: Didn\u0027t work\r\n            //if (SelectedElement == null) return;\r\n\r\n            //IEventBindingService binder = GetService(typeof(IEventBindingService)) as IEventBindingService;",
+      "StartLine": 168,
+      "EndLine": 174
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "System.Windows.Forms.Ribbon\\Classes\\Renderers\\Color Tables\\RibbonProfesionalRendererColorTableSystemColors.cs",
+      "Line": 19,
+      "Text": "Improve this. It only works for the Office 2013 style.",
+      "Context": "    public class RibbonProfesionalRendererColorTableSystemColors\r\n         : RibbonProfesionalRendererColorTable\r\n    {\r\n        // TODO: Improve this. It only works for the Office 2013 style.\r\n        public RibbonProfesionalRendererColorTableSystemColors()\r\n        {\r\n            #region Fields",
+      "StartLine": 16,
+      "EndLine": 22
+    }
+  ]
+}

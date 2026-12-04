@@ -1,0 +1,175 @@
+{
+  "Project": "0xd4d/dnlib",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "src\\DotNet\\FullNameFactory.cs",
+      "Line": 1873,
+      "Text": "Check ownerModule\u0027s ExportedType table",
+      "Context": "\r\n\t\t\tvar scope = typeRef.ResolutionScope;\r\n\t\t\tif (scope is null)\r\n\t\t\t\tresult = null;  //TODO: Check ownerModule\u0027s ExportedType table\r\n\t\t\telse if (scope is TypeRef)\r\n\t\t\t\tresult = GetDefinitionAssembly((TypeRef)scope);\r\n\t\t\telse if (scope is AssemblyRef)",
+      "StartLine": 1870,
+      "EndLine": 1876
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "src\\DotNet\\FullNameFactory.cs",
+      "Line": 1904,
+      "Text": "Check ownerModule\u0027s ExportedType table",
+      "Context": "\r\n\t\t\tvar scope = typeRef.ResolutionScope;\r\n\t\t\tif (scope is null)\r\n\t\t\t\tresult = null;  //TODO: Check ownerModule\u0027s ExportedType table\r\n\t\t\telse if ((tr = scope as TypeRef) is not null)\r\n\t\t\t\tresult = GetScope(tr);\r\n\t\t\telse if ((asmRef = scope as AssemblyRef) is not null)",
+      "StartLine": 1901,
+      "EndLine": 1907
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "src\\DotNet\\FullNameFactory.cs",
+      "Line": 2313,
+      "Text": "Not all modules\u0027 names are equal to the name in FileDef.Name",
+      "Context": "\t\t\t\tresult = asmRef;\r\n\t\t\telse if ((file = scope as FileDef) is not null) {\r\n\t\t\t\tvar ownerModule = GetOwnerModule(exportedType);\r\n\t\t\t\t//TODO: Not all modules\u0027 names are equal to the name in FileDef.Name\r\n\t\t\t\tvar modRef = new ModuleRefUser(ownerModule, file.Name);\r\n\t\t\t\tif (ownerModule is not null)\r\n\t\t\t\t\townerModule.UpdateRowId(modRef);",
+      "StartLine": 2310,
+      "EndLine": 2316
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "src\\DotNet\\SigComparer.cs",
+      "Line": 2051,
+      "Text": "You should compare against the module\u0027s file name, not the name in the metadata!",
+      "Context": "\t\t\tif (a is null || b is null)\r\n\t\t\t\treturn false;\r\n\r\n\t\t\t//TODO: You should compare against the module\u0027s file name, not the name in the metadata!\r\n\t\t\treturn UTF8String.CaseInsensitiveEquals(a.Name, b.Name);\r\n\t\t}\r\n",
+      "StartLine": 2048,
+      "EndLine": 2054
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "src\\IO\\DataStreamFactory.cs",
+      "Line": 12,
+      "Text": "There are other places that use pointers that also need to be updated",
+      "Context": "\t/// Creates \u003Csee cref=\u0022DataStream\u0022/\u003Es\r\n\t/// \u003C/summary\u003E\r\n\tpublic static unsafe class DataStreamFactory {\r\n\t\t//TODO: There are other places that use pointers that also need to be updated\r\n\t\tstatic bool supportsUnalignedAccesses = CalculateSupportsUnalignedAccesses();\r\n\r\n\t\tstatic bool CalculateSupportsUnalignedAccesses() {",
+      "StartLine": 9,
+      "EndLine": 15
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "src\\IO\\UnalignedNativeMemoryDataStream.cs",
+      "Line": 20,
+      "Text": "Align one of the pointers. destination is more likely to be aligned",
+      "Context": "\t\t\tint count = length / 4;\r\n\t\t\tlength = length % 4;\r\n\t\t\tfor (int i = 0; i \u003C count; i\u002B\u002B) {\r\n\t\t\t\t//TODO: Align one of the pointers. destination is more likely to be aligned\r\n\t\t\t\t*(uint*)pd = *(uint*)ps;\r\n\t\t\t\tpd \u002B= 4;\r\n\t\t\t\tps \u002B= 4;",
+      "StartLine": 17,
+      "EndLine": 23
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "src\\DotNet\\Writer\\Metadata.cs",
+      "Line": 990,
+      "Text": "Refactor this into a smaller class",
+      "Context": "\r\n\t\t\tcase DebugMetadataKind.Standalone:\r\n\t\t\t\tDebug2.Assert(!isStandaloneDebugMetadata);\r\n\t\t\t\t//TODO: Refactor this into a smaller class\r\n\t\t\t\tdebugMetadata = new NormalMetadata(module, constants, methodBodies, netResources, options, DebugMetadataKind.None, true);\r\n\t\t\t\tbreak;\r\n",
+      "StartLine": 987,
+      "EndLine": 993
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "src\\DotNet\\Writer\\Metadata.cs",
+      "Line": 2349,
+      "Text": "Add custom attributes",
+      "Context": "\r\n\t\t\tvar row = new RawStandAloneSigRow(GetSignature(new LocalSig(locals, false)));\r\n\t\t\tuint rid = tablesHeap.StandAloneSigTable.Add(row);\r\n\t\t\t//TODO: Add custom attributes\r\n\t\t\t//TODO: Add custom debug infos\r\n\t\t\treturn new MDToken(Table.StandAloneSig, rid);\r\n\t\t}",
+      "StartLine": 2346,
+      "EndLine": 2352
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "src\\DotNet\\Writer\\Metadata.cs",
+      "Line": 2350,
+      "Text": "Add custom debug infos",
+      "Context": "\t\t\tvar row = new RawStandAloneSigRow(GetSignature(new LocalSig(locals, false)));\r\n\t\t\tuint rid = tablesHeap.StandAloneSigTable.Add(row);\r\n\t\t\t//TODO: Add custom attributes\r\n\t\t\t//TODO: Add custom debug infos\r\n\t\t\treturn new MDToken(Table.StandAloneSig, rid);\r\n\t\t}\r\n",
+      "StartLine": 2347,
+      "EndLine": 2353
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "src\\DotNet\\Writer\\Metadata.cs",
+      "Line": 2368,
+      "Text": "Add custom attributes",
+      "Context": "\r\n\t\t\tvar row = new RawStandAloneSigRow(GetSignature(methodSig));\r\n\t\t\tuint rid = tablesHeap.StandAloneSigTable.Add(row);\r\n\t\t\t//TODO: Add custom attributes\r\n\t\t\t//TODO: Add custom debug infos\r\n\t\t\treturn rid;\r\n\t\t}",
+      "StartLine": 2365,
+      "EndLine": 2371
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "src\\DotNet\\Writer\\Metadata.cs",
+      "Line": 2369,
+      "Text": "Add custom debug infos",
+      "Context": "\t\t\tvar row = new RawStandAloneSigRow(GetSignature(methodSig));\r\n\t\t\tuint rid = tablesHeap.StandAloneSigTable.Add(row);\r\n\t\t\t//TODO: Add custom attributes\r\n\t\t\t//TODO: Add custom debug infos\r\n\t\t\treturn rid;\r\n\t\t}\r\n",
+      "StartLine": 2366,
+      "EndLine": 2372
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "src\\DotNet\\Writer\\Metadata.cs",
+      "Line": 2387,
+      "Text": "Add custom attributes",
+      "Context": "\r\n\t\t\tvar row = new RawStandAloneSigRow(GetSignature(fieldSig));\r\n\t\t\tuint rid = tablesHeap.StandAloneSigTable.Add(row);\r\n\t\t\t//TODO: Add custom attributes\r\n\t\t\t//TODO: Add custom debug infos\r\n\t\t\treturn rid;\r\n\t\t}",
+      "StartLine": 2384,
+      "EndLine": 2390
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "src\\DotNet\\Writer\\Metadata.cs",
+      "Line": 2388,
+      "Text": "Add custom debug infos",
+      "Context": "\t\t\tvar row = new RawStandAloneSigRow(GetSignature(fieldSig));\r\n\t\t\tuint rid = tablesHeap.StandAloneSigTable.Add(row);\r\n\t\t\t//TODO: Add custom attributes\r\n\t\t\t//TODO: Add custom debug infos\r\n\t\t\treturn rid;\r\n\t\t}\r\n",
+      "StartLine": 2385,
+      "EndLine": 2391
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "src\\DotNet\\Writer\\Metadata.cs",
+      "Line": 3293,
+      "Text": "Re-calculate the hash value if possible",
+      "Context": "\t\t\t\treturn rid;\r\n\t\t\tvar row = new RawFileRow((uint)file.Flags,\r\n\t\t\t\t\t\tstringsHeap.Add(file.Name),\r\n\t\t\t\t\t\tblobHeap.Add(file.HashValue));  //TODO: Re-calculate the hash value if possible\r\n\t\t\trid = tablesHeap.FileTable.Add(row);\r\n\t\t\tfileDefInfos.Add(file, rid);\r\n\t\t\tAddCustomAttributes(Table.File, rid, file);",
+      "StartLine": 3290,
+      "EndLine": 3296
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "src\\DotNet\\Writer\\Metadata.cs",
+      "Line": 3338,
+      "Text": "Should be updated with the new rid",
+      "Context": "\r\n\t\tuint AddExportedTypeRow(ExportedType et) {\r\n\t\t\tvar row = new RawExportedTypeRow((uint)et.Attributes,\r\n\t\t\t\t\t\tet.TypeDefId,\t//TODO: Should be updated with the new rid\r\n\t\t\t\t\t\tstringsHeap.Add(et.TypeName),\r\n\t\t\t\t\t\tstringsHeap.Add(et.TypeNamespace),\r\n\t\t\t\t\t\tAddImplementation(et.Implementation));",
+      "StartLine": 3335,
+      "EndLine": 3341
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "src\\DotNet\\Writer\\MethodBodyWriter.cs",
+      "Line": 152,
+      "Text": "If locals has cust attrs or custom debug infos, we also need a fat header",
+      "Context": "\t\t}\r\n\r\n\t\tbool NeedFatHeader() {\r\n\t\t\t//TODO: If locals has cust attrs or custom debug infos, we also need a fat header\r\n\t\t\treturn codeSize \u003E 0x3F ||\r\n\t\t\t\t\texceptionHandlers.Count \u003E 0 ||\r\n\t\t\t\t\tcilBody.HasVariables ||",
+      "StartLine": 149,
+      "EndLine": 155
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "src\\DotNet\\Writer\\TablesHeap.cs",
+      "Line": 501,
+      "Text": "Sometimes this is 16. Probably when at least one of the table indexes requires 4 bytes.",
+      "Context": "\t\t}\r\n\r\n\t\tbyte GetLog2Rid() {\r\n\t\t\t//TODO: Sometimes this is 16. Probably when at least one of the table indexes requires 4 bytes.\r\n\t\t\treturn options.Log2Rid ?? 1;\r\n\t\t}\r\n",
+      "StartLine": 498,
+      "EndLine": 504
+    }
+  ]
+}

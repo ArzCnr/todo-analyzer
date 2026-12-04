@@ -1,0 +1,175 @@
+{
+  "Project": "unosquare/ffmediaelement",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "Unosquare.FFME\\Commands\\CommandManager.Direct.cs",
+      "Line": 279,
+      "Text": "Sometimes when the stream can\u0027t be read, the sample player stays as if it were trying to open",
+      "Context": "        {\r\n            try\r\n            {\r\n                // TODO: Sometimes when the stream can\u0027t be read, the sample player stays as if it were trying to open\r\n                // until the interrupt timeout occurs but and the Real-Time Clock continues. Strange behavior. Investigate more.\r\n\r\n                // Signal the initial state",
+      "StartLine": 276,
+      "EndLine": 282
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "Unosquare.FFME\\Commands\\CommandManager.Seek.cs",
+      "Line": 154,
+      "Text": "Handle Cancellation token ct",
+      "Context": "        /// \u003Creturns\u003ETrue if the operation was successful.\u003C/returns\u003E\r\n        private bool SeekMedia(SeekOperation seekOperation, CancellationToken ct)\r\n        {\r\n            // TODO: Handle Cancellation token ct\r\n            // var result = false;\r\n            var hasDecoderSeeked = false;\r\n            var startTime = DateTime.UtcNow;",
+      "StartLine": 151,
+      "EndLine": 157
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "Unosquare.FFME\\Commands\\CommandManager.Seek.cs",
+      "Line": 197,
+      "Text": "this may not be necessary because the container does this for us.",
+      "Context": "                SeekBlocksAvailable.Reset();\r\n\r\n                // Signal the starting state clearing the packet buffer cache\r\n                // TODO: this may not be necessary because the container does this for us.\r\n                // explore the possibility of removing this line\r\n                // Line removed as signalled by commit:\r\n                // https://github.com/zgabi/ffmediaelement/commit/8f5de91907082ba99ae85b9537bb94a292024c28",
+      "StartLine": 194,
+      "EndLine": 200
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "Unosquare.FFME\\Common\\MediaContainerException.cs",
+      "Line": 12,
+      "Text": "Add error code property and enumerate error codes.",
+      "Context": "    [Serializable]\r\n    public class MediaContainerException : Exception\r\n    {\r\n        // TODO: Add error code property and enumerate error codes.\r\n\r\n        /// \u003Csummary\u003E\r\n        /// Initializes a new instance of the \u003Csee cref=\u0022MediaContainerException\u0022/\u003E class.",
+      "StartLine": 9,
+      "EndLine": 15
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "Unosquare.FFME\\Common\\MediaInfo.cs",
+      "Line": 169,
+      "Text": "I chose not to include Side data but I could easily do so",
+      "Context": "                stream.HardwareDevices = HardwareAccelerator.GetCompatibleDevices(stream.Codec);\r\n                stream.HardwareDecoders = GetHardwareDecoders(stream.Codec);\r\n\r\n                // TODO: I chose not to include Side data but I could easily do so\r\n                // https://ffmpeg.org/doxygen/3.2/dump_8c_source.html\r\n                // See function: dump_sidedata\r\n                ffmpeg.avcodec_free_context(\u0026codecContext);",
+      "StartLine": 166,
+      "EndLine": 172
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "Unosquare.FFME\\Common\\MediaOptions.cs",
+      "Line": 38,
+      "Text": "Consider moving this property to RendererOptions.",
+      "Context": "        /// \u003Csummary\u003E\r\n        /// Gets or sets the amount of time to offset the subtitles by\r\n        /// This is an FFME-only property -- Not a port of ffmpeg.\r\n        /// TODO: Consider moving this property to RendererOptions.\r\n        /// \u003C/summary\u003E\r\n        public TimeSpan SubtitlesDelay { get; set; } = TimeSpan.Zero;\r\n",
+      "StartLine": 35,
+      "EndLine": 41
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "Unosquare.FFME\\Common\\OptionMetadata.cs",
+      "Line": 24,
+      "Text": "This throws a memory violation for some reason",
+      "Context": "            Max = option-\u003Emax;\r\n\r\n            // Default values\r\n            // DefaultString = FFInterop.PtrToStringUTF8(option-\u003Edefault_val.str); // TODO: This throws a memory violation for some reason\r\n            DefaultDouble = option-\u003Edefault_val.dbl;\r\n            DefaultLong = option-\u003Edefault_val.i64;\r\n            DefaultRational = option-\u003Edefault_val.q;",
+      "StartLine": 21,
+      "EndLine": 27
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "Unosquare.FFME\\Container\\MediaFrame.cs",
+      "Line": 44,
+      "Text": "Compressed size is simply an estimate",
+      "Context": "        protected MediaFrame(AVSubtitle* pointer, MediaComponent component)\r\n            : this(pointer, component, MediaType.Subtitle)\r\n        {\r\n            // TODO: Compressed size is simply an estimate\r\n            CompressedSize = (int)pointer-\u003Enum_rects * 256;\r\n            PresentationTime = Convert.ToInt64(pointer-\u003Estart_display_time);\r\n            DecodingTime = pointer-\u003Epts;",
+      "StartLine": 41,
+      "EndLine": 47
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "Unosquare.FFME\\Container\\SubtitleComponent.cs",
+      "Line": 86,
+      "Text": "CompressedSize is just an estimate.",
+      "Context": "            }\r\n        }\r\n\r\n        // TODO: CompressedSize is just an estimate.\r\n        // It would be better if we counted chars in all text lines.\r\n        target.CompressedSize = source.CompressedSize;\r\n",
+      "StartLine": 83,
+      "EndLine": 89
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "Unosquare.FFME\\Container\\SubtitleFrame.cs",
+      "Line": 9,
+      "Text": "Only text (ASS and SRT) subtitles are supported currently.",
+      "Context": "\r\n    /// \u003Csummary\u003E\r\n    /// Represents a wrapper for an unmanaged Subtitle frame.\r\n    /// TODO: Only text (ASS and SRT) subtitles are supported currently.\r\n    /// There is no support to bitmap subtitles.\r\n    /// \u003C/summary\u003E\r\n    /// \u003Cseealso cref=\u0022MediaFrame\u0022 /\u003E",
+      "StartLine": 6,
+      "EndLine": 12
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "Unosquare.FFME\\Container\\VideoComponent.cs",
+      "Line": 592,
+      "Text": "from ffplay, ffmpeg.av_opt_set_int_list(sink, \u0022pixel_formats\u0022, (byte*)\u0026f0, 1, ffmpeg.AV_OPT_SEARCH_CHILDREN)",
+      "Context": "            SourceFilter = sourceFilterRef;\r\n            SinkFilter = sinkFilterRef;\r\n\r\n            // TODO: from ffplay, ffmpeg.av_opt_set_int_list(sink, \u0022pixel_formats\u0022, (byte*)\u0026f0, 1, ffmpeg.AV_OPT_SEARCH_CHILDREN)\r\n            if (string.IsNullOrWhiteSpace(filterString))\r\n            {\r\n                result = ffmpeg.avfilter_link(SourceFilter, 0, SinkFilter, 0);",
+      "StartLine": 589,
+      "EndLine": 595
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "Unosquare.FFME\\Engine\\BlockRenderingWorker.cs",
+      "Line": 156,
+      "Text": "We are on to something good here",
+      "Context": "            {\r\n                DetectPlaybackEnded(main);\r\n\r\n                // CatchUpWithLiveStream(); // TODO: We are on to something good here\r\n                ExitSyncBuffering(main, all, ct);\r\n                ReportAndResumePlayback(all);\r\n            }",
+      "StartLine": 153,
+      "EndLine": 159
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "Unosquare.FFME\\Engine\\BlockRenderingWorker.cs",
+      "Line": 353,
+      "Text": "This is not yet complete.",
+      "Context": "        [MethodImpl(MethodImplOptions.AggressiveInlining)]\r\n        private void CatchUpWithLiveStream()\r\n        {\r\n            // TODO: This is not yet complete.\r\n            // It will fail on m3u8 files for example\r\n            // I am using 2 approches: dealing with timing and dealing with speed ratios\r\n            // I need more time to complete.",
+      "StartLine": 350,
+      "EndLine": 356
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "Unosquare.FFME\\Engine\\BlockRenderingWorker.cs",
+      "Line": 397,
+      "Text": "Another option is to mess around some with the timing itself",
+      "Context": "            if (!needsSpeedChange || lastUpdateSinceMs \u003C UpdateTimeoutMs)\r\n                return;\r\n\r\n            // TODO: Another option is to mess around some with the timing itself\r\n            // instead of using the speedratio.\r\n            if (bufferedDelta \u003E 100d \u0026\u0026 (needsSpeedUp || needsSlowDown))\r\n            {",
+      "StartLine": 394,
+      "EndLine": 400
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "Unosquare.FFME.Windows\\Rendering\\AudioRenderer.cs",
+      "Line": 179,
+      "Text": "Ideally we want to feed the blocks from the renderer itself",
+      "Context": "                    using (readLock)\r\n                    {\r\n                        // Write the block if we have to, avoiding repeated blocks.\r\n                        // TODO: Ideally we want to feed the blocks from the renderer itself\r\n                        if (AudioBuffer.WriteTag.Ticks \u003C audioBlock.EndTime.Ticks)\r\n                        {\r\n                            AudioBuffer.Write(audioBlock.Buffer, audioBlock.SamplesBufferLength, audioBlock.EndTime, true);",
+      "StartLine": 176,
+      "EndLine": 182
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "Unosquare.FFME.Windows\\Rendering\\AudioRenderer.cs",
+      "Line": 252,
+      "Text": "This causes crashes",
+      "Context": "            {\r\n                AudioBuffer?.Clear();\r\n\r\n                // AudioDevice?.Clear(); // TODO: This causes crashes\r\n                if (ReadBuffer != null)\r\n                    Array.Clear(ReadBuffer, 0, ReadBuffer.Length);\r\n            }",
+      "StartLine": 249,
+      "EndLine": 255
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "Unosquare.FFME.Windows\\Rendering\\Wave\\DirectSoundPlayer.cs",
+      "Line": 432,
+      "Text": "Should this be wav buffer 2 and nbSamples2 ??",
+      "Context": "                Marshal.Copy(Samples, 0, wavBuffer1, nbSamples1);\r\n                if (wavBuffer2 != IntPtr.Zero)\r\n                {\r\n                    // TODO: Should this be wav buffer 2 and nbSamples2 ??\r\n                    Marshal.Copy(Samples, 0, wavBuffer1, nbSamples1);\r\n                }\r\n            }",
+      "StartLine": 429,
+      "EndLine": 435
+    }
+  ]
+}

@@ -1,0 +1,445 @@
+{
+  "Project": "tonybaloney/CSnakes",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "src\\CSnakes.Runtime\\DynamicCodeMessages.cs",
+      "Line": 9,
+      "Text": "Use open generic type names when available in C# 14\u002B",
+      "Context": "{\r\n    private const string Type = nameof(Type);\r\n    private const string MakeGenericType = $\u0022{nameof(System)}.{Type}.{nameof(System.Type.MakeGenericType)}(params {Type}[])\u0022;\r\n    // TODO Use open generic type names when available in C# 14\u002B\r\n    private const string IGeneratorIterator = nameof(IGeneratorIterator\u003Cobject,object,object\u003E);\r\n    private const string IReadOnlyList = nameof(IReadOnlyList\u003Cobject\u003E);\r\n    private const string IReadOnlyDictionary = nameof(IReadOnlyDictionary\u003Cobject, object\u003E);",
+      "StartLine": 6,
+      "EndLine": 12
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "src\\CSnakes.Runtime\\PythonLogger.cs",
+      "Line": 115,
+      "Text": "Restart log records reading loop on failure",
+      "Context": "    {\r\n        return Task.Run(() =\u003E\r\n        {\r\n            while (enumerator.MoveNext()) // TODO Restart log records reading loop on failure\r\n            {\r\n                var record = selector(enumerator.Current);\r\n",
+      "StartLine": 112,
+      "EndLine": 118
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "src\\CSnakes.Runtime\\ServiceCollectionExtensions.cs",
+      "Line": 190,
+      "Text": "Do not add multiple public overloads with optional parameters",
+      "Context": "    /// \u003Cparam name=\u0022debug\u0022\u003EWhether to use the debug version of Python.\u003C/param\u003E\r\n    /// \u003Cparam name=\u0022timeout\u0022\u003ETimeout in seconds for the download and installation process.\u003C/param\u003E\r\n    /// \u003Creturns\u003E\u003C/returns\u003E\r\n#pragma warning disable RS0026 // TODO Do not add multiple public overloads with optional parameters\r\n    public static IPythonEnvironmentBuilder FromRedistributable(this IPythonEnvironmentBuilder builder, bool debug = false, int timeout = 360)\r\n#pragma warning restore RS0026\r\n    {",
+      "StartLine": 187,
+      "EndLine": 193
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "src\\CSnakes.Runtime\\ServiceCollectionExtensions.cs",
+      "Line": 214,
+      "Text": "Do not add multiple public overloads with optional parameters",
+      "Context": "    /// \u003Cparam name=\u0022freeThreaded\u0022\u003EFree Threaded Python (3.13\u002B only)\u003C/param\u003E\r\n    /// \u003Cparam name=\u0022timeout\u0022\u003ETimeout in seconds for the download and installation process.\u003C/param\u003E\r\n    /// \u003Creturns\u003E\u003C/returns\u003E\r\n#pragma warning disable RS0026 // TODO Do not add multiple public overloads with optional parameters\r\n    public static IPythonEnvironmentBuilder FromRedistributable(this IPythonEnvironmentBuilder builder, RedistributablePythonVersion version, bool debug = false, bool freeThreaded = false, int timeout = 360)\r\n#pragma warning restore RS0026\r\n    {",
+      "StartLine": 211,
+      "EndLine": 217
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "src\\CSnakes.Runtime\\ServiceCollectionExtensions.cs",
+      "Line": 238,
+      "Text": "Do not add multiple public overloads with optional parameters",
+      "Context": "    /// \u003Cparam name=\u0022freeThreaded\u0022\u003EFree Threaded Python (3.13\u002B only)\u003C/param\u003E\r\n    /// \u003Cparam name=\u0022timeout\u0022\u003ETimeout in seconds for the download and installation process.\u003C/param\u003E\r\n    /// \u003Creturns\u003E\u003C/returns\u003E\r\n#pragma warning disable RS0026 // TODO Do not add multiple public overloads with optional parameters\r\n    public static IPythonEnvironmentBuilder FromRedistributable(this IPythonEnvironmentBuilder builder, string version, bool debug = false, bool freeThreaded = false, int timeout = 360)\r\n#pragma warning restore RS0026\r\n    {",
+      "StartLine": 235,
+      "EndLine": 241
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "src\\CSnakes.SourceGeneration\\PythonStaticGenerator.cs",
+      "Line": 92,
+      "Text": "report diagnostic and bail out?",
+      "Context": "                    .FirstOrDefault(g =\u003E g.Success) is { Value: var encodingMagicCommentValue } \u0026\u0026\r\n                !\u0022utf-8\u0022.Equals(encodingMagicCommentValue, StringComparison.OrdinalIgnoreCase))\r\n            {\r\n                // TODO report diagnostic and bail out?\r\n            }\r\n\r\n            // Parse the Python file",
+      "StartLine": 89,
+      "EndLine": 95
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "src\\CSnakes.SourceGeneration\\PythonStaticGenerator.cs",
+      "Line": 178,
+      "Text": "this condition could cause confusion if the configured root directory is \u0022python\u0022 and the file is called \u0022python/foo/python/bar.py\u0022",
+      "Context": "                pascalFileName = NamespaceHelper.AsDotNetClassName(normalizedPath);\r\n            }\r\n            // Otherwise there is a root directory, but the file is in the root directory itself, so we don\u0027t need to add anything to the namespace.\r\n            // TODO: this condition could cause confusion if the configured root directory is \u0022python\u0022 and the file is called \u0022python/foo/python/bar.py\u0022\r\n        }\r\n        else\r\n        {",
+      "StartLine": 175,
+      "EndLine": 181
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "src\\CSnakes.SourceGeneration\\PythonStaticGenerator.cs",
+      "Line": 182,
+      "Text": "warn if the file is called __init__.py because there is no root directory",
+      "Context": "        }\r\n        else\r\n        {\r\n            // TODO: warn if the file is called __init__.py because there is no root directory\r\n        }\r\n        // Namespace the generated file names so they can\u0027t collide.\r\n        var generatedFileName = $\u0022{@namespace.RemoveNonLetterOrDigit()}.{pascalFileName}{fileExtension}.g.cs\u0022;",
+      "StartLine": 179,
+      "EndLine": 185
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "src\\CSnakes.SourceGeneration\\ResultConversionCodeGenerator.cs",
+      "Line": 124,
+      "Text": "Investigate union",
+      "Context": "            }\r\n            case var other:\r\n            {\r\n                var typeSyntax = TypeReflection.AsPredefinedType(other, TypeReflection.ConversionDirection.FromPython).First(); // TODO: Investigate union\r\n                return new ConversionGenerator(typeSyntax, TypeReflection.CreateGenericType(\u0022Runtime\u0022, [typeSyntax]));\r\n            }\r\n        }",
+      "StartLine": 121,
+      "EndLine": 127
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "src\\CSnakes.Tests\\CaseHelperTests.cs",
+      "Line": 21,
+      "Text": "(track) This instance could arguably be _hello_World although the name is already weird",
+      "Context": "    [InlineData(\u0022helloWorld\u0022, \u0022hello_world\u0022)]\r\n    [InlineData(\u0022hello_\u0022, \u0022hello_\u0022)]\r\n    [InlineData(\u0022hello_World\u0022, \u0022hello__world\u0022)]\r\n    // TODO: (track) This instance could arguably be _hello_World although the name is already weird\r\n    [InlineData(\u0022_Hello_World\u0022, \u0022_hello__world\u0022)]\r\n    public void VerifyToLowerPascalCase(string input, string expected) =\u003E\r\n        Assert.Equal(input, expected.ToLowerPascalCase());",
+      "StartLine": 18,
+      "EndLine": 24
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "src\\CSnakes.Tests\\GeneratedSignatureTests.cs",
+      "Line": 152,
+      "Text": "Log compiler warnings.",
+      "Context": "            .AddReferences(MetadataReference.CreateFromFile(typeof(ILogger\u003C\u003E).Assembly.Location))\r\n            .AddSyntaxTrees(tree);\r\n        var result = compilation.Emit(Stream.Null, cancellationToken: TestContext.Current.CancellationToken);\r\n        // TODO : Log compiler warnings.\r\n        result.Diagnostics.Where(d =\u003E d.Severity == DiagnosticSeverity.Error).ToList().ForEach(d =\u003E Assert.Fail(d.ToString()));\r\n        Assert.True(result.Success, compiledCode \u002B \u0022\\n\u0022 \u002B string.Join(\u0022\\n\u0022, result.Diagnostics));\r\n    }",
+      "StartLine": 149,
+      "EndLine": 155
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "src\\CSnakes.Tests\\TokenizerTests.cs",
+      "Line": 783,
+      "Text": "(track) Support no leading 0",
+      "Context": "    [InlineData(\u0022-1_000.0\u0022, -1000.0)]\r\n    [InlineData(\u00223.14159\u0022, 3.14159)]\r\n    [InlineData(\u0022314159.\u0022, 314159.0)]\r\n    // [InlineData(\u0022.314159\u0022, .314159)] // TODO: (track) Support no leading 0\r\n    // [InlineData(\u0022.1_4\u0022, 0.14)]\r\n    // [InlineData(\u0022.1_4e1\u0022, 0.14e1)]\r\n    [InlineData(\u00223E123\u0022, 3E123)]",
+      "StartLine": 780,
+      "EndLine": 786
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "src\\Integration.Tests\\LoggingTests.cs",
+      "Line": 200,
+      "Text": "Test in and out of scope levels",
+      "Context": "        });\r\n    }\r\n\r\n    // TODO : Test in and out of scope levels\r\n}",
+      "StartLine": 197,
+      "EndLine": 201
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "src\\CSnakes.Runtime\\CPython\\Call.cs",
+      "Line": 38,
+      "Text": "Implement vectorcall for kwargs",
+      "Context": "    internal static IntPtr Call(PyObject callable, ReadOnlySpan\u003CIntPtr\u003E args, ReadOnlySpan\u003CIntPtr\u003E kwnames, ReadOnlySpan\u003CIntPtr\u003E kwvalues)\r\n    {\r\n        // These options are used for efficiency. Don\u0027t create a tuple if its not required.\r\n        if (false /* TODO: Implement vectorcall for kwargs*/ \u0026\u0026\r\n            PythonVersion.Major == 3 \u0026\u0026 PythonVersion.Minor \u003E 10)\r\n        {\r\n            fixed (IntPtr* argsPtr = args)",
+      "StartLine": 35,
+      "EndLine": 41
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "src\\CSnakes.Runtime\\CPython\\EventLoop.cs",
+      "Line": 143,
+      "Text": "We are effectively losing the traceback here so copy the traceback or somehow attach it to \u0022PythonInvocationException\u0022",
+      "Context": "                    {\r\n                        using var type = exception.GetPythonType();\r\n                        string name = type.GetAttr(\u0022__name__\u0022).ImportAs\u003Cstring, PyObjectImporters.String\u003E();\r\n                        // TODO We are effectively losing the traceback here so copy the traceback or somehow attach it to \u0022PythonInvocationException\u0022\r\n                        // https://github.com/tonybaloney/CSnakes/pull/438#discussion_r2068321787\r\n                        CompletionSource.SetException(new PythonInvocationException(name, exception, null));\r\n                        exception = null;",
+      "StartLine": 140,
+      "EndLine": 146
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "src\\CSnakes.Runtime\\CPython\\Generator.cs",
+      "Line": 9,
+      "Text": "Find a reference to a generator object.",
+      "Context": "{\r\n    internal static bool IsPyGenerator(PyObject p)\r\n    {\r\n        // TODO : Find a reference to a generator object.\r\n        return HasAttr(p, \u0022__next__\u0022) \u0026\u0026 HasAttr(p, \u0022send\u0022);\r\n    }\r\n",
+      "StartLine": 6,
+      "EndLine": 12
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "src\\CSnakes.Runtime\\CPython\\Init.cs",
+      "Line": 35,
+      "Text": "Work out how to call setdllimport resolver only once to avoid raising exceptions.",
+      "Context": "        }\r\n        catch (InvalidOperationException)\r\n        {\r\n            // TODO: Work out how to call setdllimport resolver only once to avoid raising exceptions.\r\n            // Already set.\r\n        }\r\n    }",
+      "StartLine": 32,
+      "EndLine": 38
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "src\\CSnakes.Runtime\\CPython\\Init.cs",
+      "Line": 227,
+      "Text": "Add more cleanup code here",
+      "Context": "        EnsureFutureFunction?.Dispose();\r\n        LoopKeyword?.Dispose();\r\n        AsyncioModule?.Dispose();\r\n        // TODO: Add more cleanup code here\r\n\r\n        Debug.WriteLine($\u0022Calling Py_Finalize() on thread {GetNativeThreadId()}\u0022);\r\n",
+      "StartLine": 224,
+      "EndLine": 230
+    },
+    {
+      "Id": 19,
+      "Type": "TODO",
+      "File": "src\\CSnakes.Runtime\\CPython\\Object.cs",
+      "Line": 96,
+      "Text": "Consider interning/caching the name value",
+      "Context": "\r\n    internal static IntPtr GetAttr(PyObject ob, string name)\r\n    {\r\n        /* TODO: Consider interning/caching the name value */\r\n        nint pyName = AsPyUnicodeObject(name);\r\n        nint pyAttr = PyObject_GetAttr(ob, pyName);\r\n        Py_DecRefRaw(pyName);",
+      "StartLine": 93,
+      "EndLine": 99
+    },
+    {
+      "Id": 20,
+      "Type": "TODO",
+      "File": "src\\CSnakes.Runtime\\EnvironmentManagement\\CondaEnvironmentManagement.cs",
+      "Line": 24,
+      "Text": "Automate the creation of the conda environments.",
+      "Context": "\r\n            throw new InvalidOperationException($\u0022Cannot find conda environment at {fullPath}.\u0022);\r\n\r\n            // TODO: Automate the creation of the conda environments.\r\n            //var result = conda.ExecuteCondaShellCommand($\u0022env create -n {name} -f {environmentSpecPath}\u0022);\r\n            //if (!result)\r\n            //{",
+      "StartLine": 21,
+      "EndLine": 27
+    },
+    {
+      "Id": 21,
+      "Type": "TODO",
+      "File": "src\\CSnakes.Runtime\\EnvironmentManagement\\CondaEnvironmentManagement.cs",
+      "Line": 35,
+      "Text": "Check if the environment is up to date",
+      "Context": "        else\r\n        {\r\n            logger?.LogDebug(\u0022Conda environment already exists at {fullPath}\u0022, fullPath);\r\n            // TODO: Check if the environment is up to date\r\n        }\r\n    }\r\n",
+      "StartLine": 32,
+      "EndLine": 38
+    },
+    {
+      "Id": 22,
+      "Type": "TODO",
+      "File": "src\\CSnakes.Runtime\\EnvironmentManagement\\CondaEnvironmentManagement.cs",
+      "Line": 41,
+      "Text": "Conda environments are not always in the same location. Resolve the path correctly.",
+      "Context": "\r\n    public string GetPath()\r\n    {\r\n        // TODO: Conda environments are not always in the same location. Resolve the path correctly.\r\n        return Path.Combine(conda.CondaHome, \u0022envs\u0022, name);\r\n    }\r\n",
+      "StartLine": 38,
+      "EndLine": 44
+    },
+    {
+      "Id": 23,
+      "Type": "TODO",
+      "File": "src\\CSnakes.Runtime\\Locators\\NuGetLocator.cs",
+      "Line": 18,
+      "Text": "Load optional path from nuget settings. https://learn.microsoft.com/en-us/nuget/consume-packages/managing-the-global-packages-and-cache-folders",
+      "Context": "            (_, UserProfile: { Length: \u003E 0 } path) =\u003E Path.Combine(path, \u0022.nuget\u0022, \u0022packages\u0022),\r\n            _ =\u003E throw new DirectoryNotFoundException(\u0022Neither NUGET_PACKAGES or USERPROFILE environments variable were found, which are needed to locate the NuGet package cache.\u0022)\r\n        };\r\n        // TODO : Load optional path from nuget settings. https://learn.microsoft.com/en-us/nuget/consume-packages/managing-the-global-packages-and-cache-folders\r\n        string nugetPath = Path.Combine(globalNugetPackagesPath, \u0022python\u0022, nugetVersion, \u0022tools\u0022);\r\n        return LocatePythonInternal(nugetPath);\r\n    }",
+      "StartLine": 15,
+      "EndLine": 21
+    },
+    {
+      "Id": 24,
+      "Type": "TODO",
+      "File": "src\\CSnakes.Runtime\\Locators\\RedistributableLocator.cs",
+      "Line": 151,
+      "Text": "Find a better way to determine the OS platform enum at runtime.",
+      "Context": "\r\n            try\r\n            {\r\n                // TODO: Find a better way to determine the OS platform enum at runtime.\r\n                OSPlatform osPlatform = RuntimeInformation.IsOSPlatform(OSPlatform.Windows) ? OSPlatform.Windows :\r\n                    RuntimeInformation.IsOSPlatform(OSPlatform.OSX) ? OSPlatform.OSX :\r\n                    RuntimeInformation.IsOSPlatform(OSPlatform.Linux) ? OSPlatform.Linux :",
+      "StartLine": 148,
+      "EndLine": 154
+    },
+    {
+      "Id": 25,
+      "Type": "TODO",
+      "File": "src\\CSnakes.Runtime\\PackageManagement\\PipInstaller.cs",
+      "Line": 52,
+      "Text": "Check that the pip executable exists, and if not, raise an exception with actionable steps.",
+      "Context": "            string virtualEnvironmentLocation = Path.GetFullPath(environmentManager.GetPath());\r\n            logger?.LogDebug(\u0022Using virtual environment at {VirtualEnvironmentLocation} to install packages with pip.\u0022, virtualEnvironmentLocation);\r\n            string venvScriptPath = Path.Combine(virtualEnvironmentLocation, RuntimeInformation.IsOSPlatform(OSPlatform.Windows) ? \u0022Scripts\u0022 : \u0022bin\u0022);\r\n            // TODO: Check that the pip executable exists, and if not, raise an exception with actionable steps.\r\n            fileName = Path.Combine(venvScriptPath, pipBinaryName);\r\n            path = string.Join(Path.PathSeparator, venvScriptPath, Environment.GetEnvironmentVariable(\u0022PATH\u0022));\r\n            IReadOnlyDictionary\u003Cstring, string?\u003E extraEnv = new Dictionary\u003Cstring, string?\u003E",
+      "StartLine": 49,
+      "EndLine": 55
+    },
+    {
+      "Id": 26,
+      "Type": "TODO",
+      "File": "src\\CSnakes.Runtime\\Python\\Pack.cs",
+      "Line": 66,
+      "Text": "Consider using an array pool for the spilled handles and marshallers.",
+      "Context": "        // Allocate initial space for the handles and marshallers on the stack.\r\n        // If the number of items exceeds the stack space, allocate and spill\r\n        // the rest into an array on the heap.\r\n        // TODO Consider using an array pool for the spilled handles and marshallers.\r\n\r\n        const int stackSpillThreshold = FixedArrayLength;\r\n        var spillLength = Math.Max(0, items.Length - stackSpillThreshold);",
+      "StartLine": 63,
+      "EndLine": 69
+    },
+    {
+      "Id": 27,
+      "Type": "TODO",
+      "File": "src\\CSnakes.Runtime\\Python\\PyBuffer.cs",
+      "Line": 218,
+      "Text": "support byte order conversion",
+      "Context": "    {\r\n        if (_byteOrder != ByteOrder.Native)\r\n        {\r\n            // TODO: support byte order conversion\r\n            throw new InvalidOperationException(\u0022Buffer is not in native byte order\u0022);\r\n        }\r\n        if (typeof(T) != GetItemType())",
+      "StartLine": 215,
+      "EndLine": 221
+    },
+    {
+      "Id": 28,
+      "Type": "TODO",
+      "File": "src\\CSnakes.Runtime\\Python\\PyList.cs",
+      "Line": 52,
+      "Text": "If someone fetches the same index multiple times, we cache the result to avoid multiple round trips to Python",
+      "Context": "\r\n    public IEnumerator\u003CT\u003E GetEnumerator()\r\n    {\r\n        // TODO: If someone fetches the same index multiple times, we cache the result to avoid multiple round trips to Python\r\n        using (GIL.Acquire())\r\n        {\r\n            using var items = new PyEnumerable\u003CT, TImporter\u003E(listObject.Clone());",
+      "StartLine": 49,
+      "EndLine": 55
+    },
+    {
+      "Id": 29,
+      "Type": "TODO",
+      "File": "src\\CSnakes.Runtime\\Python\\PyObject.cs",
+      "Line": 41,
+      "Text": "Consider moving this to a logger.",
+      "Context": "        {\r\n            // The Python environment has been disposed, and therefore Python has freed it\u0027s memory pools.\r\n            // Don\u0027t run decref since the Python process isn\u0027t running and this pointer will point somewhere else.\r\n            // TODO: Consider moving this to a logger.\r\n            Debug.WriteLine($\u0022Python object at 0x{handle:X} was released, but Python is no longer running.\u0022);\r\n        }\r\n        else if (GIL.IsAcquired)",
+      "StartLine": 38,
+      "EndLine": 44
+    },
+    {
+      "Id": 30,
+      "Type": "TODO",
+      "File": "src\\CSnakes.Runtime\\Python\\PyObject.cs",
+      "Line": 84,
+      "Text": "Consider adding __qualname__ as well for module exceptions that aren\u0027t builtins",
+      "Context": "            PyObject? pyExceptionTraceback = excTraceback == IntPtr.Zero ? null : new PyObject(excTraceback);\r\n            PyObject? pyException = excValue == IntPtr.Zero ? null : Create(excValue);\r\n\r\n            // TODO: Consider adding __qualname__ as well for module exceptions that aren\u0027t builtins\r\n            var pyExceptionTypeStr = pyExceptionType.GetAttr(\u0022__name__\u0022).ToString();\r\n            CPythonAPI.PyErr_Clear();\r\n",
+      "StartLine": 81,
+      "EndLine": 87
+    },
+    {
+      "Id": 31,
+      "Type": "TODO",
+      "File": "src\\CSnakes.Runtime\\Python\\PyObject.cs",
+      "Line": 904,
+      "Text": "Remove when CallWithKeywordArguments is removed.",
+      "Context": "    [Obsolete(\u0022Use Call overload that takes ReadOnlySpan\u003CPyObject\u003E and ReadOnlySpan\u003CKeywordArg\u003E\u0022)]\r\n    private static void MergeKeywordArguments(string[] kwnames, PyObject[] kwvalues, IReadOnlyDictionary\u003Cstring, PyObject\u003E? kwargs, out string[] combinedKwnames, out PyObject[] combinedKwvalues)\r\n    {\r\n        // TODO: Remove when CallWithKeywordArguments is removed.\r\n        if (kwnames.Length != kwvalues.Length)\r\n            throw new ArgumentException(\u0022kwnames and kwvalues must be the same length.\u0022);\r\n        if (kwargs is null)",
+      "StartLine": 901,
+      "EndLine": 907
+    },
+    {
+      "Id": 32,
+      "Type": "TODO",
+      "File": "src\\CSnakes.SourceGeneration\\Parser\\PythonParser.Constants.cs",
+      "Line": 44,
+      "Text": "support raw literals",
+      "Context": "        select Unit.Value;\r\n\r\n    public static TextParser\u003CUnit\u003E DoubleQuotedStringConstantToken { get; } =\r\n        from prefix in Character.In(pythonStringPrefixes).OptionalOrDefault() // TODO: support raw literals\r\n        from open in Character.EqualTo(\u0027\u0022\u0027)\r\n        from chars in Character.ExceptIn(\u0027\u0022\u0027).Many()\r\n        from close in Character.EqualTo(\u0027\u0022\u0027)",
+      "StartLine": 41,
+      "EndLine": 47
+    },
+    {
+      "Id": 33,
+      "Type": "TODO",
+      "File": "src\\CSnakes.SourceGeneration\\Parser\\PythonParser.Constants.cs",
+      "Line": 58,
+      "Text": "support raw literals",
+      "Context": "        select Unit.Value;\r\n\r\n    public static TextParser\u003CUnit\u003E DoubleQuotedByteStringConstantToken { get; } =\r\n        from prefix in Character.In(pythonByteStringPrefixes) // TODO: support raw literals\r\n        from open in Character.EqualTo(\u0027\u0022\u0027)\r\n        from chars in Character.ExceptIn(\u0027\u0022\u0027).Many()\r\n        from close in Character.EqualTo(\u0027\u0022\u0027)",
+      "StartLine": 55,
+      "EndLine": 61
+    },
+    {
+      "Id": 34,
+      "Type": "TODO",
+      "File": "src\\CSnakes.SourceGeneration\\Parser\\PythonParser.Constants.cs",
+      "Line": 113,
+      "Text": "Consider Binary Format specifier introduced in .NET 8 https://learn.microsoft.com/en-us/dotnet/standard/base-types/standard-numeric-format-strings#binary-format-specifier-b",
+      "Context": "\r\n    public static TokenListParser\u003CPythonToken, PythonConstant.Integer\u003E BinaryIntegerConstantTokenizer { get; } =\r\n        Token.EqualTo(PythonToken.BinaryInteger)\r\n        // TODO: Consider Binary Format specifier introduced in .NET 8 https://learn.microsoft.com/en-us/dotnet/standard/base-types/standard-numeric-format-strings#binary-format-specifier-b\r\n        .Select(d =\u003E PythonConstant.Integer.Binary((long)Convert.ToUInt64(d.ToStringValue().Substring(2).Replace(\u0022_\u0022, \u0022\u0022), 2)))\r\n        .Named(\u0022Binary Integer Constant\u0022);\r\n",
+      "StartLine": 110,
+      "EndLine": 116
+    },
+    {
+      "Id": 35,
+      "Type": "TODO",
+      "File": "src\\CSnakes.SourceGeneration\\Parser\\PythonParser.Constants.cs",
+      "Line": 165,
+      "Text": "support raw literals",
+      "Context": "                                .Named(\u0022escape sequence\u0022));\r\n\r\n        public static TextParser\u003CPythonConstant.String\u003E DoubleQuotedString { get; } =\r\n            from prefix in Character.In(pythonStringPrefixes).Optional() // TODO : support raw literals\r\n            from open in Character.EqualTo(\u0027\u0022\u0027)\r\n            from chars in Character.ExceptIn(\u0027\u0022\u0027, \u0027\\\\\u0027)\r\n                .Or(escapeString)",
+      "StartLine": 162,
+      "EndLine": 168
+    },
+    {
+      "Id": 36,
+      "Type": "TODO",
+      "File": "src\\CSnakes.SourceGeneration\\Parser\\PythonParser.Constants.cs",
+      "Line": 174,
+      "Text": "support raw literals",
+      "Context": "            select new PythonConstant.String(new string(chars));\r\n\r\n        public static TextParser\u003CPythonConstant.ByteString\u003E DoubleQuotedByteString { get; } =\r\n            from prefix in Character.In(pythonByteStringPrefixes) // TODO : support raw literals\r\n            from open in Character.EqualTo(\u0027\u0022\u0027)\r\n            from chars in Character.ExceptIn(\u0027\u0022\u0027, \u0027\\\\\u0027)\r\n                .Or(escapeString)",
+      "StartLine": 171,
+      "EndLine": 177
+    },
+    {
+      "Id": 37,
+      "Type": "TODO",
+      "File": "src\\CSnakes.SourceGeneration\\Parser\\PythonParser.Constants.cs",
+      "Line": 183,
+      "Text": "support raw literals",
+      "Context": "            select new PythonConstant.ByteString(new string(chars));\r\n\r\n        public static TextParser\u003CPythonConstant.String\u003E SingleQuotedString { get; } =\r\n            from prefix in Character.In(pythonStringPrefixes).Optional() // TODO : support raw literals\r\n            from open in Character.EqualTo(\u0027\\\u0027\u0027)\r\n            from chars in Character.ExceptIn(\u0027\\\u0027\u0027, \u0027\\\\\u0027)\r\n                .Or(singleQuoteEscapeString)",
+      "StartLine": 180,
+      "EndLine": 186
+    },
+    {
+      "Id": 38,
+      "Type": "TODO",
+      "File": "src\\CSnakes.SourceGeneration\\Parser\\PythonParser.Constants.cs",
+      "Line": 192,
+      "Text": "support raw literals",
+      "Context": "            select new PythonConstant.String(new string(chars));\r\n\r\n        public static TextParser\u003CPythonConstant.ByteString\u003E SingleQuotedByteString { get; } =\r\n            from prefix in Character.In(pythonByteStringPrefixes) // TODO : support raw literals\r\n            from open in Character.EqualTo(\u0027\\\u0027\u0027)\r\n            from chars in Character.ExceptIn(\u0027\\\u0027\u0027, \u0027\\\\\u0027)\r\n                .Or(singleQuoteEscapeString)",
+      "StartLine": 189,
+      "EndLine": 195
+    },
+    {
+      "Id": 39,
+      "Type": "TODO",
+      "File": "src\\CSnakes.SourceGeneration\\Parser\\PythonParser.Function.cs",
+      "Line": 93,
+      "Text": "Handle single-line function definitions with the body on the same line.",
+      "Context": "            currentBuffer.Add((line, repositionedTokens));\r\n\r\n            // If the line ends Colon and Ellipsis, treat as a stub and strip the ellipsis.\r\n            // TODO: Handle single-line function definitions with the body on the same line.\r\n            if (repositionedTokens.Any() \u0026\u0026 repositionedTokens.Last().Kind == PythonToken.Ellipsis)\r\n            {\r\n                repositionedTokens = new([.. repositionedTokens.Take(repositionedTokens.Count() - 1)]);",
+      "StartLine": 90,
+      "EndLine": 96
+    },
+    {
+      "Id": 40,
+      "Type": "TODO",
+      "File": "src\\CSnakes.SourceGeneration\\Reflection\\ArgumentReflection.cs",
+      "Line": 20,
+      "Text": "Handle the user specifying *args with a type annotation like tuple[int, str]",
+      "Context": "                                                              PythonFunctionParameterType parameterType)\r\n    {\r\n        // Treat *args as list\u003CAny\u003E=None and **kwargs as dict\u003Cstr, Any\u003E=None\r\n        // TODO: Handle the user specifying *args with a type annotation like tuple[int, str]\r\n        const TypeReflection.ConversionDirection conversionDirection = TypeReflection.ConversionDirection.ToPython;\r\n\r\n        var typeDefaultSyntaxPairs =",
+      "StartLine": 17,
+      "EndLine": 23
+    },
+    {
+      "Id": 41,
+      "Type": "TODO",
+      "File": "src\\CSnakes.SourceGeneration\\Reflection\\MethodReflection.cs",
+      "Line": 80,
+      "Text": "Skip .From for PyObject arguments.",
+      "Context": "                                                               .WithVariadicKeyword(null)\r\n                                                               .Enumerable())\r\n            {\r\n                bool needsConversion = true; // TODO: Skip .From for PyObject arguments.\r\n                ExpressionSyntax rhs = IdentifierName(cSharpParameter.Identifier);\r\n                if (needsConversion)\r\n                    rhs =",
+      "StartLine": 77,
+      "EndLine": 83
+    },
+    {
+      "Id": 42,
+      "Type": "TODO",
+      "File": "src\\CSnakes.SourceGeneration\\Reflection\\MethodReflection.cs",
+      "Line": 304,
+      "Text": "The internal name might be mutated",
+      "Context": "                   argv,\r\n                   Argument(CollectionExpression(SeparatedList(kwargs))),\r\n                   reflectedParameters.VariadicKeyword is { } vkp\r\n                       ? Argument(IdentifierName(vkp.Identifier)) // TODO: The internal name might be mutated\r\n                       : Argument(LiteralExpression(SyntaxKind.DefaultLiteralExpression))\r\n               ]));\r\n    }",
+      "StartLine": 301,
+      "EndLine": 307
+    },
+    {
+      "Id": 43,
+      "Type": "TODO",
+      "File": "src\\CSnakes.SourceGeneration\\Reflection\\TypeReflection.cs",
+      "Line": 44,
+      "Text": "more types... see https://docs.python.org/3/library/stdtypes.html#standard-generic-classes",
+      "Context": "            (UnionType         { Choices: var ts }, ConversionDirection.ToPython, _) =\u003E [.. ts.SelectMany(t =\u003E AsPredefinedType(t, direction))],\r\n            (VariadicTupleType { Of: var t }, ConversionDirection.FromPython, _) =\u003E from listType in AsPredefinedType(t, direction)\r\n                                                                                    select CreateGenericType(\u0022ImmutableArray\u0022, [listType]),\r\n            // Todo more types... see https://docs.python.org/3/library/stdtypes.html#standard-generic-classes\r\n            (IntType           , _, _) =\u003E [SyntaxFactory.PredefinedType(SyntaxFactory.Token(SyntaxKind.LongKeyword))],\r\n            (StrType           , _, _) =\u003E [SyntaxFactory.PredefinedType(SyntaxFactory.Token(SyntaxKind.StringKeyword))],\r\n            (FloatType         , _, _) =\u003E [SyntaxFactory.PredefinedType(SyntaxFactory.Token(SyntaxKind.DoubleKeyword))],",
+      "StartLine": 41,
+      "EndLine": 47
+    },
+    {
+      "Id": 44,
+      "Type": "TODO",
+      "File": "src\\CSnakes.SourceGeneration\\Reflection\\TypeReflection.cs",
+      "Line": 88,
+      "Text": "Iterate potential Tuple types",
+      "Context": "            from t in tupleTypes.Select(static (t, i) =\u003E (Index: i, Value: t))\r\n            group t.Value by t.Index / 7 into ts\r\n            from t in ts\r\n            /* TODO: Iterate potential Tuple types */\r\n            select (AsPredefinedType(t, direction).First(), t.FindAnnotatedIdentifier()) switch\r\n            {\r\n                (var typeSyntax, { } name) =\u003E SyntaxFactory.TupleElement(typeSyntax, name),",
+      "StartLine": 85,
+      "EndLine": 91
+    }
+  ]
+}

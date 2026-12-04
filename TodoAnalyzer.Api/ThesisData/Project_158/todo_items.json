@@ -1,0 +1,155 @@
+{
+  "Project": "mini-software/MiniWord",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "src\\MiniWord\\MiniWord.Implment.cs",
+      "Line": 33,
+      "Text": "support dynamic and poco value",
+      "Context": "\r\n        private static async Task SaveAsByTemplateImplAsync(Stream stream, byte[] template, Dictionary\u003Cstring, object\u003E data, CancellationToken token = default(CancellationToken))\r\n        {\r\n            var value = data; //TODO: support dynamic and poco value\r\n            byte[] bytes = null;\r\n            using (var ms = new MemoryStream())\r\n            {",
+      "StartLine": 30,
+      "EndLine": 36
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "src\\MiniWord\\MiniWord.Implment.cs",
+      "Line": 106,
+      "Text": "",
+      "Context": "                if (matchs.Length \u003E 0)\r\n                {\r\n                    //var listKeys = matchs.Select(s =\u003E s.Split(\u0027.\u0027)[0]).Distinct().ToArray();\r\n                    //// TODO:\r\n                    //// not support \u003E 2 list in same tr\r\n                    //if (listKeys.Length \u003E 2)\r\n                    //    throw new NotSupportedException(\u0022MiniWord doesn\u0027t support more than 2 list in same row\u0022);",
+      "StartLine": 103,
+      "EndLine": 109
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "src\\MiniWord\\MiniWord.Implment.cs",
+      "Line": 113,
+      "Text": "",
+      "Context": "                    //var listKey = listKeys[0];\r\n\r\n                    var listLevelKeys = matchs.Select(s =\u003E s.Substring(0, s.LastIndexOf(\u0027.\u0027))).Distinct().ToArray();\r\n                    // TODO:\r\n                    // not support \u003E 2 list in same tr\r\n                    if (listLevelKeys.Length \u003E 2)\r\n                        throw new NotSupportedException(\u0022MiniWord doesn\u0027t support more than 2 list in same row\u0022);",
+      "StartLine": 110,
+      "EndLine": 116
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "src\\MiniWord\\MiniWord.Implment.cs",
+      "Line": 129,
+      "Text": "optimize",
+      "Context": "\r\n                        foreach (var item in list)\r\n                        {\r\n                            var dic = new Dictionary\u003Cstring, object\u003E(); //TODO: optimize\r\n\r\n\r\n                            var newTr = tr.CloneNode(true);",
+      "StartLine": 126,
+      "EndLine": 132
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "src\\MiniWord\\MiniWord.Implment.cs",
+      "Line": 172,
+      "Text": "optimize",
+      "Context": "                    }\r\n                    else\r\n                    {\r\n                        var dic = new Dictionary\u003Cstring, object\u003E(); //TODO: optimize\r\n\r\n                        var props = tagObj.GetType().GetProperties();\r\n                        foreach (var p in props)",
+      "StartLine": 169,
+      "EndLine": 175
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "src\\MiniWord\\MiniWord.Implment.cs",
+      "Line": 236,
+      "Text": "objSource = list",
+      "Context": "                return null;\r\n            }\r\n\r\n            // todo objSource = list\r\n            var prop1 = objSource.GetType().GetProperty(propNames[0]);\r\n            if (prop1 == null)\r\n                return null;",
+      "StartLine": 233,
+      "EndLine": 239
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "src\\MiniWord\\MiniWord.Implment.cs",
+      "Line": 267,
+      "Text": "",
+      "Context": "                    sb.Append(text.InnerText);\r\n                    pool.Add(text);\r\n\r\n                    var s = sb.ToString().TrimStart(); //TODO:\r\n                    // TODO: check tag exist\r\n                    // TODO: record tag text if without tag then system need to clear them\r\n                    // TODO: every {{tag}} one \u003Ct\u003Efor them\u003C/t\u003E and add text before first text and copy first one and remove {{, tagname, }}",
+      "StartLine": 264,
+      "EndLine": 270
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "src\\MiniWord\\MiniWord.Implment.cs",
+      "Line": 268,
+      "Text": "check tag exist",
+      "Context": "                    pool.Add(text);\r\n\r\n                    var s = sb.ToString().TrimStart(); //TODO:\r\n                    // TODO: check tag exist\r\n                    // TODO: record tag text if without tag then system need to clear them\r\n                    // TODO: every {{tag}} one \u003Ct\u003Efor them\u003C/t\u003E and add text before first text and copy first one and remove {{, tagname, }}\r\n",
+      "StartLine": 265,
+      "EndLine": 271
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "src\\MiniWord\\MiniWord.Implment.cs",
+      "Line": 269,
+      "Text": "record tag text if without tag then system need to clear them",
+      "Context": "\r\n                    var s = sb.ToString().TrimStart(); //TODO:\r\n                    // TODO: check tag exist\r\n                    // TODO: record tag text if without tag then system need to clear them\r\n                    // TODO: every {{tag}} one \u003Ct\u003Efor them\u003C/t\u003E and add text before first text and copy first one and remove {{, tagname, }}\r\n\r\n                    const string foreachTag = \u0022{{foreach\u0022;",
+      "StartLine": 266,
+      "EndLine": 272
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "src\\MiniWord\\MiniWord.Implment.cs",
+      "Line": 270,
+      "Text": "every {{tag}} one \u003Ct\u003Efor them\u003C/t\u003E and add text before first text and copy first one and remove {{, tagname, }}",
+      "Context": "                    var s = sb.ToString().TrimStart(); //TODO:\r\n                    // TODO: check tag exist\r\n                    // TODO: record tag text if without tag then system need to clear them\r\n                    // TODO: every {{tag}} one \u003Ct\u003Efor them\u003C/t\u003E and add text before first text and copy first one and remove {{, tagname, }}\r\n\r\n                    const string foreachTag = \u0022{{foreach\u0022;\r\n                    const string endForeachTag = \u0022endforeach}}\u0022;",
+      "StartLine": 267,
+      "EndLine": 273
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "src\\MiniWord\\MiniWord.Implment.cs",
+      "Line": 525,
+      "Text": "",
+      "Context": "                                foreach (var v in vs)\r\n                                {\r\n                                    var newT = t.CloneNode(true) as Text;\r\n                                    // todo\r\n                                    newT.Text = t.Text.Replace($\u0022{{{{{key}}}}}\u0022, v?.ToString());\r\n                                    if (isFirst)\r\n                                        isFirst = false;",
+      "StartLine": 522,
+      "EndLine": 528
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "src\\MiniWord\\MiniWord.Implment.cs",
+      "Line": 538,
+      "Text": "\u672A\u9A8C\u8BC1\u5D4C\u5957\u5BF9\u8C61\u7684\u6E32\u67D3",
+      "Context": "\r\n                                t.Remove();\r\n                            }\r\n                            // todo \u672A\u9A8C\u8BC1\u5D4C\u5957\u5BF9\u8C61\u7684\u6E32\u67D3\r\n                            else if (value is List\u003CMiniWordForeach\u003E vs)\r\n                            {\r\n                                var currentT = t;",
+      "StartLine": 535,
+      "EndLine": 541
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "src\\MiniWord\\MiniWord.Implment.cs",
+      "Line": 552,
+      "Text": "tag,Key",
+      "Context": "\r\n                                    foreach (var vv in vs[i].Value)\r\n                                    {\r\n                                        // todo tag,Key\r\n                                        newT.Text = newT.Text.Replace(\u0022{{\u0022 \u002B tag.Key \u002B \u0022.\u0022 \u002B vv.Key \u002B \u0022}}\u0022,\r\n                                            vv.Value.ToString());\r\n                                    }",
+      "StartLine": 549,
+      "EndLine": 555
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "tests\\MiniWordTests\\IssueTests.cs",
+      "Line": 46,
+      "Text": "waiting solution",
+      "Context": "                    }\r\n                };\r\n                MiniWord.SaveAsByTemplate(path, templatePath, value);\r\n                // TODO: waiting solution\r\n                //var xml = Helpers.GetZipFileContent(path, \u0022word/document.xml\u0022);\r\n                //Assert.Contains(@\u0022MiniWord\u0022, xml);\r\n            }",
+      "StartLine": 43,
+      "EndLine": 49
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "tests\\MiniWordTests\\IssueTestsAsync.cs",
+      "Line": 47,
+      "Text": "waiting solution",
+      "Context": "                    }\r\n                };\r\n                await MiniWord.SaveAsByTemplateAsync(path, templatePath, value);\r\n                // TODO: waiting solution\r\n                //var xml = Helpers.GetZipFileContent(path, \u0022word/document.xml\u0022);\r\n                //Assert.Contains(@\u0022MiniWord\u0022, xml);\r\n            }",
+      "StartLine": 44,
+      "EndLine": 50
+    }
+  ]
+}

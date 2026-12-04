@@ -1,0 +1,105 @@
+{
+  "Project": "Samsung/netcoredbg",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "src\\managed\\StackMachine.cs",
+      "Line": 600,
+      "Text": "",
+      "Context": "                            break;\r\n\r\n                        case SyntaxKind.InvocationExpression:\r\n/* TODO\r\n                        case SyntaxKind.ObjectCreationExpression:\r\n*/\r\n                            // InvocationExpression/ObjectCreationExpression",
+      "StartLine": 597,
+      "EndLine": 603
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "src\\managed\\StackMachine.cs",
+      "Line": 673,
+      "Text": "",
+      "Context": "                        case SyntaxKind.ArgumentList:\r\n                        case SyntaxKind.ParenthesizedExpression:\r\n                        case SyntaxKind.TypeArgumentList:\r\n/* TODO\r\n                        case SyntaxKind.OmittedTypeArgument:\r\n                        case SyntaxKind.UncheckedExpression:\r\n                        case SyntaxKind.CheckedExpression:",
+      "StartLine": 670,
+      "EndLine": 676
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "src\\managed\\StackMachine.cs",
+      "Line": 711,
+      "Text": "",
+      "Context": "                        case SyntaxKind.QualifiedName:\r\n                        case SyntaxKind.CoalesceExpression:\r\n\r\n/* TODO\r\n                        case SyntaxKind.AliasQualifiedName:\r\n                        case SyntaxKind.ConditionalExpression:\r\n                        case SyntaxKind.PointerMemberAccessExpression:",
+      "StartLine": 708,
+      "EndLine": 714
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "src\\managed\\SymbolReader.cs",
+      "Line": 1343,
+      "Text": "We might want to cache this provider globally (across stack traces),",
+      "Context": "\r\n            try\r\n            {\r\n                // TODO: We might want to cache this provider globally (across stack traces), \r\n                // since decompressing embedded PDB takes some time.\r\n                provider = peReader.ReadEmbeddedPortablePdbDebugDirectoryData(embeddedPdbEntry);\r\n                result = new OpenedReader(provider, provider.GetMetadataReader());",
+      "StartLine": 1340,
+      "EndLine": 1346
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "test-suite\\MITestExitCode\\Program.cs",
+      "Line": 152,
+      "Text": "as soon, as netcoredbg will be able restart debuggee process, implement all tests",
+      "Context": "                Context.Continue(@\u0022__FILE__:__LINE__\u0022);\r\n            });\r\n\r\n            // TODO as soon, as netcoredbg will be able restart debuggee process, implement all tests\r\n\r\n            if (RuntimeInformation.IsOSPlatform(OSPlatform.Windows))\r\n            {",
+      "StartLine": 149,
+      "EndLine": 155
+    },
+    {
+      "Id": 6,
+      "Type": "FIXME",
+      "File": "test-suite\\MITestGeneric\\Program.cs",
+      "Line": 680,
+      "Text": "debugger must be fixed first",
+      "Context": "                Context.CreateAndAssignVar(@\u0022__FILE__:__LINE__\u0022, \u0022ttt.p_s1\u0022, \u0022\\\u0022changed_string2\\\u0022\u0022, true);\r\n                Context.CreateAndCompareVar(@\u0022__FILE__:__LINE__\u0022, \u0022ttt.p_s1\u0022, \u0022\\\\\\\u0022changed_string2\\\\\\\u0022\u0022);\r\n\r\n                // FIXME debugger must be fixed first\r\n                Context.CreateAndAssignVar(@\u0022__FILE__:__LINE__\u0022, \u0022TestGeneric\u003Cint,string\u003E.static_i1\u0022, \u0022777\u0022);\r\n                Context.CreateAndAssignVar(@\u0022__FILE__:__LINE__\u0022, \u0022TestGeneric\u003Cint,string\u003E.static_s1\u0022, \u0022\\\u0022changed_string3\\\u0022\u0022, true);\r\n                Context.CreateAndCompareVar(@\u0022__FILE__:__LINE__\u0022, \u0022TestGeneric\u003Cint,string\u003E.static_s1\u0022, \u0022\\\\\\\u0022changed_string3\\\\\\\u0022\u0022);",
+      "StartLine": 677,
+      "EndLine": 683
+    },
+    {
+      "Id": 7,
+      "Type": "FIXME",
+      "File": "test-suite\\MITestGeneric\\Program.cs",
+      "Line": 685,
+      "Text": "debugger must be fixed first",
+      "Context": "                Context.CreateAndAssignVar(@\u0022__FILE__:__LINE__\u0022, \u0022TestGeneric\u003Cint,string\u003E.static_s1\u0022, \u0022\\\u0022changed_string3\\\u0022\u0022, true);\r\n                Context.CreateAndCompareVar(@\u0022__FILE__:__LINE__\u0022, \u0022TestGeneric\u003Cint,string\u003E.static_s1\u0022, \u0022\\\\\\\u0022changed_string3\\\\\\\u0022\u0022);\r\n\r\n                // FIXME debugger must be fixed first\r\n                Context.CreateAndAssignVar(@\u0022__FILE__:__LINE__\u0022, \u0022TestGeneric\u003Cint,string\u003E.static_p_i1\u0022, \u0022888\u0022);\r\n                Context.CreateAndAssignVar(@\u0022__FILE__:__LINE__\u0022, \u0022TestGeneric\u003Cint,string\u003E.static_p_s1\u0022, \u0022\\\u0022changed_string4\\\u0022\u0022, true);\r\n                Context.CreateAndCompareVar(@\u0022__FILE__:__LINE__\u0022, \u0022TestGeneric\u003Cint,string\u003E.static_p_s1\u0022, \u0022\\\\\\\u0022changed_string4\\\\\\\u0022\u0022);",
+      "StartLine": 682,
+      "EndLine": 688
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "test-suite\\VSCodeTestExitCode\\Program.cs",
+      "Line": 146,
+      "Text": "as soon, as netcoredbg will be able restart debuggee process, implement all tests",
+      "Context": "                Context.Continue(@\u0022__FILE__:__LINE__\u0022);\r\n            });\r\n\r\n            // TODO as soon, as netcoredbg will be able restart debuggee process, implement all tests\r\n\r\n            if (RuntimeInformation.IsOSPlatform(OSPlatform.Windows))\r\n            {",
+      "StartLine": 143,
+      "EndLine": 149
+    },
+    {
+      "Id": 9,
+      "Type": "FIXME",
+      "File": "test-suite\\VSCodeTestGeneric\\Program.cs",
+      "Line": 810,
+      "Text": "debugger must be fixed first",
+      "Context": "                Context.SetVariable(@\u0022__FILE__:__LINE__\u0022, frameId, setStaticReference, \u0022static_p_i1\u0022, \u00228888\u0022);\r\n                Context.SetVariable(@\u0022__FILE__:__LINE__\u0022, frameId, setStaticReference, \u0022static_p_s1\u0022, \u0022\\\u0022changed_string44\\\u0022\u0022);\r\n\r\n                // FIXME debugger must be fixed first\r\n                Context.SetExpression(@\u0022__FILE__:__LINE__\u0022, frameId, \u0022TestGeneric\u003Cint,string\u003E.static_i1\u0022, \u0022777\u0022);\r\n                Context.SetExpression(@\u0022__FILE__:__LINE__\u0022, frameId, \u0022TestGeneric\u003Cint,string\u003E.static_s1\u0022, \u0022\\\u0022changed_string3\\\u0022\u0022);\r\n",
+      "StartLine": 807,
+      "EndLine": 813
+    },
+    {
+      "Id": 10,
+      "Type": "FIXME",
+      "File": "test-suite\\VSCodeTestGeneric\\Program.cs",
+      "Line": 814,
+      "Text": "debugger must be fixed first",
+      "Context": "                Context.SetExpression(@\u0022__FILE__:__LINE__\u0022, frameId, \u0022TestGeneric\u003Cint,string\u003E.static_i1\u0022, \u0022777\u0022);\r\n                Context.SetExpression(@\u0022__FILE__:__LINE__\u0022, frameId, \u0022TestGeneric\u003Cint,string\u003E.static_s1\u0022, \u0022\\\u0022changed_string3\\\u0022\u0022);\r\n\r\n                // FIXME debugger must be fixed first\r\n                Context.SetExpression(@\u0022__FILE__:__LINE__\u0022, frameId, \u0022TestGeneric\u003Cint,string\u003E.static_p_i1\u0022, \u0022888\u0022);\r\n                Context.SetExpression(@\u0022__FILE__:__LINE__\u0022, frameId, \u0022TestGeneric\u003Cint,string\u003E.static_p_s1\u0022, \u0022\\\u0022changed_string4\\\u0022\u0022);\r\n",
+      "StartLine": 811,
+      "EndLine": 817
+    }
+  ]
+}

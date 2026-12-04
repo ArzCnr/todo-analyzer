@@ -1,0 +1,145 @@
+{
+  "Project": "apache/casbin-Casbin.NET",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "Casbin\\EnforceView.cs",
+      "Line": 29,
+      "Text": "The .NET Standard 2.0 TFM is not support private init.",
+      "Context": "\r\nnamespace Casbin\r\n{\r\n    // TODO: The .NET Standard 2.0 TFM is not support private init.\r\n    [SuppressMessage(\u0022ReSharper\u0022, \u0022PropertyCanBeMadeInitOnly.Local\u0022)]\r\n    public class EnforceView\r\n    {",
+      "StartLine": 26,
+      "EndLine": 32
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "Casbin\\EnforceView.cs",
+      "Line": 88,
+      "Text": "ToImmutableArray dot support .NET 4.5.2",
+      "Context": "            {\r\n                RequestType = requestType,\r\n                RequestAssertion = requestAssertion,\r\n                // TODO: ToImmutableArray dot support .NET 4.5.2\r\n                RequestTokens = requestAssertion.Tokens.Keys.ToArray(),\r\n                PolicyType = policyType,\r\n                PolicyAssertion = policyAssertion,",
+      "StartLine": 85,
+      "EndLine": 91
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "Casbin\\EnforceView.cs",
+      "Line": 92,
+      "Text": "ToImmutableArray dot support .NET 4.5.2",
+      "Context": "                RequestTokens = requestAssertion.Tokens.Keys.ToArray(),\r\n                PolicyType = policyType,\r\n                PolicyAssertion = policyAssertion,\r\n                // TODO: ToImmutableArray dot support .NET 4.5.2\r\n                PolicyTokens = policyAssertion.Tokens.Keys.ToArray(),\r\n                Matcher = matcher,\r\n                HasEval = StringUtil.HasEval(matcher),",
+      "StartLine": 89,
+      "EndLine": 95
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "Casbin\\Evaluation\\EffiectEvaluation.cs",
+      "Line": 100,
+      "Text": "Support custom policy effect.",
+      "Context": "                    break;\r\n\r\n                case EffectExpressionType.Custom:\r\n                    // TODO: Support custom policy effect.\r\n                    break;\r\n\r\n                default:",
+      "StartLine": 97,
+      "EndLine": 103
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "Casbin\\Evaluation\\ExpressionHandler.cs",
+      "Line": 158,
+      "Text": "Auto deconstruct can not support .NET 4.5.2",
+      "Context": "    private Interpreter CreateInterpreter()\r\n    {\r\n        var interpreter = new Interpreter();\r\n        // TODO: Auto deconstruct can not support .NET 4.5.2\r\n        foreach (KeyValuePair\u003Cstring, Delegate\u003E functionKeyValue in _functionMap.FunctionDict)\r\n        {\r\n            interpreter.SetFunction(functionKeyValue.Key, functionKeyValue.Value);",
+      "StartLine": 155,
+      "EndLine": 161
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "Casbin.UnitTests\\ModelTests\\EnforcerTest.cs",
+      "Line": 1114,
+      "Text": "should be fixed",
+      "Context": "\r\n        e.TestEnforceEx(\u0022alice\u0022, \u0022data1\u0022, \u0022read\u0022, [\u0022alice\u0022, \u0022data1\u0022, \u0022read\u0022]);\r\n        e.TestEnforceEx(\u0022alice\u0022, \u0022data1\u0022, \u0022write\u0022, []);\r\n        // e.TestEnforceEx(\u0022alice\u0022, \u0022data2\u0022, \u0022read\u0022, [\u0022data2_admin\u0022, \u0022data2\u0022, \u0022read\u0022]); TODO: should be fixed\r\n        // e.TestEnforceEx(\u0022alice\u0022, \u0022data2\u0022, \u0022write\u0022, [\u0022data2_admin\u0022, \u0022data2\u0022, \u0022write\u0022]); TODO: should be fixed\r\n        e.TestEnforceEx(\u0022bob\u0022, \u0022data1\u0022, \u0022read\u0022, []);\r\n        e.TestEnforceEx(\u0022bob\u0022, \u0022data1\u0022, \u0022write\u0022, []);",
+      "StartLine": 1111,
+      "EndLine": 1117
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "Casbin.UnitTests\\ModelTests\\EnforcerTest.cs",
+      "Line": 1115,
+      "Text": "should be fixed",
+      "Context": "        e.TestEnforceEx(\u0022alice\u0022, \u0022data1\u0022, \u0022read\u0022, [\u0022alice\u0022, \u0022data1\u0022, \u0022read\u0022]);\r\n        e.TestEnforceEx(\u0022alice\u0022, \u0022data1\u0022, \u0022write\u0022, []);\r\n        // e.TestEnforceEx(\u0022alice\u0022, \u0022data2\u0022, \u0022read\u0022, [\u0022data2_admin\u0022, \u0022data2\u0022, \u0022read\u0022]); TODO: should be fixed\r\n        // e.TestEnforceEx(\u0022alice\u0022, \u0022data2\u0022, \u0022write\u0022, [\u0022data2_admin\u0022, \u0022data2\u0022, \u0022write\u0022]); TODO: should be fixed\r\n        e.TestEnforceEx(\u0022bob\u0022, \u0022data1\u0022, \u0022read\u0022, []);\r\n        e.TestEnforceEx(\u0022bob\u0022, \u0022data1\u0022, \u0022write\u0022, []);\r\n        e.TestEnforceEx(\u0022bob\u0022, \u0022data2\u0022, \u0022read\u0022, []);",
+      "StartLine": 1112,
+      "EndLine": 1118
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "Casbin.UnitTests\\ModelTests\\EnforcerTest.cs",
+      "Line": 1151,
+      "Text": "should be fixed",
+      "Context": "\r\n        await e.TestEnforceExAsync(\u0022alice\u0022, \u0022data1\u0022, \u0022read\u0022, new List\u003Cstring\u003E { \u0022alice\u0022, \u0022data1\u0022, \u0022read\u0022 });\r\n        await e.TestEnforceExAsync(\u0022alice\u0022, \u0022data1\u0022, \u0022write\u0022, new List\u003Cstring\u003E());\r\n        // await e.TestEnforceExAsync(\u0022alice\u0022, \u0022data2\u0022, \u0022read\u0022, new List\u003Cstring\u003E { \u0022data2_admin\u0022, \u0022data2\u0022, \u0022read\u0022 }); TODO: should be fixed\r\n        // await e.TestEnforceExAsync(\u0022alice\u0022, \u0022data2\u0022, \u0022write\u0022, new List\u003Cstring\u003E { \u0022data2_admin\u0022, \u0022data2\u0022, \u0022write\u0022 }); TODO: should be fixed\r\n        await e.TestEnforceExAsync(\u0022bob\u0022, \u0022data1\u0022, \u0022read\u0022, new List\u003Cstring\u003E());\r\n        await e.TestEnforceExAsync(\u0022bob\u0022, \u0022data1\u0022, \u0022write\u0022, new List\u003Cstring\u003E());",
+      "StartLine": 1148,
+      "EndLine": 1154
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "Casbin.UnitTests\\ModelTests\\EnforcerTest.cs",
+      "Line": 1152,
+      "Text": "should be fixed",
+      "Context": "        await e.TestEnforceExAsync(\u0022alice\u0022, \u0022data1\u0022, \u0022read\u0022, new List\u003Cstring\u003E { \u0022alice\u0022, \u0022data1\u0022, \u0022read\u0022 });\r\n        await e.TestEnforceExAsync(\u0022alice\u0022, \u0022data1\u0022, \u0022write\u0022, new List\u003Cstring\u003E());\r\n        // await e.TestEnforceExAsync(\u0022alice\u0022, \u0022data2\u0022, \u0022read\u0022, new List\u003Cstring\u003E { \u0022data2_admin\u0022, \u0022data2\u0022, \u0022read\u0022 }); TODO: should be fixed\r\n        // await e.TestEnforceExAsync(\u0022alice\u0022, \u0022data2\u0022, \u0022write\u0022, new List\u003Cstring\u003E { \u0022data2_admin\u0022, \u0022data2\u0022, \u0022write\u0022 }); TODO: should be fixed\r\n        await e.TestEnforceExAsync(\u0022bob\u0022, \u0022data1\u0022, \u0022read\u0022, new List\u003Cstring\u003E());\r\n        await e.TestEnforceExAsync(\u0022bob\u0022, \u0022data1\u0022, \u0022write\u0022, new List\u003Cstring\u003E());\r\n        await e.TestEnforceExAsync(\u0022bob\u0022, \u0022data2\u0022, \u0022read\u0022, new List\u003Cstring\u003E());",
+      "StartLine": 1149,
+      "EndLine": 1155
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "Casbin.UnitTests\\ParallelTestHelper\\DefaultRbacConsumer.cs",
+      "Line": 53,
+      "Text": "",
+      "Context": "        }\r\n\r\n        public Task\u003Cbool\u003E UpdatePolicyAsync(TRequest oldRequest, TRequest newRequest) =\u003E\r\n            // TODO\r\n            Task.FromResult(true);\r\n\r\n        public async Task\u003Cbool\u003E RemovePolicyAsync(TRequest request)",
+      "StartLine": 50,
+      "EndLine": 56
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "Casbin.UnitTests\\ParallelTestHelper\\RbacParallelTestHelper.cs",
+      "Line": 106,
+      "Text": "",
+      "Context": "\r\n            while (updateActionCount-- \u003E 0)\r\n            {\r\n                // TODO\r\n            }\r\n\r\n            while (removeActionCount-- \u003E 0)",
+      "StartLine": 103,
+      "EndLine": 109
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "Casbin.UnitTests\\Util\\TestUtil.cs",
+      "Line": 157,
+      "Text": "why use SetEquals will be failed?",
+      "Context": "    internal static void TestGetPermissions(IEnforcer e, string name, List\u003CList\u003Cstring\u003E\u003E except, string domain = null)\r\n    {\r\n        IEnumerable\u003CIEnumerable\u003Cstring\u003E\u003E actual = e.GetPermissionsForUser(name, domain);\r\n        Assert.True(except.DeepEquals(actual)); // TODO: why use SetEquals will be failed?\r\n    }\r\n\r\n    internal static void TestGetImplicitPermissions(IEnforcer e, string name, List\u003CList\u003Cstring\u003E\u003E except,",
+      "StartLine": 154,
+      "EndLine": 160
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "Casbin.UnitTests\\Util\\TestUtil.cs",
+      "Line": 164,
+      "Text": "why use SetEquals will be failed?",
+      "Context": "        string domain = null)\r\n    {\r\n        IEnumerable\u003CIEnumerable\u003Cstring\u003E\u003E actual = e.GetImplicitPermissionsForUser(name, domain);\r\n        Assert.True(except.DeepEquals(actual)); // TODO: why use SetEquals will be failed?\r\n    }\r\n\r\n    internal static void TestGetRolesInDomain(IEnforcer e, string name, string domain, List\u003Cstring\u003E except)",
+      "StartLine": 161,
+      "EndLine": 167
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "Casbin.UnitTests\\ParallelTestHelper\\Transaction\\DefaultTransactionFactory.cs",
+      "Line": 32,
+      "Text": "update policy",
+      "Context": "                TransactionType.GetAccess =\u003E new DefaultGetAccessTransaction\u003CTRequest\u003E(requests[0]),\r\n                TransactionType.AddPolicy =\u003E new DefaultAddPolicyTransaction\u003CTRequest\u003E(requests[0]),\r\n                TransactionType.RemovePolicy =\u003E new DefaultRemovePolicyTransaction\u003CTRequest\u003E(requests[0]),\r\n                // TODO : update policy\r\n                _ =\u003E throw new System.ArgumentException(\u0022Invalid transaction type.\u0022)\r\n            };\r\n        }",
+      "StartLine": 29,
+      "EndLine": 35
+    }
+  ]
+}

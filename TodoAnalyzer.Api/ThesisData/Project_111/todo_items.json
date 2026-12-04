@@ -1,0 +1,485 @@
+{
+  "Project": "ManlyMarco/RuntimeUnityEditor",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "RuntimeUnityEditor.Core\\WindowBase.cs",
+      "Line": 183,
+      "Text": "more efficient way?",
+      "Context": "            // If the taskbar didn\u0027t have a chance to initialize yet, wait for a frame. Necessary to calculate free screen space.\r\n            if (visible \u0026\u0026 Taskbar.Instance.Height == 0)\r\n            {\r\n                // todo more efficient way?\r\n                IEnumerator DelayedVisible()\r\n                {\r\n                    yield return null;",
+      "StartLine": 180,
+      "EndLine": 186
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "RuntimeUnityEditor.Bepin5\\LogViewer\\LogViewerEntry.cs",
+      "Line": 179,
+      "Text": "params",
+      "Context": "                sb.Append(typeName);\r\n                sb.Append(\u0027.\u0027);\r\n                sb.Append(mName);\r\n                //todo params\r\n                sb.AppendLine();\r\n            }\r\n",
+      "StartLine": 176,
+      "EndLine": 182
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "RuntimeUnityEditor.Bepin5\\LogViewer\\LogViewerWindow.cs",
+      "Line": 206,
+      "Text": "better right click menu",
+      "Context": "                        {\r\n                            if (IMGUIUtils.IsMouseRightClick() \u0026\u0026 ContextMenu.Initialized)\r\n                            {\r\n                                // todo better right click menu\r\n                                if (entry.Sender != null)\r\n                                    ContextMenu.Instance.Show(entry.Sender);\r\n                                else",
+      "StartLine": 203,
+      "EndLine": 209
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "RuntimeUnityEditor.Bepin5\\PatchInspector\\PatchInspector.cs",
+      "Line": 243,
+      "Text": "cleaner logging",
+      "Context": "            }\r\n            catch (Exception ex)\r\n            {\r\n                // todo cleaner logging\r\n                RuntimeUnityEditorCore.Logger.Log(LogLevel.Error, ex);\r\n            }\r\n        }",
+      "StartLine": 240,
+      "EndLine": 246
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "RuntimeUnityEditor.Bepin6.IL2CPP\\LogViewer\\LogViewerEntry.cs",
+      "Line": 177,
+      "Text": "params",
+      "Context": "                sb.Append(typeName);\r\n                sb.Append(\u0027.\u0027);\r\n                sb.Append(mName);\r\n                //todo params\r\n                sb.AppendLine();\r\n            }\r\n",
+      "StartLine": 174,
+      "EndLine": 180
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "RuntimeUnityEditor.Bepin6.IL2CPP\\LogViewer\\LogViewerWindow.cs",
+      "Line": 118,
+      "Text": "private int _itemHeight = 30; needs a better way to measure, might have to hold size of each log entry and recalculate on window resize",
+      "Context": "        }\r\n\r\n        private Vector2 _scrollPosition;\r\n        // TODO private int _itemHeight = 30; needs a better way to measure, might have to hold size of each log entry and recalculate on window resize\r\n\r\n        /// \u003Cinheritdoc /\u003E\r\n        protected override void DrawContents()",
+      "StartLine": 115,
+      "EndLine": 121
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "RuntimeUnityEditor.Bepin6.IL2CPP\\LogViewer\\LogViewerWindow.cs",
+      "Line": 192,
+      "Text": "better right click menu",
+      "Context": "                        {\r\n                            if (IMGUIUtils.IsMouseRightClick() \u0026\u0026 ContextMenu.Initialized)\r\n                            {\r\n                                // todo better right click menu\r\n                                if (entry.Sender != null)\r\n                                    ContextMenu.Instance.Show(entry.Sender);\r\n                                else",
+      "StartLine": 189,
+      "EndLine": 195
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "RuntimeUnityEditor.Core\\Features\\ContextMenu.cs",
+      "Line": 179,
+      "Text": "this is a bit of a hack, maybe add a CanGetValue to ICacheEntry? This is conservative to avoid triggering side effects",
+      "Context": "        {\r\n            if (objEntry == null) throw new ArgumentNullException(nameof(objEntry));\r\n\r\n            if (obj == null \u0026\u0026 objEntry.CanEnterValue()) //todo this is a bit of a hack, maybe add a CanGetValue to ICacheEntry? This is conservative to avoid triggering side effects\r\n                obj = objEntry.GetValue();\r\n\r\n            string name;",
+      "StartLine": 176,
+      "EndLine": 182
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "RuntimeUnityEditor.Core\\Utils\\ReflectionUtils.cs",
+      "Line": 86,
+      "Text": "make this more powerful somehow, still doesn\u0027t show much, maybe with cecil?",
+      "Context": "            foreach (var kvp in mList)\r\n            {\r\n                sb.Append(kvp.Key.GetType().GetSourceCodeRepresentation());\r\n                // todo make this more powerful somehow, still doesn\u0027t show much, maybe with cecil?\r\n                var locals = kvp.Value.GetMethodBody()?.LocalVariables.Select(x =\u003E x.ToString());\r\n                if (locals != null) sb.Append(\u0022 - \u0022 \u002B string.Join(\u0022; \u0022, locals.ToArray()));\r\n                sb.AppendLine();",
+      "StartLine": 83,
+      "EndLine": 89
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "RuntimeUnityEditor.Core\\Features\\Gizmos\\GizmoDrawer.cs",
+      "Line": 13,
+      "Text": "ShowGizmosOutsideEditor",
+      "Context": "{\r\n    /// \u003Csummary\u003E\r\n    /// Feature that shows gizmos for selected GameObjects.\r\n    /// TODO: ShowGizmosOutsideEditor\r\n    /// \u003C/summary\u003E\r\n    public sealed class GizmoDrawer : FeatureBase\u003CGizmoDrawer\u003E\r\n    {",
+      "StartLine": 10,
+      "EndLine": 16
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "RuntimeUnityEditor.Core\\Features\\Gizmos\\GizmoDrawer.cs",
+      "Line": 123,
+      "Text": "rotation? not really needed",
+      "Context": "            }\r\n            else if (obj is SphereCollider sc)\r\n            {\r\n                //todo rotation? not really needed\r\n                var lossyScale = sc.transform.lossyScale;\r\n                lib.Gizmos.Sphere(sc.transform.position \u002B sc.center, sc.radius * Mathf.Max(lossyScale.x, lossyScale.y, lossyScale.z), Color.cyan);\r\n            }",
+      "StartLine": 120,
+      "EndLine": 126
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "RuntimeUnityEditor.Core\\Features\\Gizmos\\GizmoDrawer.cs",
+      "Line": 147,
+      "Text": "configurable scale",
+      "Context": "        {\r\n            if (obj != null \u0026\u0026 obj is Transform tr)\r\n            {\r\n                //todo configurable scale\r\n                lib.Gizmos.Line(tr.position, tr.position \u002B tr.right * 0.05f, Color.red); // X-axis\r\n                lib.Gizmos.Line(tr.position, tr.position \u002B tr.up * 0.05f, Color.green); // Y-axis\r\n                lib.Gizmos.Line(tr.position, tr.position \u002B tr.forward * 0.05f, Color.blue); // Z-axis",
+      "StartLine": 144,
+      "EndLine": 150
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "RuntimeUnityEditor.Core\\Utils\\Abstractions\\DnSpyHelper.cs",
+      "Line": 126,
+      "Text": "support for generic types",
+      "Context": "            if (declaringType == null) throw new ArgumentException(\u0022null DeclaringType\u0022);\r\n            if (declaringType.FullName == null) throw new ArgumentException(\u0022null DeclaringType.FullName\u0022);\r\n\r\n            // TODO support for generic types\r\n            if (declaringType.FullName.Contains(\u0027,\u0027)) throw new Exception(\u0022Unsupported type with generic parameters: \u0022 \u002B declaringType.FullName);\r\n            switch (entry)\r\n            {",
+      "StartLine": 123,
+      "EndLine": 129
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "RuntimeUnityEditor.Core\\Utils\\ObjectDumper\\Dumper.cs",
+      "Line": 97,
+      "Text": "",
+      "Context": "            else\r\n            {\r\n                stringValue = stringValue.Replace(\u0022\\t\u0022, \u0022\\\\t\u0022).Replace(\u0022\\n\u0022, \u0022\\\\n\u0022).Replace(\u0022\\r\u0022, \u0022\\\\r\u0022);\r\n                //todo\r\n                //var length = stringValue.Length;\r\n                //if (length \u003E 80) stringValue = stringValue.Substring(0, 80);\r\n                if (isString) stringValue = string.Format(CultureInfo.InvariantCulture, \u0022\\\u0022{0}\\\u0022\u0022, stringValue);",
+      "StartLine": 94,
+      "EndLine": 100
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "RuntimeUnityEditor.Core\\Windows\\Breakpoints\\BreakpointsWindow.cs",
+      "Line": 15,
+      "Text": "aggregate results, etc.",
+      "Context": "    /// \u003Csummary\u003E\r\n    /// A window that displays the breakpoints and breakpoint hit history.\r\n    /// \u003C/summary\u003E\r\n    // TODO aggregate results, etc.\r\n    public class BreakpointsWindow : Window\u003CBreakpointsWindow\u003E\r\n    {\r\n        private static readonly List\u003CBreakpointHit\u003E _hits = new List\u003CBreakpointHit\u003E();",
+      "StartLine": 12,
+      "EndLine": 18
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "RuntimeUnityEditor.Core\\Windows\\ChangeHistory\\ChangeAction.cs",
+      "Line": 29,
+      "Text": "make this single-shot?",
+      "Context": "        object IChange.Target =\u003E Target;\r\n\r\n        private readonly Action\u003CTObj\u003E _undoAction;\r\n        public bool CanUndo =\u003E _undoAction != null; //todo make this single-shot?\r\n        public void Undo()\r\n        {\r\n            if (!CanUndo) throw new InvalidOperationException(\u0022Can\u0027t undo this change\u0022);",
+      "StartLine": 26,
+      "EndLine": 32
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "RuntimeUnityEditor.Core\\Windows\\Clipboard\\ClipboardWindow.cs",
+      "Line": 33,
+      "Text": "Paste from clipboard, kind of difficult",
+      "Context": "            DefaultScreenPosition = ScreenPartition.LeftUpper;\r\n\r\n            ContextMenu.MenuContents.Add(new ContextMenuEntry(\u0022Copy to clipboard\u0022, null, (o, info, name) =\u003E { if (Contents.LastOrDefault() != (o ?? info)) Contents.Add(o ?? info); }));\r\n            //todo Paste from clipboard, kind of difficult\r\n        }\r\n\r\n        protected override void DrawContents()",
+      "StartLine": 30,
+      "EndLine": 36
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "RuntimeUnityEditor.Core\\Windows\\Inspector\\Inspector.cs",
+      "Line": 225,
+      "Text": "",
+      "Context": "#endif\r\n                        _showDeclaredOnly = GUILayout.Toggle(_showDeclaredOnly, \u0022Only declared\u0022, IMGUIUtils.EmptyLayoutOptions);\r\n\r\n                        /* todo\r\n                        GUILayout.Label(\u0022Find:\u0022, IMGUIUtils.LayoutOptionsExpandWidthFalse);\r\n                        foreach (var obj in new[]\r\n                        {",
+      "StartLine": 222,
+      "EndLine": 228
+    },
+    {
+      "Id": 19,
+      "Type": "TODO",
+      "File": "RuntimeUnityEditor.Core\\Windows\\Inspector\\Inspector.cs",
+      "Line": 279,
+      "Text": "custom context menu for the tab bar? IMGUIUtils.IsMouseRightClick()",
+      "Context": "\r\n                            if (GUILayout.Button($\u0022Tab {index \u002B 1}: {LimitStringLengthForPreview(tab?.CurrentStackItem?.Name, 18)}\u0022, IMGUIUtils.LayoutOptionsExpandWidthFalse))\r\n                            {\r\n                                // todo custom context menu for the tab bar? IMGUIUtils.IsMouseRightClick()\r\n                                if (IMGUIUtils.IsMouseWheelClick())\r\n                                    RemoveTab(tab);\r\n                                else",
+      "StartLine": 276,
+      "EndLine": 282
+    },
+    {
+      "Id": 20,
+      "Type": "TODO",
+      "File": "RuntimeUnityEditor.Core\\Windows\\Inspector\\Inspector.cs",
+      "Line": 452,
+      "Text": "add filtering option",
+      "Context": "\r\n        private bool EntryTypeIsVisible(ICacheEntry x)\r\n        {\r\n            // TODO add filtering option\r\n            if (x is IFakeCacheEntry) return true;\r\n#if IL2CPP\r\n            if (IL2CPPCacheEntryHelper.IsIl2CppCacheEntry(x))",
+      "StartLine": 449,
+      "EndLine": 455
+    },
+    {
+      "Id": 21,
+      "Type": "TODO",
+      "File": "RuntimeUnityEditor.Core\\Windows\\Inspector\\Inspector.cs",
+      "Line": 496,
+      "Text": "conservative value, properly measure at runtime for less overdraw",
+      "Context": "                GUILayout.BeginVertical(IMGUIUtils.EmptyLayoutOptions);\r\n                {\r\n                    var scrollPositionY = (int)currentItem.ScrollPosition.y;\r\n                    var scrollMaxVisibleY = scrollPositionY \u002B ((int)WindowRect.height - 130); // TODO conservative value, properly measure at runtime for less overdraw\r\n\r\n                    var topCombinedHeight = 0;\r\n                    var index = 0;",
+      "StartLine": 493,
+      "EndLine": 499
+    },
+    {
+      "Id": 22,
+      "Type": "TODO",
+      "File": "RuntimeUnityEditor.Core\\Windows\\Inspector\\VariableFieldDrawer.cs",
+      "Line": 49,
+      "Text": "check if setting type is exception and draw it differently from an actual exception",
+      "Context": "\r\n            if (value is Exception)\r\n            {\r\n                // todo check if setting type is exception and draw it differently from an actual exception\r\n                DrawUnknownField(value);\r\n            }\r\n            else if (setting is MethodCacheEntry mce)",
+      "StartLine": 46,
+      "EndLine": 52
+    },
+    {
+      "Id": 23,
+      "Type": "TODO",
+      "File": "RuntimeUnityEditor.Core\\Windows\\Inspector\\VariableFieldDrawer.cs",
+      "Line": 184,
+      "Text": "don\u0027t rely on Inspector.MaxWindowY",
+      "Context": "\r\n            if (!_comboBoxCache.TryGetValue(setting, out var box))\r\n            {\r\n                box = new ComboBox(dispRect, buttonText, list.Cast\u003Cobject\u003E().Select(x =\u003E new GUIContent(x.ToString())).ToArray(), InterfaceMaker.CustomSkin.button, Inspector.MaxWindowY); //todo don\u0027t rely on Inspector.MaxWindowY\r\n                _comboBoxCache[setting] = box;\r\n            }\r\n            else",
+      "StartLine": 181,
+      "EndLine": 187
+    },
+    {
+      "Id": 24,
+      "Type": "TODO",
+      "File": "RuntimeUnityEditor.Core\\Windows\\Inspector\\VariableFieldDrawer.cs",
+      "Line": 483,
+      "Text": "better handle parameters",
+      "Context": "            }\r\n\r\n            var t = cacheEntry.Type();\r\n            // todo better handle parameters\r\n            var invokeM = t.GetMethod(\u0022Invoke\u0022, AccessTools.all);\r\n            var dynInvokeM = t.GetMethod(nameof(v.DynamicInvoke), AccessTools.all);\r\n",
+      "StartLine": 480,
+      "EndLine": 486
+    },
+    {
+      "Id": 25,
+      "Type": "TODO",
+      "File": "RuntimeUnityEditor.Core\\Windows\\Inspector\\VariableFieldDrawer.cs",
+      "Line": 489,
+      "Text": "v.Method is null, work on delegate directly",
+      "Context": "\r\n            var invocationList = v.GetInvocationList();\r\n\r\n            //todo v.Method is null, work on delegate directly\r\n            if (GUILayout.Button(_buttonInvokeContent, IMGUIUtils.LayoutOptionsExpandWidthFalse))\r\n            {\r\n                if (invokeM != null)",
+      "StartLine": 486,
+      "EndLine": 492
+    },
+    {
+      "Id": 26,
+      "Type": "TODO",
+      "File": "RuntimeUnityEditor.Core\\Windows\\Inspector\\VariableFieldDrawer.cs",
+      "Line": 577,
+      "Text": "",
+      "Context": "\r\n                GUILayout.BeginHorizontal(GUI.skin.box, IMGUIUtils.EmptyLayoutOptions);\r\n                {\r\n                    //todo\r\n                    if (GUILayout.Button(\u0022Invoke\u0022, IMGUIUtils.EmptyLayoutOptions))\r\n                    {\r\n                        try",
+      "StartLine": 574,
+      "EndLine": 580
+    },
+    {
+      "Id": 27,
+      "Type": "TODO",
+      "File": "RuntimeUnityEditor.Core\\Windows\\ObjectTree\\ObjectTreeViewer.cs",
+      "Line": 607,
+      "Text": "",
+      "Context": "        private static readonly string[] _spinner = { \u0022|\u0022, \u0022/\u0022, \u0022-\u0022, \u0022\\\\\u0022 };\r\n        private void DisplayTreeSearchBox()\r\n        {\r\n            //todo\r\n            // add info markings to list items on right\r\n            //   scene, prefab, etc\r\n",
+      "StartLine": 604,
+      "EndLine": 610
+    },
+    {
+      "Id": 28,
+      "Type": "TODO",
+      "File": "RuntimeUnityEditor.Core\\Windows\\ObjectTree\\ObjectTreeViewer.cs",
+      "Line": 764,
+      "Text": "add scene manager",
+      "Context": "                }\r\n                GUI.enabled = guiEnabled;\r\n\r\n                //todo add scene manager\r\n                //if (GUILayout.Button(\u0022Manage\u0022, IMGUIUtils.LayoutOptionsExpandWidthFalse))\r\n                //{\r\n                //    ",
+      "StartLine": 761,
+      "EndLine": 767
+    },
+    {
+      "Id": 29,
+      "Type": "TODO",
+      "File": "RuntimeUnityEditor.Core\\Windows\\Profiler\\ProfilerWindow.cs",
+      "Line": 67,
+      "Text": "",
+      "Context": "\r\n        protected override void DrawContents()\r\n        {\r\n            //todo \r\n            // allow disabling the method by a false prefix (still appears on list but grayed out)\r\n            // allow reordering execution order\r\n            // ? track object destructions",
+      "StartLine": 64,
+      "EndLine": 70
+    },
+    {
+      "Id": 30,
+      "Type": "TODO",
+      "File": "RuntimeUnityEditor.Core\\Windows\\Profiler\\ProfilerWindow.cs",
+      "Line": 307,
+      "Text": "allow running in bg?",
+      "Context": "            {\r\n                yield return _waitForEndOfFrame;\r\n\r\n                if (!Enabled) continue; //todo allow running in bg?\r\n\r\n                _currentExecutionCount = 0;\r\n",
+      "StartLine": 304,
+      "EndLine": 310
+    },
+    {
+      "Id": 31,
+      "Type": "TODO",
+      "File": "RuntimeUnityEditor.Core\\Windows\\Profiler\\ProfilerWindow.cs",
+      "Line": 498,
+      "Text": "switch between ticks/ms? averaging?",
+      "Context": "\r\n            var info = __state;\r\n\r\n            info.TicksSpent.Sample(info.Timer.ElapsedTicks); //todo switch between ticks/ms? averaging?\r\n            info.PostfixRan = true;\r\n            info.OriginalRan = __runOriginal;\r\n",
+      "StartLine": 495,
+      "EndLine": 501
+    },
+    {
+      "Id": 32,
+      "Type": "TODO",
+      "File": "RuntimeUnityEditor.Core\\Windows\\REPL\\ReplHelper.cs",
+      "Line": 8,
+      "Text": "redundant?",
+      "Context": "\r\nnamespace RuntimeUnityEditor.Core.REPL\r\n{\r\n    //todo redundant?\r\n    public class ReplHelper : MonoBehaviour\r\n    {\r\n        public T Find\u003CT\u003E() where T : Object",
+      "StartLine": 5,
+      "EndLine": 11
+    },
+    {
+      "Id": 33,
+      "Type": "TODO",
+      "File": "RuntimeUnityEditor.Core\\Windows\\REPL\\REPLWindow.cs",
+      "Line": 462,
+      "Text": "change to always be alt \u002B up/dn and have arrows for suggestions?",
+      "Context": "                        currentEvent.Use();\r\n                    }\r\n                }\r\n                else if (input == null || !input.Contains(\u0027\\n\u0027)) // todo change to always be alt \u002B up/dn and have arrows for suggestions?\r\n                {\r\n                    if (currentEvent.keyCode == KeyCode.UpArrow)\r\n                    {",
+      "StartLine": 459,
+      "EndLine": 465
+    },
+    {
+      "Id": 34,
+      "Type": "TODO",
+      "File": "RuntimeUnityEditor.Core\\Features\\Gizmos\\lib\\Gizmos.cs",
+      "Line": 51,
+      "Text": "use config",
+      "Context": "            {\r\n                if (_bufferSize == null)\r\n                {\r\n                    //todo use config\r\n                    //_bufferSize = PlayerPrefs.GetInt($\u0022{PrefsKey}.BufferSize\u0022, 4096);\r\n                    _bufferSize = 4096;\r\n                }",
+      "StartLine": 48,
+      "EndLine": 54
+    },
+    {
+      "Id": 35,
+      "Type": "TODO",
+      "File": "RuntimeUnityEditor.Core\\Features\\Gizmos\\lib\\Gizmos.cs",
+      "Line": 64,
+      "Text": "use config",
+      "Context": "                if (_bufferSize != value)\r\n                {\r\n                    _bufferSize = value;\r\n                    //todo use config\r\n                    //PlayerPrefs.SetInt($\u0022{PrefsKey}.BufferSize\u0022, value);\r\n\r\n                    //buffer size changed, so recreate the buffer array too",
+      "StartLine": 61,
+      "EndLine": 67
+    },
+    {
+      "Id": 36,
+      "Type": "TODO",
+      "File": "RuntimeUnityEditor.Core\\Features\\Gizmos\\lib\\Gizmos.cs",
+      "Line": 82,
+      "Text": "use config",
+      "Context": "            {\r\n                if (_enabled == null)\r\n                {\r\n                    //todo use config\r\n                    //_enabled = PlayerPrefs.GetInt($\u0022{PrefsKey}.Enabled\u0022, 1) == 1;\r\n                    _enabled = true;\r\n                }",
+      "StartLine": 79,
+      "EndLine": 85
+    },
+    {
+      "Id": 37,
+      "Type": "TODO",
+      "File": "RuntimeUnityEditor.Core\\Features\\Gizmos\\lib\\Gizmos.cs",
+      "Line": 94,
+      "Text": "use config",
+      "Context": "                //if (_enabled != value)\r\n                {\r\n                    _enabled = value;\r\n                    //todo use config\r\n                    //PlayerPrefs.SetInt($\u0022{PrefsKey}.Enabled\u0022, value ? 1 : 0);\r\n                }\r\n            }",
+      "StartLine": 91,
+      "EndLine": 97
+    },
+    {
+      "Id": 38,
+      "Type": "TODO",
+      "File": "RuntimeUnityEditor.Core\\Features\\Gizmos\\lib\\Gizmos.cs",
+      "Line": 110,
+      "Text": "use config",
+      "Context": "            {\r\n                if (_dashGap == null)\r\n                {\r\n                    //todo use config\r\n                    //_dashGap = PlayerPrefs.GetFloat($\u0022{PrefsKey}.DashGap\u0022, 0.1f);\r\n                    _dashGap = 0.1f;\r\n                }",
+      "StartLine": 107,
+      "EndLine": 113
+    },
+    {
+      "Id": 39,
+      "Type": "TODO",
+      "File": "RuntimeUnityEditor.Core\\Features\\Gizmos\\lib\\Gizmos.cs",
+      "Line": 122,
+      "Text": "use config",
+      "Context": "                if (_dashGap != value)\r\n                {\r\n                    _dashGap = value;\r\n                    //todo use config\r\n                    //PlayerPrefs.SetFloat($\u0022{PrefsKey}.DashGap\u0022, value);\r\n                }\r\n            }",
+      "StartLine": 119,
+      "EndLine": 125
+    },
+    {
+      "Id": 40,
+      "Type": "TODO",
+      "File": "RuntimeUnityEditor.Core\\Features\\Gizmos\\lib\\Gizmos.cs",
+      "Line": 137,
+      "Text": "use config",
+      "Context": "            {\r\n                if (_cull == null)\r\n                {\r\n                    //todo use config\r\n                    //_cull = PlayerPrefs.GetInt($\u0022{PrefsKey}.FrustumCulling\u0022, 1) == 1;\r\n                    _cull = true;\r\n                }",
+      "StartLine": 134,
+      "EndLine": 140
+    },
+    {
+      "Id": 41,
+      "Type": "TODO",
+      "File": "RuntimeUnityEditor.Core\\Features\\Gizmos\\lib\\Gizmos.cs",
+      "Line": 149,
+      "Text": "use config",
+      "Context": "                if (_cull != value)\r\n                {\r\n                    _cull = value;\r\n                    //todo use config\r\n                    //PlayerPrefs.SetInt($\u0022{PrefsKey}.FrustumCulling\u0022, value ? 1 : 0);\r\n                }\r\n            }",
+      "StartLine": 146,
+      "EndLine": 152
+    },
+    {
+      "Id": 42,
+      "Type": "TODO",
+      "File": "RuntimeUnityEditor.Core\\Features\\Gizmos\\lib\\Gizmos.cs",
+      "Line": 173,
+      "Text": "use config",
+      "Context": "            {\r\n                if (_pass == null)\r\n                {\r\n                    //todo use config\r\n                    //_pass = PlayerPrefs.GetInt($\u0022{PrefsKey}.Pass\u0022, 0);\r\n                    _pass = 0;\r\n                }",
+      "StartLine": 170,
+      "EndLine": 176
+    },
+    {
+      "Id": 43,
+      "Type": "TODO",
+      "File": "RuntimeUnityEditor.Core\\Features\\Gizmos\\lib\\Gizmos.cs",
+      "Line": 185,
+      "Text": "use config",
+      "Context": "                if (_pass != value)\r\n                {\r\n                    _pass = value;\r\n                    //todo use config\r\n                    //PlayerPrefs.SetInt($\u0022{PrefsKey}.Pass\u0022, value);\r\n                }\r\n            }",
+      "StartLine": 182,
+      "EndLine": 188
+    },
+    {
+      "Id": 44,
+      "Type": "TODO",
+      "File": "RuntimeUnityEditor.Core\\Features\\Gizmos\\lib\\Gizmos.cs",
+      "Line": 201,
+      "Text": "use config",
+      "Context": "                //const string Delim = \u0022,\u0022;\r\n                if (_offset == null)\r\n                {\r\n                    //todo use config\r\n                    //string data = PlayerPrefs.GetString($\u0022{PrefsKey}.Offset\u0022, 0 \u002B Delim \u002B 0 \u002B Delim \u002B 0);\r\n                    //int indexOf = data.IndexOf(Delim);\r\n                    //int lastIndexOf = data.LastIndexOf(Delim);",
+      "StartLine": 198,
+      "EndLine": 204
+    },
+    {
+      "Id": 45,
+      "Type": "TODO",
+      "File": "RuntimeUnityEditor.Core\\Features\\Gizmos\\lib\\Gizmos.cs",
+      "Line": 225,
+      "Text": "use config",
+      "Context": "                //if (_offset != value)\r\n                {\r\n                    _offset = value;\r\n                    //todo use config\r\n                    //PlayerPrefs.SetString($\u0022{PrefsKey}.Offset\u0022, value.x \u002B Delim \u002B value.y \u002B Delim \u002B value.y);\r\n                }\r\n            }",
+      "StartLine": 222,
+      "EndLine": 228
+    },
+    {
+      "Id": 46,
+      "Type": "TODO",
+      "File": "RuntimeUnityEditor.Core\\Features\\Gizmos\\lib\\GizmosInstance.cs",
+      "Line": 183,
+      "Text": "better handle old mono versions which don\u0027t have renderPipelineAsset etc.",
+      "Context": "            else\r\n                RenderPipelineManager.endCameraRendering \u002B= (Il2CppSystem.Action\u003CScriptableRenderContext, Camera\u003E)OnRendered2;\r\n#else\r\n            //todo better handle old mono versions which don\u0027t have renderPipelineAsset etc.\r\n            Camera.onPostRender \u002B= OnRendered;\r\n#endif\r\n        }",
+      "StartLine": 180,
+      "EndLine": 186
+    },
+    {
+      "Id": 47,
+      "Type": "TODO",
+      "File": "RuntimeUnityEditor.Core\\Features\\Gizmos\\lib\\GizmosInstance.cs",
+      "Line": 203,
+      "Text": "better handle old mono versions which don\u0027t have renderPipelineAsset etc.",
+      "Context": "            else\r\n                RenderPipelineManager.endCameraRendering -= (Il2CppSystem.Action\u003CScriptableRenderContext, Camera\u003E)OnRendered2;\r\n#else\r\n            //todo better handle old mono versions which don\u0027t have renderPipelineAsset etc.\r\n            Camera.onPostRender -= OnRendered;\r\n#endif\r\n        }",
+      "StartLine": 200,
+      "EndLine": 206
+    },
+    {
+      "Id": 48,
+      "Type": "TODO",
+      "File": "RuntimeUnityEditor.Core\\Windows\\Inspector\\Entries\\Contents\\CacheEntryBase.cs",
+      "Line": 13,
+      "Text": "Disabled because of relatively low performance impact. Maybe add as a gui option",
+      "Context": "    {\r\n        /// \u003Csummary\u003E\r\n        /// Enable caching of the value returned by \u003Csee cref=\u0022GetValueToCache\u0022/\u003E. This will speed up the inspector when inspecting large objects.\r\n        /// TODO: Disabled because of relatively low performance impact. Maybe add as a gui option\r\n        /// \u003C/summary\u003E\r\n        public static bool CachingEnabled { get; set; } = false;\r\n",
+      "StartLine": 10,
+      "EndLine": 16
+    }
+  ]
+}

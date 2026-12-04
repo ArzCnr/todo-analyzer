@@ -1,0 +1,205 @@
+{
+  "Project": "LagrangeDev/Lagrange.Core",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "Lagrange.Milky\\Converters\\MilkyConverter.Sequence.cs",
+      "Line": 87,
+      "Text": "file is not implemented in core",
+      "Context": "                Duration = (int)video.VideoLength,\r\n            }\r\n        },\r\n        // TODO: file is not implemented in core\r\n        MultiMsgEntity forward =\u003E new ForwardIncomingSegment\r\n        {\r\n            Data = new ForwardIncomingSegmentData",
+      "StartLine": 84,
+      "EndLine": 90
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "Lagrange.Milky\\Converters\\MilkyConverter.Sequence.cs",
+      "Line": 93,
+      "Text": "field is not implemented in core",
+      "Context": "            Data = new ForwardIncomingSegmentData\r\n            {\r\n                ForwardId = forward.ResId ?? throw new Exception(\u0022\u0022),\r\n                Title = string.Empty,   // TODO: field is not implemented in core\r\n                Preview = [],           // TODO: field is not implemented in core\r\n                Summary = string.Empty, // TODO: field is not implemented in core\r\n            }",
+      "StartLine": 90,
+      "EndLine": 96
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "Lagrange.Milky\\Converters\\MilkyConverter.Sequence.cs",
+      "Line": 94,
+      "Text": "field is not implemented in core",
+      "Context": "            {\r\n                ForwardId = forward.ResId ?? throw new Exception(\u0022\u0022),\r\n                Title = string.Empty,   // TODO: field is not implemented in core\r\n                Preview = [],           // TODO: field is not implemented in core\r\n                Summary = string.Empty, // TODO: field is not implemented in core\r\n            }\r\n        },",
+      "StartLine": 91,
+      "EndLine": 97
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "Lagrange.Milky\\Converters\\MilkyConverter.Sequence.cs",
+      "Line": 95,
+      "Text": "field is not implemented in core",
+      "Context": "                ForwardId = forward.ResId ?? throw new Exception(\u0022\u0022),\r\n                Title = string.Empty,   // TODO: field is not implemented in core\r\n                Preview = [],           // TODO: field is not implemented in core\r\n                Summary = string.Empty, // TODO: field is not implemented in core\r\n            }\r\n        },\r\n        MarketFaceEntity marketFace =\u003E new MarketFaceIncomingSegment",
+      "StartLine": 92,
+      "EndLine": 98
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "Lagrange.Milky\\Converters\\MilkyConverter.Sequence.cs",
+      "Line": 117,
+      "Text": "xml is not implemented in core",
+      "Context": "                JsonPayload = lightApp.Payload,\r\n            }\r\n        },\r\n        // TODO: xml is not implemented in core\r\n        _ =\u003E null,\r\n    };\r\n",
+      "StartLine": 114,
+      "EndLine": 120
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "Lagrange.Milky\\Converters\\MilkyConverter.Sequence.cs",
+      "Line": 200,
+      "Text": "The core does not provide methods for setting title, preview, summary, prompt",
+      "Context": "        ForwardOutgoingSegment forward =\u003E new MultiMsgEntity(await FromOutgoingForwardedMessagesAsync(\r\n            forward.Data.Messages,\r\n            ct\r\n        )), // TODO: The core does not provide methods for setting title, preview, summary, prompt\r\n        LightAppOutgoingSegment lightApp =\u003E new LightAppEntity(lightApp.Data.JsonPayload),\r\n        _ =\u003E throw new NotSupportedException(),\r\n    };",
+      "StartLine": 197,
+      "EndLine": 203
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "Lagrange.Milky\\Converters\\MilkyConverter.Sequence.cs",
+      "Line": 268,
+      "Text": "Unable to upload due to a bug in the core.",
+      "Context": "                _ =\u003E 0,\r\n            },\r\n            disposeOnCompletion: true\r\n        ), // TODO: Unable to upload due to a bug in the core.\r\n        RecordOutgoingSegment record =\u003E new RecordEntity(\r\n            await _resourceConverter.UriToStreamAsync(record.Data.Uri, ct),\r\n            disposeOnCompletion: true",
+      "StartLine": 265,
+      "EndLine": 271
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "Lagrange.Milky\\Converters\\MilkyConverter.Sequence.cs",
+      "Line": 272,
+      "Text": "Unable to upload due to a bug in the core.",
+      "Context": "        RecordOutgoingSegment record =\u003E new RecordEntity(\r\n            await _resourceConverter.UriToStreamAsync(record.Data.Uri, ct),\r\n            disposeOnCompletion: true\r\n        ), // TODO: Unable to upload due to a bug in the core.\r\n        VideoOutgoingSegment video =\u003E new VideoEntity(\r\n            await _resourceConverter.UriToStreamAsync(video.Data.Uri, ct),\r\n            video.Data.ThumbUri == null ? null : await _resourceConverter.UriToStreamAsync(video.Data.ThumbUri, ct),",
+      "StartLine": 269,
+      "EndLine": 275
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "Lagrange.Milky\\Converters\\MilkyConverter.Sequence.cs",
+      "Line": 277,
+      "Text": "Unable to upload due to a bug in the core.",
+      "Context": "            await _resourceConverter.UriToStreamAsync(video.Data.Uri, ct),\r\n            video.Data.ThumbUri == null ? null : await _resourceConverter.UriToStreamAsync(video.Data.ThumbUri, ct),\r\n            disposeOnCompletion: true\r\n        ), // TODO: Unable to upload due to a bug in the core.\r\n        ForwardOutgoingSegment forward =\u003E new MultiMsgEntity(await FromOutgoingForwardedMessagesAsync(\r\n            forward.Data.Messages,\r\n            ct",
+      "StartLine": 274,
+      "EndLine": 280
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "Lagrange.Milky\\Converters\\MilkyConverter.Sequence.cs",
+      "Line": 281,
+      "Text": "Unable to upload due to a bug in the core.",
+      "Context": "        ForwardOutgoingSegment forward =\u003E new MultiMsgEntity(await FromOutgoingForwardedMessagesAsync(\r\n            forward.Data.Messages,\r\n            ct\r\n        )), // TODO: Unable to upload due to a bug in the core.\r\n        LightAppOutgoingSegment lightApp =\u003E new LightAppEntity(lightApp.Data.JsonPayload),\r\n        _ =\u003E throw new NotSupportedException(),\r\n    };",
+      "StartLine": 278,
+      "EndLine": 284
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "Lagrange.Milky\\Login\\LoginService.cs",
+      "Line": 53,
+      "Text": "",
+      "Context": "            ? _lagrange.Login(_uin, _password, _cts.Token)\r\n            : _lagrange.Login(_cts.Token));\r\n\r\n        if (!success) throw new Exception(\u0022Failed to login for account {_uin}.\u0022); // TODO\r\n        _logger.LogLoginSuccess(_uin, _lagrange.Config.Protocol, _lagrange.AppInfo.CurrentVersion);\r\n\r\n        _lagrange.EventInvoker.UnregisterEvent\u003CBotQrCodeEvent\u003E(OnQrCode);",
+      "StartLine": 50,
+      "EndLine": 56
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "Lagrange.Core\\Message\\Entities\\GroupFileEntity.cs",
+      "Line": 21,
+      "Text": "implement group file download event",
+      "Context": "\r\n    public Task Postprocess(BotContext context, BotMessage message)\r\n    {\r\n        return Task.CompletedTask; // TODO: implement group file download event\r\n    }\r\n\r\n    Elem[] IMessageEntity.Build() =\u003E throw new NotSupportedException();",
+      "StartLine": 18,
+      "EndLine": 24
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "Lagrange.Core.NativeAPI\\NativeModel\\Event\\BotLogEventStruct.cs",
+      "Line": 33,
+      "Text": "Handle exception if needed",
+      "Context": "                Encoding.UTF8.GetString(e.Tag),\r\n                (LogLevel)e.Level,\r\n                Encoding.UTF8.GetString(e.Message),\r\n                null // TODO: Handle exception if needed\r\n            );\r\n        }\r\n    }",
+      "StartLine": 30,
+      "EndLine": 36
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "Lagrange.Milky\\Events\\Converters\\GroupMessageReactionEventConverter.cs",
+      "Line": 22,
+      "Text": "reaction type nudeg event is not implemented in core",
+      "Context": "        UserId = @event.OperatorUin,\r\n        MessageSeq = (long)@event.TargetSequence,\r\n        FaceId = @event.Code,\r\n        ReactionType = \u0022face\u0022, // TODO: reaction type nudeg event is not implemented in core\r\n        IsAdd = @event.IsAdd,\r\n    });\r\n",
+      "StartLine": 19,
+      "EndLine": 25
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "Lagrange.Core\\Internal\\Packets\\Struct\\ServicePacker.cs",
+      "Line": 24,
+      "Text": "Implement the packet size",
+      "Context": "        };\r\n        sso.Dispose(); // may allocate on the heap, ensure to return it to the ArrayPool after encryption\r\n        \r\n        var writer = new BinaryPacket(0x200); // TODO: Implement the packet size\r\n        \r\n        writer.EnterLengthBarrier\u003Cint\u003E();\r\n        ",
+      "StartLine": 21,
+      "EndLine": 27
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "Lagrange.Milky\\Api\\Handlers\\File\\CreateGroupFolderHandler.cs",
+      "Line": 20,
+      "Text": "core did not provide a folder id",
+      "Context": "        await _lagrange.GroupFSCreateFolder(request.GroupId, request.FolderName);\r\n        return new MilkyApiResponse\u003CResult\u003E(new Result\r\n        {\r\n            FolderId = \u0022\u0022 // TODO: core did not provide a folder id\r\n        });\r\n    }\r\n",
+      "StartLine": 17,
+      "EndLine": 23
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "Lagrange.Milky\\Api\\Handlers\\File\\UploadGroupFileHandler.cs",
+      "Line": 28,
+      "Text": "core did not provide a folder id",
+      "Context": "        ).WaitAsync(ct);\r\n        return new MilkyApiResponse\u003CResult\u003E(new Result\r\n        {\r\n            FileId = \u0022\u0022 // TODO: core did not provide a folder id\r\n        });\r\n    }\r\n",
+      "StartLine": 25,
+      "EndLine": 31
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "Lagrange.Milky\\Api\\Handlers\\File\\UploadPrivateFileHandler.cs",
+      "Line": 27,
+      "Text": "Perhaps it should be a combination of sequence and time?",
+      "Context": "        ).WaitAsync(ct);\r\n        return new MilkyApiResponse\u003CResult\u003E(new Result\r\n        {\r\n            FileId = \u0022\u0022 // TODO: Perhaps it should be a combination of sequence and time?\r\n        });\r\n    }\r\n",
+      "StartLine": 24,
+      "EndLine": 30
+    },
+    {
+      "Id": 19,
+      "Type": "TODO",
+      "File": "Lagrange.Milky\\Api\\Handlers\\Group\\SendGroupMessageReactionHandler.cs",
+      "Line": 31,
+      "Text": "core does not implement reaction type",
+      "Context": "        [JsonPropertyName(\u0022group_id\u0022)] public required long GroupId { get; init; } = groupId;\r\n        [JsonPropertyName(\u0022message_seq\u0022)] public required long MessageSeq { get; init; } = messageSeq;\r\n        [JsonPropertyName(\u0022reaction\u0022)] public required string Reaction { get; init; } = reaction;\r\n        [JsonPropertyName(\u0022reaction_type\u0022)] public string ReactionType { get; init; } = reactionType; // TODO: core does not implement reaction type\r\n        [JsonPropertyName(\u0022is_add\u0022)] public bool IsAdd { get; init; } = isAdd;\r\n    }\r\n}",
+      "StartLine": 28,
+      "EndLine": 34
+    },
+    {
+      "Id": 20,
+      "Type": "TODO",
+      "File": "Lagrange.Milky\\Api\\Handlers\\Message\\GetHistoryMessagesHandler.cs",
+      "Line": 27,
+      "Text": "core will be unable to retrieve the latest sequence of friend.",
+      "Context": "    {\r\n        long endSequence = request.StartMessageSeq ?? request.MessageScene switch\r\n        {\r\n            \u0022friend\u0022 =\u003E throw new NotSupportedException(), // TODO: core will be unable to retrieve the latest sequence of friend.\r\n            \u0022group\u0022 =\u003E (await _lagrange.FetchGroupExtra(request.PeerId).WaitAsync(ct)).LatestMessageSequence,\r\n            _ =\u003E throw new NotSupportedException(),\r\n        };",
+      "StartLine": 24,
+      "EndLine": 30
+    }
+  ]
+}

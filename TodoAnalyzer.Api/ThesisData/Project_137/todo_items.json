@@ -1,0 +1,315 @@
+{
+  "Project": "modern-forms/Modern.Forms",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "src\\Modern.Forms\\Control.cs",
+      "Line": 207,
+      "Text": "We should be scaling the Border as well",
+      "Context": "        /// \u003C/summary\u003E\r\n        public virtual Rectangle ClientRectangle {\r\n            get {\r\n                // TODO: We should be scaling the Border as well\r\n                var x = CurrentStyle.Border.Left.GetWidth ();\r\n                var y = CurrentStyle.Border.Top.GetWidth ();\r\n                var w = CurrentStyle.Border.Right.GetWidth () \u002B x;",
+      "StartLine": 204,
+      "EndLine": 210
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "src\\Modern.Forms\\Control.cs",
+      "Line": 406,
+      "Text": "",
+      "Context": "        /// \u003C/summary\u003E\r\n        public virtual Rectangle DisplayRectangle {\r\n            get {\r\n                // TODO\r\n                var x = CurrentStyle.Border.Left.GetWidth ();\r\n                var y = CurrentStyle.Border.Top.GetWidth ();\r\n                var w = CurrentStyle.Border.Right.GetWidth () \u002B x;",
+      "StartLine": 403,
+      "EndLine": 409
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "src\\Modern.Forms\\Control.cs",
+      "Line": 1197,
+      "Text": "?",
+      "Context": "        [EditorBrowsable (EditorBrowsableState.Advanced)]\r\n        protected virtual void OnResize (EventArgs e)\r\n        {\r\n            // TODO?\r\n            //if ((_controlStyle \u0026 ControlStyles.ResizeRedraw) == ControlStyles.ResizeRedraw\r\n            //    || GetState (States.ExceptionWhilePainting)) {\r\n            //    Invalidate ();",
+      "StartLine": 1194,
+      "EndLine": 1200
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "src\\Modern.Forms\\Control.Layout.cs",
+      "Line": 252,
+      "Text": "probably",
+      "Context": "\r\n    private static bool IsFocusManagingContainerControl (Control ctl)\r\n    {\r\n        // TODO probably\r\n        return false;// ((ctl._controlStyle \u0026 ControlStyles.ContainerControl) == ControlStyles.ContainerControl \u0026\u0026 ctl is IContainerControl);\r\n    }\r\n",
+      "StartLine": 249,
+      "EndLine": 255
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "src\\Modern.Forms\\ControlCollection.cs",
+      "Line": 386,
+      "Text": "",
+      "Context": "                LayoutTransaction.DoLayout (Owner, item, PropertyNames.Parent);\r\n                Owner.OnControlRemoved (new EventArgs\u003CControl\u003E (item));\r\n\r\n                // ContainerControl needs to see it needs to find a new ActiveControl. TODO\r\n                //if (Owner.GetContainerControl () is ContainerControl cc)\r\n                //    cc.AfterControlRemoved (value, Owner);\r\n            }",
+      "StartLine": 383,
+      "EndLine": 389
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "src\\Modern.Forms\\Form.cs",
+      "Line": 328,
+      "Text": "We really need non-client size here.",
+      "Context": "        {\r\n            var scaling = Scaling;\r\n\r\n            // TODO: We really need non-client size here.\r\n            var rect = new PixelRect (\r\n                PixelPoint.Origin,\r\n                PixelSize.FromSize (window.ClientSize, scaling));",
+      "StartLine": 325,
+      "EndLine": 331
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "src\\Modern.Forms\\Form.cs",
+      "Line": 347,
+      "Text": "We really need non-client size here.",
+      "Context": "                }\r\n            } else if (StartPosition == FormStartPosition.CenterParent) {\r\n                if (owner != null) {\r\n                    // TODO: We really need non-client size here.\r\n                    var ownerRect = new PixelRect (\r\n                        owner.Position,\r\n                        PixelSize.FromSize (owner.ClientSize, scaling));",
+      "StartLine": 344,
+      "EndLine": 350
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "src\\Modern.Forms\\FormTitleBar.cs",
+      "Line": 73,
+      "Text": "Shouldn\u0027t be necessary, should automatically be triggered",
+      "Context": "            set {\r\n                maximize_button.Visible = value;\r\n                UpdateMaximizeButtonGlyph ();\r\n                Invalidate (); // TODO: Shouldn\u0027t be necessary, should automatically be triggered\r\n            }\r\n        }\r\n",
+      "StartLine": 70,
+      "EndLine": 76
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "src\\Modern.Forms\\FormTitleBar.cs",
+      "Line": 84,
+      "Text": "Shouldn\u0027t be necessary, should automatically be triggered",
+      "Context": "            get =\u003E minimize_button.Visible;\r\n            set {\r\n                minimize_button.Visible = value;\r\n                Invalidate (); // TODO: Shouldn\u0027t be necessary, should automatically be triggered\r\n            }\r\n        }\r\n",
+      "StartLine": 81,
+      "EndLine": 87
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "src\\Modern.Forms\\FormTitleBar.cs",
+      "Line": 148,
+      "Text": "Shouldn\u0027t be required",
+      "Context": "                if (show_image != value) {\r\n                    show_image = value;\r\n                    form_image.Visible = value \u0026\u0026 form_image.Image is not null;\r\n                    Invalidate (); // TODO: Shouldn\u0027t be required\r\n                }\r\n            }\r\n        }",
+      "StartLine": 145,
+      "EndLine": 151
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "src\\Modern.Forms\\Label.cs",
+      "Line": 9,
+      "Text": "",
+      "Context": "\r\nnamespace Modern.Forms\r\n{\r\n    // TODO:\r\n    // AutoEllipsis\r\n\r\n    /// \u003Csummary\u003E",
+      "StartLine": 6,
+      "EndLine": 12
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "src\\Modern.Forms\\ListBox.cs",
+      "Line": 340,
+      "Text": "Shift",
+      "Context": "                    break;\r\n\r\n                case SelectionMode.MultiExtended:\r\n                    // TODO: Shift\r\n\r\n                    // When Control is held we treat this like MultiSimple\r\n                    if (e.Control) {",
+      "StartLine": 337,
+      "EndLine": 343
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "src\\Modern.Forms\\ListBoxItemCollection.cs",
+      "Line": 6,
+      "Text": "Update selected indexes when adding/removing items",
+      "Context": "\r\nnamespace Modern.Forms\r\n{\r\n    // TODO: Update selected indexes when adding/removing items\r\n    /// \u003Csummary\u003E\r\n    /// Represents a collection of items for ListBox.\r\n    /// \u003C/summary\u003E",
+      "StartLine": 3,
+      "EndLine": 9
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "src\\Modern.Forms\\NavigationPane.cs",
+      "Line": 79,
+      "Text": "This should only be done when items are added or removed, or the NavigationPane is resized.",
+      "Context": "    {\r\n        base.OnPaint (e);\r\n\r\n        // TODO: This should only be done when items are added or removed, or the NavigationPane is resized.\r\n        LayoutItems ();\r\n\r\n        RenderManager.Render (this, e);",
+      "StartLine": 76,
+      "EndLine": 82
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "src\\Modern.Forms\\ScrollableControl.cs",
+      "Line": 128,
+      "Text": "Scale padding?",
+      "Context": "                if (vscrollbar.Visible)\r\n                    rect.Width -= vscrollbar.Width;\r\n\r\n                // TODO: Scale padding?\r\n                return LayoutUtils.DeflateRect (rect, Padding);\r\n            }\r\n        }",
+      "StartLine": 125,
+      "EndLine": 131
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "src\\Modern.Forms\\ScrollControl.cs",
+      "Line": 5,
+      "Text": "Need to unify this with ScrollableControl",
+      "Context": "\r\nnamespace Modern.Forms\r\n{\r\n    // TODO: Need to unify this with ScrollableControl\r\n    /// \u003Csummary\u003E\r\n    /// Represents a control that can scroll.\r\n    /// \u003C/summary\u003E",
+      "StartLine": 2,
+      "EndLine": 8
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "src\\Modern.Forms\\TableLayoutPanel.cs",
+      "Line": 341,
+      "Text": "Custom Cell Paint",
+      "Context": "    //    (Events[s_eventCellPaint] as EventHandler\u003CTableLayoutCellPaintEventArgs\u003E)?.Invoke (this, e);\r\n    //}\r\n\r\n    // TODO: Custom Cell Paint\r\n    //protected override void OnPaintBackground(PaintEventArgs e)\r\n    //{\r\n    //    base.OnPaintBackground(e);",
+      "StartLine": 338,
+      "EndLine": 344
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "src\\Modern.Forms\\TabStrip.cs",
+      "Line": 131,
+      "Text": "This should only be done when tabs are added or removed, or the TabStrip is resized.",
+      "Context": "        {\r\n            base.OnPaint (e);\r\n\r\n            // TODO: This should only be done when tabs are added or removed, or the TabStrip is resized.\r\n            LayoutTabs ();\r\n\r\n            RenderManager.Render (this, e);",
+      "StartLine": 128,
+      "EndLine": 134
+    },
+    {
+      "Id": 19,
+      "Type": "TODO",
+      "File": "src\\Modern.Forms\\TextBox.cs",
+      "Line": 423,
+      "Text": "Horizontal scrollbar not supported",
+      "Context": "        // Enables and recalculates scrollbars as needed.\r\n        internal void UpdateScrollBars (TextBlock block)\r\n        {\r\n            // TODO: Horizontal scrollbar not supported\r\n            // Something about the document changed, so we need to update the scrollbars\r\n            if ((int)block.MeasuredHeight - PaddedClientRectangle.Height \u003E 0) {\r\n                VerticalScrollBar.Enabled = true;",
+      "StartLine": 420,
+      "EndLine": 426
+    },
+    {
+      "Id": 20,
+      "Type": "TODO",
+      "File": "src\\Modern.Forms\\TextBoxDocument.cs",
+      "Line": 74,
+      "Text": "wholeWord not implemented",
+      "Context": "\r\n        public bool DeleteText (bool forward, bool wholeWord)\r\n        {\r\n            // TODO: wholeWord not implemented\r\n            if (read_only)\r\n                return false;\r\n",
+      "StartLine": 71,
+      "EndLine": 77
+    },
+    {
+      "Id": 21,
+      "Type": "TODO",
+      "File": "src\\Modern.Forms\\TextBoxDocument.cs",
+      "Line": 172,
+      "Text": "Need to properly handle code points",
+      "Context": "            text = text.Insert (cursor_index, str);\r\n            cached_text_block = null;\r\n\r\n            // TODO: Need to properly handle code points\r\n            SetCursorToCharIndex (cursor_index \u002B str.Length);\r\n\r\n            return true;",
+      "StartLine": 169,
+      "EndLine": 175
+    },
+    {
+      "Id": 22,
+      "Type": "TODO",
+      "File": "src\\Modern.Forms\\Theme.cs",
+      "Line": 241,
+      "Text": "BuiltInTheme.Default should detect the OS setting. Currently it just uses Light.",
+      "Context": "\r\n            BeginUpdate ();\r\n\r\n            // TODO: BuiltInTheme.Default should detect the OS setting. Currently it just uses Light.\r\n            switch (theme) {\r\n                case BuiltInTheme.Dark:\r\n                    values[nameof (BackgroundColor)] = SKColor.Parse (\u0022#FF282828\u0022);",
+      "StartLine": 238,
+      "EndLine": 244
+    },
+    {
+      "Id": 23,
+      "Type": "TODO",
+      "File": "src\\Modern.Forms\\TreeView.cs",
+      "Line": 373,
+      "Text": "If checkboxes, space toggles checkbox",
+      "Context": "                }\r\n            }\r\n\r\n            // TODO: If checkboxes, space toggles checkbox\r\n            base.OnKeyDown (e);\r\n        }\r\n",
+      "StartLine": 370,
+      "EndLine": 376
+    },
+    {
+      "Id": 24,
+      "Type": "TODO",
+      "File": "src\\Modern.Forms\\WindowBase.cs",
+      "Line": 184,
+      "Text": "How do we want to handle this for real",
+      "Context": "        private void OnInput (RawInputEventArgs e)\r\n        {\r\n            if (e is RawPointerEventArgs me) {\r\n                // TODO: How do we want to handle this for real\r\n                me.Position *= window.RenderScaling;\r\n\r\n                switch (me.Type) {",
+      "StartLine": 181,
+      "EndLine": 187
+    },
+    {
+      "Id": 25,
+      "Type": "TODO",
+      "File": "src\\Modern.Forms\\Extensions\\SkiaExtensions.cs",
+      "Line": 270,
+      "Text": "maybe keep the same color types where we can, instead of just going to the platform default",
+      "Context": "        [SupportedOSPlatform (\u0022windows\u0022)]\r\n        public static Bitmap ToBitmap (this SKImage skiaImage)\r\n        {\r\n            // TODO: maybe keep the same color types where we can, instead of just going to the platform default\r\n            var bitmap = new Bitmap (skiaImage.Width, skiaImage.Height, System.Drawing.Imaging.PixelFormat.Format32bppPArgb);\r\n            var data = bitmap.LockBits (new Rectangle (0, 0, bitmap.Width, bitmap.Height), System.Drawing.Imaging.ImageLockMode.WriteOnly, bitmap.PixelFormat);\r\n",
+      "StartLine": 267,
+      "EndLine": 273
+    },
+    {
+      "Id": 26,
+      "Type": "TODO",
+      "File": "src\\Modern.Forms\\Layout\\FlowLayout.ContainerProxy.cs",
+      "Line": 40,
+      "Text": "RTL",
+      "Context": "            _container = container;\r\n            _isContainerRTL = false;\r\n\r\n            // TODO: RTL\r\n            if (_container is Control)\r\n                _isContainerRTL = false;// ((Control)(_container)).RightToLeft == RightToLeft.Yes;\r\n        }",
+      "StartLine": 37,
+      "EndLine": 43
+    },
+    {
+      "Id": 27,
+      "Type": "TODO",
+      "File": "src\\Modern.Forms\\Layout\\FlowLayout.ContainerProxy.cs",
+      "Line": 57,
+      "Text": "AutoScrollPosition",
+      "Context": "                        value.X = DisplayRect.Right - value.Right;\r\n\r\n                    if (Container is FlowLayoutPanel flp) {\r\n                        // TODO: AutoScrollPosition\r\n                        //Point ptScroll = flp.AutoScrollPosition;\r\n                        //if (ptScroll != Point.Empty)\r\n                        //{",
+      "StartLine": 54,
+      "EndLine": 60
+    },
+    {
+      "Id": 28,
+      "Type": "TODO",
+      "File": "src\\Modern.Forms\\Layout\\FlowLayout.ContainerProxy.cs",
+      "Line": 130,
+      "Text": "RTL",
+      "Context": "            var newBounds = bounds;\r\n            newBounds.X = DisplayRect.Right - bounds.X - bounds.Width \u002B ElementProxy.Margin.Left - ElementProxy.Margin.Right;\r\n\r\n            // TODO: RTL\r\n            // Since DisplayRect.Right and bounds.X are both adjusted for the AutoScrollPosition, we need add it back here.\r\n            //if (Container is FlowLayoutPanel flp) {\r\n            //Point ptScroll = flp.AutoScrollPosition;",
+      "StartLine": 127,
+      "EndLine": 133
+    },
+    {
+      "Id": 29,
+      "Type": "TODO",
+      "File": "src\\Modern.Forms\\Layout\\SourceGenerated.cs",
+      "Line": 11,
+      "Text": "",
+      "Context": "{\r\n    internal sealed class EnumValidator\r\n    {\r\n        // TODO\r\n        public static void Validate (Enum e) { }\r\n    }\r\n}",
+      "StartLine": 8,
+      "EndLine": 14
+    },
+    {
+      "Id": 30,
+      "Type": "TODO",
+      "File": "src\\Modern.Forms\\Layout\\TableLayout.cs",
+      "Line": 1046,
+      "Text": "RTL",
+      "Context": "\r\n        if (containerInfo.Container is Control) {\r\n            var control = containerInfo.Container as Control;\r\n            //isContainerRTL = control.RightToLeft == RightToLeft.Yes;  TODO: RTL\r\n        }\r\n\r\n        var childrenInfo = containerInfo.ChildrenInfo;",
+      "StartLine": 1043,
+      "EndLine": 1049
+    },
+    {
+      "Id": 31,
+      "Type": "TODO",
+      "File": "src\\Modern.Forms\\Renderers\\RibbonRenderer.cs",
+      "Line": 132,
+      "Text": "This should not be done during the paint process",
+      "Context": "        /// \u003Csummary\u003E\r\n        /// Performs a layout of the tab page\u0027s items.\r\n        /// \u003C/summary\u003E\r\n        // TODO: This should not be done during the paint process\r\n        protected void LayoutTabPage (RibbonTabPage tabPage) =\u003E tabPage.LayoutItems ();\r\n    }\r\n}",
+      "StartLine": 129,
+      "EndLine": 135
+    }
+  ]
+}

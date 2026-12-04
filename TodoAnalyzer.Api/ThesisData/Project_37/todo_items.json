@@ -1,0 +1,285 @@
+{
+  "Project": "migueldeicaza/TensorFlowSharp",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "Learn\\DataConverter.cs",
+      "Line": 15,
+      "Text": "",
+      "Context": "//     MONO_DATACONVERTER_STATIC_METHODS:     \r\n//         Exposes the public static methods.\r\n//\r\n// TODO:\r\n//   Support for \u0022DoubleWordsAreSwapped\u0022 for ARM devices\r\n//\r\n// Copyright (C) 2006 Novell, Inc (http://www.novell.com)",
+      "StartLine": 12,
+      "EndLine": 18
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "SampleTest\\SampleTest.cs",
+      "Line": 92,
+      "Text": "API-wise, perhaps session.Run () can have a simple",
+      "Context": "\t\t\t\tConsole.WriteLine (\u0022a*b={0}\u0022, results.GetValue ());\r\n\r\n\t\t\t\tConsole.WriteLine (\u0022graph to string: \u0022 \u002B g.ToString ());\r\n\t\t\t\t// TODO: API-wise, perhaps session.Run () can have a simple\r\n\t\t\t\t// overload where we only care about the fetched values, \r\n\t\t\t\t// making the above:\r\n\t\t\t\t// s.Run (g.Mul (a, b));",
+      "StartLine": 89,
+      "EndLine": 95
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "SampleTest\\SampleTest.cs",
+      "Line": 127,
+      "Text": "",
+      "Context": "\r\n\t\t\t\tConsole.WriteLine (\u0022a*b={0}\u0022, runner.Run (mul).GetValue ());\r\n\r\n\t\t\t\t// TODO\r\n\t\t\t\t// Would be nice to have an API that allows me to pass the values at Run time, easily:\r\n\t\t\t\t// s.Run (add, { var_a: 3, var_b: 2 })\r\n\t\t\t\t// C# allows something with Dictionary constructors, but you still must provide the type",
+      "StartLine": 124,
+      "EndLine": 130
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "TensorFlowSharp\\Buffer.cs",
+      "Line": 63,
+      "Text": "the string ctor",
+      "Context": "\t/// may also be held in a buffer.\r\n\t/// \u003C/para\u003E\r\n\t/// \u003C/remarks\u003E\r\n\t// TODO: the string ctor\r\n\t// TODO: perhaps we should have an implicit byte [] conversion that just calls ToArray?\r\n\tpublic class TFBuffer : TFDisposable\r\n\t{",
+      "StartLine": 60,
+      "EndLine": 66
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "TensorFlowSharp\\Buffer.cs",
+      "Line": 64,
+      "Text": "perhaps we should have an implicit byte [] conversion that just calls ToArray?",
+      "Context": "\t/// \u003C/para\u003E\r\n\t/// \u003C/remarks\u003E\r\n\t// TODO: the string ctor\r\n\t// TODO: perhaps we should have an implicit byte [] conversion that just calls ToArray?\r\n\tpublic class TFBuffer : TFDisposable\r\n\t{\r\n\t\t// extern TF_Buffer * TF_NewBufferFromString (const void *proto, size_t proto_len);",
+      "StartLine": 61,
+      "EndLine": 67
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "TensorFlowSharp\\Operations.g.cs",
+      "Line": 57429,
+      "Text": "(zhifengc/mrry): Adds a pointer to a more detail document",
+      "Context": "\t\t/// \u003C/returns\u003E\r\n\t\t/// \u003Cremarks\u003E\r\n\t\t///   Outputs a ref to the tensor state so it may be read or modified.\r\n\t\t///   TODO(zhifengc/mrry): Adds a pointer to a more detail document\r\n\t\t///   about sharing states in tensorflow.\r\n\t\t/// \u003C/remarks\u003E\r\n\t\tpublic TFOutput VariableV2 (TFShape shape, TFDataType dtype, string container = null, string shared_name = null, string operName = null)",
+      "StartLine": 57426,
+      "EndLine": 57432
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "TensorFlowSharp\\OperationsExtras.cs",
+      "Line": 186,
+      "Text": "finalize semantics, when should we clear these?",
+      "Context": "\t\t\tpending_init_variables.Add (variable);\r\n\t\t}\r\n\r\n\t\t// TODO: finalize semantics, when should we clear these?\r\n\t\tinternal void AddTrainableVariable (Variable variable)\r\n\t\t{\r\n\t\t\tif (trainable_variables == null)",
+      "StartLine": 183,
+      "EndLine": 189
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "TensorFlowSharp\\OperationsExtras.cs",
+      "Line": 644,
+      "Text": "Maybe add dataType as convenience in Const?",
+      "Context": "\r\n\t\t\tif (limit == null) {\r\n\t\t\t\tlimit = start;\r\n\t\t\t\tstart = Cast (Const (new TFTensor (0.0)), start.OutputType); // TODO: Maybe add dataType as convenience in Const?\r\n\t\t\t}\r\n\r\n\t\t\tif (delta == null)",
+      "StartLine": 641,
+      "EndLine": 647
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "TensorFlowSharp\\Tensor.cs",
+      "Line": 95,
+      "Text": "Other overloads we could add: String, Complex (float), Bool, QInt8, QUInt8, QInt32, Bfloat16,",
+      "Context": "\t\t\tgch.Free ();\r\n\t\t}\r\n\r\n\t\t// TODO: Other overloads we could add: String, Complex (float), Bool, QInt8, QUInt8, QInt32, Bfloat16,\r\n\t\t// QInt16, QUint16, Half, Resource\r\n\t\t// TODO: not clear that this is very useful (the dims versions), perhaps to reduce the surface of\r\n\t\t// construcors these rarer blobs should be \u0022FromSpec\u0022 or something like that",
+      "StartLine": 92,
+      "EndLine": 98
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "TensorFlowSharp\\Tensor.cs",
+      "Line": 97,
+      "Text": "not clear that this is very useful (the dims versions), perhaps to reduce the surface of",
+      "Context": "\r\n\t\t// TODO: Other overloads we could add: String, Complex (float), Bool, QInt8, QUInt8, QInt32, Bfloat16,\r\n\t\t// QInt16, QUint16, Half, Resource\r\n\t\t// TODO: not clear that this is very useful (the dims versions), perhaps to reduce the surface of\r\n\t\t// construcors these rarer blobs should be \u0022FromSpec\u0022 or something like that\r\n\r\n\t\t/// \u003Csummary\u003E",
+      "StartLine": 94,
+      "EndLine": 100
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "TensorFlowSharp\\Tensorflow.cs",
+      "Line": 2010,
+      "Text": "",
+      "Context": "\t\t// extern void TF_SetAttrTensorShapeProtoList (TF_OperationDescription *desc, const char *attr_name, const void *const *protos, const size_t *proto_lens, int num_shapes, TF_Status *status);\r\n\t\t[DllImport (NativeBinding.TensorFlowLibrary)]\r\n\t\tstatic extern unsafe void TF_SetAttrTensorShapeProtoList (TF_OperationDescription desc, string attr_name, void** protos, size_t* proto_lens, int num_shapes, TF_Status status);\r\n\t\t// TODO:\r\n\r\n\t\t// extern void TF_SetAttrTensor (TF_OperationDescription *desc, const char *attr_name, TF_Tensor *value, TF_Status *status);\r\n\t\t[DllImport (NativeBinding.TensorFlowLibrary)]",
+      "StartLine": 2007,
+      "EndLine": 2013
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "TensorFlowSharp\\Tensorflow.cs",
+      "Line": 2056,
+      "Text": "",
+      "Context": "\t\t// extern void TF_SetAttrValueProto (TF_OperationDescription *desc, const char *attr_name, const void *proto, size_t proto_len, TF_Status *status);\r\n\t\t[DllImport (NativeBinding.TensorFlowLibrary)]\r\n\t\tstatic extern unsafe void TF_SetAttrValueProto (TF_OperationDescription desc, string attr_name, void* proto, size_t proto_len, TF_Status status);\r\n\t\t// TODO:\r\n\r\n\t\t// extern TF_Operation * TF_FinishOperation (TF_OperationDescription *desc, TF_Status *status);\r\n\t\t[DllImport (NativeBinding.TensorFlowLibrary)]",
+      "StartLine": 2053,
+      "EndLine": 2059
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "TensorFlowSharp\\Tensorflow.cs",
+      "Line": 2262,
+      "Text": "",
+      "Context": "\t\t// extern void TF_OperationGetAttrString (TF_Operation *oper, const char *attr_name, void *value, size_t max_length, TF_Status *status);\r\n\t\t[DllImport (NativeBinding.TensorFlowLibrary)]\r\n\t\tstatic extern unsafe void TF_OperationGetAttrString (TF_Operation oper, string attr_name, void* value, size_t max_length, TF_Status status);\r\n\t\t// TODO:\r\n\r\n\t\t// extern void TF_OperationGetAttrStringList (TF_Operation *oper, const char *attr_name, void **values, size_t *lengths, int max_values, void *storage, size_t storage_size, TF_Status *status);\r\n\t\t[DllImport (NativeBinding.TensorFlowLibrary)]",
+      "StartLine": 2259,
+      "EndLine": 2265
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "TensorFlowSharp\\Tensorflow.cs",
+      "Line": 2267,
+      "Text": "",
+      "Context": "\t\t// extern void TF_OperationGetAttrStringList (TF_Operation *oper, const char *attr_name, void **values, size_t *lengths, int max_values, void *storage, size_t storage_size, TF_Status *status);\r\n\t\t[DllImport (NativeBinding.TensorFlowLibrary)]\r\n\t\tstatic extern unsafe void TF_OperationGetAttrStringList (TF_Operation oper, string attr_name, void** values, size_t* lengths, int max_values, void* storage, size_t storage_size, TF_Status status);\r\n\t\t// TODO:\r\n\r\n\t\t// extern void TF_OperationGetAttrInt (TF_Operation *oper, const char *attr_name, int64_t *value, TF_Status *status);\r\n\t\t[DllImport (NativeBinding.TensorFlowLibrary)]",
+      "StartLine": 2264,
+      "EndLine": 2270
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "TensorFlowSharp\\Tensorflow.cs",
+      "Line": 2272,
+      "Text": "",
+      "Context": "\t\t// extern void TF_OperationGetAttrInt (TF_Operation *oper, const char *attr_name, int64_t *value, TF_Status *status);\r\n\t\t[DllImport (NativeBinding.TensorFlowLibrary)]\r\n\t\tstatic extern unsafe void TF_OperationGetAttrInt (TF_Operation oper, string attr_name, long* value, TF_Status status);\r\n\t\t// TODO:\r\n\r\n\t\t// extern void TF_OperationGetAttrIntList (TF_Operation *oper, const char *attr_name, int64_t *values, int max_values, TF_Status *status);\r\n\t\t[DllImport (NativeBinding.TensorFlowLibrary)]",
+      "StartLine": 2269,
+      "EndLine": 2275
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "TensorFlowSharp\\Tensorflow.cs",
+      "Line": 2277,
+      "Text": "",
+      "Context": "\t\t// extern void TF_OperationGetAttrIntList (TF_Operation *oper, const char *attr_name, int64_t *values, int max_values, TF_Status *status);\r\n\t\t[DllImport (NativeBinding.TensorFlowLibrary)]\r\n\t\tstatic extern unsafe void TF_OperationGetAttrIntList (TF_Operation oper, string attr_name, long* values, int max_values, TF_Status status);\r\n\t\t// TODO:\r\n\r\n\t\t// extern void TF_OperationGetAttrFloat (TF_Operation *oper, const char *attr_name, float *value, TF_Status *status);\r\n\t\t[DllImport (NativeBinding.TensorFlowLibrary)]",
+      "StartLine": 2274,
+      "EndLine": 2280
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "TensorFlowSharp\\Tensorflow.cs",
+      "Line": 2282,
+      "Text": "",
+      "Context": "\t\t// extern void TF_OperationGetAttrFloat (TF_Operation *oper, const char *attr_name, float *value, TF_Status *status);\r\n\t\t[DllImport (NativeBinding.TensorFlowLibrary)]\r\n\t\tstatic extern unsafe void TF_OperationGetAttrFloat (TF_Operation oper, string attr_name, float* value, TF_Status status);\r\n\t\t// TODO:\r\n\r\n\t\t// extern void TF_OperationGetAttrFloatList (TF_Operation *oper, const char *attr_name, float *values, int max_values, TF_Status *status);\r\n\t\t[DllImport (NativeBinding.TensorFlowLibrary)]",
+      "StartLine": 2279,
+      "EndLine": 2285
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "TensorFlowSharp\\Tensorflow.cs",
+      "Line": 2287,
+      "Text": "",
+      "Context": "\t\t// extern void TF_OperationGetAttrFloatList (TF_Operation *oper, const char *attr_name, float *values, int max_values, TF_Status *status);\r\n\t\t[DllImport (NativeBinding.TensorFlowLibrary)]\r\n\t\tstatic extern unsafe void TF_OperationGetAttrFloatList (TF_Operation oper, string attr_name, float* values, int max_values, TF_Status status);\r\n\t\t// TODO:\r\n\r\n\t\t// extern void TF_OperationGetAttrBool (TF_Operation *oper, const char *attr_name, unsigned char *value, TF_Status *status);\r\n\t\t[DllImport (NativeBinding.TensorFlowLibrary)]",
+      "StartLine": 2284,
+      "EndLine": 2290
+    },
+    {
+      "Id": 19,
+      "Type": "TODO",
+      "File": "TensorFlowSharp\\Tensorflow.cs",
+      "Line": 2292,
+      "Text": "",
+      "Context": "\t\t// extern void TF_OperationGetAttrBool (TF_Operation *oper, const char *attr_name, unsigned char *value, TF_Status *status);\r\n\t\t[DllImport (NativeBinding.TensorFlowLibrary)]\r\n\t\tstatic extern unsafe void TF_OperationGetAttrBool (TF_Operation oper, string attr_name, byte* value, TF_Status status);\r\n\t\t// TODO:\r\n\r\n\t\t// extern void TF_OperationGetAttrBoolList (TF_Operation *oper, const char *attr_name, unsigned char *values, int max_values, TF_Status *status);\r\n\t\t[DllImport (NativeBinding.TensorFlowLibrary)]",
+      "StartLine": 2289,
+      "EndLine": 2295
+    },
+    {
+      "Id": 20,
+      "Type": "TODO",
+      "File": "TensorFlowSharp\\Tensorflow.cs",
+      "Line": 2297,
+      "Text": "",
+      "Context": "\t\t// extern void TF_OperationGetAttrBoolList (TF_Operation *oper, const char *attr_name, unsigned char *values, int max_values, TF_Status *status);\r\n\t\t[DllImport (NativeBinding.TensorFlowLibrary)]\r\n\t\tstatic extern unsafe void TF_OperationGetAttrBoolList (TF_Operation oper, string attr_name, byte* values, int max_values, TF_Status status);\r\n\t\t// TODO:\r\n\r\n\t\t// extern void TF_OperationGetAttrType (TF_Operation *oper, const char *attr_name, TF_DataType *value, TF_Status *status);\r\n\t\t[DllImport (NativeBinding.TensorFlowLibrary)]",
+      "StartLine": 2294,
+      "EndLine": 2300
+    },
+    {
+      "Id": 21,
+      "Type": "TODO",
+      "File": "TensorFlowSharp\\Tensorflow.cs",
+      "Line": 2321,
+      "Text": "",
+      "Context": "\t\t// extern void TF_OperationGetAttrTypeList (TF_Operation *oper, const char *attr_name, TF_DataType *values, int max_values, TF_Status *status);\r\n\t\t[DllImport (NativeBinding.TensorFlowLibrary)]\r\n\t\tstatic extern unsafe void TF_OperationGetAttrTypeList (TF_Operation oper, string attr_name, TFDataType* values, int max_values, TF_Status status);\r\n\t\t// TODO:\r\n\r\n\t\t// extern void TF_OperationGetAttrShape (TF_Operation *oper, const char *attr_name, int64_t *value, int num_dims, TF_Status *status);\r\n\t\t[DllImport (NativeBinding.TensorFlowLibrary)]",
+      "StartLine": 2318,
+      "EndLine": 2324
+    },
+    {
+      "Id": 22,
+      "Type": "TODO",
+      "File": "TensorFlowSharp\\Tensorflow.cs",
+      "Line": 2348,
+      "Text": "",
+      "Context": "\t\t// extern void TF_OperationGetAttrShapeList (TF_Operation *oper, const char *attr_name, int64_t **dims, int *num_dims, int num_shapes, int64_t *storage, int storage_size, TF_Status *status);\r\n\t\t[DllImport (NativeBinding.TensorFlowLibrary)]\r\n\t\tstatic extern unsafe void TF_OperationGetAttrShapeList (TF_Operation oper, string attr_name, long** dims, int* num_dims, int num_shapes, long* storage, int storage_size, TF_Status status);\r\n\t\t// TODO:\r\n\r\n\t\t// extern void TF_OperationGetAttrTensorShapeProto (TF_Operation *oper, const char *attr_name, TF_Buffer *value, TF_Status *status);\r\n\t\t[DllImport (NativeBinding.TensorFlowLibrary)]",
+      "StartLine": 2345,
+      "EndLine": 2351
+    },
+    {
+      "Id": 23,
+      "Type": "TODO",
+      "File": "TensorFlowSharp\\Tensorflow.cs",
+      "Line": 2353,
+      "Text": "",
+      "Context": "\t\t// extern void TF_OperationGetAttrTensorShapeProto (TF_Operation *oper, const char *attr_name, TF_Buffer *value, TF_Status *status);\r\n\t\t[DllImport (NativeBinding.TensorFlowLibrary)]\r\n\t\tstatic extern unsafe void TF_OperationGetAttrTensorShapeProto (TF_Operation oper, string attr_name, LLBuffer* value, TF_Status status);\r\n\t\t// TODO:\r\n\r\n\t\t// extern void TF_OperationGetAttrTensorShapeProtoList (TF_Operation *oper, const char *attr_name, TF_Buffer **values, int max_values, TF_Status *status);\r\n\t\t[DllImport (NativeBinding.TensorFlowLibrary)]",
+      "StartLine": 2350,
+      "EndLine": 2356
+    },
+    {
+      "Id": 24,
+      "Type": "TODO",
+      "File": "TensorFlowSharp\\Tensorflow.cs",
+      "Line": 2358,
+      "Text": "",
+      "Context": "\t\t// extern void TF_OperationGetAttrTensorShapeProtoList (TF_Operation *oper, const char *attr_name, TF_Buffer **values, int max_values, TF_Status *status);\r\n\t\t[DllImport (NativeBinding.TensorFlowLibrary)]\r\n\t\tstatic extern unsafe void TF_OperationGetAttrTensorShapeProtoList (TF_Operation oper, string attr_name, LLBuffer** values, int max_values, TF_Status status);\r\n\t\t// TODO:\r\n\r\n\t\t// extern void TF_OperationGetAttrTensor (TF_Operation *oper, const char *attr_name, TF_Tensor **value, TF_Status *status);\r\n\t\t[DllImport (NativeBinding.TensorFlowLibrary)]",
+      "StartLine": 2355,
+      "EndLine": 2361
+    },
+    {
+      "Id": 25,
+      "Type": "TODO",
+      "File": "TensorFlowSharp\\Tensorflow.cs",
+      "Line": 2363,
+      "Text": "",
+      "Context": "\t\t// extern void TF_OperationGetAttrTensor (TF_Operation *oper, const char *attr_name, TF_Tensor **value, TF_Status *status);\r\n\t\t[DllImport (NativeBinding.TensorFlowLibrary)]\r\n\t\tstatic extern unsafe void TF_OperationGetAttrTensor (TF_Operation oper, string attr_name, TF_Tensor* value, TF_Status status);\r\n\t\t// TODO:\r\n\r\n\t\t// extern void TF_OperationGetAttrTensorList (TF_Operation *oper, const char *attr_name, TF_Tensor **values, int max_values, TF_Status *status);\r\n\t\t[DllImport (NativeBinding.TensorFlowLibrary)]",
+      "StartLine": 2360,
+      "EndLine": 2366
+    },
+    {
+      "Id": 26,
+      "Type": "TODO",
+      "File": "TensorFlowSharp\\Tensorflow.cs",
+      "Line": 2368,
+      "Text": "",
+      "Context": "\t\t// extern void TF_OperationGetAttrTensorList (TF_Operation *oper, const char *attr_name, TF_Tensor **values, int max_values, TF_Status *status);\r\n\t\t[DllImport (NativeBinding.TensorFlowLibrary)]\r\n\t\tstatic extern unsafe void TF_OperationGetAttrTensorList (TF_Operation oper, string attr_name, TF_Tensor* values, int max_values, TF_Status status);\r\n\t\t// TODO:\r\n\r\n\t\t// extern void TF_OperationGetAttrValueProto (TF_Operation *oper, const char *attr_name, TF_Buffer *output_attr_value, TF_Status *status);\r\n\t\t[DllImport (NativeBinding.TensorFlowLibrary)]",
+      "StartLine": 2365,
+      "EndLine": 2371
+    },
+    {
+      "Id": 27,
+      "Type": "TODO",
+      "File": "TensorFlowSharp\\Tensorflow.cs",
+      "Line": 2373,
+      "Text": "",
+      "Context": "\t\t// extern void TF_OperationGetAttrValueProto (TF_Operation *oper, const char *attr_name, TF_Buffer *output_attr_value, TF_Status *status);\r\n\t\t[DllImport (NativeBinding.TensorFlowLibrary)]\r\n\t\tstatic extern unsafe void TF_OperationGetAttrValueProto (TF_Operation oper, string attr_name, LLBuffer* output_attr_value, TF_Status status);\r\n\t\t// TODO:\r\n\r\n\r\n\t\t// extern void TF_OperationToNodeDef (TF_Operation *oper, TF_Buffer *output_node_def, TF_Status *status);",
+      "StartLine": 2370,
+      "EndLine": 2376
+    },
+    {
+      "Id": 28,
+      "Type": "TODO",
+      "File": "TensorFlowSharp\\Ops\\RandomOps.cs",
+      "Line": 9,
+      "Text": "need an overload that allows minval/maxval to be float16, float32, float64, bfloat16, int32, int64",
+      "Context": "//\r\n// This is a port of the Python code in tensorflow\r\n//\r\n// TODO: need an overload that allows minval/maxval to be float16, float32, float64, bfloat16, int32, int64\r\n// Or perhaps TFTensor overload.\r\n//\r\n// Some of our operations only take doubles, they should either take tensors, or objects that can be ",
+      "StartLine": 6,
+      "EndLine": 12
+    }
+  ]
+}

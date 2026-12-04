@@ -1,0 +1,155 @@
+{
+  "Project": "TumblThreeApp/TumblThree",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "lib\\RateLimiter\\RateLimiter\\SmoothRateLimiter.cs",
+      "Line": 228,
+      "Text": "(cpovirk): Figure out a good name for this variable.",
+      "Context": "                if (availablePermitsAboveThreshold \u003E 0.0)\r\n                {\r\n                    double permitsAboveThresholdToTake = Math.Min(availablePermitsAboveThreshold, permitsToTake);\r\n                    // TODO(cpovirk): Figure out a good name for this variable.\r\n                    double length = PermitsToTime(availablePermitsAboveThreshold)\r\n                            \u002B PermitsToTime(availablePermitsAboveThreshold - permitsAboveThresholdToTake);\r\n                    micros = (long)(permitsAboveThresholdToTake * length / 2.0);",
+      "StartLine": 225,
+      "EndLine": 231
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "src\\TumblThree\\TumblThree.Applications\\Controllers\\ManagerController.cs",
+      "Line": 230,
+      "Text": "Methods have side effects!",
+      "Context": "        {\r\n            try\r\n            {\r\n                // TODO: Methods have side effects!\r\n                // They remove blogs from the blog manager.\r\n                await _managerService.BeforeDatabaseAdding();\r\n                await LoadLibraryAsync();",
+      "StartLine": 227,
+      "EndLine": 233
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "src\\TumblThree\\TumblThree.Applications\\Controllers\\ManagerController.cs",
+      "Line": 289,
+      "Text": "Refactor and extract blog loading.",
+      "Context": "            Logger.Verbose(\u0022ManagerController.LoadLibrary:End\u0022);\r\n        }\r\n\r\n        //TODO: Refactor and extract blog loading.\r\n        private Task\u003CIReadOnlyList\u003CIBlog\u003E\u003E GetIBlogsAsync(string directory) =\u003E Task.Run(() =\u003E GetIBlogsCore(directory));\r\n\r\n        private IReadOnlyList\u003CIBlog\u003E GetIBlogsCore(string directory)",
+      "StartLine": 286,
+      "EndLine": 292
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "src\\TumblThree\\TumblThree.Applications\\Controllers\\ManagerController.cs",
+      "Line": 307,
+      "Text": "Refactor",
+      "Context": "                fileName =\u003E supportedFileTypes.Any(fileName.Contains) \u0026\u0026\r\n                            !fileName.Contains(\u0022_files\u0022)))\r\n            {\r\n                //TODO: Refactor\r\n                IBlog blog = null;\r\n                try\r\n                {",
+      "StartLine": 304,
+      "EndLine": 310
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "src\\TumblThree\\TumblThree.Applications\\Controllers\\ManagerController.cs",
+      "Line": 510,
+      "Text": "Refactor",
+      "Context": "                fileName =\u003E supportedFileTypes.Any(fileName.Contains) \u0026\u0026\r\n                            fileName.Contains(\u0022_files\u0022)))\r\n            {\r\n                //TODO: Refactor\r\n                try\r\n                {\r\n                    IFiles database = Files.Load(filename, _shellService.Settings.BufferSizeIO, isArchive);",
+      "StartLine": 507,
+      "EndLine": 513
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "src\\TumblThree\\TumblThree.Applications\\Crawler\\AbstractCrawler.cs",
+      "Line": 67,
+      "Text": "Find a better way for this construct",
+      "Context": "            Downloader = downloader;\r\n            Progress = progress;\r\n            Pt = pt;\r\n            // TODO: Find a better way for this construct\r\n            InterruptionTokenSource = new CancellationTokenSource();\r\n            LinkedTokenSource = CancellationTokenSource.CreateLinkedTokenSource(ct, InterruptionTokenSource.Token);\r\n            Ct = LinkedTokenSource.Token;",
+      "StartLine": 64,
+      "EndLine": 70
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "src\\TumblThree\\TumblThree.Applications\\Crawler\\TumblrCommunityCrawler.cs",
+      "Line": 392,
+      "Text": "if (json is null) throw new Exception(\u0022\u0022);",
+      "Context": "        {\r\n            var json = ExtractJson(document);\r\n\r\n            //TODO: if (json is null) throw new Exception(\u0022\u0022);\r\n\r\n            result = JsonConvert.DeserializeObject\u003CExpandoObject\u003E(json, new JsonSerializerSettings() { Converters = { new ExpandoObjectConverter() } });\r\n",
+      "StartLine": 389,
+      "EndLine": 395
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "src\\TumblThree\\TumblThree.Applications\\Crawler\\TumblrHiddenCrawler.cs",
+      "Line": 385,
+      "Text": "if (json is null) throw new Exception(\u0022\u0022);",
+      "Context": "        {\r\n            var json = ExtractJson(document);\r\n\r\n            //TODO: if (json is null) throw new Exception(\u0022\u0022);\r\n\r\n            result = JsonConvert.DeserializeObject\u003CExpandoObject\u003E(json, new JsonSerializerSettings() { Converters = { new ExpandoObjectConverter() } });\r\n",
+      "StartLine": 382,
+      "EndLine": 388
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "src\\TumblThree\\TumblThree.Applications\\Downloader\\AbstractDownloader.cs",
+      "Line": 303,
+      "Text": "Is this even right?",
+      "Context": "                System.Diagnostics.Debug.WriteLine(e.ToString());\r\n            }\r\n\r\n            // TODO: Is this even right?\r\n            try\r\n            {\r\n                await Task.WhenAll(trackedTasks);",
+      "StartLine": 300,
+      "EndLine": 306
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "src\\TumblThree\\TumblThree.Applications\\Downloader\\AbstractDownloader.cs",
+      "Line": 343,
+      "Text": "Refactor, should be polymorphism",
+      "Context": "\r\n        private async Task DownloadPostCoreAsync(TumblrPost downloadItem)\r\n        {\r\n            // TODO: Refactor, should be polymorphism\r\n            if (downloadItem.PostType == PostType.Binary)\r\n            {\r\n                await DownloadBinaryPostAsync(downloadItem);",
+      "StartLine": 340,
+      "EndLine": 346
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "src\\TumblThree\\TumblThree.Applications\\Downloader\\AbstractDownloader.cs",
+      "Line": 414,
+      "Text": "Refactor",
+      "Context": "                SetFileDate(fileLocation, postDate);\r\n                UpdateBlogDB(downloadItem.DbType);\r\n\r\n                //TODO: Refactor\r\n                if (!shellService.Settings.EnablePreview)\r\n                {\r\n                    return true;",
+      "StartLine": 411,
+      "EndLine": 417
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "src\\TumblThree\\TumblThree.Applications\\Downloader\\FileDownloader.cs",
+      "Line": 33,
+      "Text": "Needs a complete rewrite. Also a append/cache function for resuming incomplete files on the disk.",
+      "Context": "\r\n        public event EventHandler\u003CDownloadProgressChangedEventArgs\u003E ProgressChanged;\r\n\r\n        // TODO: Needs a complete rewrite. Also a append/cache function for resuming incomplete files on the disk.\r\n        // Should be in separated class with support for events for downloadspeed, is resumable file?, etc.\r\n        // Should check if file is complete, else it will trigger an WebException -- 416 requested range not satisfiable at every request\r\n        public async Task\u003C(bool result, string destinationPath)\u003E DownloadFileWithResumeAsync(string url, string destinationPath)",
+      "StartLine": 30,
+      "EndLine": 36
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "src\\TumblThree\\TumblThree.Applications\\Services\\LogService.cs",
+      "Line": 190,
+      "Text": "Error handling",
+      "Context": "            var osVersionInfo = new NativeMethods.OSVERSIONINFOEX { OSVersionInfoSize = Marshal.SizeOf(typeof(NativeMethods.OSVERSIONINFOEX)) };\r\n            if (NativeMethods.RtlGetVersion(ref osVersionInfo) != 0)\r\n            {\r\n                // TODO: Error handling\r\n            }\r\n\r\n            int ubr = 0;",
+      "StartLine": 187,
+      "EndLine": 193
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "src\\TumblThree\\TumblThree.Applications\\Services\\WebRequestFactory.cs",
+      "Line": 49,
+      "Text": "Use HttpClient instead?",
+      "Context": "            // Timeouts don\u0027t work with GetResponseAsync() as it internally uses BeginGetResponse.\r\n            // See docs: https://msdn.microsoft.com/en-us/library/system.net.httpwebrequest.timeout(v=vs.110).aspx\r\n            // Quote: The Timeout property has no effect on asynchronous requests made with the BeginGetResponse or BeginGetRequestStream method.\r\n            // TODO: Use HttpClient instead?\r\n\r\n            request.ReadWriteTimeout = settings.TimeOut * 1000;\r\n            request.Timeout = settings.TimeOut * 1000;",
+      "StartLine": 46,
+      "EndLine": 52
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "src\\TumblThree\\TumblThree.Domain\\Models\\BlogFactory.cs",
+      "Line": 106,
+      "Text": "Refactor out.",
+      "Context": "            throw new ArgumentException(\u0022Website is not supported!\u0022, nameof(blogUrl));\r\n        }\r\n\r\n        //TODO: Refactor out.\r\n        private string CreateTumblrUrlFromTumbex(string blogUrl)\r\n        {\r\n            Match match = tumbexRegex.Match(blogUrl);",
+      "StartLine": 103,
+      "EndLine": 109
+    }
+  ]
+}

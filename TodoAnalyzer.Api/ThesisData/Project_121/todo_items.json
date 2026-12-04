@@ -1,0 +1,285 @@
+{
+  "Project": "3F/DllExport",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "src\\DllExport\\Activator\\ExportTaskImplementation.cs",
+      "Line": 442,
+      "Text": "redundant cfg",
+      "Context": "            ValidateLibToolPath();\r\n            bool flag = ValidateFrameworkPath() \u0026 ValidateSdkPath();\r\n\r\n            // TODO: redundant cfg\r\n            if(!string.IsNullOrEmpty(CpuType) \u0026\u0026 \r\n                (string.IsNullOrEmpty(Platform) || string.Equals(Platform, \u0022anycpu\u0022, StringComparison.OrdinalIgnoreCase)))\r\n            {",
+      "StartLine": 439,
+      "EndLine": 445
+    },
+    {
+      "Id": 2,
+      "Type": "FIXME",
+      "File": "src\\DllExport\\Activator\\ExportTaskImplementation.cs",
+      "Line": 688,
+      "Text": "two different places (see ILAsm.RunCore) for the same thing ! be careful",
+      "Context": "            }\r\n        }\r\n\r\n        // FIXME: two different places (see ILAsm.RunCore) for the same thing ! be careful\r\n        private bool ValidateFrameworkPath()\r\n        {\r\n            string foundPath;",
+      "StartLine": 685,
+      "EndLine": 691
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "src\\DllExport\\Activator\\ExportTaskImplementation.cs",
+      "Line": 766,
+      "Text": "",
+      "Context": "                return false;\r\n            }\r\n\r\n            // TODO\r\n            if(!(tfmVersion \u003E= _VersionUsingToolLocationHelper))\r\n            {\r\n                return false;",
+      "StartLine": 763,
+      "EndLine": 769
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "src\\DllExport\\Activator\\ExportTaskImplementation.cs",
+      "Line": 787,
+      "Text": "",
+      "Context": "            \u0022netcoreapp\u0022 =\u003E TfmIdentifier.NETCoreApp,\r\n            \u0022netstandard\u0022 =\u003E TfmIdentifier.NETStandard,\r\n            null or \u0022\u0022 or \u0022netframework\u0022 =\u003E TfmIdentifier.NETFramework,\r\n            _ =\u003E TfmIdentifier.NETFramework, //TODO\r\n        };\r\n\r\n        // FIXME: two different places (see IlDasm.Run) for the same thing ! be careful",
+      "StartLine": 784,
+      "EndLine": 790
+    },
+    {
+      "Id": 5,
+      "Type": "FIXME",
+      "File": "src\\DllExport\\Activator\\ExportTaskImplementation.cs",
+      "Line": 790,
+      "Text": "two different places (see IlDasm.Run) for the same thing ! be careful",
+      "Context": "            _ =\u003E TfmIdentifier.NETFramework, //TODO\r\n        };\r\n\r\n        // FIXME: two different places (see IlDasm.Run) for the same thing ! be careful\r\n        private bool ValidateSdkPath()\r\n        {\r\n            if(!IsILAsmDefault) return true;",
+      "StartLine": 787,
+      "EndLine": 793
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "src\\DllExport\\Activator\\ExportTaskImplementation.cs",
+      "Line": 810,
+      "Text": "for something like this - Path.GetFullPath(\u0022*Undefined*\\\\..\\\\path\u0022) it will return absolute path to current folder \u002B level up instead of exception.",
+      "Context": "                return false;\r\n            }\r\n            //return !propertyValue.Contains(\u0022*Undefined*\u0022); // *Undefined*\\path1;C:\\path2 ...\r\n            //TODO: for something like this - Path.GetFullPath(\u0022*Undefined*\\\\..\\\\path\u0022) it will return absolute path to current folder \u002B level up instead of exception.\r\n            return !propertyValue.Trim().Equals(\u0022*Undefined*\u0022, StringComparison.InvariantCulture);\r\n        }\r\n",
+      "StartLine": 807,
+      "EndLine": 813
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "src\\DllExport\\Core\\ExportedClass.cs",
+      "Line": 74,
+      "Text": "To get from zero index - it was in original code, as getting of first exported method.",
+      "Context": "\r\n        /// \u003Csummary\u003E\r\n        /// \r\n        /// TODO: To get from zero index - it was in original code, as getting of first exported method.\r\n        ///       However, to solve problem https://github.com/3F/DllExport/issues/10 I also added the \u0060ExportName\u0060 instead of \u0060MemberName\u0060 in AssemblyExports.cs\r\n        ///       And I left it \u0027as is\u0027, but the good way to provide information about arguments, i.e.:\r\n        ///       ~ \u0027Print\u0027(int32 \u0027a\u0027) cil managed   -\u003E .export [0] as \u0027Print1\u0027",
+      "StartLine": 71,
+      "EndLine": 77
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "src\\DllExport\\Core\\IDllExportNotifier.cs",
+      "Line": 48,
+      "Text": "An original source code uses an integer values to encode \u0060severity\u0060 arg; so ... either use related temp wrappers or migrate to enum asap",
+      "Context": "        /// \u003Cparam name=\u0022message\u0022\u003E\u003C/param\u003E\r\n        /// \u003Cparam name=\u0022values\u0022\u003E\u003C/param\u003E\r\n        /// \u003Cremarks\u003E\r\n        /// TODO: An original source code uses an integer values to encode \u0060severity\u0060 arg; so ... either use related temp wrappers or migrate to enum asap\r\n        /// \u003C/remarks\u003E\r\n        void Notify(int severity, string code, string fileName, SourceCodePosition? startPosition, SourceCodePosition? endPosition, string message, params object[] values);\r\n",
+      "StartLine": 45,
+      "EndLine": 51
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "src\\DllExport\\NSBin\\Rmod.cs",
+      "Line": 251,
+      "Text": "we can use ddNSi data, but do not forget about different methods - Cecil \u0026 Direct-mod",
+      "Context": "        {\r\n            string raw = $\u0022{dll}.raw\u0022;\r\n\r\n            // TODO: we can use ddNSi data, but do not forget about different methods - Cecil \u0026 Direct-mod\r\n            if(!File.Exists(raw)) {\r\n                File.Copy(dll, raw); //raw library before modifying - after installation or restoring\r\n            }",
+      "StartLine": 248,
+      "EndLine": 254
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "src\\DllExport\\Wizard\\ActionType.cs",
+      "Line": 57,
+      "Text": "Currently is equal to the Update action.",
+      "Context": "\r\n        /// \u003Csummary\u003E\r\n        /// Aggregates an Update action with additions for upgrading.\r\n        /// TODO: Currently is equal to the Update action.\r\n        /// \u003C/summary\u003E\r\n        Upgrade = Update,\r\n",
+      "StartLine": 54,
+      "EndLine": 60
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "src\\DllExport\\Wizard\\ActionType.cs",
+      "Line": 63,
+      "Text": "",
+      "Context": "\r\n        /// \u003Csummary\u003E\r\n        /// To list projects and their statuses. As plain text data.\r\n        /// TODO:\r\n        /// \u003C/summary\u003E\r\n        //ListPlain\r\n    }",
+      "StartLine": 60,
+      "EndLine": 66
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "src\\DllExport\\Wizard\\DxpIsolatedEnv.cs",
+      "Line": 17,
+      "Text": "MvsSln core",
+      "Context": "{\r\n    /// \u003Csummary\u003E\r\n    /// Isolates problems like this: https://github.com/3F/DllExport/issues/56\r\n    /// TODO: MvsSln core\r\n    /// \r\n    /// About possible incorrect Sdk-based project types:\r\n    /// https://github.com/3F/DllExport/pull/123",
+      "StartLine": 14,
+      "EndLine": 20
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "src\\DllExport\\Wizard\\IProject.cs",
+      "Line": 27,
+      "Text": "because of DxpIsolatedEnv. See details there.",
+      "Context": "\r\n        /// \u003Csummary\u003E\r\n        /// Message if an internal error occurred, otherwise null value.\r\n        /// TODO: because of DxpIsolatedEnv. See details there.\r\n        /// \u003C/summary\u003E\r\n        string InternalError { get; }\r\n",
+      "StartLine": 24,
+      "EndLine": 30
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "src\\DllExport\\Wizard\\Project.cs",
+      "Line": 458,
+      "Text": "id for our group",
+      "Context": "            UninstallGears(hardReset);\r\n\r\n            if(hardReset) {\r\n                XProject.RemoveProperties(ConfigProperties.Keys.ToArray()); //TODO: id for our group\r\n                ConfigProperties.Clear();\r\n            }\r\n",
+      "StartLine": 455,
+      "EndLine": 461
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "src\\DllExport\\Wizard\\UserConfig.cs",
+      "Line": 35,
+      "Text": "",
+      "Context": "        /// \u003C/summary\u003E\r\n        public const string METALIB_NAME = \u0022DllExport.dll\u0022;\r\n\r\n        //TODO: \r\n        internal const string MGR_NAME = \u0022DllExport\u0022;\r\n        internal const string MGR_FILE = MGR_NAME \u002B \u0022.bat\u0022;\r\n        internal const string PKG_ID = \u0022DllExport\u0022;",
+      "StartLine": 32,
+      "EndLine": 38
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "src\\DllExport\\Wizard\\UserConfig.cs",
+      "Line": 310,
+      "Text": "",
+      "Context": "                return null;\r\n            }\r\n\r\n            //TODO: \r\n            return \u0022...\u0022;\r\n        }\r\n",
+      "StartLine": 307,
+      "EndLine": 313
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "src\\DllExport\\Core\\Parsing\\ILAsm.cs",
+      "Line": 90,
+      "Text": "\u0022.  res\u0022 o_O",
+      "Context": "            StringBuilder resource = new(100);\r\n            foreach(string rfile in Directory.GetFiles(TempDirectory, \u0022*.res\u0022))\r\n            {\r\n                // TODO: \u0022.  res\u0022 o_O\r\n                if(string.Equals(Path.GetExtension(rfile)?.Trim(\u0027.\u0027), \u0022res\u0022, StringComparison.OrdinalIgnoreCase))\r\n                {\r\n                    resource.Append($\u0022 \\\u0022/resource={rfile}\\\u0022 \u0022);",
+      "StartLine": 87,
+      "EndLine": 93
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "src\\DllExport\\Core\\Parsing\\IlParser.cs",
+      "Line": 99,
+      "Text": "",
+      "Context": "            using IDisposable _ = GetNotifier().CreateContextName(context: this, Resources.ParseILContextName);\r\n            \r\n            Dictionary\u003CParserState, IParserStateAction\u003E actionsByState = ParserStateAction.GetActionsByState(this);\r\n            List\u003Cstring\u003E lines = new(1_000_000); // TODO: \r\n\r\n            ParserStateValues state = new(cpu, lines) { State = ParserState.Normal };\r\n            Stopwatch stopwatch = Stopwatch.StartNew();",
+      "StartLine": 96,
+      "EndLine": 102
+    },
+    {
+      "Id": 19,
+      "Type": "TODO",
+      "File": "src\\DllExport\\Core\\Problems\\AccessDenied.cs",
+      "Line": 71,
+      "Text": "",
+      "Context": "        /// \u003Creturns\u003Etrue if problem has been solved.\u003C/returns\u003E\r\n        public virtual bool TryToSolve()\r\n        {\r\n            // TODO:\r\n            return false;\r\n        }\r\n",
+      "StartLine": 68,
+      "EndLine": 74
+    },
+    {
+      "Id": 20,
+      "Type": "TODO",
+      "File": "src\\DllExport\\Wizard\\Gears\\PostProcGear.cs",
+      "Line": 45,
+      "Text": "",
+      "Context": "\r\n            if((type \u0026 CmdType.Custom) == CmdType.Custom)\r\n            {\r\n                //TODO: \r\n                Log.send(this, $\u0022Post-Processing Custom type is not fully implemented: {type}\u0022, Message.Level.Warn);\r\n                return;\r\n            }",
+      "StartLine": 42,
+      "EndLine": 48
+    },
+    {
+      "Id": 21,
+      "Type": "TODO",
+      "File": "src\\DllExport\\Wizard\\Gears\\PreProcGear.cs",
+      "Line": 233,
+      "Text": "but for sdk-style it still can leave an empty \u003CPropertyGroup /\u003E due to msbuild bug",
+      "Context": "\r\n            if(pp.Parent.Children.Count \u003C= 1 \u0026\u0026 pp.Parent.Parent != null)\r\n            {\r\n                //TODO: but for sdk-style it still can leave an empty \u003CPropertyGroup /\u003E due to msbuild bug\r\n                pp.Parent.Parent.RemoveChild(pp.Parent);\r\n            }\r\n            else",
+      "StartLine": 230,
+      "EndLine": 236
+    },
+    {
+      "Id": 22,
+      "Type": "TODO",
+      "File": "src\\DllExport\\Wizard\\UI\\ConfiguratorForm.cs",
+      "Line": 407,
+      "Text": "to change processing of projectItems to this way",
+      "Context": "\r\n            preProcControl.Export(prj.Config.PreProc);\r\n            postProcControl.Export(prj.Config.PostProc);\r\n            //TODO: to change processing of projectItems to this way\r\n        }\r\n\r\n        private void UpdateRefAfter(IProject prj)",
+      "StartLine": 404,
+      "EndLine": 410
+    },
+    {
+      "Id": 23,
+      "Type": "TODO",
+      "File": "src\\DllExport\\Wizard\\UI\\ConfiguratorForm.cs",
+      "Line": 412,
+      "Text": "multiple controls are obsolete now because of new layout in 1.7\u002B",
+      "Context": "\r\n        private void UpdateRefAfter(IProject prj)\r\n        {\r\n            //TODO: multiple controls are obsolete now because of new layout in 1.7\u002B\r\n            projectItems.Suspend(() =\u003E projectItems.Set(prj));\r\n\r\n            preProcControl.Render(prj.Config.PreProc);",
+      "StartLine": 409,
+      "EndLine": 415
+    },
+    {
+      "Id": 24,
+      "Type": "TODO",
+      "File": "src\\DllExport\\Wizard\\UI\\ProjectFilter.cs",
+      "Line": 11,
+      "Text": "",
+      "Context": "namespace net.r_eg.DllExport.Wizard.UI\r\n{\r\n    /// \u003Csummary\u003E\r\n    /// TODO:\r\n    /// \u003C/summary\u003E\r\n    public struct ProjectFilter\r\n    {",
+      "StartLine": 8,
+      "EndLine": 14
+    },
+    {
+      "Id": 25,
+      "Type": "TODO",
+      "File": "src\\DllExport\\Core\\Parsing\\Actions\\DeleteExportAttributeParserAction.cs",
+      "Line": 84,
+      "Text": "see details in NextExportedMethod()",
+      "Context": "\r\n        private ExportedMethod GetExportedMethod(ParserStateValues state, ExportedClass exportedClass)\r\n        {\r\n            //TODO: see details in NextExportedMethod()\r\n            return exportedClass.NextExportedMethod(state.Method.Name);\r\n        }\r\n    }",
+      "StartLine": 81,
+      "EndLine": 87
+    },
+    {
+      "Id": 26,
+      "Type": "TODO",
+      "File": "src\\DllExport\\Wizard\\UI\\Controls\\PostProcControl.cs",
+      "Line": 29,
+      "Text": "implement logic",
+      "Context": "\r\n        public IEnumerable\u003Cstring\u003E ProcEnv =\u003E GetProcEnv();\r\n\r\n        //TODO: implement logic\r\n        //public string Cmd =\u003E txtPostProc.Text;\r\n        public string Cmd =\u003E string.Empty;\r\n",
+      "StartLine": 26,
+      "EndLine": 32
+    },
+    {
+      "Id": 27,
+      "Type": "TODO",
+      "File": "src\\DllExport\\Wizard\\UI\\Kit\\FilterLineControl.cs",
+      "Line": 35,
+      "Text": "ProjectFilter",
+      "Context": "\r\n        /// \u003Csummary\u003E\r\n        /// To get new project list after applying filter.\r\n        /// TODO: ProjectFilter\r\n        /// \u003C/summary\u003E\r\n        /// \u003Cparam name=\u0022filter\u0022\u003E\u003C/param\u003E\r\n        /// \u003Cparam name=\u0022projects\u0022\u003E\u003C/param\u003E",
+      "StartLine": 32,
+      "EndLine": 38
+    },
+    {
+      "Id": 28,
+      "Type": "TODO",
+      "File": "src\\DllExport\\Wizard\\UI\\Kit\\FilterLineControl.cs",
+      "Line": 94,
+      "Text": "ProjectFilter",
+      "Context": "\r\n        /// \u003Csummary\u003E\r\n        /// To apply filter via used render.\r\n        /// TODO: ProjectFilter\r\n        /// \u003C/summary\u003E\r\n        public void ApplyFilter()\r\n        {",
+      "StartLine": 91,
+      "EndLine": 97
+    }
+  ]
+}

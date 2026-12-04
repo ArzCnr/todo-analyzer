@@ -1,0 +1,395 @@
+{
+  "Project": "Group3r/Group3r",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "Group3r\\Group3rRunner.cs",
+      "Line": 79,
+      "Text": "exit nicely by returning to calling context.",
+      "Context": "                    Console.WriteLine(\u0022Emergency quit, dumped queue to console.\u0022);\r\n                }\r\n            }\r\n            // TODO: exit nicely by returning to calling context.\r\n        }\r\n\r\n        /**",
+      "StartLine": 76,
+      "EndLine": 82
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "Group3r\\Group3rRunner.cs",
+      "Line": 89,
+      "Text": "Implement option for output type when required.",
+      "Context": "         */\r\n        private void HandleForever(GrouperOptions options, GrouperMq mq)\r\n        {\r\n            // TODO: Implement option for output type when required. \r\n            IMessageProcessor processor = new CliMessageProcessor();\r\n\r\n            bool exit = false;",
+      "StartLine": 86,
+      "EndLine": 92
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "Group3r\\Group3rRunner.cs",
+      "Line": 130,
+      "Text": "these rules need to be removed and replaced with something better",
+      "Context": "                        new ConsoleWordHighlightingRule(\u0022{Yellow}\u0022, ConsoleOutputColor.Yellow, ConsoleOutputColor.White),\r\n                        new ConsoleWordHighlightingRule(\u0022{Green}\u0022, ConsoleOutputColor.Yellow, ConsoleOutputColor.White),\r\n                        /*\r\n                        // TODO: these rules need to be removed and replaced with something better\r\n                        new ConsoleWordHighlightingRule\r\n                        {\r\n                            CompileRegex = true,",
+      "StartLine": 127,
+      "EndLine": 133
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "Group3r\\GroupCon.cs",
+      "Line": 39,
+      "Text": "Clean up the timing.",
+      "Context": "\r\n        /**\r\n         * Summary: This is the main execution thread.\r\n         * TODO: Clean up the timing.\r\n         */\r\n        public void Execute()\r\n        {",
+      "StartLine": 36,
+      "EndLine": 42
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "Group3r\\GroupCon.cs",
+      "Line": 149,
+      "Text": "snafflers reporting and spinlock is prob better, copy it here.",
+      "Context": "            Mq.Trace(\u0022Enqueuing GPO Tasks\u0022);\r\n            EnqueueGpoTasks(ad);\r\n\r\n            // TODO: snafflers reporting and spinlock is prob better, copy it here.\r\n            while (!GpoTaskScheduler.Done())\r\n            {\r\n                //StatusUpdate();",
+      "StartLine": 146,
+      "EndLine": 152
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "Group3r\\GroupCon.cs",
+      "Line": 235,
+      "Text": "Handle exceptions properly here, rethrow fatal ones.",
+      "Context": "                        // Enqueue the output of the analysis for output with both the raw object and the pretty string if we\u0027re building one\r\n                        Mq.GpoResult(gpoResult, Options.Printer.OutputGpoResult(gpoResult));\r\n                    }\r\n                    // TODO: Handle exceptions properly here, rethrow fatal ones.\r\n                    catch (Exception e)\r\n                    {\r\n                        Mq.Error(\u0022Exception in scanning \u0022 \u002B gpo.Attributes.PathInSysvol);",
+      "StartLine": 232,
+      "EndLine": 238
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "Group3r\\GroupCon.cs",
+      "Line": 257,
+      "Text": "The should probably live somewhere else.",
+      "Context": "\r\n        /**\r\n         * Summary: Converts bytes to human readable string.\r\n         * TODO: The should probably live somewhere else.\r\n         */\r\n        private static String BytesToString(long byteCount)\r\n        {",
+      "StartLine": 254,
+      "EndLine": 260
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "Group3r\\Assessment\\FsAclAnalyser.cs",
+      "Line": 172,
+      "Text": "actually handle deny rights properly",
+      "Context": "                            // check if it\u0027s allow or deny\r\n                            if (simpleAce.ACEType == ACEType.Deny) { denyRight = true; }\r\n\r\n                            if (denyRight) { continue; } // TODO actually handle deny rights properly\r\n\r\n                            TrusteeOption match = new TrusteeOption();\r\n                            //see if the trustee is a users/group we know about.",
+      "StartLine": 169,
+      "EndLine": 175
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "Group3r\\Assessment\\PathAnalyser.cs",
+      "Line": 46,
+      "Text": "proper exception handling here",
+      "Context": "                }\r\n                catch (Exception e)\r\n                {\r\n                    //TODO proper exception handling here\r\n                    throw e;\r\n                }\r\n            }",
+      "StartLine": 43,
+      "EndLine": 49
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "Group3r\\Assessment\\PathAnalyser.cs",
+      "Line": 66,
+      "Text": "proper exception handling here",
+      "Context": "                }\r\n                catch (Exception e)\r\n                {\r\n                    //TODO proper exception handling here\r\n                    throw e;\r\n                }\r\n            }",
+      "StartLine": 63,
+      "EndLine": 69
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "Group3r\\Assessment\\SddlAnalyser.cs",
+      "Line": 72,
+      "Text": "actually simplify these? does it matter?",
+      "Context": "\r\n        public string[] SimplifyRights(string[] rights)\r\n        {\r\n            //TODO actually simplify these? does it matter?\r\n            return rights;\r\n        }\r\n        /*",
+      "StartLine": 69,
+      "EndLine": 75
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "Group3r\\Options\\OptionsParser.cs",
+      "Line": 12,
+      "Text": "Max thread settings are currently hardcoded and cmd args are no respected.",
+      "Context": "{\r\n    /**\r\n     * Summary: Static class to house cmd argument parsing into options.\r\n     * TODO: Max thread settings are currently hardcoded and cmd args are no respected.\r\n     */\r\n    public static class OptionsParser\r\n    {",
+      "StartLine": 9,
+      "EndLine": 15
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "Group3r\\Options\\OptionsParser.cs",
+      "Line": 59,
+      "Text": "avoid an exit like this, prefer to return to caller.",
+      "Context": "            if ((args.Contains(\u0022--help\u0022) || args.Contains(\u0022/?\u0022) || args.Contains(\u0022help\u0022) || args.Contains(\u0022-h\u0022) || args.Length == 0))\r\n            {\r\n                parser.ShowUsage();\r\n                // TODO: avoid an exit like this, prefer to return to caller.\r\n                return null;\r\n            }\r\n",
+      "StartLine": 56,
+      "EndLine": 62
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "LibSnaffle\\ActiveDirectory\\ActiveDirectory.cs",
+      "Line": 23,
+      "Text": "Users, computers etc if we want to?",
+      "Context": "    /// \u003C/summary\u003E\r\n    /// \u003Cremarks\u003E\r\n    /// \r\n    /// TODO: Users, computers etc if we want to?\r\n    /// \u003C/remarks\u003E\r\n    public class ActiveDirectory\r\n    {",
+      "StartLine": 20,
+      "EndLine": 26
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "LibSnaffle\\ActiveDirectory\\ActiveDirectory.cs",
+      "Line": 137,
+      "Text": "tidy up generic exception.",
+      "Context": "                _directorySearch = new DirectorySearch(TargetDomain, TargetDC);\r\n\r\n            }\r\n            // TODO: tidy up generic exception.\r\n            catch (Exception e)\r\n            {\r\n                throw new ActiveDirectoryException(\u0022Problem figuring out DirectoryContext and/or DCs, you might need to fix your DNS, or define manually with -d and/or -c.\u0022, e);",
+      "StartLine": 134,
+      "EndLine": 140
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "LibSnaffle\\ActiveDirectory\\ActiveDirectory.cs",
+      "Line": 202,
+      "Text": "move package enumeration to work more like link enumeration does",
+      "Context": "                {\r\n                    Mq.Error(\u0022Error Obtaining Packages from DC \u0022 \u002B TargetDC \u002B \u0022 \u0022 \u002B e.ToString());\r\n                }\r\n                // TODO move package enumeration to work more like link enumeration does\r\n\r\n                allDomainGpos.AddRange(gpos);\r\n",
+      "StartLine": 199,
+      "EndLine": 205
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "LibSnaffle\\Classifiers\\ArchiveClassifier.cs",
+      "Line": 10,
+      "Text": "VERY WORK IN PROGRESS",
+      "Context": "{\r\n    public class ArchiveClassifier : ClassifierBase\r\n    {\r\n        // TODO VERY WORK IN PROGRESS\r\n        public ArchiveClassifier(BlockingMq mq, ClassifierOptions options) : base(options, mq)\r\n        {\r\n",
+      "StartLine": 7,
+      "EndLine": 13
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "LibSnaffle\\Classifiers\\ContentClassifier.cs",
+      "Line": 161,
+      "Text": "",
+      "Context": "        }\r\n        public bool ByteMatch(byte[] fileBytes)\r\n        {\r\n            // TODO\r\n            throw new NotImplementedException(message: \u0022Haven\u0027t implemented byte-based content searching yet lol.\u0022);\r\n        }\r\n    }",
+      "StartLine": 158,
+      "EndLine": 164
+    },
+    {
+      "Id": 19,
+      "Type": "TODO",
+      "File": "LibSnaffle\\Classifiers\\FileClassifier.cs",
+      "Line": 115,
+      "Text": "concurrency uplift make this a new task on the poolq",
+      "Context": "                    }\r\n                case Constants.MatchAction.Relay:\r\n                    // bounce it on to the next ClassifierRule\r\n                    // TODO concurrency uplift make this a new task on the poolq\r\n                    try\r\n                    {\r\n                        //TODO this needs to iterate over all relay rules",
+      "StartLine": 112,
+      "EndLine": 118
+    },
+    {
+      "Id": 20,
+      "Type": "TODO",
+      "File": "LibSnaffle\\Classifiers\\FileClassifier.cs",
+      "Line": 118,
+      "Text": "this needs to iterate over all relay rules",
+      "Context": "                    // TODO concurrency uplift make this a new task on the poolq\r\n                    try\r\n                    {\r\n                        //TODO this needs to iterate over all relay rules\r\n                        ClassifierRule nextRule = AllRules.AllClassifierRules.Where(x =\u003E x.RuleName.Equals(classifierRule.RelayTarget)).FirstOrDefault();\r\n                        if (nextRule.EnumerationScope == Constants.EnumerationScope.ContentsEnumeration)\r\n                        {",
+      "StartLine": 115,
+      "EndLine": 121
+    },
+    {
+      "Id": 21,
+      "Type": "TODO",
+      "File": "LibSnaffle\\Classifiers\\FileClassifier.cs",
+      "Line": 140,
+      "Text": "FUUUUUCK",
+      "Context": "                case Constants.MatchAction.EnterArchive:\r\n                    // do a special looking inside archive files dance using\r\n                    // https://github.com/adamhathcock/sharpcompress\r\n                    // TODO FUUUUUCK\r\n                    throw new NotImplementedException(\u0022Haven\u0027t implemented walking dir structures inside archives. Prob needs pool queue.\u0022);\r\n                default:\r\n                    Mq.Error(\u0022You\u0027ve got a misconfigured file ClassifierRule named \u0022 \u002B classifierRule.RuleName \u002B \u0022.\u0022);",
+      "StartLine": 137,
+      "EndLine": 143
+    },
+    {
+      "Id": 22,
+      "Type": "TODO",
+      "File": "LibSnaffle\\Concurrency\\BlockingStaticTaskScheduler.cs",
+      "Line": 77,
+      "Text": "might be good to sleep here for a short time",
+      "Context": "                    taskFactory.StartNew(action, cancellationSource.Token);\r\n                }\r\n            }\r\n            // TODO: might be good to sleep here for a short time\r\n        }\r\n\r\n        /// \u003Csummary\u003E",
+      "StartLine": 74,
+      "EndLine": 80
+    },
+    {
+      "Id": 23,
+      "Type": "TODO",
+      "File": "LibSnaffle\\Concurrency\\BlockingStaticTaskScheduler.cs",
+      "Line": 112,
+      "Text": "might be good to sleep here for a short time",
+      "Context": "                    taskFactory.StartNew(action, qp, cancellationSource.Token);\r\n                }\r\n            }\r\n            // TODO: might be good to sleep here for a short time\r\n        }\r\n    }\r\n",
+      "StartLine": 109,
+      "EndLine": 115
+    },
+    {
+      "Id": 24,
+      "Type": "TODO",
+      "File": "LibSnaffle\\Logging\\Logging.cs",
+      "Line": 12,
+      "Text": "Could be improved to remove hardcoded values.",
+      "Context": "    /// Static methods for setting up the Nlog instance.\r\n    /// \u003C/summary\u003E\r\n    /// \u003Cremarks\u003E\r\n    /// TODO: Could be improved to remove hardcoded values.\r\n    /// \u003C/remarks\u003E\r\n    public class Logging\r\n    {",
+      "StartLine": 9,
+      "EndLine": 15
+    },
+    {
+      "Id": 25,
+      "Type": "TODO",
+      "File": "Group3r\\Assessment\\Analysers\\EnvVar.cs",
+      "Line": 12,
+      "Text": "- write analysis via textclassifier to look for creds etc",
+      "Context": "\r\n        public override SettingResult Analyse(AssessmentOptions assessmentOptions)\r\n        {\r\n            // TODO - write analysis via textclassifier to look for creds etc\r\n\r\n            /*\r\n            List\u003CGpoFinding\u003E findings = new List\u003CGpoFinding\u003E();",
+      "StartLine": 9,
+      "EndLine": 15
+    },
+    {
+      "Id": 26,
+      "Type": "TODO",
+      "File": "Group3r\\Assessment\\Analysers\\NtService.cs",
+      "Line": 40,
+      "Text": "actually handle deny rights properly",
+      "Context": "                    // check if it\u0027s allow or deny\r\n                    if (simpleAce.ACEType == ACEType.Deny) { denyRight = true; }\r\n\r\n                    if (denyRight) { continue; } // TODO actually handle deny rights properly\r\n\r\n                    TrusteeOption match = new TrusteeOption();\r\n                    //see if the trustee is a users/group we know about.",
+      "StartLine": 37,
+      "EndLine": 43
+    },
+    {
+      "Id": 27,
+      "Type": "TODO",
+      "File": "Group3r\\Assessment\\Analysers\\Registry.cs",
+      "Line": 46,
+      "Text": "do proper sid comparisons or something fuck",
+      "Context": "                    {\r\n                        if ((setting.ParsedKeySddl.Owner.Alias.Equals(trustee.DisplayName)) \u0026\u0026 (!trustee.HighPriv))\r\n                        {\r\n                            // TODO do proper sid comparisons or something fuck\r\n                            if ((int)MinTriage \u003C 3)\r\n                            {\r\n                                findings.Add(new GpoFinding()",
+      "StartLine": 43,
+      "EndLine": 49
+    },
+    {
+      "Id": 28,
+      "Type": "TODO",
+      "File": "Group3r\\Options\\AssessmentOptions\\PrivRights.cs",
+      "Line": 9,
+      "Text": "Reference https://docs.microsoft.com/en-us/windows/security/threat-protection/security-policy-settings/user-rights-assignment",
+      "Context": "    {\r\n        public void LoadPrivRights()\r\n        {\r\n            //TODO : Reference https://docs.microsoft.com/en-us/windows/security/threat-protection/security-policy-settings/user-rights-assignment\r\n            // to make these nicer for users\r\n\r\n            PrivRights = new List\u003CPrivRightOption\u003E()",
+      "StartLine": 6,
+      "EndLine": 12
+    },
+    {
+      "Id": 29,
+      "Type": "TODO",
+      "File": "Group3r\\View\\MessageProcessor\\CliMessageProcessor.cs",
+      "Line": 28,
+      "Text": "Inspecting the type of an instance created via the template",
+      "Context": "\r\n        /**\r\n         * Summary: Implementation of ProcessMessage which sends strings to a logger.\r\n         * TODO: Inspecting the type of an instance created via the template\r\n         * pattern to decide behaviour is not awesome. Probaly should do a better thing.\r\n         * Arguments: Group3rMessage containing the message from the queue, GroupCoreOptions for config options\r\n         * Returns: None",
+      "StartLine": 25,
+      "EndLine": 31
+    },
+    {
+      "Id": 30,
+      "Type": "TODO",
+      "File": "LibSnaffle\\ActiveDirectory\\Sysvol\\Sysvol.cs",
+      "Line": 211,
+      "Text": "Handle other file IO errors here.",
+      "Context": "                {\r\n                    gpos.Add(morphedGpo);\r\n                }\r\n                // TODO: Handle other file IO errors here.\r\n            }\r\n            return gpos;\r\n        }",
+      "StartLine": 208,
+      "EndLine": 214
+    },
+    {
+      "Id": 31,
+      "Type": "TODO",
+      "File": "LibSnaffle\\ActiveDirectory\\Sysvol\\SysvolHelper.cs",
+      "Line": 13,
+      "Text": "decouple from Mq?",
+      "Context": "     *          Connecting to and reading a Sysvol from file or network.\r\n     *          Throws a SysVolException if it fails to load. This should be handled by the caller.\r\n     *          Currently requires a BlockingMq for logging.\r\n     *          TODO: decouple from Mq?\r\n     */\r\n    public class SysvolHelper\r\n    {",
+      "StartLine": 10,
+      "EndLine": 16
+    },
+    {
+      "Id": 32,
+      "Type": "TODO",
+      "File": "LibSnaffle\\ActiveDirectory\\Sysvol\\SysvolHelper.cs",
+      "Line": 69,
+      "Text": "Check for other exceptions to catch when trying to load (esp online).",
+      "Context": "         * Summary: Loads sysvol given a path. Throws a SysVolException if it failes to load.\r\n         * Arguments: Path to sysvol, can be a file or UNC path\r\n         * Returns: Nothing, but exports Dirs and Files\r\n         * TODO: Check for other exceptions to catch when trying to load (esp online).\r\n         */\r\n        private bool ValidateSysvolPath(string sysvolPath)\r\n        {",
+      "StartLine": 66,
+      "EndLine": 72
+    },
+    {
+      "Id": 33,
+      "Type": "TODO",
+      "File": "LibSnaffle\\ActiveDirectory\\Sysvol\\SysvolHelper.cs",
+      "Line": 79,
+      "Text": "does Exists() do what we need it to to validate the path is legit?",
+      "Context": "            }\r\n            try\r\n            {\r\n                // TODO: does Exists() do what we need it to to validate the path is legit?\r\n                Directory.Exists(sysvolPath);\r\n            }\r\n            catch (DirectoryNotFoundException e)",
+      "StartLine": 76,
+      "EndLine": 82
+    },
+    {
+      "Id": 34,
+      "Type": "TODO",
+      "File": "LibSnaffle\\ActiveDirectory\\Users\\Trustee.cs",
+      "Line": 241,
+      "Text": "revise this list",
+      "Context": "\r\n            Dictionary\u003Cstring, string\u003E sidDict = new Dictionary\u003Cstring, string\u003E\r\n            {\r\n                // TODO revise this list\r\n                {\u0022S-1-0\u0022,\u0022\u0022}, //Null Authority\r\n                {\u0022S-1-0-0\u0022,\u0022\u0022}, //Nobody\r\n                {\u0022S-1-1\u0022,\u0022\u0022}, //World Authority",
+      "StartLine": 238,
+      "EndLine": 244
+    },
+    {
+      "Id": 35,
+      "Type": "TODO",
+      "File": "LibSnaffle\\Classifiers\\Rules\\FileContentRules.cs",
+      "Line": 477,
+      "Text": "LOL",
+      "Context": "                Triage = Constants.Triage.Red,\r\n                WordList = new List\u003Cstring\u003E()\r\n                {\r\n                    // TODO LOL\r\n                }\r\n            });\r\n            */",
+      "StartLine": 474,
+      "EndLine": 480
+    },
+    {
+      "Id": 36,
+      "Type": "TODO",
+      "File": "LibSnaffle\\ActiveDirectory\\GPO\\GpoSettings\\NetOptionSetting.cs",
+      "Line": 5,
+      "Text": "better sample data. Feels like there\u0027s something missing.",
+      "Context": "{\r\n    public class NetOptionSetting : GpoSetting\r\n    {\r\n        // TODO better sample data. Feels like there\u0027s something missing.\r\n\r\n    }\r\n}",
+      "StartLine": 2,
+      "EndLine": 8
+    },
+    {
+      "Id": 37,
+      "Type": "TODO",
+      "File": "LibSnaffle\\ActiveDirectory\\GPO\\GpoSettings\\NtServiceSetting.cs",
+      "Line": 18,
+      "Text": "possible there are second and third failures, check.",
+      "Context": "        public string Program { get; set; }\r\n        public string Args { get; set; }\r\n        public string ActionOnFirstFailure { get; set; }\r\n        //TODO possible there are second and third failures, check.\r\n        public string Append { get; set; }\r\n        public string AccountName { get; set; }\r\n        public string ResetFailCountDelay { get; set; }",
+      "StartLine": 15,
+      "EndLine": 21
+    },
+    {
+      "Id": 38,
+      "Type": "TODO",
+      "File": "LibSnaffle\\ActiveDirectory\\Sysvol\\GpoFiles\\Parsers\\SchedTaskParser.cs",
+      "Line": 10,
+      "Text": "- STILL NOT FINISHED",
+      "Context": "    public class SchedTaskParser\r\n    {\r\n\r\n        // TODO - STILL NOT FINISHED\r\n\r\n        public SchedTaskSetting ParseSchedTask(SchedTaskType taskType, XmlNode schedTask)\r\n        {",
+      "StartLine": 7,
+      "EndLine": 13
+    },
+    {
+      "Id": 39,
+      "Type": "TODO",
+      "File": "LibSnaffle\\ActiveDirectory\\Sysvol\\GpoFiles\\Parsers\\SchedTaskV2Parser.cs",
+      "Line": 37,
+      "Text": "put this in all the other settings parsers",
+      "Context": "            DateTime changed;\r\n            if (DateTime.TryParse(stAttributes?[\u0022changed\u0022]?.Value, out changed))\r\n            {\r\n                // TODO put this in all the other settings parsers\r\n                sts.Changed = changed;\r\n            }\r\n            // detailed properties",
+      "StartLine": 34,
+      "EndLine": 40
+    }
+  ]
+}

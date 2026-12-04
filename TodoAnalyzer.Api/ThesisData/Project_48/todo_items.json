@@ -1,0 +1,105 @@
+{
+  "Project": "aspnet/KestrelHttpServer",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "src\\Kestrel.Core\\KestrelServer.cs",
+      "Line": 82,
+      "Text": "This logic will eventually move into the IConnectionHandler\u003CT\u003E and off",
+      "Context": "                DebuggerWrapper.Singleton,\r\n                trace);\r\n\r\n            // TODO: This logic will eventually move into the IConnectionHandler\u003CT\u003E and off\r\n            // the service context once we get to https://github.com/aspnet/KestrelHttpServer/issues/1662\r\n            PipeScheduler scheduler = null;\r\n            switch (serverOptions.ApplicationSchedulingMode)",
+      "StartLine": 79,
+      "EndLine": 85
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "src\\Kestrel.Transport.Libuv\\Internal\\LibuvThread.cs",
+      "Line": 192,
+      "Text": "This boxes",
+      "Context": "            {\r\n                CallbackAdapter = CallbackAdapter\u003CT\u003E.PostCallbackAdapter,\r\n                Callback = callback,\r\n                // TODO: This boxes\r\n                State = state\r\n            };\r\n",
+      "StartLine": 189,
+      "EndLine": 195
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "src\\Kestrel.Transport.Libuv\\Internal\\LibuvTransport.cs",
+      "Line": 73,
+      "Text": "Move thread management to LibuvTransportFactory",
+      "Context": "\r\n        public async Task BindAsync()\r\n        {\r\n            // TODO: Move thread management to LibuvTransportFactory\r\n            // TODO: Split endpoint management from thread management\r\n            for (var index = 0; index \u003C TransportOptions.ThreadCount; index\u002B\u002B)\r\n            {",
+      "StartLine": 70,
+      "EndLine": 76
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "src\\Kestrel.Transport.Libuv\\Internal\\LibuvTransport.cs",
+      "Line": 74,
+      "Text": "Split endpoint management from thread management",
+      "Context": "        public async Task BindAsync()\r\n        {\r\n            // TODO: Move thread management to LibuvTransportFactory\r\n            // TODO: Split endpoint management from thread management\r\n            for (var index = 0; index \u003C TransportOptions.ThreadCount; index\u002B\u002B)\r\n            {\r\n                Threads.Add(new LibuvThread(this));",
+      "StartLine": 71,
+      "EndLine": 77
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "src\\Kestrel.Core\\Internal\\Http\\UrlDecoder.cs",
+      "Line": 203,
+      "Text": "measure later to determine if the performance of following logic can be improved",
+      "Context": "            }\r\n\r\n            // all bytes are verified, write to the output\r\n            // TODO: measure later to determine if the performance of following logic can be improved\r\n            //       the idea is to combine the bytes into short/int and write to span directly to avoid\r\n            //       range check cost\r\n            if (byteCount \u003E 0)",
+      "StartLine": 200,
+      "EndLine": 206
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "src\\Kestrel.Core\\Internal\\Http2\\Http2Connection.cs",
+      "Line": 793,
+      "Text": "verify that payload is equal to the outgoing PING frame",
+      "Context": "\r\n            if (_incomingFrame.PingAck)\r\n            {\r\n                // TODO: verify that payload is equal to the outgoing PING frame\r\n                return Task.CompletedTask;\r\n            }\r\n",
+      "StartLine": 790,
+      "EndLine": 796
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "src\\Kestrel.Core\\Internal\\Http2\\Http2FrameReader.cs",
+      "Line": 198,
+      "Text": "Extract constants",
+      "Context": "        {\r\n            switch (frame.Type)\r\n            {\r\n                // TODO: Extract constants\r\n                case Http2FrameType.DATA: // Variable 0 or 1\r\n                    return frame.DataHasPadding ? 1 : 0;\r\n                case Http2FrameType.HEADERS:",
+      "StartLine": 195,
+      "EndLine": 201
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "src\\Kestrel.Core\\Internal\\Http2\\Http2PeerSettings.cs",
+      "Line": 33,
+      "Text": "Return the diff so we can react",
+      "Context": "\r\n        public uint MaxHeaderListSize { get; set; } = DefaultMaxHeaderListSize;\r\n\r\n        // TODO: Return the diff so we can react\r\n        public void Update(IList\u003CHttp2PeerSetting\u003E settings)\r\n        {\r\n            foreach (var setting in settings)",
+      "StartLine": 30,
+      "EndLine": 36
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "src\\Kestrel.Core\\Internal\\Http2\\HPack\\HPackEncoder.cs",
+      "Line": 145,
+      "Text": "use huffman encoding",
+      "Context": "\r\n            i \u002B= nameLength;\r\n\r\n            // TODO: use huffman encoding\r\n            for (var j = 0; j \u003C s.Length; j\u002B\u002B)\r\n            {\r\n                if (i \u003E= buffer.Length)",
+      "StartLine": 142,
+      "EndLine": 148
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "src\\Kestrel.Core\\Internal\\Http2\\HPack\\Huffman.cs",
+      "Line": 10,
+      "Text": "this can be constructed from _decodingTable",
+      "Context": "{\r\n    public class Huffman\r\n    {\r\n        // TODO: this can be constructed from _decodingTable\r\n        private static readonly (uint code, int bitLength)[] _encodingTable = new (uint code, int bitLength)[]\r\n        {\r\n            (0b11111111_11000000_00000000_00000000, 13),",
+      "StartLine": 7,
+      "EndLine": 13
+    }
+  ]
+}

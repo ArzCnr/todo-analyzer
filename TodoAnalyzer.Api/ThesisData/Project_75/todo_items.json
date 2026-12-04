@@ -1,0 +1,525 @@
+{
+  "Project": "moom825/xeno-rat",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "Plugins\\LiveMicrophone\\lib\\NAudio.Asio\\Asio64Bit.cs",
+      "Line": 24,
+      "Text": "IMPLEMENT AN EASY WAY TO CONVERT THIS TO double  AND long",
+      "Context": "        /// least significant bits (Bits 0..31)\r\n        /// \u003C/summary\u003E\r\n        public uint lo;\r\n        // TODO: IMPLEMENT AN EASY WAY TO CONVERT THIS TO double  AND long\r\n    };\r\n}",
+      "StartLine": 21,
+      "EndLine": 26
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "Plugins\\LiveMicrophone\\lib\\NAudio.Asio\\AsioOut.cs",
+      "Line": 339,
+      "Text": "check if it\u0027s better to lock the buffer at initialization?",
+      "Context": "                // Call the convertor\r\n                unsafe\r\n                {\r\n                    // TODO : check if it\u0027s better to lock the buffer at initialization?\r\n                    fixed (void* pBuffer = \u0026waveBuffer[0])\r\n                    {\r\n                        convertor(new IntPtr(pBuffer), outputChannels, NumberOfOutputChannels, nbSamples);",
+      "StartLine": 336,
+      "EndLine": 342
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "Plugins\\LiveMicrophone\\lib\\NAudio.Asio\\ASIOSampleConvertor.cs",
+      "Line": 24,
+      "Text": "IMPLEMENTS OTHER CONVERTOR TYPES",
+      "Context": "            SampleConvertor convertor = null;\r\n            bool is2Channels = waveFormat.Channels == 2;\r\n\r\n            // TODO : IMPLEMENTS OTHER CONVERTOR TYPES\r\n            switch (asioType)\r\n            {\r\n                case AsioSampleType.Int32LSB:",
+      "StartLine": 21,
+      "EndLine": 27
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "Plugins\\LiveMicrophone\\lib\\NAudio.WinForms\\WaveIn.cs",
+      "Line": 242,
+      "Text": "perhaps make this a little more flexible and support the other types?",
+      "Context": "        public long GetPosition()\r\n        {\r\n            MmTime mmTime = new MmTime();\r\n            mmTime.wType = MmTime.TIME_BYTES; // request results in bytes, TODO: perhaps make this a little more flexible and support the other types?\r\n            MmException.Try(WaveInterop.waveInGetPosition(waveInHandle, out mmTime, Marshal.SizeOf(mmTime)), \u0022waveInGetPosition\u0022);\r\n\r\n            if (mmTime.wType != MmTime.TIME_BYTES)",
+      "StartLine": 239,
+      "EndLine": 245
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "Plugins\\LiveMicrophone\\lib\\NAudio.WinForms\\WaveIn.cs",
+      "Line": 297,
+      "Text": "use mixerGetID instead to see if this helps with XP",
+      "Context": "        /// \u003C/summary\u003E\r\n        public MixerLine GetMixerLine()\r\n        {\r\n            // TODO use mixerGetID instead to see if this helps with XP\r\n            MixerLine mixerLine;\r\n            if (waveInHandle != IntPtr.Zero)\r\n            {",
+      "StartLine": 294,
+      "EndLine": 300
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "Plugins\\LiveMicrophone\\lib\\NAudio.WinMM\\WaveInEvent.cs",
+      "Line": 211,
+      "Text": "perhaps make this a little more flexible and support the other types?",
+      "Context": "        public long GetPosition()\r\n        {\r\n            MmTime mmTime = new MmTime();\r\n            mmTime.wType = MmTime.TIME_BYTES; // request results in bytes, TODO: perhaps make this a little more flexible and support the other types?\r\n            MmException.Try(WaveInterop.waveInGetPosition(waveInHandle, out mmTime, Marshal.SizeOf(mmTime)), \u0022waveInGetPosition\u0022);\r\n\r\n            if (mmTime.wType != MmTime.TIME_BYTES)",
+      "StartLine": 208,
+      "EndLine": 214
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "Plugins\\LiveMicrophone\\lib\\NAudio.WinMM\\WaveInEvent.cs",
+      "Line": 260,
+      "Text": "use mixerGetID instead to see if this helps with XP",
+      "Context": "        /// \u003C/summary\u003E\r\n        public MixerLine GetMixerLine()\r\n        {\r\n            // TODO use mixerGetID instead to see if this helps with XP\r\n            MixerLine mixerLine;\r\n            if (waveInHandle != IntPtr.Zero)\r\n            {",
+      "StartLine": 257,
+      "EndLine": 263
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "Plugins\\LiveMicrophone\\lib\\NAudio.WinMM\\WaveOutUtils.cs",
+      "Line": 42,
+      "Text": "perhaps make this a little more flexible and support the other types?",
+      "Context": "            lock (lockObject)\r\n            {\r\n                var mmTime = new MmTime();\r\n                mmTime.wType = MmTime.TIME_BYTES; // request results in bytes, TODO: perhaps make this a little more flexible and support the other types?\r\n                MmException.Try(WaveInterop.waveOutGetPosition(hWaveOut, ref mmTime, Marshal.SizeOf(mmTime)), \u0022waveOutGetPosition\u0022);\r\n\r\n                if (mmTime.wType != MmTime.TIME_BYTES)",
+      "StartLine": 39,
+      "EndLine": 45
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "Plugins\\WebCam\\AForge\\Video.DirectShow\\VideoCapabilities.cs",
+      "Line": 152,
+      "Text": "proper fix needs to be done so ICaptureGraphBuilder2::RenderStream() does not fail",
+      "Context": "                }\r\n\r\n                // ignore 12 bpp formats for now, since it was noticed they cause issues on Windows 8\r\n                // TODO: proper fix needs to be done so ICaptureGraphBuilder2::RenderStream() does not fail\r\n                // on such formats\r\n                if ( BitCount \u003C= 12 )\r\n                {",
+      "StartLine": 149,
+      "EndLine": 155
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "Plugins\\WebCam\\AForge\\Video.DirectShow\\VideoCaptureDevice.cs",
+      "Line": 1602,
+      "Text": "need to find better way to ignore the first snapshot, which is sent",
+      "Context": "        {\r\n            TimeSpan timeSinceStarted = DateTime.Now - startTime;\r\n\r\n            // TODO: need to find better way to ignore the first snapshot, which is sent\r\n            // automatically (or better disable it)\r\n            if ( timeSinceStarted.TotalSeconds \u003E= 4 )\r\n            {",
+      "StartLine": 1599,
+      "EndLine": 1605
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "Plugins\\LiveMicrophone\\lib\\NAudio.Core\\Dsp\\BiQuadFilter.cs",
+      "Line": 112,
+      "Text": "should we square root this value?",
+      "Context": "            var cosw0 = Math.Cos(w0);\r\n            var sinw0 = Math.Sin(w0);\r\n            var alpha = sinw0 / (2 * q);\r\n            var a = Math.Pow(10, dbGain / 40);     // TODO: should we square root this value?\r\n\r\n            var b0 = 1 \u002B alpha * a;\r\n            var b1 = -2 * cosw0;",
+      "StartLine": 109,
+      "EndLine": 115
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "Plugins\\LiveMicrophone\\lib\\NAudio.Core\\Dsp\\BiQuadFilter.cs",
+      "Line": 267,
+      "Text": "should we square root this value?",
+      "Context": "            var w0 = 2 * Math.PI * cutoffFrequency / sampleRate;\r\n            var cosw0 = Math.Cos(w0);\r\n            var sinw0 = Math.Sin(w0);\r\n            var a = Math.Pow(10, dbGain / 40);     // TODO: should we square root this value?\r\n            var alpha = sinw0 / 2 * Math.Sqrt((a \u002B 1 / a) * (1 / shelfSlope - 1) \u002B 2);\r\n            var temp = 2 * Math.Sqrt(a) * alpha;\r\n            ",
+      "StartLine": 264,
+      "EndLine": 270
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "Plugins\\LiveMicrophone\\lib\\NAudio.Core\\Dsp\\BiQuadFilter.cs",
+      "Line": 293,
+      "Text": "should we square root this value?",
+      "Context": "            var w0 = 2 * Math.PI * cutoffFrequency / sampleRate;\r\n            var cosw0 = Math.Cos(w0);\r\n            var sinw0 = Math.Sin(w0);\r\n            var a = Math.Pow(10, dbGain / 40);     // TODO: should we square root this value?\r\n            var alpha = sinw0 / 2 * Math.Sqrt((a \u002B 1 / a) * (1 / shelfSlope - 1) \u002B 2);\r\n            var temp = 2 * Math.Sqrt(a) * alpha;\r\n",
+      "StartLine": 290,
+      "EndLine": 296
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "Plugins\\LiveMicrophone\\lib\\NAudio.Core\\Dsp\\WdlResampler.cs",
+      "Line": 202,
+      "Text": "notify of error?",
+      "Context": "                    sreq /= 2;\r\n                    goto again; // try again with half the size\r\n                }\r\n                // todo: notify of error?\r\n                sreq = sz;\r\n            }\r\n",
+      "StartLine": 199,
+      "EndLine": 205
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "Plugins\\LiveMicrophone\\lib\\NAudio.Core\\Dsp\\WdlResampler.cs",
+      "Line": 469,
+      "Text": "bug here",
+      "Context": "            }\r\n            else\r\n            {\r\n                // TODO: bug here\r\n                Array.Copy(m_rsinbuf, localin \u002B isrcpos * nch, m_rsinbuf, localin, m_samples_in_rsinbuf * nch);\r\n            }\r\n",
+      "StartLine": 466,
+      "EndLine": 472
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "Plugins\\LiveMicrophone\\lib\\NAudio.Core\\Dsp\\WdlResampler.cs",
+      "Line": 690,
+      "Text": "implement denormalisation",
+      "Context": "\r\n            double denormal_filter(float x)\r\n            {\r\n                // TODO: implement denormalisation\r\n                return x;\r\n            }\r\n            double denormal_filter(double x)",
+      "StartLine": 687,
+      "EndLine": 693
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "Plugins\\LiveMicrophone\\lib\\NAudio.Core\\Dsp\\WdlResampler.cs",
+      "Line": 695,
+      "Text": "implement denormalisation",
+      "Context": "            }\r\n            double denormal_filter(double x)\r\n            {\r\n                // TODO: implement denormalisation\r\n                return x;\r\n            }\r\n",
+      "StartLine": 692,
+      "EndLine": 698
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "Plugins\\LiveMicrophone\\lib\\NAudio.Midi\\Midi\\ChannelAfterTouchEvent.cs",
+      "Line": 22,
+      "Text": "might be a follow-on",
+      "Context": "            afterTouchPressure = br.ReadByte();\r\n            if ((afterTouchPressure \u0026 0x80) != 0)\r\n            {\r\n                // TODO: might be a follow-on\r\n                throw new FormatException(\u0022Invalid afterTouchPressure\u0022);\r\n            }\r\n        }",
+      "StartLine": 19,
+      "EndLine": 25
+    },
+    {
+      "Id": 19,
+      "Type": "TODO",
+      "File": "Plugins\\LiveMicrophone\\lib\\NAudio.Midi\\Midi\\ControlChangeEvent.cs",
+      "Line": 25,
+      "Text": "might be a follow-on",
+      "Context": "            controllerValue = br.ReadByte();\r\n            if((c \u0026 0x80) != 0) \r\n            {\r\n                // TODO: might be a follow-on\r\n                throw new InvalidDataException(\u0022Invalid controller\u0022);\r\n            }\r\n            controller = (MidiController) c;",
+      "StartLine": 22,
+      "EndLine": 28
+    },
+    {
+      "Id": 20,
+      "Type": "TODO",
+      "File": "Plugins\\LiveMicrophone\\lib\\NAudio.Midi\\Midi\\MidiInterop.cs",
+      "Line": 86,
+      "Text": "review this, probably doesn\u0027t work",
+      "Context": "        public static extern MmResult midiInGetDevCaps(IntPtr deviceId, out MidiInCapabilities capabilities, int size);\r\n\r\n        // http://msdn.microsoft.com/en-us/library/dd798454%28VS.85%29.aspx\r\n        // TODO: review this, probably doesn\u0027t work\r\n        [DllImport(\u0022winmm.dll\u0022)]\r\n        public static extern MmResult midiInGetErrorText(int err, string lpText, int uSize);\r\n",
+      "StartLine": 83,
+      "EndLine": 89
+    },
+    {
+      "Id": 21,
+      "Type": "TODO",
+      "File": "Plugins\\LiveMicrophone\\lib\\NAudio.Midi\\Midi\\MidiInterop.cs",
+      "Line": 147,
+      "Text": "review, probably doesn\u0027t work",
+      "Context": "        public static extern MmResult midiOutGetDevCaps(IntPtr deviceNumber, out MidiOutCapabilities caps, int uSize);\r\n\r\n        // http://msdn.microsoft.com/en-us/library/dd798470%28VS.85%29.aspx\r\n        // TODO: review, probably doesn\u0027t work\r\n        [DllImport(\u0022winmm.dll\u0022)]\r\n        public static extern MmResult midiOutGetErrorText(IntPtr err, string lpText, int uSize);\r\n",
+      "StartLine": 144,
+      "EndLine": 150
+    },
+    {
+      "Id": 22,
+      "Type": "TODO",
+      "File": "Plugins\\LiveMicrophone\\lib\\NAudio.Midi\\Midi\\MidiInterop.cs",
+      "Line": 227,
+      "Text": "this is general MM interop",
+      "Context": "        [DllImport(\u0022winmm.dll\u0022)]\r\n        public static extern MmResult midiStreamStop(IntPtr hMidiStream);\r\n\r\n        // TODO: this is general MM interop\r\n        public const int CALLBACK_FUNCTION = 0x30000;\r\n        public const int CALLBACK_NULL = 0;\r\n",
+      "StartLine": 224,
+      "EndLine": 230
+    },
+    {
+      "Id": 23,
+      "Type": "TODO",
+      "File": "Plugins\\LiveMicrophone\\lib\\NAudio.Midi\\Midi\\MidiInterop.cs",
+      "Line": 232,
+      "Text": "not sure this is right",
+      "Context": "        public const int CALLBACK_NULL = 0;\r\n\r\n        // http://msdn.microsoft.com/en-us/library/dd757347%28VS.85%29.aspx\r\n        // TODO: not sure this is right\r\n        [StructLayout(LayoutKind.Sequential)]\r\n        public struct MMTIME\r\n        {",
+      "StartLine": 229,
+      "EndLine": 235
+    },
+    {
+      "Id": 24,
+      "Type": "TODO",
+      "File": "Plugins\\LiveMicrophone\\lib\\NAudio.Midi\\Midi\\MidiInterop.cs",
+      "Line": 240,
+      "Text": "check for ANSI strings in these structs",
+      "Context": "            public int u;\r\n        }\r\n\r\n        // TODO: check for ANSI strings in these structs\r\n        // TODO: check for WORD params\r\n        [StructLayout(LayoutKind.Sequential)]\r\n        public struct MIDIEVENT",
+      "StartLine": 237,
+      "EndLine": 243
+    },
+    {
+      "Id": 25,
+      "Type": "TODO",
+      "File": "Plugins\\LiveMicrophone\\lib\\NAudio.Midi\\Midi\\MidiInterop.cs",
+      "Line": 241,
+      "Text": "check for WORD params",
+      "Context": "        }\r\n\r\n        // TODO: check for ANSI strings in these structs\r\n        // TODO: check for WORD params\r\n        [StructLayout(LayoutKind.Sequential)]\r\n        public struct MIDIEVENT\r\n        {",
+      "StartLine": 238,
+      "EndLine": 244
+    },
+    {
+      "Id": 26,
+      "Type": "TODO",
+      "File": "Plugins\\LiveMicrophone\\lib\\NAudio.Midi\\Midi\\MidiOut.cs",
+      "Line": 72,
+      "Text": "Volume can be accessed by device ID",
+      "Context": "        /// \u003C/summary\u003E\r\n        public int Volume \r\n        {\r\n            // TODO: Volume can be accessed by device ID\r\n            get \r\n            {\r\n                int volume = 0;",
+      "StartLine": 69,
+      "EndLine": 75
+    },
+    {
+      "Id": 27,
+      "Type": "TODO",
+      "File": "Plugins\\LiveMicrophone\\lib\\NAudio.Midi\\Midi\\PatchChangeEvent.cs",
+      "Line": 22,
+      "Text": "localize",
+      "Context": "            return patchNames[patchNumber];\r\n        }\r\n\r\n        // TODO: localize\r\n        private static readonly string[] patchNames = new string[] \r\n        {\r\n            \u0022Acoustic Grand\u0022,\u0022Bright Acoustic\u0022,\u0022Electric Grand\u0022,\u0022Honky-Tonk\u0022,\u0022Electric Piano 1\u0022,\u0022Electric Piano 2\u0022,\u0022Harpsichord\u0022,\u0022Clav\u0022,",
+      "StartLine": 19,
+      "EndLine": 25
+    },
+    {
+      "Id": 28,
+      "Type": "TODO",
+      "File": "Plugins\\LiveMicrophone\\lib\\NAudio.Midi\\Midi\\PatchChangeEvent.cs",
+      "Line": 52,
+      "Text": "might be a follow-on",
+      "Context": "            patch = br.ReadByte();\r\n            if ((patch \u0026 0x80) != 0)\r\n            {\r\n                // TODO: might be a follow-on\r\n                throw new FormatException(\u0022Invalid patch\u0022);\r\n            }\r\n        }",
+      "StartLine": 49,
+      "EndLine": 55
+    },
+    {
+      "Id": 29,
+      "Type": "TODO",
+      "File": "Plugins\\LiveMicrophone\\lib\\NAudio.Midi\\Midi\\PitchWheelChangeEvent.cs",
+      "Line": 24,
+      "Text": "might be a follow-on",
+      "Context": "            byte b2 = br.ReadByte();\r\n            if((b1 \u0026 0x80) != 0) \r\n            {\r\n                // TODO: might be a follow-on\t\t\t\t\r\n                throw new FormatException(\u0022Invalid pitchwheelchange byte 1\u0022);\r\n            }\r\n            if((b2 \u0026 0x80) != 0) ",
+      "StartLine": 21,
+      "EndLine": 27
+    },
+    {
+      "Id": 30,
+      "Type": "TODO",
+      "File": "Plugins\\LiveMicrophone\\lib\\NAudio.Midi\\Midi\\TrackSequenceNumberEvent.cs",
+      "Line": 30,
+      "Text": "there is a form of the TrackSequenceNumberEvent that",
+      "Context": "        /// \u003Cparam name=\u0022length\u0022\u003Ethe data length\u003C/param\u003E\r\n        public TrackSequenceNumberEvent(BinaryReader br, int length)\r\n        {\r\n            // TODO: there is a form of the TrackSequenceNumberEvent that\r\n            // has a length of zero\r\n            if(length != 2) \r\n            {",
+      "StartLine": 27,
+      "EndLine": 33
+    },
+    {
+      "Id": 31,
+      "Type": "TODO",
+      "File": "Plugins\\LiveMicrophone\\lib\\NAudio.Wasapi\\CoreAudioApi\\AudioClient.cs",
+      "Line": 34,
+      "Text": "consider whether we can marshal this without the need for AllocHGlobal",
+      "Context": "                        IntPtr p = Marshal.AllocHGlobal(Marshal.SizeOf(audioClientProperties.Value));\r\n                        try\r\n                        {\r\n                            // TODO: consider whether we can marshal this without the need for AllocHGlobal\r\n                            Marshal.StructureToPtr(audioClientProperties.Value, p, false);\r\n                            ac2.SetClientProperties(p);\r\n                        }",
+      "StartLine": 31,
+      "EndLine": 37
+    },
+    {
+      "Id": 32,
+      "Type": "TODO",
+      "File": "Plugins\\LiveMicrophone\\lib\\NAudio.Wasapi\\CoreAudioApi\\AudioClient.cs",
+      "Line": 158,
+      "Text": "GetService:",
+      "Context": "            }\r\n        }\r\n\r\n        // TODO: GetService:\r\n        // IID_IAudioSessionControl\r\n        // IID_IChannelAudioVolume\r\n        // IID_ISimpleAudioVolume",
+      "StartLine": 155,
+      "EndLine": 161
+    },
+    {
+      "Id": 33,
+      "Type": "TODO",
+      "File": "Plugins\\LiveMicrophone\\lib\\NAudio.Wasapi\\Dmo\\MediaObject.cs",
+      "Line": 472,
+      "Text": "there are still several IMediaObject functions to be wrapped",
+      "Context": "            return (flags \u0026 DmoInputStatusFlags.DMO_INPUT_STATUSF_ACCEPT_DATA) == DmoInputStatusFlags.DMO_INPUT_STATUSF_ACCEPT_DATA;\r\n        }\r\n\r\n        // TODO: there are still several IMediaObject functions to be wrapped\r\n\r\n        #region IDisposable Members\r\n",
+      "StartLine": 469,
+      "EndLine": 475
+    },
+    {
+      "Id": 34,
+      "Type": "TODO",
+      "File": "Plugins\\LiveMicrophone\\lib\\NAudio.Wasapi\\MediaFoundation\\AudioSubtypes.cs",
+      "Line": 157,
+      "Text": "find out what these are, and add them:",
+      "Context": "        public static readonly Guid WMMEDIASUBTYPE_WMSP2 = new Guid(\u00220000000b-0000-0010-8000-00aa00389b71\u0022);\r\n\r\n\r\n        // TODO: find out what these are, and add them:\r\n        // {00000031-0000-0010-8000-00aa00389b71} // probably GSM610 ACM wrapper\r\n\r\n    }",
+      "StartLine": 154,
+      "EndLine": 160
+    },
+    {
+      "Id": 35,
+      "Type": "TODO",
+      "File": "Plugins\\LiveMicrophone\\lib\\NAudio.Wasapi\\MediaFoundation\\MediaFoundationInterop.cs",
+      "Line": 44,
+      "Text": "try making second parameter out WaveFormatExtraData",
+      "Context": "        /// \u003Csummary\u003E\r\n        /// Converts a Media Foundation audio media type to a WAVEFORMATEX structure.\r\n        /// \u003C/summary\u003E\r\n        /// TODO: try making second parameter out WaveFormatExtraData\r\n        [DllImport(\u0022mfplat.dll\u0022, ExactSpelling = true, PreserveSig = false)]\r\n        internal static extern void MFCreateWaveFormatExFromMFMediaType(IMFMediaType pMFType, ref IntPtr ppWF, ref int pcbSize, int flags = 0);\r\n",
+      "StartLine": 41,
+      "EndLine": 47
+    },
+    {
+      "Id": 36,
+      "Type": "TODO",
+      "File": "Plugins\\LiveMicrophone\\lib\\NAudio.WinMM\\Mixer\\CustomMixerControl.cs",
+      "Line": 30,
+      "Text": "provide a way of getting / setting data",
+      "Context": "\t\t{\r\n\t\t}\r\n\r\n\t\t// TODO: provide a way of getting / setting data\r\n\t}\r\n}",
+      "StartLine": 27,
+      "EndLine": 32
+    },
+    {
+      "Id": 37,
+      "Type": "TODO",
+      "File": "Plugins\\LiveMicrophone\\lib\\NAudio.WinMM\\Mixer\\ListTextMixerControl.cs",
+      "Line": 32,
+      "Text": "provide a way of getting / setting data",
+      "Context": "\t\t{\r\n\t\t}\r\n\r\n\t\t// TODO: provide a way of getting / setting data\r\n\t}\r\n}",
+      "StartLine": 29,
+      "EndLine": 34
+    },
+    {
+      "Id": 38,
+      "Type": "TODO",
+      "File": "Plugins\\LiveMicrophone\\lib\\NAudio.WinMM\\Mixer\\Mixer.cs",
+      "Line": 38,
+      "Text": "optionally support really opening the mixer device",
+      "Context": "            this.mixerHandle = (IntPtr)mixerIndex;\r\n            this.mixerHandleType = MixerFlags.Mixer;\r\n\t\t\t\r\n\t\t\t// TODO: optionally support really opening the mixer device\r\n            //MmException.Try(MixerInterop.mixerOpen(out mixerHandle, mixerIndex, IntPtr.Zero, IntPtr.Zero, 0), \u0022mixerOpen\u0022);\r\n\t\t}\r\n",
+      "StartLine": 35,
+      "EndLine": 41
+    },
+    {
+      "Id": 39,
+      "Type": "TODO",
+      "File": "Plugins\\LiveMicrophone\\lib\\NAudio.WinMM\\Mixer\\MixerControl.cs",
+      "Line": 172,
+      "Text": "special cases",
+      "Context": "            }\r\n            else if (IsCustom)\r\n            {\r\n                mixerControlDetails.hwndOwner = IntPtr.Zero; // TODO: special cases\r\n            }\r\n            else\r\n            {",
+      "StartLine": 169,
+      "EndLine": 175
+    },
+    {
+      "Id": 40,
+      "Type": "TODO",
+      "File": "Plugins\\LiveMicrophone\\lib\\NAudio.WinMM\\Mixer\\MixerInterop.cs",
+      "Line": 6,
+      "Text": "add function help from MSDN",
+      "Context": "using System.Runtime.InteropServices;\r\nusing NAudio.Wave;\r\n\r\n// TODO: add function help from MSDN\r\n// TODO: Create enums for flags parameters\r\nnamespace NAudio.Mixer\r\n{",
+      "StartLine": 3,
+      "EndLine": 9
+    },
+    {
+      "Id": 41,
+      "Type": "TODO",
+      "File": "Plugins\\LiveMicrophone\\lib\\NAudio.WinMM\\Mixer\\MixerInterop.cs",
+      "Line": 7,
+      "Text": "Create enums for flags parameters",
+      "Context": "using NAudio.Wave;\r\n\r\n// TODO: add function help from MSDN\r\n// TODO: Create enums for flags parameters\r\nnamespace NAudio.Mixer\r\n{\r\n    class MixerInterop",
+      "StartLine": 4,
+      "EndLine": 10
+    },
+    {
+      "Id": 42,
+      "Type": "TODO",
+      "File": "Plugins\\LiveMicrophone\\lib\\NAudio.Core\\FileFormats\\Mp3\\Mp3Frame.cs",
+      "Line": 97,
+      "Text": "could have an option to suppress this, although it does indicate a corrupt file",
+      "Context": "                bytesRead = input.Read(frame.RawData, 4, bytesRequired);\r\n                if (bytesRead \u003C bytesRequired)\r\n                {\r\n                    // TODO: could have an option to suppress this, although it does indicate a corrupt file\r\n                    // for now, caller should handle this exception\r\n                    throw new EndOfStreamException(\u0022Unexpected end of stream before frame complete\u0022);\r\n                }",
+      "StartLine": 94,
+      "EndLine": 100
+    },
+    {
+      "Id": 43,
+      "Type": "TODO",
+      "File": "Plugins\\LiveMicrophone\\lib\\NAudio.Core\\FileFormats\\Mp3\\Mp3Frame.cs",
+      "Line": 128,
+      "Text": "could do with a bitstream class here",
+      "Context": "        {\r\n            if ((headerBytes[0] == 0xFF) \u0026\u0026 ((headerBytes[1] \u0026 0xE0) == 0xE0))\r\n            {\r\n                // TODO: could do with a bitstream class here\r\n                frame.MpegVersion = (MpegVersion) ((headerBytes[1] \u0026 0x18) \u003E\u003E 3);\r\n                if (frame.MpegVersion == MpegVersion.Reserved)\r\n                {",
+      "StartLine": 125,
+      "EndLine": 131
+    },
+    {
+      "Id": 44,
+      "Type": "TODO",
+      "File": "Plugins\\LiveMicrophone\\lib\\NAudio.Core\\FileFormats\\SoundFont\\ModulatorType.cs",
+      "Line": 77,
+      "Text": "map this to fields",
+      "Context": "\t\t\t\r\n\t\tinternal ModulatorType(ushort raw) \r\n\t\t{\r\n\t\t\t// TODO: map this to fields\r\n\t\t\tpolarity = ((raw \u0026 0x0200) == 0x0200);\r\n\t\t\tdirection = ((raw \u0026 0x0100) == 0x0100);\r\n\t\t\tmidiContinuousController = ((raw \u0026 0x0080) == 0x0080);",
+      "StartLine": 74,
+      "EndLine": 80
+    },
+    {
+      "Id": 45,
+      "Type": "TODO",
+      "File": "Plugins\\LiveMicrophone\\lib\\NAudio.Core\\FileFormats\\SoundFont\\SoundFont.cs",
+      "Line": 98,
+      "Text": "save / save as function",
+      "Context": "                                    info, presetsChunk);\r\n        }\r\n\r\n        // TODO: save / save as function\r\n    }\r\n}",
+      "StartLine": 95,
+      "EndLine": 100
+    },
+    {
+      "Id": 46,
+      "Type": "TODO",
+      "File": "Plugins\\LiveMicrophone\\lib\\NAudio.Core\\Wave\\WaveFormats\\AdpcmWaveFormat.cs",
+      "Line": 52,
+      "Text": "validate sampleRate, bitsPerSample",
+      "Context": "        {\r\n            this.waveFormatTag = WaveFormatEncoding.Adpcm;\r\n            \r\n            // TODO: validate sampleRate, bitsPerSample\r\n            this.extraSize = 32;\r\n            switch(this.sampleRate)\r\n            {",
+      "StartLine": 49,
+      "EndLine": 55
+    },
+    {
+      "Id": 47,
+      "Type": "TODO",
+      "File": "Plugins\\LiveMicrophone\\lib\\NAudio.Core\\Wave\\WaveFormats\\ImaAdpcmWaveFormat.cs",
+      "Line": 35,
+      "Text": "can be 3 or 4",
+      "Context": "            this.waveFormatTag = WaveFormatEncoding.DviAdpcm; // can also be ImaAdpcm - they are the same\r\n            this.sampleRate = sampleRate;\r\n            this.channels = (short)channels;\r\n            this.bitsPerSample = (short)bitsPerSample; // TODO: can be 3 or 4\r\n            this.extraSize = 2;            \r\n            this.blockAlign = 0; //TODO\r\n            this.averageBytesPerSecond = 0; //TODO",
+      "StartLine": 32,
+      "EndLine": 38
+    },
+    {
+      "Id": 48,
+      "Type": "TODO",
+      "File": "Plugins\\LiveMicrophone\\lib\\NAudio.Core\\Wave\\WaveFormats\\ImaAdpcmWaveFormat.cs",
+      "Line": 37,
+      "Text": "",
+      "Context": "            this.channels = (short)channels;\r\n            this.bitsPerSample = (short)bitsPerSample; // TODO: can be 3 or 4\r\n            this.extraSize = 2;            \r\n            this.blockAlign = 0; //TODO\r\n            this.averageBytesPerSecond = 0; //TODO\r\n            this.samplesPerBlock = 0; // TODO\r\n        }",
+      "StartLine": 34,
+      "EndLine": 40
+    },
+    {
+      "Id": 49,
+      "Type": "TODO",
+      "File": "Plugins\\LiveMicrophone\\lib\\NAudio.Core\\Wave\\WaveFormats\\ImaAdpcmWaveFormat.cs",
+      "Line": 38,
+      "Text": "",
+      "Context": "            this.bitsPerSample = (short)bitsPerSample; // TODO: can be 3 or 4\r\n            this.extraSize = 2;            \r\n            this.blockAlign = 0; //TODO\r\n            this.averageBytesPerSecond = 0; //TODO\r\n            this.samplesPerBlock = 0; // TODO\r\n        }\r\n    }",
+      "StartLine": 35,
+      "EndLine": 41
+    },
+    {
+      "Id": 50,
+      "Type": "TODO",
+      "File": "Plugins\\LiveMicrophone\\lib\\NAudio.Core\\Wave\\WaveFormats\\ImaAdpcmWaveFormat.cs",
+      "Line": 39,
+      "Text": "",
+      "Context": "            this.extraSize = 2;            \r\n            this.blockAlign = 0; //TODO\r\n            this.averageBytesPerSecond = 0; //TODO\r\n            this.samplesPerBlock = 0; // TODO\r\n        }\r\n    }\r\n}",
+      "StartLine": 36,
+      "EndLine": 42
+    },
+    {
+      "Id": 51,
+      "Type": "TODO",
+      "File": "Plugins\\LiveMicrophone\\lib\\NAudio.Core\\Wave\\WaveStreams\\WaveOffsetStream.cs",
+      "Line": 36,
+      "Text": "add support for IEEE float \u002B perhaps some others -",
+      "Context": "        {\r\n            if (sourceStream.WaveFormat.Encoding != WaveFormatEncoding.Pcm)\r\n                throw new ArgumentException(\u0022Only PCM supported\u0022);\r\n            // TODO: add support for IEEE float \u002B perhaps some others -\r\n            // anything with a fixed bytes per sample\r\n            \r\n            this.sourceStream = sourceStream;",
+      "StartLine": 33,
+      "EndLine": 39
+    },
+    {
+      "Id": 52,
+      "Type": "TODO",
+      "File": "Plugins\\LiveMicrophone\\lib\\NAudio.Wasapi\\CoreAudioApi\\Interfaces\\IAudioClient2.cs",
+      "Line": 27,
+      "Text": "try this: void SetClientProperties([In, MarshalAs(UnmanagedType.LPStruct)] AudioClientProperties pProperties);",
+      "Context": "        /// \u003C/summary\u003E\r\n        /// \u003Cparam name=\u0022pProperties\u0022\u003E\u003C/param\u003E\r\n        void SetClientProperties([In] IntPtr pProperties);\r\n        // TODO: try this: void SetClientProperties([In, MarshalAs(UnmanagedType.LPStruct)] AudioClientProperties pProperties);\r\n        //virtual HRESULT STDMETHODCALLTYPE GetBufferSizeLimits(/*[in]*/ _In_  \r\n        //   const WAVEFORMATEX *pFormat, /*[in]*/ _In_  BOOL bEventDriven, /*[in]*/ \r\n        //  _Out_  REFERENCE_TIME *phnsMinBufferDuration, /*[in]*/ _Out_  ",
+      "StartLine": 24,
+      "EndLine": 30
+    }
+  ]
+}

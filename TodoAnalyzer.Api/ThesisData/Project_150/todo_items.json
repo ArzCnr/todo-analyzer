@@ -1,0 +1,235 @@
+{
+  "Project": "chkimes/graphql-net",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "GraphQL.Net\\Executor.cs",
+      "Line": 44,
+      "Text": "This should be temporary - queryable and enumerable should both work",
+      "Context": "            {\r\n                var selectorExpr = Expression.Quote(selector);\r\n\r\n                // TODO: This should be temporary - queryable and enumerable should both work \r\n                var body = replaced.Body;\r\n                if (body.NodeType == ExpressionType.Convert)\r\n                    body = ((UnaryExpression)body).Operand;",
+      "StartLine": 41,
+      "EndLine": 47
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "GraphQL.Net\\Executor.cs",
+      "Line": 112,
+      "Text": "Check type non-null and throw exception",
+      "Context": "\r\n        private static IDictionary\u003Cstring, object\u003E MapResults(object queryObject, IEnumerable\u003CExecSelection\u003CInfo\u003E\u003E selections, GraphQLSchema\u003CTContext\u003E schema)\r\n        {\r\n            if (queryObject == null) // TODO: Check type non-null and throw exception\r\n                return null;\r\n            var dict = new Dictionary\u003Cstring, object\u003E();\r\n            var type = queryObject.GetType();",
+      "StartLine": 109,
+      "EndLine": 115
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "GraphQL.Net\\Executor.cs",
+      "Line": 332,
+      "Text": "Name conflicts in expressions?",
+      "Context": "            // If binding a single entity, just use the already built selector expression (replaced context)\r\n            // Otherwise, if binding to a list, introduce a new parameter that will be used in a call to .Select\r\n            var listParameter = Expression.Parameter\r\n                (field.Type.CLRType, field.Type.CLRType.Name.Substring(0, 1).ToLower()); // TODO: Name conflicts in expressions?\r\n            var bindChildrenTo = map.SchemaField.Field().IsList ? listParameter : replacedContext;\r\n\r\n            // Now that we have our new binding parameter, build the tree for the rest of the children",
+      "StartLine": 329,
+      "EndLine": 335
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "GraphQL.Net\\GraphQL.cs",
+      "Line": 53,
+      "Text": "use a real IExecContext to support passing variables",
+      "Context": "                throw new ArgumentException(\u0022Context must not be null.\u0022);\r\n\r\n            var document = GraphQLDocument\u003CInfo\u003E.Parse(_schema.Adapter, queryStr);\r\n            var context = DefaultExecContext.Instance; // TODO use a real IExecContext to support passing variables\r\n            var operation = document.Operations.Single(); // TODO support multiple operations per document, look up by name\r\n            var execSelections = context.ToExecSelections(operation.Value);\r\n",
+      "StartLine": 50,
+      "EndLine": 56
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "GraphQL.Net\\GraphQL.cs",
+      "Line": 54,
+      "Text": "support multiple operations per document, look up by name",
+      "Context": "\r\n            var document = GraphQLDocument\u003CInfo\u003E.Parse(_schema.Adapter, queryStr);\r\n            var context = DefaultExecContext.Instance; // TODO use a real IExecContext to support passing variables\r\n            var operation = document.Operations.Single(); // TODO support multiple operations per document, look up by name\r\n            var execSelections = context.ToExecSelections(operation.Value);\r\n\r\n            var outputs = new Dictionary\u003Cstring, object\u003E();",
+      "StartLine": 51,
+      "EndLine": 57
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "GraphQL.Net\\GraphQLField.cs",
+      "Line": 51,
+      "Text": "Remove?",
+      "Context": "\r\n        public Complexity Complexity { get; set; }\r\n\r\n        //TODO: Remove?\r\n        public ResolutionType ResolutionType { get; set; }\r\n\r\n        public static GraphQLField Post\u003CTField\u003E(GraphQLSchema schema, string name, Func\u003CTField\u003E fieldFunc)",
+      "StartLine": 48,
+      "EndLine": 54
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "GraphQL.Net\\GraphQLFieldBuilder.cs",
+      "Line": 27,
+      "Text": "This should be removed once we figure out a better way to do it",
+      "Context": "            return this;\r\n        }\r\n\r\n        // TODO: This should be removed once we figure out a better way to do it\r\n        internal GraphQLFieldBuilder\u003CTContext, TField\u003E WithResolutionType(ResolutionType type)\r\n        {\r\n            _field.ResolutionType = type;",
+      "StartLine": 24,
+      "EndLine": 30
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "GraphQL.Net\\GraphQLSchema.cs",
+      "Line": 135,
+      "Text": "support type unions",
+      "Context": "\r\n        private static void BuildTypeGroups(List\u003CGraphQLType\u003E types)\r\n        {\r\n            //TODO: support type unions\r\n            // Build inheritance hierarchy\r\n            foreach (var graphQLType in types)\r\n            {",
+      "StartLine": 132,
+      "EndLine": 138
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "GraphQL.Net\\GraphQLSchema.cs",
+      "Line": 180,
+      "Text": "Schema validation exception?",
+      "Context": "        {\r\n            // validation maybe perform somewhere else\r\n            if (type.IsScalar \u0026\u0026 type.OwnFields.Count != 0)\r\n                throw new Exception(\u0022Scalar types must not have any fields defined.\u0022); // TODO: Schema validation exception?\r\n            if (!type.IsScalar \u0026\u0026 type.OwnFields.Count == 0)\r\n                throw new Exception(\u0022Non-scalar types must have at least one field defined.\u0022); // TODO: Schema validation exception?\r\n",
+      "StartLine": 177,
+      "EndLine": 183
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "GraphQL.Net\\GraphQLSchema.cs",
+      "Line": 182,
+      "Text": "Schema validation exception?",
+      "Context": "            if (type.IsScalar \u0026\u0026 type.OwnFields.Count != 0)\r\n                throw new Exception(\u0022Scalar types must not have any fields defined.\u0022); // TODO: Schema validation exception?\r\n            if (!type.IsScalar \u0026\u0026 type.OwnFields.Count == 0)\r\n                throw new Exception(\u0022Non-scalar types must have at least one field defined.\u0022); // TODO: Schema validation exception?\r\n\r\n            if (type.IsScalar)\r\n            {",
+      "StartLine": 179,
+      "EndLine": 185
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "GraphQL.Net\\GraphQLSchema.cs",
+      "Line": 226,
+      "Text": "support includeDeprecated filter argument",
+      "Context": "            itype.AddField(\u0022kind\u0022, t =\u003E t.Kind);\r\n            itype.AddField(\u0022name\u0022, t =\u003E t.Name.OrDefault());\r\n            itype.AddField(\u0022description\u0022, t =\u003E t.Description.OrDefault());\r\n            // TODO: support includeDeprecated filter argument\r\n            itype.AddListField(\u0022fields\u0022, t =\u003E t.Fields.OrDefault());\r\n            itype.AddListField(\u0022inputFields\u0022, t =\u003E t.InputFields.OrDefault());\r\n            itype.AddField(\u0022ofType\u0022, s =\u003E s.OfType.OrDefault());",
+      "StartLine": 223,
+      "EndLine": 229
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "GraphQL.Net\\GraphQLType.cs",
+      "Line": 24,
+      "Text": "TypeKind?",
+      "Context": "        public List\u003CGraphQLType\u003E IncludedTypes { get; set; }\r\n        public Type CLRType { get; set; }\r\n        public Type QueryType { get; set; }\r\n        public bool IsScalar { get; set; } // TODO: TypeKind?\r\n\r\n        // Returns own fields and the fields of all included types.\r\n        public IEnumerable\u003CGraphQLField\u003E GetQueryFields()",
+      "StartLine": 21,
+      "EndLine": 27
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "GraphQL.Net\\SchemaExtensions.cs",
+      "Line": 81,
+      "Text": "Replace db param here?",
+      "Context": "\r\n        private static Func\u003CTArgs, Expression\u003CFunc\u003CTContext, TContext, TResult\u003E\u003E\u003E GetFinalQueryFunc\u003CTContext, TArgs, TResult\u003E(Expression\u003CFunc\u003CTContext, TResult\u003E\u003E baseExpr, ParameterExpression param = null)\r\n        {\r\n            // TODO: Replace db param here?\r\n            param = param ?? Expression.Parameter(typeof (TArgs), \u0022args\u0022);\r\n            var transformedExpr = Expression.Lambda(Expression.Convert(baseExpr.Body, typeof(TResult)), baseExpr.Parameters[0], Expression.Parameter(typeof (TContext), \u0022base\u0022));\r\n            var quoted = Expression.Quote(transformedExpr);",
+      "StartLine": 78,
+      "EndLine": 84
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "GraphQL.Net\\SchemaExtensions.cs",
+      "Line": 91,
+      "Text": "Replace db param here?",
+      "Context": "\r\n        private static Func\u003CTArgs, TMutReturn, Expression\u003CFunc\u003CTContext, TContext, TResult\u003E\u003E\u003E GetFinalMutationFunc\u003CTContext, TArgs, TMutReturn, TResult\u003E(Expression\u003CFunc\u003CTContext, TResult\u003E\u003E baseExpr, ParameterExpression argParam, ParameterExpression retParam)\r\n        {\r\n            // TODO: Replace db param here?\r\n            argParam = argParam ?? Expression.Parameter(typeof (TArgs), \u0022args\u0022);\r\n            var transformedExpr = Expression.Lambda(Expression.Convert(baseExpr.Body, typeof(TResult)), baseExpr.Parameters[0], Expression.Parameter(typeof (TContext), \u0022base\u0022));\r\n            var quoted = Expression.Quote(transformedExpr);",
+      "StartLine": 88,
+      "EndLine": 94
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "GraphQL.Net\\SchemaExtensions.cs",
+      "Line": 127,
+      "Text": "Enumerable?",
+      "Context": "            var mce = queryableGetter.Body as MethodCallExpression;\r\n            if (mce == null) return info;\r\n\r\n            if (mce.Method.DeclaringType != typeof (Queryable)) return info; // TODO: Enumerable?\r\n            if (!mce.Method.IsStatic) return info;\r\n\r\n            switch (mce.Method.Name)",
+      "StartLine": 124,
+      "EndLine": 130
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "Tests\\IntrospectionTests.cs",
+      "Line": 68,
+      "Text": "Use Test.DeepEquals once we get all the primitive type noise sorted out",
+      "Context": "        [Test]\r\n        public void SchemaTypes()\r\n        {\r\n            // TODO: Use Test.DeepEquals once we get all the primitive type noise sorted out\r\n\r\n            var gql = MemContext.CreateDefaultContext();\r\n            var schema = (IDictionary\u003Cstring, object\u003E) gql.ExecuteQuery(\u0022{ __schema { types { name, kind, interfaces { name } } } }\u0022)[\u0022__schema\u0022];",
+      "StartLine": 65,
+      "EndLine": 71
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "examples\\09-cosmos-db\\WebApi\\Controllers\\GraphQLController.cs",
+      "Line": 33,
+      "Text": "Try catch and handle errors by adding to response",
+      "Context": "        [HttpGet]\r\n        public GraphQLResponse Get(string query)\r\n        {\r\n            // TODO: Try catch and handle errors by adding to response\r\n            var data = gql.Current.ExecuteQuery(query);\r\n\r\n            return new GraphQLResponse()",
+      "StartLine": 30,
+      "EndLine": 36
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "examples\\09-cosmos-db\\WebApi\\Controllers\\GraphQLController.cs",
+      "Line": 70,
+      "Text": "Handle other properties in the object??",
+      "Context": "        [Consumes(\u0022application/json\u0022)]\r\n        public GraphQLResponse Post([FromBody]GraphQLRequest request)\r\n        {\r\n            // TODO: Handle other properties in the object??\r\n            // TODO: Try catch and handle errors by adding to response\r\n            var data = gql.Current.ExecuteQuery(request.Query);\r\n",
+      "StartLine": 67,
+      "EndLine": 73
+    },
+    {
+      "Id": 19,
+      "Type": "TODO",
+      "File": "examples\\09-cosmos-db\\WebApi\\Controllers\\GraphQLController.cs",
+      "Line": 71,
+      "Text": "Try catch and handle errors by adding to response",
+      "Context": "        public GraphQLResponse Post([FromBody]GraphQLRequest request)\r\n        {\r\n            // TODO: Handle other properties in the object??\r\n            // TODO: Try catch and handle errors by adding to response\r\n            var data = gql.Current.ExecuteQuery(request.Query);\r\n\r\n            return new GraphQLResponse()",
+      "StartLine": 68,
+      "EndLine": 74
+    },
+    {
+      "Id": 20,
+      "Type": "TODO",
+      "File": "examples\\09-cosmos-db\\WebApi\\Models\\GraphQLLocation.cs",
+      "Line": 12,
+      "Text": "Must be above 1",
+      "Context": "    {\r\n        /// \u003Csummary\u003E\r\n        /// \r\n        /// TODO: Must be above 1\r\n        /// \u003C/summary\u003E\r\n        [JsonProperty(\u0022line\u0022)]\r\n        public int Line { get; set; }",
+      "StartLine": 9,
+      "EndLine": 15
+    },
+    {
+      "Id": 21,
+      "Type": "TODO",
+      "File": "examples\\09-cosmos-db\\WebApi\\Models\\GraphQLLocation.cs",
+      "Line": 19,
+      "Text": "Must be above 1",
+      "Context": "\r\n        /// \u003Csummary\u003E\r\n        /// \r\n        /// TODO: Must be above 1\r\n        /// \u003C/summary\u003E\r\n        [JsonProperty(\u0022column\u0022)]\r\n        public int Column { get; set; }",
+      "StartLine": 16,
+      "EndLine": 22
+    },
+    {
+      "Id": 22,
+      "Type": "TODO",
+      "File": "examples\\09-cosmos-db\\WebApi\\Models\\GraphQLResponse.cs",
+      "Line": 17,
+      "Text": "Only show if execution started.",
+      "Context": "    {\r\n        /// \u003Csummary\u003E\r\n        /// Data property.\r\n        /// TODO: Only show if execution started.\r\n        /// \u003C/summary\u003E\r\n        [JsonProperty(\u0022data\u0022)]\r\n        public IDictionary\u003Cstring, object\u003E Data { get; set; }",
+      "StartLine": 14,
+      "EndLine": 20
+    },
+    {
+      "Id": 23,
+      "Type": "TODO",
+      "File": "examples\\09-cosmos-db\\WebApi\\Models\\GraphQLResponse.cs",
+      "Line": 24,
+      "Text": "Must be present whenever errors were encountered during execution.",
+      "Context": "\r\n        /// \u003Csummary\u003E\r\n        /// Errors property.\r\n        /// TODO: Must be present whenever errors were encountered during execution.\r\n        /// \u0022If the data entry in the response is null or not present, the errors entry in the response must not be empty. \r\n        /// It must contain at least one error. The errors it contains should indicate why no data was able to be returned.\u0022\r\n        /// \u003C/summary\u003E",
+      "StartLine": 21,
+      "EndLine": 27
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "Project": "openbullet/openbullet",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "OpenBullet\\MainWindow.xaml.cs",
+      "Line": 39,
+      "Text": "Do not create a different View for each RunnerInstance, but instead just replace the vm!",
+      "Context": "        private int snowBuffer = 0;\r\n\r\n        public RunnerManager RunnerManagerPage { get; set; }\r\n        // TODO: Do not create a different View for each RunnerInstance, but instead just replace the vm!\r\n        public Runner CurrentRunnerPage { get; set; }\r\n        public ProxyManager ProxyManagerPage { get; set; }\r\n        public WordlistManager WordlistManagerPage { get; set; }",
+      "StartLine": 36,
+      "EndLine": 42
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "OpenBullet\\OB.cs",
+      "Line": 38,
+      "Text": "Remove these from here, everything should only depend on the ViewModels not on the Views!",
+      "Context": "        public static IEnumerable\u003CBlockBase\u003E BlockPluginsAsBase =\u003E BlockPlugins.Cast\u003CBlockBase\u003E();\r\n\r\n        // Windows\r\n        // TODO: Remove these from here, everything should only depend on the ViewModels not on the Views!\r\n        public static MainWindow MainWindow { get; set; }\r\n        public static LogWindow LogWindow { get; set; }\r\n",
+      "StartLine": 35,
+      "EndLine": 41
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "OpenBulletCLI\\Program.cs",
+      "Line": 129,
+      "Text": "Implement progress saving (maybe to a file)",
+      "Context": "\r\n        private static void SaveProgress(IRunnerMessaging obj)\r\n        {\r\n            // TODO: Implement progress saving (maybe to a file)\r\n        }\r\n\r\n        private static void ReloadProxies(IRunnerMessaging obj)",
+      "StartLine": 126,
+      "EndLine": 132
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "OpenBullet\\ViewModels\\RunnerManagerViewModel.cs",
+      "Line": 169,
+      "Text": "Remove the View from here! It shouldn\u0027t be here and nothing should reference this View!",
+      "Context": "\r\n    public class RunnerInstance\r\n    {\r\n        // TODO: Remove the View from here! It shouldn\u0027t be here and nothing should reference this View!\r\n        public Runner View { get; private set; }\r\n        public RunnerViewModel ViewModel { get; private set; }\r\n",
+      "StartLine": 166,
+      "EndLine": 172
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "OpenBullet\\ViewModels\\StackerViewModel.cs",
+      "Line": 57,
+      "Text": "Find out why it\u0027s not saving them automatically from the ItemControl inside the Page)",
+      "Context": "\r\n        public void ConvertKeychains()\r\n        {\r\n            // Convert the keychains (TODO: Find out why it\u0027s not saving them automatically from the ItemControl inside the Page)\r\n            foreach (StackerBlockViewModel stackerBlock in Stack)\r\n            {\r\n                var block = stackerBlock.Block;",
+      "StartLine": 54,
+      "EndLine": 60
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "RuriLib\\Blocks\\BlockUtility.cs",
+      "Line": 544,
+      "Text": "Refactor this",
+      "Context": "                                break;\r\n\r\n                            case ListAction.Add:\r\n                                // TODO: Refactor this\r\n                                variable = data.Variables.Get(listName, CVar.VarType.List);\r\n                                if (variable == null) variable = data.GlobalVariables.Get(listName, CVar.VarType.List);\r\n                                if (variable == null) break;",
+      "StartLine": 541,
+      "EndLine": 547
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "RuriLib\\Blocks\\BlockUtility.cs",
+      "Line": 554,
+      "Text": "Refactor this",
+      "Context": "                                break;\r\n\r\n                            case ListAction.Remove:\r\n                                // TODO: Refactor this\r\n                                variable = data.Variables.Get(listName, CVar.VarType.List);\r\n                                if (variable == null) variable = data.GlobalVariables.Get(listName, CVar.VarType.List);\r\n                                if (variable == null) break;",
+      "StartLine": 551,
+      "EndLine": 557
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "RuriLib\\LoliScript\\LoliScript.cs",
+      "Line": 218,
+      "Text": "Refactor this with a properly written policy",
+      "Context": "            // Clean the inner Log\r\n            data.LogBuffer.Clear();\r\n\r\n            // TODO: Refactor this with a properly written policy\r\n            // If we have a custom status without forced continue OR we have a status that is not NONE or SUCCESS or CUSTOM\r\n            if ((data.Status == BotStatus.CUSTOM \u0026\u0026 !data.ConfigSettings.ContinueOnCustom) ||\r\n                (data.Status != BotStatus.NONE \u0026\u0026 data.Status != BotStatus.SUCCESS \u0026\u0026 data.Status != BotStatus.CUSTOM))",
+      "StartLine": 215,
+      "EndLine": 221
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "RuriLib\\Runner\\RunnerViewModel.cs",
+      "Line": 38,
+      "Text": "Split this into partial classes",
+      "Context": "    /// \u003Csummary\u003E\r\n    /// Main class that handles all the multi-threaded checking of a Wordlist given a Config.\r\n    /// \u003C/summary\u003E\r\n    // TODO: Split this into partial classes\r\n    public class RunnerViewModel : ViewModelBase, IRunnerMessaging, IRunner\r\n    {\r\n        #region Constructor",
+      "StartLine": 35,
+      "EndLine": 41
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "OpenBullet\\Views\\Main\\ProxyManager.xaml.cs",
+      "Line": 155,
+      "Text": "Refactor this function, it shouldn\u0027t belong in a view!",
+      "Context": "        }\r\n        #endregion\r\n\r\n        // TODO: Refactor this function, it shouldn\u0027t belong in a view!\r\n        public void AddProxies(IEnumerable\u003Cstring\u003E raw, ProxyType defaultType = ProxyType.Http, string defaultUsername = \u0022\u0022, string defaultPassword = \u0022\u0022)\r\n        {\r\n            OB.Logger.LogInfo(Components.ProxyManager, $\u0022Adding {raw.Count()} {defaultType} proxies to the database\u0022);",
+      "StartLine": 152,
+      "EndLine": 158
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "OpenBullet\\Views\\Main\\Configs\\Stacker.xaml.cs",
+      "Line": 183,
+      "Text": "Bring back Ctrl\u002BZ stuff",
+      "Context": "\r\n        private void RemoveBlock_MouseDown(object sender, MouseButtonEventArgs e)\r\n        {\r\n            // TODO: Bring back Ctrl\u002BZ stuff\r\n            //vm.LastDeletedBlock = IOManager.DuplicateBlock(vm.CurrentBlock.Block);\r\n            //vm.LastDeletedIndex = vm.Stack.IndexOf(vm.CurrentBlock);\r\n",
+      "StartLine": 180,
+      "EndLine": 186
+    }
+  ]
+}

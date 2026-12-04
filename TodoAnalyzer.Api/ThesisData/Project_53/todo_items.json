@@ -1,0 +1,185 @@
+{
+  "Project": "dotnet/Docker.DotNet",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "src\\Docker.DotNet\\Endpoints\\IContainerOperations.cs",
+      "Line": 320,
+      "Text": "Attach Web Socket",
+      "Context": "        /// \u003Cexception cref=\u0022HttpRequestException\u0022\u003EThe request failed due to an underlying issue such as network connectivity, DNS failure, server certificate validation or timeout.\u003C/exception\u003E\r\n        Task\u003CMultiplexedStream\u003E AttachContainerAsync(string id, bool tty, ContainerAttachParameters parameters, CancellationToken cancellationToken = default(CancellationToken));\r\n\r\n        // TODO: Attach Web Socket\r\n\r\n        /// \u003Csummary\u003E\r\n        /// Waits for a container to stop.",
+      "StartLine": 317,
+      "EndLine": 323
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "src\\Docker.DotNet\\Endpoints\\SwarmOperations.cs",
+      "Line": 18,
+      "Text": "Make typed error.",
+      "Context": "        {\r\n            if (statusCode == HttpStatusCode.ServiceUnavailable)\r\n            {\r\n                // TODO: Make typed error.\r\n                throw new Exception(\u0022Node is not part of a swarm.\u0022);\r\n            }\r\n        };",
+      "StartLine": 15,
+      "EndLine": 21
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "src\\Docker.DotNet\\Endpoints\\SwarmOperations.cs",
+      "Line": 53,
+      "Text": "Make typed error.",
+      "Context": "                        {\r\n                            if (statusCode == HttpStatusCode.NotAcceptable)\r\n                            {\r\n                                // TODO: Make typed error.\r\n                                throw new Exception(\u0022Node is already part of a swarm.\u0022);\r\n                            }\r\n                        }",
+      "StartLine": 50,
+      "EndLine": 56
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "src\\Docker.DotNet\\Endpoints\\SwarmOperations.cs",
+      "Line": 87,
+      "Text": "Make typed error.",
+      "Context": "                    {\r\n                        if (statusCode == HttpStatusCode.ServiceUnavailable)\r\n                        {\r\n                            // TODO: Make typed error.\r\n                            throw new Exception(\u0022Node is already part of a swarm.\u0022);\r\n                        }\r\n                    }",
+      "StartLine": 84,
+      "EndLine": 90
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "src\\Docker.DotNet\\Endpoints\\SwarmOperations.cs",
+      "Line": 109,
+      "Text": "Make typed error.",
+      "Context": "                        {\r\n                            if (statusCode == HttpStatusCode.ServiceUnavailable)\r\n                            {\r\n                                // TODO: Make typed error.\r\n                                throw new Exception(\u0022Node is not part of a swarm.\u0022);\r\n                            }\r\n                        }",
+      "StartLine": 106,
+      "EndLine": 112
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "src\\Docker.DotNet\\Endpoints\\SwarmOperations.cs",
+      "Line": 197,
+      "Text": "Make typed error.",
+      "Context": "                        {\r\n                            if (statusCode == HttpStatusCode.ServiceUnavailable)\r\n                            {\r\n                                // TODO: Make typed error.\r\n                                throw new Exception(\u0022Node is not part of a swarm.\u0022);\r\n                            }\r\n                        }",
+      "StartLine": 194,
+      "EndLine": 200
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "src\\Docker.DotNet\\Microsoft.Net.Http.Client\\BufferedReadStream.cs",
+      "Line": 228,
+      "Text": "Line length limits?",
+      "Context": "            }\r\n        }\r\n\r\n        // TODO: Line length limits?\r\n        public async Task\u003Cstring\u003E ReadLineAsync(CancellationToken cancel)\r\n        {\r\n            ThrowIfDisposed();",
+      "StartLine": 225,
+      "EndLine": 231
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "src\\Docker.DotNet\\Microsoft.Net.Http.Client\\BufferedReadStream.cs",
+      "Line": 241,
+      "Text": "Encoding enforcement",
+      "Context": "                    await EnsureBufferedAsync(cancel).ConfigureAwait(false);\r\n                }\r\n\r\n                char ch = (char)_buffer[_bufferOffset]; // TODO: Encoding enforcement\r\n                builder.Append(ch);\r\n                _bufferOffset\u002B\u002B;\r\n                _bufferCount--;",
+      "StartLine": 238,
+      "EndLine": 244
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "src\\Docker.DotNet\\Microsoft.Net.Http.Client\\ChunkedReadStream.cs",
+      "Line": 92,
+      "Text": "Validate buffer",
+      "Context": "\r\n        public async override Task\u003Cint\u003E ReadAsync(byte[] buffer, int offset, int count, CancellationToken cancellationToken)\r\n        {\r\n            // TODO: Validate buffer\r\n            ThrowIfDisposed();\r\n\r\n            if (_done)",
+      "StartLine": 89,
+      "EndLine": 95
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "src\\Docker.DotNet\\Microsoft.Net.Http.Client\\ChunkedReadStream.cs",
+      "Line": 146,
+      "Text": "Sync drain with timeout if small number of bytes remaining?  This will let us re-use the connection.",
+      "Context": "        {\r\n            if (disposing)\r\n            {\r\n                // TODO: Sync drain with timeout if small number of bytes remaining?  This will let us re-use the connection.\r\n                _inner.Dispose();\r\n            }\r\n            _disposed = true;",
+      "StartLine": 143,
+      "EndLine": 149
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "src\\Docker.DotNet\\Microsoft.Net.Http.Client\\ContentLengthReadStream.cs",
+      "Line": 91,
+      "Text": "Validate buffer",
+      "Context": "\r\n        public override int Read(byte[] buffer, int offset, int count)\r\n        {\r\n            // TODO: Validate buffer\r\n            if (_disposed)\r\n            {\r\n                return 0;",
+      "StartLine": 88,
+      "EndLine": 94
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "src\\Docker.DotNet\\Microsoft.Net.Http.Client\\ContentLengthReadStream.cs",
+      "Line": 110,
+      "Text": "Validate args",
+      "Context": "\r\n        public async override Task\u003Cint\u003E ReadAsync(byte[] buffer, int offset, int count, CancellationToken cancellationToken)\r\n        {\r\n            // TODO: Validate args\r\n            if (_disposed)\r\n            {\r\n                return 0;",
+      "StartLine": 107,
+      "EndLine": 113
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "src\\Docker.DotNet\\Microsoft.Net.Http.Client\\ContentLengthReadStream.cs",
+      "Line": 132,
+      "Text": "Sync drain with timeout if small number of bytes remaining?  This will let us re-use the connection.",
+      "Context": "        {\r\n            if (disposing)\r\n            {\r\n                // TODO: Sync drain with timeout if small number of bytes remaining?  This will let us re-use the connection.\r\n                _inner.Dispose();\r\n            }\r\n        }",
+      "StartLine": 129,
+      "EndLine": 135
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "src\\Docker.DotNet\\Microsoft.Net.Http.Client\\HttpConnection.cs",
+      "Line": 111,
+      "Text": "Verify HTTP/1.0 or 1.1.",
+      "Context": "            string responseLine = responseLines.First();\r\n            // HTTP/1.1 200 OK\r\n            string[] responseLineParts = responseLine.Split(new[] { \u0027 \u0027 }, 3);\r\n            // TODO: Verify HTTP/1.0 or 1.1.\r\n            if (responseLineParts.Length \u003C 2)\r\n            {\r\n                throw new HttpRequestException(\u0022Invalid response line: \u0022 \u002B responseLine);",
+      "StartLine": 108,
+      "EndLine": 114
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "src\\Docker.DotNet\\Microsoft.Net.Http.Client\\HttpConnection.cs",
+      "Line": 119,
+      "Text": "Validate range",
+      "Context": "            int statusCode = 0;\r\n            if (int.TryParse(responseLineParts[1], NumberStyles.None, CultureInfo.InvariantCulture, out statusCode))\r\n            {\r\n                // TODO: Validate range\r\n            }\r\n            else\r\n            {",
+      "StartLine": 116,
+      "EndLine": 122
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "src\\Docker.DotNet\\Microsoft.Net.Http.Client\\ManagedHandler.cs",
+      "Line": 149,
+      "Text": "Connection re-use is not supported.",
+      "Context": "\r\n            ProcessUrl(request);\r\n            ProcessHostHeader(request);\r\n            request.Headers.ConnectionClose = true; // TODO: Connection re-use is not supported.\r\n\r\n            ProxyMode proxyMode = DetermineProxyModeAndAddressLine(request);\r\n            Socket socket;",
+      "StartLine": 146,
+      "EndLine": 152
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "src\\Docker.DotNet\\Microsoft.Net.Http.Client\\ManagedHandler.cs",
+      "Line": 376,
+      "Text": "IPv6 hosts",
+      "Context": "\r\n            connectRequest.Headers.ProxyAuthorization = request.Headers.ProxyAuthorization;\r\n            connectRequest.Method = new HttpMethod(\u0022CONNECT\u0022);\r\n            // TODO: IPv6 hosts\r\n            string authority = request.GetHostProperty() \u002B \u0022:\u0022 \u002B request.GetPortProperty().Value;\r\n            connectRequest.SetAddressLineProperty(authority);\r\n            connectRequest.Headers.Host = authority;",
+      "StartLine": 373,
+      "EndLine": 379
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "src\\Docker.DotNet\\Microsoft.Net.Http.Client\\ManagedHandler.cs",
+      "Line": 386,
+      "Text": "? await connectResponse.Content.LoadIntoBufferAsync(); // Drain any body",
+      "Context": "            try\r\n            {\r\n                connectResponse = await connection.SendAsync(connectRequest, cancellationToken);\r\n                // TODO:? await connectResponse.Content.LoadIntoBufferAsync(); // Drain any body\r\n                // There\u0027s no danger of accidently consuming real response data because the real request hasn\u0027t been sent yet.\r\n            }\r\n            catch (Exception ex)",
+      "StartLine": 383,
+      "EndLine": 389
+    }
+  ]
+}

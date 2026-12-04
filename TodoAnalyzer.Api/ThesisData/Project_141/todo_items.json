@@ -1,0 +1,155 @@
+{
+  "Project": "VaughnVernon/IDDD_Samples_NET",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "iddd_agilepm\\Application\\ApplicationServiceLifeCycle.cs",
+      "Line": 9,
+      "Text": "implement",
+      "Context": "namespace SaaSOvation.AgilePM.Application\r\n{\r\n    /// \u003Csummary\u003E\r\n    /// TODO: implement\r\n    /// \u003C/summary\u003E\r\n    public class ApplicationServiceLifeCycle\r\n    {",
+      "StartLine": 6,
+      "EndLine": 12
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "iddd_agilepm\\Application\\Products\\ProductApplicationService.cs",
+      "Line": 152,
+      "Text": "implement",
+      "Context": "\r\n        void SendEmailForTimedOutProcess(Product product)\r\n        {\r\n            // TODO: implement\r\n        }\r\n\r\n        void RequestProductDiscussionFor(Product product)",
+      "StartLine": 149,
+      "EndLine": 155
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "iddd_agilepm\\Application\\Products\\ProductApplicationService.cs",
+      "Line": 175,
+      "Text": "determine add-on enabled",
+      "Context": "        DiscussionAvailability RequestDiscussionIfAvailable()\r\n        {\r\n            var availability = DiscussionAvailability.AddOnNotEnabled;\r\n            var enabled = true; // TODO: determine add-on enabled\r\n            if (enabled)\r\n            {\r\n                availability = DiscussionAvailability.Requested;",
+      "StartLine": 172,
+      "EndLine": 178
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "iddd_agilepm\\Application\\Products\\ProductApplicationService.cs",
+      "Line": 204,
+      "Text": "handle null properly",
+      "Context": "            {\r\n                ApplicationServiceLifeCycle.Fail(ex);\r\n            }\r\n            // TODO: handle null properly\r\n            return productId.Id;\r\n        }\r\n    }",
+      "StartLine": 201,
+      "EndLine": 207
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "iddd_agilepm\\Domain.Model\\Products\\Product.cs",
+      "Line": 44,
+      "Text": "validation currently missing",
+      "Context": "            this.DiscussionInitiationId = null;\r\n            this.Name = name;\r\n            this.ProductId = productId;\r\n            this.ProductOwnerId = productOwnerId; // TODO: validation currently missing\r\n\r\n            DomainEventPublisher\r\n                .Instance",
+      "StartLine": 41,
+      "EndLine": 47
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "iddd_agilepm\\Domain.Model\\Products\\Product.cs",
+      "Line": 86,
+      "Text": "publish event",
+      "Context": "            {\r\n                this.ProductOwnerId = productOwner.ProductOwnerId;\r\n\r\n                // TODO: publish event\r\n            }\r\n        }\r\n",
+      "StartLine": 83,
+      "EndLine": 89
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "iddd_agilepm\\Domain.Model\\Teams\\TeamMember.cs",
+      "Line": 21,
+      "Text": "consider length restrictions on TeamMemberId.Id",
+      "Context": "        {\r\n            get \r\n            {\r\n                // TODO: consider length restrictions on TeamMemberId.Id\r\n                return new TeamMemberId(this.TenantId, this.Username); \r\n            }\r\n        }",
+      "StartLine": 18,
+      "EndLine": 24
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "iddd_collaboration\\Domain.Model\\Calendars\\CalendarEntry.cs",
+      "Line": 91,
+      "Text": "consider",
+      "Context": "        {\r\n            if (description == null)\r\n            {\r\n                // TODO: consider\r\n            }\r\n\r\n            description = description.Trim();",
+      "StartLine": 88,
+      "EndLine": 94
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "iddd_collaboration\\Domain.Model\\Calendars\\CalendarEntry.cs",
+      "Line": 127,
+      "Text": "consider",
+      "Context": "        {\r\n            if (location == null)\r\n            {\r\n                // TODO: consider\r\n            }\r\n\r\n            location = location.Trim();",
+      "StartLine": 124,
+      "EndLine": 130
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "iddd_common\\Port.Adapters\\Persistence\\AbstractQueryService.cs",
+      "Line": 12,
+      "Text": "consider refactoring away from abstract class in favor of composition",
+      "Context": "namespace SaaSOvation.Common.Port.Adapters.Persistence\r\n{\r\n    /// \u003Csummary\u003E\r\n    /// TODO: consider refactoring away from abstract class in favor of composition\r\n    /// \u003C/summary\u003E\r\n    public abstract class AbstractQueryService\r\n    {",
+      "StartLine": 9,
+      "EndLine": 15
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "iddd_common\\Port.Adapters\\Persistence\\ResultSetObjectMapper.cs",
+      "Line": 109,
+      "Text": "ensure correctness",
+      "Context": "        }\r\n\r\n        /// \u003Csummary\u003E\r\n        /// TODO: ensure correctness\r\n        /// \u003C/summary\u003E\r\n        /// \u003Cparam name=\u0022type\u0022\u003E\u003C/param\u003E\r\n        /// \u003Creturns\u003E\u003C/returns\u003E",
+      "StartLine": 106,
+      "EndLine": 112
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "iddd_agilepm\\Application\\Products\\BacklogItems\\BacklogItemApplicationService.cs",
+      "Line": 19,
+      "Text": "APIs for student assignment",
+      "Context": "\r\n        readonly IBacklogItemRepository backlogItemRepository;\r\n\r\n        // TODO: APIs for student assignment\r\n    }\r\n}",
+      "StartLine": 16,
+      "EndLine": 21
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "iddd_agilepm\\Domain.Model\\Products\\Sprints\\Sprint.cs",
+      "Line": 79,
+      "Text": "publish event / student assignment",
+      "Context": "        {\r\n            this.Goals = goals;\r\n\r\n            // TODO: publish event / student assignment\r\n        }\r\n\r\n        public void CaptureRetrospectiveMeetinResults(string retrospective)",
+      "StartLine": 76,
+      "EndLine": 82
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "iddd_agilepm\\Domain.Model\\Products\\Sprints\\Sprint.cs",
+      "Line": 86,
+      "Text": "publish event / student assignment",
+      "Context": "        {\r\n            this.Retrospective = retrospective;\r\n\r\n            // TODO: publish event / student assignment\r\n        }\r\n\r\n        public void Commit(BacklogItem backlogItem)",
+      "StartLine": 83,
+      "EndLine": 89
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "iddd_agilepm\\Domain.Model\\Products\\Sprints\\Sprint.cs",
+      "Line": 116,
+      "Text": "publish event",
+      "Context": "        {\r\n            this.Name = name;\r\n\r\n            // TODO: publish event\r\n        }\r\n\r\n        public void ReOrderFrom(BacklogItemId id, int orderOfPriority)",
+      "StartLine": 113,
+      "EndLine": 119
+    }
+  ]
+}

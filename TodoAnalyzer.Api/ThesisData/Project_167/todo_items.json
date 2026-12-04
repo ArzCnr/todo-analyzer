@@ -1,0 +1,455 @@
+{
+  "Project": "Pscx/Pscx",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "Src\\Pscx.Core\\PscxDelegates.cs",
+      "Line": 14,
+      "Text": "Remove these and just use System.Action and System.Func\u003CT\u003E",
+      "Context": "\r\nnamespace Pscx\r\n{\r\n    // TODO: Remove these and just use System.Action and System.Func\u003CT\u003E\r\n    public delegate void Action();\r\n    public delegate T Producer\u003CT\u003E();\r\n",
+      "StartLine": 11,
+      "EndLine": 17
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "Src\\Pscx.Core\\PscxErrorRecord.cs",
+      "Line": 17,
+      "Text": "localize",
+      "Context": "    {\r\n        public static ErrorRecord InvalidPath(string parameter, string sourcePath, string violation)\r\n        {\r\n            // TODO: localize\r\n            string message = \u0022The parameter {0} has an invalid value \u0027{1}\u0027: {2}\u0022;\r\n            Exception ex = new ArgumentException(String.Format(message, parameter, sourcePath, violation));\r\n",
+      "StartLine": 14,
+      "EndLine": 20
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "Src\\Pscx.Core\\PscxPathAttribute.cs",
+      "Line": 224,
+      "Text": "convert these errors to Asserts aimed at developer;",
+      "Context": "            return outputData;\r\n        }\r\n\r\n        // TODO: convert these errors to Asserts aimed at developer;\r\n        // include text for end-user to report the errors to CodePlex.\r\n        private void EnsureValidProperties()\r\n        {           ",
+      "StartLine": 221,
+      "EndLine": 227
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "Src\\Pscx.Core\\PscxPathAttribute.cs",
+      "Line": 232,
+      "Text": "localise",
+      "Context": "            if ((PathType == PscxPathType.Unknown) ||\r\n                (!Enum.IsDefined(typeof(PscxPathType), PathType)))\r\n            {\r\n                // TODO: localise\r\n                throw new ArgumentOutOfRangeException(\u0022PathType\u0022,\r\n                    \u0022PscxPathAttribute initialization error: PathType can only be Leaf, \u0022 \u002B\r\n                    \u0022Container or LeafOrContainer. The default value is None.\u0022);",
+      "StartLine": 229,
+      "EndLine": 235
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "Src\\Pscx.Core\\PscxPathAttribute.cs",
+      "Line": 242,
+      "Text": "localise",
+      "Context": "            {\r\n                if (ShouldExist == false)\r\n                {\r\n                    // TODO: localise\r\n                    throw new ArgumentException(\r\n                        \u0022When enforcing a PathType, ShouldExist must not be explicitly set to false as it is impossible to know the PathType of a non-existant path.\u0022, \u0022ShouldExist\u0022);\r\n                }",
+      "StartLine": 239,
+      "EndLine": 245
+    },
+    {
+      "Id": 6,
+      "Type": "FIXME",
+      "File": "Src\\Pscx.Core\\Commands\\PscxCmdlet.cs",
+      "Line": 28,
+      "Text": "ugly",
+      "Context": "        private string _currentPath;\r\n        private string _cmdletName;\r\n\r\n        // FIXME: ugly\r\n        protected bool _initialized;\r\n\r\n        protected PscxCmdlet()",
+      "StartLine": 25,
+      "EndLine": 31
+    },
+    {
+      "Id": 7,
+      "Type": "FIXME",
+      "File": "Src\\Pscx.Core\\Commands\\PscxCmdlet.cs",
+      "Line": 301,
+      "Text": "Check ValidateRange, ValidateSet, etc...",
+      "Context": "                if (value == null)\r\n                {\r\n                    value = PscxContext.Instance.Preferences[pref.VariableName] ?? pref.DefaultValue;\r\n                    // FIXME: Check ValidateRange, ValidateSet, etc...\r\n                }\r\n\r\n                if ((pi.PropertyType == typeof(SwitchParameter)) \u0026\u0026 !((SwitchParameter)(value)).IsPresent)",
+      "StartLine": 298,
+      "EndLine": 304
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "Src\\Pscx.Core\\Commands\\PscxCmdlet.cs",
+      "Line": 370,
+      "Text": "localize",
+      "Context": "            // NOTE: for Pscx developers (only assert if pipeline is terminating normally)\r\n            if (!Stopping)\r\n            {\r\n                // TODO: localize\r\n                //Trace.Assert(this._initialized, String.Format(\r\n                //    \u0022Pscx Developer Error: {0}\\n\\nFailure to call \u0022 \u002B\r\n                //    \u0022base members in BeginProcessing, ProcessRecord and/or EndProcessing \u0022 \u002B ",
+      "StartLine": 367,
+      "EndLine": 373
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "Src\\Pscx.Core\\Commands\\PscxCmdlet.PscxPathInfo.cs",
+      "Line": 117,
+      "Text": "localize",
+      "Context": "\r\n            if (pscxPath.IsValid == false)\r\n            {\r\n                // todo: localize\r\n                string description = String.Format(\r\n                    \u0022The path \u0027{0}\u0027 supplied for {1} is invalid.\u0022,\r\n                    pscxPath, parameterName);",
+      "StartLine": 114,
+      "EndLine": 120
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "Src\\Pscx.Core\\Commands\\PscxCmdlet.PscxPathInfo.cs",
+      "Line": 180,
+      "Text": "localize",
+      "Context": "\r\n            if (!exists)\r\n            {\r\n                // TODO: localize\r\n                string description = String.Format(\r\n                    \u0022The path \u0027{0}\u0027 supplied for {1} must exist.\u0022,\r\n                    pscxPath, parameterName);",
+      "StartLine": 177,
+      "EndLine": 183
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "Src\\Pscx.Core\\Commands\\PscxCmdlet.PscxPathInfo.cs",
+      "Line": 222,
+      "Text": "localize",
+      "Context": "                constraints.AddRange(pathAttrib.ProviderTypes);\r\n            }\r\n\r\n            // TODO: localize\r\n            string description = String.Format(\r\n                \u0022The path \u0027{0}\u0027 supplied for {1} is not contained in a provider compatible with {2}.\u0022,\r\n                pscxPath, parameterName, this.CmdletName);",
+      "StartLine": 219,
+      "EndLine": 225
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "Src\\Pscx.Core\\Commands\\PscxCmdlet.PscxPathInfo.cs",
+      "Line": 288,
+      "Text": "localize",
+      "Context": "\r\n            if ((pathType \u0026 expectedPathType) != pathType)\r\n            {\r\n                // TODO: localize\r\n                string description = String.Format(\u0022Path type is {0}; expecting {1}\u0022, pathType, expectedPathType);\r\n\r\n                // path type violation (terminating)",
+      "StartLine": 285,
+      "EndLine": 291
+    },
+    {
+      "Id": 13,
+      "Type": "FIXME",
+      "File": "Src\\Pscx.Core\\Commands\\PscxInputObjectPathCommandBase.cs",
+      "Line": 72,
+      "Text": "this probably belongs somewhere else.",
+      "Context": "        {\r\n            base.BeginProcessing();\r\n\r\n            // FIXME: this probably belongs somewhere else.\r\n            if (_settings.ProcessFileInfoAsPath)\r\n            {\r\n                //RegisterInputType\u003CFileInfo\u003E(delegate(FileInfo fileInfo)",
+      "StartLine": 69,
+      "EndLine": 75
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "Src\\Pscx.Core\\IO\\PscxPathInfo.cs",
+      "Line": 305,
+      "Text": "localize",
+      "Context": "            EnsureValid();\r\n            if (_pathInfo == null)\r\n            {\r\n                // TODO: localize\r\n                throw new PSInvalidOperationException(\r\n                    \u0022This object represents a literal (unresolved) path. A PathInfo can only represent a resolved path.\u0022);\r\n            }",
+      "StartLine": 302,
+      "EndLine": 308
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "Src\\Pscx.Core\\Validation\\ValidatePathAttribute.cs",
+      "Line": 97,
+      "Text": "if we were more powershelly here, would would try to coerce args",
+      "Context": "            {\r\n                Type inputType = arguments.GetType();\r\n\r\n                // TODO: if we were more powershelly here, would would try to coerce args\r\n                // to string or string[] ourselves using langprimitives\r\n\r\n                if ((inputType == typeof(string[])) ||",
+      "StartLine": 94,
+      "EndLine": 100
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "Src\\Pscx.Core\\Validation\\ValidatePathAttribute.cs",
+      "Line": 134,
+      "Text": "convert these errors to Asserts aimed at developer; include text for end-user to report the errors to CodePlex.",
+      "Context": "\r\n        #endregion\r\n\r\n        // TODO: convert these errors to Asserts aimed at developer; include text for end-user to report the errors to CodePlex.        \r\n        private void EnsureValidProperties()\r\n        {\r\n            // Unknown is a return value only ",
+      "StartLine": 131,
+      "EndLine": 137
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "Src\\Pscx.Core\\Validation\\ValidatePathAttribute.cs",
+      "Line": 141,
+      "Text": "localise",
+      "Context": "            if ((PathType == PscxPathType.Unknown) ||\r\n                (!Enum.IsDefined(typeof(PscxPathType), PathType)))\r\n            {\r\n                // TODO: localise\r\n                throw new ArgumentOutOfRangeException(\u0022PathType\u0022,\r\n                    \u0022ValidatePathAttribute initialization error: PathType can only be Leaf, \u0022 \u002B\r\n                    \u0022Container or LeafOrContainer. The default value is None.\u0022);",
+      "StartLine": 138,
+      "EndLine": 144
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "Src\\Pscx.Core\\Validation\\ValidatePathAttribute.cs",
+      "Line": 151,
+      "Text": "localise",
+      "Context": "            {\r\n                if (ShouldExist == false)\r\n                {\r\n                    // TODO: localise\r\n                    throw new ArgumentException(\r\n                        \u0022When enforcing a PathType, ShouldExist must not be explicitly set to false as it is impossible to know the PathType of a non-existant path.\u0022, \u0022ShouldExist\u0022);\r\n                }",
+      "StartLine": 148,
+      "EndLine": 154
+    },
+    {
+      "Id": 19,
+      "Type": "TODO",
+      "File": "Src\\Pscx\\Commands\\Drawing\\ExportBitmapCommand.cs",
+      "Line": 139,
+      "Text": "localize",
+      "Context": "                var file = new FileInfo(path);\r\n                if (file.Length == 0)\r\n                {\r\n                    // TODO: localize\r\n                    WriteWarning(\u0022PassThru file has a length of zero.\u0022);\r\n                }\r\n                WriteObject(new FileInfo(path));",
+      "StartLine": 136,
+      "EndLine": 142
+    },
+    {
+      "Id": 20,
+      "Type": "TODO",
+      "File": "Src\\Pscx\\Commands\\Net\\SetHttpResource.cs",
+      "Line": 60,
+      "Text": "Change to Set error",
+      "Context": "            }\r\n            catch (Exception ex)\r\n            {\r\n                // TODO: Change to Set error\r\n                this.ErrorHandler.WriteGetHttpResourceError(this.Url.ToString(), ex);\r\n            }\r\n            finally",
+      "StartLine": 57,
+      "EndLine": 63
+    },
+    {
+      "Id": 21,
+      "Type": "FIXME",
+      "File": "Src\\Pscx\\Commands\\Reflection\\GetExportedTypeCommand.cs",
+      "Line": 177,
+      "Text": "considered harmful ;-)",
+      "Context": "//                            EnableAssemblyResolver();\r\n//                            retried = true;\r\n\r\n//                            goto retry; // FIXME: considered harmful ;-)\r\n//                        }\r\n//                    }\r\n",
+      "StartLine": 174,
+      "EndLine": 180
+    },
+    {
+      "Id": 22,
+      "Type": "FIXME",
+      "File": "Src\\Pscx\\Providers\\AssemblyCache\\AssemblyCacheProvider.cs",
+      "Line": 211,
+      "Text": "PowerShell Connect #387048",
+      "Context": "\r\n\t\t\t\tICollection\u003CAssemblyName\u003E assemblyNames = GetAssemblyNames(path);\r\n\r\n                // FIXME: PowerShell Connect #387048\r\n\t\t\t\tif (path == BACKSLASH)\r\n\t\t\t\t{\r\n\t\t\t\t\t// root, e.g. GAC:\\",
+      "StartLine": 208,
+      "EndLine": 214
+    },
+    {
+      "Id": 23,
+      "Type": "TODO",
+      "File": "Src\\Pscx\\Providers\\AssemblyCache\\AssemblyCacheProvider.cs",
+      "Line": 412,
+      "Text": "extract root from provider qualified path, e.g. assemblycache::\\\\gac\\system.web",
+      "Context": "\r\n\t\t    if (PSDriveInfo == null)\r\n\t\t\t{\r\n\t\t\t\t// TODO: extract root from provider qualified path, e.g. assemblycache::\\\\gac\\system.web\r\n\t\t\t\tthrow PscxException.NotImplementedYet(\u0022Provider-qualified paths are not yet supported. Please map a new drive to this location.\u0022);\r\n\t\t\t}\r\n\t\t    ",
+      "StartLine": 409,
+      "EndLine": 415
+    },
+    {
+      "Id": 24,
+      "Type": "TODO",
+      "File": "Src\\Pscx\\Commands\\Database\\Ado\\AdoCommandBase.cs",
+      "Line": 278,
+      "Text": "dump out available OLEDB providers",
+      "Context": "            // no way to specify OLEDB provider with simple parameterset, warn the user.\r\n            if (this.ParameterSetName == PARAMSET_SIMPLE)\r\n            {\r\n                // TODO: dump out available OLEDB providers\r\n                var exception = new ArgumentException(\u0022If you use OLEDB you must use either -Connection \u0022 \u002B\r\n                    \u0022or -ConnectionProperties parameters as OLEDB needs a sub-provider.\u0022);\r\n",
+      "StartLine": 275,
+      "EndLine": 281
+    },
+    {
+      "Id": 25,
+      "Type": "TODO",
+      "File": "Src\\Pscx\\Commands\\Database\\Ado\\InvokeAdoCommandCommand.cs",
+      "Line": 96,
+      "Text": "improve this - it doesn\u0027t support much",
+      "Context": "            {\r\n                foreach (DictionaryEntry entry in this.CommandParameters)\r\n                {\r\n                    // TODO: improve this - it doesn\u0027t support much\r\n                    string name = (string) entry.Key;\r\n                    DbParameter param = _factory.CreateParameter();\r\n                    param.ParameterName = name;",
+      "StartLine": 93,
+      "EndLine": 99
+    },
+    {
+      "Id": 26,
+      "Type": "TODO",
+      "File": "Src\\Pscx\\Commands\\IO\\Compression\\ExpandArchiveCommand.cs",
+      "Line": 85,
+      "Text": "localize",
+      "Context": "            {\r\n                OutputPath = PscxPathInfo.FromPathInfo(this.CurrentProviderLocation(FileSystemProvider.ProviderName));\r\n\r\n                // todo: localize\r\n                WriteVerbose(\u0022Using FileSystemProvider current location for OutputPath: \u0022 \u002B OutputPath);\r\n            }\r\n            string sevenZDll = PscxContext.Instance.Is64BitProcess ? \u00227z64.dll\u0022 : \u00227z.dll\u0022;",
+      "StartLine": 82,
+      "EndLine": 88
+    },
+    {
+      "Id": 27,
+      "Type": "TODO",
+      "File": "Src\\Pscx\\Commands\\IO\\Compression\\ExpandArchiveCommand.cs",
+      "Line": 175,
+      "Text": "verify behaviour; in v3, add promptforchoice",
+      "Context": "\r\n            extractor.FileExists \u002B= (sender, args) =\u003E\r\n            {\r\n                // TODO: verify behaviour; in v3, add promptforchoice\r\n\r\n                //args.Cancel = !this.Force; // abort entire process?\r\n                //args.FileName = null; // skip this file",
+      "StartLine": 172,
+      "EndLine": 178
+    },
+    {
+      "Id": 28,
+      "Type": "TODO",
+      "File": "Src\\Pscx\\Commands\\IO\\Compression\\ExpandArchiveCommand.cs",
+      "Line": 237,
+      "Text": "",
+      "Context": "                extractor.FileExtractionStarted \u002B=\r\n                    (sender, args) =\u003E\r\n                        {\r\n                            // TODO\r\n                        };\r\n\r\n                extractor.FileExtractionFinished \u002B=",
+      "StartLine": 234,
+      "EndLine": 240
+    },
+    {
+      "Id": 29,
+      "Type": "TODO",
+      "File": "Src\\Pscx\\Commands\\IO\\Compression\\ExpandArchiveCommand.cs",
+      "Line": 243,
+      "Text": "",
+      "Context": "                extractor.FileExtractionFinished \u002B=\r\n                    (sender, args) =\u003E\r\n                        {\r\n                            // TODO\r\n                        };\r\n            }\r\n        }",
+      "StartLine": 240,
+      "EndLine": 246
+    },
+    {
+      "Id": 30,
+      "Type": "TODO",
+      "File": "Src\\Pscx\\Commands\\IO\\Compression\\ExpandArchiveCommand.cs",
+      "Line": 271,
+      "Text": "localize",
+      "Context": "\r\n            if ((Index != null) || (EntryPath != null))\r\n            {\r\n                // todo: localize\r\n                WriteWarning(\u0022Ignoring -Index and/or -EntryPath arguments.\u0022);\r\n            }\r\n",
+      "StartLine": 268,
+      "EndLine": 274
+    },
+    {
+      "Id": 31,
+      "Type": "TODO",
+      "File": "Src\\Pscx\\Commands\\IO\\Compression\\SevenZipBase.cs",
+      "Line": 257,
+      "Text": "localize",
+      "Context": "\r\n                if (archive == null)\r\n                {\r\n                    // todo: localize\r\n                    var ex = new InvalidDataException(\u0022Creating interface IInArchive failed.\u0022);\r\n                    var record = new ErrorRecord(ex, \u0022GetClassIdFromKnownFormat\u0022,\r\n                        ErrorCategory.InvalidData, _format);",
+      "StartLine": 254,
+      "EndLine": 260
+    },
+    {
+      "Id": 32,
+      "Type": "TODO",
+      "File": "Src\\Pscx\\Commands\\IO\\Compression\\SevenZipBase.cs",
+      "Line": 273,
+      "Text": "localize",
+      "Context": "                    int hr = archive.Open(stream, ref CheckPos, null);\r\n                    if (hr != 0)\r\n                    {\r\n                        // todo: localize\r\n                        var ex = new InvalidOperationException(String.Format(\u0022Internal error! hresult: {0:X8}\u0022, hr));\r\n                        _command.ErrorHandler.HandleFileError(true, _archivePscxPath.ProviderPath, ex);\r\n                    }",
+      "StartLine": 270,
+      "EndLine": 276
+    },
+    {
+      "Id": 33,
+      "Type": "TODO",
+      "File": "Src\\Pscx\\Commands\\IO\\Compression\\SevenZipBase.cs",
+      "Line": 281,
+      "Text": "localize",
+      "Context": "\r\n                    EntryCount = archive.GetNumberOfItems();\r\n\r\n                    // todo: localize\r\n                    _command.WriteVerbose(EntryCount \u002B \u0022 item(s) in archive.\u0022);\r\n\r\n                    for (uint index = 0; index \u003C EntryCount; index\u002B\u002B)",
+      "StartLine": 278,
+      "EndLine": 284
+    },
+    {
+      "Id": 34,
+      "Type": "TODO",
+      "File": "Src\\Pscx\\Commands\\IO\\Compression\\SevenZipBase.cs",
+      "Line": 298,
+      "Text": "localize",
+      "Context": "                        }\r\n                        catch (Exception ex)\r\n                        {\r\n                            // todo: localize\r\n                            var readException = new ArgumentException(\r\n                                String.Format(\u0022Error reading index {0}\u0022, index), ex);\r\n                            _command.WriteError(new ErrorRecord(readException, \u0022ArchiveReadFail\u0022, ErrorCategory.ReadError, null));",
+      "StartLine": 295,
+      "EndLine": 301
+    },
+    {
+      "Id": 35,
+      "Type": "TODO",
+      "File": "Src\\Pscx\\Commands\\IO\\Compression\\SevenZipBase.cs",
+      "Line": 333,
+      "Text": "localize",
+      "Context": "\r\n        public void WriteScanProgressRecord(uint index, ArchiveEntry entry)\r\n        {\r\n            // TODO: localize\r\n            var scanProgress = new ProgressRecord(ProgressActivityScan,\r\n                \u0022Scanning \u0022 \u002B _archivePscxPath.ProviderPath, entry.Path)\r\n               {",
+      "StartLine": 330,
+      "EndLine": 336
+    },
+    {
+      "Id": 36,
+      "Type": "TODO",
+      "File": "Src\\Pscx\\Commands\\IO\\Compression\\SevenZipBase.cs",
+      "Line": 337,
+      "Text": "log resharper 4.0 bug here (says float cast is redundant)",
+      "Context": "            var scanProgress = new ProgressRecord(ProgressActivityScan,\r\n                \u0022Scanning \u0022 \u002B _archivePscxPath.ProviderPath, entry.Path)\r\n               {\r\n                   // TODO: log resharper 4.0 bug here (says float cast is redundant)\r\n                   PercentComplete = ((int)(((float)index / (float)EntryCount) * 100))\r\n               };\r\n            Command.WriteProgress(scanProgress);",
+      "StartLine": 334,
+      "EndLine": 340
+    },
+    {
+      "Id": 37,
+      "Type": "TODO",
+      "File": "Src\\Pscx\\Commands\\IO\\Compression\\SevenZipBase.cs",
+      "Line": 353,
+      "Text": "log resharper 4.0 bug",
+      "Context": "        {\r\n            EnsureNotDisposed();\r\n            return ((IEnumerable\u003CArchiveEntry\u003E)this).GetEnumerator();\r\n            //return GetEnumerator(); // TODO: log resharper 4.0 bug\r\n        }\r\n\r\n        #endregion",
+      "StartLine": 350,
+      "EndLine": 356
+    },
+    {
+      "Id": 38,
+      "Type": "TODO",
+      "File": "Src\\Pscx\\Commands\\IO\\Compression\\WriteArchiveCommandBase.cs",
+      "Line": 27,
+      "Text": "implement this",
+      "Context": "\r\n        private IArchiveWriter _writer;        \r\n/*\r\n        private SwitchParameter _removeOriginal; // TODO: implement this\r\n*/\r\n\r\n        [Parameter(Position = 1, ParameterSetName = ParameterSetLiteralPath)]",
+      "StartLine": 24,
+      "EndLine": 30
+    },
+    {
+      "Id": 39,
+      "Type": "TODO",
+      "File": "Src\\Pscx\\Commands\\IO\\Compression\\WriteZipCommand.cs",
+      "Line": 51,
+      "Text": "localize",
+      "Context": "\t\t\t\r\n            if (OutputPath == null)\r\n\t\t\t{\r\n                // todo: localize\r\n\t\t\t\tWriteVerbose(\u0022Mode: Each file is compressed separately.\u0022);\t\t\t\t\r\n                writer = new MultipleArchiveZipWriter(this);\r\n                if (FlattenPaths.IsPresent)",
+      "StartLine": 48,
+      "EndLine": 54
+    },
+    {
+      "Id": 40,
+      "Type": "TODO",
+      "File": "Src\\Pscx\\Commands\\IO\\Compression\\WriteZipCommand.cs",
+      "Line": 63,
+      "Text": "localize",
+      "Context": "\t\t\t{\r\n                if (Append.IsPresent)\r\n                {\r\n                    // todo: localize\r\n                    WriteVerbose(\u0022Mode: single archive update of \u0022 \u002B OutputPath);\r\n                    writer = new SingleArchiveZipUpdater(this);\r\n                }",
+      "StartLine": 60,
+      "EndLine": 66
+    },
+    {
+      "Id": 41,
+      "Type": "TODO",
+      "File": "Src\\Pscx\\Commands\\IO\\Compression\\WriteZipCommand.cs",
+      "Line": 69,
+      "Text": "localize",
+      "Context": "                }\r\n                else\r\n                {\r\n                    // todo: localize\r\n                    WriteVerbose(\u0022Mode: All files are compressed into \u0022 \u002B OutputPath);\r\n                    writer = new SingleArchiveZipWriter(this);\r\n                }",
+      "StartLine": 66,
+      "EndLine": 72
+    },
+    {
+      "Id": 42,
+      "Type": "TODO",
+      "File": "Src\\Pscx\\Commands\\IO\\Compression\\ArchiveExtracter\\PscxSevenZipExtractor.cs",
+      "Line": 64,
+      "Text": "fix ignorecase",
+      "Context": "            }\r\n            else\r\n            {\r\n                // todo: fix ignorecase\r\n                Extract(entry =\u003E entry.Path.Equals(entryPath,\r\n                    StringComparison.OrdinalIgnoreCase));\r\n            }",
+      "StartLine": 61,
+      "EndLine": 67
+    },
+    {
+      "Id": 43,
+      "Type": "TODO",
+      "File": "Src\\Pscx\\Commands\\IO\\Compression\\ArchiveExtracter\\PscxSevenZipExtractor.cs",
+      "Line": 269,
+      "Text": "check if index matches an entry in _entries, setup the stream.",
+      "Context": "                // S_FALSE = 1\r\n                // S_OK = 0\r\n\r\n                // todo: check if index matches an entry in _entries, setup the stream.\r\n                Debug.WriteLine(String.Format(\u0022Mode: {0}; ArchiveCallback-\u003EGetStream {1}\u0022, askExtractMode, index));\r\n                _currentIndex = index;\r\n                if (askExtractMode == AskMode.kSkip)",
+      "StartLine": 266,
+      "EndLine": 272
+    },
+    {
+      "Id": 44,
+      "Type": "FIXME",
+      "File": "Src\\Pscx\\Commands\\IO\\Compression\\ArchiveWriter\\WriterBase.cs",
+      "Line": 310,
+      "Text": "do we risk heap fragmentation on heavy usage?",
+      "Context": "        {\r\n            Command.WriteVerbose(\u0022WriteStream input -\u003E output\u0022);\r\n\r\n            // FIXME: do we risk heap fragmentation on heavy usage?\r\n            //  perhaps a static buffer would be a better choice?\r\n            byte[] buffer = new byte[WriteArchiveCommandBase.BufferSize];\r\n            Copy(input, output, buffer);",
+      "StartLine": 307,
+      "EndLine": 313
+    },
+    {
+      "Id": 45,
+      "Type": "TODO",
+      "File": "Src\\Pscx\\Commands\\IO\\Compression\\ArchiveWriter\\GZip\\GZipWriter.cs",
+      "Line": 8,
+      "Text": "honour OutputPath - all gz files should go into this folder if specified.",
+      "Context": "//\r\n// Creation Date: Jan 4, 2007\r\n//\r\n// TODO: honour OutputPath - all gz files should go into this folder if specified.\r\n//---------------------------------------------------------------------\r\n\r\nusing System.IO;",
+      "StartLine": 5,
+      "EndLine": 11
+    }
+  ]
+}

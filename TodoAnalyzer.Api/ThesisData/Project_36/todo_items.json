@@ -1,0 +1,115 @@
+{
+  "Project": "FlaUI/FlaUI",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "src\\FlaUI.Core\\Tools\\ItemRealizer.cs",
+      "Line": 62,
+      "Text": "",
+      "Context": "\r\n            // Third we try by using the scrollbar controls itself\r\n            {\r\n                // TODO\r\n            }\r\n        }\r\n",
+      "StartLine": 59,
+      "EndLine": 65
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "src\\FlaUI.Core.UITests\\Patterns\\AnnotationPatternTests.cs",
+      "Line": 9,
+      "Text": "",
+      "Context": "    [Ignore(\u0022Need a sample app which provides this\u0022)]\r\n    public class AnnotationPatternTests\r\n    {\r\n        // TODO\r\n    }\r\n}",
+      "StartLine": 6,
+      "EndLine": 11
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "src\\FlaUI.Core.UITests\\Patterns\\DockPatternTests.cs",
+      "Line": 9,
+      "Text": "",
+      "Context": "    [Ignore(\u0022Need a sample app which provides this\u0022)]\r\n    public class DockPatternTests\r\n    {\r\n        // TODO\r\n    }\r\n}",
+      "StartLine": 6,
+      "EndLine": 11
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "src\\FlaUI.Core.UITests\\Patterns\\DragPatternTests.cs",
+      "Line": 9,
+      "Text": "",
+      "Context": "    [Ignore(\u0022Need a sample app which provides this\u0022)]\r\n    public class DragPatternTests\r\n    {\r\n        // TODO\r\n    }\r\n}",
+      "StartLine": 6,
+      "EndLine": 11
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "src\\FlaUI.Core.UITests\\Patterns\\DropTargetPatternTests.cs",
+      "Line": 9,
+      "Text": "",
+      "Context": "    [Ignore(\u0022Need a sample app which provides this\u0022)]\r\n    public class DropTargetPatternTests\r\n    {\r\n        // TODO\r\n    }\r\n}",
+      "StartLine": 6,
+      "EndLine": 11
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "src\\FlaUI.Core.UITests\\Patterns\\GridItemPatternTests.cs",
+      "Line": 9,
+      "Text": "",
+      "Context": "    [Ignore(\u0022Need a sample app which provides this\u0022)]\r\n    public class GridItemPatternTests\r\n    {\r\n        // TODO\r\n    }\r\n}",
+      "StartLine": 6,
+      "EndLine": 11
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "src\\FlaUI.Core.UITests\\Patterns\\ItemContainerPatternTests.cs",
+      "Line": 9,
+      "Text": "",
+      "Context": "    [Ignore(\u0022Need a sample app which provides this\u0022)]\r\n    public class ItemContainerPatternTests\r\n    {\r\n        // TODO\r\n    }\r\n}",
+      "StartLine": 6,
+      "EndLine": 11
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "src\\FlaUI.Core.UITests\\Patterns\\LegacyIAccessiblePatternTests.cs",
+      "Line": 9,
+      "Text": "",
+      "Context": "    [Ignore(\u0022Need a sample app which provides this\u0022)]\r\n    public class LegacyIAccessiblePatternTests\r\n    {\r\n        // TODO\r\n    }\r\n}",
+      "StartLine": 6,
+      "EndLine": 11
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "src\\FlaUI.Core.UITests\\Patterns\\MultipleViewPatternTests.cs",
+      "Line": 9,
+      "Text": "",
+      "Context": "    [Ignore(\u0022Need a sample app which provides this\u0022)]\r\n    public class MultipleViewPatternTests\r\n    {\r\n        // TODO\r\n    }\r\n}",
+      "StartLine": 6,
+      "EndLine": 11
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "src\\FlaUI.Core.UITests\\Patterns\\ObjectModelPatternTests.cs",
+      "Line": 9,
+      "Text": "",
+      "Context": "    [Ignore(\u0022Need a sample app which provides this\u0022)]\r\n    public class ObjectModelPatternTests\r\n    {\r\n        // TODO\r\n    }\r\n}",
+      "StartLine": 6,
+      "EndLine": 11
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "src\\FlaUI.UIA3\\Patterns\\StylesPattern.cs",
+      "Line": 25,
+      "Text": "Any way to implement that?",
+      "Context": "        {\r\n        }\r\n\r\n        // TODO: Any way to implement that?\r\n        //public void GetCachedExtendedPropertiesAsArray(IntPtr propertyArray, out int propertyCount){}\r\n        //public void GetCurrentExtendedPropertiesAsArray(IntPtr propertyArray, out int propertyCount){}\r\n    }",
+      "StartLine": 22,
+      "EndLine": 28
+    }
+  ]
+}

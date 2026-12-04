@@ -1,0 +1,1105 @@
+{
+  "Project": "microsoft/python-language-server",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "src\\Caching\\Impl\\ModuleDatabase.cs",
+      "Line": 188,
+      "Text": "resolving to a different version can be an option",
+      "Context": "                return dbPath;\r\n            }\r\n\r\n            // TODO: resolving to a different version can be an option\r\n            // Try with the major.minor Python version.\r\n            var pythonVersion = interpreter.Configuration.Version;\r\n",
+      "StartLine": 185,
+      "EndLine": 191
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "src\\Caching\\Impl\\ModuleDatabase.cs",
+      "Line": 209,
+      "Text": "make combined db rather than per module?",
+      "Context": "            // and it is responsible of overall management of the loaded Python modules.\r\n            for (var retries = 50; retries \u003E 0; --retries) {\r\n                try {\r\n                    // TODO: make combined db rather than per module?\r\n                    var dbPath = FindDatabaseFile(moduleName, filePath);\r\n                    if (string.IsNullOrEmpty(dbPath)) {\r\n                        return false;",
+      "StartLine": 206,
+      "EndLine": 212
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "src\\Caching\\Impl\\ModuleFactory.cs",
+      "Line": 37,
+      "Text": "better resolve circular references.",
+      "Context": "        /// \u003Csummary\u003EFor use in tests so missing members will assert.\u003C/summary\u003E\r\n        internal static bool EnableMissingMemberAssertions { get; set; }\r\n\r\n        // TODO: better resolve circular references.\r\n        private readonly ReentrancyGuard\u003Cstring\u003E _moduleReentrancy = new ReentrancyGuard\u003Cstring\u003E();\r\n        private readonly ModuleModel _model;\r\n        private readonly IGlobalScope _gs;",
+      "StartLine": 34,
+      "EndLine": 40
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "src\\Caching\\Impl\\ModuleFactory.cs",
+      "Line": 215,
+      "Text": "better handle generics.",
+      "Context": "\r\n        private IReadOnlyList\u003CIPythonType\u003E GetTypeArguments(string memberName, out string typeName) {\r\n            typeName = null;\r\n            // TODO: better handle generics.\r\n            // https://github.com/microsoft/python-language-server/issues/1215\r\n            // Determine generic type arguments, if any, so we can construct\r\n            // complex types from parts, such as Union[typing.Any, a.b.c].",
+      "StartLine": 212,
+      "EndLine": 218
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "src\\Caching\\Impl\\ModuleUniqueId.cs",
+      "Line": 64,
+      "Text": "for egg (https://github.com/microsoft/python-language-server/issues/196), consider *.egg-info",
+      "Context": "                while (!string.IsNullOrEmpty(versionFolder)) {\r\n                    // If module is in site-packages and is versioned, then unique id = name \u002B version \u002B interpreter version.\r\n                    // Example: \u0027requests\u0027 and \u0027requests-2.21.0.dist-info\u0027.\r\n                    // TODO: for egg (https://github.com/microsoft/python-language-server/issues/196), consider *.egg-info\r\n                    var folders = fs.GetFileSystemEntries(versionFolder, \u0022*-*.dist-info\u0022, SearchOption.TopDirectoryOnly)\r\n                        .Select(Path.GetFileName)\r\n                        .Where(n =\u003E n.StartsWith(moduleRootName, StringComparison.OrdinalIgnoreCase)) // Module name can be capitalized differently.",
+      "StartLine": 61,
+      "EndLine": 67
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "src\\Caching\\Impl\\RestoredGlobalScope.cs",
+      "Line": 43,
+      "Text": "re-declare __doc__, __name__, etc.",
+      "Context": "            foreach (var m in models.Concat(_model.Variables)) {\r\n                m.Populate(_factory, null, this);\r\n            }\r\n            // TODO: re-declare __doc__, __name__, etc.\r\n#if !DEBUG\r\n            _model = null;\r\n            _factory = null;",
+      "StartLine": 40,
+      "EndLine": 46
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "src\\LanguageServer\\Impl\\LanguageServer.Configuration.cs",
+      "Line": 227,
+      "Text": "Remove this one caching is working at any level again.",
+      "Context": "        private const string DefaultCachingLevel = \u0022None\u0022;\r\n\r\n        private AnalysisCachingLevel GetAnalysisCachingLevel(JToken analysisKey) {\r\n            // TODO: Remove this one caching is working at any level again.\r\n            // https://github.com/microsoft/python-language-server/issues/1758\r\n            return AnalysisCachingLevel.None;\r\n",
+      "StartLine": 224,
+      "EndLine": 230
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "src\\LanguageServer\\Impl\\PathsWatcher.cs",
+      "Line": 72,
+      "Text": "Use Filters in .NET Core 3.0.",
+      "Context": "                    fsw.Deleted \u002B= OnChanged;\r\n                    fsw.Renamed \u002B= OnChanged;\r\n\r\n                    fsw.Filter = \u0022*.p*\u0022; // .py, .pyc, .pth - TODO: Use Filters in .NET Core 3.0.\r\n\r\n                    _disposableBag\r\n                        .Add(() =\u003E _throttleTimer?.Dispose())",
+      "StartLine": 69,
+      "EndLine": 75
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "src\\Parsing\\Impl\\CodeFormattingOptions.cs",
+      "Line": 287,
+      "Text": "Tabs instead of spaces",
+      "Context": "                    res.Append(\r\n                        ReflowText(\r\n                            commentPrefix,\r\n                            new string(\u0027 \u0027, charsOnCurrentLine) \u002B commentPrefix,    // TODO: Tabs instead of spaces\r\n                            NewLineFormat ?? Environment.NewLine,\r\n                            WrappingWidth,\r\n                            lines.Skip(reflowStartingLine).Take(curLine - reflowStartingLine \u002B 1).ToArray()",
+      "StartLine": 284,
+      "EndLine": 290
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "src\\Parsing\\Impl\\Parser.cs",
+      "Line": 254,
+      "Text": "move from source unit  .TrimStart(\u0027 \u0027, \u0027\\t\u0027)",
+      "Context": "        }\r\n\r\n        public PythonAst ParseTopExpression(Uri module) {\r\n            // TODO: move from source unit  .TrimStart(\u0027 \u0027, \u0027\\t\u0027)\r\n            _alwaysAllowContextDependentSyntax = true;\r\n            var ret = new ReturnStatement(ParseTestListAsExpression());\r\n            _alwaysAllowContextDependentSyntax = false;",
+      "StartLine": 251,
+      "EndLine": 257
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "src\\Parsing\\Impl\\Parser.cs",
+      "Line": 3056,
+      "Text": "Fix the white space here",
+      "Context": "                            var minusWhiteSpace = _tokenWhiteSpace;\r\n\r\n                            NextToken();\r\n                            // TODO Fix the white space here\r\n                            var ret = new ConstantExpression(-2147483648);\r\n\r\n                            if (_verbatim) {",
+      "StartLine": 3053,
+      "EndLine": 3059
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "src\\Parsing\\Impl\\Parser.cs",
+      "Line": 3649,
+      "Text": "Use ateTerminator",
+      "Context": "                }\r\n            }\r\n\r\n            return FinishArgumentList(a, commaWhiteSpace, out ateTerminator);   // TODO: Use ateTerminator\r\n        }\r\n\r\n        private Arg FinishKeywordArgument(Expression t) {",
+      "StartLine": 3646,
+      "EndLine": 3652
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "src\\Parsing\\Test\\ParserRoundTripTest.cs",
+      "Line": 382,
+      "Text": "Comments inside of various groupings (base classes, etc...)",
+      "Context": "                }\r\n            }\r\n\r\n            // TODO: Comments inside of various groupings (base classes, etc...)\r\n            foreach (var preceedingText in commentTestCases) {\r\n                Console.WriteLine(\u0022----\u0022);\r\n                Console.WriteLine(preceedingText.Before);",
+      "StartLine": 379,
+      "EndLine": 385
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "src\\Parsing\\Test\\ParserRoundTripTest.cs",
+      "Line": 576,
+      "Text": "Trailing white space tests",
+      "Context": "\r\n        [TestMethod, Priority(1)]\r\n        public void ExpressionsTest() {            \r\n            // TODO: Trailing white space tests\r\n            // Unary Expressions\r\n            TestOneString(PythonLanguageVersion.V27, \u0022x=~42\u0022);\r\n            TestOneString(PythonLanguageVersion.V27, \u0022x=-42\u0022);",
+      "StartLine": 573,
+      "EndLine": 579
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "src\\Parsing\\Test\\ParserRoundTripTest.cs",
+      "Line": 741,
+      "Text": "All of these should pass in the binary expression case once we have error handling working",
+      "Context": "            }\r\n\r\n            foreach (var op in new[] { \u0022is\u0022, \u0022is not\u0022, \u0022in\u0022, \u0022not in\u0022 }) {\r\n                // TODO: All of these should pass in the binary expression case once we have error handling working\r\n                TestOneString(PythonLanguageVersion.V27, \u00221 \u0022 \u002B op \u002B \u0022 2\u0022);\r\n                TestOneString(PythonLanguageVersion.V27, \u00221  \u0022 \u002B op \u002B \u0022   2\u0022);\r\n            }",
+      "StartLine": 738,
+      "EndLine": 744
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "src\\Parsing\\Test\\ParserRoundTripTest.cs",
+      "Line": 1125,
+      "Text": "Vary all of these tests by putting the test case in a function def",
+      "Context": "\r\n        [TestMethod, Priority(1)]\r\n        public void TestStatements() {\r\n            // TODO: Vary all of these tests by putting the test case in a function def\r\n            // TODO: Vary all of these tests by adding trailing comments                        \r\n            TestOneString(PythonLanguageVersion.V27, \u0022def _process_result(self, (i\u0022);\r\n",
+      "StartLine": 1122,
+      "EndLine": 1128
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "src\\Parsing\\Test\\ParserRoundTripTest.cs",
+      "Line": 1126,
+      "Text": "Vary all of these tests by adding trailing comments",
+      "Context": "        [TestMethod, Priority(1)]\r\n        public void TestStatements() {\r\n            // TODO: Vary all of these tests by putting the test case in a function def\r\n            // TODO: Vary all of these tests by adding trailing comments                        \r\n            TestOneString(PythonLanguageVersion.V27, \u0022def _process_result(self, (i\u0022);\r\n\r\n            // Empty Statement",
+      "StartLine": 1123,
+      "EndLine": 1129
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "src\\Parsing\\Test\\ParserTests.cs",
+      "Line": 3896,
+      "Text": "https://github.com/Microsoft/PTVS/issues/337",
+      "Context": "                if (errorSink.Errors.Count != 0) {\r\n                    var fileErrors = errorSink.Errors.ToList();\r\n                    if (version == PythonLanguageVersion.V35) {\r\n                        // TODO: https://github.com/Microsoft/PTVS/issues/337\r\n                        fileErrors.RemoveAll(e =\u003E {\r\n                            return e.Message == \u0022non-keyword arg after keyword arg\u0022;\r\n                        });",
+      "StartLine": 3893,
+      "EndLine": 3899
+    },
+    {
+      "Id": 19,
+      "Type": "TODO",
+      "File": "src\\Parsing\\Test\\TokenizerRoundTripTest.cs",
+      "Line": 39,
+      "Text": "Add an explicit test for grouping characters and white space, e.g.:",
+      "Context": "        [TestCleanup]\r\n        public void TestCleanup() =\u003E TestEnvironmentImpl.TestCleanup();\r\n\r\n        // TODO: Add an explicit test for grouping characters and white space, e.g.:\r\n        // (a, b, [whitespace]\r\n        //  [more whitespace]   c, d)\r\n        //",
+      "StartLine": 36,
+      "EndLine": 42
+    },
+    {
+      "Id": 20,
+      "Type": "TODO",
+      "File": "src\\Analysis\\Ast\\Test\\ExpressionsTests.cs",
+      "Line": 191,
+      "Text": "Enable analysis of f-strings",
+      "Context": "                .And.HaveVariable(\u0022ry\u0022).OfType(BuiltinTypeId.Str)\r\n                .And.HaveVariable(\u0022yr\u0022).OfType(BuiltinTypeId.Str)\r\n                .And.HaveVariable(@\u0022fadd\u0022).OfType(BuiltinTypeId.Str);\r\n            // TODO: Enable analysis of f-strings\r\n            //    .And.HaveVariable(\u0022val\u0022,  BuiltinTypeId.Int);\r\n        }\r\n",
+      "StartLine": 188,
+      "EndLine": 194
+    },
+    {
+      "Id": 21,
+      "Type": "TODO",
+      "File": "src\\Analysis\\Ast\\Test\\GenericsTests.cs",
+      "Line": 438,
+      "Text": "handle when can make Union type generic, at the moment defining a h = Union[T,str]",
+      "Context": "                .And.HaveVariable(\u0022x\u0022).OfType(BuiltinTypeId.Str);\r\n        }\r\n\r\n        // TODO handle when can make Union type generic, at the moment defining a h = Union[T,str]\r\n        // and trying to make it specific h[int] doesn\u0027t work\r\n        /// \u003Creturns\u003E\u003C/returns\u003E\r\n        [Ignore, TestMethod, Priority(0)]",
+      "StartLine": 435,
+      "EndLine": 441
+    },
+    {
+      "Id": 22,
+      "Type": "TODO",
+      "File": "src\\Analysis\\Ast\\Test\\ImportTests.cs",
+      "Line": 71,
+      "Text": "track assignments and type changes by position",
+      "Context": "        public async Task FromImportMultiValues() {\r\n            var analysis = await GetAnalysisAsync(\u0022from MultiValues import *\u0022);\r\n\r\n            // TODO: track assignments and type changes by position\r\n            analysis.Should().HaveVariable(\u0022x\u0022).OfType(BuiltinTypeId.Int)\r\n                .And.HaveVariable(\u0022y\u0022).OfType(BuiltinTypeId.Str)\r\n                .And.HaveVariable(\u0022z\u0022).OfType(BuiltinTypeId.Bytes)",
+      "StartLine": 68,
+      "EndLine": 74
+    },
+    {
+      "Id": 23,
+      "Type": "TODO",
+      "File": "src\\Analysis\\Ast\\Test\\LibraryTests.cs",
+      "Line": 116,
+      "Text": "change to TextIOBase when TextIO is specialized.",
+      "Context": "    file\r\n\u0022;\r\n            var analysis = await GetAnalysisAsync(code, PythonVersions.LatestAvailable3X);\r\n            // TODO: change to TextIOBase when TextIO is specialized.\r\n            analysis.Should().HaveVariable(\u0022file\u0022).OfType(\u0022TextIOWrapper\u0022); \r\n        }\r\n    }",
+      "StartLine": 113,
+      "EndLine": 119
+    },
+    {
+      "Id": 24,
+      "Type": "TODO",
+      "File": "src\\Analysis\\Ast\\Test\\ScrapeTests.cs",
+      "Line": 84,
+      "Text": "this is Windows only",
+      "Context": "            var interpreter = services.GetService\u003CIPythonInterpreter\u003E();\r\n            var fs = services.GetService\u003CIFileSystem\u003E();\r\n\r\n            // TODO: this is Windows only\r\n            var dllsDir = Path.Combine(Path.GetDirectoryName(interpreter.Configuration.LibraryPath), \u0022DLLs\u0022);\r\n            if (!Directory.Exists(dllsDir)) {\r\n                Assert.Inconclusive(\u0022Configuration does not have DLLs\u0022);",
+      "StartLine": 81,
+      "EndLine": 87
+    },
+    {
+      "Id": 25,
+      "Type": "TODO",
+      "File": "src\\Analysis\\Ast\\Test\\TypingTests.cs",
+      "Line": 115,
+      "Text": "need to evaluate boolean binary expressions to return values inside ExpressionEval.Operators",
+      "Context": "        [Ignore]\r\n        [TestMethod, Priority(0)]\r\n        public async Task KeywordBinOpDocCheck() {\r\n            // TODO need to evaluate boolean binary expressions to return values inside ExpressionEval.Operators\r\n            // before this test can pass\r\n            const string code = @\u0022\r\nfrom typing import TypeVar",
+      "StartLine": 112,
+      "EndLine": 118
+    },
+    {
+      "Id": 26,
+      "Type": "TODO",
+      "File": "src\\Caching\\Impl\\Lazy\\PythonLazyFunctionType.cs",
+      "Line": 32,
+      "Text": "restore signature string so hover (tooltip) documentation won\u0027t have to restore the function.",
+      "Context": "            var location = new Location(mf.Module, model.IndexSpan.ToSpan());\r\n            _function = new PythonFunctionType(model.Name, location, declaringType, model.Documentation);\r\n\r\n            // TODO: restore signature string so hover (tooltip) documentation won\u0027t have to restore the function.\r\n            // parameters and return type just to look at them.\r\n            foreach (var om in model.Overloads) {\r\n                var o = new PythonLazyOverload(om, mf, _function);",
+      "StartLine": 29,
+      "EndLine": 35
+    },
+    {
+      "Id": 27,
+      "Type": "TODO",
+      "File": "src\\Core\\Impl\\IO\\PathUtils.cs",
+      "Line": 535,
+      "Text": "other extensions?",
+      "Context": "                var x = Path.Combine(p, exeName);\r\n\r\n                if (IsWindows) {\r\n                    x \u002B= \u0022.exe\u0022; // TODO: other extensions?\r\n                }\r\n\r\n                if (!fs.FileExists(x)) {",
+      "StartLine": 532,
+      "EndLine": 538
+    },
+    {
+      "Id": 28,
+      "Type": "TODO",
+      "File": "src\\Core\\Impl\\IO\\PathUtils.cs",
+      "Line": 542,
+      "Text": "check executable on non-Windows platforms.",
+      "Context": "                    continue;\r\n                }\r\n\r\n                // TODO: check executable on non-Windows platforms.\r\n\r\n                return x;\r\n            }",
+      "StartLine": 539,
+      "EndLine": 545
+    },
+    {
+      "Id": 29,
+      "Type": "TODO",
+      "File": "src\\LanguageServer\\Impl\\Documentation\\DocstringConverter.cs",
+      "Line": 159,
+      "Text": "Push into Google/Numpy style list parser.",
+      "Context": "                return;\r\n            }\r\n\r\n            // TODO: Push into Google/Numpy style list parser.\r\n\r\n            AppendTextLine(CurrentLine);\r\n            EatLine();",
+      "StartLine": 156,
+      "EndLine": 162
+    },
+    {
+      "Id": 30,
+      "Type": "TODO",
+      "File": "src\\LanguageServer\\Impl\\Documentation\\DocstringConverter.cs",
+      "Line": 224,
+      "Text": "Handle the rest of these, and the precedence order (which depends on the",
+      "Context": "                        }\r\n\r\n                        // Replace \u002B\u002B\u002B heading too.\r\n                        // TODO: Handle the rest of these, and the precedence order (which depends on the\r\n                        // order heading lines are seen, not what the line contains).\r\n                        // http://docutils.sourceforge.net/docs/ref/rst/restructuredtext.html#sections\r\n                        if (PlusHeaderRegex.IsMatch(part)) {",
+      "StartLine": 221,
+      "EndLine": 227
+    },
+    {
+      "Id": 31,
+      "Type": "TODO",
+      "File": "src\\LanguageServer\\Impl\\Documentation\\DocstringConverter.cs",
+      "Line": 235,
+      "Text": "Replace this with real list parsing. This may have",
+      "Context": "\r\n                    // Don\u0027t strip away asterisk-based bullet point lists.\r\n                    //\r\n                    // TODO: Replace this with real list parsing. This may have\r\n                    // false positives and cause random italics when the ReST list\r\n                    // doesn\u0027t match Markdown\u0027s specification.\r\n                    var match = LeadingAsteriskRegex.Match(part);",
+      "StartLine": 232,
+      "EndLine": 238
+    },
+    {
+      "Id": 32,
+      "Type": "TODO",
+      "File": "src\\LanguageServer\\Impl\\Documentation\\DocstringConverter.cs",
+      "Line": 245,
+      "Text": "Find a better way to handle this; the below breaks escaped",
+      "Context": "                    }\r\n                }\r\n\r\n                // TODO: Find a better way to handle this; the below breaks escaped\r\n                // characters which appear at the beginning or end of a line.\r\n                // Applying this only when i == 0 or i == parts.Length-1 may work.\r\n",
+      "StartLine": 242,
+      "EndLine": 248
+    },
+    {
+      "Id": 33,
+      "Type": "TODO",
+      "File": "src\\LanguageServer\\Impl\\Documentation\\DocstringConverter.cs",
+      "Line": 254,
+      "Text": "Strip footnote/citation references.",
+      "Context": "                // http://docutils.sourceforge.net/docs/ref/rst/restructuredtext.html#inline-internal-targets\r\n                // part = Regex.Replace(part, @\u0022_\u002B$\u0022, \u0022\u0022);\r\n\r\n                // TODO: Strip footnote/citation references.\r\n\r\n                // Escape _, *, and ~, but ignore things like \u0022:param \\*\\*kwargs:\u0022.\r\n                part = UnescapedMarkdownCharsRegex.Replace(part, @\u0022\\$1\u0022);",
+      "StartLine": 251,
+      "EndLine": 257
+    },
+    {
+      "Id": 34,
+      "Type": "TODO",
+      "File": "src\\LanguageServer\\Impl\\Formatting\\LineFormatter.cs",
+      "Line": 319,
+      "Text": "format inside fstrings",
+      "Context": "                        break;\r\n\r\n                    case TokenKind.Constant:\r\n                    case TokenKind.FString: // TODO: format inside fstrings\r\n                        builder.Append(token);\r\n                        break;\r\n",
+      "StartLine": 316,
+      "EndLine": 322
+    },
+    {
+      "Id": 35,
+      "Type": "TODO",
+      "File": "src\\LanguageServer\\Impl\\Formatting\\LineFormatter.cs",
+      "Line": 456,
+      "Text": "format inside fstrings",
+      "Context": "\r\n            public bool IsKeyword =\u003E (Kind \u003E= TokenKind.FirstKeyword \u0026\u0026 Kind \u003C= TokenKind.LastKeyword) || Kind == TokenKind.KeywordAsync || Kind == TokenKind.KeywordAwait;\r\n\r\n            public bool IsString =\u003E Kind == TokenKind.FString // TODO: format inside fstrings\r\n                || (Kind == TokenKind.Constant \u0026\u0026 Token != Tokens.NoneToken \u0026\u0026 (Token.Value is string || Token.Value is AsciiString));\r\n\r\n            public bool IsSimpleSliceToLeft {",
+      "StartLine": 453,
+      "EndLine": 459
+    },
+    {
+      "Id": 36,
+      "Type": "TODO",
+      "File": "src\\LanguageServer\\Impl\\Implementation\\Server.Telemetry.cs",
+      "Line": 45,
+      "Text": "Move this common prefix into Core.",
+      "Context": "                }\r\n\r\n                var te = new TelemetryEvent {\r\n                    EventName = \u0022python_language_server/analysis_complete\u0022, // TODO: Move this common prefix into Core.\r\n                };\r\n\r\n                te.Measurements[\u0022privateMB\u0022] = privateMB;",
+      "StartLine": 42,
+      "EndLine": 48
+    },
+    {
+      "Id": 37,
+      "Type": "TODO",
+      "File": "src\\LanguageServer\\Impl\\Sources\\DefinitionSource.cs",
+      "Line": 312,
+      "Text": "move mro IPythontypes or  make IPythonClassType a child of IPythonSuperType",
+      "Context": "                        return FromMember(v1);\r\n                    }\r\n                    break;\r\n                case IPythonSuperType cls: // TODO: move mro IPythontypes or  make IPythonClassType a child of IPythonSuperType\r\n                    // Data members may be PythonInstances which do not track their declaration location.\r\n                    // In this case we\u0027ll try looking up the respective variable instead according to Mro.\r\n                    foreach (var b in cls.Mro.OfType\u003CIPythonClassType\u003E()) {",
+      "StartLine": 309,
+      "EndLine": 315
+    },
+    {
+      "Id": 38,
+      "Type": "TODO",
+      "File": "src\\LanguageServer\\Impl\\Sources\\MarkdownDocumentationSource.cs",
+      "Line": 92,
+      "Text": "show fully qualified type?",
+      "Context": "            if (!string.IsNullOrEmpty(parameter.Documentation)) {\r\n                return FormatDocumentation(parameter.Documentation);\r\n            }\r\n            // TODO: show fully qualified type?\r\n            var text = parameter.Type.IsUnknown() ? $\u0022\u0060\u0060\u0060\\n{parameter.Name}\\n\u0060\u0060\u0060\u0022 : $\u0022\u0060{parameter.Name}: {parameter.Type.Name}\u0060\u0022;\r\n            return new MarkupContent { kind = MarkupKind.Markdown, value = text };\r\n        }",
+      "StartLine": 89,
+      "EndLine": 95
+    },
+    {
+      "Id": 39,
+      "Type": "TODO",
+      "File": "src\\LanguageServer\\Impl\\Sources\\PlainTextDocumentationSource.cs",
+      "Line": 91,
+      "Text": "show fully qualified type?",
+      "Context": "            if (!string.IsNullOrEmpty(parameter.Documentation)) {\r\n                return FormatDocumentation(parameter.Documentation);\r\n            }\r\n            // TODO: show fully qualified type?\r\n            var text = parameter.Type.IsUnknown() ? parameter.Name : $\u0022{parameter.Name}: {parameter.Type.Name}\u0022;\r\n            return new MarkupContent { kind = MarkupKind.PlainText, value = text };\r\n        }",
+      "StartLine": 88,
+      "EndLine": 94
+    },
+    {
+      "Id": 40,
+      "Type": "TODO",
+      "File": "src\\LanguageServer\\Impl\\Sources\\SignatureSource.cs",
+      "Line": 34,
+      "Text": "deprecate eventually.",
+      "Context": "\r\n        public SignatureSource(IDocumentationSource docSource, bool labelOffsetSupport = true) {\r\n            _docSource = docSource;\r\n            // TODO: deprecate eventually.\r\n            _labelOffsetSupport = labelOffsetSupport; // LSP 3.14.0\u002B\r\n        }\r\n",
+      "StartLine": 31,
+      "EndLine": 37
+    },
+    {
+      "Id": 41,
+      "Type": "TODO",
+      "File": "src\\LanguageServer\\Impl\\Sources\\SignatureSource.cs",
+      "Line": 104,
+      "Text": "Better selection of active signature by argument set",
+      "Context": "\r\n            var activeSignature = -1;\r\n            if (activeParameter \u003E= 0) {\r\n                // TODO: Better selection of active signature by argument set\r\n                activeSignature = signatures\r\n                    .Select((s, i) =\u003E Tuple.Create(s, i))\r\n                    .OrderBy(t =\u003E t.Item1.parameters.Length)",
+      "StartLine": 101,
+      "EndLine": 107
+    },
+    {
+      "Id": 42,
+      "Type": "TODO",
+      "File": "src\\Parsing\\Impl\\Ast\\AwaitExpression.cs",
+      "Line": 25,
+      "Text": "The return value (x) is provided by calling ...",
+      "Context": "\r\n    // New in Pep429 for Python 3.5. Await is an expression with a return value.\r\n    //    x = await z\r\n    // TODO: The return value (x) is provided by calling ...\r\n    public class AwaitExpression : Expression {\r\n        public AwaitExpression(Expression expression) {\r\n            Expression = expression;",
+      "StartLine": 22,
+      "EndLine": 28
+    },
+    {
+      "Id": 43,
+      "Type": "TODO",
+      "File": "src\\Parsing\\Impl\\Ast\\ClassDefinition.cs",
+      "Line": 105,
+      "Text": "This results in doing a dictionary lookup to get/set the local,",
+      "Context": "            // Python semantics: The variables bound local in the class\r\n            // scope are accessed by name - the dictionary behavior of classes\r\n            if (TryGetVariable(name, out var variable)) {\r\n                // TODO: This results in doing a dictionary lookup to get/set the local,\r\n                // when it should probably be an uninitialized check / global lookup for gets\r\n                // and a direct set\r\n                if (variable.Kind == VariableKind.Global) {",
+      "StartLine": 102,
+      "EndLine": 108
+    },
+    {
+      "Id": 44,
+      "Type": "TODO",
+      "File": "src\\Parsing\\Impl\\Ast\\ConstantExpression.cs",
+      "Line": 145,
+      "Text": "We probably need to handle more primitives here",
+      "Context": "                return ((IFormattable)Value).ToString(null, CultureInfo.InvariantCulture);\r\n            }\r\n\r\n            // TODO: We probably need to handle more primitives here\r\n            return Value.ToString();\r\n        }\r\n",
+      "StartLine": 142,
+      "EndLine": 148
+    },
+    {
+      "Id": 45,
+      "Type": "TODO",
+      "File": "src\\Parsing\\Impl\\Ast\\FromImportStatement.cs",
+      "Line": 52,
+      "Text": "return names and aliases when they are united into one node",
+      "Context": "            Justification = \u0022breaking change\u0022)]\r\n        public PythonVariable[] Variables { get; set; }\r\n\r\n        // TODO: return names and aliases when they are united into one node\r\n        public override IEnumerable\u003CNode\u003E GetChildNodes() =\u003E Enumerable.Empty\u003CNode\u003E();\r\n\r\n        public override void Walk(PythonWalker walker) {",
+      "StartLine": 49,
+      "EndLine": 55
+    },
+    {
+      "Id": 46,
+      "Type": "TODO",
+      "File": "src\\Parsing\\Impl\\Ast\\ImportStatement.cs",
+      "Line": 42,
+      "Text": "return names and aliases when they are united into one node",
+      "Context": "        public ImmutableArray\u003CModuleName\u003E Names { get; }\r\n        public ImmutableArray\u003CNameExpression\u003E AsNames { get; }\r\n\r\n        // TODO: return names and aliases when they are united into one node\r\n        public override IEnumerable\u003CNode\u003E GetChildNodes() =\u003E Enumerable.Empty\u003CNode\u003E();\r\n\r\n        public override void Walk(PythonWalker walker) {",
+      "StartLine": 39,
+      "EndLine": 45
+    },
+    {
+      "Id": 47,
+      "Type": "TODO",
+      "File": "src\\Parsing\\Impl\\Ast\\TypeAnnotation.cs",
+      "Line": 81,
+      "Text": "Do not perform recursive string parsing.",
+      "Context": "            }\r\n\r\n            public override bool Walk(ConstantExpression node) {\r\n                // TODO: Do not perform recursive string parsing.\r\n                switch (node.Value) {\r\n                    case string s:\r\n                        _parse(s)?.Walk(this);",
+      "StartLine": 78,
+      "EndLine": 84
+    },
+    {
+      "Id": 48,
+      "Type": "TODO",
+      "File": "src\\Parsing\\Impl\\Tokens\\TokenInfo.cs",
+      "Line": 23,
+      "Text": "fix",
+      "Context": "\r\nnamespace Microsoft.Python.Parsing {\r\n\r\n    [System.Diagnostics.CodeAnalysis.SuppressMessage(\u0022Microsoft.Performance\u0022, \u0022CA1815:OverrideEqualsAndOperatorEqualsOnValueTypes\u0022)] // TODO: fix\r\n    [Serializable]\r\n    public struct TokenInfo : IEquatable\u003CTokenInfo\u003E {\r\n        public TokenCategory Category { get; set; }",
+      "StartLine": 20,
+      "EndLine": 26
+    },
+    {
+      "Id": 49,
+      "Type": "TODO",
+      "File": "src\\Parsing\\Impl\\Tokens\\Tokenizer.cs",
+      "Line": 1084,
+      "Text": "parse in place",
+      "Context": "                    case \u0027J\u0027:\r\n                        MarkTokenEnd();\r\n\r\n                        // TODO: parse in place\r\n                        if (Verbatim) {\r\n                            var tokenStr = GetTokenString();\r\n                            return new VerbatimConstantValueToken(LiteralParser.ParseImaginary(tokenStr), tokenStr);",
+      "StartLine": 1081,
+      "EndLine": 1087
+    },
+    {
+      "Id": 50,
+      "Type": "TODO",
+      "File": "src\\Parsing\\Impl\\Tokens\\Tokenizer.cs",
+      "Line": 1137,
+      "Text": "parse in place",
+      "Context": "                        if (Verbatim) {\r\n                            return new VerbatimConstantValueToken(val, image);\r\n                        }\r\n                        // TODO: parse in place\r\n                        return new ConstantValueToken(val);\r\n                }\r\n            }",
+      "StartLine": 1134,
+      "EndLine": 1140
+    },
+    {
+      "Id": 51,
+      "Type": "TODO",
+      "File": "src\\Parsing\\Impl\\Tokens\\Tokenizer.cs",
+      "Line": 2311,
+      "Text": "",
+      "Context": "            }\r\n\r\n            public State(TokenizerOptions options) {\r\n                Indent = new int[MaxIndent]; // TODO\r\n                LastNewLine = true;\r\n                BracketLevel = ParenLevel = BraceLevel = PendingDedents = IndentLevel = 0;\r\n                FStringExpression = (options \u0026 TokenizerOptions.FStringExpression) != 0;",
+      "StartLine": 2308,
+      "EndLine": 2314
+    },
+    {
+      "Id": 52,
+      "Type": "TODO",
+      "File": "src\\Analysis\\Ast\\Impl\\Analyzer\\ModuleWalker.cs",
+      "Line": 144,
+      "Text": "handle more complicated lvars",
+      "Context": "        }\r\n\r\n        private bool IsHandleableAll(Node node) {\r\n            // TODO: handle more complicated lvars\r\n            if (!(node is NameExpression ne)) {\r\n                return false;\r\n            }",
+      "StartLine": 141,
+      "EndLine": 147
+    },
+    {
+      "Id": 53,
+      "Type": "TODO",
+      "File": "src\\Analysis\\Ast\\Impl\\Linting\\LinterAggregator.cs",
+      "Line": 28,
+      "Text": "develop mechanism for dynamic and external linter discovery.",
+      "Context": "        private readonly List\u003CILinter\u003E _linters = new List\u003CILinter\u003E();\r\n\r\n        public LinterAggregator() {\r\n            // TODO: develop mechanism for dynamic and external linter discovery.\r\n            _linters.Add(new UndefinedVariablesLinter());\r\n        }\r\n        public IReadOnlyList\u003CDiagnosticsEntry\u003E Lint(IPythonModule module, IServiceContainer services)",
+      "StartLine": 25,
+      "EndLine": 31
+    },
+    {
+      "Id": 54,
+      "Type": "TODO",
+      "File": "src\\Analysis\\Ast\\Impl\\Modules\\BuiltinsPythonModule.cs",
+      "Line": 43,
+      "Text": "builtins stub \u0026 persistence",
+      "Context": "        private IPythonType _boolType;\r\n\r\n        public BuiltinsPythonModule(string moduleName, string filePath, IServiceContainer services)\r\n            : base(moduleName, ModuleType.Builtins, filePath, null, false, false, services) { } // TODO: builtins stub \u0026 persistence\r\n\r\n        #region IMemberContainer\r\n        public override IMember GetMember(string name) =\u003E _hiddenNames.Contains(name) ? null : base.GetMember(name);",
+      "StartLine": 40,
+      "EndLine": 46
+    },
+    {
+      "Id": 55,
+      "Type": "TODO",
+      "File": "src\\Analysis\\Ast\\Impl\\Modules\\BuiltinsPythonModule.cs",
+      "Line": 168,
+      "Text": "deal with commented out functions.",
+      "Context": "        }\r\n\r\n        private void SpecializeFunctions() {\r\n            // TODO: deal with commented out functions.\r\n            Analysis.SpecializeFunction(\u0022abs\u0022, BuiltinsSpecializations.Identity);\r\n            Analysis.SpecializeFunction(\u0022cmp\u0022, Interpreter.GetBuiltinType(BuiltinTypeId.Int));\r\n            Analysis.SpecializeFunction(\u0022dir\u0022, BuiltinsSpecializations.ListOfStrings);",
+      "StartLine": 165,
+      "EndLine": 171
+    },
+    {
+      "Id": 56,
+      "Type": "TODO",
+      "File": "src\\Analysis\\Ast\\Impl\\Modules\\DependencyProvider.cs",
+      "Line": 42,
+      "Text": "try and handle LoadFunctionDependencyModules functionality here.",
+      "Context": "                return dp.GetDependencies(ast);\r\n            }\r\n\r\n            // TODO: try and handle LoadFunctionDependencyModules functionality here.\r\n            var dw = new DependencyWalker(_module, ast);\r\n            return dw.Dependencies;\r\n        }",
+      "StartLine": 39,
+      "EndLine": 45
+    },
+    {
+      "Id": 57,
+      "Type": "TODO",
+      "File": "src\\Analysis\\Ast\\Impl\\Modules\\PythonModule.cs",
+      "Line": 431,
+      "Text": "Figure out where the nulls below are coming from.",
+      "Context": "                        return;\r\n                    }\r\n\r\n                    // TODO: Figure out where the nulls below are coming from.\r\n                    var importedVariables = ((IScope)GlobalScope)\r\n                        .TraverseDepthFirst(c =\u003E c?.Children ?? Enumerable.Empty\u003CIScope\u003E())\r\n                        .SelectMany(s =\u003E s?.Variables ?? VariableCollection.Empty)",
+      "StartLine": 428,
+      "EndLine": 434
+    },
+    {
+      "Id": 58,
+      "Type": "TODO",
+      "File": "src\\Analysis\\Ast\\Impl\\Specializations\\BuiltinsSpecializations.cs",
+      "Line": 152,
+      "Text": "Try __getattr__ first; this may not be as reliable in practice",
+      "Context": "        }\r\n\r\n        public static IMember GetAttr(IPythonModule module, IPythonFunctionOverload overload, IArgumentSet argSet, IndexSpan indexSpan) {\r\n            // TODO: Try __getattr__ first; this may not be as reliable in practice\r\n            // given we could be assuming that __getattr__ always returns the same type,\r\n            // which is incorrect more often than not.\r\n",
+      "StartLine": 149,
+      "EndLine": 155
+    },
+    {
+      "Id": 59,
+      "Type": "TODO",
+      "File": "src\\Analysis\\Ast\\Impl\\Specializations\\BuiltinsSpecializations.cs",
+      "Line": 172,
+      "Text": "diagnostic error when second arg of getattr is not a string",
+      "Context": "            // second argument to getattr was not a string, which is a runtime error\r\n            // getattr(a, 3.14)\r\n            if (name == null) {\r\n                // TODO diagnostic error when second arg of getattr is not a string\r\n                return module.Interpreter.UnknownType;\r\n            }\r\n",
+      "StartLine": 169,
+      "EndLine": 175
+    },
+    {
+      "Id": 60,
+      "Type": "TODO",
+      "File": "src\\Analysis\\Ast\\Impl\\Types\\ArgumentSet.cs",
+      "Line": 279,
+      "Text": "parameter is not assigned and has no default value.",
+      "Context": "                    if (slot.ValueExpression == null) {\r\n                        var parameter = overload.Parameters.First(p =\u003E p.Name == slot.Name);\r\n                        if (parameter.DefaultValue == null) {\r\n                            // TODO: parameter is not assigned and has no default value.\r\n                            _errors.Add(new DiagnosticsEntry(Resources.Analysis_ParameterMissing.FormatUI(slot.Name), callLocation.Span,\r\n                                ErrorCodes.ParameterMissing, Severity.Warning, DiagnosticSource.Analysis));\r\n                        }",
+      "StartLine": 276,
+      "EndLine": 282
+    },
+    {
+      "Id": 61,
+      "Type": "TODO",
+      "File": "src\\Analysis\\Ast\\Impl\\Types\\PythonClassType.cs",
+      "Line": 265,
+      "Text": "If necessary, we can set __bases__ on builtins when the module is fully analyzed.",
+      "Context": "            DecideGeneric();\r\n\r\n            if (DeclaringModule is BuiltinsPythonModule) {\r\n                // TODO: If necessary, we can set __bases__ on builtins when the module is fully analyzed.\r\n                return;\r\n            }\r\n",
+      "StartLine": 262,
+      "EndLine": 268
+    },
+    {
+      "Id": 62,
+      "Type": "TODO",
+      "File": "src\\Analysis\\Ast\\Impl\\Types\\PythonClassType.Generics.cs",
+      "Line": 194,
+      "Text": "Check if specific type matches generic type parameter constraints and report mismatches.",
+      "Context": "                    // Check if its generic type name matches any of the generic class parameters i.e. if there is\r\n                    // an argument like \u0027v: _T\u0027 we need to check if class has matching Generic[_T] or A[_T] in bases.\r\n                    if (genericTypeToSpecificType.ContainsKey(argTypeDefinition.Name)) {\r\n                        // TODO: Check if specific type matches generic type parameter constraints and report mismatches.\r\n                        // Assign specific type.\r\n                        if (arg.Value is IMember m \u0026\u0026 m.GetPythonType() is IPythonType pt) {\r\n                            genericTypeToSpecificType[argTypeDefinition.Name] = pt;",
+      "StartLine": 191,
+      "EndLine": 197
+    },
+    {
+      "Id": 63,
+      "Type": "TODO",
+      "File": "src\\Analysis\\Ast\\Impl\\Types\\PythonClassType.Generics.cs",
+      "Line": 199,
+      "Text": "report supplied parameter is not a type.",
+      "Context": "                        if (arg.Value is IMember m \u0026\u0026 m.GetPythonType() is IPythonType pt) {\r\n                            genericTypeToSpecificType[argTypeDefinition.Name] = pt;\r\n                        } else {\r\n                            // TODO: report supplied parameter is not a type.\r\n                        }\r\n                    } else {\r\n                        // TODO: report generic parameter name mismatch.",
+      "StartLine": 196,
+      "EndLine": 202
+    },
+    {
+      "Id": 64,
+      "Type": "TODO",
+      "File": "src\\Analysis\\Ast\\Impl\\Types\\PythonClassType.Generics.cs",
+      "Line": 202,
+      "Text": "report generic parameter name mismatch.",
+      "Context": "                            // TODO: report supplied parameter is not a type.\r\n                        }\r\n                    } else {\r\n                        // TODO: report generic parameter name mismatch.\r\n                    }\r\n                    continue;\r\n                }",
+      "StartLine": 199,
+      "EndLine": 205
+    },
+    {
+      "Id": 65,
+      "Type": "TODO",
+      "File": "src\\Analysis\\Ast\\Impl\\Types\\PythonFunctionOverload.cs",
+      "Line": 211,
+      "Text": "improve this, the heuristic is pretty basic and tailored to simple func(_T) -\u003E _T",
+      "Context": "            }\r\n\r\n            // Try returning the constraint\r\n            // TODO: improve this, the heuristic is pretty basic and tailored to simple func(_T) -\u003E _T\r\n            var name = StaticReturnValue.GetPythonType()?.Name;\r\n            var typeDefVar = DeclaringModule.Analysis.GlobalScope.Variables[name];\r\n            if (typeDefVar?.Value is IGenericTypeParameter gtp2) {",
+      "StartLine": 208,
+      "EndLine": 214
+    },
+    {
+      "Id": 66,
+      "Type": "TODO",
+      "File": "src\\Analysis\\Ast\\Impl\\Types\\PythonFunctionType.cs",
+      "Line": 140,
+      "Text": "warn about incompatible combinations, e.g @staticmethod \u002B @classmethod",
+      "Context": "        }\r\n\r\n        private void ProcessDecorators(FunctionDefinition fd) {\r\n            // TODO warn about incompatible combinations, e.g @staticmethod \u002B @classmethod\r\n            foreach (var dec in (fd.Decorators?.Decorators).MaybeEnumerate().OfType\u003CNameExpression\u003E()) {\r\n                switch (dec.Name) {\r\n                    case @\u0022staticmethod\u0022:",
+      "StartLine": 137,
+      "EndLine": 143
+    },
+    {
+      "Id": 67,
+      "Type": "TODO",
+      "File": "src\\Analysis\\Ast\\Impl\\Types\\PythonFunctionType.cs",
+      "Line": 166,
+      "Text": "Restore this to a hard failure once property can handle not having a declaring type.",
+      "Context": "                    case @\u0022property\u0022:\r\n                    case @\u0022abstractproperty\u0022:\r\n                        // Ignore property decorators if the declaring type is unknown.\r\n                        // TODO: Restore this to a hard failure once property can handle not having a declaring type.\r\n                        Debug.Assert(DeclaringType.IsUnknown(), \u0022Found property attribute while processing function. Properties should be handled in the respective class.\u0022);\r\n                        break;\r\n                }",
+      "StartLine": 163,
+      "EndLine": 169
+    },
+    {
+      "Id": 68,
+      "Type": "TODO",
+      "File": "src\\Analysis\\Core\\Impl\\Interpreter\\PythonLibraryPath.cs",
+      "Line": 209,
+      "Text": "Replace with GetFullPath(p, root) when .NET Standard 2.1 is out.",
+      "Context": "            // 5) Deduplicate, preserving the order specified by the user.\r\n            var fromUserList = fromUser\r\n                .Select(PathUtils.NormalizePath)\r\n                .Select(p =\u003E root == null || IOPath.IsPathRooted(p) ? p : IOPath.GetFullPath(IOPath.Combine(root, p))) // TODO: Replace with GetFullPath(p, root) when .NET Standard 2.1 is out.\r\n                .Select(PathUtils.TrimEndSeparator)\r\n                .Where(p =\u003E !string.IsNullOrWhiteSpace(p) \u0026\u0026 p != \u0022/\u0022 \u0026\u0026 !p.PathEquals(root))\r\n                .Distinct(PathEqualityComparer.Instance)",
+      "StartLine": 206,
+      "EndLine": 212
+    },
+    {
+      "Id": 69,
+      "Type": "TODO",
+      "File": "src\\Analysis\\Core\\Impl\\Interpreter\\PythonLibraryPath.cs",
+      "Line": 255,
+      "Text": "Replace with HashCode.Combine when .NET Standard 2.1 is out.",
+      "Context": "        public override bool Equals(object obj) =\u003E obj is PythonLibraryPath other \u0026\u0026 Equals(other);\r\n\r\n        public override int GetHashCode() {\r\n            // TODO: Replace with HashCode.Combine when .NET Standard 2.1 is out.\r\n            unchecked {\r\n                var hashCode = Path.GetHashCode();\r\n                hashCode = (hashCode * 397) ^ Type.GetHashCode();",
+      "StartLine": 252,
+      "EndLine": 258
+    },
+    {
+      "Id": 70,
+      "Type": "TODO",
+      "File": "src\\Analysis\\Ast\\Impl\\Analyzer\\Evaluation\\ExpressionEval.Callables.cs",
+      "Line": 236,
+      "Text": "cache results per function \u002B argument set?",
+      "Context": "                using (OpenScope(module, fd.Parent, out _)) {\r\n                    _callEvalStack.Push(fd);\r\n                    try {\r\n                        // TODO: cache results per function \u002B argument set?\r\n                        var eval = new FunctionCallEvaluator(module, fd, this);\r\n                        result = eval.EvaluateCall(args);\r\n                    } finally {",
+      "StartLine": 233,
+      "EndLine": 239
+    },
+    {
+      "Id": 71,
+      "Type": "TODO",
+      "File": "src\\Analysis\\Ast\\Impl\\Analyzer\\Evaluation\\ExpressionEval.Callables.cs",
+      "Line": 382,
+      "Text": "technically generics may have constraints. Should we consider them?",
+      "Context": "            IPythonType paramType;\r\n            // If type is known from annotation, use it.\r\n            if (pi != null \u0026\u0026 !pi.Type.IsUnknown() \u0026\u0026 !pi.Type.IsGenericParameter()) {\r\n                // TODO: technically generics may have constraints. Should we consider them?\r\n                paramType = pi.Type;\r\n            } else {\r\n                paramType = pi?.DefaultValue?.GetPythonType() ?? UnknownType;",
+      "StartLine": 379,
+      "EndLine": 385
+    },
+    {
+      "Id": 72,
+      "Type": "TODO",
+      "File": "src\\Analysis\\Ast\\Impl\\Analyzer\\Evaluation\\ExpressionEval.Collections.cs",
+      "Line": 111,
+      "Text": "Evaluate comprehensions to produce exact contents, if possible.",
+      "Context": "            try {\r\n                ProcessComprehension(node);\r\n\r\n                // TODO: Evaluate comprehensions to produce exact contents, if possible.\r\n                switch (node) {\r\n                    case ListComprehension lc:\r\n                        var v1 = GetValueFromExpression(lc.Item, lookupOptions) ?? UnknownType;",
+      "StartLine": 108,
+      "EndLine": 114
+    },
+    {
+      "Id": 73,
+      "Type": "TODO",
+      "File": "src\\Analysis\\Ast\\Impl\\Analyzer\\Evaluation\\ExpressionEval.Generics.cs",
+      "Line": 67,
+      "Text": "move check to GenericClassBase. This requires extensive changes to SpecificTypeConstructor.",
+      "Context": "        /// \u003Csummary\u003E\r\n        /// Determines if arguments to Generic are valid\r\n        /// \u003C/summary\u003E\r\n        // TODO: move check to GenericClassBase. This requires extensive changes to SpecificTypeConstructor.\r\n        private bool GenericClassParameterValid(IReadOnlyList\u003CIGenericTypeParameter\u003E genericTypeArgs, IReadOnlyList\u003CIMember\u003E args, Expression expr) {\r\n            // All arguments to Generic must be type parameters\t\r\n            // e.g. Generic[T, str] throws a runtime error\t",
+      "StartLine": 64,
+      "EndLine": 70
+    },
+    {
+      "Id": 74,
+      "Type": "TODO",
+      "File": "src\\Analysis\\Ast\\Impl\\Analyzer\\Evaluation\\ExpressionEval.Generics.cs",
+      "Line": 101,
+      "Text": "move check to GenericClassBase. This requires extensive changes to SpecificTypeConstructor.",
+      "Context": "        /// (if the former) on specific type (if the latter).\r\n        /// \u003C/summary\u003E\r\n        private IMember CreateSpecificTypeFromIndex(IGenericType gt, IReadOnlyList\u003CIMember\u003E args, Expression expr) {\r\n            // TODO: move check to GenericClassBase. This requires extensive changes to SpecificTypeConstructor.\r\n            if (gt.Name.EqualsOrdinal(\u0022Generic\u0022)) {\r\n                var genericTypeArgs = args.OfType\u003CIGenericTypeParameter\u003E().ToArray();\r\n                if (!GenericClassParameterValid(genericTypeArgs, args, expr)) {",
+      "StartLine": 98,
+      "EndLine": 104
+    },
+    {
+      "Id": 75,
+      "Type": "TODO",
+      "File": "src\\Analysis\\Ast\\Impl\\Analyzer\\Evaluation\\ExpressionEval.Generics.cs",
+      "Line": 197,
+      "Text": "handle keyword and dict args",
+      "Context": "            if (o.Parameters.Any(p =\u003E p.IsGeneric)) {\r\n                // Declaring class is not generic, but the function is and arguments\r\n                // should provide actual specific types.\r\n                // TODO: handle keyword and dict args\r\n                var list = new List\u003CIPythonType\u003E();\r\n                for (var i = 0; i \u003C Math.Min(o.Parameters.Count, args.Arguments.Count); i\u002B\u002B) {\r\n                    if (o.Parameters[i].IsGeneric) {",
+      "StartLine": 194,
+      "EndLine": 200
+    },
+    {
+      "Id": 76,
+      "Type": "TODO",
+      "File": "src\\Analysis\\Ast\\Impl\\Analyzer\\Evaluation\\ExpressionEval.Operators.cs",
+      "Line": 173,
+      "Text": "Specific parsing",
+      "Context": "                }\r\n            }\r\n\r\n            // TODO: Specific parsing\r\n            // TODO: warn about incompatible types like \u0027str\u0027 \u002B 1\r\n            switch (op) {\r\n                case PythonOperator.Equal:",
+      "StartLine": 170,
+      "EndLine": 176
+    },
+    {
+      "Id": 77,
+      "Type": "TODO",
+      "File": "src\\Analysis\\Ast\\Impl\\Analyzer\\Evaluation\\ExpressionEval.Operators.cs",
+      "Line": 174,
+      "Text": "warn about incompatible types like \u0027str\u0027 \u002B 1",
+      "Context": "            }\r\n\r\n            // TODO: Specific parsing\r\n            // TODO: warn about incompatible types like \u0027str\u0027 \u002B 1\r\n            switch (op) {\r\n                case PythonOperator.Equal:\r\n                case PythonOperator.GreaterThan:",
+      "StartLine": 171,
+      "EndLine": 177
+    },
+    {
+      "Id": 78,
+      "Type": "TODO",
+      "File": "src\\Analysis\\Ast\\Impl\\Analyzer\\Evaluation\\ExpressionEval.Scopes.cs",
+      "Line": 193,
+      "Text": "figure out threading/locking for the Open/Close pairs.",
+      "Context": "                // with interleaving Open/Close scope requests which may trigger\r\n                // the AF. They are generally harmless, but we may consider handling\r\n                // them better.\r\n                // TODO: figure out threading/locking for the Open/Close pairs.\r\n                // Debug.Assert(_eval._openScopes.Count \u003E 0, \u0022Attempt to close global scope\u0022);\r\n                try {\r\n                    if (_eval._openScopes.Count \u003E 0) {",
+      "StartLine": 190,
+      "EndLine": 196
+    },
+    {
+      "Id": 79,
+      "Type": "TODO",
+      "File": "src\\Analysis\\Ast\\Impl\\Analyzer\\Evaluation\\TypeAnnotationConverter.cs",
+      "Line": 62,
+      "Text": "report unhandled generic?",
+      "Context": "                // until specific type is instantiated.\r\n                return cls;\r\n            }\r\n            // TODO: report unhandled generic?\r\n            return null;\r\n        }\r\n    }",
+      "StartLine": 59,
+      "EndLine": 65
+    },
+    {
+      "Id": 80,
+      "Type": "TODO",
+      "File": "src\\Analysis\\Ast\\Impl\\Analyzer\\Handlers\\AssignmentHandler.cs",
+      "Line": 139,
+      "Text": "warn incompatible value type.",
+      "Context": "            if (value != null) {\r\n                var valueType = value.GetPythonType();\r\n                if (!variableType.IsUnknown() \u0026\u0026 !valueType.Equals(variableType)) {\r\n                    // TODO: warn incompatible value type.\r\n                    // TODO: verify values. Value may be list() while variable type is List[str].\r\n                    // Leave it as variable type.\r\n                } else {",
+      "StartLine": 136,
+      "EndLine": 142
+    },
+    {
+      "Id": 81,
+      "Type": "TODO",
+      "File": "src\\Analysis\\Ast\\Impl\\Analyzer\\Handlers\\AssignmentHandler.cs",
+      "Line": 140,
+      "Text": "verify values. Value may be list() while variable type is List[str].",
+      "Context": "                var valueType = value.GetPythonType();\r\n                if (!variableType.IsUnknown() \u0026\u0026 !valueType.Equals(variableType)) {\r\n                    // TODO: warn incompatible value type.\r\n                    // TODO: verify values. Value may be list() while variable type is List[str].\r\n                    // Leave it as variable type.\r\n                } else {\r\n                    instance = value;",
+      "StartLine": 137,
+      "EndLine": 143
+    },
+    {
+      "Id": 82,
+      "Type": "TODO",
+      "File": "src\\Analysis\\Ast\\Impl\\Analyzer\\Handlers\\FromImportHandler.cs",
+      "Line": 53,
+      "Text": "warn this is not a good style per",
+      "Context": "            var asNames = node.AsNames;\r\n\r\n            if (variableModule != null \u0026\u0026 names.Count == 1 \u0026\u0026 names[0].Name == \u0022*\u0022) {\r\n                // TODO: warn this is not a good style per\r\n                // TODO: https://docs.python.org/3/faq/programming.html#what-are-the-best-practices-for-using-import-in-a-module\r\n                // TODO: warn this is invalid if not in the global scope.\r\n                HandleModuleImportStar(variableModule, imports, node.StartIndex, names[0]);",
+      "StartLine": 50,
+      "EndLine": 56
+    },
+    {
+      "Id": 83,
+      "Type": "TODO",
+      "File": "src\\Analysis\\Ast\\Impl\\Analyzer\\Handlers\\FromImportHandler.cs",
+      "Line": 54,
+      "Text": "https://docs.python.org/3/faq/programming.html#what-are-the-best-practices-for-using-import-in-a-module",
+      "Context": "\r\n            if (variableModule != null \u0026\u0026 names.Count == 1 \u0026\u0026 names[0].Name == \u0022*\u0022) {\r\n                // TODO: warn this is not a good style per\r\n                // TODO: https://docs.python.org/3/faq/programming.html#what-are-the-best-practices-for-using-import-in-a-module\r\n                // TODO: warn this is invalid if not in the global scope.\r\n                HandleModuleImportStar(variableModule, imports, node.StartIndex, names[0]);\r\n                return;",
+      "StartLine": 51,
+      "EndLine": 57
+    },
+    {
+      "Id": 84,
+      "Type": "TODO",
+      "File": "src\\Analysis\\Ast\\Impl\\Analyzer\\Handlers\\FromImportHandler.cs",
+      "Line": 55,
+      "Text": "warn this is invalid if not in the global scope.",
+      "Context": "            if (variableModule != null \u0026\u0026 names.Count == 1 \u0026\u0026 names[0].Name == \u0022*\u0022) {\r\n                // TODO: warn this is not a good style per\r\n                // TODO: https://docs.python.org/3/faq/programming.html#what-are-the-best-practices-for-using-import-in-a-module\r\n                // TODO: warn this is invalid if not in the global scope.\r\n                HandleModuleImportStar(variableModule, imports, node.StartIndex, names[0]);\r\n                return;\r\n            }",
+      "StartLine": 52,
+      "EndLine": 58
+    },
+    {
+      "Id": 85,
+      "Type": "TODO",
+      "File": "src\\Analysis\\Ast\\Impl\\Analyzer\\Handlers\\SequenceExpressionHandler.cs",
+      "Line": 45,
+      "Text": "Because of bug with how collection types are constructed, they don\u0027t make nested collection types",
+      "Context": "                        AssignVariable(nex, valueEnum.Next());\r\n                        break;\r\n                    // Nested sequence expression in sequence, Tuple[Tuple[int, str], int], List[Tuple[int], str]\r\n                    // TODO: Because of bug with how collection types are constructed, they don\u0027t make nested collection types\r\n                    // into instances, meaning we have to create it here\r\n                    case SequenceExpression se when valueEnum.Peek is IPythonCollection || valueEnum.Peek is IPythonCollectionType:\r\n                        var collection = valueEnum.Next();",
+      "StartLine": 42,
+      "EndLine": 48
+    },
+    {
+      "Id": 86,
+      "Type": "TODO",
+      "File": "src\\Analysis\\Ast\\Impl\\Analyzer\\Symbols\\ClassEvaluator.cs",
+      "Line": 46,
+      "Text": "warning that variable is already declared of a different type.",
+      "Context": "                var instance = Eval.GetInScope(_classDef.Name, outerScope);\r\n                if (!(instance?.GetPythonType() is PythonClassType classInfo)) {\r\n                    if (instance != null) {\r\n                        // TODO: warning that variable is already declared of a different type.\r\n                    }\r\n                    return;\r\n                }",
+      "StartLine": 43,
+      "EndLine": 49
+    },
+    {
+      "Id": 87,
+      "Type": "TODO",
+      "File": "src\\Analysis\\Ast\\Impl\\Analyzer\\Symbols\\FunctionEvaluator.cs",
+      "Line": 95,
+      "Text": "try constructing argument set from types. Consider Tuple[_T1, _T2] where _T1 = TypeVar(\u0027_T1\u0027, str, bytes)",
+      "Context": "\r\n            // Annotations are typically types while actually functions return\r\n            // instances unless specifically annotated to a type such as Type[T].\r\n            // TODO: try constructing argument set from types. Consider Tuple[_T1, _T2] where _T1 = TypeVar(\u0027_T1\u0027, str, bytes)\r\n            var t = annotationType.CreateInstance(ArgumentSet.Empty(annotation, eval));\r\n            // If instance could not be created, such as when return type is List[T] and\r\n            // type of T is not yet known, just use the type.",
+      "StartLine": 92,
+      "EndLine": 98
+    },
+    {
+      "Id": 88,
+      "Type": "TODO",
+      "File": "src\\Analysis\\Ast\\Impl\\Analyzer\\Symbols\\FunctionEvaluator.cs",
+      "Line": 129,
+      "Text": "check properties",
+      "Context": "                    case IPythonFunctionType function:\r\n                        CheckValidFunction(function, parameters);\r\n                        break;\r\n                        //TODO check properties\r\n                }\r\n            }\r\n        }",
+      "StartLine": 126,
+      "EndLine": 132
+    },
+    {
+      "Id": 89,
+      "Type": "TODO",
+      "File": "src\\Analysis\\Ast\\Impl\\Modules\\Resolution\\TypeshedResolution.cs",
+      "Line": 34,
+      "Text": "merge with user-provided stub paths",
+      "Context": "        private readonly ImmutableArray\u003Cstring\u003E _typeStubPaths;\r\n\r\n        public TypeshedResolution(string root, IServiceContainer services) : base(root, services) {\r\n            // TODO: merge with user-provided stub paths\r\n            var asmLocation = Path.GetDirectoryName(Assembly.GetExecutingAssembly().Location);\r\n            var stubs = Path.Combine(asmLocation, \u0022Stubs\u0022);\r\n            var typeshedRoot = Root ?? Path.Combine(asmLocation, \u0022Typeshed\u0022);",
+      "StartLine": 31,
+      "EndLine": 37
+    },
+    {
+      "Id": 90,
+      "Type": "TODO",
+      "File": "src\\Analysis\\Ast\\Impl\\Specializations\\Typing\\TypingModule.cs",
+      "Line": 99,
+      "Text": "make these classes that support __float__, etc per spec.",
+      "Context": "            _members[\u0022Counter\u0022] = Specialized.Function(\u0022Counter\u0022, this, GetMemberDocumentation(\u0022Counter\u0022),\r\n                Interpreter.GetBuiltinType(BuiltinTypeId.Int)).CreateInstance(ArgumentSet.WithoutContext);\r\n\r\n            // TODO: make these classes that support __float__, etc per spec.\r\n            //_members[\u0022SupportsInt\u0022] = Interpreter.GetBuiltinType(BuiltinTypeId.Int);\r\n            //_members[\u0022SupportsFloat\u0022] = Interpreter.GetBuiltinType(BuiltinTypeId.Float);\r\n            //_members[\u0022SupportsComplex\u0022] = Interpreter.GetBuiltinType(BuiltinTypeId.Complex);",
+      "StartLine": 96,
+      "EndLine": 102
+    },
+    {
+      "Id": 91,
+      "Type": "TODO",
+      "File": "src\\Analysis\\Ast\\Impl\\Specializations\\Typing\\TypingModule.cs",
+      "Line": 143,
+      "Text": "report wrong number of arguments",
+      "Context": "                    ? ToGenericTemplate(typeName, typeArgs, BuiltinTypeId.List)\r\n                    : TypingTypeFactory.CreateListType(Interpreter, typeName, typeId, typeArgs[0], isMutable);\r\n            }\r\n            // TODO: report wrong number of arguments\r\n            return Interpreter.UnknownType;\r\n        }\r\n",
+      "StartLine": 140,
+      "EndLine": 146
+    },
+    {
+      "Id": 92,
+      "Type": "TODO",
+      "File": "src\\Analysis\\Ast\\Impl\\Specializations\\Typing\\TypingModule.cs",
+      "Line": 159,
+      "Text": "report wrong number of arguments",
+      "Context": "                    ? ToGenericTemplate(\u0022Iterator\u0022, typeArgs, BuiltinTypeId.ListIterator)\r\n                    : TypingTypeFactory.CreateIteratorType(Interpreter, typeArgs[0]);\r\n            }\r\n            // TODO: report wrong number of arguments\r\n            return Interpreter.UnknownType;\r\n        }\r\n",
+      "StartLine": 156,
+      "EndLine": 162
+    },
+    {
+      "Id": 93,
+      "Type": "TODO",
+      "File": "src\\Analysis\\Ast\\Impl\\Specializations\\Typing\\TypingModule.cs",
+      "Line": 170,
+      "Text": "report wrong number of arguments",
+      "Context": "                    ? ToGenericTemplate(typeName, typeArgs, BuiltinTypeId.Dict)\r\n                    : TypingTypeFactory.CreateDictionary(Interpreter, typeName, typeArgs[0], typeArgs[1], isMutable);\r\n            }\r\n            // TODO: report wrong number of arguments\r\n            return Interpreter.UnknownType;\r\n        }\r\n",
+      "StartLine": 167,
+      "EndLine": 173
+    },
+    {
+      "Id": 94,
+      "Type": "TODO",
+      "File": "src\\Analysis\\Ast\\Impl\\Specializations\\Typing\\TypingModule.cs",
+      "Line": 181,
+      "Text": "report wrong number of arguments",
+      "Context": "                    ? ToGenericTemplate(\u0022KeysView\u0022, typeArgs, BuiltinTypeId.ListIterator)\r\n                    : TypingTypeFactory.CreateKeysViewType(Interpreter, typeArgs[0]);\r\n            }\r\n            // TODO: report wrong number of arguments\r\n            return Interpreter.UnknownType;\r\n        }\r\n",
+      "StartLine": 178,
+      "EndLine": 184
+    },
+    {
+      "Id": 95,
+      "Type": "TODO",
+      "File": "src\\Analysis\\Ast\\Impl\\Specializations\\Typing\\TypingModule.cs",
+      "Line": 192,
+      "Text": "report wrong number of arguments",
+      "Context": "                    ? ToGenericTemplate(\u0022ValuesView\u0022, typeArgs, BuiltinTypeId.ListIterator)\r\n                    : TypingTypeFactory.CreateValuesViewType(Interpreter, typeArgs[0]);\r\n            }\r\n            // TODO: report wrong number of arguments\r\n            return Interpreter.UnknownType;\r\n        }\r\n",
+      "StartLine": 189,
+      "EndLine": 195
+    },
+    {
+      "Id": 96,
+      "Type": "TODO",
+      "File": "src\\Analysis\\Ast\\Impl\\Specializations\\Typing\\TypingModule.cs",
+      "Line": 203,
+      "Text": "report wrong number of arguments",
+      "Context": "                    ? ToGenericTemplate(\u0022ItemsView\u0022, typeArgs.OfType\u003CIGenericTypeParameter\u003E().ToArray(), BuiltinTypeId.ListIterator)\r\n                    : TypingTypeFactory.CreateItemsViewType(Interpreter, typeArgs[0], typeArgs[1]);\r\n            }\r\n            // TODO: report wrong number of arguments\r\n            return Interpreter.UnknownType;\r\n        }\r\n",
+      "StartLine": 200,
+      "EndLine": 206
+    },
+    {
+      "Id": 97,
+      "Type": "TODO",
+      "File": "src\\Analysis\\Ast\\Impl\\Specializations\\Typing\\TypingModule.cs",
+      "Line": 246,
+      "Text": "report wrong number of arguments",
+      "Context": "            if (typeArgs.Count \u003E 0) {\r\n                return TypingTypeFactory.CreateUnionType(Interpreter, typeArgs.Select(a =\u003E a.GetPythonType()).ToArray(), this);\r\n            }\r\n            // TODO: report wrong number of arguments\r\n            return Interpreter.UnknownType;\r\n        }\r\n",
+      "StartLine": 243,
+      "EndLine": 249
+    },
+    {
+      "Id": 98,
+      "Type": "TODO",
+      "File": "src\\Analysis\\Ast\\Impl\\Specializations\\Typing\\TypingModule.cs",
+      "Line": 254,
+      "Text": "report wrong number of arguments",
+      "Context": "            if (typeArgs.Count == 1) {\r\n                return typeArgs[0];\r\n            }\r\n            // TODO: report wrong number of arguments\r\n            return Interpreter.UnknownType;\r\n        }\r\n",
+      "StartLine": 251,
+      "EndLine": 257
+    },
+    {
+      "Id": 99,
+      "Type": "TODO",
+      "File": "src\\Analysis\\Ast\\Impl\\Specializations\\Typing\\TypingModule.cs",
+      "Line": 262,
+      "Text": "report wrong number of arguments",
+      "Context": "            if (typeArgs.Count == 1) {\r\n                return TypingTypeFactory.CreateType(this, typeArgs[0]);\r\n            }\r\n            // TODO: report wrong number of arguments\r\n            return Interpreter.UnknownType;\r\n        }\r\n",
+      "StartLine": 259,
+      "EndLine": 265
+    },
+    {
+      "Id": 100,
+      "Type": "TODO",
+      "File": "src\\Analysis\\Ast\\Impl\\Specializations\\Typing\\TypingModule.cs",
+      "Line": 288,
+      "Text": "report argument mismatch",
+      "Context": "                if (typeDefs.Length == typeArgs.Count) {\r\n                    return new GenericClassBase(typeDefs, Interpreter);\r\n                } else {\r\n                    // TODO: report argument mismatch\r\n                }\r\n            }\r\n            // TODO: report wrong number of arguments",
+      "StartLine": 285,
+      "EndLine": 291
+    },
+    {
+      "Id": 101,
+      "Type": "TODO",
+      "File": "src\\Analysis\\Ast\\Impl\\Specializations\\Typing\\TypingModule.cs",
+      "Line": 291,
+      "Text": "report wrong number of arguments",
+      "Context": "                    // TODO: report argument mismatch\r\n                }\r\n            }\r\n            // TODO: report wrong number of arguments\r\n            return Interpreter.UnknownType;\r\n        }\r\n",
+      "StartLine": 288,
+      "EndLine": 294
+    },
+    {
+      "Id": 102,
+      "Type": "TODO",
+      "File": "src\\Analysis\\Ast\\Impl\\Values\\Collections\\PythonCollection.cs",
+      "Line": 41,
+      "Text": "find elements that are IPythonType and make them into PythonInstances",
+      "Context": "            if (flatten \u0026\u0026 c.Count == 1 \u0026\u0026 c[0] is IPythonCollection seq) {\r\n                Contents = seq.Contents;\r\n            } else {\r\n                // TODO find elements that are IPythonType and make them into PythonInstances\r\n                Contents = c;\r\n            }\r\n            IsExact = exact;",
+      "StartLine": 38,
+      "EndLine": 44
+    },
+    {
+      "Id": 103,
+      "Type": "TODO",
+      "File": "src\\Analysis\\Ast\\Impl\\Values\\Collections\\PythonCollection.cs",
+      "Line": 79,
+      "Text": "report bad index type.",
+      "Context": "                case long l:\r\n                    return (int)l;\r\n                default:\r\n                    // TODO: report bad index type.\r\n                    return 0;\r\n            }\r\n        }",
+      "StartLine": 76,
+      "EndLine": 82
+    },
+    {
+      "Id": 104,
+      "Type": "TODO",
+      "File": "src\\Analysis\\Ast\\Impl\\Values\\Collections\\PythonTypeIterator.cs",
+      "Line": 38,
+      "Text": "Add more?",
+      "Context": "                case BuiltinTypeId.Unicode:\r\n                    return new PythonTypeIterator(BuiltinTypeId.UnicodeIterator, BuiltinTypeId.Unicode, interpreter);\r\n                default:\r\n                    // TODO: Add more?\r\n                    return null;\r\n            }\r\n        }",
+      "StartLine": 35,
+      "EndLine": 41
+    },
+    {
+      "Id": 105,
+      "Type": "TODO",
+      "File": "src\\Analysis\\Ast\\Impl\\Specializations\\Typing\\Values\\NamedTuple.cs",
+      "Line": 53,
+      "Text": "report wrong number of arguments",
+      "Context": "        private IPythonType CreateNamedTuple(IReadOnlyList\u003CIMember\u003E typeArgs, IPythonModule declaringModule, IndexSpan indexSpan) {\r\n            // For class argument list includes \u0027self\u0027\r\n            if (typeArgs.Count != 3) {\r\n                // TODO: report wrong number of arguments\r\n                return DeclaringModule.Interpreter.UnknownType;\r\n            }\r\n",
+      "StartLine": 50,
+      "EndLine": 56
+    },
+    {
+      "Id": 106,
+      "Type": "TODO",
+      "File": "src\\Analysis\\Ast\\Impl\\Specializations\\Typing\\Values\\NamedTuple.cs",
+      "Line": 59,
+      "Text": "report name is incorrect.",
+      "Context": "\r\n            ;\r\n            if (!typeArgs[1].TryGetConstant\u003Cstring\u003E(out var tupleName) || string.IsNullOrEmpty(tupleName)) {\r\n                // TODO: report name is incorrect.\r\n                return DeclaringModule.Interpreter.UnknownType;\r\n            }\r\n",
+      "StartLine": 56,
+      "EndLine": 62
+    },
+    {
+      "Id": 107,
+      "Type": "TODO",
+      "File": "src\\Analysis\\Ast\\Impl\\Specializations\\Typing\\Values\\NamedTuple.cs",
+      "Line": 65,
+      "Text": "report type spec is not a list.",
+      "Context": "\r\n            var argList = (typeArgs[2] as IPythonCollection)?.Contents;\r\n            if (argList == null) {\r\n                // TODO: report type spec is not a list.\r\n                return DeclaringModule.Interpreter.UnknownType;\r\n            }\r\n",
+      "StartLine": 62,
+      "EndLine": 68
+    },
+    {
+      "Id": 108,
+      "Type": "TODO",
+      "File": "src\\Analysis\\Ast\\Impl\\Specializations\\Typing\\Values\\NamedTuple.cs",
+      "Line": 81,
+      "Text": "report that item is not a tuple.",
+      "Context": "\r\n                // Now assume annotated pair that comes as a tuple.\r\n                if (!(a is IPythonCollection c) || c.Type.TypeId != BuiltinTypeId.Tuple) {\r\n                    // TODO: report that item is not a tuple.\r\n                    continue;\r\n                }\r\n                if (c.Contents.Count != 2) {",
+      "StartLine": 78,
+      "EndLine": 84
+    },
+    {
+      "Id": 109,
+      "Type": "TODO",
+      "File": "src\\Analysis\\Ast\\Impl\\Specializations\\Typing\\Values\\NamedTuple.cs",
+      "Line": 85,
+      "Text": "report extra items in the element spec.",
+      "Context": "                    continue;\r\n                }\r\n                if (c.Contents.Count != 2) {\r\n                    // TODO: report extra items in the element spec.\r\n                    continue;\r\n                }\r\n                if (!c.Contents[0].TryGetConstant\u003Cstring\u003E(out var itemName2)) {",
+      "StartLine": 82,
+      "EndLine": 88
+    },
+    {
+      "Id": 110,
+      "Type": "TODO",
+      "File": "src\\Analysis\\Ast\\Impl\\Specializations\\Typing\\Values\\NamedTuple.cs",
+      "Line": 89,
+      "Text": "report item name is not a string.",
+      "Context": "                    continue;\r\n                }\r\n                if (!c.Contents[0].TryGetConstant\u003Cstring\u003E(out var itemName2)) {\r\n                    // TODO: report item name is not a string.\r\n                    continue;\r\n                }\r\n",
+      "StartLine": 86,
+      "EndLine": 92
+    }
+  ]
+}

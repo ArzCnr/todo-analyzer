@@ -1,0 +1,125 @@
+{
+  "Project": "baffler/Transparent-Twitch-Chat-Overlay",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "TransparentTwitchChatWPF\\CustomWindow.xaml.cs",
+      "Line": 96,
+      "Text": "Setting this here to make sure we use the URL passed in the constructor",
+      "Context": "\r\n            this.Title = DisplayName;\r\n\r\n            // TODO: Setting this here to make sure we use the URL passed in the constructor\r\n            // otherwise it could load a value that is invalid possibly?\r\n            Url = URL;\r\n",
+      "StartLine": 93,
+      "EndLine": 99
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "TransparentTwitchChatWPF\\CustomWindow.xaml.cs",
+      "Line": 649,
+      "Text": "Remove the tracking configuration for this window",
+      "Context": "            {\r\n                this._mainWindow.RemoveCustomWindow(this.Url);\r\n\r\n                // TODO: Remove the tracking configuration for this window\r\n                /*string path = (Services.Tracker.StoreFactory as Jot.Storage.JsonFileStoreFactory).StoreFolderPath;\r\n                string jsonFile = Path.Combine(path, \u0022CustomWindow_\u0022 \u002B this.hashCode \u002B \u0022.json\u0022);\r\n                Debug.WriteLine(jsonFile);",
+      "StartLine": 646,
+      "EndLine": 652
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "TransparentTwitchChatWPF\\MainWindow.xaml.cs",
+      "Line": 93,
+      "Text": "",
+      "Context": " * - You can configure the filter settings under Chat settings and click the Open Chat Filter Settings button\r\n *\r\n * \r\n * TODO:\r\n * \u003E Custom CSS for widgets\r\n * \u003E Memory leak with settings window?\r\n * \u003E Link to sample CSS for custom CSS for the different chat types",
+      "StartLine": 90,
+      "EndLine": 96
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "TransparentTwitchChatWPF\\MainWindow.xaml.cs",
+      "Line": 191,
+      "Text": "initializing here needed?",
+      "Context": "        _webViewConfigurator = webViewConfigurator ?? throw new ArgumentNullException(nameof(webViewConfigurator));\r\n        _nativeChatFileManager = nativeChatFileManager ?? throw new ArgumentNullException(nameof(nativeChatFileManager));\r\n\r\n        _currentChat = new CustomURLChat(ChatTypes.CustomURL); // TODO: initializing here needed?\r\n\r\n        Growl.GrowlMessageRequested \u002B= HandleGrowlMessage;\r\n",
+      "StartLine": 188,
+      "EndLine": 194
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "TransparentTwitchChatWPF\\MainWindow.xaml.cs",
+      "Line": 437,
+      "Text": "Setting for checking and repairing files if using NativeChat",
+      "Context": "    {\r\n        try\r\n        {\r\n            // TODO: Setting for checking and repairing files if using NativeChat\r\n            _nativeChatFileManager.EnsureFilesAreUpToDate();\r\n        }\r\n        catch (Exception ex)",
+      "StartLine": 434,
+      "EndLine": 440
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "TransparentTwitchChatWPF\\MainWindow.xaml.cs",
+      "Line": 1411,
+      "Text": "Temporary, remove this later on",
+      "Context": "                OpenNewCustomWindow(url, \u0022\u0022, \u0022\u0022, false);\r\n        }\r\n\r\n        // TODO: Temporary, remove this later on\r\n        if (App.Settings.GeneralSettings.jChatURL.ToLower().Contains(\u0022giambaj.it\u0022))\r\n        {\r\n            App.Settings.GeneralSettings.jChatURL = string.Empty;",
+      "StartLine": 1408,
+      "EndLine": 1414
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "TransparentTwitchChatWPF\\Twitch\\TwitchService.cs",
+      "Line": 370,
+      "Text": "At this point, notify the user, log a more critical error, or transition to an offline state.",
+      "Context": "        }\r\n\r\n        _logger.LogWarning($\u0022[Twitch EventSub] Websocket {_eventSubWebsocketClient.SessionId} failed to reconnect after {MaxReconnectAttempts} attempts. Stopping retry efforts for this disconnection event.\u0022);\r\n        // TODO: At this point, notify the user, log a more critical error, or transition to an offline state.\r\n\r\n        Growl.Error(\u0022Twitch EventSub connection lost. Please check your internet connection or Twitch Connection settings.\u0022);\r\n    }",
+      "StartLine": 367,
+      "EndLine": 373
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "TransparentTwitchChatWPF\\Twitch\\TwitchService.cs",
+      "Line": 438,
+      "Text": "dispose managed state (managed objects).",
+      "Context": "        {\r\n            if (disposing)\r\n            {\r\n                // TODO: dispose managed state (managed objects).\r\n                _logger.LogInformation(\u0022Disposing TwitchService managed resources.\u0022);\r\n\r\n                // Unsubscribe from all events to prevent memory leaks",
+      "StartLine": 435,
+      "EndLine": 441
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "TransparentTwitchChatWPF\\Twitch\\TwitchService.cs",
+      "Line": 445,
+      "Text": "free unmanaged resources (unmanaged objects) and override finalizer",
+      "Context": "                UnsubscribeFromEvents();\r\n            }\r\n\r\n            // TODO: free unmanaged resources (unmanaged objects) and override finalizer\r\n            // TODO: set large fields to null\r\n            _disposedValue = true;\r\n        }",
+      "StartLine": 442,
+      "EndLine": 448
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "TransparentTwitchChatWPF\\Twitch\\TwitchService.cs",
+      "Line": 446,
+      "Text": "set large fields to null",
+      "Context": "            }\r\n\r\n            // TODO: free unmanaged resources (unmanaged objects) and override finalizer\r\n            // TODO: set large fields to null\r\n            _disposedValue = true;\r\n        }\r\n    }",
+      "StartLine": 443,
+      "EndLine": 449
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "TransparentTwitchChatWPF\\View\\Settings\\Pages\\AppearanceSettingsPage.xaml.cs",
+      "Line": 117,
+      "Text": "log the error properly",
+      "Context": "\r\n            if (jsonResult is \u0022null\u0022 || string.IsNullOrEmpty(jsonResult))\r\n            {\r\n                // TODO: log the error properly\r\n                //Log.Warning($\u0022SaveValues: getSettingsData() unavailable. Result: {jsonResult}\u0022);\r\n                return;\r\n            }",
+      "StartLine": 114,
+      "EndLine": 120
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "TransparentTwitchChatWPF\\View\\Settings\\Pages\\GeneralSettingsPage.xaml.cs",
+      "Line": 28,
+      "Text": "Temp fix for a bug ~ this.config.EnableTrayIcon;",
+      "Context": "        tbSoundClipsFolder.Text = App.Settings.GeneralSettings.SoundClipsFolder;\r\n\r\n        this.cbAutoHideBorders.IsChecked = App.Settings.GeneralSettings.AutoHideBorders;\r\n        this.cbEnableTrayIcon.IsChecked = true; //TODO: Temp fix for a bug ~ this.config.EnableTrayIcon;\r\n        //this.cbConfirmClose.IsChecked = App.Settings.GeneralSettings.ConfirmClose;\r\n        this.cbTaskbar.IsChecked = App.Settings.GeneralSettings.HideTaskbarIcon;\r\n        this.cbInteraction.IsChecked = App.Settings.GeneralSettings.AllowInteraction;",
+      "StartLine": 25,
+      "EndLine": 31
+    }
+  ]
+}

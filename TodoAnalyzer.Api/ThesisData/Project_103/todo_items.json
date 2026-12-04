@@ -1,0 +1,345 @@
+{
+  "Project": "UiPath/CoreWF",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "src\\UiPath.Workflow.Runtime\\ExecutionProperties.cs",
+      "Line": 82,
+      "Text": ", 51474, Thread properties are broken when the scope is not the current activity.  This will only happen for NoPersistProperty right now so it doesn\u0027t matter.",
+      "Context": "        }\r\n        else if (!_properties.IsOwner(_scope))\r\n        {\r\n            // TODO, 51474, Thread properties are broken when the scope is not the current activity.  This will only happen for NoPersistProperty right now so it doesn\u0027t matter.\r\n            _properties = new ExecutionPropertyManager(_scope, _properties);\r\n        }\r\n",
+      "StartLine": 79,
+      "EndLine": 85
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "src\\UiPath.Workflow.Runtime\\WorkflowApplication.AsyncResult.cs",
+      "Line": 775,
+      "Text": "suppress the transaction always.",
+      "Context": "                (_operation == PersistenceOperation.Unload || _operation == PersistenceOperation.Complete))\r\n            {\r\n                // This call uses the ambient transaction directly if there was one, to mimic the sync case.\r\n                // TODO: suppress the transaction always.\r\n                IAsyncResult deleteOwnerResult = null;\r\n                using (PrepareTransactionalCall(_dependentTransaction))\r\n                {",
+      "StartLine": 772,
+      "EndLine": 778
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "src\\UiPath.Workflow.Runtime\\WorkflowApplication.cs",
+      "Line": 2312,
+      "Text": ", 124600, suppress the transaction",
+      "Context": "                    if (HasPersistenceProvider \u0026\u0026 _persistenceManager.OwnerWasCreated)\r\n                    {\r\n                        // This will happen to be under the caller\u0027s transaction, if there is one.\r\n                        // TODO, 124600, suppress the transaction\r\n                        _persistenceManager.DeleteOwner(timeoutHelper.RemainingTime());\r\n                    }\r\n",
+      "StartLine": 2309,
+      "EndLine": 2315
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "src\\UiPath.Workflow.Runtime\\WorkflowDataContext.cs",
+      "Line": 175,
+      "Text": "We should support readonly LocationReferences.",
+      "Context": "    private class PropertyDescriptorImpl : PropertyDescriptor\r\n    {\r\n        private readonly LocationReference reference;\r\n        // TODO: We should support readonly LocationReferences.\r\n        // bool isReadOnly;\r\n\r\n        public PropertyDescriptorImpl(LocationReference reference)",
+      "StartLine": 172,
+      "EndLine": 178
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "src\\UiPath.Workflow.Runtime\\WorkflowDataContext.cs",
+      "Line": 190,
+      "Text": "We should support readonly LocationReferences.",
+      "Context": "        {\r\n            get\r\n            {\r\n                // TODO: We should support readonly LocationReferences.\r\n                // return this.isReadOnly;\r\n                return false;\r\n            }",
+      "StartLine": 187,
+      "EndLine": 193
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "src\\Test\\System.Xaml.TestCases\\UnitTestApp.xaml.cs",
+      "Line": 81,
+      "Text": "Load state from previously suspended application",
+      "Context": "\r\n                if (e.PreviousExecutionState == ApplicationExecutionState.Terminated)\r\n                {\r\n                    //TODO: Load state from previously suspended application\r\n                }\r\n\r\n                // Place the frame in the current Window",
+      "StartLine": 78,
+      "EndLine": 84
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "src\\Test\\System.Xaml.TestCases\\UnitTestApp.xaml.cs",
+      "Line": 119,
+      "Text": "Save application state and stop any background activity",
+      "Context": "        private void OnSuspending(object sender, SuspendingEventArgs e)\r\n        {\r\n            var deferral = e.SuspendingOperation.GetDeferral();\r\n            //TODO: Save application state and stop any background activity\r\n            deferral.Complete();\r\n        }\r\n    }",
+      "StartLine": 116,
+      "EndLine": 122
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "src\\UiPath.Workflow\\Debugger\\ActivityExtensions.cs",
+      "Line": 12,
+      "Text": "- add unit tests.",
+      "Context": "namespace UiPath.Workflow.Debugger;\r\n\r\n/// \u003Csummary\u003E\r\n/// TODO - add unit tests.\r\n/// \u003C/summary\u003E\r\npublic static class ActivityExtensions\r\n{",
+      "StartLine": 9,
+      "EndLine": 15
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "src\\UiPath.Workflow\\XamlIntegration\\ActivityWithResultConverter.cs",
+      "Line": 113,
+      "Text": ", need to decouple VisualBasicReference from this typeConverter",
+      "Context": "                var expressionText = text.Substring(1, text.Length - 2);\r\n\r\n                if (_locationHelper != null)\r\n                    // TODO, need to decouple VisualBasicReference from this typeConverter\r\n                {\r\n                    return (Activity\u003CT\u003E) _locationHelper.CreateExpression(expressionText);\r\n                }",
+      "StartLine": 110,
+      "EndLine": 116
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "src\\UiPath.Workflow.Runtime\\Statements\\PickBranch.cs",
+      "Line": 48,
+      "Text": ", 41221, remove this once we have well known attached properties.",
+      "Context": "    [DependsOn(\u0022Trigger\u0022)]\r\n    public Activity Action { get; set; }\r\n\r\n    // TODO, 41221, remove this once we have well known attached properties.\r\n    [DefaultValue(\u0022PickBranch\u0022)]\r\n    public string DisplayName\r\n    {",
+      "StartLine": 45,
+      "EndLine": 51
+    },
+    {
+      "Id": 11,
+      "Type": "FIXME",
+      "File": "src\\Test\\System.Xaml.TestCases\\System.Windows.Markup\\ValueSerializerTest.cs",
+      "Line": 117,
+      "Text": "add tests for this large matrix someday.",
+      "Context": "\t\t\t\tforeach (var str in test_strings)\r\n\t\t\t\t{\r\n\t\t\t\t\tAssert.IsTrue(v.CanConvertFromString(str.Fixup(), null), t.Name \u002B \u0022_\u0022 \u002B str);\r\n\t\t\t\t\t// FIXME: add tests for this large matrix someday.\r\n\t\t\t\t\t//Assert.AreEqual (test_values [i\u002B\u002B], v.ConvertFromString (str, null), \u0022value-\u0022 \u002B t.Name \u002B \u0022_\u0022 \u002B str);\r\n\t\t\t\t}\r\n\t\t\t}",
+      "StartLine": 114,
+      "EndLine": 120
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "src\\Test\\System.Xaml.TestCases\\System.Windows.Markup\\ValueSerializerTest.cs",
+      "Line": 138,
+      "Text": "not sure why this isn\u0027t true in System.Xaml",
+      "Context": "\t\t\tAssert.IsNull(ValueSerializer.GetSerializerFor(typeof(object)), \u0022#10\u0022);\r\n\t\t\tAssert.IsNotNull(ValueSerializer.GetSerializerFor(typeof(TimeSpan)), \u0022#11\u0022); // has no TypeConverter (undocumented behavior), TypeCode.Object -\u003E unexpectedly has non-null serializer!\r\n\r\n\t\t\t/* TODO: not sure why this isn\u0027t true in System.Xaml\r\n\t\t\tAssert.IsNull (ValueSerializer.GetSerializerFor (typeof (DateTimeOffset)), \u0022#12\u0022); // has no TypeConverter (undocumented behavior), TypeCode.Object -\u003E expected\r\n\t\t\t*/\r\n",
+      "StartLine": 135,
+      "EndLine": 141
+    },
+    {
+      "Id": 13,
+      "Type": "FIXME",
+      "File": "src\\Test\\System.Xaml.TestCases\\System.Xaml\\TestedTypes.cs",
+      "Line": 980,
+      "Text": "test it with XamlXmlReader (needs to create xml first)",
+      "Context": "\t\tpublic XData Markup { get; set; }\r\n\t}\r\n\r\n\t// FIXME: test it with XamlXmlReader (needs to create xml first)\r\n\tpublic class EventContainer\r\n\t{\r\n#pragma warning disable 67",
+      "StartLine": 977,
+      "EndLine": 983
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "src\\Test\\System.Xaml.TestCases\\System.Xaml\\XamlDirectiveTest.cs",
+      "Line": 126,
+      "Text": "Assert.AreEqual (DesignerSerializationVisibility.Visible, d.SerializationVisibility, \u0022#23\u0022);",
+      "Context": "\t\t\tAssert.IsNotNull (d.DependsOn, \u0022#21\u0022);\r\n\t\t\tAssert.AreEqual (0, d.DependsOn.Count, \u0022#21-2\u0022);\r\n\t\t\tAssert.IsFalse (d.IsAmbient, \u0022#22\u0022);\r\n\t\t\t// TODO: Assert.AreEqual (DesignerSerializationVisibility.Visible, d.SerializationVisibility, \u0022#23\u0022);\r\n\t\t}\r\n\r\n#if HAS_TYPE_CONVERTER",
+      "StartLine": 123,
+      "EndLine": 129
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "src\\Test\\System.Xaml.TestCases\\System.Xaml\\XamlLanguageTest.cs",
+      "Line": 353,
+      "Text": "Assert.AreEqual (DesignerSerializationVisibility.Visible, d.SerializationVisibility, \u0022#23\u0022);",
+      "Context": "\t\t\tAssert.IsNotNull (d.DependsOn, \u0022#21\u0022);\r\n\t\t\tAssert.AreEqual (0, d.DependsOn.Count, \u0022#21-2\u0022);\r\n\t\t\tAssert.IsFalse (d.IsAmbient, \u0022#22\u0022);\r\n\t\t\t// TODO: Assert.AreEqual (DesignerSerializationVisibility.Visible, d.SerializationVisibility, \u0022#23\u0022);\r\n\t\t}\r\n\r\n\t\t// type property details",
+      "StartLine": 350,
+      "EndLine": 356
+    },
+    {
+      "Id": 16,
+      "Type": "FIXME",
+      "File": "src\\Test\\System.Xaml.TestCases\\System.Xaml\\XamlLanguageTest.cs",
+      "Line": 657,
+      "Text": "test remaining members",
+      "Context": "#if HAS_TYPE_CONVERTER\r\n\t\t\tAssert.IsNull (t.TypeConverter, \u0022#25\u0022);\r\n#endif\r\n\t\t\t// FIXME: test remaining members\r\n\r\n\t\t\tvar l = t.GetAllMembers ().ToArray ();\r\n\t\t\tAssert.AreEqual (1, l.Length, \u0022#31\u0022);",
+      "StartLine": 654,
+      "EndLine": 660
+    },
+    {
+      "Id": 17,
+      "Type": "FIXME",
+      "File": "src\\Test\\System.Xaml.TestCases\\System.Xaml\\XamlLanguageTest.cs",
+      "Line": 679,
+      "Text": "test remaining members",
+      "Context": "#if HAS_TYPE_CONVERTER\r\n\t\t\tAssert.IsNull (t.TypeConverter, \u0022#25\u0022);\r\n#endif\r\n\t\t\t// FIXME: test remaining members\r\n\r\n\t\t\tvar l = t.GetAllMembers ().ToArray ();\r\n\t\t\tAssert.AreEqual (4, l.Length, \u0022#31\u0022);",
+      "StartLine": 676,
+      "EndLine": 682
+    },
+    {
+      "Id": 18,
+      "Type": "FIXME",
+      "File": "src\\Test\\System.Xaml.TestCases\\System.Xaml\\XamlLanguageTest.cs",
+      "Line": 729,
+      "Text": "test remaining members",
+      "Context": "#if HAS_TYPE_CONVERTER\r\n\t\t\tAssert.IsNull (t.TypeConverter, \u0022#25\u0022);\r\n#endif\r\n\t\t\t// FIXME: test remaining members\r\n\r\n\t\t\tvar l = t.GetAllMembers ().ToArray ();\r\n\t\t\tAssert.AreEqual (1, l.Length, \u0022#31\u0022);",
+      "StartLine": 726,
+      "EndLine": 732
+    },
+    {
+      "Id": 19,
+      "Type": "FIXME",
+      "File": "src\\Test\\System.Xaml.TestCases\\System.Xaml\\XamlLanguageTest.cs",
+      "Line": 752,
+      "Text": "test remaining members",
+      "Context": "#if HAS_TYPE_CONVERTER\r\n\t\t\tAssert.IsNull (t.TypeConverter, \u0022#25\u0022);\r\n#endif\r\n\t\t\t// FIXME: test remaining members\r\n\r\n\t\t\tvar l = t.GetAllMembers ().ToArray ();\r\n\t\t\tAssert.AreEqual (2, l.Length, \u0022#31\u0022);",
+      "StartLine": 749,
+      "EndLine": 755
+    },
+    {
+      "Id": 20,
+      "Type": "FIXME",
+      "File": "src\\Test\\System.Xaml.TestCases\\System.Xaml\\XamlLanguageTest.cs",
+      "Line": 792,
+      "Text": "test names (some extension types have wrong name.",
+      "Context": "\t\t\tAssert.IsNotNull (t.Invoker, \u0022#1\u0022);\r\n\t\t\tAssert.IsTrue (t.IsNameValid, \u0022#2\u0022);\r\n\t\t\tAssert.IsFalse (t.IsUnknown, \u0022#3\u0022);\r\n\t\t\t// FIXME: test names (some extension types have wrong name.\r\n\t\t\t//Assert.AreEqual (name, t.Name, \u0022#4\u0022);\r\n\t\t\tAssert.AreEqual (XamlLanguage.Xaml2006Namespace, t.PreferredXamlNamespace, \u0022#5\u0022);\r\n\t\t\tAssert.IsNull (t.TypeArguments, \u0022#6\u0022);",
+      "StartLine": 789,
+      "EndLine": 795
+    },
+    {
+      "Id": 21,
+      "Type": "FIXME",
+      "File": "src\\Test\\System.Xaml.TestCases\\System.Xaml\\XamlLanguageTest.cs",
+      "Line": 800,
+      "Text": "test here (very inconsistent with the spec)",
+      "Context": "\t\t\tAssert.AreEqual (constructionRequiresArguments, t.ConstructionRequiresArguments, \u0022#8\u0022);\r\n\t\t\tAssert.IsFalse (t.IsArray, \u0022#9\u0022);\r\n\t\t\tAssert.IsFalse (t.IsCollection, \u0022#10\u0022);\r\n\t\t\t// FIXME: test here (very inconsistent with the spec)\r\n\t\t\tAssert.AreEqual (isConstructible, t.IsConstructible, \u0022#11\u0022);\r\n\t\t\tAssert.IsFalse (t.IsDictionary, \u0022#12\u0022);\r\n\t\t\tAssert.IsFalse (t.IsGeneric, \u0022#13\u0022);",
+      "StartLine": 797,
+      "EndLine": 803
+    },
+    {
+      "Id": 22,
+      "Type": "FIXME",
+      "File": "src\\Test\\System.Xaml.TestCases\\System.Xaml\\XamlMemberTest.cs",
+      "Line": 47,
+      "Text": "uncomment TypeConverter tests",
+      "Context": "namespace MonoTests.System.Xaml\r\n{\r\n\t[TestFixture]\r\n\t// FIXME: uncomment TypeConverter tests\r\n\tpublic class XamlMemberTest\r\n\t{\r\n\t\tXamlSchemaContext sctx = new XamlSchemaContext (new XamlSchemaContextSettings ());",
+      "StartLine": 44,
+      "EndLine": 50
+    },
+    {
+      "Id": 23,
+      "Type": "TODO",
+      "File": "src\\Test\\System.Xaml.TestCases\\System.Xaml\\XamlObjectWriterSettingsTest.cs",
+      "Line": 50,
+      "Text": "Assert.IsNull (s.AccessLevel, \u0022#1\u0022);",
+      "Context": "\t\tpublic void DefaultValues ()\r\n\t\t{\r\n\t\t\tvar s = new XamlObjectWriterSettings ();\r\n\t\t\t// TODO: Assert.IsNull (s.AccessLevel, \u0022#1\u0022);\r\n\t\t\tAssert.IsNull (s.AfterBeginInitHandler, \u0022#2\u0022);\r\n\t\t\tAssert.IsNull (s.AfterEndInitHandler, \u0022#3\u0022);\r\n\t\t\tAssert.IsNull (s.AfterPropertiesHandler, \u0022#4\u0022);",
+      "StartLine": 47,
+      "EndLine": 53
+    },
+    {
+      "Id": 24,
+      "Type": "FIXME",
+      "File": "src\\Test\\System.Xaml.TestCases\\System.Xaml\\XamlObjectWriterTest.cs",
+      "Line": 447,
+      "Text": "so, WriteEndMember() should not be required, but we fail here. Practically this difference should not matter.",
+      "Context": "\t\t\t{\r\n\t\t\t\txw.WriteStartObject(xt3); // System.Xaml throws here\r\n\t\t\t\txw.WriteEndObject(); // .NET 4.5 the exception happens *here*\r\n\t\t\t\t\t\t\t\t\t // FIXME: so, WriteEndMember() should not be required, but we fail here. Practically this difference should not matter.\r\n\t\t\t\txw.WriteEndMember(); // of xm3\r\n\t\t\t});\r\n\t\t}",
+      "StartLine": 444,
+      "EndLine": 450
+    },
+    {
+      "Id": 25,
+      "Type": "TODO",
+      "File": "src\\Test\\System.Xaml.TestCases\\System.Xaml\\XamlObjectWriterTest.cs",
+      "Line": 2205,
+      "Text": "xml:space=\u0022preserve\u0022 not yet implemented",
+      "Context": "\t\t\t\tAssert.AreEqual(\u0022hello world\u0022, des.SpacesAroundTags);\r\n\t\t\t\tAssert.AreEqual(\u0022hello world\u0022, des.Child.Content);\r\n\r\n\t\t\t\t// TODO: xml:space=\u0022preserve\u0022 not yet implemented\r\n\t\t\t\t// Assert.AreEqual(\u0022  hello world\\t\u0022, des.Preserve);\r\n\t\t\t}\r\n\t\t}",
+      "StartLine": 2202,
+      "EndLine": 2208
+    },
+    {
+      "Id": 26,
+      "Type": "FIXME",
+      "File": "src\\Test\\System.Xaml.TestCases\\System.Xaml\\XamlSchemaContextTest.cs",
+      "Line": 204,
+      "Text": "enable these tests when I sort out how these special names are filled.",
+      "Context": "\t\t\tAssert.IsTrue (l.Any (t =\u003E t.Name == \u0022XData\u0022), \u0022#4\u0022);\r\n\t\t\tAssert.IsTrue (l.Any (t =\u003E t.Name == \u0022ArrayExtension\u0022), \u0022#5\u0022);\r\n\t\t\tAssert.IsTrue (l.Any (t =\u003E t.Name == \u0022StaticExtension\u0022), \u0022#6\u0022);\r\n\t\t\t// FIXME: enable these tests when I sort out how these special names are filled.\r\n\t\t\t//Assert.IsTrue (l.Any (t =\u003E t.Name == \u0022Member\u0022), \u0022#7\u0022);\r\n\t\t\t//Assert.IsTrue (l.Any (t =\u003E t.Name == \u0022Property\u0022), \u0022#8\u0022);\r\n\t\t\t//Assert.IsFalse (l.Any (t =\u003E t.Name == \u0022MemberDefinition\u0022), \u0022#9\u0022);",
+      "StartLine": 201,
+      "EndLine": 207
+    },
+    {
+      "Id": 27,
+      "Type": "FIXME",
+      "File": "src\\Test\\System.Xaml.TestCases\\System.Xaml\\XamlTypeTest.cs",
+      "Line": 48,
+      "Text": "enable DeferringLoader tests.",
+      "Context": "\r\nnamespace MonoTests.System.Xaml\r\n{\r\n\t// FIXME: enable DeferringLoader tests.\r\n\t[TestFixture]\r\n\tpublic class XamlTypeTest\r\n\t{",
+      "StartLine": 45,
+      "EndLine": 51
+    },
+    {
+      "Id": 28,
+      "Type": "FIXME",
+      "File": "src\\Test\\System.Xaml.TestCases\\System.Xaml\\XamlTypeTest.cs",
+      "Line": 827,
+      "Text": "this line should be unnecessary.",
+      "Context": "\t\t\tAssert.IsTrue (foo.IsAttachable, \u0022#7\u0022);\r\n\t\t\tvar obj = new object ();\r\n\t\t\tfoo.Invoker.SetValue (obj, \u0022xxx\u0022); // obj is non-null, so valid.\r\n\t\t\t// FIXME: this line should be unnecessary.\r\n\t\t\tAttachablePropertyServices.RemoveProperty (obj, new AttachableMemberIdentifier (foo.Type.UnderlyingType, foo.Name));\r\n\t\t}\r\n",
+      "StartLine": 824,
+      "EndLine": 830
+    },
+    {
+      "Id": 29,
+      "Type": "FIXME",
+      "File": "src\\Test\\System.Xaml.TestCases\\System.Xaml\\XamlTypeTest.cs",
+      "Line": 886,
+      "Text": "enable when string representation difference become compatible",
+      "Context": "\t\t\tAssert.IsTrue (xt.IsAmbient, \u0022#1\u0022);\r\n\t\t\tvar l = xt.GetAllMembers ().ToArray ();\r\n\t\t\tAssert.AreEqual (2, l.Length, \u0022#2\u0022);\r\n\t\t\t// FIXME: enable when string representation difference become compatible\r\n\t\t\t// Assert.AreEqual (\u0022System.Collections.Generic.Dictionary(System.Object, System.Object).Keys\u0022, l [0].ToString (), \u0022#3\u0022);\r\n\t\t\t// Assert.AreEqual (\u0022System.Collections.Generic.Dictionary(System.Object, System.Object).Values\u0022, l [1].ToString (), \u0022#4\u0022);\r\n\t\t}",
+      "StartLine": 883,
+      "EndLine": 889
+    },
+    {
+      "Id": 30,
+      "Type": "FIXME",
+      "File": "src\\Test\\System.Xaml.TestCases\\System.Xaml\\XamlXmlWriterTest.cs",
+      "Line": 507,
+      "Text": "enable it once we got generic type output fixed.",
+      "Context": "\t\t\txw.WriteStartMember (new XamlMember (typeof(Foo).GetProperty (\u0022Bar\u0022), sctx));\r\n\t\t\txw.WriteGetObject ();\r\n\t\t\txw.Close ();\r\n\t\t\t// FIXME: enable it once we got generic type output fixed.\r\n\t\t\t//Assert.AreEqual (xml, sw.ToString ().Replace (\u0027\u0022\u0027, \u0027\\\u0027\u0027), \u0022#1\u0022);\r\n\t\t}\r\n",
+      "StartLine": 504,
+      "EndLine": 510
+    },
+    {
+      "Id": 31,
+      "Type": "FIXME",
+      "File": "src\\Test\\System.Xaml.TestCases\\System.Xaml\\XamlXmlWriterTest.cs",
+      "Line": 555,
+      "Text": "enable it once we got generic type output fixed.",
+      "Context": "\t\t\txw.WriteGetObject ();\r\n\t\t\txw.WriteStartMember (xm); // \u003CList.Length /\u003E . Note that the corresponding member is String.Length(!)\r\n\t\t\txw.Close ();\r\n\t\t\t// FIXME: enable it once we got generic type output fixed.\r\n\t\t\t//Assert.AreEqual (xml, sw.ToString ().Replace (\u0027\u0022\u0027, \u0027\\\u0027\u0027), \u0022#1\u0022);\r\n\t\t}\r\n",
+      "StartLine": 552,
+      "EndLine": 558
+    },
+    {
+      "Id": 32,
+      "Type": "TODO",
+      "File": "src\\Test\\TestObjects\\XamlObjectComparer\\TreeComparer.cs",
+      "Line": 774,
+      "Text": "Log to xUnit?",
+      "Context": "        {\r\n            // Log to console temporarily\r\n            //Log.TraceInternal(message);\r\n            // TODO: Log to xUnit?\r\n        }\r\n    }\r\n}",
+      "StartLine": 771,
+      "EndLine": 777
+    },
+    {
+      "Id": 33,
+      "Type": "TODO",
+      "File": "src\\Test\\TestCases.Xaml\\Common\\InstanceCreator\\PrimitiveCreator.cs",
+      "Line": 623,
+      "Text": "Expand to include int\u0027l chars",
+      "Context": "            if (rndGen.Next(20) == 0) return new XmlQualifiedName();\r\n            StringBuilder sb = new StringBuilder();\r\n            int localNameLength = rndGen.Next(1, 30);\r\n            //TODO: Expand to include int\u0027l chars\r\n            const string LocalNameStartChars = \u0022ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz_\u0022;\r\n            string LocalNameChars = LocalNameStartChars \u002B \u00220123456789.-\u0022;\r\n            string NamespaceChars = LocalNameChars \u002B \u0022:\u0022;",
+      "StartLine": 620,
+      "EndLine": 626
+    },
+    {
+      "Id": 34,
+      "Type": "TODO",
+      "File": "src\\Test\\TestObjects\\Xaml\\GraphOperations\\Comparers\\ObjectGraphComparer.cs",
+      "Line": 69,
+      "Text": "Ignore story //",
+      "Context": "        }\r\n\r\n\r\n        // TODO: Ignore story //\r\n        public static GraphCompareResults Compare(ObjectGraph root1, ObjectGraph root2)\r\n        {\r\n            // search and set the ignores on root1 //",
+      "StartLine": 66,
+      "EndLine": 72
+    }
+  ]
+}

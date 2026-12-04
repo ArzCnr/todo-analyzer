@@ -1,0 +1,135 @@
+{
+  "Project": "DigDes/SoapCore",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "src\\SoapCore\\SoapEndpointMiddleware.cs",
+      "Line": 1017,
+      "Text": "Some additional work needs to be done in order to support setting the action. Simply setting it to",
+      "Context": "\t\t\tSetHttpResponse(httpContext, faultMessage);\r\n\t\t\tif (messageEncoder.MessageVersion.Addressing == AddressingVersion.WSAddressing10)\r\n\t\t\t{\r\n\t\t\t\t// TODO: Some additional work needs to be done in order to support setting the action. Simply setting it to\r\n\t\t\t\t// \u0022http://www.w3.org/2005/08/addressing/fault\u0022 will cause the WCF Client to not be able to figure out the type\r\n\t\t\t\tfaultMessage.Headers.RelatesTo = requestMessage?.Headers.MessageId;\r\n\t\t\t\tfaultMessage.Headers.To = requestMessage?.Headers.ReplyTo?.Uri;",
+      "StartLine": 1014,
+      "EndLine": 1020
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "src\\SoapCore\\Extensibility\\AuthorizeOperationMessageProcessor.cs",
+      "Line": 142,
+      "Text": "Supply the correct resource, if the need ever arrives.",
+      "Context": "\t\t\t\tvar handlers = httpContext.RequestServices.GetServices\u003CIAuthorizationHandler\u003E();\r\n\r\n\t\t\t\t// Unclear what I should send in place of AuthorizationHandlerContext.Resource. (Also see: https://stackoverflow.com/a/60417327 and its comments)\r\n\t\t\t\t// TODO: Supply the correct resource, if the need ever arrives.\r\n\t\t\t\tvar authContext = contextFactory.CreateContext(requirements, httpContext.User, httpContext);\r\n\t\t\t\tforeach (var handler in handlers)\r\n\t\t\t\t{",
+      "StartLine": 139,
+      "EndLine": 145
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "src\\SoapCore\\Meta\\MetaBodyWriter.cs",
+      "Line": 900,
+      "Text": "should this also be changed to GetPropertyOrFieldMembers?",
+      "Context": "\t\t\t\t\t}\r\n\t\t\t\t\telse\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t// TODO: should this also be changed to GetPropertyOrFieldMembers?\r\n\t\t\t\t\t\tvar properties = toBuildType.GetProperties().Where(prop =\u003E !prop.IsIgnored(_xmlIgnoreOnlyForWsdl))\r\n\t\t\t\t\t\t\t.ToList();\r\n",
+      "StartLine": 897,
+      "EndLine": 903
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "src\\SoapCore\\Meta\\MetaWCFBodyWriter.cs",
+      "Line": 379,
+      "Text": "should we parse only contact attributes ??",
+      "Context": "\t\t\twriter.WriteStartElement(\u0022wsdl\u0022, \u0022types\u0022, Namespaces.WSDL_NS);\r\n\r\n\t\t\t// Ensure service known type attributes\r\n\t\t\t// TODO: should we parse only contact attributes ??\r\n\t\t\tEnsureServiceKnownTypes(_service.ServiceKnownTypes);\r\n\r\n\t\t\t// Ensure service contract service known type attributes",
+      "StartLine": 376,
+      "EndLine": 382
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "src\\SoapCore\\Meta\\MetaWCFBodyWriter.cs",
+      "Line": 931,
+      "Text": "base type properties",
+      "Context": "\r\n\t\t\t\tvar dataMembersToWrite = new List\u003CDataMemberDescription\u003E();\r\n\r\n\t\t\t\t//TODO: base type properties\r\n\t\t\t\t//TODO: enforce order attribute parameters\r\n\t\t\t\tforeach (var member in propertyOrFieldMembers)\r\n\t\t\t\t{",
+      "StartLine": 928,
+      "EndLine": 934
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "src\\SoapCore\\Meta\\MetaWCFBodyWriter.cs",
+      "Line": 932,
+      "Text": "enforce order attribute parameters",
+      "Context": "\t\t\t\tvar dataMembersToWrite = new List\u003CDataMemberDescription\u003E();\r\n\r\n\t\t\t\t//TODO: base type properties\r\n\t\t\t\t//TODO: enforce order attribute parameters\r\n\t\t\t\tforeach (var member in propertyOrFieldMembers)\r\n\t\t\t\t{\r\n\t\t\t\t\tvar memberName = member.Name;",
+      "StartLine": 929,
+      "EndLine": 935
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "src\\SoapCore\\Meta\\MetaWCFBodyWriter.cs",
+      "Line": 1346,
+      "Text": "should we compare namespace to \u0060System.Uri\u0060 or ensure type assembly is mscorelib/System",
+      "Context": "\t\t\t\t\t\tname = \u0022anyURI\u0022;\r\n\t\t\t\t\t}\r\n\r\n\t\t\t\t\t// TODO: should we compare namespace to \u0060System.Uri\u0060 or ensure type assembly is mscorelib/System\r\n\t\t\t\t\twriter.WriteAttributeString(\u0022name\u0022, name);\r\n\t\t\t\t\twriter.WriteAttributeString(\u0022type\u0022, \u0022xs:anyURI\u0022);\r\n\t\t\t\t}",
+      "StartLine": 1343,
+      "EndLine": 1349
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "src\\SoapCore\\ServiceModel\\OperationDescription.cs",
+      "Line": 147,
+      "Text": "should we process service implementation service known type attributes",
+      "Context": "\t\t\t\tyield return serviceKnownType;\r\n\t\t\t}\r\n\r\n\t\t\t// TODO: should we process service implementation service known type attributes\r\n\t\t\tforeach (ServiceKnownTypeAttribute serviceKnownType in Contract.Service.ServiceKnownTypes)\r\n\t\t\t{\r\n\t\t\t\tyield return serviceKnownType;",
+      "StartLine": 144,
+      "EndLine": 150
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "src\\SoapCore.Tests\\OperationDescription\\Model\\TypedSoapFault.cs",
+      "Line": 5,
+      "Text": "Fix the meta generation of fault namespaces, to remove this limitation",
+      "Context": "\r\nnamespace SoapCore.Tests.OperationDescription.Model\r\n{\r\n\t//TODO: Fix the meta generation of fault namespaces, to remove this limitation\r\n\t[DataContract(Namespace = \u0022Currently, this MUST be set to the same as your ServiceContract namespace for catching to work on the client.\u0022)]\r\n\tpublic class TypedSoapFault\r\n\t{",
+      "StartLine": 2,
+      "EndLine": 8
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "src\\SoapCore.Tests\\Wsdl\\Services\\IPortTypeService.cs",
+      "Line": 30,
+      "Text": "",
+      "Context": "\t\t{\r\n\t\t\tpublic void Test()\r\n\t\t\t{\r\n\t\t\t\t// TODO:\r\n\t\t\t}\r\n\t\t}\r\n\t}",
+      "StartLine": 27,
+      "EndLine": 33
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "src\\SoapCore.Tests\\Wsdl\\Services\\IValueTypeService.cs",
+      "Line": 21,
+      "Text": "",
+      "Context": "\t{\r\n\t\tpublic void MethodInput(AnyStructInput model)\r\n\t\t{\r\n\t\t\t// TODO:\r\n\t\t}\r\n\r\n\t\tpublic AnyStructOutput MethodOutput()",
+      "StartLine": 18,
+      "EndLine": 24
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "src\\SoapCore.Tests\\WsdlFromFile\\Services\\EchoIncludeService.cs",
+      "Line": 18,
+      "Text": "",
+      "Context": "\r\n\t\t\ttry\r\n\t\t\t{\r\n\t\t\t\t//todo\r\n\t\t\t}\r\n\t\t\tcatch (System.Exception)\r\n\t\t\t{",
+      "StartLine": 15,
+      "EndLine": 21
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "src\\SoapCore.Tests\\WsdlFromFile\\Services\\MeasurementSiteTablePublicationService.cs",
+      "Line": 20,
+      "Text": "",
+      "Context": "            var response = new pullSnapshotDataResponse();\r\n            try\r\n            {\r\n               //todo\r\n            }\r\n            catch (System.Exception)\r\n            {",
+      "StartLine": 17,
+      "EndLine": 23
+    }
+  ]
+}

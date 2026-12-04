@@ -1,0 +1,635 @@
+{
+  "Project": "dotnet/ILMerge",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "System.Compiler\\FastFileIO.cs",
+      "Line": 372,
+      "Text": "optimize this",
+      "Context": "      while (m \u003E= n2) n2 = n2*2;\r\n      byte[] newBuffer = this.Buffer = new byte[n2];\r\n      for (int i = 0; i \u003C n; i\u002B\u002B) \r\n        newBuffer[i] = myBuffer[i]; //TODO: optimize this\r\n    }\r\n    public void Seek(long offset, SeekOrigin loc){\r\n      Contract.Assume(loc == SeekOrigin.Begin);",
+      "StartLine": 369,
+      "EndLine": 375
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "System.Compiler\\FastFileIO.cs",
+      "Line": 385,
+      "Text": "optimize this",
+      "Context": "      if (source.Length == n) return this.Buffer; //unlikely, but the check is cheap\r\n      byte[] result = new byte[n];\r\n      for (int i = 0; i \u003C n; i\u002B\u002B) \r\n        result[i] = source[i]; //TODO: optimize this\r\n      return result;\r\n    }\r\n    public void Write(byte[]/*!*/ buffer, int index, int count) { ",
+      "StartLine": 382,
+      "EndLine": 388
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "System.Compiler\\FastFileIO.cs",
+      "Line": 393,
+      "Text": "optimize this",
+      "Context": "      this.Position = p \u002B count;\r\n      byte[] myBuffer = this.Buffer;\r\n      for (int i = 0, j = p, k = index; i \u003C count; i\u002B\u002B)\r\n        myBuffer[j\u002B\u002B] = buffer[k\u002B\u002B]; //TODO: optimize this\r\n    }\r\n    public void WriteTo(MemoryStream/*!*/ stream) {\r\n      stream.Write(this.Buffer, 0, this.Length);",
+      "StartLine": 390,
+      "EndLine": 396
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "System.Compiler\\Inspector.cs",
+      "Line": 388,
+      "Text": "type modifers should only be visited via VisitTypeReference",
+      "Context": "#endif\r\n        case NodeType.OptionalModifier:\r\n        case NodeType.RequiredModifier:\r\n          //TODO: type modifers should only be visited via VisitTypeReference\r\n          this.VisitTypeModifier((TypeModifier)node);\r\n          return;\r\n        case NodeType.Parameter:",
+      "StartLine": 385,
+      "EndLine": 391
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "System.Compiler\\Metadata.cs",
+      "Line": 358,
+      "Text": "make this settable",
+      "Context": "      this.magic = 0x10B;\r\n      this.majorLinkerVersion = 6;\r\n      this.baseOfCode = 0x2000;\r\n      this.imageBase = 0x400000; //TODO: make this settable\r\n      this.sectionAlignment = 8192;\r\n      this.fileAlignment = 512;\r\n      this.majorOperatingSystemVersion = 4;",
+      "StartLine": 355,
+      "EndLine": 361
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "System.Compiler\\Metadata.cs",
+      "Line": 907,
+      "Text": "break up this method",
+      "Context": "        throw new System.ArgumentOutOfRangeException(\u0022blobIndex\u0022, ExceptionStrings.BadBlobHeapIndex);\r\n      return this.mdOffset\u002Bthis.blobHeap.offset\u002BblobIndex;\r\n    }\r\n    private void ReadHeader(){ //TODO: break up this method\r\n      MemoryCursor c = this.cursor;\r\n      c.Position = 0;\r\n",
+      "StartLine": 904,
+      "EndLine": 910
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "System.Compiler\\Nodes.cs",
+      "Line": 231,
+      "Text": "(int position, int length, string str)",
+      "Context": "    /// Compare this.Substring(offset, length) for equality with str.\r\n    /// Call this only if str.Length is known to be equal to length.\r\n    /// \u003C/summary\u003E\r\n    public bool Equals(string str, int position, int length){ //TODO: (int position, int length, string str)\r\n      if (str == null){Debug.Assert(false); return false;}\r\n      if (str.Length != length){Debug.Assert(false); return false;}\r\n      if (position \u003C 0 || position\u002Blength \u003E this.Length){Debug.Assert(false); return false;}",
+      "StartLine": 228,
+      "EndLine": 234
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "System.Compiler\\Nodes.cs",
+      "Line": 263,
+      "Text": "(int position, int length, DocumentText text, int textPosition)",
+      "Context": "    /// \u003Cparam name=\u0022textOffset\u0022\u003EThe index of the first character of the substring of the DocumentText being compared to.\u003C/param\u003E\r\n    /// \u003Cparam name=\u0022length\u0022\u003EThe number of characters in the substring being compared.\u003C/param\u003E\r\n    /// \u003Creturns\u003E\u003C/returns\u003E\r\n    public bool Equals(int offset, DocumentText text, int textOffset, int length){ //TODO: (int position, int length, DocumentText text, int textPosition)\r\n      if (offset \u003C 0 || length \u003C 0 || offset\u002Blength \u003E this.Length){ Debug.Assert(false); return false;}\r\n      if (textOffset \u003C 0 || text == null || textOffset\u002Blength \u003E text.Length){Debug.Assert(false); return false;}\r\n      unsafe{",
+      "StartLine": 260,
+      "EndLine": 266
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "System.Compiler\\Nodes.cs",
+      "Line": 1061,
+      "Text": "default value",
+      "Context": "    public bool AllowUnsafeCode;\r\n    public bool DisplayCommandLineHelp;\r\n    public bool SuppressLogo;\r\n    public long BaseAddress; //TODO: default value\r\n    public string BugReportFileName;\r\n    public object CodePage; //must be an int if not null\r\n    public bool EncodeOutputInUTF8;",
+      "StartLine": 1058,
+      "EndLine": 1064
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "System.Compiler\\Nodes.cs",
+      "Line": 1074,
+      "Text": "rename this to TargetRuntime",
+      "Context": "    public bool CompileAndExecute;\r\n    public object UserLocaleId; //must be an int if not null\r\n    public string StandardLibraryLocation;\r\n    public PlatformType TargetPlatform; //TODO: rename this to TargetRuntime\r\n#if !MinimalReader\r\n    public ProcessorType TargetProcessor;\r\n#endif",
+      "StartLine": 1071,
+      "EndLine": 1077
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "System.Compiler\\Nodes.cs",
+      "Line": 1832,
+      "Text": "rename this to just ModuleKind",
+      "Context": "    Extend   =   0x01000000, // used for languages with type extensions, e.g. Sing#\r\n#endif\r\n  }\r\n  public enum ModuleKindFlags{ //TODO: rename this to just ModuleKind\r\n    ConsoleApplication,\r\n    WindowsApplication,\r\n    DynamicallyLinkedLibrary,",
+      "StartLine": 1829,
+      "EndLine": 1835
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "System.Compiler\\Nodes.cs",
+      "Line": 2929,
+      "Text": "rename this to IsProperty",
+      "Context": "      this.SourceContext = ctx;\r\n    }\r\n#endif\r\n    public bool IsCustomAttributeProperty{ //TODO: rename this to IsProperty\r\n      get{return this.isCustomAttributeProperty;}\r\n      set{this.isCustomAttributeProperty = value;}\r\n    }",
+      "StartLine": 2926,
+      "EndLine": 2932
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "System.Compiler\\Nodes.cs",
+      "Line": 2995,
+      "Text": "replace these with properties that freshly allocate them. It appears that Literals sometimes get clobbered.",
+      "Context": "      if (lit.Type != CoreSystemTypes.Object || lit.Value != null) return false;\r\n      return true;      \r\n    }\r\n    //TODO: replace these with properties that freshly allocate them. It appears that Literals sometimes get clobbered.\r\n    public static Literal DoubleOne;\r\n    public static Literal False;\r\n    public static Literal Int32MinusOne;",
+      "StartLine": 2992,
+      "EndLine": 2998
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "System.Compiler\\Nodes.cs",
+      "Line": 3284,
+      "Text": "first look for identifier in cache",
+      "Context": "     \r\n\r\n    internal unsafe static Identifier/*!*/ For(byte* pointer, int offset) {\r\n      //TODO: first look for identifier in cache\r\n#if CodeContracts\r\n      int length;\r\n      ulong hcode;",
+      "StartLine": 3281,
+      "EndLine": 3287
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "System.Compiler\\Nodes.cs",
+      "Line": 3327,
+      "Text": "first look for identifier in cache",
+      "Context": "    /// Use when pointer points to a string of UTF8 code points of a given length\r\n    /// \u003C/summary\u003E\r\n    internal unsafe static Identifier/*!*/ For(byte* pointer, uint length) {\r\n      //TODO: first look for identifier in cache\r\n      return new Identifier(pointer, length);\r\n    }\r\n    private static readonly object/*!*/ Lock = new object();",
+      "StartLine": 3324,
+      "EndLine": 3330
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "System.Compiler\\Nodes.cs",
+      "Line": 3431,
+      "Text": "need a better name for this property",
+      "Context": "#endif\r\n      return myName == idName;\r\n    }\r\n    public string/*!*/ Name{ //TODO: need a better name for this property\r\n      get{\r\n#if !FxCop \u0026\u0026 !CodeContracts\r\n        if (this.name != null) return this.name;",
+      "StartLine": 3428,
+      "EndLine": 3434
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "System.Compiler\\Nodes.cs",
+      "Line": 5164,
+      "Text": "skip this if the attribute is from a trusted assembly",
+      "Context": "    }\r\n    private static void SetAttributeProperty(Property/*!*/ prop, System.Attribute attr, object val) {\r\n      //This could execute partially trusted code, so set up a very restrictive execution environment\r\n      //TODO: skip this if the attribute is from a trusted assembly\r\n      System.Reflection.PropertyInfo propInfo = prop.GetPropertyInfo();\r\n      if (propInfo == null) return;\r\n      //Because we invoke the setter through reflection, a stack walk is performed. The following two commented-out statements",
+      "StartLine": 5161,
+      "EndLine": 5167
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "System.Compiler\\Nodes.cs",
+      "Line": 5180,
+      "Text": "skip this if the attribute is from a trusted assembly",
+      "Context": "    }\r\n    private static System.Attribute ConstructAttribute(InstanceInitializer/*!*/ constr, object[] argumentValues){\r\n      //This could execute partially trusted code, so set up a very restrictive execution environment\r\n      //TODO: skip this if the attribute is from a trusted assembly\r\n      System.Reflection.ConstructorInfo consInfo = constr.GetConstructorInfo();\r\n      if (consInfo == null) return null;\r\n      //Because we invoke the constructor through reflection, a stack walk is performed. The following two commented-out statements",
+      "StartLine": 5177,
+      "EndLine": 5183
+    },
+    {
+      "Id": 19,
+      "Type": "TODO",
+      "File": "System.Compiler\\Nodes.cs",
+      "Line": 5240,
+      "Text": "if the target platform is different from the host platform, replace references to host platform",
+      "Context": "            System.Security.SecurityElement xml = permissions.ToXml();\r\n            if (xml == null) return null;\r\n            this.serializedPermissions = xml.ToString();\r\n            //TODO: if the target platform is different from the host platform, replace references to host platform\r\n            //assemblies with references to target platform assemblies\r\n          }\r\n        }",
+      "StartLine": 5237,
+      "EndLine": 5243
+    },
+    {
+      "Id": 20,
+      "Type": "TODO",
+      "File": "System.Compiler\\Nodes.cs",
+      "Line": 5324,
+      "Text": "add permissions if the attribute is from a trusted assembly",
+      "Context": "    private System.Security.IPermission CreatePermission(System.Security.Permissions.SecurityAttribute/*!*/ secAttr) {\r\n      //This could execute partially trusted code, so set up a very restrictive execution environment\r\n      System.Security.PermissionSet perm = new System.Security.PermissionSet(System.Security.Permissions.PermissionState.None);\r\n      //TODO: add permissions if the attribute is from a trusted assembly\r\n      perm.PermitOnly(); \r\n      try{\r\n        return secAttr.CreatePermission(); ",
+      "StartLine": 5321,
+      "EndLine": 5327
+    },
+    {
+      "Id": 21,
+      "Type": "TODO",
+      "File": "System.Compiler\\Nodes.cs",
+      "Line": 6377,
+      "Text": "what about other static references to the assembly, such as SystemTypes.SystemXmlAssembly?",
+      "Context": "          AssemblyReference aRef = (AssemblyReference)TargetPlatform.AssemblyReferenceFor[Identifier.For(this.Name).UniqueIdKey];\r\n          if (aRef != null \u0026\u0026 aRef.Assembly == this){\r\n            aRef.Assembly = null;\r\n            //TODO: what about other static references to the assembly, such as SystemTypes.SystemXmlAssembly?\r\n          }\r\n        }\r\n      }",
+      "StartLine": 6374,
+      "EndLine": 6380
+    },
+    {
+      "Id": 22,
+      "Type": "TODO",
+      "File": "System.Compiler\\Nodes.cs",
+      "Line": 10869,
+      "Text": "use delegation rather than inheritance to achieve this",
+      "Context": "  /// \u003Csummary\u003E\r\n  /// Does not model a real type, but leverages the symbol table methods of Class. In other words, this is implementation inheritance, not an ISA relationship.\r\n  /// \u003C/summary\u003E\r\n  //TODO: use delegation rather than inheritance to achieve this\r\n  public class Scope : Class{\r\n    public Scope(){\r\n    }",
+      "StartLine": 10866,
+      "EndLine": 10872
+    },
+    {
+      "Id": 23,
+      "Type": "TODO",
+      "File": "System.Compiler\\Nodes.cs",
+      "Line": 11079,
+      "Text": "set only if there really are locals",
+      "Context": "    public BlockScope(Scope/*!*/ parentScope, Block associatedBlock) {\r\n      this.AssociatedBlock = associatedBlock;\r\n      if (associatedBlock != null){\r\n        associatedBlock.HasLocals = true; //TODO: set only if there really are locals\r\n        associatedBlock.Scope = this;\r\n      }\r\n      this.baseClass = parentScope;",
+      "StartLine": 11076,
+      "EndLine": 11082
+    },
+    {
+      "Id": 24,
+      "Type": "TODO",
+      "File": "System.Compiler\\Nodes.cs",
+      "Line": 11115,
+      "Text": "make this go away",
+      "Context": "      //^ base;\r\n      this.AssociatedNamespace = associatedNamespace;\r\n      this.AssociatedModule = associatedModule;\r\n      this.DeclaringModule = associatedModule; //TODO: make this go away\r\n      if (associatedNamespace != null)\r\n        this.LexicalSourceExtent = associatedNamespace.SourceContext;\r\n    }",
+      "StartLine": 11112,
+      "EndLine": 11118
+    },
+    {
+      "Id": 25,
+      "Type": "TODO",
+      "File": "System.Compiler\\Nodes.cs",
+      "Line": 11516,
+      "Text": "deal with type forwarding",
+      "Context": "        if (ar == null || ar.Assembly == null) continue;\r\n        TypeNode t = ar.Assembly.GetType(Namespace, name);\r\n        if (t == null) continue;\r\n        //TODO: deal with type forwarding\r\n        types.Add(t);\r\n      }\r\n      ModuleReferenceList mrefs = this.AssociatedModule.ModuleReferences;",
+      "StartLine": 11513,
+      "EndLine": 11519
+    },
+    {
+      "Id": 26,
+      "Type": "TODO",
+      "File": "System.Compiler\\Nodes.cs",
+      "Line": 14892,
+      "Text": "add expressions for elementType, rank, sizes and lowerbounds",
+      "Context": "  }\r\n#if !MinimalReader\r\n  public class ArrayTypeExpression : ArrayType, ISymbolicTypeReference{\r\n    //TODO: add expressions for elementType, rank, sizes and lowerbounds\r\n    public bool LowerBoundIsUnknown;\r\n    public ArrayTypeExpression()\r\n      : base(){",
+      "StartLine": 14889,
+      "EndLine": 14895
+    },
+    {
+      "Id": 27,
+      "Type": "TODO",
+      "File": "System.Compiler\\Nodes.cs",
+      "Line": 18872,
+      "Text": "Also need to add a method for allocating locals",
+      "Context": "      return loc;\r\n    }\r\n#endif\r\n    //TODO: Also need to add a method for allocating locals\r\n    public Method CreateExplicitImplementation(TypeNode implementingType, ParameterList parameters, StatementList body){\r\n      Method m = new Method(implementingType, null, this.Name, parameters, this.ReturnType, new Block(body));\r\n      m.CallingConvention = CallingConventionFlags.HasThis;",
+      "StartLine": 18869,
+      "EndLine": 18875
+    },
+    {
+      "Id": 28,
+      "Type": "TODO",
+      "File": "System.Compiler\\Nodes.cs",
+      "Line": 19301,
+      "Text": "rename this to LiteralValue",
+      "Context": "    }\r\n    private Literal defaultValue;\r\n    /// \u003Csummary\u003EThe compile-time value to be substituted for references to this field if it is a literal.\u003C/summary\u003E\r\n    public Literal DefaultValue{ //TODO: rename this to LiteralValue\r\n      get{return this.defaultValue;}\r\n      set{this.defaultValue = value;}\r\n    }",
+      "StartLine": 19298,
+      "EndLine": 19304
+    },
+    {
+      "Id": 29,
+      "Type": "TODO",
+      "File": "System.Compiler\\Reader.cs",
+      "Line": 1565,
+      "Text": "rewrite this entire mess using a proper grammar based parser",
+      "Context": "      }\r\n      throw new InvalidMetadataException(ExceptionStrings.UnexpectedTypeInCustomAttribute);\r\n    }\r\n    //TODO: rewrite this entire mess using a proper grammar based parser\r\n    private TypeNode/*!*/ GetTypeFromSerializedName(string serializedName) {\r\n      if (serializedName == null) return null;\r\n      string assemblyName = null;",
+      "StartLine": 1562,
+      "EndLine": 1568
+    },
+    {
+      "Id": 30,
+      "Type": "TODO",
+      "File": "System.Compiler\\Reader.cs",
+      "Line": 2083,
+      "Text": "binary search",
+      "Context": "          }\r\n        }\r\n        n = typeDefs.Length;\r\n        for (int j = n-1; j \u003E= 0; j--){ //TODO: binary search\r\n          TypeDefRow tdr = typeDefs[j];\r\n          if (tdr.FieldList \u003C= indx){\r\n            declaringType = this.GetTypeFromDef(j\u002B1);",
+      "StartLine": 2080,
+      "EndLine": 2086
+    },
+    {
+      "Id": 31,
+      "Type": "TODO",
+      "File": "System.Compiler\\Reader.cs",
+      "Line": 2095,
+      "Text": "binary search",
+      "Context": "      if (declaringType != null \u0026\u0026 (declaringType.Flags \u0026 TypeFlags.ExplicitLayout) != 0){\r\n        FieldLayoutRow[] fieldLayouts = this.tables.FieldLayoutTable;\r\n        int n = fieldLayouts.Length;\r\n        for (int j = n-1; j \u003E= 0; j--){ //TODO: binary search\r\n          FieldLayoutRow flr = fieldLayouts[j];\r\n          if (flr.Field == i){\r\n            field.Offset = flr.Offset;",
+      "StartLine": 2092,
+      "EndLine": 2098
+    },
+    {
+      "Id": 32,
+      "Type": "TODO",
+      "File": "System.Compiler\\Reader.cs",
+      "Line": 2149,
+      "Text": "this seems wrong",
+      "Context": "            if (fieldType is Pointer || fieldType is FunctionPointer){\r\n              size = 4; break;\r\n            }\r\n            //TODO: this seems wrong\r\n            if (i \u003C n-1)\r\n              size = fieldRvaTable[i\u002B1].RVA - frr.RVA;\r\n            else if (targetSection != PESection.Text)",
+      "StartLine": 2146,
+      "EndLine": 2152
+    },
+    {
+      "Id": 33,
+      "Type": "TODO",
+      "File": "System.Compiler\\Reader.cs",
+      "Line": 2168,
+      "Text": "do a binary search",
+      "Context": "    }\r\n    private Literal GetLiteral(int parentCodedIndex, TypeNode/*!*/ type) {\r\n      ConstantRow[] constants = this.tables.ConstantTable;\r\n      //TODO: do a binary search\r\n      for (int i = 0, n = constants.Length; i \u003C n; i\u002B\u002B){\r\n        if (constants[i].Parent != parentCodedIndex) continue;\r\n        object value = this.tables.GetValueFromBlob(constants[i].Type, constants[i].Value);",
+      "StartLine": 2165,
+      "EndLine": 2171
+    },
+    {
+      "Id": 34,
+      "Type": "TODO",
+      "File": "System.Compiler\\Reader.cs",
+      "Line": 2276,
+      "Text": "need to figure out how map these scope to blocks and set HasLocals on those blocks",
+      "Context": "          System.Runtime.InteropServices.Marshal.ReleaseComObject(subscope);\r\n        }\r\n        System.Runtime.InteropServices.Marshal.Release(subscopes[i]);\r\n        //TODO: need to figure out how map these scope to blocks and set HasLocals on those blocks\r\n      }\r\n    }\r\n#endif",
+      "StartLine": 2273,
+      "EndLine": 2279
+    },
+    {
+      "Id": 35,
+      "Type": "TODO",
+      "File": "System.Compiler\\Reader.cs",
+      "Line": 2326,
+      "Text": "what about VT_VECTOR VT_ARRAY and VT_BYREF?",
+      "Context": "            }\r\n          }\r\n        }else if (result.NativeType == NativeType.SafeArray){\r\n          result.ElementType = (NativeType)c.ReadByte(); //Actually a variant type. TODO: what about VT_VECTOR VT_ARRAY and VT_BYREF?\r\n          if (c.Position \u003C initialPosition\u002BblobSize-1)\r\n            result.Class = ReadSerString(c);\r\n        } else {",
+      "StartLine": 2323,
+      "EndLine": 2329
+    },
+    {
+      "Id": 36,
+      "Type": "TODO",
+      "File": "System.Compiler\\Reader.cs",
+      "Line": 2534,
+      "Text": "get attributes lazily",
+      "Context": "#endif\r\n      }\r\n      method.ProvideMethodAttributes = new Method.MethodAttributeProvider(this.GetMethodAttributes);\r\n      //method.Attributes = this.GetCustomAttributesFor((index \u003C\u003C 5)|0); //TODO: get attributes lazily\r\n      method.Flags = (MethodFlags)meth.Flags;\r\n      method.ImplFlags = (MethodImplFlags)meth.ImplFlags;\r\n      method.Name = name;",
+      "StartLine": 2531,
+      "EndLine": 2537
+    },
+    {
+      "Id": 37,
+      "Type": "TODO",
+      "File": "System.Compiler\\Reader.cs",
+      "Line": 2598,
+      "Text": "why use ParamPtrTable in the branch and not the one above? Factor this out.",
+      "Context": "      }else if (method.ReturnType != CoreSystemTypes.Void){\r\n        //check for custom attributes and marshalling information on return value\r\n        int i = meth.ParamList;\r\n        ParamPtrRow[] parPtrs = this.tables.ParamPtrTable; //TODO: why use ParamPtrTable in the branch and not the one above? Factor this out.\r\n        ParamRow[] pars = this.tables.ParamTable;\r\n        int n = methodDefs.Length;\r\n        int m = pars.Length;",
+      "StartLine": 2595,
+      "EndLine": 2601
+    },
+    {
+      "Id": 38,
+      "Type": "TODO",
+      "File": "System.Compiler\\Reader.cs",
+      "Line": 2916,
+      "Text": "let the caller indicate if it expects a constructor",
+      "Context": "          Parameter p = new Parameter(Identifier.Empty, paramTypes[j]);\r\n          parameters.Add(p);\r\n        }\r\n        //TODO: let the caller indicate if it expects a constructor\r\n        Method meth = new Method(parent, null, memberName, parameters, returnType, null);\r\n        meth.CallingConvention = callingConvention;\r\n        if ((callingConvention \u0026 CallingConventionFlags.HasThis) == 0) meth.Flags |= MethodFlags.Static;",
+      "StartLine": 2913,
+      "EndLine": 2919
+    },
+    {
+      "Id": 39,
+      "Type": "TODO",
+      "File": "System.Compiler\\Reader.cs",
+      "Line": 3093,
+      "Text": "binary search",
+      "Context": "      firstInterfaceIndex = -1;\r\n      lastInterfaceIndex = -1;\r\n      InterfaceImplRow[] intfaces = this.tables.InterfaceImplTable;\r\n      //TODO: binary search\r\n      for (int j = 0, n = intfaces.Length; j \u003C n; j\u002B\u002B) {\r\n        if (intfaces[j].Class != i) continue;\r\n        if (firstInterfaceIndex == -1)",
+      "StartLine": 3090,
+      "EndLine": 3096
+    },
+    {
+      "Id": 40,
+      "Type": "TODO",
+      "File": "System.Compiler\\Reader.cs",
+      "Line": 3104,
+      "Text": "binary search",
+      "Context": "\r\n    private void GetClassSizeAndPackingSize(int i, TypeNode/*!*/ result) {\r\n      ClassLayoutRow[] classLayouts = tables.ClassLayoutTable;\r\n      for (int j = 0, n = classLayouts.Length; j \u003C n; j\u002B\u002B) { //TODO: binary search\r\n        ClassLayoutRow clr = classLayouts[j];\r\n        if (clr.Parent == i) {\r\n          result.ClassSize = clr.ClassSize;",
+      "StartLine": 3101,
+      "EndLine": 3107
+    },
+    {
+      "Id": 41,
+      "Type": "TODO",
+      "File": "System.Compiler\\Reader.cs",
+      "Line": 3117,
+      "Text": "break if sorted",
+      "Context": "    private void GetInterfaces(int i, int firstInterfaceIndex, InterfaceList/*!*/ interfaces) {\r\n      InterfaceImplRow[] intfaces = this.tables.InterfaceImplTable;\r\n      for (int j = firstInterfaceIndex, n = intfaces.Length; j \u003C n; j\u002B\u002B) {\r\n        if (intfaces[j].Class != i) continue; //TODO: break if sorted\r\n        TypeNode ifaceT = this.DecodeAndGetTypeDefOrRefOrSpec(intfaces[j].Interface);\r\n        Interface iface = ifaceT as Interface;\r\n        if (iface == null) {",
+      "StartLine": 3114,
+      "EndLine": 3120
+    },
+    {
+      "Id": 42,
+      "Type": "TODO",
+      "File": "System.Compiler\\Reader.cs",
+      "Line": 3137,
+      "Text": "binary search",
+      "Context": "\r\n    private void RemoveTypeParametersBelongingToDeclaringType(int i, ref TypeNodeList typeParameters, TypeNode/*!*/ type) {\r\n      NestedClassRow[] nestedClasses = tables.NestedClassTable;\r\n      for (int j = 0, n = nestedClasses.Length; j \u003C n; j\u002B\u002B) { //TODO: binary search\r\n        NestedClassRow ncr = nestedClasses[j];\r\n        if (ncr.NestedClass == i) {\r\n          type.DeclaringType = this.GetTypeFromDef(ncr.EnclosingClass);",
+      "StartLine": 3134,
+      "EndLine": 3140
+    },
+    {
+      "Id": 43,
+      "Type": "TODO",
+      "File": "System.Compiler\\Reader.cs",
+      "Line": 3192,
+      "Text": "handle single cast delegates",
+      "Context": "        result = null;\r\n        TypeNode baseClass = this.GetTypeIfNotGenericInstance(baseTypeCodedIndex);\r\n        if (baseClass != null){\r\n          if (baseClass == CoreSystemTypes.MulticastDelegate) //TODO: handle single cast delegates\r\n            result = new DelegateNode(nestedTypeProvider, attributeProvider, memberProvider, i);\r\n          else if (baseClass == CoreSystemTypes.Enum || baseClass.Namespace.UniqueIdKey==StandardIds.System.UniqueIdKey \u0026\u0026 baseClass.Name.UniqueIdKey == StandardIds.Enum.UniqueIdKey)\r\n            result = new EnumNode(nestedTypeProvider, attributeProvider, memberProvider, i);",
+      "StartLine": 3189,
+      "EndLine": 3195
+    },
+    {
+      "Id": 44,
+      "Type": "TODO",
+      "File": "System.Compiler\\Reader.cs",
+      "Line": 3720,
+      "Text": "binary lookup",
+      "Context": "          throw new System.ArgumentOutOfRangeException(\u0022handle\u0022, ExceptionStrings.InvalidTypeTableIndex);\r\n        NestedClassRow[] nestedClasses = tables.NestedClassTable;\r\n        n = nestedClasses.Length;\r\n        for (int i = 0; i \u003C n; i\u002B\u002B){ //TODO: binary lookup\r\n          NestedClassRow ncr = nestedClasses[i];\r\n          if (ncr.EnclosingClass != typeTableIndex) continue;\r\n          TypeNode t = this.GetTypeFromDef(ncr.NestedClass);",
+      "StartLine": 3717,
+      "EndLine": 3723
+    },
+    {
+      "Id": 45,
+      "Type": "TODO",
+      "File": "System.Compiler\\Reader.cs",
+      "Line": 3811,
+      "Text": "binary search",
+      "Context": "        this.AddMethodsToType(type, methodPtrs, start, end);\r\n        n = propertyMaps.Length;\r\n        m = propertyDefs.Length;\r\n        for (int i = 0; i \u003C n; i\u002B\u002B){ //TODO: binary search\r\n          PropertyMapRow pm = propertyMaps[i];\r\n          if (pm.Parent != typeTableIndex) continue;\r\n          start = pm.PropertyList;",
+      "StartLine": 3808,
+      "EndLine": 3814
+    },
+    {
+      "Id": 46,
+      "Type": "TODO",
+      "File": "System.Compiler\\Reader.cs",
+      "Line": 3820,
+      "Text": "binary search",
+      "Context": "        }\r\n        n = eventMaps.Length;\r\n        m = eventDefs.Length;\r\n        for (int i = 0; i \u003C n; i\u002B\u002B){ //TODO: binary search\r\n          EventMapRow em = eventMaps[i];\r\n          if (em.Parent != typeTableIndex) continue;\r\n          start = em.EventList;",
+      "StartLine": 3817,
+      "EndLine": 3823
+    },
+    {
+      "Id": 47,
+      "Type": "TODO",
+      "File": "System.Compiler\\Reader.cs",
+      "Line": 3828,
+      "Text": "binary search",
+      "Context": "          this.AddEventsToType(type, eventDefs, eventPtrs, start, end);\r\n        }\r\n        n = methodImpls.Length;\r\n        for (int i = 0; i \u003C n; i\u002B\u002B){ //TODO: binary search\r\n          MethodImplRow mir = methodImpls[i];\r\n          if (mir.Class != typeTableIndex) continue;\r\n          Method implementer = this.GetMethodDefOrRef(mir.MethodBody);",
+      "StartLine": 3825,
+      "EndLine": 3831
+    },
+    {
+      "Id": 48,
+      "Type": "TODO",
+      "File": "System.Compiler\\Specializer.cs",
+      "Line": 495,
+      "Text": "break up this method",
+      "Context": "\r\n      return base.VisitTypeParameter(typeParameter);\r\n    }\r\n    public override TypeNode VisitTypeReference(TypeNode type){ //TODO: break up this method\r\n      if (type == null) return null;\r\n      TypeNodeList pars = this.pars;\r\n      TypeNodeList args = this.args;",
+      "StartLine": 492,
+      "EndLine": 498
+    },
+    {
+      "Id": 49,
+      "Type": "TODO",
+      "File": "System.Compiler\\Specializer.cs",
+      "Line": 1045,
+      "Text": "assert false in that case",
+      "Context": "            }\r\n          }else{\r\n            //REVIEW: perhaps This nodes of value types should be explicitly typed as reference types\r\n            //TODO: assert false in that case\r\n          }\r\n        }\r\n      }",
+      "StartLine": 1042,
+      "EndLine": 1048
+    },
+    {
+      "Id": 50,
+      "Type": "TODO",
+      "File": "System.Compiler\\StandardVisitor.cs",
+      "Line": 358,
+      "Text": "type modifers should only be visited via VisitTypeReference",
+      "Context": "#endif\r\n        case NodeType.OptionalModifier:\r\n        case NodeType.RequiredModifier:\r\n          //TODO: type modifers should only be visited via VisitTypeReference\r\n          return this.VisitTypeModifier((TypeModifier)node);\r\n        case NodeType.Parameter :\r\n          return this.VisitParameter((Parameter)node);",
+      "StartLine": 355,
+      "EndLine": 361
+    },
+    {
+      "Id": 51,
+      "Type": "TODO",
+      "File": "System.Compiler\\SystemTypes.cs",
+      "Line": 1744,
+      "Text": "throw an exception when the result is null",
+      "Context": "        if (TargetPlatform.TargetVersion == null)\r\n          TargetPlatform.TargetVersion = typeof(object).Assembly.GetName().Version;\r\n      }\r\n      //TODO: throw an exception when the result is null\r\n#if ExtendedRuntime\r\n#if !NoData \u0026\u0026 !ROTOR\r\n      SystemDataAssembly = SystemTypes.GetSystemDataAssembly(doNotLockFile, getDebugInfo);",
+      "StartLine": 1741,
+      "EndLine": 1747
+    },
+    {
+      "Id": 52,
+      "Type": "TODO",
+      "File": "System.Compiler\\Updater.cs",
+      "Line": 19,
+      "Text": "source change list?",
+      "Context": "    public Node Changes;\r\n    public Node Deletions;\r\n    public Node Insertions;\r\n    //TODO: source change list?\r\n  }\r\n  public class Updater{\r\n    public static void UpdateOriginal(UpdateSpecification update){",
+      "StartLine": 16,
+      "EndLine": 22
+    },
+    {
+      "Id": 53,
+      "Type": "TODO",
+      "File": "System.Compiler\\Writer.cs",
+      "Line": 1091,
+      "Text": "provide a way to suppress the param table entries unless param has custom attributes or flags",
+      "Context": "            p.ParameterListIndex = i;\r\n            p.ArgumentListIndex = i\u002Boffset;\r\n            int j = this.paramEntries.Count\u002B1;\r\n            this.paramEntries.Add(p); //TODO: provide a way to suppress the param table entries unless param has custom attributes or flags\r\n            this.paramIndex[p.UniqueKey] = j;\r\n            if (p.DefaultValue != null)\r\n              this.constantTableEntries.Add(p);",
+      "StartLine": 1088,
+      "EndLine": 1094
+    },
+    {
+      "Id": 54,
+      "Type": "TODO",
+      "File": "System.Compiler\\Writer.cs",
+      "Line": 1583,
+      "Text": "more efficient sort",
+      "Context": "          }\r\n        }\r\n      }\r\n      //TODO: more efficient sort\r\n      //this.constantTableEntries = null;\r\n    }\r\n",
+      "StartLine": 1580,
+      "EndLine": 1586
+    },
+    {
+      "Id": 55,
+      "Type": "TODO",
+      "File": "System.Compiler\\Writer.cs",
+      "Line": 2122,
+      "Text": "if the declaring type is the special global members type of another module, set class to a module ref",
+      "Context": "              mr[i].Class = (this.GetMethodIndex(m) \u003C\u003C 3) | 3;\r\n              continue;\r\n            }\r\n            //TODO: if the declaring type is the special global members type of another module, set class to a module ref\r\n          }\r\n        }\r\n        int j = mr[i].Class = this.GetMemberRefParentEncoded(member.DeclaringType);",
+      "StartLine": 2119,
+      "EndLine": 2125
+    },
+    {
+      "Id": 56,
+      "Type": "TODO",
+      "File": "System.Compiler\\Writer.cs",
+      "Line": 2187,
+      "Text": "sort this and eliminate duplicates.",
+      "Context": "        Method m = this.methodSpecEntries[i];\r\n        msr[i].Method = this.GetMethodDefOrRefEncoded(m.Template);\r\n        msr[i].Instantiation = this.GetBlobIndex(m, true);\r\n        //TODO: sort this and eliminate duplicates.\r\n        //Duplicates can arise when methods are instantiated with method parameters from different methods.\r\n        //TODO: perhaps this duplication should be prevented by Method.GetTemplateInstance?\r\n      }",
+      "StartLine": 2184,
+      "EndLine": 2190
+    },
+    {
+      "Id": 57,
+      "Type": "TODO",
+      "File": "System.Compiler\\Writer.cs",
+      "Line": 2189,
+      "Text": "perhaps this duplication should be prevented by Method.GetTemplateInstance?",
+      "Context": "        msr[i].Instantiation = this.GetBlobIndex(m, true);\r\n        //TODO: sort this and eliminate duplicates.\r\n        //Duplicates can arise when methods are instantiated with method parameters from different methods.\r\n        //TODO: perhaps this duplication should be prevented by Method.GetTemplateInstance?\r\n      }\r\n      //this.methodEntries = null;\r\n    }",
+      "StartLine": 2186,
+      "EndLine": 2192
+    },
+    {
+      "Id": 58,
+      "Type": "TODO",
+      "File": "System.Compiler\\Writer.cs",
+      "Line": 2431,
+      "Text": "eliminate duplicates",
+      "Context": "      for (int i = 0; i \u003C n; i\u002B\u002B){\r\n        TypeNode t = this.typeSpecEntries[i];\r\n        tsr[i].Signature = this.GetBlobIndex(t);\r\n        //TODO: eliminate duplicates\r\n      }\r\n      //this.typeSpecEntries = null;\r\n    }",
+      "StartLine": 2428,
+      "EndLine": 2434
+    },
+    {
+      "Id": 59,
+      "Type": "TODO",
+      "File": "System.Compiler\\Writer.cs",
+      "Line": 2974,
+      "Text": "Normalized IR should never use a MemberBinding to represent a type",
+      "Context": "          if (lit != null)\r\n            this.methodBodyHeap.Write((int)this.GetTypeToken((TypeNode)lit.Value));\r\n          else{\r\n            // TODO: Normalized IR should never use a MemberBinding to represent a type\r\n            this.methodBodyHeap.Write((int)this.GetTypeToken((TypeNode)((MemberBinding)binaryExpression.Operand2).BoundMember));\r\n          }\r\n          return;",
+      "StartLine": 2971,
+      "EndLine": 2977
+    },
+    {
+      "Id": 60,
+      "Type": "TODO",
+      "File": "System.Compiler\\Writer.cs",
+      "Line": 4452,
+      "Text": "nope, find some other way",
+      "Context": "          writer.Write((byte)typeCode);\r\n      }\r\n      Object value = literal.Value;\r\n      //if (value == null) return; //TODO: nope, find some other way\r\n      switch(typeCode){\r\n        case ElementType.Boolean: writer.Write((bool)value); return;\r\n        case ElementType.Char: writer.Write((ushort)(char)value); return;",
+      "StartLine": 4449,
+      "EndLine": 4455
+    },
+    {
+      "Id": 61,
+      "Type": "TODO",
+      "File": "System.Compiler\\Writer.cs",
+      "Line": 5417,
+      "Text": "need to write the PDB symbols to the stream",
+      "Context": "\r\n    internal static void WritePE(Stream/*!*/ executable, Stream debugSymbols, Module/*!*/ module) {\r\n      MemoryStream mstream = new MemoryStream();\r\n      Ir2md.WritePE(module, null, new BinaryWriter(mstream)); //TODO: need to write the PDB symbols to the stream\r\n      mstream.WriteTo(executable);\r\n    }\r\n    internal static void WritePE(out byte[] executable, Module/*!*/ module) {",
+      "StartLine": 5414,
+      "EndLine": 5420
+    },
+    {
+      "Id": 62,
+      "Type": "TODO",
+      "File": "System.Compiler\\PDBreader\\PdbConstant.cs",
+      "Line": 83,
+      "Text": "error",
+      "Context": "            this.value = bits.ReadDecimal();\r\n            break;\r\n          default:\r\n            //TODO: error\r\n            break;\r\n        }\r\n      }",
+      "StartLine": 80,
+      "EndLine": 86
+    },
+    {
+      "Id": 63,
+      "Type": "TODO",
+      "File": "System.Compiler\\PDBreader\\PdbConstant.cs",
+      "Line": 89,
+      "Text": "error",
+      "Context": "      }\r\n      else\r\n      {\r\n        //TODO: error\r\n      }\r\n      bits.ReadCString(out name);\r\n    }",
+      "StartLine": 86,
+      "EndLine": 92
+    }
+  ]
+}

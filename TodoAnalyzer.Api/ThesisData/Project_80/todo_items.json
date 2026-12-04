@@ -1,0 +1,445 @@
+{
+  "Project": "GhostPack/SharpDPAPI",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "SharpChrome\\lib\\Chrome.cs",
+      "Line": 837,
+      "Text": "masterkey decryption",
+      "Context": "                }\r\n                else\r\n                {\r\n                    // TODO: masterkey decryption\r\n                    byte[] decryptedKey = SharpDPAPI.Dpapi.DescribeDPAPIBlob(encryptedKey, MasterKeys, \u0022chrome\u0022, unprotect);\r\n                    return decryptedKey;\r\n                }",
+      "StartLine": 834,
+      "EndLine": 840
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "SharpChrome\\SQLite\\SQLite.cs",
+      "Line": 830,
+      "Text": "This rollback failsafe should be localized to all throw sites.",
+      "Context": "\t\t\t\t\tif (sqlExp != null) {\r\n\t\t\t\t\t\t// It is recommended that applications respond to the errors listed below \r\n\t\t\t\t\t\t//    by explicitly issuing a ROLLBACK command.\r\n\t\t\t\t\t\t// TODO: This rollback failsafe should be localized to all throw sites.\r\n\t\t\t\t\t\tswitch (sqlExp.Result) {\r\n\t\t\t\t\t\tcase SQLite3.Result.IOError:\r\n\t\t\t\t\t\tcase SQLite3.Result.Full:",
+      "StartLine": 827,
+      "EndLine": 833
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "SharpChrome\\SQLite\\SQLite.cs",
+      "Line": 875,
+      "Text": "This rollback failsafe should be localized to all throw sites.",
+      "Context": "\t\t\t\tif (sqlExp != null) {\r\n\t\t\t\t\t// It is recommended that applications respond to the errors listed below \r\n\t\t\t\t\t//    by explicitly issuing a ROLLBACK command.\r\n\t\t\t\t\t// TODO: This rollback failsafe should be localized to all throw sites.\r\n\t\t\t\t\tswitch (sqlExp.Result) {\r\n\t\t\t\t\tcase SQLite3.Result.IOError:\r\n\t\t\t\t\tcase SQLite3.Result.Full:",
+      "StartLine": 872,
+      "EndLine": 878
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "SharpChrome\\SQLite\\SQLite.cs",
+      "Line": 956,
+      "Text": "Mild race here, but inescapable without locking almost everywhere.",
+      "Context": "\t\t\tif (firstLen \u003E= 2 \u0026\u0026 savepoint.Length \u003E firstLen \u002B 1) {\r\n\t\t\t\tint depth;\r\n\t\t\t\tif (Int32.TryParse (savepoint.Substring (firstLen \u002B 1), out depth)) {\r\n\t\t\t\t\t// TODO: Mild race here, but inescapable without locking almost everywhere.\r\n\t\t\t\t\tif (0 \u003C= depth \u0026\u0026 depth \u003C _transactionDepth) {\r\n//#if NETFX_CORE\r\n//                        Volatile.Write (ref _transactionDepth, depth);",
+      "StartLine": 953,
+      "EndLine": 959
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "SharpDPAPI\\lib\\Dpapi.cs",
+      "Line": 379,
+      "Text": "",
+      "Context": "                \r\n                offset \u002B= 4;\r\n                var data = new byte[bitlength / 8];\r\n                Array.Copy(blobBytes, offset, data, 0, bitlength / 8); //TODO\r\n\r\n                offset \u002B= (int)bitlength / 8 \u002B 8;\r\n",
+      "StartLine": 376,
+      "EndLine": 382
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "SharpDPAPI\\lib\\Triage.cs",
+      "Line": 725,
+      "Text": "are ajy missing? https://docs.microsoft.com/en-us/windows/win32/seccng/key-storage-and-retrieval#key-directories-and-files",
+      "Context": "            Console.WriteLine(\u0022\\r\\n[*] Triaging System Certificates\\r\\n\u0022);\r\n\r\n            // all the capi SYSTEM Credential file locations\r\n            //  TODO are ajy missing? https://docs.microsoft.com/en-us/windows/win32/seccng/key-storage-and-retrieval#key-directories-and-files\r\n            string[] capiFolderLocations =\r\n            {\r\n                $\u0022{Environment.GetEnvironmentVariable(\u0022SystemDrive\u0022)}\\\\ProgramData\\\\Microsoft\\\\Crypto\\\\RSA\\\\MachineKeys\u0022,",
+      "StartLine": 722,
+      "EndLine": 728
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "SharpDPAPI\\lib\\Triage.cs",
+      "Line": 741,
+      "Text": "are any missing? https://docs.microsoft.com/en-us/windows/win32/seccng/key-storage-and-retrieval#key-directories-and-files",
+      "Context": "            }\r\n\r\n            // all the cng SYSTEM Credential file locations\r\n            //  TODO are any missing? https://docs.microsoft.com/en-us/windows/win32/seccng/key-storage-and-retrieval#key-directories-and-files\r\n            string[] cngFolderLocations =\r\n            {\r\n                $\u0022{Environment.GetEnvironmentVariable(\u0022SystemDrive\u0022)}\\\\ProgramData\\\\Microsoft\\\\Crypto\\\\Keys\u0022,",
+      "StartLine": 738,
+      "EndLine": 744
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "SharpDPAPI\\lib\\Triage.cs",
+      "Line": 768,
+      "Text": "have not verified with multiple users",
+      "Context": "                }\r\n            }\r\n\r\n            //TODO have not verified with multiple users\r\n            if (Helpers.IsHighIntegrity() || (!String.IsNullOrEmpty(computerName) \u0026\u0026 Helpers.TestRemote(computerName)))\r\n            {\r\n                var userFolder = !String.IsNullOrEmpty(computerName) ?",
+      "StartLine": 765,
+      "EndLine": 771
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "SharpChrome\\SQLite\\csharp-sqlite-src\\BtreeInt_h.cs",
+      "Line": 672,
+      "Text": "-- Convert PENDING_BYTE_PAGE to inline",
+      "Context": "    ** The database page the PENDING_BYTE occupies. This page is never used.\r\n    */\r\n    //# define PENDING_BYTE_PAGE(pBt) PAGER_MJ_PGNO(pBt)\r\n    // TODO -- Convert PENDING_BYTE_PAGE to inline\r\n    static u32 PENDING_BYTE_PAGE( BtShared pBt )\r\n    {\r\n      return (u32)PAGER_MJ_PGNO( pBt.pPager );",
+      "StartLine": 669,
+      "EndLine": 675
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "SharpChrome\\SQLite\\csharp-sqlite-src\\btree_c.cs",
+      "Line": 1947,
+      "Text": "-- find out why corrupt9 \u0026 diskfull fail on this tests",
+      "Context": "  {\r\n    Debug.Assert( pPage.aData != null );\r\n    Debug.Assert( pPage.pBt != null );\r\n    //TODO -- find out why corrupt9 \u0026 diskfull fail on this tests \r\n    //Debug.Assert( sqlite3PagerGetExtra( pPage.pDbPage ) == pPage );\r\n    //Debug.Assert( sqlite3PagerGetData( pPage.pDbPage ) == pPage.aData );\r\n    Debug.Assert( sqlite3_mutex_held( pPage.pBt.mutex ) );",
+      "StartLine": 1944,
+      "EndLine": 1950
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "SharpChrome\\SQLite\\csharp-sqlite-src\\btree_c.cs",
+      "Line": 5300,
+      "Text": "What if the cursor is in CURSOR_REQUIRESEEK but all table entries",
+      "Context": "*/\r\nstatic bool sqlite3BtreeEof( BtCursor pCur )\r\n{\r\n  /* TODO: What if the cursor is in CURSOR_REQUIRESEEK but all table entries\r\n  ** have been deleted? This API will need to change to return an error code\r\n  ** as well as the boolean result value.\r\n  */",
+      "StartLine": 5297,
+      "EndLine": 5303
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "SharpChrome\\SQLite\\csharp-sqlite-src\\btree_c.cs",
+      "Line": 6105,
+      "Text": "-- Determine if the following Assert is needed under c#",
+      "Context": "\r\n  /* pPage is not necessarily writeable since pCell might be auxiliary\r\n  ** buffer space that is separate from the pPage buffer area */\r\n  // TODO -- Determine if the following Assert is needed under c#\r\n  //Debug.Assert( pCell \u003C pPage.aData || pCell \u003E= \u0026pPage.aData[pBt.pageSize]\r\n  //          || sqlite3PagerIswriteable(pPage.pDbPage) );\r\n",
+      "StartLine": 6102,
+      "EndLine": 6108
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "SharpChrome\\SQLite\\csharp-sqlite-src\\btree_c.cs",
+      "Line": 6206,
+      "Text": "-- Determine if the following Assert is needed under c#",
+      "Context": "\r\n      /* If pPrior is part of the data area of pPage, then make sure pPage\r\n      ** is still writeable */\r\n      // TODO -- Determine if the following Assert is needed under c#\r\n      //Debug.Assert( pPrior \u003C pPage.aData || pPrior \u003E= \u0026pPage.aData[pBt.pageSize]\r\n      //      || sqlite3PagerIswriteable(pPage.pDbPage) );\r\n",
+      "StartLine": 6203,
+      "EndLine": 6209
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "SharpChrome\\SQLite\\csharp-sqlite-src\\btree_c.cs",
+      "Line": 6230,
+      "Text": "-- Determine if the following Assert is needed under c#",
+      "Context": "\r\n    /* If pPayload is part of the data area of pPage, then make sure pPage\r\n    ** is still writeable */\r\n    // TODO -- Determine if the following Assert is needed under c#\r\n    //Debug.Assert( pPayload \u003C pPage.aData || pPayload \u003E= \u0026pPage.aData[pBt.pageSize]\r\n    //        || sqlite3PagerIswriteable(pPage.pDbPage) );\r\n",
+      "StartLine": 6227,
+      "EndLine": 6233
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "SharpChrome\\SQLite\\csharp-sqlite-src\\Btree_h.cs",
+      "Line": 30,
+      "Text": "This definition is just included so other modules compile. It",
+      "Context": "    //#if !_BTREE_H_\r\n    //#define _BTREE_H_\r\n\r\n    /* TODO: This definition is just included so other modules compile. It\r\n    ** needs to be revisited.\r\n    */\r\n    const int SQLITE_N_BTREE_META = 10;",
+      "StartLine": 27,
+      "EndLine": 33
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "SharpChrome\\SQLite\\csharp-sqlite-src\\build_c.cs",
+      "Line": 3099,
+      "Text": "Add a test to make sure that the same column is not named",
+      "Context": "      ** load the column indices into the Index structure.  Report an error\r\n      ** if any column is not found.\r\n      **\r\n      ** TODO:  Add a test to make sure that the same column is not named\r\n      ** more than once within the same index.  Only the first instance of\r\n      ** the column will ever be used by the optimizer.  Note that using the\r\n      ** same column more than once cannot be an error because that would",
+      "StartLine": 3096,
+      "EndLine": 3102
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "SharpChrome\\SQLite\\csharp-sqlite-src\\delete_c.cs",
+      "Line": 576,
+      "Text": "Could use temporary registers here. Also could attempt to",
+      "Context": "        u32 mask;                     /* Mask of OLD.* columns in use */\r\n        int iCol;                     /* Iterator used while populating OLD.* */\r\n\r\n        /* TODO: Could use temporary registers here. Also could attempt to\r\n        ** avoid copying the contents of the rowid register.  */\r\n        mask = sqlite3TriggerColmask(\r\n            pParse, pTrigger, null, 0, TRIGGER_BEFORE | TRIGGER_AFTER, pTab, onconf",
+      "StartLine": 573,
+      "EndLine": 579
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "SharpChrome\\SQLite\\csharp-sqlite-src\\fkey_c.cs",
+      "Line": 114,
+      "Text": "How should dropping a table be handled? How should renaming a",
+      "Context": "** INSERT violates a foreign key constraint. This is necessary as such\r\n** an INSERT does not open a statement transaction.\r\n**\r\n** TODO: How should dropping a table be handled? How should renaming a \r\n** table be handled?\r\n**\r\n**",
+      "StartLine": 111,
+      "EndLine": 117
+    },
+    {
+      "Id": 19,
+      "Type": "TODO",
+      "File": "SharpChrome\\SQLite\\csharp-sqlite-src\\loadext_c.cs",
+      "Line": 480,
+      "Text": "--",
+      "Context": "      //xInit = (int()(sqlite3*,char**,const sqlite3_api_routines))\r\n      //                 sqlite3OsDlSym(pVfs, handle, zProc);\r\n      xInit = (dxInit)sqlite3OsDlSym( pVfs, handle, ref zProc );\r\n      Debugger.Break(); // TODO --\r\n      //if( xInit==0 ){\r\n      //  if( pzErrMsg ){\r\n      //          *pzErrMsg = zErrmsg = sqlite3_malloc(nMsg);",
+      "StartLine": 477,
+      "EndLine": 483
+    },
+    {
+      "Id": 20,
+      "Type": "TODO",
+      "File": "SharpChrome\\SQLite\\csharp-sqlite-src\\main_c.cs",
+      "Line": 520,
+      "Text": "--",
+      "Context": "#endif\r\n          case SQLITE_CONFIG_MALLOC:\r\n            {\r\n              Debugger.Break(); // TODO --\r\n              /* Specify an alternative malloc implementation */\r\n              sqlite3GlobalConfig.m = va_arg( ap, (sqlite3_mem_methods)null );\r\n              break;",
+      "StartLine": 517,
+      "EndLine": 523
+    },
+    {
+      "Id": 21,
+      "Type": "TODO",
+      "File": "SharpChrome\\SQLite\\csharp-sqlite-src\\main_c.cs",
+      "Line": 529,
+      "Text": "--//va_arg(ap, sqlite3_mem_methods) =  sqlite3GlobalConfig.m;",
+      "Context": "            {\r\n              /* Retrieve the current malloc() implementation */\r\n              //if ( sqlite3GlobalConfig.m.xMalloc == null ) sqlite3MemSetDefault();\r\n              //Debugger.Break(); // TODO --//va_arg(ap, sqlite3_mem_methods) =  sqlite3GlobalConfig.m;\r\n              break;\r\n            }\r\n          case SQLITE_CONFIG_MEMSTATUS:",
+      "StartLine": 526,
+      "EndLine": 532
+    },
+    {
+      "Id": 22,
+      "Type": "TODO",
+      "File": "SharpChrome\\SQLite\\csharp-sqlite-src\\main_c.cs",
+      "Line": 559,
+      "Text": "--sqlite3GlobalConfig.pcache = (sqlite3_pcache_methods)va_arg(ap, \u0022sqlite3_pcache_methods\u0022);",
+      "Context": "          case SQLITE_CONFIG_PCACHE:\r\n            {\r\n              /* Specify an alternative page cache implementation */\r\n              Debugger.Break(); // TODO --sqlite3GlobalConfig.pcache = (sqlite3_pcache_methods)va_arg(ap, \u0022sqlite3_pcache_methods\u0022);\r\n              break;\r\n            }\r\n",
+      "StartLine": 556,
+      "EndLine": 562
+    },
+    {
+      "Id": 23,
+      "Type": "TODO",
+      "File": "SharpChrome\\SQLite\\csharp-sqlite-src\\main_c.cs",
+      "Line": 569,
+      "Text": "-- *va_arg(ap, sqlite3_pcache_methods) = sqlite3GlobalConfig.pcache;",
+      "Context": "              {\r\n                sqlite3PCacheSetDefault();\r\n              }\r\n              Debugger.Break(); // TODO -- *va_arg(ap, sqlite3_pcache_methods) = sqlite3GlobalConfig.pcache;\r\n              break;\r\n            }\r\n",
+      "StartLine": 566,
+      "EndLine": 572
+    },
+    {
+      "Id": 24,
+      "Type": "TODO",
+      "File": "SharpChrome\\SQLite\\csharp-sqlite-src\\main_c.cs",
+      "Line": 1070,
+      "Text": "Why not roll the temp schema into",
+      "Context": "\r\n      /* The temp.database schema is allocated differently from the other schema\r\n      ** objects (using sqliteMalloc() directly, instead of sqlite3BtreeSchema()).\r\n      ** So it needs to be freed here. Todo: Why not roll the temp schema into\r\n      ** the same sqliteMalloc() as the one that allocates the database\r\n      ** structure?\r\n      */",
+      "StartLine": 1067,
+      "EndLine": 1073
+    },
+    {
+      "Id": 25,
+      "Type": "TODO",
+      "File": "SharpChrome\\SQLite\\csharp-sqlite-src\\os_win_c.cs",
+      "Line": 3266,
+      "Text": "-- Fix This",
+      "Context": "    //  UNUSED_PARAMETER(pVfs);\r\n    //     FreeLibrary((HANDLE)pHandle);\r\n    //   }\r\n    //TODO -- Fix This\r\n    static HANDLE winDlOpen( sqlite3_vfs vfs, string zFilename )\r\n    {\r\n      return new HANDLE();",
+      "StartLine": 3263,
+      "EndLine": 3269
+    },
+    {
+      "Id": 26,
+      "Type": "TODO",
+      "File": "SharpChrome\\SQLite\\csharp-sqlite-src\\pager_c.cs",
+      "Line": 2709,
+      "Text": "This function allocates a single block of memory to load",
+      "Context": "    ** fails, SQLITE_NOMEM is returned. Otherwise, if no IO or malloc errors\r\n    ** occur, SQLITE_OK is returned.\r\n    **\r\n    ** TODO: This function allocates a single block of memory to load\r\n    ** the entire contents of the master journal file. This could be\r\n    ** a couple of kilobytes or so - potentially larger than the page\r\n    ** size.",
+      "StartLine": 2706,
+      "EndLine": 2712
+    },
+    {
+      "Id": 27,
+      "Type": "TODO",
+      "File": "SharpChrome\\SQLite\\csharp-sqlite-src\\pager_c.cs",
+      "Line": 2744,
+      "Text": "--",
+      "Context": "      if ( rc != SQLITE_OK )\r\n        goto delmaster_out;\r\n\r\n      Debugger.Break();    //TODO --\r\n\r\n      /* Load the entire master journal file into space obtained from\r\n      ** sqlite3_malloc() and pointed to by zMasterJournal.   Also obtain",
+      "StartLine": 2741,
+      "EndLine": 2747
+    },
+    {
+      "Id": 28,
+      "Type": "TODO",
+      "File": "SharpChrome\\SQLite\\csharp-sqlite-src\\pager_c.cs",
+      "Line": 2857,
+      "Text": "Is it safe to use Pager.dbFileSize here?",
+      "Context": "        i64 currentSize = 0, newSize;\r\n        int szPage = pPager.pageSize;\r\n        Debug.Assert( pPager.eLock == EXCLUSIVE_LOCK );\r\n        /* TODO: Is it safe to use Pager.dbFileSize here? */\r\n        rc = sqlite3OsFileSize( pPager.fd, ref currentSize );\r\n        newSize = szPage * nPage;\r\n        if ( rc == SQLITE_OK \u0026\u0026 currentSize != newSize )",
+      "StartLine": 2854,
+      "EndLine": 2860
+    },
+    {
+      "Id": 29,
+      "Type": "TODO",
+      "File": "SharpChrome\\SQLite\\csharp-sqlite-src\\pager_c.cs",
+      "Line": 3002,
+      "Text": "Technically the following is an error because it assumes that",
+      "Context": "      ** present on disk, then the journal is not hot and does not need to be\r\n      ** played back.\r\n      **\r\n      ** TODO: Technically the following is an error because it assumes that\r\n      ** buffer Pager.pTmpSpace is (mxPathname\u002B1) bytes or larger. i.e. that\r\n      ** (pPager.pageSize \u003E= pPager.pVfs.mxPathname\u002B1). Using os_unix.c,\r\n      **  mxPathname is 512, which is the same as the minimum allowable value",
+      "StartLine": 2999,
+      "EndLine": 3005
+    },
+    {
+      "Id": 30,
+      "Type": "TODO",
+      "File": "SharpChrome\\SQLite\\csharp-sqlite-src\\pager_c.cs",
+      "Line": 5923,
+      "Text": "Check if all of these are really required.",
+      "Context": "        */\r\n        if ( rc == SQLITE_OK )\r\n        {\r\n          /* TODO: Check if all of these are really required. */\r\n          pPager.nRec = 0;\r\n          pPager.journalOff = 0;\r\n          pPager.setMaster = 0;",
+      "StartLine": 5920,
+      "EndLine": 5926
+    },
+    {
+      "Id": 31,
+      "Type": "TODO",
+      "File": "SharpChrome\\SQLite\\csharp-sqlite-src\\parse_c.cs",
+      "Line": 1678,
+      "Text": "--",
+      "Context": "#if !NDEBUG\r\n              if ( yyTraceFILE != null )\r\n              {\r\n                Debugger.Break(); // TODO --\r\n                //fprintf(yyTraceFILE, \u0022%sWILDCARD %s =\u003E %s\\n\u0022,\r\n                //   yyTracePrompt, yyTokenName[iLookAhead], yyTokenName[YYWILDCARD]);\r\n              }",
+      "StartLine": 1675,
+      "EndLine": 1681
+    },
+    {
+      "Id": 32,
+      "Type": "TODO",
+      "File": "SharpChrome\\SQLite\\csharp-sqlite-src\\parse_c.cs",
+      "Line": 1742,
+      "Text": "--",
+      "Context": "#if !NDEBUG\r\n      if ( yyTraceFILE != null )\r\n      {\r\n        Debugger.Break(); // TODO --\r\n        //fprintf(yyTraceFILE, \u0022%sStack Overflow!\\n\u0022, yyTracePrompt);\r\n      }\r\n#endif",
+      "StartLine": 1739,
+      "EndLine": 1745
+    },
+    {
+      "Id": 33,
+      "Type": "TODO",
+      "File": "SharpChrome\\SQLite\\csharp-sqlite-src\\parse_c.cs",
+      "Line": 4107,
+      "Text": "--        fprintf(yyTraceFILE, \u0022%sFail!\\n\u0022, yyTracePrompt);",
+      "Context": "#if !NDEBUG\r\n      if ( yyTraceFILE != null )\r\n      {\r\n        Debugger.Break(); // TODO --        fprintf(yyTraceFILE, \u0022%sFail!\\n\u0022, yyTracePrompt);\r\n      }\r\n#endif\r\n      while ( yypParser.yyidx \u003E= 0 )",
+      "StartLine": 4104,
+      "EndLine": 4110
+    },
+    {
+      "Id": 34,
+      "Type": "TODO",
+      "File": "SharpChrome\\SQLite\\csharp-sqlite-src\\parse_c.cs",
+      "Line": 4245,
+      "Text": "--            fprintf(yyTraceFILE, \u0022%sSyntax Error!\\n\u0022, yyTracePrompt);",
+      "Context": "#if !NDEBUG\r\n          if ( yyTraceFILE != null )\r\n          {\r\n            Debugger.Break(); // TODO --            fprintf(yyTraceFILE, \u0022%sSyntax Error!\\n\u0022, yyTracePrompt);\r\n          }\r\n#endif\r\n#if YYERRORSYMBOL",
+      "StartLine": 4242,
+      "EndLine": 4248
+    },
+    {
+      "Id": 35,
+      "Type": "TODO",
+      "File": "SharpChrome\\SQLite\\csharp-sqlite-src\\pragma_c.cs",
+      "Line": 253,
+      "Text": "Maybe it shouldn\u0027t be possible to change the ReadUncommitted",
+      "Context": "new sPragmaType( \u0022writable_schema\u0022,          SQLITE_WriteSchema|SQLITE_RecoveryMode ),\r\nnew sPragmaType( \u0022omit_readlock\u0022,            SQLITE_NoReadlock    ),\r\n\r\n/* TODO: Maybe it shouldn\u0027t be possible to change the ReadUncommitted\r\n** flag if there are any active statements. */\r\nnew sPragmaType( \u0022read_uncommitted\u0022,         SQLITE_ReadUncommitted ),\r\nnew sPragmaType( \u0022recursive_triggers\u0022,       SQLITE_RecTriggers ),",
+      "StartLine": 250,
+      "EndLine": 256
+    },
+    {
+      "Id": 36,
+      "Type": "TODO",
+      "File": "SharpChrome\\SQLite\\csharp-sqlite-src\\vdbeaux_c.cs",
+      "Line": 1774,
+      "Text": "",
+      "Context": "          pMem = p.pResultSet[i_pMem\u002B\u002B]; //pMem\u002B\u002B;\r\n          if ( pOp.p4type == P4_SUBPROGRAM )\r\n          {\r\n            //Debugger.Break(); // TODO\r\n            //int nByte = 0;//(nSub\u002B1)*sizeof(SubProgram);\r\n            int j;\r\n            for ( j = 0; j \u003C nSub; j\u002B\u002B )",
+      "StartLine": 1771,
+      "EndLine": 1777
+    },
+    {
+      "Id": 37,
+      "Type": "TODO",
+      "File": "SharpChrome\\SQLite\\csharp-sqlite-src\\VdbeInt_h.cs",
+      "Line": 359,
+      "Text": "-- Convert back to inline for speed",
+      "Context": "    static void MemSetTypeFlag( Mem p, int f )\r\n    {\r\n      p.flags = (u16)( p.flags \u0026 ~( MEM_TypeMask | MEM_Zero ) | f );\r\n    }// TODO -- Convert back to inline for speed\r\n\r\n    /*\r\n    ** Return true if a memory cell is not marked as invalid.  This macro",
+      "StartLine": 356,
+      "EndLine": 362
+    },
+    {
+      "Id": 38,
+      "Type": "TODO",
+      "File": "SharpChrome\\SQLite\\csharp-sqlite-src\\vdbemem_c.cs",
+      "Line": 53,
+      "Text": "-- Convert to inline for speed",
+      "Context": "    {\r\n      if ( ( P.flags \u0026 MEM_Zero ) != 0 )\r\n        sqlite3VdbeMemExpandBlob( P );\r\n    } // TODO -- Convert to inline for speed\r\n\r\n    /*\r\n    ** If pMem is an object with a valid string representation, this routine",
+      "StartLine": 50,
+      "EndLine": 56
+    },
+    {
+      "Id": 39,
+      "Type": "TODO",
+      "File": "SharpChrome\\SQLite\\csharp-sqlite-src\\vdbemem_c.cs",
+      "Line": 112,
+      "Text": "-- What do we want to do about this routine?",
+      "Context": "    */\r\n    static int sqlite3VdbeMemGrow( Mem pMem, int n, int preserve )\r\n    {\r\n      // TODO -- What do we want to do about this routine?\r\n      //Debug.Assert( 1 \u003E=\r\n      //  ((pMem.zMalloc !=null )? 1 : 0) \u002B //\u0026\u0026 pMem.zMalloc==pMem.z) ? 1 : 0) \u002B\r\n      //  (((pMem.flags \u0026 MEM_Dyn)!=0 \u0026\u0026 pMem.xDel!=null) ? 1 : 0) \u002B",
+      "StartLine": 109,
+      "EndLine": 115
+    },
+    {
+      "Id": 40,
+      "Type": "TODO",
+      "File": "SharpChrome\\SQLite\\csharp-sqlite-src\\vdbemem_c.cs",
+      "Line": 147,
+      "Text": "--pMem.z = pMem.zMalloc;",
+      "Context": "        pMem.xDel( ref pMem.z );\r\n      }\r\n\r\n      // TODO --pMem.z = pMem.zMalloc;\r\n      if ( pMem.z == null )\r\n      {\r\n        pMem.flags = MEM_Null;",
+      "StartLine": 144,
+      "EndLine": 150
+    },
+    {
+      "Id": 41,
+      "Type": "TODO",
+      "File": "SharpChrome\\SQLite\\csharp-sqlite-src\\vdbemem_c.cs",
+      "Line": 175,
+      "Text": "-- \u0026\u0026 pMem.z != pMem.zMalloc )",
+      "Context": "      Debug.Assert( ( pMem.flags \u0026 MEM_RowSet ) == 0 );\r\n      expandBlob( pMem );\r\n      f = pMem.flags;\r\n      if ( ( f \u0026 ( MEM_Str | MEM_Blob ) ) != 0 ) // TODO -- \u0026\u0026 pMem.z != pMem.zMalloc )\r\n      {\r\n        if ( sqlite3VdbeMemGrow( pMem, pMem.n \u002B 2, 1 ) != 0 )\r\n        //{",
+      "StartLine": 172,
+      "EndLine": 178
+    },
+    {
+      "Id": 42,
+      "Type": "TODO",
+      "File": "SharpChrome\\SQLite\\csharp-sqlite-src\\vdbe_c.cs",
+      "Line": 3080,
+      "Text": "-- Remove this  for testing Debug.Assert( i == nByte );",
+      "Context": "                pRec = p.aMem[pOp.p1 \u002B pD0];\r\n                i \u002B= (int)sqlite3VdbeSerialPut( zNewRecord, i, (int)nByte - i, pRec, file_format );\r\n              }\r\n              //TODO -- Remove this  for testing Debug.Assert( i == nByte );\r\n\r\n              Debug.Assert( pOp.p3 \u003E 0 \u0026\u0026 pOp.p3 \u003C= p.nMem );\r\n              pOut.zBLOB = zNewRecord;",
+      "StartLine": 3077,
+      "EndLine": 3083
+    },
+    {
+      "Id": 43,
+      "Type": "TODO",
+      "File": "SharpChrome\\SQLite\\csharp-sqlite-src\\vdbe_c.cs",
+      "Line": 4671,
+      "Text": "If P1 is a pseudo-cursor and P2 is dynamically",
+      "Context": "          ** may be NULL. If it is not NULL, then the update-hook \r\n          ** (sqlite3.xUpdateCallback) is invoked following a successful insert.\r\n          **\r\n          ** (WARNING/TODO: If P1 is a pseudo-cursor and P2 is dynamically\r\n          ** allocated, then ownership of P2 is transferred to the pseudo-cursor\r\n          ** and register P2 becomes ephemeral.  If the cursor is changed, the\r\n          ** value of register P2 will then change.  Make sure this does not",
+      "StartLine": 4668,
+      "EndLine": 4674
+    },
+    {
+      "Id": 44,
+      "Type": "TODO",
+      "File": "SharpChrome\\SQLite\\csharp-sqlite-src\\vtab_c.cs",
+      "Line": 1210,
+      "Text": "...){",
+      "Context": "    ** the SQLite core with additional information about the behavior\r\n    ** of the virtual table being implemented.\r\n    */\r\n    static int sqlite3_vtab_config( sqlite3 db, int op, params object[] ap ){ // TODO ...){\r\n  //va_list ap;\r\n  int rc = SQLITE_OK;\r\n",
+      "StartLine": 1207,
+      "EndLine": 1213
+    }
+  ]
+}

@@ -1,0 +1,235 @@
+{
+  "Project": "nats-io/nats.net.v1",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "src\\NATS.Client\\Connection.cs",
+      "Line": 97,
+      "Text": "- for a pure object model, we can create",
+      "Context": "    /// Users should create an \u003Csee cref=\u0022IConnection\u0022/\u003E instance using\r\n    /// \u003Csee cref=\u0022ConnectionFactory\u0022/\u003E rather than directly using this class.\r\n    /// \u003C/summary\u003E\r\n    // TODO - for a pure object model, we can create\r\n    // an abstract subclass containing shared code between conn and \r\n    // encoded conn rather than using this class as\r\n    // a base class.  This can happen anytime as we are using",
+      "StartLine": 94,
+      "EndLine": 100
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "src\\NATS.Client\\Connection.cs",
+      "Line": 628,
+      "Text": "Investigate reuse of this class in async sub.",
+      "Context": "            /// SubChannelProcessor creates a channel and a task to process\r\n            /// messages on that channel.\r\n            /// \u003C/summary\u003E\r\n            // TODO:  Investigate reuse of this class in async sub.\r\n            private sealed class SubChannelProcessor : IDisposable\r\n            {\r\n                private readonly Connection connection;",
+      "StartLine": 625,
+      "EndLine": 631
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "src\\NATS.Client\\Connection.cs",
+      "Line": 1617,
+      "Text": "Buffer.length",
+      "Context": "                ArraySegment\u003Cbyte\u003E buffer;\r\n                if (pending.TryGetBuffer(out buffer))\r\n                {\r\n                    // TODO:  Buffer.length\r\n                    bw.Write(buffer.Array, buffer.Offset, (int)buffer.Count);\r\n                }\r\n#endif",
+      "StartLine": 1614,
+      "EndLine": 1620
+    },
+    {
+      "Id": 4,
+      "Type": "FIXME",
+      "File": "src\\NATS.Client\\Connection.cs",
+      "Line": 1670,
+      "Text": "(dlc) - We have an issue here if we have",
+      "Context": "            // here before we proceed past this point\r\n            waitForExits();\r\n\r\n            // FIXME(dlc) - We have an issue here if we have\r\n            // outstanding flush points (pongs) and they were not\r\n            // sent out, but are still in the pipe.\r\n",
+      "StartLine": 1667,
+      "EndLine": 1673
+    },
+    {
+      "Id": 5,
+      "Type": "FIXME",
+      "File": "src\\NATS.Client\\Connection.cs",
+      "Line": 4496,
+      "Text": "This is a hack",
+      "Context": "            s.closed = true;\r\n        }\r\n\r\n        // FIXME: This is a hack\r\n        // removeFlushEntry is needed when we need to discard queued up responses\r\n        // for our pings as part of a flush call. This happens when we have a flush\r\n        // call outstanding and we call close.",
+      "StartLine": 4493,
+      "EndLine": 4499
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "src\\NATS.Client\\StringUserJWTHandler.cs",
+      "Line": 20,
+      "Text": "",
+      "Context": "namespace NATS.Client\r\n{\r\n    /// \u003Csummary\u003E\r\n    /// TODO\r\n    /// \u003C/summary\u003E\r\n    public class StringUserJWTHandler\r\n    {",
+      "StartLine": 17,
+      "EndLine": 23
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "src\\Benchmarks\\Benchmark\\Benchmark.cs",
+      "Line": 261,
+      "Text": "look into warming up the server, this client for accuracy.",
+      "Context": "            return ((ticks / (double)TimeSpan.TicksPerMillisecond) *1000.0);\r\n        }\r\n\r\n        // TODO:  look into warming up the server, this client for accuracy.\r\n        void runPubSubLatency(string testName, long testCount, long testSize)\r\n        {\r\n            Object subcriberLock = new Object();",
+      "StartLine": 258,
+      "EndLine": 264
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "src\\Benchmarks\\Benchmark\\Benchmark.cs",
+      "Line": 331,
+      "Text": "fix accuracy - trim out outliers, etc.",
+      "Context": "                )\r\n            );\r\n\r\n            // TODO:  fix accuracy - trim out outliers, etc.\r\n            Console.WriteLine(\r\n                \u0022{0} (us)\\t{1} msgs, {2:F2} avg, {3:F2} min, {4:F2} max, {5:F2} stddev\u0022,\r\n                testName,",
+      "StartLine": 328,
+      "EndLine": 334
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "src\\NATS.Client\\JetStream\\PushSubscribeOptions.cs",
+      "Line": 72,
+      "Text": "/ NOT YET USED.",
+      "Context": "            }\r\n\r\n            /// \u003Csummary\u003E\r\n            /// Set the ordered consumer flag. FOR FUTURE BEHAVIOR. TODO / NOT YET USED.\r\n            /// \u003C/summary\u003E\r\n            /// \u003Cparam name=\u0022ordered\u0022\u003Eflag indicating whether this subscription should be ordered\u003C/param\u003E\r\n            /// \u003Creturns\u003EThe PushSubscribeOptionsBuilder\u003C/returns\u003E",
+      "StartLine": 69,
+      "EndLine": 75
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "src\\NATS.Client\\NaCl\\Sha512.cs",
+      "Line": 34,
+      "Text": "remove allocation",
+      "Context": "        /// \u003C/summary\u003E\r\n        public Sha512()\r\n        {\r\n            _buffer = new byte[BlockSize];//todo: remove allocation\r\n            Init();\r\n        }\r\n",
+      "StartLine": 31,
+      "EndLine": 37
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "src\\Tests\\IntegrationTests\\TestBasic.cs",
+      "Line": 316,
+      "Text": "find a way to debug/pause the server to allow",
+      "Context": "\r\n                    // Test a timeout, locally this may actually succeed, \r\n                    // so allow for that.\r\n                    // TODO: find a way to debug/pause the server to allow\r\n                    // for timeouts.\r\n                    try\r\n                    {",
+      "StartLine": 313,
+      "EndLine": 319
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "src\\Tests\\IntegrationTests\\TestCluster.cs",
+      "Line": 149,
+      "Text": ".NET connect timeout is exceeding long compared to",
+      "Context": "                    // Make sure we did not wait on reconnect for default time.\r\n                    // Reconnect should be fast since it will be a switch to the\r\n                    // second server and not be dependent on server restart time.\r\n                    // TODO:  .NET connect timeout is exceeding long compared to\r\n                    // GO\u0027s.  Look shortening it, or living with it.\r\n                    //if (reconnectSw.ElapsedMilliseconds \u003E opts.ReconnectWait)\r\n                    //{",
+      "StartLine": 146,
+      "EndLine": 152
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "src\\Tests\\IntegrationTests\\TestConnection.cs",
+      "Line": 326,
+      "Text": "Work to identify why this happens...",
+      "Context": "\r\n        [Fact(Skip = \u0022WorkInProgress\u0022)]\r\n        // This test works locally, but fails in AppVeyor some of the time\r\n        // TODO:  Work to identify why this happens...\r\n        public void TestCallbacksOrder()\r\n        {\r\n            bool firstDisconnect = true;",
+      "StartLine": 323,
+      "EndLine": 329
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "src\\Tests\\IntegrationTests\\TestKeyValue.cs",
+      "Line": 1537,
+      "Text": "COME BACK ONCE SERVER IS FIXED",
+      "Context": "                IList\u003Cstring\u003E keys = kv1.Keys();\r\n                Assert.True(keys.Contains(key1));\r\n                Assert.True(keys.Contains(key2));\r\n                // TODO COME BACK ONCE SERVER IS FIXED\r\n                // Assert.NotNull(kv1.Get(key1));\r\n                // Assert.NotNull(kv1.Get(key2));\r\n",
+      "StartLine": 1534,
+      "EndLine": 1540
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "src\\Tests\\IntegrationTests\\TestKeyValue.cs",
+      "Line": 1545,
+      "Text": "COME BACK ONCE SERVER IS FIXED",
+      "Context": "                keys = kv2.Keys();\r\n                Assert.True(keys.Contains(key1));\r\n                Assert.False(keys.Contains(key2));\r\n                // TODO COME BACK ONCE SERVER IS FIXED\r\n                // Assert.NotNull(kv2.Get(key1));\r\n                // Assert.Null(kv2.Get(key2));\r\n            });",
+      "StartLine": 1542,
+      "EndLine": 1548
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "src\\Benchmarks\\JsMulti\\Settings\\Arguments.cs",
+      "Line": 67,
+      "Text": "",
+      "Context": "            return lf ? Add(\u0022lf\u0022) : this;\r\n        }\r\n\r\n        // todo\r\n        // public ArgumentBuilder OptionsFactory(string optionsFactoryClassName) {\r\n            // return Add(\u0022of\u0022, optionsFactoryClassName);\r\n        // }",
+      "StartLine": 64,
+      "EndLine": 70
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "src\\NATS.Client\\NaCl\\Internal\\Ed25519Ref10\\fe_isnonzero.cs",
+      "Line": 29,
+      "Text": "Discuss this with upstream",
+      "Context": "        Preconditions:\r\n           |f| bounded by 1.1*2^26,1.1*2^25,1.1*2^26,1.1*2^25,etc.\r\n        */\r\n        // Todo: Discuss this with upstream\r\n        // Above comment is from the original code. But I believe the original code returned\r\n        //   0 if f == 0\r\n        //  -1 if f != 0",
+      "StartLine": 26,
+      "EndLine": 32
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "src\\NATS.Client\\NaCl\\Internal\\Ed25519Ref10\\ge_double_scalarmult.cs",
+      "Line": 70,
+      "Text": "Perhaps remove these allocations?",
+      "Context": "\t\tpublic static void ge_double_scalarmult_vartime(out GroupElementP2 r, byte[] a, ref GroupElementP3 A, byte[] b)\r\n\t\t{\r\n\t\t\tGroupElementPreComp[] Bi = LookupTables.Base2;\r\n            // todo: Perhaps remove these allocations?\r\n\t\t\tsbyte[] aslide = new sbyte[256];\r\n\t\t\tsbyte[] bslide = new sbyte[256];\r\n\t\t\tGroupElementCached[] Ai = new GroupElementCached[8]; /* A,3A,5A,7A,9A,11A,13A,15A */",
+      "StartLine": 67,
+      "EndLine": 73
+    },
+    {
+      "Id": 19,
+      "Type": "TODO",
+      "File": "src\\NATS.Client\\NaCl\\Internal\\Ed25519Ref10\\ge_scalarmult_base.cs",
+      "Line": 81,
+      "Text": "Perhaps remove this allocation",
+      "Context": "\r\n        public static void ge_scalarmult_base(out GroupElementP3 h, byte[] a, int offset)\r\n        {\r\n            // todo: Perhaps remove this allocation\r\n            var e = new sbyte[64];\r\n            sbyte carry;\r\n",
+      "StartLine": 78,
+      "EndLine": 84
+    },
+    {
+      "Id": 20,
+      "Type": "TODO",
+      "File": "src\\NATS.Client\\NaCl\\Internal\\Ed25519Ref10\\keypair.cs",
+      "Line": 28,
+      "Text": "Remove alloc",
+      "Context": "            int i;\r\n\r\n            Array.Copy(seed, seedoffset, sk, skoffset, 32);\r\n            byte[] h = Sha512.Hash(sk, skoffset, 32);//ToDo: Remove alloc\r\n            ScalarOperations.sc_clamp(h, 0);\r\n\r\n            GroupOperations.ge_scalarmult_base(out A, h, 0);",
+      "StartLine": 25,
+      "EndLine": 31
+    },
+    {
+      "Id": 21,
+      "Type": "TODO",
+      "File": "src\\NATS.Client\\NaCl\\Internal\\Ed25519Ref10\\open.cs",
+      "Line": 85,
+      "Text": "remove allocation",
+      "Context": "\r\n            ScalarOperations.sc_reduce(h);\r\n\r\n            var sm32 = new byte[32];//todo: remove allocation\r\n            Array.Copy(sig, sigoffset \u002B 32, sm32, 0, 32);\r\n            GroupOperations.ge_double_scalarmult_vartime(out R, h, ref A, sm32);\r\n            GroupOperations.ge_tobytes(checkr, 0, ref R);",
+      "StartLine": 82,
+      "EndLine": 88
+    },
+    {
+      "Id": 22,
+      "Type": "TODO",
+      "File": "src\\NATS.Client\\NaCl\\Internal\\Ed25519Ref10\\scalarmult.cs",
+      "Line": 38,
+      "Text": "remove allocation",
+      "Context": "\t\t\tbyte[] n, int noffset,\r\n\t\t\tref FieldElement p)\r\n\t\t{\r\n\t\t\tbyte[] e = new byte[32];//ToDo: remove allocation\r\n\t\t\tFieldElement x1, x2, x3;\r\n\t\t\tFieldElement z2, z3;\r\n\t\t\tFieldElement tmp0, tmp1;",
+      "StartLine": 35,
+      "EndLine": 41
+    },
+    {
+      "Id": 23,
+      "Type": "TODO",
+      "File": "src\\NATS.Client\\NaCl\\Internal\\Ed25519Ref10\\sign.cs",
+      "Line": 51,
+      "Text": "remove allocation",
+      "Context": "\t\t\t\thram = hasher.Finalize();\r\n\r\n\t\t\t\tScalarOperations.sc_reduce(hram);\r\n\t\t\t\tvar s = new byte[32];//todo: remove allocation\r\n\t\t\t\tArray.Copy(sig, sigoffset \u002B 32, s, 0, 32);\r\n\t\t\t\tScalarOperations.sc_muladd(s, hram, az, r);\r\n\t\t\t\tArray.Copy(s, 0, sig, sigoffset \u002B 32, 32);",
+      "StartLine": 48,
+      "EndLine": 54
+    }
+  ]
+}

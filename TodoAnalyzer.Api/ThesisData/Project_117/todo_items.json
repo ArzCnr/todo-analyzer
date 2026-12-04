@@ -1,0 +1,105 @@
+{
+  "Project": "ErikEJ/SqlQueryStress",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "src\\SQLQueryStress\\FormMain.cs",
+      "Line": 15,
+      "Text": ", version 1.0::::",
+      "Context": "#endregion\r\n\r\n/*********************************************\r\nTODO, version 1.0::::\r\n * figure out how to capture change of selection in parameter definer\r\n * \r\n * Throw a message box if param database has not been selected, or if can\u0027t connect (if parameterization is on)",
+      "StartLine": 12,
+      "EndLine": 18
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "src\\SQLQueryStress\\FormMain.cs",
+      "Line": 77,
+      "Text": "Find out why elapsed time is not accurate in",
+      "Context": "        //    increment the totalTimeMessages counter\r\n        // C) Add the TOTAL of all messages to the total counters\r\n        // D) Divide to find the actual time\r\n        //TODO: Find out why elapsed time is not accurate in \r\n        //some cases.  For instance, look at time reported for\r\n        //WAITFOR DELAY \u002700:00:05\u0027  (1300 ms?? WTF??)\r\n        private int _totalTimeMessages;",
+      "StartLine": 74,
+      "EndLine": 80
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "src\\SQLQueryStress\\FormMain.cs",
+      "Line": 197,
+      "Text": "Get this working? -- Repaint exceptions as they occur?",
+      "Context": "                    _exceptions[theMessage] \u002B= 1;\r\n                }\r\n\r\n                //TODO: Get this working? -- Repaint exceptions as they occur?\r\n                /*\r\n                if ((exceptionViewer != null) \u0026\u0026 (exceptionViewer.WindowState == FormWindowState.Normal))\r\n                {",
+      "StartLine": 194,
+      "EndLine": 200
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "src\\SQLQueryStress\\LoadEngine.cs",
+      "Line": 117,
+      "Text": "use this or not??",
+      "Context": "            //Initialize the connection pool            \r\n            var conn = new SqlConnection(_connectionString);\r\n            ConnectionSettingsHelper.AttachEventHandler(conn);\r\n            //TODO: use this or not??\r\n            SqlConnection.ClearPool(conn);\r\n            conn.Open();\r\n            conn.Dispose();",
+      "StartLine": 114,
+      "EndLine": 120
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "src\\SQLQueryStress\\LoadEngine.cs",
+      "Line": 128,
+      "Text": "Figure out how to make this option work (maybe)",
+      "Context": "                conn = new SqlConnection(_connectionString);\r\n                ConnectionSettingsHelper.AttachEventHandler(conn);\r\n\r\n                //TODO: Figure out how to make this option work (maybe)\r\n                //conn.FireInfoMessageEventOnUserErrors = true;\r\n\r\n                SqlCommand statsComm = null;",
+      "StartLine": 125,
+      "EndLine": 131
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "src\\SQLQueryStress\\LoadEngine.cs",
+      "Line": 219,
+      "Text": "Monostate pattern to be investigated (class is never instantiated)",
+      "Context": "        }\r\n\r\n\r\n        //TODO: Monostate pattern to be investigated (class is never instantiated)\r\n        private static class ParamServer\r\n        {\r\n            private static int _currentRow;",
+      "StartLine": 216,
+      "EndLine": 222
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "src\\SQLQueryStress\\LoadEngine.cs",
+      "Line": 540,
+      "Text": "This could be made better",
+      "Context": "\r\n                                _sw.Start();\r\n\r\n                                //TODO: This could be made better\r\n                                if (_forceDataRetrieval)\r\n                                {\r\n                                    var reader = _queryComm.ExecuteReader();",
+      "StartLine": 537,
+      "EndLine": 543
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "src\\SQLQueryStress\\Program.cs",
+      "Line": 67,
+      "Text": "It might be replaced with send enter key, but it needs implementing more native methods",
+      "Context": "                Console.WriteLine(HelpText.AutoBuild(result));\r\n            }\r\n\r\n            Console.WriteLine(Resources.EnterToContinue); //TODO It might be replaced with send enter key, but it needs implementing more native methods\r\n        }\r\n\r\n        private static Assembly OnResolveAssembly(object sender, ResolveEventArgs args)",
+      "StartLine": 64,
+      "EndLine": 70
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "src\\SqlQueryStressCLI\\LoadRunner.cs",
+      "Line": 58,
+      "Text": "Find out why elapsed time is not accurate in",
+      "Context": "        //    increment the totalTimeMessages counter\r\n        // C) Add the TOTAL of all messages to the total counters\r\n        // D) Divide to find the actual time\r\n        //TODO: Find out why elapsed time is not accurate in \r\n        //some cases.  For instance, look at time reported for\r\n        //WAITFOR DELAY \u002700:00:05\u0027  (1300 ms?? WTF??)\r\n        private int _totalTimeMessages;",
+      "StartLine": 55,
+      "EndLine": 61
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "src\\SqlQueryStressCLI\\LoadRunner.cs",
+      "Line": 211,
+      "Text": "Get this working? -- Repaint exceptions as they occur?",
+      "Context": "                    _exceptions[theMessage] \u002B= 1;\r\n                }\r\n\r\n                //TODO: Get this working? -- Repaint exceptions as they occur?\r\n                /*\r\n                if ((exceptionViewer != null) \u0026\u0026 (exceptionViewer.WindowState == FormWindowState.Normal))\r\n                {",
+      "StartLine": 208,
+      "EndLine": 214
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "Project": "Nova0684/ffxiv-windows-launcher",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "src\\XIVLauncher\\Windows\\DalamudLoadingOverlay.xaml.cs",
+      "Line": 14,
+      "Text": "(goat): Dispatcher!!",
+      "Context": "\r\nnamespace XIVLauncher.Windows\r\n{\r\n    // TODO(goat): Dispatcher!!\r\n\r\n    /// \u003Csummary\u003E\r\n    /// Interaction logic for DalamudLoadingOverlay.xaml",
+      "StartLine": 11,
+      "EndLine": 17
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "src\\XIVLauncher\\Windows\\DalamudLoadingOverlay.xaml.cs",
+      "Line": 78,
+      "Text": "(goat): this is real bad, just do it any other way that doesn\u0027t possibly block",
+      "Context": "                if (IsClosed)\r\n                    return;\r\n\r\n                // TODO(goat): this is real bad, just do it any other way that doesn\u0027t possibly block\r\n                if (_progress == IDalamudLoadingOverlay.DalamudUpdateStep.Unavailable)\r\n                {\r\n                    var t = new Timer(15000) {AutoReset = false};",
+      "StartLine": 75,
+      "EndLine": 81
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "src\\XIVLauncher.Common\\Util\\PlatformHelpers.cs",
+      "Line": 27,
+      "Text": "(goat): Add mac here, once it\u0027s merged",
+      "Context": "        else\r\n            return Platform.Win32;\r\n\r\n        // TODO(goat): Add mac here, once it\u0027s merged\r\n    }\r\n\r\n    /// \u003Csummary\u003E",
+      "StartLine": 24,
+      "EndLine": 30
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "src\\XIVLauncher.PatchInstaller\\Commands\\IndexRpcTestCommand.cs",
+      "Line": 65,
+      "Text": "check one at a time if random access is slow?",
+      "Context": "            for (var attemptIndex = 0; attemptIndex \u003C 5; attemptIndex\u002B\u002B)\r\n            {\r\n                await verifier.SetTargetStreamsFromPathReadOnly(gameRootPath, cancellationToken);\r\n                // TODO: check one at a time if random access is slow?\r\n                await verifier.VerifyFiles(attemptIndex \u003E 0, Environment.ProcessorCount, cancellationToken);\r\n\r\n                var missingPartIndicesPerTargetFile = await verifier.GetMissingPartIndicesPerTargetFile(cancellationToken);",
+      "StartLine": 62,
+      "EndLine": 68
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "src\\XIVLauncher.Common\\Game\\Patch\\PatchVerifier.cs",
+      "Line": 415,
+      "Text": "check one at a time if random access is slow?",
+      "Context": "                                        _reportedProgresses.Clear();\r\n\r\n                                        await indexedZiPatchIndexInstaller.SetTargetStreamsFromPathReadOnly(adjustedGamePath).ConfigureAwait(false);\r\n                                        // TODO: check one at a time if random access is slow?\r\n                                        await indexedZiPatchIndexInstaller.VerifyFiles(attemptIndex \u003E 0, Environment.ProcessorCount, _cancellationTokenSource.Token).ConfigureAwait(false);\r\n\r\n                                        var missingPartIndicesPerTargetFile = await indexedZiPatchIndexInstaller.GetMissingPartIndicesPerTargetFile().ConfigureAwait(false);",
+      "StartLine": 412,
+      "EndLine": 418
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "src\\XIVLauncher.Common\\Game\\Patch\\PatchVerifier.cs",
+      "Line": 586,
+      "Text": "We should not assume that this always has a \u0022D\u0022. We should just store them by the patchlist VersionId instead.",
+      "Context": "\r\n            var version = repo.GetVer(_gamePath);\r\n\r\n            // TODO: We should not assume that this always has a \u0022D\u0022. We should just store them by the patchlist VersionId instead.\r\n            var repoShorthand = repo == Repository.Ffxiv ? \u0022game\u0022 : repo.ToString().ToLower();\r\n            var fileName = $\u0022{latestVersion}.patch.index\u0022;\r\n",
+      "StartLine": 583,
+      "EndLine": 589
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "src\\XIVLauncher.Common\\Http\\HappyEyeballs\\HappyEyeballsCallback.cs",
+      "Line": 27,
+      "Text": "Eventually add in some kind of state management to cache DNS and IP Family.",
+      "Context": "    private static readonly ILogger Log = Serilog.Log.ForContext\u003CHappyEyeballsCallback\u003E();\r\n\r\n    /*\r\n     * ToDo: Eventually add in some kind of state management to cache DNS and IP Family.\r\n     * For now, this is ignored as the HTTPClient will keep connections alive, but there are benefits to sharing\r\n     * cached lookups between different clients. We just need to be able to easily expire those lookups first.\r\n     */",
+      "StartLine": 24,
+      "EndLine": 30
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "src\\XIVLauncher.Common\\Patching\\ZiPatch\\Chunk\\ApplyFreeSpaceChunk.cs",
+      "Line": 11,
+      "Text": "No samples of this were found, so these fields are theoretical",
+      "Context": "        // This is a NOP on recent patcher versions, so I don\u0027t think we\u0027ll be seeing it.\r\n        public new static string Type = \u0022APFS\u0022;\r\n\r\n        // TODO: No samples of this were found, so these fields are theoretical\r\n        public long UnknownFieldA { get; protected set; }\r\n        public long UnknownFieldB { get; protected set; }\r\n",
+      "StartLine": 8,
+      "EndLine": 14
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "src\\XIVLauncher.Common\\Patching\\ZiPatch\\Chunk\\XXXXChunk.cs",
+      "Line": 8,
+      "Text": "This... Never happens.",
+      "Context": "    // ReSharper disable once InconsistentNaming\r\n    public class XXXXChunk : ZiPatchChunk\r\n    {\r\n        // TODO: This... Never happens.\r\n        public new static string Type = \u0022XXXX\u0022;\r\n\r\n        protected override void ReadChunk()",
+      "StartLine": 5,
+      "EndLine": 11
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "src\\XIVLauncher.Common\\Patching\\ZiPatch\\Chunk\\SqpkCommand\\SqpkFile.cs",
+      "Line": 74,
+      "Text": "Check this. I *think* boot usually creates all the folders like sqpack, movie, etc., so this might be kind of a hack",
+      "Context": "                // Default behaviour falls through to AddFile, though this shouldn\u0027t happen\r\n                case OperationKind.AddFile:\r\n                default:\r\n                    // TODO: Check this. I *think* boot usually creates all the folders like sqpack, movie, etc., so this might be kind of a hack\r\n                    TargetFile.CreateDirectoryTree(config.GamePath);\r\n\r\n                    var fileStream = config.Store == null ? TargetFile.OpenStream(config.GamePath, FileMode.OpenOrCreate) : TargetFile.OpenStream(config.Store, config.GamePath, FileMode.OpenOrCreate);",
+      "StartLine": 71,
+      "EndLine": 77
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "src\\XIVLauncher.Common\\Patching\\ZiPatch\\Chunk\\SqpkCommand\\SqpkIndex.cs",
+      "Line": 24,
+      "Text": "Figure out what this is used for",
+      "Context": "        public ulong FileHash { get; protected set; }\r\n        public uint BlockOffset { get; protected set; }\r\n\r\n        // TODO: Figure out what this is used for\r\n        public uint BlockNumber { get; protected set; }\r\n\r\n",
+      "StartLine": 21,
+      "EndLine": 27
+    }
+  ]
+}

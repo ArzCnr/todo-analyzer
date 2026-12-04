@@ -1,0 +1,125 @@
+{
+  "Project": "dotnetcore/Alipay.AopSdk.Core",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "Alipay.AopSdk.Core\\Business\\AlipayF2FMonitorResult.cs",
+      "Line": 14,
+      "Text": "\u5728\u6B64\u5904\u6DFB\u52A0\u6784\u9020\u51FD\u6570\u903B\u8F91",
+      "Context": "        public AlipayF2FMonitorResult()\r\n        {\r\n            //\r\n            // TODO: \u5728\u6B64\u5904\u6DFB\u52A0\u6784\u9020\u51FD\u6570\u903B\u8F91\r\n            //\r\n        }\r\n",
+      "StartLine": 11,
+      "EndLine": 17
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "Alipay.AopSdk.Core\\Business\\AlipayF2FPayResult.cs",
+      "Line": 14,
+      "Text": "\u5728\u6B64\u5904\u6DFB\u52A0\u6784\u9020\u51FD\u6570\u903B\u8F91",
+      "Context": "        public AlipayF2FPayResult()\r\n        {\r\n            //\r\n            // TODO: \u5728\u6B64\u5904\u6DFB\u52A0\u6784\u9020\u51FD\u6570\u903B\u8F91\r\n            //\r\n        }\r\n",
+      "StartLine": 11,
+      "EndLine": 17
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "Alipay.AopSdk.Core\\Business\\AlipayF2FPrepayResult.cs",
+      "Line": 14,
+      "Text": "\u5728\u6B64\u5904\u6DFB\u52A0\u6784\u9020\u51FD\u6570\u903B\u8F91",
+      "Context": "        public AlipayF2FPrecreateResult()\r\n        {\r\n            //\r\n            // TODO: \u5728\u6B64\u5904\u6DFB\u52A0\u6784\u9020\u51FD\u6570\u903B\u8F91\r\n            //\r\n        }\r\n",
+      "StartLine": 11,
+      "EndLine": 17
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "Alipay.AopSdk.Core\\Business\\AlipayF2FQueryResult.cs",
+      "Line": 14,
+      "Text": "\u5728\u6B64\u5904\u6DFB\u52A0\u6784\u9020\u51FD\u6570\u903B\u8F91",
+      "Context": "        public AlipayF2FQueryResult()\r\n        {\r\n            //\r\n            // TODO: \u5728\u6B64\u5904\u6DFB\u52A0\u6784\u9020\u51FD\u6570\u903B\u8F91\r\n            //\r\n        }\r\n",
+      "StartLine": 11,
+      "EndLine": 17
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "Alipay.AopSdk.Core\\Business\\AlipayF2FRefundResult.cs",
+      "Line": 14,
+      "Text": "\u5728\u6B64\u5904\u6DFB\u52A0\u6784\u9020\u51FD\u6570\u903B\u8F91",
+      "Context": "        public AlipayF2FRefundResult()\r\n        {\r\n            //\r\n            // TODO: \u5728\u6B64\u5904\u6DFB\u52A0\u6784\u9020\u51FD\u6570\u903B\u8F91\r\n            //\r\n        }\r\n",
+      "StartLine": 11,
+      "EndLine": 17
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "Alipay.AopSdk.Core\\Domain\\AlipayTradeQueryCententBuilder.cs",
+      "Line": 19,
+      "Text": "\u5728\u6B64\u5904\u6DFB\u52A0\u6784\u9020\u51FD\u6570\u903B\u8F91",
+      "Context": "        public AlipayTradeQueryContentBuilder()\r\n        {\r\n            //\r\n            // TODO: \u5728\u6B64\u5904\u6DFB\u52A0\u6784\u9020\u51FD\u6570\u903B\u8F91\r\n            //\r\n        }\r\n",
+      "StartLine": 16,
+      "EndLine": 22
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "Alipay.AopSdk.Core\\Domain\\AlipayTradeRefundContentBuilder.cs",
+      "Line": 26,
+      "Text": "\u5728\u6B64\u5904\u6DFB\u52A0\u6784\u9020\u51FD\u6570\u903B\u8F91",
+      "Context": "        public AlipayTradeRefundContentBuilder()\r\n        {\r\n            //\r\n            // TODO: \u5728\u6B64\u5904\u6DFB\u52A0\u6784\u9020\u51FD\u6570\u903B\u8F91\r\n            //\r\n        }\r\n",
+      "StartLine": 23,
+      "EndLine": 29
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "Alipay.AopSdk.Core\\Model\\ExtendParams.cs",
+      "Line": 14,
+      "Text": "\u5728\u6B64\u5904\u6DFB\u52A0\u6784\u9020\u51FD\u6570\u903B\u8F91",
+      "Context": "        public ExtendParams()\r\n        {\r\n            //\r\n            // TODO: \u5728\u6B64\u5904\u6DFB\u52A0\u6784\u9020\u51FD\u6570\u903B\u8F91\r\n            //\r\n        }\r\n    }",
+      "StartLine": 11,
+      "EndLine": 17
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "Alipay.AopSdk.Core\\Model\\GoodsInfo.cs",
+      "Line": 24,
+      "Text": "\u5728\u6B64\u5904\u6DFB\u52A0\u6784\u9020\u51FD\u6570\u903B\u8F91",
+      "Context": "        public GoodsInfo()\r\n        {\r\n            //\r\n            // TODO: \u5728\u6B64\u5904\u6DFB\u52A0\u6784\u9020\u51FD\u6570\u903B\u8F91\r\n            //\r\n        }\r\n    }",
+      "StartLine": 21,
+      "EndLine": 27
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "Alipay.AopSdk.Core\\Model\\TradeInfo.cs",
+      "Line": 18,
+      "Text": "\u5728\u6B64\u5904\u6DFB\u52A0\u6784\u9020\u51FD\u6570\u903B\u8F91",
+      "Context": "        public TradeInfo()\r\n        {\r\n            //\r\n            // TODO: \u5728\u6B64\u5904\u6DFB\u52A0\u6784\u9020\u51FD\u6570\u903B\u8F91\r\n            //\r\n        }\r\n    }",
+      "StartLine": 15,
+      "EndLine": 21
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "Alipay.AopSdk.Core\\Parser\\AopJsonParser.cs",
+      "Line": 87,
+      "Text": "\u89E3\u5BC6\u903B\u8F91",
+      "Context": "\t\t\tvar bodyIndexContent = body.Substring(0, item.startIndex);\r\n\t\t\tvar bodyEndexContent = body.Substring(item.endIndex);\r\n\r\n\t\t\t//TODO \u89E3\u5BC6\u903B\u8F91\r\n\t\t\tvar bizContent = AlipayEncrypt.AesDencrypt(encryptKey, item.encryptContent, charset);\r\n\r\n\t\t\treturn bodyIndexContent \u002B bizContent \u002B bodyEndexContent;",
+      "StartLine": 84,
+      "EndLine": 90
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "Alipay.AopSdk.Core\\Parser\\AopJsonReader.cs",
+      "Line": 79,
+      "Text": "not support yet",
+      "Context": "\t\t\t\t\t}\r\n\t\t\t\t\telse if (typeof(IList).IsAssignableFrom(item.GetType())) // list/array\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t// TODO not support yet\r\n\t\t\t\t\t}\r\n\t\t\t\t\telse if (typeof(long).IsAssignableFrom(type))\r\n\t\t\t\t\t{",
+      "StartLine": 76,
+      "EndLine": 82
+    }
+  ]
+}

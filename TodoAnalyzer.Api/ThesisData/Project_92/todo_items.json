@@ -1,0 +1,195 @@
+{
+  "Project": "wiz0u/WTelegramClient",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "src\\TL.Schema.cs",
+      "Line": 542,
+      "Text": "\u0022\u003Etodo list \u00BB\u003C/a\u003E.\t\t\u003Cpara\u003ESee \u003Ca href=\u0022https://corefork.telegram.org/constructor/inputMediaTodo\u0022/\u003E\u003C/para\u003E\u003C/summary\u003E",
+      "Context": "\t\t\thas_payload = 0x1,\r\n\t\t}\r\n\t}\r\n\t/// \u003Csummary\u003ECreates a \u003Ca href=\u0022https://corefork.telegram.org/api/todo\u0022\u003Etodo list \u00BB\u003C/a\u003E.\t\t\u003Cpara\u003ESee \u003Ca href=\u0022https://corefork.telegram.org/constructor/inputMediaTodo\u0022/\u003E\u003C/para\u003E\u003C/summary\u003E\r\n\t[TLDef(0x9FC55FDE)]\r\n\tpublic sealed partial class InputMediaTodo : InputMedia\r\n\t{",
+      "StartLine": 539,
+      "EndLine": 545
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "src\\TL.Schema.cs",
+      "Line": 546,
+      "Text": "list.\u003C/summary\u003E",
+      "Context": "\t[TLDef(0x9FC55FDE)]\r\n\tpublic sealed partial class InputMediaTodo : InputMedia\r\n\t{\r\n\t\t/// \u003Csummary\u003EThe todo list.\u003C/summary\u003E\r\n\t\tpublic TodoList todo;\r\n\t}\r\n\t/// \u003Csummary\u003EDice game media.\t\t\u003Cpara\u003ESee \u003Ca href=\u0022https://corefork.telegram.org/constructor/inputMediaStakeDice\u0022/\u003E\u003C/para\u003E\u003C/summary\u003E",
+      "StartLine": 543,
+      "EndLine": 549
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "src\\TL.Schema.cs",
+      "Line": 2579,
+      "Text": "\u0022\u003Etodo list \u00BB\u003C/a\u003E.\t\t\u003Cpara\u003ESee \u003Ca href=\u0022https://corefork.telegram.org/constructor/messageMediaToDo\u0022/\u003E\u003C/para\u003E\u003C/summary\u003E",
+      "Context": "\t\t/// \u003Csummary\u003EEither the paid-for media, or super low resolution media previews if the media wasn\u0027t purchased yet, \u003Ca href=\u0022https://corefork.telegram.org/api/paid-media#viewing-paid-media\u0022\u003Esee here \u00BB\u003C/a\u003E for more info.\u003C/summary\u003E\r\n\t\tpublic MessageExtendedMediaBase[] extended_media;\r\n\t}\r\n\t/// \u003Csummary\u003ERepresents a \u003Ca href=\u0022https://corefork.telegram.org/api/todo\u0022\u003Etodo list \u00BB\u003C/a\u003E.\t\t\u003Cpara\u003ESee \u003Ca href=\u0022https://corefork.telegram.org/constructor/messageMediaToDo\u0022/\u003E\u003C/para\u003E\u003C/summary\u003E\r\n\t[TLDef(0x8A53B014)]\r\n\tpublic sealed partial class MessageMediaToDo : MessageMedia\r\n\t{",
+      "StartLine": 2576,
+      "EndLine": 2582
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "src\\TL.Schema.cs",
+      "Line": 2585,
+      "Text": "list.\u003C/summary\u003E",
+      "Context": "\t{\r\n\t\t/// \u003Csummary\u003EExtra bits of information, use \u003Cc\u003Eflags.HasFlag(...)\u003C/c\u003E to test for those\u003C/summary\u003E\r\n\t\tpublic Flags flags;\r\n\t\t/// \u003Csummary\u003EThe todo list.\u003C/summary\u003E\r\n\t\tpublic TodoList todo;\r\n\t\t/// \u003Csummary\u003ECompleted items.\u003C/summary\u003E\r\n\t\t[IfFlag(0)] public TodoCompletion[] completions;",
+      "StartLine": 2582,
+      "EndLine": 2588
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "src\\TL.Schema.cs",
+      "Line": 3383,
+      "Text": "\u0022\u003Etodo list \u00BB\u003C/a\u003E.\t\t\u003Cpara\u003ESee \u003Ca href=\u0022https://corefork.telegram.org/constructor/messageActionTodoCompletions\u0022/\u003E\u003C/para\u003E\u003C/summary\u003E",
+      "Context": "\t\t\tvideo = 0x10,\r\n\t\t}\r\n\t}\r\n\t/// \u003Csummary\u003EItems were marked as completed or not completed in a \u003Ca href=\u0022https://corefork.telegram.org/api/todo\u0022\u003Etodo list \u00BB\u003C/a\u003E.\t\t\u003Cpara\u003ESee \u003Ca href=\u0022https://corefork.telegram.org/constructor/messageActionTodoCompletions\u0022/\u003E\u003C/para\u003E\u003C/summary\u003E\r\n\t[TLDef(0xCC7C5C89)]\r\n\tpublic sealed partial class MessageActionTodoCompletions : MessageAction\r\n\t{",
+      "StartLine": 3380,
+      "EndLine": 3386
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "src\\TL.Schema.cs",
+      "Line": 3392,
+      "Text": "\u0022\u003Etodo list \u00BB\u003C/a\u003E.\t\t\u003Cpara\u003ESee \u003Ca href=\u0022https://corefork.telegram.org/constructor/messageActionTodoAppendTasks\u0022/\u003E\u003C/para\u003E\u003C/summary\u003E",
+      "Context": "\t\t/// \u003Csummary\u003EItems marked as not completed.\u003C/summary\u003E\r\n\t\tpublic int[] incompleted;\r\n\t}\r\n\t/// \u003Csummary\u003EItems were appended to the \u003Ca href=\u0022https://corefork.telegram.org/api/todo\u0022\u003Etodo list \u00BB\u003C/a\u003E.\t\t\u003Cpara\u003ESee \u003Ca href=\u0022https://corefork.telegram.org/constructor/messageActionTodoAppendTasks\u0022/\u003E\u003C/para\u003E\u003C/summary\u003E\r\n\t[TLDef(0xC7EDBC83)]\r\n\tpublic sealed partial class MessageActionTodoAppendTasks : MessageAction\r\n\t{",
+      "StartLine": 3389,
+      "EndLine": 3395
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "src\\TL.Schema.cs",
+      "Line": 16253,
+      "Text": "\u0022\u003Etodo list \u00BB\u003C/a\u003E.\u003C/summary\u003E",
+      "Context": "\t\t[IfFlag(7)] public MessageEntity[] quote_entities;\r\n\t\t/// \u003Csummary\u003EOffset of the message \u003Cc\u003Equote_text\u003C/c\u003E within the original message (in \u003Ca href=\u0022https://corefork.telegram.org/api/entities#entity-length\u0022\u003EUTF-16 code units\u003C/a\u003E).\u003C/summary\u003E\r\n\t\t[IfFlag(10)] public int quote_offset;\r\n\t\t/// \u003Csummary\u003ECan be set to reply to the specified item of a \u003Ca href=\u0022https://corefork.telegram.org/api/todo\u0022\u003Etodo list \u00BB\u003C/a\u003E.\u003C/summary\u003E\r\n\t\t[IfFlag(11)] public int todo_item_id;\r\n\t\t/// \u003Csummary\u003EIf the message is a \u003Ca href=\u0022https://corefork.telegram.org/api/poll#replying-to-poll-options\u0022\u003Ereply to a specific poll answer option \u00BB\u003C/a\u003E, the \u003Cc\u003Eoption\u003C/c\u003E bytes of the answer the reply is directed at.\u003C/summary\u003E\r\n\t\t[IfFlag(12)] public string poll_option;",
+      "StartLine": 16250,
+      "EndLine": 16256
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "src\\TL.Schema.cs",
+      "Line": 19288,
+      "Text": "\u0022\u003Etodo list \u00BB\u003C/a\u003E.\u003C/summary\u003E",
+      "Context": "\t\t[IfFlag(4)] public int quote_offset;\r\n\t\t/// \u003Csummary\u003EMust be set to the ID of the topic when replying to a message within a \u003Ca href=\u0022https://corefork.telegram.org/api/monoforum\u0022\u003Emonoforum topic\u003C/a\u003E.\u003C/summary\u003E\r\n\t\t[IfFlag(5)] public InputPeer monoforum_peer_id;\r\n\t\t/// \u003Csummary\u003ECan be set to reply to the specified item of a \u003Ca href=\u0022https://corefork.telegram.org/api/todo\u0022\u003Etodo list \u00BB\u003C/a\u003E.\u003C/summary\u003E\r\n\t\t[IfFlag(6)] public int todo_item_id;\r\n\t\t/// \u003Csummary\u003EIf set, sends the message as a \u003Ca href=\u0022https://corefork.telegram.org/api/poll#replying-to-poll-options\u0022\u003Ereply to a specific poll answer option \u00BB\u003C/a\u003E, containing the \u003Cc\u003Eoption\u003C/c\u003E bytes of the desired answer.\u003C/summary\u003E\r\n\t\t[IfFlag(7)] public string poll_option;",
+      "StartLine": 19285,
+      "EndLine": 19291
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "src\\TL.Schema.cs",
+      "Line": 22781,
+      "Text": "\u0022\u003Etodo list \u00BB\u003C/a\u003E.\t\t\u003Cpara\u003ESee \u003Ca href=\u0022https://corefork.telegram.org/constructor/todoItem\u0022/\u003E\u003C/para\u003E\u003C/summary\u003E",
+      "Context": "\t\tpublic string url;\r\n\t}\r\n\r\n\t/// \u003Csummary\u003EAn item of a \u003Ca href=\u0022https://corefork.telegram.org/api/todo\u0022\u003Etodo list \u00BB\u003C/a\u003E.\t\t\u003Cpara\u003ESee \u003Ca href=\u0022https://corefork.telegram.org/constructor/todoItem\u0022/\u003E\u003C/para\u003E\u003C/summary\u003E\r\n\t[TLDef(0xCBA9A52F)]\r\n\tpublic sealed partial class TodoItem : IObject\r\n\t{",
+      "StartLine": 22778,
+      "EndLine": 22784
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "src\\TL.Schema.cs",
+      "Line": 22787,
+      "Text": "-item-length-max\u0022\u003Etodo_item_length_max \u00BB\u003C/a\u003E.\u003C/summary\u003E",
+      "Context": "\t{\r\n\t\t/// \u003Csummary\u003EID of the item, a positive (non-zero) integer unique within the current list.\u003C/summary\u003E\r\n\t\tpublic int id;\r\n\t\t/// \u003Csummary\u003EText of the item, maximum length equal to \u003Ca href=\u0022https://corefork.telegram.org/api/config#todo-item-length-max\u0022\u003Etodo_item_length_max \u00BB\u003C/a\u003E.\u003C/summary\u003E\r\n\t\tpublic TextWithEntities title;\r\n\t}\r\n",
+      "StartLine": 22784,
+      "EndLine": 22790
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "src\\TL.Schema.cs",
+      "Line": 22791,
+      "Text": "\u0022\u003Etodo list \u00BB\u003C/a\u003E.\t\t\u003Cpara\u003ESee \u003Ca href=\u0022https://corefork.telegram.org/constructor/todoList\u0022/\u003E\u003C/para\u003E\u003C/summary\u003E",
+      "Context": "\t\tpublic TextWithEntities title;\r\n\t}\r\n\r\n\t/// \u003Csummary\u003ERepresents a \u003Ca href=\u0022https://corefork.telegram.org/api/todo\u0022\u003Etodo list \u00BB\u003C/a\u003E.\t\t\u003Cpara\u003ESee \u003Ca href=\u0022https://corefork.telegram.org/constructor/todoList\u0022/\u003E\u003C/para\u003E\u003C/summary\u003E\r\n\t[TLDef(0x49B92A26)]\r\n\tpublic sealed partial class TodoList : IObject\r\n\t{",
+      "StartLine": 22788,
+      "EndLine": 22794
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "src\\TL.Schema.cs",
+      "Line": 22797,
+      "Text": "list, maximum length equal to \u003Ca href=\u0022https://corefork.telegram.org/api/config#todo-title-length-max\u0022\u003Etodo_title_length_max \u00BB\u003C/a\u003E.\u003C/summary\u003E",
+      "Context": "\t{\r\n\t\t/// \u003Csummary\u003EExtra bits of information, use \u003Cc\u003Eflags.HasFlag(...)\u003C/c\u003E to test for those\u003C/summary\u003E\r\n\t\tpublic Flags flags;\r\n\t\t/// \u003Csummary\u003ETitle of the todo list, maximum length equal to \u003Ca href=\u0022https://corefork.telegram.org/api/config#todo-title-length-max\u0022\u003Etodo_title_length_max \u00BB\u003C/a\u003E.\u003C/summary\u003E\r\n\t\tpublic TextWithEntities title;\r\n\t\t/// \u003Csummary\u003EItems of the list.\u003C/summary\u003E\r\n\t\tpublic TodoItem[] list;",
+      "StartLine": 22794,
+      "EndLine": 22800
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "src\\TL.Schema.cs",
+      "Line": 22811,
+      "Text": "\u0022\u003Etodo list \u00BB\u003C/a\u003E item.\t\t\u003Cpara\u003ESee \u003Ca href=\u0022https://corefork.telegram.org/constructor/todoCompletion\u0022/\u003E\u003C/para\u003E\u003C/summary\u003E",
+      "Context": "\t\t}\r\n\t}\r\n\r\n\t/// \u003Csummary\u003EA completed \u003Ca href=\u0022https://corefork.telegram.org/api/todo\u0022\u003Etodo list \u00BB\u003C/a\u003E item.\t\t\u003Cpara\u003ESee \u003Ca href=\u0022https://corefork.telegram.org/constructor/todoCompletion\u0022/\u003E\u003C/para\u003E\u003C/summary\u003E\r\n\t[TLDef(0x221BB5E4)]\r\n\tpublic sealed partial class TodoCompletion : IObject\r\n\t{",
+      "StartLine": 22808,
+      "EndLine": 22814
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "src\\TL.SchemaFuncs.cs",
+      "Line": 4846,
+      "Text": "\u0022\u003Etodo list \u00BB\u003C/a\u003E as completed or not completed.\t\t\u003Cpara\u003ESee \u003Ca href=\u0022https://corefork.telegram.org/method/messages.toggleTodoCompleted\u0022/\u003E\u003C/para\u003E\t\t\u003Cpara\u003EPossible \u003Csee cref=\u0022RpcException\u0022/\u003E codes: 400 (\u003Ca href=\u0022https://corefork.telegram.org/method/messages.toggleTodoCompleted#possible-errors\u0022\u003Edetails\u003C/a\u003E)\u003C/para\u003E\u003C/summary\u003E",
+      "Context": "\t\t\t\tmax_id = max_id,\r\n\t\t\t});\r\n\r\n\t\t/// \u003Csummary\u003EMark one or more items of a \u003Ca href=\u0022https://corefork.telegram.org/api/todo\u0022\u003Etodo list \u00BB\u003C/a\u003E as completed or not completed.\t\t\u003Cpara\u003ESee \u003Ca href=\u0022https://corefork.telegram.org/method/messages.toggleTodoCompleted\u0022/\u003E\u003C/para\u003E\t\t\u003Cpara\u003EPossible \u003Csee cref=\u0022RpcException\u0022/\u003E codes: 400 (\u003Ca href=\u0022https://corefork.telegram.org/method/messages.toggleTodoCompleted#possible-errors\u0022\u003Edetails\u003C/a\u003E)\u003C/para\u003E\u003C/summary\u003E\r\n\t\t/// \u003Cparam name=\u0022peer\u0022\u003EPeer where the todo list was posted.\u003C/param\u003E\r\n\t\t/// \u003Cparam name=\u0022msg_id\u0022\u003EID of the message with the todo list.\u003C/param\u003E\r\n\t\t/// \u003Cparam name=\u0022completed\u0022\u003EItems to mark as completed.\u003C/param\u003E",
+      "StartLine": 4843,
+      "EndLine": 4849
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "src\\TL.SchemaFuncs.cs",
+      "Line": 4847,
+      "Text": "list was posted.\u003C/param\u003E",
+      "Context": "\t\t\t});\r\n\r\n\t\t/// \u003Csummary\u003EMark one or more items of a \u003Ca href=\u0022https://corefork.telegram.org/api/todo\u0022\u003Etodo list \u00BB\u003C/a\u003E as completed or not completed.\t\t\u003Cpara\u003ESee \u003Ca href=\u0022https://corefork.telegram.org/method/messages.toggleTodoCompleted\u0022/\u003E\u003C/para\u003E\t\t\u003Cpara\u003EPossible \u003Csee cref=\u0022RpcException\u0022/\u003E codes: 400 (\u003Ca href=\u0022https://corefork.telegram.org/method/messages.toggleTodoCompleted#possible-errors\u0022\u003Edetails\u003C/a\u003E)\u003C/para\u003E\u003C/summary\u003E\r\n\t\t/// \u003Cparam name=\u0022peer\u0022\u003EPeer where the todo list was posted.\u003C/param\u003E\r\n\t\t/// \u003Cparam name=\u0022msg_id\u0022\u003EID of the message with the todo list.\u003C/param\u003E\r\n\t\t/// \u003Cparam name=\u0022completed\u0022\u003EItems to mark as completed.\u003C/param\u003E\r\n\t\t/// \u003Cparam name=\u0022incompleted\u0022\u003EItems to mark as not completed.\u003C/param\u003E",
+      "StartLine": 4844,
+      "EndLine": 4850
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "src\\TL.SchemaFuncs.cs",
+      "Line": 4848,
+      "Text": "list.\u003C/param\u003E",
+      "Context": "\r\n\t\t/// \u003Csummary\u003EMark one or more items of a \u003Ca href=\u0022https://corefork.telegram.org/api/todo\u0022\u003Etodo list \u00BB\u003C/a\u003E as completed or not completed.\t\t\u003Cpara\u003ESee \u003Ca href=\u0022https://corefork.telegram.org/method/messages.toggleTodoCompleted\u0022/\u003E\u003C/para\u003E\t\t\u003Cpara\u003EPossible \u003Csee cref=\u0022RpcException\u0022/\u003E codes: 400 (\u003Ca href=\u0022https://corefork.telegram.org/method/messages.toggleTodoCompleted#possible-errors\u0022\u003Edetails\u003C/a\u003E)\u003C/para\u003E\u003C/summary\u003E\r\n\t\t/// \u003Cparam name=\u0022peer\u0022\u003EPeer where the todo list was posted.\u003C/param\u003E\r\n\t\t/// \u003Cparam name=\u0022msg_id\u0022\u003EID of the message with the todo list.\u003C/param\u003E\r\n\t\t/// \u003Cparam name=\u0022completed\u0022\u003EItems to mark as completed.\u003C/param\u003E\r\n\t\t/// \u003Cparam name=\u0022incompleted\u0022\u003EItems to mark as not completed.\u003C/param\u003E\r\n\t\tpublic static Task\u003CUpdatesBase\u003E Messages_ToggleTodoCompleted(this Client client, InputPeer peer, int msg_id, int[] completed, params int[] incompleted)",
+      "StartLine": 4845,
+      "EndLine": 4851
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "src\\TL.SchemaFuncs.cs",
+      "Line": 4860,
+      "Text": "\u0022\u003Etodo list \u00BB\u003C/a\u003E.\t\t\u003Cpara\u003ESee \u003Ca href=\u0022https://corefork.telegram.org/method/messages.appendTodoList\u0022/\u003E\u003C/para\u003E\t\t\u003Cpara\u003EPossible \u003Csee cref=\u0022RpcException\u0022/\u003E codes: 400 (\u003Ca href=\u0022https://corefork.telegram.org/method/messages.appendTodoList#possible-errors\u0022\u003Edetails\u003C/a\u003E)\u003C/para\u003E\u003C/summary\u003E",
+      "Context": "\t\t\t\tincompleted = incompleted,\r\n\t\t\t});\r\n\r\n\t\t/// \u003Csummary\u003EAppends one or more items to a \u003Ca href=\u0022https://corefork.telegram.org/api/todo\u0022\u003Etodo list \u00BB\u003C/a\u003E.\t\t\u003Cpara\u003ESee \u003Ca href=\u0022https://corefork.telegram.org/method/messages.appendTodoList\u0022/\u003E\u003C/para\u003E\t\t\u003Cpara\u003EPossible \u003Csee cref=\u0022RpcException\u0022/\u003E codes: 400 (\u003Ca href=\u0022https://corefork.telegram.org/method/messages.appendTodoList#possible-errors\u0022\u003Edetails\u003C/a\u003E)\u003C/para\u003E\u003C/summary\u003E\r\n\t\t/// \u003Cparam name=\u0022peer\u0022\u003EPeer where the todo list was posted.\u003C/param\u003E\r\n\t\t/// \u003Cparam name=\u0022msg_id\u0022\u003EID of the message with the todo list.\u003C/param\u003E\r\n\t\t/// \u003Cparam name=\u0022list\u0022\u003EItems to append.\u003C/param\u003E",
+      "StartLine": 4857,
+      "EndLine": 4863
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "src\\TL.SchemaFuncs.cs",
+      "Line": 4861,
+      "Text": "list was posted.\u003C/param\u003E",
+      "Context": "\t\t\t});\r\n\r\n\t\t/// \u003Csummary\u003EAppends one or more items to a \u003Ca href=\u0022https://corefork.telegram.org/api/todo\u0022\u003Etodo list \u00BB\u003C/a\u003E.\t\t\u003Cpara\u003ESee \u003Ca href=\u0022https://corefork.telegram.org/method/messages.appendTodoList\u0022/\u003E\u003C/para\u003E\t\t\u003Cpara\u003EPossible \u003Csee cref=\u0022RpcException\u0022/\u003E codes: 400 (\u003Ca href=\u0022https://corefork.telegram.org/method/messages.appendTodoList#possible-errors\u0022\u003Edetails\u003C/a\u003E)\u003C/para\u003E\u003C/summary\u003E\r\n\t\t/// \u003Cparam name=\u0022peer\u0022\u003EPeer where the todo list was posted.\u003C/param\u003E\r\n\t\t/// \u003Cparam name=\u0022msg_id\u0022\u003EID of the message with the todo list.\u003C/param\u003E\r\n\t\t/// \u003Cparam name=\u0022list\u0022\u003EItems to append.\u003C/param\u003E\r\n\t\tpublic static Task\u003CUpdatesBase\u003E Messages_AppendTodoList(this Client client, InputPeer peer, int msg_id, params TodoItem[] list)",
+      "StartLine": 4858,
+      "EndLine": 4864
+    },
+    {
+      "Id": 19,
+      "Type": "TODO",
+      "File": "src\\TL.SchemaFuncs.cs",
+      "Line": 4862,
+      "Text": "list.\u003C/param\u003E",
+      "Context": "\r\n\t\t/// \u003Csummary\u003EAppends one or more items to a \u003Ca href=\u0022https://corefork.telegram.org/api/todo\u0022\u003Etodo list \u00BB\u003C/a\u003E.\t\t\u003Cpara\u003ESee \u003Ca href=\u0022https://corefork.telegram.org/method/messages.appendTodoList\u0022/\u003E\u003C/para\u003E\t\t\u003Cpara\u003EPossible \u003Csee cref=\u0022RpcException\u0022/\u003E codes: 400 (\u003Ca href=\u0022https://corefork.telegram.org/method/messages.appendTodoList#possible-errors\u0022\u003Edetails\u003C/a\u003E)\u003C/para\u003E\u003C/summary\u003E\r\n\t\t/// \u003Cparam name=\u0022peer\u0022\u003EPeer where the todo list was posted.\u003C/param\u003E\r\n\t\t/// \u003Cparam name=\u0022msg_id\u0022\u003EID of the message with the todo list.\u003C/param\u003E\r\n\t\t/// \u003Cparam name=\u0022list\u0022\u003EItems to append.\u003C/param\u003E\r\n\t\tpublic static Task\u003CUpdatesBase\u003E Messages_AppendTodoList(this Client client, InputPeer peer, int msg_id, params TodoItem[] list)\r\n\t\t\t=\u003E client.Invoke(new Messages_AppendTodoList",
+      "StartLine": 4859,
+      "EndLine": 4865
+    }
+  ]
+}

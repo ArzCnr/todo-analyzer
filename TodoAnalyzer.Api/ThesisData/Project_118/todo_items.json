@@ -1,0 +1,115 @@
+{
+  "Project": "xeno131747/unreal-engine-archive-explorer",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "unreal-engine-archive-explorer\\Creator\\CreatorPackage.cs",
+      "Line": 36,
+      "Text": "convert to a type based system",
+      "Context": "    [MethodImpl(MethodImplOptions.AggressiveInlining)]\r\n    public bool TryConstructCreator([MaybeNullWhen(false)] out UCreator creator)\r\n    {\r\n        // TODO: convert to a type based system\r\n        switch (_exportType)\r\n        {\r\n            // Fortnite",
+      "StartLine": 33,
+      "EndLine": 39
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "unreal-engine-archive-explorer\\ViewModels\\ApplicationViewModel.cs",
+      "Line": 246,
+      "Text": "refactor after release, select updated keys only",
+      "Context": "        CUE4Parse.ClearProvider();\r\n        await ApplicationService.ThreadWorkerView.Begin(cancellationToken =\u003E\r\n        {\r\n            // TODO: refactor after release, select updated keys only\r\n            var aes = AesManager.AesKeys.Select(x =\u003E\r\n            {\r\n                cancellationToken.ThrowIfCancellationRequested(); // cancel if needed",
+      "StartLine": 243,
+      "EndLine": 249
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "unreal-engine-archive-explorer\\ViewModels\\CUE4ParseViewModel.cs",
+      "Line": 948,
+      "Text": "CSCore.MediaFoundation.MediaFoundationException The byte stream type of the given URL is unsupported. case \u0022aif\u0022:",
+      "Context": "            case \u0022wav\u0022:\r\n            case \u0022WAV\u0022:\r\n            case \u0022ogg\u0022:\r\n                // todo: CSCore.MediaFoundation.MediaFoundationException The byte stream type of the given URL is unsupported. case \u0022aif\u0022:\r\n            {\r\n                var data = Provider.SaveAsset(entry);\r\n                SaveAndPlaySound(cancellationToken, entry.PathWithoutExtension, entry.Extension, data, saveAudio, updateUi);",
+      "StartLine": 945,
+      "EndLine": 951
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "unreal-engine-archive-explorer\\ViewModels\\CUE4ParseViewModel.cs",
+      "Line": 1826,
+      "Text": "",
+      "Context": "        if (!updateUi)\r\n            return;\r\n\r\n        // TODO\r\n        // since we are currently in a thread, the audio player\u0027s lifetime (memory-wise) will keep the current thread up and running until unreal-engine-archive-explorer itself closes\r\n        // the solution would be to kill the current thread at this line and then open the audio player without \u0022Application.Current.Dispatcher.Invoke\u0022\r\n        // but the ThreadWorkerViewModel is an idiot and doesn\u0027t understand we want to kill the current thread inside the current thread and continue the code",
+      "StartLine": 1823,
+      "EndLine": 1829
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "unreal-engine-archive-explorer\\ViewModels\\GameFileViewModel.cs",
+      "Line": 220,
+      "Text": "cache and reuse packages",
+      "Context": "\r\n        return Task.Run(() =\u003E\r\n        {\r\n            // TODO: cache and reuse packages\r\n            var pkg = _applicationView.CUE4Parse?.Provider.LoadPackage(Asset);\r\n            if (pkg is null)\r\n                throw new InvalidOperationException($\u0022Failed to load {Asset.Path} as UE package.\u0022);",
+      "StartLine": 217,
+      "EndLine": 223
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "unreal-engine-archive-explorer\\ViewModels\\GameFileViewModel.cs",
+      "Line": 271,
+      "Text": "Add support",
+      "Context": "                UHoudiniStaticMesh =\u003E (EAssetCategory.StaticMesh, EBulkType.Meshes),\r\n                USkeletalMesh =\u003E (EAssetCategory.SkeletalMesh, EBulkType.Meshes),\r\n                UChaosClothAsset =\u003E (EAssetCategory.ChaosClothAsset, EBulkType.Meshes),\r\n                UCustomizableObject =\u003E (EAssetCategory.CustomizableObject, EBulkType.None), // TODO: Add support\r\n                UNaniteDisplacedMesh =\u003E (EAssetCategory.NaniteDisplacedMesh, EBulkType.None),\r\n                UGeometryCollection =\u003E (EAssetCategory.GeometryCollection, EBulkType.Meshes),\r\n                UGroomAsset =\u003E (EAssetCategory.GroomAsset, EBulkType.Meshes), // TODO: Add full support",
+      "StartLine": 268,
+      "EndLine": 274
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "unreal-engine-archive-explorer\\ViewModels\\GameFileViewModel.cs",
+      "Line": 274,
+      "Text": "Add full support",
+      "Context": "                UCustomizableObject =\u003E (EAssetCategory.CustomizableObject, EBulkType.None), // TODO: Add support\r\n                UNaniteDisplacedMesh =\u003E (EAssetCategory.NaniteDisplacedMesh, EBulkType.None),\r\n                UGeometryCollection =\u003E (EAssetCategory.GeometryCollection, EBulkType.Meshes),\r\n                UGroomAsset =\u003E (EAssetCategory.GroomAsset, EBulkType.Meshes), // TODO: Add full support\r\n                UGroomBindingAsset =\u003E (EAssetCategory.GroomAsset, EBulkType.None), // TODO: Add support\r\n\r\n                UHoudiniAsset =\u003E (EAssetCategory.Data, EBulkType.None),",
+      "StartLine": 271,
+      "EndLine": 277
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "unreal-engine-archive-explorer\\ViewModels\\GameFileViewModel.cs",
+      "Line": 275,
+      "Text": "Add support",
+      "Context": "                UNaniteDisplacedMesh =\u003E (EAssetCategory.NaniteDisplacedMesh, EBulkType.None),\r\n                UGeometryCollection =\u003E (EAssetCategory.GeometryCollection, EBulkType.Meshes),\r\n                UGroomAsset =\u003E (EAssetCategory.GroomAsset, EBulkType.Meshes), // TODO: Add full support\r\n                UGroomBindingAsset =\u003E (EAssetCategory.GroomAsset, EBulkType.None), // TODO: Add support\r\n\r\n                UHoudiniAsset =\u003E (EAssetCategory.Data, EBulkType.None),\r\n",
+      "StartLine": 272,
+      "EndLine": 278
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "unreal-engine-archive-explorer\\Views\\Resources\\Converters\\GameFileMeetsConditionConverter.cs",
+      "Line": 13,
+      "Text": "migrate legacy view models to use GameFileViewModel instead of GameFile, then remove this converter",
+      "Context": "namespace unreal-engine-archive-explorer.Views.Resources.Converters;\r\n\r\n/// \u003Csummary\u003E\r\n/// TODO: migrate legacy view models to use GameFileViewModel instead of GameFile, then remove this converter\r\n/// for example \u003Csee cref=\u0022TabItem\u0022/\u003E or \u003Csee cref=\u0022SearchViewModel\u0022/\u003E\r\n/// \u003C/summary\u003E\r\npublic class GameFileMeetsConditionConverter : IValueConverter",
+      "StartLine": 10,
+      "EndLine": 16
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "unreal-engine-archive-explorer\\Views\\Resources\\Controls\\Aup\\CustomCodecFactory.cs",
+      "Line": 24,
+      "Text": "add MSADPCM, OPUS, WEM decoders",
+      "Context": "    private readonly Dictionary\u003Cstring, CodecFactoryEntry\u003E _codecs;\r\n\r\n    /// \u003Csummary\u003E\r\n    /// TODO add MSADPCM, OPUS, WEM decoders\r\n    /// \u003C/summary\u003E\r\n    public CustomCodecFactory()\r\n    {",
+      "StartLine": 21,
+      "EndLine": 27
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "unreal-engine-archive-explorer\\Views\\Resources\\Controls\\Rtb\\CustomRichTextBox.cs",
+      "Line": 33,
+      "Text": "source of truth for logs should be Serilog",
+      "Context": "\r\n/// \u003Csummary\u003E\r\n/// this whole thing needs a refactor\r\n/// TODO: source of truth for logs should be Serilog\r\n/// a custom sink to reroute some of these logs to the UI\r\n/// the ui should be an ObservableCollection of things\r\n/// the things displayed in ListBox (virtualized) should use a custom template",
+      "StartLine": 30,
+      "EndLine": 36
+    }
+  ]
+}

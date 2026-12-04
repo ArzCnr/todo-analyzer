@@ -1,0 +1,435 @@
+{
+  "Project": "kee-org/keepassrpc",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "KeePassRPC\\KeePassRPCExt.cs",
+      "Line": 380,
+      "Text": "After migration to config v2 we won\u0027t need to rely on this form item being available for our tab to work correctly.",
+      "Context": "                    return;\r\n                mainTabControl = cs[0] as TabControl;\r\n\r\n                //TODO: After migration to config v2 we won\u0027t need to rely on this form item being available for our tab to work correctly.\r\n                Control[] cs2 = form.Controls.Find(\u0022m_lvStrings\u0022, true);\r\n                if (cs2.Length == 0)\r\n                    return;",
+      "StartLine": 377,
+      "EndLine": 383
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "KeePassRPC\\KeePassRPCExt.cs",
+      "Line": 723,
+      "Text": "Remove DPIScaledToolStripMenuItem after 2023 if no DPI regressions found",
+      "Context": "            // Provide a menu item for the main location(s)\r\n            if (t == PluginMenuType.Main)\r\n            {\r\n                //TODO: Remove DPIScaledToolStripMenuItem after 2023 if no DPI regressions found \r\n                //ToolStripMenuItem tsmi = new DPIScaledToolStripMenuItem(\u0022KeePassRPC (Kee) Options...\u0022);\r\n                ToolStripMenuItem tsmi = new ToolStripMenuItem(\u0022KeePassRPC (Kee) Options...\u0022);\r\n                tsmi.Image = Resources.KPRPC64;",
+      "StartLine": 720,
+      "EndLine": 726
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "KeePassRPC\\KeePassRPCService.cs",
+      "Line": 60,
+      "Text": "find out z-index of firefox and push keepass just behind it rather than right to the back",
+      "Context": "\r\n        private void PromptUserToOpenDb(IOConnectionInfo ioci, bool returnFocus)\r\n        {\r\n            //TODO: find out z-index of firefox and push keepass just behind it rather than right to the back\r\n            //TODO: focus open DB dialog box if it\u0027s there\r\n\r\n            IntPtr ffWindow = IntPtr.Zero;",
+      "StartLine": 57,
+      "EndLine": 63
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "KeePassRPC\\KeePassRPCService.cs",
+      "Line": 61,
+      "Text": "focus open DB dialog box if it\u0027s there",
+      "Context": "        private void PromptUserToOpenDb(IOConnectionInfo ioci, bool returnFocus)\r\n        {\r\n            //TODO: find out z-index of firefox and push keepass just behind it rather than right to the back\r\n            //TODO: focus open DB dialog box if it\u0027s there\r\n\r\n            IntPtr ffWindow = IntPtr.Zero;\r\n            if (returnFocus) ffWindow = Native.GetForegroundWindowHandle();",
+      "StartLine": 58,
+      "EndLine": 64
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "KeePassRPC\\KeePassRPCService.cs",
+      "Line": 267,
+      "Text": "Need to verify this works OK with unusual circumstances like one DB open but others locked",
+      "Context": "            //\r\n            // We do this regardless of whether the DB is already open or locked\r\n            //\r\n            //TODO: Need to verify this works OK with unusual circumstances like one DB open but others locked\r\n            if (ioci != null)\r\n                foreach (PwDocument doc in _host.MainWindow.DocumentManager.Documents)\r\n                    if (doc.LockedIoc.Path == fileName ||",
+      "StartLine": 264,
+      "EndLine": 270
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "KeePassRPC\\Native.cs",
+      "Line": 489,
+      "Text": "can we find out the z-order somehow before we prompt for the master key?",
+      "Context": "        internal static void EnsureBackgroundWindow(IntPtr hWnd)\r\n        {\r\n            // all we really want to do is push it lower than whatever application called KeePassRPC but we don\u0027t know the z-order to use\r\n            //TODO: can we find out the z-order somehow before we prompt for the master key?\r\n            SetWindowPos((int)hWnd, HWND_BOTTOM, 0, 0, 0, 0, SWP_NOMOVE | SWP_NOSIZE | SWP_SHOWWINDOW);\r\n        }\r\n    }",
+      "StartLine": 486,
+      "EndLine": 492
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "KeePassRPC\\SRP.cs",
+      "Line": 108,
+      "Text": "I think this is an unnecessary check for the server-side",
+      "Context": "            // u = H(A,B)\r\n            BigInteger u = new BigInteger(Utils.Hash(Astr \u002B Bstr));\r\n\r\n            //TODO: I think this is an unnecessary check for the server-side\r\n            // and was probably erroneously used instead of the correct check\r\n            // for A % N != 0 above. Since the impact of leaving it here is\r\n            // going to be a very rare failure to authenticate rather than a",
+      "StartLine": 105,
+      "EndLine": 111
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "KeePassRPC\\Forms\\KeeFieldForm.cs",
+      "Line": 118,
+      "Text": "Review in 2024/25 to see if we can remove this restriction after the migration to config v2",
+      "Context": "                return;\r\n            }\r\n\r\n            //TODO: Review in 2024/25 to see if we can remove this restriction after the migration to config v2\r\n            if (textBox2.Visible \u0026\u0026 (textBox2.Text == \u0022{USERNAME}\u0022 || textBox2.Text == \u0022{PASSWORD}\u0022))\r\n            {\r\n                MessageBox.Show(this,",
+      "StartLine": 115,
+      "EndLine": 121
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "KeePassRPC\\Models\\Persistent\\EntryConfigv2.cs",
+      "Line": 26,
+      "Text": "implement once we no longer go via v1 constructor and normaliser for new configs",
+      "Context": "        public EntryConfigv2(MatchAccuracyMethod accuracyMethod)\r\n        {\r\n            throw new NotImplementedException();\r\n            //TODO: implement once we no longer go via v1 constructor and normaliser for new configs\r\n        }\r\n\r\n        /// \u003Csummary\u003E",
+      "StartLine": 23,
+      "EndLine": 29
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "Jayrock\\src\\Jayrock\\JsonRpc\\JsonRpcDispatcher.cs",
+      "Line": 175,
+      "Text": "Add async processing.",
+      "Context": "            WriteResponse(responseObject, response);\r\n        }\r\n\r\n        /* TODO: Add async processing.\r\n\r\n            IAsyncResult BeginProcess(JsonReader input, JsonWriter output, AsyncCallback callback, object asyncState);\r\n            void BeginProcess(IAsyncResult asyncResult); */",
+      "StartLine": 172,
+      "EndLine": 178
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "Jayrock\\src\\Jayrock\\JsonRpc\\JsonRpcDispatcher.cs",
+      "Line": 449,
+      "Text": "Imporve this lookup.",
+      "Context": "                                \r\n                while (reader.TokenClass != JsonTokenClass.EndObject)\r\n                {\r\n                    // TODO: Imporve this lookup.\r\n                    // FIXME: Does not work when argument is positional.\r\n                                    \r\n                    Type parameterType = AnyType.Value;",
+      "StartLine": 446,
+      "EndLine": 452
+    },
+    {
+      "Id": 12,
+      "Type": "FIXME",
+      "File": "Jayrock\\src\\Jayrock\\JsonRpc\\JsonRpcDispatcher.cs",
+      "Line": 450,
+      "Text": "Does not work when argument is positional.",
+      "Context": "                while (reader.TokenClass != JsonTokenClass.EndObject)\r\n                {\r\n                    // TODO: Imporve this lookup.\r\n                    // FIXME: Does not work when argument is positional.\r\n                                    \r\n                    Type parameterType = AnyType.Value;\r\n                    string name = reader.ReadMember();",
+      "StartLine": 447,
+      "EndLine": 453
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "Jayrock\\src\\Jayrock\\JsonRpc\\JsonRpcMethodAttribute.cs",
+      "Line": 96,
+      "Text": "Use a more specific exception type",
+      "Context": "            {\r\n                if (parameters.Length != 1)\r\n                {\r\n                    // TODO: Use a more specific exception type\r\n                    throw new Exception(string.Format(\r\n                        \u0022Methods using warped parameters must accept a single argument of the warped type whereas method {1} on {0} accepts {2}.\u0022,\r\n                        method.DeclaringType.FullName, method.Name, parameters.Length.ToString()));",
+      "StartLine": 93,
+      "EndLine": 99
+    },
+    {
+      "Id": 14,
+      "Type": "FIXME",
+      "File": "Jayrock\\src\\Jayrock\\JsonRpc\\JsonRpcServices.cs",
+      "Line": 110,
+      "Text": "Allow the context to be passed in.",
+      "Context": "                return result;\r\n            \r\n            JsonRecorder recorder = new JsonRecorder();\r\n            // FIXME: Allow the context to be passed in.\r\n            JsonConvert.Export(result, recorder);\r\n            return JsonConvert.Import(resultType, recorder.CreatePlayer());\r\n        }",
+      "StartLine": 107,
+      "EndLine": 113
+    },
+    {
+      "Id": 15,
+      "Type": "FIXME",
+      "File": "Jayrock\\src\\Jayrock\\Services\\Method.cs",
+      "Line": 43,
+      "Text": "[ NonSerialized ]",
+      "Context": "        private readonly string _internalName;\r\n        private readonly Type _resultType;\r\n        private readonly Parameter[] _parameters;\r\n        private readonly string[] _parameterNames;              // FIXME: [ NonSerialized ]\r\n        private readonly Parameter[] _sortedParameters;  // FIXME: [ NonSerialized ]\r\n        private readonly IMethodImpl _handler;\r\n        private readonly string _description;",
+      "StartLine": 40,
+      "EndLine": 46
+    },
+    {
+      "Id": 16,
+      "Type": "FIXME",
+      "File": "Jayrock\\src\\Jayrock\\Services\\Method.cs",
+      "Line": 44,
+      "Text": "[ NonSerialized ]",
+      "Context": "        private readonly Type _resultType;\r\n        private readonly Parameter[] _parameters;\r\n        private readonly string[] _parameterNames;              // FIXME: [ NonSerialized ]\r\n        private readonly Parameter[] _sortedParameters;  // FIXME: [ NonSerialized ]\r\n        private readonly IMethodImpl _handler;\r\n        private readonly string _description;\r\n        private readonly bool _idempotent;",
+      "StartLine": 41,
+      "EndLine": 47
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "Jayrock\\src\\Jayrock\\Services\\Method.cs",
+      "Line": 276,
+      "Text": "Allow args to be null to represent empty arguments.",
+      "Context": "        /// the input array is returned verbatim. \r\n        /// \u003C/summary\u003E\r\n\r\n        // TODO: Allow args to be null to represent empty arguments.\r\n        // TODO: Allow parameter conversions\r\n\r\n        public object[] TransposeVariableArguments(object[] args)",
+      "StartLine": 273,
+      "EndLine": 279
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "Jayrock\\src\\Jayrock\\Services\\Method.cs",
+      "Line": 277,
+      "Text": "Allow parameter conversions",
+      "Context": "        /// \u003C/summary\u003E\r\n\r\n        // TODO: Allow args to be null to represent empty arguments.\r\n        // TODO: Allow parameter conversions\r\n\r\n        public object[] TransposeVariableArguments(object[] args)\r\n        {",
+      "StartLine": 274,
+      "EndLine": 280
+    },
+    {
+      "Id": 19,
+      "Type": "TODO",
+      "File": "Jayrock\\src\\Jayrock\\Services\\Method.cs",
+      "Line": 320,
+      "Text": "Allow variable arguments to be more specific type, such as array of integers.",
+      "Context": "                        // that is what we support right now for variable \r\n                        // arguments.\r\n                        //\r\n                        // TODO: Allow variable arguments to be more specific type, such as array of integers.\r\n                        // TODO: Don\u0027t make a copy if one doesn\u0027t have to be made. \r\n                        // For example if the types are compatible on the receiving end.\r\n                        //",
+      "StartLine": 317,
+      "EndLine": 323
+    },
+    {
+      "Id": 20,
+      "Type": "TODO",
+      "File": "Jayrock\\src\\Jayrock\\Services\\Method.cs",
+      "Line": 321,
+      "Text": "Don\u0027t make a copy if one doesn\u0027t have to be made.",
+      "Context": "                        // arguments.\r\n                        //\r\n                        // TODO: Allow variable arguments to be more specific type, such as array of integers.\r\n                        // TODO: Don\u0027t make a copy if one doesn\u0027t have to be made. \r\n                        // For example if the types are compatible on the receiving end.\r\n                        //\r\n                        ",
+      "StartLine": 318,
+      "EndLine": 324
+    },
+    {
+      "Id": 21,
+      "Type": "FIXME",
+      "File": "Jayrock\\src\\Jayrock\\Services\\ServiceClass.cs",
+      "Line": 39,
+      "Text": "[ NonSerialized ]",
+      "Context": "        private readonly string _serviceName;\r\n        private readonly string _description;\r\n        private readonly Method[] _methods;\r\n        private readonly string[] _methodNames;             // FIXME: [ NonSerialized ]\r\n        private readonly Method[] _sortedMethods;    // FIXME: [ NonSerialized ]\r\n        \r\n        internal ServiceClass(ServiceClassBuilder classBuilder)",
+      "StartLine": 36,
+      "EndLine": 42
+    },
+    {
+      "Id": 22,
+      "Type": "FIXME",
+      "File": "Jayrock\\src\\Jayrock\\Services\\ServiceClass.cs",
+      "Line": 40,
+      "Text": "[ NonSerialized ]",
+      "Context": "        private readonly string _description;\r\n        private readonly Method[] _methods;\r\n        private readonly string[] _methodNames;             // FIXME: [ NonSerialized ]\r\n        private readonly Method[] _sortedMethods;    // FIXME: [ NonSerialized ]\r\n        \r\n        internal ServiceClass(ServiceClassBuilder classBuilder)\r\n        {",
+      "StartLine": 37,
+      "EndLine": 43
+    },
+    {
+      "Id": 23,
+      "Type": "TODO",
+      "File": "Jayrock\\src\\Jayrock\\Services\\ServiceClass.cs",
+      "Line": 120,
+      "Text": "Consider speeding up FindMethodByName for case-insensitive look-ups.",
+      "Context": "            \r\n            //\r\n            // Failing, use a slower case-insensitive look-up.\r\n            // TODO: Consider speeding up FindMethodByName for case-insensitive look-ups.\r\n            //\r\n\r\n            foreach (Method method in _methods)",
+      "StartLine": 117,
+      "EndLine": 123
+    },
+    {
+      "Id": 24,
+      "Type": "TODO",
+      "File": "Jayrock\\src\\Jayrock.Json\\Dynamic\\DynamicMetaObject.cs",
+      "Line": 172,
+      "Text": "Consider a read-only shadow",
+      "Context": "            : base(expression, BindingRestrictions.Empty, value)\r\n        {\r\n            Debug.Assert(runtime != null);\r\n            _runtime = runtime; // TODO Consider a read-only shadow\r\n            _dontFallbackFirst = dontFallbackFirst;\r\n        }\r\n",
+      "StartLine": 169,
+      "EndLine": 175
+    },
+    {
+      "Id": 25,
+      "Type": "TODO",
+      "File": "Jayrock\\src\\Jayrock.Json\\Json\\BufferedCharReader.cs",
+      "Line": 43,
+      "Text": "Make internal and use InternalsVisibleToAttribute when code base has been upgraded to .NET 2.0.",
+      "Context": "    /// for the purpose of unit testing.\r\n    /// \u003C/remarks\u003E\r\n\r\n    // TODO: Make internal and use InternalsVisibleToAttribute when code base has been upgraded to .NET 2.0.\r\n\r\n    public sealed class BufferedCharReader\r\n    {",
+      "StartLine": 40,
+      "EndLine": 46
+    },
+    {
+      "Id": 26,
+      "Type": "FIXME",
+      "File": "Jayrock\\src\\Jayrock.Json\\Json\\JsonObject.cs",
+      "Line": 433,
+      "Text": "Consider making this method exception-safe.",
+      "Context": "            if (reader == null)\r\n                throw new ArgumentNullException(\u0022reader\u0022);\r\n\r\n            // FIXME: Consider making this method exception-safe.\r\n            // Right now this is a problem because of reliance on\r\n            // DictionaryBase.\r\n            ",
+      "StartLine": 430,
+      "EndLine": 436
+    },
+    {
+      "Id": 27,
+      "Type": "TODO",
+      "File": "Jayrock\\src\\Jayrock.Json\\Json\\JsonObject.cs",
+      "Line": 645,
+      "Text": "support case-insensitive bindings",
+      "Context": "            var value = obj[name];\r\n            if (value == null \u0026\u0026 !obj.Contains(name))\r\n            {\r\n                // TODO support case-insensitive bindings\r\n                return Option\u003Cobject\u003E.None;\r\n            }\r\n            return Option.Value(value);",
+      "StartLine": 642,
+      "EndLine": 648
+    },
+    {
+      "Id": 28,
+      "Type": "TODO",
+      "File": "Jayrock\\src\\Jayrock.Json\\Json\\JsonString.cs",
+      "Line": 155,
+      "Text": "Consider rendering Dequote public",
+      "Context": "        /// \u003Cparam name=\u0022quote\u0022\u003EThe quoting character, either \u0022 or \u0027\u003C/param\u003E\r\n        /// \u003Creturns\u003EA String.\u003C/returns\u003E\r\n        \r\n        // TODO: Consider rendering Dequote public\r\n        \r\n        internal static string Dequote(BufferedCharReader input, char quote)\r\n        {",
+      "StartLine": 152,
+      "EndLine": 158
+    },
+    {
+      "Id": 29,
+      "Type": "TODO",
+      "File": "Jayrock\\tests\\Jayrock\\Json\\TestJsonObject.cs",
+      "Line": 400,
+      "Text": "Add test for dynamically deleting member",
+      "Context": "            }\r\n        }\r\n\r\n        // TODO Add test for dynamically deleting member\r\n\r\n        #endif // !NET_1_0 \u0026\u0026 !NET_1_1 \u0026\u0026 !NET_2_0\r\n",
+      "StartLine": 397,
+      "EndLine": 403
+    },
+    {
+      "Id": 30,
+      "Type": "FIXME",
+      "File": "Jayrock\\tests\\Jayrock\\JsonRpc\\TestJsonRpcDispatcher.cs",
+      "Line": 400,
+      "Text": "CallWithPositionalArgs test breaks when parameters are int.",
+      "Context": "                return o;\r\n            }\r\n\r\n            [ JsonRpcMethod ] // FIXME: CallWithPositionalArgs test breaks when parameters are int.\r\n            public object[] EchoMany(object a, object b, object c, object d, object e, object f, object g, object h, object i, object j, object k, object l, object m, object n, object o, object p, object q, object r, object s, object t, object u, object v, object w, object x, object y, object z)\r\n            {                \r\n                return new object[] { a, b, c, d, e, f, g, h, i, j, k, l, m, n, o, p, q, r, s, t, u, v, w, x, y, z };",
+      "StartLine": 397,
+      "EndLine": 403
+    },
+    {
+      "Id": 31,
+      "Type": "TODO",
+      "File": "Jayrock\\src\\Jayrock\\JsonRpc\\Web\\JsonRpcExecutive.cs",
+      "Line": 38,
+      "Text": "Add IHttpAsyncHandler as soon as JsonRpcWorker supports",
+      "Context": "    #endregion\r\n\r\n    public sealed class JsonRpcExecutive : JsonRpcServiceFeature\r\n        // TODO: Add IHttpAsyncHandler as soon as JsonRpcWorker supports \r\n        //       async processing.\r\n    {\r\n        public JsonRpcExecutive(IService service) : ",
+      "StartLine": 35,
+      "EndLine": 41
+    },
+    {
+      "Id": 32,
+      "Type": "TODO",
+      "File": "Jayrock\\src\\Jayrock\\JsonRpc\\Web\\JsonRpcGetProtocol.cs",
+      "Line": 39,
+      "Text": "Add IHttpAsyncHandler as soon as JsonRpcWorker supports",
+      "Context": "    #endregion\r\n\r\n    public sealed class JsonRpcGetProtocol : JsonRpcServiceFeature\r\n        // TODO: Add IHttpAsyncHandler as soon as JsonRpcWorker supports \r\n        //       async processing.\r\n    {\r\n        private static readonly Regex _jsonpex;",
+      "StartLine": 36,
+      "EndLine": 42
+    },
+    {
+      "Id": 33,
+      "Type": "TODO",
+      "File": "Jayrock\\src\\Jayrock\\JsonRpc\\Web\\JsonRpcProxyGenerator.cs",
+      "Line": 130,
+      "Text": "What to do if summary breaks over several lines?",
+      "Context": "\r\n                if (method.Description.Length \u003E 0)\r\n                {\r\n                    // TODO: What to do if summary breaks over several lines?\r\n\r\n                    writer.Write(\u0022// \u0022);\r\n                    writer.WriteLine(method.Description);",
+      "StartLine": 127,
+      "EndLine": 133
+    },
+    {
+      "Id": 34,
+      "Type": "TODO",
+      "File": "Jayrock\\src\\Jayrock\\JsonRpc\\Web\\JsonRpcProxyGenerator.cs",
+      "Line": 326,
+      "Text": "What to do if /* and */ appear in the summary?",
+      "Context": "\r\n                if (method.Description.Length \u003E 0)\r\n                {\r\n                    // TODO: What to do if /* and */ appear in the summary?\r\n\r\n                    writer.Write(\u0022/* \u0022);\r\n                    writer.Write(method.Description);",
+      "StartLine": 323,
+      "EndLine": 329
+    },
+    {
+      "Id": 35,
+      "Type": "TODO",
+      "File": "Jayrock\\src\\Jayrock\\JsonRpc\\Web\\JsonRpcPythonProxyGenerator.cs",
+      "Line": 132,
+      "Text": "What to do if /* and */ appear in the summary?",
+      "Context": "\r\n            if (method.Description.Length \u003E 0)\r\n            {\r\n                // TODO: What to do if /* and */ appear in the summary?\r\n\r\n                writer.Write(_docQuotes);\r\n                writer.WriteLine(method.Description);",
+      "StartLine": 129,
+      "EndLine": 135
+    },
+    {
+      "Id": 36,
+      "Type": "TODO",
+      "File": "Jayrock\\src\\Jayrock.Json\\Json\\Conversion\\CustomTypeDescriptor.cs",
+      "Line": 73,
+      "Text": "Remove dependency on JsonIgnore \u0026 JsonExport",
+      "Context": "            if (type == null) \r\n                throw new ArgumentNullException(\u0022type\u0022);\r\n\r\n            // TODO Remove dependency on JsonIgnore \u0026 JsonExport\r\n            // This class should not have any JSON specifics.\r\n\r\n            //",
+      "StartLine": 70,
+      "EndLine": 76
+    },
+    {
+      "Id": 37,
+      "Type": "FIXME",
+      "File": "Jayrock\\src\\Jayrock.Json\\Json\\Conversion\\CustomTypeDescriptor.cs",
+      "Line": 230,
+      "Text": "Incomplete implementation!",
+      "Context": "\r\n        public PropertyDescriptorCollection GetProperties(Attribute[] attributes)\r\n        {\r\n            throw new NotImplementedException(); // FIXME: Incomplete implementation!\r\n        }\r\n\r\n        /// \u003Csummary\u003E",
+      "StartLine": 227,
+      "EndLine": 233
+    },
+    {
+      "Id": 38,
+      "Type": "TODO",
+      "File": "Jayrock\\tests\\Jayrock\\Json\\Conversion\\TestImportContext.cs",
+      "Line": 75,
+      "Text": "Use AssertInStock once CollectionImporter is public",
+      "Context": "            AssertInStock(typeof(DictionaryImporter\u003Cint, object\u003E), typeof(System.Collections.Generic.IDictionary\u003Cint, object\u003E));\r\n            AssertInStock(typeof(DictionaryImporter\u003CGuid, string\u003E), typeof(SubDictionaryThing));\r\n\r\n            // TODO Use AssertInStock once CollectionImporter is public\r\n            Assert.IsNotNull(new ImportContext().FindImporter(typeof(System.Collections.Generic.IList\u003Cstring\u003E)));\r\n            Assert.IsNotNull(new ImportContext().FindImporter(typeof(System.Collections.Generic.ICollection\u003Cstring\u003E)));\r\n            Assert.IsNotNull(new ImportContext().FindImporter(typeof(System.Collections.Generic.IEnumerable\u003Cstring\u003E)));",
+      "StartLine": 72,
+      "EndLine": 78
+    },
+    {
+      "Id": 39,
+      "Type": "TODO",
+      "File": "Jayrock\\tests\\Jayrock\\Json\\Conversion\\TestImportContext.cs",
+      "Line": 85,
+      "Text": "Use AssertInStock once CollectionImporter is public",
+      "Context": "\r\n            #if !NET_1_0 \u0026\u0026 !NET_1_1 \u0026\u0026 !NET_2_0\r\n\r\n            // TODO Use AssertInStock once CollectionImporter is public\r\n            Assert.IsNotNull(new ImportContext().FindImporter(typeof(System.Collections.Generic.ISet\u003Cstring\u003E)));\r\n            \r\n            AssertInStock(typeof(BigIntegerImporter), typeof(System.Numerics.BigInteger));",
+      "StartLine": 82,
+      "EndLine": 88
+    },
+    {
+      "Id": 40,
+      "Type": "TODO",
+      "File": "Jayrock\\src\\Jayrock.Json\\Json\\Conversion\\Converters\\ComponentExporter.cs",
+      "Line": 37,
+      "Text": "Review thread-safety of PropertyDescriptorCollection",
+      "Context": "    \r\n    public sealed class ComponentExporter : ExporterBase\r\n    {\r\n        private readonly PropertyDescriptorCollection _properties; // TODO: Review thread-safety of PropertyDescriptorCollection\r\n        private readonly IObjectMemberExporter[] _exporters;\r\n\r\n        public ComponentExporter(Type inputType) :",
+      "StartLine": 34,
+      "EndLine": 40
+    },
+    {
+      "Id": 41,
+      "Type": "TODO",
+      "File": "Jayrock\\src\\Jayrock.Json\\Json\\Conversion\\Converters\\ComponentImporter.cs",
+      "Line": 36,
+      "Text": "Review thread-safety of PropertyDescriptorCollection",
+      "Context": "    \r\n    public sealed class ComponentImporter : ImporterBase\r\n    {\r\n        private readonly PropertyDescriptorCollection _properties; // TODO: Review thread-safety of PropertyDescriptorCollection\r\n        private readonly IObjectMemberImporter[] _importers;\r\n        private readonly IObjectConstructor _constructor;\r\n",
+      "StartLine": 33,
+      "EndLine": 39
+    },
+    {
+      "Id": 42,
+      "Type": "TODO",
+      "File": "Jayrock\\src\\Jayrock.Json\\Json\\Conversion\\Converters\\DateTimeImporter.cs",
+      "Line": 69,
+      "Text": "MS Ajax format requires the slashes to be escaped, but we have no information here whether",
+      "Context": "                // have elapsed since midnight 01 January, 1970 UTC.\r\n                // See also: http://msdn.microsoft.com/en-us/library/system.web.script.serialization.javascriptserializer.aspx\r\n                //\r\n                // TODO: MS Ajax format requires the slashes to be escaped, but we have no information here whether\r\n                //       any characters were escaped.  So we have to assume they were.  Given that we wouldn\u0027t be in\r\n                //       this importer unless we expected a DateTime, it\u0027s probably safe enough.\r\n                Match match = Regex.Match(reader.Text, @\u0022\\A / Date \\( (-?[0-9]\u002B) \\) / \\z\u0022,",
+      "StartLine": 66,
+      "EndLine": 72
+    },
+    {
+      "Id": 43,
+      "Type": "TODO",
+      "File": "Jayrock\\tests\\Jayrock\\Json\\Conversion\\Converters\\TestAnyImporter.cs",
+      "Line": 44,
+      "Text": "Move some of these test to JsonTextWriter since these have more to do with parsing than importing.",
+      "Context": "        [ Test ]\r\n        public void ParseString()\r\n        {\r\n            // TODO: Move some of these test to JsonTextWriter since these have more to do with parsing than importing.\r\n            \r\n            Assert.AreEqual(\u0022Hello World\u0022, Parse(\u0022\\\u0022Hello World\\\u0022\u0022), \u0022Double-quoted string.\u0022);\r\n            Assert.AreEqual(\u0022Hello World\u0022, Parse(\u0022\u0027Hello World\u0027\u0022), \u0022Single-quoted string.\u0022);",
+      "StartLine": 41,
+      "EndLine": 47
+    }
+  ]
+}

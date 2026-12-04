@@ -1,0 +1,275 @@
+{
+  "Project": "Hofknecht/SystemTrayMenu",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "Business\\KeyboardInput.cs",
+      "Line": 96,
+      "Text": "Keep it? As of now the text box has focus all the time.",
+      "Context": "                case Key.F:\r\n                    if (modifiers == ModifierKeys.Control)\r\n                    {\r\n                        focussedMenu?.FocusTextBox(); // TODO: Keep it? As of now the text box has focus all the time.\r\n                    }\r\n\r\n                    break;",
+      "StartLine": 93,
+      "EndLine": 99
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "Business\\KeyboardInput.cs",
+      "Line": 135,
+      "Text": "Refactor to just a trigger for WaitToLoadMenu ?",
+      "Context": "                    if (modifiers == ModifierKeys.None)\r\n                    {\r\n                        focussedMenu = null;\r\n                        RowSelectionChanged?.Invoke(null); // TODO: Refactor to just a trigger for WaitToLoadMenu ?\r\n                        sender.HideAllMenus();\r\n                    }\r\n",
+      "StartLine": 132,
+      "EndLine": 138
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "Business\\KeyboardInput.cs",
+      "Line": 174,
+      "Text": "Refactor to just a trigger for WaitToLoadMenu ?",
+      "Context": "                    }\r\n                    else\r\n                    {\r\n                        RowSelectionChanged?.Invoke(rowBefore); // TODO: Refactor to just a trigger for WaitToLoadMenu ?\r\n                        IsSelectedByKey = true;\r\n                        EnterPressed?.Invoke(rowBefore);\r\n                    }",
+      "StartLine": 171,
+      "EndLine": 177
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "Business\\KeyboardInput.cs",
+      "Line": 179,
+      "Text": "focus placed correctly here?",
+      "Context": "                        EnterPressed?.Invoke(rowBefore);\r\n                    }\r\n\r\n                    menuBefore?.FocusTextBox(); // TODO: focus placed correctly here?\r\n\r\n                    break;\r\n                case Key.Up:",
+      "StartLine": 176,
+      "EndLine": 182
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "Business\\Menus.cs",
+      "Line": 374,
+      "Text": "Main menu should destroy sub menu(s?) when it becomes unusable",
+      "Context": "            }\r\n            else\r\n            {\r\n                // TODO: Main menu should destroy sub menu(s?) when it becomes unusable\r\n                menu.HideWithFade(false);\r\n\r\n                // TODO: Remove when setting SubMenu of RowData notifies about value change",
+      "StartLine": 371,
+      "EndLine": 377
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "Business\\Menus.cs",
+      "Line": 377,
+      "Text": "Remove when setting SubMenu of RowData notifies about value change",
+      "Context": "                // TODO: Main menu should destroy sub menu(s?) when it becomes unusable\r\n                menu.HideWithFade(false);\r\n\r\n                // TODO: Remove when setting SubMenu of RowData notifies about value change\r\n                menu.ParentMenu?.RefreshSelection();\r\n            }\r\n        }",
+      "StartLine": 374,
+      "EndLine": 380
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "Business\\Menus.cs",
+      "Line": 388,
+      "Text": "Only update vertical location while scrolling?",
+      "Context": "            // However, when the main menu loads, we know it is valid and we can enter desired state directly.\r\n            menu.AddItemsToMenu(rowDatas, menu.Level == 0 ? MenuDataDirectoryState.Valid : null);\r\n\r\n            menu.MenuScrolled \u002B= () =\u003E AdjustMenusSizeAndLocation(menu.Level \u002B 1); // TODO: Only update vertical location while scrolling?\r\n            menu.MouseLeave \u002B= (_, _) =\u003E\r\n            {\r\n                // Restart timer",
+      "StartLine": 385,
+      "EndLine": 391
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "Business\\Menus.cs",
+      "Line": 430,
+      "Text": "Does this check make any sense here?",
+      "Context": "            menu.Deactivated \u002B= Deactivate;\r\n            void Deactivate(object? sender, EventArgs e)\r\n            {\r\n                // TODO: Does this check make any sense here?\r\n                if (!Settings.Default.StaysOpenWhenFocusLostAfterEnterPressed)\r\n                {\r\n                    FadeHalfOrOutIfNeeded();",
+      "StartLine": 427,
+      "EndLine": 433
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "Business\\Menus.cs",
+      "Line": 705,
+      "Text": "Check if this check is correct as it looks like wronge entries might be modified as well?",
+      "Context": "                List\u003CRowData\u003E rowDatas = new();\r\n                foreach (RowData rowData in menu.GetDataGridView().Items.SourceCollection)\r\n                {\r\n                    // TODO: Check if this check is correct as it looks like wronge entries might be modified as well?\r\n                    if (rowData.Path.StartsWith($\u0022{e.OldFullPath}\u0022))\r\n                    {\r\n                        string path = rowData.Path.Replace(e.OldFullPath, e.FullPath);",
+      "StartLine": 702,
+      "EndLine": 708
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "Business\\WaitToLoadMenu.cs",
+      "Line": 103,
+      "Text": "Check if this bool is still needed?",
+      "Context": "        {\r\n            if (!alreadyOpened \u0026\u0026 currentItemData != null)\r\n            {\r\n                alreadyOpened = true; // TODO: Check if this bool is still needed?\r\n\r\n                currentItemData.OpenSubMenu();\r\n            }",
+      "StartLine": 100,
+      "EndLine": 106
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "DataClasses\\RowData.cs",
+      "Line": 237,
+      "Text": "Maybe add rotation animation like for the loading Menu icon? (See: pictureBoxLoading, LoadingRotation)",
+      "Context": "            if (!IconReader.GetIconAsync(IsPointingToFolder, Path, ResolvedPath, ShowOverlay, isMainMenu, UpdateFinalIcon, isMainMenu))\r\n            {\r\n                IconLoading = true;\r\n                ColumnIcon = IconReader.LoadingImage; // TODO: Maybe add rotation animation like for the loading Menu icon? (See: pictureBoxLoading, LoadingRotation)\r\n            }\r\n        }\r\n",
+      "StartLine": 234,
+      "EndLine": 240
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "Helpers\\GlobalHotkeys.cs",
+      "Line": 27,
+      "Text": "Remove this hack! See: GetLastCreatedHotkeyFunction",
+      "Context": "        private static readonly Dictionary\u003Cint, HotkeyRegistration\u003E Registrations = new();\r\n        private static readonly object CriticalSectionLock = new();\r\n\r\n        private static IHotkeyFunction? lastCreatedHotkeyFunction; // TODO: Remove this hack! See: GetLastCreatedHotkeyFunction\r\n\r\n        static GlobalHotkeys()\r\n        {",
+      "StartLine": 24,
+      "EndLine": 30
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "Helpers\\GlobalHotkeys.cs",
+      "Line": 60,
+      "Text": "Instead of searching for the registration, it should be passed to the caller instead.",
+      "Context": "\r\n        internal static IHotkeyFunction Create() =\u003E lastCreatedHotkeyFunction = new HotkeyFunction();\r\n\r\n        // TODO: Instead of searching for the registration, it should be passed to the caller instead.\r\n        //       Only this ensures caller and registrator are talking about the SAME registration.\r\n        internal static IHotkeyFunction? GetLastCreatedHotkeyFunction() =\u003E lastCreatedHotkeyFunction;\r\n",
+      "StartLine": 57,
+      "EndLine": 63
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "Helpers\\GlobalHotkeys.cs",
+      "Line": 345,
+      "Text": "Decide how to handle this? Restart App? Try keep old registartion and not update it?",
+      "Context": "                    // but will not trigger anything as we remove the hotkey registration.\r\n                    // However, this means the hotkey keeps being registered with this application\r\n                    // and the key combination will not be availalbe for re-registration till app restart.\r\n                    // TODO: Decide how to handle this? Restart App? Try keep old registartion and not update it?\r\n                    Registrations.Remove(registration.Id);\r\n                }\r\n            }",
+      "StartLine": 342,
+      "EndLine": 348
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "Helpers\\JoystickHelper.cs",
+      "Line": 219,
+      "Text": "Check if dispatcher is required or will be dispatched by keypressed any way",
+      "Context": "                                            }\r\n                                        }\r\n\r\n                                        // TODO: Check if dispatcher is required or will be dispatched by keypressed any way\r\n                                        if (firstPoll)\r\n                                        {\r\n                                            firstPoll = false;",
+      "StartLine": 216,
+      "EndLine": 222
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "UserInterface\\HotkeySelector.cs",
+      "Line": 43,
+      "Text": "Fix XAML styles to also apply for this class)",
+      "Context": "                IsEnabled = false,\r\n            };\r\n\r\n            // Set style defaults from App.xaml (TODO: Fix XAML styles to also apply for this class)\r\n            Height = 21;\r\n\r\n            // Handle events that occurs when keys are pressed",
+      "StartLine": 40,
+      "EndLine": 46
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "UserInterface\\HowToOpenSettingsWindow.xaml.cs",
+      "Line": 21,
+      "Text": "Find a way to escape \u0027 within inline single quotes markup string in XAML",
+      "Context": "        {\r\n            InitializeComponent();\r\n\r\n            // TODO: Find a way to escape \u0027 within inline single quotes markup string in XAML\r\n            checkBoxDontShowThisHintAgain.Content = Translator.GetText(\u0022Don\u0027t show this hint again.\u0022);\r\n        }\r\n",
+      "StartLine": 18,
+      "EndLine": 24
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "UserInterface\\Menu.xaml.cs",
+      "Line": 273,
+      "Text": "WPF Replace Forms wrapper",
+      "Context": "            TopRight,\r\n        }\r\n\r\n        internal Point Location =\u003E new (Left, Top); // TODO WPF Replace Forms wrapper\r\n\r\n        internal int Level { get; set; }\r\n",
+      "StartLine": 270,
+      "EndLine": 276
+    },
+    {
+      "Id": 19,
+      "Type": "TODO",
+      "File": "UserInterface\\Menu.xaml.cs",
+      "Line": 362,
+      "Text": "Check if we can just use original IsMouseOver instead?  (Check if it requires Mouse.Capture(this))",
+      "Context": "            textBoxSearch.Focus();\r\n        }\r\n\r\n        // TODO: Check if we can just use original IsMouseOver instead?  (Check if it requires Mouse.Capture(this))\r\n        internal new bool IsMouseOver()\r\n        {\r\n            Point mousePos = NativeMethods.Screen.CursorPosition;",
+      "StartLine": 359,
+      "EndLine": 365
+    },
+    {
+      "Id": 20,
+      "Type": "TODO",
+      "File": "UserInterface\\Menu.xaml.cs",
+      "Line": 372,
+      "Text": "WPF Replace Forms wrapper",
+      "Context": "            return isMouseOver;\r\n        }\r\n\r\n        internal ListView GetDataGridView() =\u003E dgv; // TODO WPF Replace Forms wrapper\r\n\r\n        // Not used as refreshing should be done automatically due to databinding\r\n        // TODO: As long as WPF transition from Forms is incomplete, keep it for testing.",
+      "StartLine": 369,
+      "EndLine": 375
+    },
+    {
+      "Id": 21,
+      "Type": "TODO",
+      "File": "UserInterface\\Menu.xaml.cs",
+      "Line": 375,
+      "Text": "As long as WPF transition from Forms is incomplete, keep it for testing.",
+      "Context": "        internal ListView GetDataGridView() =\u003E dgv; // TODO WPF Replace Forms wrapper\r\n\r\n        // Not used as refreshing should be done automatically due to databinding\r\n        // TODO: As long as WPF transition from Forms is incomplete, keep it for testing.\r\n        internal void RefreshDataGridView()\r\n        {\r\n            ((CollectionView)CollectionViewSource.GetDefaultView(dgv.ItemsSource)).Refresh();",
+      "StartLine": 372,
+      "EndLine": 378
+    },
+    {
+      "Id": 22,
+      "Type": "TODO",
+      "File": "UserInterface\\Menu.xaml.cs",
+      "Line": 381,
+      "Text": "Check if it is implicitly already running due to SelectionChanged event",
+      "Context": "            ((CollectionView)CollectionViewSource.GetDefaultView(dgv.ItemsSource)).Refresh();\r\n        }\r\n\r\n        // TODO: Check if it is implicitly already running due to SelectionChanged event\r\n        //       In case it is needed, run it within HideWithFade/ShowWithFade?\r\n        internal void RefreshSelection() =\u003E ListView_SelectionChanged(GetDataGridView(), null);\r\n",
+      "StartLine": 378,
+      "EndLine": 384
+    },
+    {
+      "Id": 23,
+      "Type": "TODO",
+      "File": "UserInterface\\Menu.xaml.cs",
+      "Line": 1129,
+      "Text": "Refactor item selection to prevent running this loop",
+      "Context": "            }\r\n            else\r\n            {\r\n                // TODO: Refactor item selection to prevent running this loop\r\n                ListView lv = (ListView)sender;\r\n                foreach (RowData itemData in lv.Items.SourceCollection)\r\n                {",
+      "StartLine": 1126,
+      "EndLine": 1132
+    },
+    {
+      "Id": 24,
+      "Type": "TODO",
+      "File": "UserInterface\\NumericUpDown.xaml.cs",
+      "Line": 19,
+      "Text": "Not catched yet when something like \u00220--8\u0022 is entered",
+      "Context": "    /// \u003C/summary\u003E\r\n    public partial class NumericUpDown : UserControl\r\n    {\r\n        // TODO: Not catched yet when something like \u00220--8\u0022 is entered\r\n        private static readonly Regex RegexNonNumeric = new Regex(\u0022[^0-9-]\u002B\u0022);\r\n        private string lastTextOK;\r\n        private bool withinChanged;",
+      "StartLine": 16,
+      "EndLine": 22
+    },
+    {
+      "Id": 25,
+      "Type": "TODO",
+      "File": "UserInterface\\SettingsWindow.xaml.cs",
+      "Line": 46,
+      "Text": "Find a way to escape \u0027 within inline single quotes markup string in XAML",
+      "Context": "                    groupBoxAutostart.Content = $\u0022{(string)groupBoxAutostart.Content} ({Translator.GetText(\u0022Task Manager\u0022)})\u0022;\r\n                }\r\n\r\n                // TODO: Find a way to escape \u0027 within inline single quotes markup string in XAML\r\n                buttonAddSampleStartMenuFolder.Content = Translator.GetText(\u0022Add sample directory \u0027Start Menu\u0027\u0022);\r\n                checkBoxShowFunctionKeyOpenFolder.Content = Translator.GetText(\u0022Show function key \u0027Open Folder\u0027\u0022);\r\n                checkBoxShowFunctionKeyPinMenu.Content = Translator.GetText(\u0022Show function key \u0027Pin menu\u0027\u0022);",
+      "StartLine": 43,
+      "EndLine": 49
+    },
+    {
+      "Id": 26,
+      "Type": "TODO",
+      "File": "UserInterface\\SettingsWindow.xaml.cs",
+      "Line": 799,
+      "Text": "Check: Is RecursiveLevel and OnlyFiles really important to be the StartMenu folder entry? (Remove in version 1?)",
+      "Context": "            {\r\n                string folderPathCommonStartMenu = Environment.GetFolderPath(Environment.SpecialFolder.CommonStartMenu);\r\n\r\n                // TODO: Check: Is RecursiveLevel and OnlyFiles really important to be the StartMenu folder entry? (Remove in version 1?)\r\n                if (itemData.ColumnFolder == folderPathCommonStartMenu)\r\n                {\r\n                    doesStartMenuFolderExist = true;",
+      "StartLine": 796,
+      "EndLine": 802
+    },
+    {
+      "Id": 27,
+      "Type": "TODO",
+      "File": "Utilities\\Scaling.cs",
+      "Line": 17,
+      "Text": "This value is per visual element and should not be shared!",
+      "Context": "\r\n        public static float Factor { get; private set; } = 1;\r\n\r\n        // TODO: This value is per visual element and should not be shared!\r\n        public static double FactorByDpi { get; private set; } = 1;\r\n\r\n        public static void Initialize()",
+      "StartLine": 14,
+      "EndLine": 20
+    }
+  ]
+}

@@ -1,0 +1,615 @@
+{
+  "Project": "DavidXanatos/priv10",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "ICSharpCode.TreeView\\SharpTreeNode.cs",
+      "Line": 583,
+      "Text": "default cut implementation should not immediately perform deletion, but use \u0027IsCut\u0027",
+      "Context": "\t\t{\r\n\t\t\tvar data = GetDataObject(nodes);\r\n\t\t\tif (data != null) {\r\n\t\t\t\t// TODO: default cut implementation should not immediately perform deletion, but use \u0027IsCut\u0027\r\n\t\t\t\tClipboard.SetDataObject(data, copy: true);\r\n\t\t\t\tDeleteWithoutConfirmation(nodes);\r\n\t\t\t}",
+      "StartLine": 580,
+      "EndLine": 586
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "PrivateWin10\\MainWindow.xaml.cs",
+      "Line": 297,
+      "Text": "",
+      "Context": "\r\n        private void Window_Activated(object sender, EventArgs e)\r\n        {\r\n            // todo: \r\n            /*if (App.lic.LicenseStatus == QLicense.LicenseStatus.VALID)\r\n                return;\r\n",
+      "StartLine": 294,
+      "EndLine": 300
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "PrivateWin10\\TrayIcon.cs",
+      "Line": 177,
+      "Text": "fix-me somehow notice also rule removel from block internet mode",
+      "Context": "\r\n        private void Client_SettingsChangedNotification(object sender, EventArgs e)\r\n        {\r\n            // todo: fix-me somehow notice also rule removel from block internet mode\r\n            UpdateMode();\r\n        }\r\n",
+      "StartLine": 174,
+      "EndLine": 180
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "TweakEngine\\TweakTools.cs",
+      "Line": 450,
+      "Text": "have old state saved",
+      "Context": "                service.Connect();\r\n                ITaskFolder folder = service.GetFolder(path);\r\n                IRegisteredTask task = folder.GetTask(name);\r\n                task.Enabled = UnDo ? true : false; // todo have old state saved\r\n                return true;\r\n            }\r\n            catch (Exception err)",
+      "StartLine": 447,
+      "EndLine": 453
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "WinFirewallAPI\\FirewallMonitor.cs",
+      "Line": 244,
+      "Text": "log error",
+      "Context": "                    args.RemotePort = (UInt16)MiscFunc.parseInt(PropertyValues[(int)EventProperties.DestPort].ToString());\r\n                }\r\n                else\r\n                    return null; // todo log error\r\n\r\n                args.TimeStamp = record.TimeCreated != null ? (DateTime)record.TimeCreated : DateTime.Now;\r\n",
+      "StartLine": 241,
+      "EndLine": 247
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "WinFirewallAPI\\FirewallRule.cs",
+      "Line": 154,
+      "Text": "xxx",
+      "Context": "\r\n            this.EdgeTraversal = rule.EdgeTraversal;\r\n\r\n            // todo: xxx\r\n        }\r\n\r\n        public FirewallRule Duplicate()",
+      "StartLine": 151,
+      "EndLine": 157
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "WinFirewallAPI\\FirewallRule.cs",
+      "Line": 403,
+      "Text": "xxx some rule port values are strings :(",
+      "Context": "                    UInt16 Port = 0;\r\n                    if (!UInt16.TryParse(strTemp[0], out Port))\r\n                    {\r\n                        // todo: xxx some rule port values are strings :(\r\n                        // how can we test that?!\r\n                    }\r\n                    else if (Port == numPort)",
+      "StartLine": 400,
+      "EndLine": 406
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "WinFirewallAPI\\FirewallRule.cs",
+      "Line": 501,
+      "Text": "ceate the list base on NicInfo.Addresses",
+      "Context": "            List\u003Cstring\u003E IpRanges = new List\u003Cstring\u003E();\r\n            if (SubNet.Equals(FirewallRule.AddrKeywordLocalSubnet, StringComparison.OrdinalIgnoreCase) || SubNet.Equals(FirewallRule.AddrKeywordIntrAnet, StringComparison.OrdinalIgnoreCase))\r\n            {\r\n                // todo: ceate the list base on NicInfo.Addresses\r\n                // IPv4\r\n                IpRanges.Add(\u002210.0.0.0-10.255.255.255\u0022);\r\n                IpRanges.Add(\u0022127.0.0.0-127.255.255.255\u0022); // localhost",
+      "StartLine": 498,
+      "EndLine": 504
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "WinFirewallAPI\\FirewallRule.cs",
+      "Line": 517,
+      "Text": "ceate the list base on NicInfo.Addresses",
+      "Context": "            }\r\n            else if (SubNet.Equals(FirewallRule.AddrKeywordIntErnet, StringComparison.OrdinalIgnoreCase))\r\n            {\r\n                // todo: ceate the list base on NicInfo.Addresses\r\n                // IPv4\r\n                IpRanges.Add(\u00220.0.0.0-9.255.255.255\u0022);\r\n                // 10.0.0.0 - 10.255.255.255",
+      "StartLine": 514,
+      "EndLine": 520
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "WinFirewallAPI\\FirewallRule.cs",
+      "Line": 560,
+      "Text": "",
+      "Context": "                  || SubNet.Equals(FirewallRule.AddrKeywordPly2Renders, StringComparison.OrdinalIgnoreCase)\r\n                  || SubNet.Equals(FirewallRule.AddrKeywordCaptivePortal, StringComparison.OrdinalIgnoreCase))\r\n            {\r\n                ; // todo:\r\n            }\r\n            else\r\n                return null;",
+      "StartLine": 557,
+      "EndLine": 563
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "MiscHelpers\\API\\NtUtilities.cs",
+      "Line": 61,
+      "Text": "build a cache on WM_DEVICECHANGE",
+      "Context": "            }\r\n            DriveLetterCacheLock.ExitReadLock();\r\n\r\n            // ToDo: build a cache on WM_DEVICECHANGE\r\n\r\n            string ret = null;\r\n            char[] lpTargetPath = new char[260 \u002B 1];",
+      "StartLine": 58,
+      "EndLine": 64
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "MiscHelpers\\API\\ProcFunc.cs",
+      "Line": 40,
+      "Text": "add cache, may be?",
+      "Context": "            if (pid == ProcFunc.SystemPID)\r\n                return NtUtilities.NtOsKrnlPath;\r\n\r\n            // todo add cache, may be?\r\n            var processHandle = OpenProcess(0x1000/*PROCESS_QUERY_LIMITED_INFORMATION*/, false, pid);\r\n            if (processHandle == IntPtr.Zero)\r\n                return null;",
+      "StartLine": 37,
+      "EndLine": 43
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "MiscHelpers\\Common\\AppLog.cs",
+      "Line": 112,
+      "Text": "fix me, why does this happend to someone?",
+      "Context": "                }\r\n                catch \r\n                {\r\n                    // todo: fix me, why does this happend to someone?\r\n                }\r\n            }\r\n        }",
+      "StartLine": 109,
+      "EndLine": 115
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "MiscHelpers\\Common\\DataGridExt.cs",
+      "Line": 182,
+      "Text": "also save sort config",
+      "Context": "                State.Add(PosWidth);\r\n            }\r\n\r\n            // todo: also save sort config\r\n\r\n            return string.Join(\u0022|\u0022, State);\r\n        }",
+      "StartLine": 179,
+      "EndLine": 185
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "PrivateAPI\\Core\\ProgramConfig.cs",
+      "Line": 73,
+      "Text": "",
+      "Context": "        }\r\n\r\n        // Custom option\r\n        // todo\r\n    }\r\n}",
+      "StartLine": 70,
+      "EndLine": 75
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "PrivateService\\Core\\FirewallManager.cs",
+      "Line": 402,
+      "Text": "xxx some rule port values are strings :(",
+      "Context": "                    UInt16 Port = 0;\r\n                    if (!UInt16.TryParse(strTemp[0], out Port))\r\n                    {\r\n                        // todo: xxx some rule port values are strings :(\r\n                        // how can we test that?!\r\n                    }\r\n                    else if (Port == numPort)",
+      "StartLine": 399,
+      "EndLine": 405
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "PrivateService\\Core\\FirewallManager.cs",
+      "Line": 500,
+      "Text": "ceate the list base on NicInfo.Addresses",
+      "Context": "            List\u003Cstring\u003E IpRanges = new List\u003Cstring\u003E();\r\n            if (SubNet.Equals(FirewallRule.AddrKeywordLocalSubnet, StringComparison.OrdinalIgnoreCase) || SubNet.Equals(FirewallRule.AddrKeywordIntrAnet, StringComparison.OrdinalIgnoreCase))\r\n            {\r\n                // todo: ceate the list base on NicInfo.Addresses\r\n                // IPv4\r\n                IpRanges.Add(\u002210.0.0.0-10.255.255.255\u0022);\r\n                IpRanges.Add(\u0022127.0.0.0-127.255.255.255\u0022); // localhost",
+      "StartLine": 497,
+      "EndLine": 503
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "PrivateService\\Core\\FirewallManager.cs",
+      "Line": 516,
+      "Text": "ceate the list base on NicInfo.Addresses",
+      "Context": "            }\r\n            else if (SubNet.Equals(FirewallRule.AddrKeywordIntErnet, StringComparison.OrdinalIgnoreCase))\r\n            {\r\n                // todo: ceate the list base on NicInfo.Addresses\r\n                // IPv4\r\n                IpRanges.Add(\u00220.0.0.0-9.255.255.255\u0022);\r\n                // 10.0.0.0 - 10.255.255.255",
+      "StartLine": 513,
+      "EndLine": 519
+    },
+    {
+      "Id": 19,
+      "Type": "TODO",
+      "File": "PrivateService\\Core\\FirewallManager.cs",
+      "Line": 559,
+      "Text": "",
+      "Context": "                  || SubNet.Equals(FirewallRule.AddrKeywordPly2Renders, StringComparison.OrdinalIgnoreCase)\r\n                  || SubNet.Equals(FirewallRule.AddrKeywordCaptivePortal, StringComparison.OrdinalIgnoreCase))\r\n            {\r\n                ; // todo:\r\n            }\r\n            else\r\n                return null;",
+      "StartLine": 556,
+      "EndLine": 562
+    },
+    {
+      "Id": 20,
+      "Type": "TODO",
+      "File": "PrivateService\\Core\\NetworkMonitor.cs",
+      "Line": 350,
+      "Text": "customize udp pseudo con time",
+      "Context": "\r\n                Socket.Update(null, Interval);\r\n\r\n                if (bIsUDPPseudoCon \u0026\u0026 (DateTime.Now - Socket.LastActivity).TotalMilliseconds \u003C 5000) // 5 sec // todo: customize udp pseudo con time\r\n                {\r\n                    OldSocketList.Remove(Socket.HashID, Socket);\r\n",
+      "StartLine": 347,
+      "EndLine": 353
+    },
+    {
+      "Id": 21,
+      "Type": "TODO",
+      "File": "PrivateService\\Core\\NetworkMonitor.cs",
+      "Line": 367,
+      "Text": "customize retention time",
+      "Context": "            {\r\n                if (Socket.RemovedTimeStamp == 0)\r\n                    Socket.RemovedTimeStamp = CurTick;\r\n                else if(Socket.RemovedTimeStamp \u003C CurTick \u002B 3000) // todo: customize retention time\r\n                {\r\n                    SocketList.Remove(Socket.HashID, Socket);\r\n",
+      "StartLine": 364,
+      "EndLine": 370
+    },
+    {
+      "Id": 22,
+      "Type": "TODO",
+      "File": "PrivateService\\Core\\NetworkMonitor.cs",
+      "Line": 405,
+      "Text": "get the right default behavioure there is a policy for that",
+      "Context": "\r\n        private static NetworkListManagerClass netMgr = new NetworkListManagerClass();\r\n\r\n        // todo: get the right default behavioure there is a policy for that\r\n        public FirewallRule.Profiles DefaultProfile = FirewallRule.Profiles.Public; // default windows behavioure: default profile is public\r\n\r\n        private bool UpdateInterfaces = true;",
+      "StartLine": 402,
+      "EndLine": 408
+    },
+    {
+      "Id": 23,
+      "Type": "TODO",
+      "File": "PrivateService\\Core\\NetworkMonitor.cs",
+      "Line": 421,
+      "Text": "get data rates etc... adapter.GetIPStatistics()",
+      "Context": "        public bool UpdateNetworks()\r\n        {\r\n            //  foreach (NetworkInterface adapter in Interfaces) \r\n            // todo: get data rates etc... adapter.GetIPStatistics()\r\n\r\n            if (!UpdateInterfaces)\r\n                return false;",
+      "StartLine": 418,
+      "EndLine": 424
+    },
+    {
+      "Id": 24,
+      "Type": "TODO",
+      "File": "PrivateService\\Core\\Program.cs",
+      "Line": 696,
+      "Text": "remove later, load loads this amyways",
+      "Context": "                    foreach (XmlNode childNode in node.ChildNodes)\r\n                    {\r\n                        FirewallRuleEx rule = new FirewallRuleEx();\r\n                        rule.ProgID = ID; // todo: remove later, load loads this amyways\r\n                        if (rule.Load(childNode) \u0026\u0026 !Rules.ContainsKey(rule.guid))\r\n                        {\r\n                            // COMPAT: update entry, old version did not save these data separatly",
+      "StartLine": 693,
+      "EndLine": 699
+    },
+    {
+      "Id": 25,
+      "Type": "TODO",
+      "File": "PrivateWin10\\Controls\\FirewallLogList.xaml.cs",
+      "Line": 111,
+      "Text": "",
+      "Context": "            }\r\n            catch { }\r\n\r\n            //mConLimit = App.engine.programs.MaxLogLength * 10; // todo\r\n            logLimit = App.GetConfigInt(\u0022GUI\u0022, \u0022LogLimit\u0022, 1000);\r\n\r\n            CheckLogLines();",
+      "StartLine": 108,
+      "EndLine": 114
+    },
+    {
+      "Id": 26,
+      "Type": "TODO",
+      "File": "PrivateWin10\\Controls\\FirewallLogList.xaml.cs",
+      "Line": 373,
+      "Text": "xxx",
+      "Context": "\r\n        private void CheckLogLines()\r\n        {\r\n            //btnMkRule.IsEnabled = consGrid.SelectedItems.Count == 1; // todo xxx\r\n        }\r\n\r\n",
+      "StartLine": 370,
+      "EndLine": 376
+    },
+    {
+      "Id": 27,
+      "Type": "TODO",
+      "File": "PrivateWin10\\Controls\\FirewallRuleList.xaml.cs",
+      "Line": 159,
+      "Text": "localize btnDeDup and otehrs",
+      "Context": "            firewallPage.btnCreateRule.Label = Translate.fmt(\u0022btn_mk_rule\u0022);\r\n            firewallPage.btnReloadRules.Label = Translate.fmt(\u0022btn_reload\u0022);\r\n            firewallPage.btnCleanUpRules.Label = Translate.fmt(\u0022btn_cleanup_rules\u0022);\r\n            //todo: localize btnDeDup and otehrs\r\n\r\n            firewallPage.btnEnableRule.Label = Translate.fmt(\u0022btn_enable_rule\u0022);\r\n            firewallPage.btnDisableRule.Label = Translate.fmt(\u0022btn_disable_rule\u0022);",
+      "StartLine": 156,
+      "EndLine": 162
+    },
+    {
+      "Id": 28,
+      "Type": "TODO",
+      "File": "PrivateWin10\\Controls\\FirewallRuleList.xaml.cs",
+      "Line": 224,
+      "Text": "move to helper class",
+      "Context": "                    /*if (mHideDisabled \u0026\u0026 rule.Enabled == false)\r\n                        continue;\r\n\r\n                    if (FirewallPage.DoFilter(mRuleFilter, rule.Name, new List\u003CProgramID\u003E() { rule.ProgID })) // todo: move to helper class\r\n                        continue;*/\r\n\r\n                    RuleItem item;",
+      "StartLine": 221,
+      "EndLine": 227
+    },
+    {
+      "Id": 29,
+      "Type": "TODO",
+      "File": "PrivateWin10\\Controls\\FirewallRuleList.xaml.cs",
+      "Line": 346,
+      "Text": "translate",
+      "Context": "            foreach (RuleItem item in rulesGrid.SelectedItems)\r\n            {\r\n                FirewallRule rule = item.Rule.Duplicate();\r\n                rule.Name \u002B= \u0022 - Duplicate\u0022; // todo: translate\r\n                App.client.UpdateRule(rule);\r\n            }\r\n        }",
+      "StartLine": 343,
+      "EndLine": 349
+    },
+    {
+      "Id": 30,
+      "Type": "TODO",
+      "File": "PrivateWin10\\Controls\\NetworkSocketList.xaml.cs",
+      "Line": 145,
+      "Text": "improve that",
+      "Context": "\r\n\r\n            // force sort\r\n            // todo: improve that\r\n            /*if (socksGrid.Items.SortDescriptions.Count \u003E 0)\r\n            {\r\n                socksGrid.Items.SortDescriptions.Insert(0, socksGrid.Items.SortDescriptions.First());",
+      "StartLine": 142,
+      "EndLine": 148
+    },
+    {
+      "Id": 31,
+      "Type": "TODO",
+      "File": "PrivateWin10\\Controls\\NetworkSocketList.xaml.cs",
+      "Line": 155,
+      "Text": "",
+      "Context": "\r\n        private void CheckSockets()\r\n        {\r\n            // todo:\r\n        }\r\n\r\n        private void SockGrid_SelectionChanged(object sender, SelectionChangedEventArgs e)",
+      "StartLine": 152,
+      "EndLine": 158
+    },
+    {
+      "Id": 32,
+      "Type": "TODO",
+      "File": "PrivateWin10\\Controls\\ProgramControl.xaml.cs",
+      "Line": 518,
+      "Text": "dialog",
+      "Context": "\r\n        /*private void btnCustimize_Click(object sender, RoutedEventArgs e)\r\n        {\r\n            // todo dialog\r\n\r\n            App.itf.UpdateProgram(Program.guid, Program.config);\r\n        }*/",
+      "StartLine": 515,
+      "EndLine": 521
+    },
+    {
+      "Id": 33,
+      "Type": "TODO",
+      "File": "PrivateWin10\\Controls\\ProgramTreeControl.xaml.cs",
+      "Line": 179,
+      "Text": "improve that formating and so on",
+      "Context": "                {\r\n                    List\u003Cstring\u003E Cells = new List\u003Cstring\u003E();\r\n                    \r\n                    // todo: improve that formating and so on\r\n                    foreach (var Column in headerPresenter.Columns)\r\n                    {\r\n                        var temp = (typeof(TreeItem).GetProperty((Column.Header as GridViewColumnHeader).Tag.ToString()).GetValue(item, null) as IComparable);",
+      "StartLine": 176,
+      "EndLine": 182
+    },
+    {
+      "Id": 34,
+      "Type": "TODO",
+      "File": "PrivateWin10\\Controls\\ProgramTreeControl.xaml.cs",
+      "Line": 472,
+      "Text": "also save sort config",
+      "Context": "                State.Add(PosWidth);\r\n            }\r\n\r\n            // todo: also save sort config\r\n\r\n            return string.Join(\u0022|\u0022, State);\r\n        }",
+      "StartLine": 469,
+      "EndLine": 475
+    },
+    {
+      "Id": 35,
+      "Type": "TODO",
+      "File": "PrivateWin10\\Pages\\OverviewPage.xaml.cs",
+      "Line": 106,
+      "Text": "use owne window with a log",
+      "Context": "                App.TrayIcon.Notify(entry.strMessage, tipIcon);\r\n            }\r\n\r\n            // todo: use owne window with a log\r\n            /*if ((entry.categoryID \u0026 (short)App.EventFlags.PopUpMessages) != 0)\r\n            {\r\n                MessageBoxImage boxIcon = MessageBoxImage.Information;",
+      "StartLine": 103,
+      "EndLine": 109
+    },
+    {
+      "Id": 36,
+      "Type": "TODO",
+      "File": "PrivateWin10\\Pages\\OverviewPage.xaml.cs",
+      "Line": 163,
+      "Text": "",
+      "Context": "                        return Translate.fmt(\u0022log_tweaks\u0022);\r\n                    return Translate.fmt(\u0022log_other\u0022);\r\n                } }\r\n            public string Event { get { return ((Priv10Logger.EventIDs)args.eventID).ToString(); } } // Todo\r\n            public string Message { get { return args.strMessage; } }\r\n\r\n#region INotifyPropertyChanged Members",
+      "StartLine": 160,
+      "EndLine": 166
+    },
+    {
+      "Id": 37,
+      "Type": "TODO",
+      "File": "PrivateWin10\\Pages\\PrivacyPage.xaml.cs",
+      "Line": 31,
+      "Text": "",
+      "Context": "        private Dictionary\u003Cstring, TweakGroup\u003E Groups = new Dictionary\u003Cstring, TweakGroup\u003E();\r\n        private Dictionary\u003Cstring, TweakControl\u003E Tweaks = new Dictionary\u003Cstring, TweakControl\u003E();\r\n\r\n        public bool showAll = false; // todo\r\n\r\n        public PrivacyPage()\r\n        {",
+      "StartLine": 28,
+      "EndLine": 34
+    },
+    {
+      "Id": 38,
+      "Type": "TODO",
+      "File": "PrivateWin10\\Pages\\PrivacyPage.xaml.cs",
+      "Line": 42,
+      "Text": "xxxxxxx   \u003C\u003C\u003C\u003C\u003C\u003C\u003C\u003C\u003C\u003C\u003C\u003C update display",
+      "Context": "\r\n        public void OnTweakChange(object sender, TweakManager.TweakEventArgs args)\r\n        {\r\n            // todo xxxxxxx   \u003C\u003C\u003C\u003C\u003C\u003C\u003C\u003C\u003C\u003C\u003C\u003C update display\r\n\r\n            if(App.MainWnd != null)\r\n                App.MainWnd.notificationWnd.NotifyTweak(args);",
+      "StartLine": 39,
+      "EndLine": 45
+    },
+    {
+      "Id": 39,
+      "Type": "TODO",
+      "File": "PrivateWin10\\Pages\\SettingsPage.xaml.cs",
+      "Line": 371,
+      "Text": "xxx check if there are any 3rd party dns\u0027s set",
+      "Context": "\r\n        private void ChkLocalDNS_Click(object sender, RoutedEventArgs e)\r\n        {\r\n            // todo: xxx check if there are any 3rd party dns\u0027s set\r\n\r\n            ConfigureDNS(true);\r\n        }",
+      "StartLine": 368,
+      "EndLine": 374
+    },
+    {
+      "Id": 40,
+      "Type": "TODO",
+      "File": "PrivateWin10\\Pages\\SettingsPage.xaml.cs",
+      "Line": 397,
+      "Text": "xxx check if upstream dns is a valid IP",
+      "Context": "                UpstreamDNS = (cmbRootDNS.SelectedItem as ComboBoxItem).Tag.ToString();\r\n            else\r\n            {\r\n                // todo: xxx check if upstream dns is a valid IP\r\n            }\r\n\r\n            if (!App.client.ConfigureDNSProxy(chkEnableDNS.IsChecked == true, setLocal ? chkLocalDNS.IsChecked : null, UpstreamDNS))",
+      "StartLine": 394,
+      "EndLine": 400
+    },
+    {
+      "Id": 41,
+      "Type": "TODO",
+      "File": "PrivateWin10\\Windows\\RuleWindow.xaml.cs",
+      "Line": 354,
+      "Text": "Validate ICMP values",
+      "Context": "            }\r\n            else if (Rule.Protocol == (int)FirewallRule.KnownProtocols.ICMP || Rule.Protocol == (int)FirewallRule.KnownProtocols.ICMPv6)\r\n            {\r\n                // ToDo: Validate ICMP values\r\n            }\r\n\r\n            return true;",
+      "StartLine": 351,
+      "EndLine": 357
+    },
+    {
+      "Id": 42,
+      "Type": "TODO",
+      "File": "PrivateWin10\\Windows\\RuleWindow.xaml.cs",
+      "Line": 616,
+      "Text": "add ICMP validation",
+      "Context": "            set { SetProperty(\u0022RemotePortTxt\u0022, value, ref curRemotePortTxt); }\r\n        }\r\n\r\n        // ToDo: add ICMP validation\r\n\r\n        // Note: IP-Address validation is done in the address control itself\r\n",
+      "StartLine": 613,
+      "EndLine": 619
+    },
+    {
+      "Id": 43,
+      "Type": "TODO",
+      "File": "WinFirewallAPI\\API\\WindowsFirewall.cs",
+      "Line": 1466,
+      "Text": "",
+      "Context": "        ////////////////////////////////////////////////////////////////////////////////////////////////////////\r\n        // \r\n\r\n        /* todo:\r\n\r\n        typedef struct _tag_FW_MM_RULE\r\n        {",
+      "StartLine": 1463,
+      "EndLine": 1469
+    },
+    {
+      "Id": 44,
+      "Type": "TODO",
+      "File": "ETW\\tests\\ManagedETWTests\\describe_EventRecord.cs",
+      "Line": 227,
+      "Text": "this really doesn\u0027t need to be exhaustive again for all",
+      "Context": "                proxy = new Proxy(trace);\r\n            }\r\n\r\n            // TODO: this really doesn\u0027t need to be exhaustive again for all\r\n            // types, maybe this should be moved into a kernel trace test?\r\n\r\n            [TestMethod]",
+      "StartLine": 224,
+      "EndLine": 230
+    },
+    {
+      "Id": 45,
+      "Type": "TODO",
+      "File": "ETW\\tests\\ManagedETWTests\\describe_OnError.cs",
+      "Line": 59,
+      "Text": "turns out the kernel event schemas don\u0027t",
+      "Context": "        //    var record = ImageLoadEvent.CreateRecord(123u, \u0022file.exe\u0022);\r\n\r\n        //    // munge the event so the schema can\u0027t be found\r\n        //    // TODO: turns out the kernel event schemas don\u0027t\r\n        //    // care about version, id, or opcode so I can\u0027t\r\n        //    // trick it.\r\n",
+      "StartLine": 56,
+      "EndLine": 62
+    },
+    {
+      "Id": 46,
+      "Type": "TODO",
+      "File": "PrivateService\\Core\\DnsInspector\\DnsCacheMonitor.cs",
+      "Line": 291,
+      "Text": "should we check if teh entry lookes as if it was blocked?",
+      "Context": "\r\n        public void AddCacheEntry(DnsCacheEntry curEntry)\r\n        {\r\n            // todo: should we check if teh entry lookes as if it was blocked?\r\n\r\n            CloneableList\u003CDnsCacheEntry\u003E curEntries = GetEntriesFor(curEntry.HostName);\r\n",
+      "StartLine": 288,
+      "EndLine": 294
+    },
+    {
+      "Id": 47,
+      "Type": "TODO",
+      "File": "PrivateService\\Core\\DnsProxy\\DnsBlockList.cs",
+      "Line": 137,
+      "Text": "log",
+      "Context": "                }\r\n            }\r\n   \r\n            // todo: log\r\n\r\n            if (response.AnswerRecords.Count == 0)\r\n                return null;",
+      "StartLine": 134,
+      "EndLine": 140
+    },
+    {
+      "Id": 48,
+      "Type": "TODO",
+      "File": "PrivateService\\Core\\DnsProxy\\DnsBlockList.cs",
+      "Line": 841,
+      "Text": "localize",
+      "Context": "                {\r\n                    if (!args.Success)\r\n                    {\r\n                        Blocklist.Status = \u0022Download Error\u0022; // todo localize\r\n\r\n                        Priv10Logger.LogError(\u0022Blocklist download failed: {0}; Reason: {1}\u0022, mCurTask.DlUrl, args.GetError());\r\n                        if (mCurTask.DlName != null \u0026\u0026 File.Exists(mCurTask.DlPath \u002B @\u0022\\\u0022 \u002B mCurTask.DlName))",
+      "StartLine": 838,
+      "EndLine": 844
+    },
+    {
+      "Id": 49,
+      "Type": "TODO",
+      "File": "PrivateService\\Core\\DnsProxy\\DnsBlockList.cs",
+      "Line": 848,
+      "Text": "localize",
+      "Context": "                            Priv10Logger.LogWarning(\u0022An older version of the Blocklist is present and will be used.\u0022);\r\n                    }\r\n                    else\r\n                        Blocklist.Status = \u0022Downloaded\u0022; // todo localize\r\n                }\r\n            }\r\n",
+      "StartLine": 845,
+      "EndLine": 851
+    },
+    {
+      "Id": 50,
+      "Type": "TODO",
+      "File": "PrivateService\\Core\\DnsProxy\\DnsProxyServer.cs",
+      "Line": 35,
+      "Text": "customize",
+      "Context": "        Thread thread;\r\n\r\n        private List\u003CDnsCacheMonitor.DnsCacheEntry\u003E QueryLogList = new List\u003CDnsCacheMonitor.DnsCacheEntry\u003E();\r\n        public int QueryLogLimit = 1000; // todo: customize\r\n\r\n        public DnsProxyServer()\r\n        {",
+      "StartLine": 32,
+      "EndLine": 38
+    },
+    {
+      "Id": 51,
+      "Type": "TODO",
+      "File": "PrivateService\\Core\\DnsProxy\\DnsProxyServer.cs",
+      "Line": 108,
+      "Text": "add support for more than one server",
+      "Context": "            if (UpstreamDNS == null)\r\n                UpstreamDNS = App.GetConfig(\u0022DNSProxy\u0022, \u0022UpstreamDNS\u0022, \u0022\u0022);\r\n\r\n            // todo: add support for more than one server\r\n            List\u003Cstring\u003E Servers = TextHelpers.SplitStr(UpstreamDNS, \u0022|\u0022);\r\n            if (Servers.Count == 0)\r\n                return false;",
+      "StartLine": 105,
+      "EndLine": 111
+    },
+    {
+      "Id": 52,
+      "Type": "TODO",
+      "File": "PrivateWin10\\Controls\\Dns\\DnsLogList.xaml.cs",
+      "Line": 113,
+      "Text": "improve that",
+      "Context": "                LogList.Remove(item);\r\n                \r\n            // force sort\r\n            // todo: improve that\r\n            /*if (sockGrid.Items.SortDescriptions.Count \u003E 0)\r\n            {\r\n                sockGrid.Items.SortDescriptions.Insert(0, sockGrid.Items.SortDescriptions.First());",
+      "StartLine": 110,
+      "EndLine": 116
+    },
+    {
+      "Id": 53,
+      "Type": "TODO",
+      "File": "PrivateWin10\\Controls\\Dns\\DnsLogList.xaml.cs",
+      "Line": 123,
+      "Text": "",
+      "Context": "\r\n        private void CheckLogEntries()\r\n        {\r\n            // todo:\r\n        }\r\n\r\n        private void DnsGrid_SelectionChanged(object sender, SelectionChangedEventArgs e)",
+      "StartLine": 120,
+      "EndLine": 126
+    },
+    {
+      "Id": 54,
+      "Type": "TODO",
+      "File": "PrivateWin10\\Controls\\Dns\\DnsQueryLogControl.xaml.cs",
+      "Line": 165,
+      "Text": "localize",
+      "Context": "\r\n            public string Type { get { return QueryEntry.RecordType.ToString(); } }\r\n\r\n            public string State { get { return QueryEntry.State.ToString(); } } // todo: localize\r\n            \r\n            public string Reply { get { return QueryEntry.ResolvedString != null ? QueryEntry.ResolvedString : QueryEntry.Address?.ToString(); } }\r\n",
+      "StartLine": 162,
+      "EndLine": 168
+    },
+    {
+      "Id": 55,
+      "Type": "TODO",
+      "File": "PrivateWin10\\Controls\\Notify\\ConnectionNotify.xaml.cs",
+      "Line": 173,
+      "Text": "use .progSet.GetIcon instead?",
+      "Context": "            //int PID = list.Item2.Count \u003E 0 ? list.Item2.First().FwEvent.ProcessId : 0;\r\n            string FilePath = list.Item2.Count \u003E 0 ? list.Item2.First().entry.FwEvent.ProcessFileName : \u0022\u0022;\r\n\r\n            imgIcon.Source = ImgFunc.GetIcon(FilePath, imgIcon.Width); // todo: use .progSet.GetIcon instead?\r\n            //lblName.Text = id.GetDisplayName(false);\r\n            grpBox.Header = list.Item1.Description;\r\n            //lblPID.Text = string.Format(\u0022{0} ({1})\u0022, System.IO.Path.GetFileName(id.Path), PID);",
+      "StartLine": 170,
+      "EndLine": 176
+    },
+    {
+      "Id": 56,
+      "Type": "TODO",
+      "File": "PrivateWin10\\Controls\\Notify\\TweakNotify.xaml.cs",
+      "Line": 32,
+      "Text": "localize xxxxxxx \u003C\u003C\u003C\u003C\u003C\u003C\u003C\u003C\u003C\u003C\u003C\u003C\u003C",
+      "Context": "        {\r\n            InitializeComponent();\r\n\r\n            // todo localize xxxxxxx \u003C\u003C\u003C\u003C\u003C\u003C\u003C\u003C\u003C\u003C\u003C\u003C\u003C\r\n            /*this.tweaksGrid.Columns[1].Header = Translate.fmt(\u0022lbl_name\u0022);\r\n            this.tweaksGrid.Columns[2].Header = Translate.fmt(\u0022lbl_enabled\u0022);\r\n            this.tweaksGrid.Columns[3].Header = Translate.fmt(\u0022lbl_action\u0022);",
+      "StartLine": 29,
+      "EndLine": 35
+    },
+    {
+      "Id": 57,
+      "Type": "TODO",
+      "File": "PrivateWin10\\Controls\\Presets\\RuleItemControl.xaml.cs",
+      "Line": 165,
+      "Text": "add more info",
+      "Context": "\r\n            DescrStr \u002B= ProgramControl.FormatProgID(rule.ProgID);\r\n\r\n            // todo: add more info\r\n\r\n            return DescrStr;\r\n        }",
+      "StartLine": 162,
+      "EndLine": 168
+    },
+    {
+      "Id": 58,
+      "Type": "TODO",
+      "File": "PrivateWin10\\Controls\\Presets\\TweakItemControl.xaml.cs",
+      "Line": 65,
+      "Text": "poepr name translation support xxxx \u003C\u003C\u003C\u003C\u003C\u003C\u003C\u003C\u003C\u003C\u003C\u003C",
+      "Context": "\r\n            SuspendChange\u002B\u002B;\r\n\r\n            label.Content = item.TweakName; // todo: poepr name translation support xxxx \u003C\u003C\u003C\u003C\u003C\u003C\u003C\u003C\u003C\u003C\u003C\u003C\r\n\r\n            int Value = item.OnState == null ? -1 : item.OnState == true ? 1 : 0;\r\n            WpfFunc.CmbSelect(cmbPreset, Value.ToString());",
+      "StartLine": 62,
+      "EndLine": 68
+    },
+    {
+      "Id": 59,
+      "Type": "TODO",
+      "File": "PrivateWin10\\Controls\\ProgramTreeControl\\AbstractTreeItem.cs",
+      "Line": 141,
+      "Text": "Add multi level sorting to mitigate this issue",
+      "Context": "                {\r\n                    // Note: Sorting is a mess with this list view immitating a tree controll, we need to have a deterministic sort even for values that are same.\r\n                    //          Hence we use the random key whenever the values are identical.\r\n                    // Todo: Add multi level sorting to mitigate this issue\r\n                    return (This.SortKey as TreeSortProxy).Key.CompareTo((That.SortKey as TreeSortProxy).Key);\r\n                }\r\n                return ret;",
+      "StartLine": 138,
+      "EndLine": 144
+    },
+    {
+      "Id": 60,
+      "Type": "TODO",
+      "File": "PrivateWin10\\Core\\Presets\\CustomPreset.cs",
+      "Line": 34,
+      "Text": "y\u003C\u003C\u003C\u003C\u003C\u003C\u003C\u003C\u003C\u003C\u003C\u003C\u003C\u003C\u003C\u003C\u003C\u003C xxxxxxxxxxxxxxxx",
+      "Context": "        public override bool SetState(bool State)\r\n        {\r\n\r\n            // todo y\u003C\u003C\u003C\u003C\u003C\u003C\u003C\u003C\u003C\u003C\u003C\u003C\u003C\u003C\u003C\u003C\u003C\u003C xxxxxxxxxxxxxxxx\r\n\r\n            return true;\r\n        }",
+      "StartLine": 31,
+      "EndLine": 37
+    },
+    {
+      "Id": 61,
+      "Type": "TODO",
+      "File": "PrivateWin10\\Core\\Presets\\TweakPreset.cs",
+      "Line": 46,
+      "Text": "log error",
+      "Context": "            {\r\n                TweakList.Tweak tweak = App.tweaks.GetTweak(item.Value.TweakName);\r\n                if (tweak == null)\r\n                    continue; // todo log error\r\n\r\n                bool? newState = null;\r\n                if (State \u0026\u0026 item.Value.OnState != null)",
+      "StartLine": 43,
+      "EndLine": 49
+    }
+  ]
+}

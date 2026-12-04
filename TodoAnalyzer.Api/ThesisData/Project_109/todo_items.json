@@ -1,0 +1,105 @@
+{
+  "Project": "jacobdufault/fullserializer",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "Assets\\FullSerializer\\Source\\fsJsonParser.cs",
+      "Line": 7,
+      "Text": "properly propagate warnings/etc for fsResult states",
+      "Context": "using System.Text;\r\n\r\nnamespace FullSerializer {\r\n    // TODO: properly propagate warnings/etc for fsResult states\r\n\r\n    /// \u003Csummary\u003E\r\n    /// A simple recursive descent parser for JSON.",
+      "StartLine": 4,
+      "EndLine": 10
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "Assets\\FullSerializer\\Source\\fsResult.cs",
+      "Line": 109,
+      "Text": "how to make sure this is only used as \u002B=?",
+      "Context": "            };\r\n        }\r\n\r\n        // TODO: how to make sure this is only used as \u002B=?\r\n\r\n        /// \u003Csummary\u003E\r\n        /// Only use this as \u002B=!",
+      "StartLine": 106,
+      "EndLine": 112
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "Assets\\FullSerializer\\Source\\fsSerializer.cs",
+      "Line": 458,
+      "Text": "wrap inside of a ConverterManager so we can control",
+      "Context": "                    \u0022multiple fsConverters -- please construct a new instance for \u0022 \u002B converter);\r\n            }\r\n\r\n            // TODO: wrap inside of a ConverterManager so we can control\r\n            //       _converters and _cachedConverters lifetime\r\n            if (converter is fsDirectConverter) {\r\n                var directConverter = (fsDirectConverter)converter;",
+      "StartLine": 455,
+      "EndLine": 461
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "Assets\\FullSerializer\\Source\\fsSerializer.cs",
+      "Line": 815,
+      "Text": "we probably should be invoking object processors all",
+      "Context": "                    deserializeResult \u002B= InternalDeserialize_3_Inheritance(overrideConverterType, data, path[0].ModelType, ref result, out processors);\r\n                    if (deserializeResult.Failed) return deserializeResult;\r\n\r\n                    // TODO: we probably should be invoking object processors all\r\n                    //       along this pipeline\r\n                    for (int i = 1; i \u003C path.Count; \u002B\u002Bi) {\r\n                        result = path[i].Migrate(result);",
+      "StartLine": 812,
+      "EndLine": 818
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "Assets\\FullSerializer\\Source\\fsSerializer.cs",
+      "Line": 916,
+      "Text": "verify in the deserialization logic)",
+      "Context": "\r\n                // If this is a definition, then we have a serialization\r\n                // invariant that this is the first time we have encountered the\r\n                // object (TODO: verify in the deserialization logic)\r\n\r\n                // Since at this stage in the deserialization process we already\r\n                // have access to the object instance, so we just need to sync",
+      "StartLine": 913,
+      "EndLine": 919
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "Assets\\FullSerializer\\Source\\Converters\\fsReflectedConverter.cs",
+      "Line": 68,
+      "Text": "Find a way to avoid this call when we are not doing",
+      "Context": "                    // We have to read in the existing value, since we need to\r\n                    // support partial deserialization. However, this is bad for\r\n                    // perf.\r\n                    // TODO: Find a way to avoid this call when we are not doing\r\n                    //       a partial deserialization Maybe through a new\r\n                    //       property, ie, Serializer.IsPartialSerialization,\r\n                    //       which just gets set when starting a new",
+      "StartLine": 65,
+      "EndLine": 71
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "Assets\\FullSerializer\\Source\\Reflection\\fsTypeCache.cs",
+      "Line": 14,
+      "Text": "verify that type names will be unique",
+      "Context": "        /// \u003Csummary\u003E\r\n        /// Cache from fully qualified type name to type instances.\r\n        /// \u003C/summary\u003E\r\n        // TODO: verify that type names will be unique\r\n        private static Dictionary\u003Cstring, Type\u003E _cachedTypes = new Dictionary\u003Cstring, Type\u003E();\r\n\r\n        /// \u003Csummary\u003E",
+      "StartLine": 11,
+      "EndLine": 17
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "Assets\\FullSerializer\\Testing\\Editor\\FloatJitterTests.cs",
+      "Line": 24,
+      "Text": "could definitely reduce duplication of tests in this file!",
+      "Context": "        public void VerifyNaNRoundTrips() {\r\n            var serializer = new fsSerializer();\r\n\r\n            // todo: could definitely reduce duplication of tests in this file!\r\n            fsData data;\r\n            serializer.TrySerialize(float.NaN, out data).AssertSuccessWithoutWarnings();\r\n            Assert.AreEqual(\u0022NaN\u0022, fsJsonPrinter.PrettyJson(data));",
+      "StartLine": 21,
+      "EndLine": 27
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "Assets\\FullSerializer\\Source\\Aot\\Editor\\fsAotConfigurationEditor.cs",
+      "Line": 124,
+      "Text": "We should also verify that the type is contained inside of fsConverterRegistrar as",
+      "Context": "\t\t\tif (converterType == null)\r\n\t\t\t\treturn OutOfDateResult.NoAot;\r\n\r\n\t\t\t// TODO: We should also verify that the type is contained inside of fsConverterRegistrar as\r\n\t\t\t//       an additional diagnostic. If it is not, then that means the type will not be used\r\n\t\t\t//       at runtime.\r\n",
+      "StartLine": 121,
+      "EndLine": 127
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "Assets\\FullSerializer\\Testing\\RuntimeTests\\Providers\\DateProvider.cs",
+      "Line": 37,
+      "Text": "why is this invalid?",
+      "Context": "        yield return new DateTimeOffset();\r\n        yield return DateTimeOffset.UtcNow;\r\n\r\n        // TODO: why is this invalid?\r\n        //yield return DateTimeOffset.Now.AddDays(5).AddHours(3).AddTicks(1);\r\n    }\r\n}",
+      "StartLine": 34,
+      "EndLine": 40
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "Project": "Impostor/Impostor",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "src\\Impostor.Client.App\\Program.cs",
+      "Line": 37,
+      "Text": "ObjectPool for MessageReaders",
+      "Context": "                NumImpostors = 2,\r\n            }, CrossplayFlags.All, GameFilterOptions.CreateDefault());\r\n\r\n            // TODO: ObjectPool for MessageReaders\r\n            using (var connection = new UdpClientConnection(new IPEndPoint(IPAddress.Parse(\u0022127.0.0.1\u0022), 22023), null))\r\n            {\r\n                var e = new ManualResetEvent(false);",
+      "StartLine": 34,
+      "EndLine": 40
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "src\\Impostor.Plugins.Example\\Handlers\\GameEventListener.cs",
+      "Line": 20,
+      "Text": "Code below causes the lobby to stop loading and close after 5 secs.",
+      "Context": "        {\r\n            _logger.LogInformation(\u0022Game creation requested by {client}\u0022, e.Client == null ? \u0022a plugin\u0022 : e.Client.Name);\r\n\r\n            // TODO: Code below causes the lobby to stop loading and close after 5 secs.\r\n            // if (e.Client != null)\r\n            // {\r\n            //     var gameCode = GameCode.From(e.Client.Name);",
+      "StartLine": 17,
+      "EndLine": 23
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "src\\Impostor.Plugins.Example\\Handlers\\PlayerEventListener.cs",
+      "Line": 44,
+      "Text": "Rewrite using cosmetics source generator",
+      "Context": "                {\r\n                    // Modify player properties.\r\n                    await playerControl.SetColorAsync((ColorType)_random.Next(1, 9));\r\n                    // TODO Rewrite using cosmetics source generator\r\n                    // await playerControl.SetHatAsync((HatType)_random.Next(1, 9));\r\n                    // await playerControl.SetSkinAsync((SkinType)_random.Next(1, 9));\r\n                    // await playerControl.SetPetAsync((PetType)_random.Next(1, 9));",
+      "StartLine": 41,
+      "EndLine": 47
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "src\\Impostor.Server\\Plugins\\PluginLoader.cs",
+      "Line": 43,
+      "Text": "Move this to a new context so we can unload/reload plugins.",
+      "Context": "            RegisterAssemblies(libraryPaths, matcher, assemblyInfos, false);\r\n\r\n            // Register the resolver to the current context.\r\n            // TODO: Move this to a new context so we can unload/reload plugins.\r\n            context.Resolving \u002B= (loadContext, name) =\u003E\r\n            {\r\n                Logger.Verbose(\u0022Loading assembly {0} v{1}\u0022, name.Name, name.Version);",
+      "StartLine": 40,
+      "EndLine": 46
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "src\\Impostor.Server\\Plugins\\PluginLoader.cs",
+      "Line": 60,
+      "Text": "Catch uncaught exceptions.",
+      "Context": "                return info?.Load(loadContext);\r\n            };\r\n\r\n            // TODO: Catch uncaught exceptions.\r\n            var assemblies = assemblyInfos\r\n                .Where(a =\u003E a.IsPlugin)\r\n                .Select(a =\u003E context.LoadFromAssemblyName(a.AssemblyName))",
+      "StartLine": 57,
+      "EndLine": 63
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "src\\Impostor.Api\\Innersloth\\GameOptions\\GameTags.cs",
+      "Line": 3,
+      "Text": "generate this enum based on game data",
+      "Context": "namespace Impostor.Api.Innersloth.GameOptions;\r\n\r\n// TODO: generate this enum based on game data\r\n\r\n/// \u003Csummary\u003E\r\n/// Tag that can be added to indicate the expected skill level of players in this lobby.",
+      "StartLine": 1,
+      "EndLine": 6
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "src\\Impostor.Server\\Net\\Manager\\GameManager.cs",
+      "Line": 118,
+      "Text": "Fix generic exception.",
+      "Context": "\r\n            if (!success || game == null)\r\n            {\r\n                throw new ImpostorException(\u0022Could not create new game\u0022); // TODO: Fix generic exception.\r\n            }\r\n\r\n            return game;",
+      "StartLine": 115,
+      "EndLine": 121
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "src\\Impostor.Api\\Net\\Messages\\Rpcs\\Rpc23VotingComplete.cs",
+      "Line": 6,
+      "Text": "clean up when 17.4 and below are unsupported",
+      "Context": "    public static class Rpc23VotingComplete\r\n    {\r\n        // Pre 18.0 version\r\n        // TODO clean up when 17.4 and below are unsupported\r\n        public static void Serialize(IMessageWriter writer, byte[] states, byte playerId, bool tie)\r\n        {\r\n            writer.WriteBytesAndSize(states);",
+      "StartLine": 3,
+      "EndLine": 9
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "src\\Impostor.Api\\Net\\Messages\\S2C\\Message16GetGameListS2C.cs",
+      "Line": 24,
+      "Text": "What does Age do?",
+      "Context": "                game.Code.Serialize(writer);\r\n                writer.Write(game.DisplayName ?? game.Host?.Client.Name ?? string.Empty);\r\n                writer.Write((byte)game.PlayerCount);\r\n                writer.WritePacked(1); // TODO: What does Age do?\r\n                writer.Write((byte)game.Options.Map);\r\n                writer.Write((byte)game.Options.NumImpostors);\r\n                writer.Write((byte)game.Options.MaxPlayers);",
+      "StartLine": 21,
+      "EndLine": 27
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "src\\Impostor.Server\\Net\\Inner\\Objects\\InnerPlayerControl.cs",
+      "Line": 372,
+      "Text": "deserialize and expose the result in an API",
+      "Context": "                        return false;\r\n                    }\r\n\r\n                    // TODO: deserialize and expose the result in an API\r\n                    break;\r\n                }\r\n",
+      "StartLine": 369,
+      "EndLine": 375
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "src\\Impostor.Server\\Net\\Inner\\Objects\\InnerPlayerControl.cs",
+      "Line": 1267,
+      "Text": "Check if operation is taking place during lobby/meetings",
+      "Context": "\r\n        private async ValueTask\u003Cbool\u003E HandleCheckVanish(ClientPlayer sender, float maxDuration)\r\n        {\r\n            // TODO: Check if operation is taking place during lobby/meetings\r\n            // TODO: Check that the player unvanished before the maximum duration is reached\r\n            // If the game is host authoritive, the RPC is handled by the host, otherwise by the server\r\n            if (_game.IsHostAuthoritive)",
+      "StartLine": 1264,
+      "EndLine": 1270
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "src\\Impostor.Server\\Net\\Inner\\Objects\\InnerPlayerControl.cs",
+      "Line": 1268,
+      "Text": "Check that the player unvanished before the maximum duration is reached",
+      "Context": "        private async ValueTask\u003Cbool\u003E HandleCheckVanish(ClientPlayer sender, float maxDuration)\r\n        {\r\n            // TODO: Check if operation is taking place during lobby/meetings\r\n            // TODO: Check that the player unvanished before the maximum duration is reached\r\n            // If the game is host authoritive, the RPC is handled by the host, otherwise by the server\r\n            if (_game.IsHostAuthoritive)\r\n            {",
+      "StartLine": 1265,
+      "EndLine": 1271
+    },
+    {
+      "Id": 13,
+      "Type": "FIXME",
+      "File": "src\\Impostor.Server\\Net\\Inner\\Objects\\InnerPlayerInfo.cs",
+      "Line": 84,
+      "Text": "when the base game improved their implementation.",
+      "Context": "            // it is hard to determine accurately whether a kill was prevented or not. When a kill was prevented,\r\n            // the impostor has a cooldown of half the usual duration. As a workaround we always assume the kill was\r\n            // prevented and the impostor only has half of its cooldown.\r\n            // FIXME when the base game improved their implementation.\r\n            if (game.Options.GameMode is GameModes.Normal or GameModes.NormalFools)\r\n            {\r\n                var options = (NormalGameOptions)game.Options;",
+      "StartLine": 81,
+      "EndLine": 87
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "src\\Impostor.Server\\Net\\Inner\\Objects\\ShipStatus\\InnerShipStatus.cs",
+      "Line": 98,
+      "Text": "properly deserialize this RPC",
+      "Context": "                        return false;\r\n                    }\r\n\r\n                    // TODO: properly deserialize this RPC\r\n                    // Rpc35UpdateSystem.Deserialize(reader, Game, out var systemType, out var playerControl, out var sequenceId, out var state, out var ventId);\r\n                    break;\r\n                }",
+      "StartLine": 95,
+      "EndLine": 101
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "src\\Impostor.Server\\Net\\Inner\\Objects\\Systems\\ShipStatus\\HeliSabotageSystemType.cs",
+      "Line": 34,
+      "Text": "Thread safety",
+      "Context": "        {\r\n            Countdown = reader.ReadSingle();\r\n            Timer = reader.ReadSingle();\r\n            ActiveConsoles.Clear(); // TODO: Thread safety\r\n            CompletedConsoles.Clear(); // TODO: Thread safety\r\n\r\n            var activeCount = reader.ReadPackedUInt32();",
+      "StartLine": 31,
+      "EndLine": 37
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "src\\Impostor.Server\\Net\\Inner\\Objects\\Systems\\ShipStatus\\HeliSabotageSystemType.cs",
+      "Line": 35,
+      "Text": "Thread safety",
+      "Context": "            Countdown = reader.ReadSingle();\r\n            Timer = reader.ReadSingle();\r\n            ActiveConsoles.Clear(); // TODO: Thread safety\r\n            CompletedConsoles.Clear(); // TODO: Thread safety\r\n\r\n            var activeCount = reader.ReadPackedUInt32();\r\n",
+      "StartLine": 32,
+      "EndLine": 38
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "src\\Impostor.Server\\Net\\Inner\\Objects\\Systems\\ShipStatus\\LifeSuppSystemType.cs",
+      "Line": 34,
+      "Text": "Thread safety",
+      "Context": "                return;\r\n            }\r\n\r\n            CompletedConsoles.Clear(); // TODO: Thread safety\r\n\r\n            var num = reader.ReadPackedInt32();\r\n",
+      "StartLine": 31,
+      "EndLine": 37
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "src\\Impostor.Server\\Net\\Inner\\Objects\\Systems\\ShipStatus\\ReactorSystemType.cs",
+      "Line": 28,
+      "Text": "Thread safety",
+      "Context": "        public void Deserialize(IMessageReader reader, bool initialState)\r\n        {\r\n            Countdown = reader.ReadSingle();\r\n            UserConsolePairs.Clear(); // TODO: Thread safety\r\n\r\n            var count = reader.ReadPackedInt32();\r\n",
+      "StartLine": 25,
+      "EndLine": 31
+    }
+  ]
+}

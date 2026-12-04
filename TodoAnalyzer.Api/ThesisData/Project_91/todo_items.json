@@ -1,0 +1,625 @@
+{
+  "Project": "mono/xwt",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "Xwt\\Xwt\\ProgressBar.cs",
+      "Line": 57,
+      "Text": "allow any value, by implementing MinValue and MaxValue properties",
+      "Context": "\t\tpublic double Fraction {\r\n\t\t\tget { return fraction; }\r\n\t\t\tset {\r\n\t\t\t\t// TODO: allow any value, by implementing MinValue and MaxValue properties\r\n\t\t\t\t// and then adjusting the fraction to a [0.0..1.0] range only in the Gtk backend\r\n\t\t\t\tif (value \u003C 0.0 || value \u003E 1.0)\r\n\t\t\t\t\tthrow new NotSupportedException (\u0022Fraction value can only be in the [0.0..1.0] range\u0022);",
+      "StartLine": 54,
+      "EndLine": 60
+    },
+    {
+      "Id": 2,
+      "Type": "FIXME",
+      "File": "Xwt\\Xwt.Formats\\MarkdownTextFormat.cs",
+      "Line": 258,
+      "Text": "image, etc...",
+      "Context": "\t\tstatic readonly Regex inline = new Regex (@\u0022\\[(?\u003Cname\u003E[^\\]]\u002B)\\]\\((?\u003Curl\u003E[^\\s\u0022\u0022\\)]\u002B)(?:[ \\t]*\u0022\u0022(?\u003Ctitle\u003E.*)\u0022\u0022)?\\)\u0022 \u002B //link\r\n\t\t                                          // See http://daringfireball.net/2010/07/improved_regex_for_matching_urls\r\n\t\t                                          @\u0022|(?i)\\b(?\u003Curl\u003E(?:[a-z][\\w-]\u002B:(?:/{1,3}|[a-z0-9%])|www\\d{0,3}[.]|[a-z0-9.\\-]\u002B[.][a-z]{2,4}/)(?:[^\\s()\u003C\u003E]\u002B|\\(([^\\s()\u003C\u003E]|(\\([^\\s()\u003C\u003E]\u002B\\)))*\\))\u002B(?:\\(([^\\s()\u003C\u003E]\u002B|(\\([^\\s()\u003C\u003E]\u002B\\)))*\\)|[^\\s\u0060!()\\[\\]{};:\u0027\u0022\u0022.,\u003C\u003E?\u00AB\u00BB\u201C\u201D\u2018\u2019]))\u0022\r\n\t\t                                               //FIXME: image, etc...\r\n\t\t                                           , RegexOptions.Singleline | RegexOptions.Compiled);\r\n\r\n\t\tstatic readonly Regex styles = new Regex (@\u0022(?\u003Cdouble\u003E\\*{2}|_{2})(?\u003Cbold\u003E[^\\s]\u002B[^\\*{2}_{2}]*)(?\u003C!\\s)\\k\u003Cdouble\u003E\u0022 \u002B // emphasis: double ** or __ for bold",
+      "StartLine": 255,
+      "EndLine": 261
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "Xwt.Gtk\\Xwt.GtkBackend\\AccessibleBackend.cs",
+      "Line": 190,
+      "Text": "",
+      "Context": "\t\t\t\treturn widget.Accessible?.Role != Atk.Role.Invalid;\r\n\t\t\t}\r\n\t\t\tset {\r\n\t\t\t\t// TODO\r\n\t\t\t\t//if (widget.Accessible != null)\r\n\t\t\t\t//\treturn widget.Accessible.Role = Atk.Role.Invalid;\r\n\t\t\t}",
+      "StartLine": 187,
+      "EndLine": 193
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "Xwt.Gtk\\Xwt.GtkBackend\\AccessibleBackend.cs",
+      "Line": 200,
+      "Text": "",
+      "Context": "\r\n\t\tpublic virtual void AddChild (object nativeChild)\r\n\t\t{\r\n\t\t\t// TODO\r\n\t\t}\r\n\r\n\t\tpublic virtual void RemoveChild (object nativeChild)",
+      "StartLine": 197,
+      "EndLine": 203
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "Xwt.Gtk\\Xwt.GtkBackend\\AccessibleBackend.cs",
+      "Line": 205,
+      "Text": "",
+      "Context": "\r\n\t\tpublic virtual void RemoveChild (object nativeChild)\r\n\t\t{\r\n\t\t\t// TODO\r\n\t\t}\r\n\r\n\t\tpublic virtual void RemoveAllChildren ()",
+      "StartLine": 202,
+      "EndLine": 208
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "Xwt.Gtk\\Xwt.GtkBackend\\AccessibleBackend.cs",
+      "Line": 210,
+      "Text": "",
+      "Context": "\r\n\t\tpublic virtual void RemoveAllChildren ()\r\n\t\t{\r\n\t\t\t// TODO\r\n\t\t}\r\n\r\n\t\tpublic virtual IEnumerable\u003Cobject\u003E GetChildren ()",
+      "StartLine": 207,
+      "EndLine": 213
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "Xwt.Gtk\\Xwt.GtkBackend\\AccessibleBackend.cs",
+      "Line": 215,
+      "Text": "",
+      "Context": "\r\n\t\tpublic virtual IEnumerable\u003Cobject\u003E GetChildren ()\r\n\t\t{\r\n\t\t\t// TODO\r\n\t\t\treturn Enumerable.Empty\u003Cobject\u003E();\r\n\t\t}\r\n",
+      "StartLine": 212,
+      "EndLine": 218
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "Xwt.Gtk\\Xwt.GtkBackend\\AccessibleBackend.cs",
+      "Line": 229,
+      "Text": "",
+      "Context": "\r\n\t\tpublic virtual void MakeAnnouncement (string message, bool polite = false)\r\n\t\t{\r\n\t\t\t// TODO\r\n\t\t}\r\n\t}\r\n}",
+      "StartLine": 226,
+      "EndLine": 232
+    },
+    {
+      "Id": 9,
+      "Type": "FIXME",
+      "File": "Xwt.Gtk\\Xwt.GtkBackend\\ButtonBackend.cs",
+      "Line": 196,
+      "Text": "more sophisticated size calculation",
+      "Context": "\t\t\t\t\t} else if (position == ContentPosition.Left \u0026\u0026 (contentWidget is Gtk.Box)) {\r\n\t\t\t\t\t\t// in case the button is wider than its natural size and has text and an image on the left,\r\n\t\t\t\t\t\t// optimize its alignment to make the text more centered.\r\n\t\t\t\t\t\t// FIXME: more sophisticated size calculation\r\n\t\t\t\t\t\talignment.Xalign = 0.475f;\r\n\t\t\t\t\t}\r\n\t\t\t\t}",
+      "StartLine": 193,
+      "EndLine": 199
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "Xwt.Gtk\\Xwt.GtkBackend\\ComboBoxBackend.cs",
+      "Line": 44,
+      "Text": "needs fix: no events with or without event box",
+      "Context": "\r\n\t\tpublic override void Initialize ()\r\n\t\t{\r\n\t\t\t//NeedsEventBox = false;  // TODO: needs fix: no events with or without event box\r\n\t\t\tWidget = (Gtk.ComboBox) CreateWidget ();\r\n\t\t\tif (Widget.Cells.Length == 0) {\r\n\t\t\t\tvar cr = new Gtk.CellRendererText ();",
+      "StartLine": 41,
+      "EndLine": 47
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "Xwt.Gtk\\Xwt.GtkBackend\\GtkInterop.cs",
+      "Line": 118,
+      "Text": "support \u0022link-color\u0022 style prop for TextLayoutBackendHandler and CellRendererText",
+      "Context": "\t\t\t\tAddFontAttribute ((Pango.FontDescription)Toolkit.GetBackend (xa.Font), start, end);\r\n\t\t\t}\r\n\t\t\telse if (attr is LinkTextAttribute) {\r\n\t\t\t\t// TODO: support \u0022link-color\u0022 style prop for TextLayoutBackendHandler and CellRendererText\r\n\t\t\t\tAddUnderlineAttribute (Pango.Underline.Single, start, end);\r\n\t\t\t\tAddForegroundAttribute (DefaultLinkColor, start, end);\r\n\t\t\t}",
+      "StartLine": 115,
+      "EndLine": 121
+    },
+    {
+      "Id": 12,
+      "Type": "FIXME",
+      "File": "Xwt.Gtk\\Xwt.GtkBackend\\GtkWorkarounds.cs",
+      "Line": 488,
+      "Text": "this is the correct behaviour for mac, check other platforms",
+      "Context": "\t\t\t\t\tGdk.Rectangle geometry = GetUsableMonitorGeometry (screen, screen.GetMonitorAtPoint (x, y));\r\n\t\t\t\t\t\r\n\t\t\t\t\t//whether to push or flip menus that would extend offscreen\r\n\t\t\t\t\t//FIXME: this is the correct behaviour for mac, check other platforms\r\n\t\t\t\t\tbool flip_left = true;\r\n\t\t\t\t\tbool flip_up   = false;\r\n\t\t\t\t\t",
+      "StartLine": 485,
+      "EndLine": 491
+    },
+    {
+      "Id": 13,
+      "Type": "FIXME",
+      "File": "Xwt.Gtk\\Xwt.GtkBackend\\GtkWorkarounds.cs",
+      "Line": 1508,
+      "Text": "we\u0027re only using a few bits of mod and mostly the lower bits of key - distribute it better",
+      "Context": "\t\t\r\n\t\tpublic override int GetHashCode ()\r\n\t\t{\r\n\t\t\t//FIXME: we\u0027re only using a few bits of mod and mostly the lower bits of key - distribute it better\r\n\t\t\treturn (int) Key ^ (int) Modifier;\r\n\t\t}\r\n\t\t",
+      "StartLine": 1505,
+      "EndLine": 1511
+    },
+    {
+      "Id": 14,
+      "Type": "FIXME",
+      "File": "Xwt.Gtk\\Xwt.GtkBackend\\MenuButtonBackend.cs",
+      "Line": 86,
+      "Text": "for some reason the menu\u0027s children don\u0027t get activated if we destroy",
+      "Context": "\t\t\t\t\tisOpen = false;\r\n\t\t\t\t\tWidget.SetStateNormal ();\r\n\t\t\t\t\t\r\n\t\t\t\t\t//FIXME: for some reason the menu\u0027s children don\u0027t get activated if we destroy \r\n\t\t\t\t\t//directly here, so use a timeout to delay it\r\n\t\t\t\t\tGLib.Timeout.Add (100, delegate {\r\n\t\t\t\t\t\t//menu.Destroy ();",
+      "StartLine": 83,
+      "EndLine": 89
+    },
+    {
+      "Id": 15,
+      "Type": "FIXME",
+      "File": "Xwt.Gtk\\Xwt.GtkBackend\\RichTextViewBackend.cs",
+      "Line": 332,
+      "Text": "support indentLevel",
+      "Context": "\t\t\tpublic void EmitStartParagraph (int indentLevel)\r\n\t\t\t{\r\n\t\t\t\tBreakParagraph ();\r\n\t\t\t\t//FIXME: support indentLevel\r\n\t\t\t}\r\n\r\n\t\t\tpublic void EmitEndParagraph ()",
+      "StartLine": 329,
+      "EndLine": 335
+    },
+    {
+      "Id": 16,
+      "Type": "FIXME",
+      "File": "Xwt.Gtk\\Xwt.GtkBackend\\RichTextViewBackend.cs",
+      "Line": 400,
+      "Text": "",
+      "Context": "\r\n\t\t\tpublic void EmitHorizontalRuler ()\r\n\t\t\t{\r\n\t\t\t\t//FIXME\r\n\t\t\t}\r\n\r\n\t\t\tpublic void EmitText (FormattedText markup)",
+      "StartLine": 397,
+      "EndLine": 403
+    },
+    {
+      "Id": 17,
+      "Type": "FIXME",
+      "File": "Xwt.Gtk\\Xwt.GtkBackend\\SearchTextEntryBackend.cs",
+      "Line": 661,
+      "Text": "Remove when restored to CheckMenuItem",
+      "Context": "\t\t\t\tget { return label; }\r\n\t\t\t}\r\n\t\t\t/*\r\n            // FIXME: Remove when restored to CheckMenuItem\r\n\t\t\tprivate bool active;\r\n\t\t\tpublic bool Active {\r\n\t\t\t\tget { return active; }",
+      "StartLine": 658,
+      "EndLine": 664
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "Xwt.Gtk\\Xwt.GtkBackend\\SegmentedButtonBackend.cs",
+      "Line": 53,
+      "Text": "support index",
+      "Context": "\r\n\t\tpublic void AddChildButton (int index, Button button)\r\n\t\t{\r\n\t\t\t// TODO: support index\r\n\t\t\tWidget.Add ((Gtk.Widget)((WidgetBackend)Toolkit.GetBackend (button)).NativeWidget);\r\n\t\t}\r\n",
+      "StartLine": 50,
+      "EndLine": 56
+    },
+    {
+      "Id": 19,
+      "Type": "TODO",
+      "File": "Xwt.Gtk\\Xwt.GtkBackend\\SegmentedButtonBackend.cs",
+      "Line": 64,
+      "Text": "",
+      "Context": "\r\n\t\tpublic void ReplaceChildButton (int index, Button newButton)\r\n\t\t{\r\n\t\t\t// TODO\r\n\t\t}\r\n\r\n\t\tpublic int Spacing {",
+      "StartLine": 61,
+      "EndLine": 67
+    },
+    {
+      "Id": 20,
+      "Type": "TODO",
+      "File": "Xwt.Gtk\\Xwt.GtkBackend\\Util.cs",
+      "Line": 156,
+      "Text": "use public.rtf when dep on MacOS 10.6",
+      "Context": "\t\t\t\t} else if (type == TransferDataType.Rtf) {\r\n\t\t\t\t\tGdk.Atom atom;\r\n\t\t\t\t\tif (Platform.IsMac) {\r\n\t\t\t\t\t\tatom = Gdk.Atom.Intern (\u0022NSRTFPboardType\u0022, false); //TODO: use public.rtf when dep on MacOS 10.6\r\n\t\t\t\t\t} else if (Platform.IsWindows) {\r\n\t\t\t\t\t\tatom = Gdk.Atom.Intern (\u0022Rich Text Format\u0022, false);\r\n\t\t\t\t\t} else {",
+      "StartLine": 153,
+      "EndLine": 159
+    },
+    {
+      "Id": 21,
+      "Type": "TODO",
+      "File": "Xwt.Gtk\\Xwt.GtkBackend\\Util.cs",
+      "Line": 167,
+      "Text": "use public.rtf when dep on MacOS 10.6",
+      "Context": "\t\t\t\telse if (type == TransferDataType.Html) {\r\n\t\t\t\t\tGdk.Atom atom;\r\n\t\t\t\t\tif (Platform.IsMac) {\r\n\t\t\t\t\t\tatom = Gdk.Atom.Intern (\u0022Apple HTML pasteboard type\u0022, false); //TODO: use public.rtf when dep on MacOS 10.6\r\n\t\t\t\t\t} else if (Platform.IsWindows) {\r\n\t\t\t\t\t\tatom = Gdk.Atom.Intern (\u0022HTML Format\u0022, false);\r\n\t\t\t\t\t} else {",
+      "StartLine": 164,
+      "EndLine": 170
+    },
+    {
+      "Id": 22,
+      "Type": "TODO",
+      "File": "Xwt.WPF\\Xwt.WPFBackend\\AccessibleBackend.AccessibilityHelper.cs",
+      "Line": 50,
+      "Text": "AccessibilityInUseChanged event would require listening for a top-level window\u0027 events in WndProc",
+      "Context": "\t\t\t}), DispatcherPriority.Normal);\r\n\t\t}\r\n\r\n\t\t// TODO: AccessibilityInUseChanged event would require listening for a top-level window\u0027 events in WndProc\r\n\t\tpublic event EventHandler AccessibilityInUseChanged;\r\n\t}\r\n}",
+      "StartLine": 47,
+      "EndLine": 53
+    },
+    {
+      "Id": 23,
+      "Type": "TODO",
+      "File": "Xwt.WPF\\Xwt.WPFBackend\\ComboBoxEntryBackend.cs",
+      "Line": 53,
+      "Text": "",
+      "Context": "\r\n\t\tpublic bool Completes\r\n\t\t{\r\n\t\t\tget; set; //TODO\r\n\t\t}\r\n\r\n\t\tprotected override double DefaultNaturalWidth",
+      "StartLine": 50,
+      "EndLine": 56
+    },
+    {
+      "Id": 24,
+      "Type": "TODO",
+      "File": "Xwt.WPF\\Xwt.WPFBackend\\ComboBoxTextEntryBackend.cs",
+      "Line": 193,
+      "Text": "",
+      "Context": "\r\n\t\tpublic void SetCompletions(string[] completions)\r\n\t\t{\r\n\t\t\t// TODO\r\n\t\t}\r\n\r\n\t\tpublic void SetCompletionMatchFunc (Func\u003Cstring, string, bool\u003E matchFunc)",
+      "StartLine": 190,
+      "EndLine": 196
+    },
+    {
+      "Id": 25,
+      "Type": "TODO",
+      "File": "Xwt.WPF\\Xwt.WPFBackend\\LabelBackend.cs",
+      "Line": 109,
+      "Text": "this is only supported on Win10 with UWP?",
+      "Context": "\t\t\tFocusOnUIThread ();\r\n\t\t}\r\n\r\n\t\tpublic bool Selectable { get; set; } // TODO: this is only supported on Win10 with UWP?\r\n\r\n\t\tpublic void SetFormattedText (FormattedText text)\r\n\t\t{",
+      "StartLine": 106,
+      "EndLine": 112
+    },
+    {
+      "Id": 26,
+      "Type": "TODO",
+      "File": "Xwt.WPF\\Xwt.WPFBackend\\LinkLabelBackend.cs",
+      "Line": 71,
+      "Text": "this is only supported on Win10 with UWP?",
+      "Context": "\t\t\t}\r\n\t\t}\r\n\r\n\t\tpublic bool Selectable { get; set; } // TODO: this is only supported on Win10 with UWP?\r\n\r\n\t\tpublic void SetFormattedText(FormattedText text)\r\n\t\t{",
+      "StartLine": 68,
+      "EndLine": 74
+    },
+    {
+      "Id": 27,
+      "Type": "TODO",
+      "File": "Xwt.WPF\\Xwt.WPFBackend\\LinkLabelBackend.cs",
+      "Line": 83,
+      "Text": "",
+      "Context": "\t\t\tset { Widget.HorizontalContentAlignment = DataConverter.ToWpfAlignment (value); }\r\n\t\t}\r\n\r\n\t\t// TODO\r\n\t\tpublic EllipsizeMode Ellipsize\r\n\t\t{\r\n\t\t\tget;",
+      "StartLine": 80,
+      "EndLine": 86
+    },
+    {
+      "Id": 28,
+      "Type": "TODO",
+      "File": "Xwt.WPF\\Xwt.WPFBackend\\ListViewBackend.cs",
+      "Line": 247,
+      "Text": "",
+      "Context": "\r\n\t\tpublic void StartEditingCell (int row, CellView cell)\r\n\t\t{\r\n\t\t\t// TODO\r\n\t\t}\r\n\r\n\t\tpublic void SetSource (IListDataSource source, IBackend sourceBackend)",
+      "StartLine": 244,
+      "EndLine": 250
+    },
+    {
+      "Id": 29,
+      "Type": "FIXME",
+      "File": "Xwt.WPF\\Xwt.WPFBackend\\RichTextViewBackend.cs",
+      "Line": 387,
+      "Text": "indentLevel",
+      "Context": "\r\n\t\t\tpublic void EmitStartParagraph (int indentLevel)\r\n\t\t\t{\r\n\t\t\t\t//FIXME: indentLevel\r\n\t\t\t\tEmitStartParagraph();\r\n\t\t\t}\r\n",
+      "StartLine": 384,
+      "EndLine": 390
+    },
+    {
+      "Id": 30,
+      "Type": "TODO",
+      "File": "Xwt.WPF\\Xwt.WPFBackend\\SelectColorDialogBackend.cs",
+      "Line": 50,
+      "Text": "Support alpha \u002B create custom WPF solution?",
+      "Context": "\r\n\t\tpublic bool Run(IWindowFrameBackend parent, string title, bool supportsAlpha)\r\n\t\t{\r\n\t\t\t//TODO: Support alpha \u002B create custom WPF solution?\r\n\t\t\tdialog.Title = title;\r\n\t\t\tif (parent != null)\r\n\t\t\t\treturn (this.dialog.ShowDialog(new XwtWin32Window(parent)) == DialogResult.OK);",
+      "StartLine": 47,
+      "EndLine": 53
+    },
+    {
+      "Id": 31,
+      "Type": "TODO",
+      "File": "Xwt.WPF\\Xwt.WPFBackend\\SpinButtonBackend.cs",
+      "Line": 69,
+      "Text": "impelement SetButtonStyle in WpfSpinButton",
+      "Context": "\r\n        public void SetButtonStyle(Xwt.ButtonStyle buttonStyle)\r\n        {\r\n            //TODO: impelement SetButtonStyle in WpfSpinButton\r\n        }\r\n\r\n        public double MinimumValue",
+      "StartLine": 66,
+      "EndLine": 72
+    },
+    {
+      "Id": 32,
+      "Type": "TODO",
+      "File": "Xwt.WPF\\Xwt.WPFBackend\\TextEntryBackend.cs",
+      "Line": 178,
+      "Text": "Should we ignore this for placeholder changes?",
+      "Context": "\t\t\t{\r\n\t\t\t\tswitch ((TextEntryEvent)eventId)\r\n\t\t\t\t{\r\n\t\t\t\t\t// TODO: Should we ignore this for placeholder changes?\r\n\t\t\t\t\tcase TextEntryEvent.Changed:\r\n\t\t\t\t\t\tTextBox.TextChanged \u002B= OnTextChanged;\r\n\t\t\t\t\t\tbreak;",
+      "StartLine": 175,
+      "EndLine": 181
+    },
+    {
+      "Id": 33,
+      "Type": "FIXME",
+      "File": "Xwt.WPF\\Xwt.WPFBackend\\WpfDesktopBackend.cs",
+      "Line": 51,
+      "Text": "Is it possible for the Y dpi to differ from the X dpi,",
+      "Context": "\t\tstatic bool cannotCallGetDpiForMonitor;\r\n\t\tpublic override double GetScaleFactor (object backend)\r\n\t\t{\r\n\t\t\t//FIXME: Is it possible for the Y dpi to differ from the X dpi,\r\n\t\t\t//  and if so, what should we do about it?\r\n\t\t\tint dpi = (int)BASELINE_DPI;\r\n",
+      "StartLine": 48,
+      "EndLine": 54
+    },
+    {
+      "Id": 34,
+      "Type": "TODO",
+      "File": "Xwt.XamMac\\Xwt.Mac\\AccerssibilityHelper.cs",
+      "Line": 23,
+      "Text": "Test if this works with VSM swizzle",
+      "Context": "\t\t\t\treturn;\r\n\r\n\t\t\ta11yHelperInstance = this;\r\n\t\t\t// TODO: Test if this works with VSM swizzle\r\n\t\t\tSwizzleNSApplicationAccessibilitySetter();\r\n\t\t}\r\n",
+      "StartLine": 20,
+      "EndLine": 26
+    },
+    {
+      "Id": 35,
+      "Type": "FIXME",
+      "File": "Xwt.XamMac\\Xwt.Mac\\ButtonBackend.cs",
+      "Line": 293,
+      "Text": "this fix doesn\u0027t work for the vibrant light theme, the label background is wrong if",
+      "Context": "\t\tpublic override NSAppearance EffectiveAppearance {\r\n\t\t\tget {\r\n\t\t\t\t// HACK: if vibrancy is enabled (inside popover) radios/checks don\u0027t handle background drawing correctly\r\n\t\t\t\t// FIXME: this fix doesn\u0027t work for the vibrant light theme, the label background is wrong if\r\n\t\t\t\t//        the window background is set to a custom color\r\n\t\t\t\tif (base.EffectiveAppearance.AllowsVibrancy \u0026\u0026\r\n\t\t\t\t    (buttonType == NSButtonType.Switch || buttonType == NSButtonType.Radio))",
+      "StartLine": 290,
+      "EndLine": 296
+    },
+    {
+      "Id": 36,
+      "Type": "FIXME",
+      "File": "Xwt.XamMac\\Xwt.Mac\\ComboBoxEntryBackend.cs",
+      "Line": 290,
+      "Text": "we need to find a more efficient way",
+      "Context": "\r\n\t\tvoid SourceChanged (object sender, ListRowEventArgs e)\r\n\t\t{\r\n\t\t\t// FIXME: we need to find a more efficient way\r\n\t\t\tcomboBox?.ReloadData ();\r\n\t\t}\r\n\t\t",
+      "StartLine": 287,
+      "EndLine": 293
+    },
+    {
+      "Id": 37,
+      "Type": "FIXME",
+      "File": "Xwt.XamMac\\Xwt.Mac\\DialogBackend.cs",
+      "Line": 83,
+      "Text": "should we check whether there is a Command.Cancel button and",
+      "Context": "\t\tvoid HandleCancelOperation (NSObject semder)\r\n\t\t{\r\n\t\t\tPerformClose (this);\r\n\t\t\t//FIXME: should we check whether there is a Command.Cancel button and\r\n\t\t\t//       respond with the command instead of a simple close (null response)?\r\n\t\t}\r\n",
+      "StartLine": 80,
+      "EndLine": 86
+    },
+    {
+      "Id": 38,
+      "Type": "TODO",
+      "File": "Xwt.XamMac\\Xwt.Mac\\FileDialogBackend.cs",
+      "Line": 41,
+      "Text": "since we use static out-of-proc panels, we should store initial values and reset on Cleanup",
+      "Context": "\t\tprotected NSSavePanel Panel {\r\n\t\t\tget {\r\n\t\t\t\tif (panel == null) {\r\n\t\t\t\t\t//TODO: since we use static out-of-proc panels, we should store initial values and reset on Cleanup\r\n\t\t\t\t\tpanel = GetFilePanel ();\r\n\t\t\t\t}\r\n\t\t\t\treturn panel;",
+      "StartLine": 38,
+      "EndLine": 44
+    },
+    {
+      "Id": 39,
+      "Type": "TODO",
+      "File": "Xwt.XamMac\\Xwt.Mac\\FileDialogBackend.cs",
+      "Line": 79,
+      "Text": "restore shared panel properties",
+      "Context": "\r\n\t\tpublic void Cleanup ()\r\n\t\t{\r\n\t\t\t//TODO: restore shared panel properties\r\n\t\t}\r\n\r\n\t\tpublic string Title {",
+      "StartLine": 76,
+      "EndLine": 82
+    },
+    {
+      "Id": 40,
+      "Type": "FIXME",
+      "File": "Xwt.XamMac\\Xwt.Mac\\LabelBackend.cs",
+      "Line": 152,
+      "Text": "technically not possible if we keep NSTextField",
+      "Context": "\t\t\t}\r\n\t\t}\r\n\r\n\t\t// FIXME: technically not possible if we keep NSTextField\r\n\t\t// as the backend because it\u0027s one-line only\r\n\t\tpublic WrapMode Wrap {\r\n\t\t\tget {",
+      "StartLine": 149,
+      "EndLine": 155
+    },
+    {
+      "Id": 41,
+      "Type": "TODO",
+      "File": "Xwt.XamMac\\Xwt.Mac\\ListViewBackend.cs",
+      "Line": 156,
+      "Text": "Reloading single rows would be slightly more efficient.",
+      "Context": "\t\t\ttsource = new ListSource (source);\r\n\t\t\tTable.DataSource = tsource;\r\n\r\n\t\t\t//TODO: Reloading single rows would be slightly more efficient.\r\n\t\t\t//      According to NSTableView.ReloadData() documentation,\r\n\t\t\t//      only the visible rows are reloaded.\r\n\t\t\tsource.RowInserted \u002B= (sender, e) =\u003E {",
+      "StartLine": 153,
+      "EndLine": 159
+    },
+    {
+      "Id": 42,
+      "Type": "TODO",
+      "File": "Xwt.XamMac\\Xwt.Mac\\MacSystemInformation.cs",
+      "Line": 49,
+      "Text": "there are other gestalt selectors that return info we might want to display",
+      "Context": "\t\t[System.Runtime.InteropServices.DllImport (\u0022/System/Library/Frameworks/Carbon.framework/Versions/Current/Carbon\u0022)]\r\n\t\tstatic extern int Gestalt (int selector, out int result);\r\n\t\t\r\n\t\t//TODO: there are other gestalt selectors that return info we might want to display\r\n\t\t//mac API for obtaining info about the system\r\n\t\tstatic int Gestalt (string selector)\r\n\t\t{",
+      "StartLine": 46,
+      "EndLine": 52
+    },
+    {
+      "Id": 43,
+      "Type": "FIXME",
+      "File": "Xwt.XamMac\\Xwt.Mac\\MenuButtonBackend.cs",
+      "Line": 91,
+      "Text": "mutating the Menu feels nasty, but NSPopUpButton doesn\u0027t give us much choice.. :/",
+      "Context": "\t\t\t\tm = (MenuBackend) eventSink.OnCreateMenu ();\r\n\t\t\t});\r\n\t\t\tif (m != null) {\r\n\t\t\t\t// FIXME: mutating the Menu feels nasty, but NSPopUpButton doesn\u0027t give us much choice.. :/\r\n\t\t\t\t// see http://www.cocoabuilder.com/archive/cocoa/115220-nspopupbutton-and-actions.html\r\n\t\t\t\tif (m.ItemAt (0).Title != Title)\r\n\t\t\t\t\tm.InsertItem (new NSMenuItem (Title), 0);",
+      "StartLine": 88,
+      "EndLine": 94
+    },
+    {
+      "Id": 44,
+      "Type": "TODO",
+      "File": "Xwt.XamMac\\Xwt.Mac\\PopupWindowBackend.cs",
+      "Line": 41,
+      "Text": "Merge back with WindowBackend and reuse code",
+      "Context": "using Xwt.Backends;\r\nusing Xwt.Drawing;\r\n\r\n// TODO: Merge back with WindowBackend and reuse code\r\n\r\nnamespace Xwt.Mac\r\n{",
+      "StartLine": 38,
+      "EndLine": 44
+    },
+    {
+      "Id": 45,
+      "Type": "TODO",
+      "File": "Xwt.XamMac\\Xwt.Mac\\PopupWindowBackend.cs",
+      "Line": 66,
+      "Text": "do it only if mouse move events are enabled in a widget",
+      "Context": "\r\n\t\t\tAccessibilityRole = NSAccessibilityRoles.PopoverRole;\r\n\r\n\t\t\t// TODO: do it only if mouse move events are enabled in a widget\r\n\t\t\tAcceptsMouseMovedEvents = true;\r\n\r\n\t\t\tWillClose \u002B= delegate {",
+      "StartLine": 63,
+      "EndLine": 69
+    },
+    {
+      "Id": 46,
+      "Type": "FIXME",
+      "File": "Xwt.XamMac\\Xwt.Mac\\RichTextViewBackend.cs",
+      "Line": 281,
+      "Text": "the NSAppearance does not define a color for links,",
+      "Context": "\t\t\tbase.ViewDidMoveToWindow ();\r\n\t\t\tif (MacSystemInformation.OsVersion \u003C MacSystemInformation.Mavericks)\r\n\t\t\t\treturn;\r\n\t\t\t// FIXME: the NSAppearance does not define a color for links,\r\n\t\t\t//        this may change in the future, but for now use the fallback color\r\n\t\t\tif (Window?.EffectiveAppearance?.Name == NSAppearance.NameVibrantDark) {\r\n\t\t\t\tvar ns = new NSMutableDictionary (LinkTextAttributes);",
+      "StartLine": 278,
+      "EndLine": 284
+    },
+    {
+      "Id": 47,
+      "Type": "TODO",
+      "File": "Xwt.XamMac\\Xwt.Mac\\RichTextViewBackend.cs",
+      "Line": 329,
+      "Text": "Reimplement this to get proper mouse cursor for link text.",
+      "Context": "\t\t\t\tTextStorage.EnumerateAttributes (new NSRange (0, TextStorage.Length), NSAttributedStringEnumeration.None, (NSDictionary attrs, NSRange range, ref bool stop) =\u003E {\r\n\t\t\t\t\tstop = false;\r\n\t\t\t\t\tif (attrs.ContainsKey (NSStringAttributeKey.Link)) {\r\n\t\t\t\t\t\t// TODO: Reimplement this to get proper mouse cursor for link text.\r\n\t\t\t\t\t\t//       GetRects comes from NSTextFinderClient, which NSTextView does not officially implement\r\n\t\t\t\t\t\t//       so it is no longer bound. However, NSTextView does unofficially support this protocol\r\n\t\t\t\t\t\t//       so this could be fixed by manually sending the getRects: message.",
+      "StartLine": 326,
+      "EndLine": 332
+    },
+    {
+      "Id": 48,
+      "Type": "FIXME",
+      "File": "Xwt.XamMac\\Xwt.Mac\\RichTextViewBackend.cs",
+      "Line": 552,
+      "Text": "perhaps use CSS indent?",
+      "Context": "\t\t\t\tparagraphIndent = new Stack\u003Cint\u003E ();\r\n\t\t\tparagraphIndent.Push (indentLevel);\r\n\r\n\t\t\t// FIXME: perhaps use CSS indent?\r\n\t\t\tfor (int i = 0; i \u003C indentLevel; i\u002B\u002B)\r\n\t\t\t\txmlWriter.WriteStartElement (\u0022blockindent\u0022);\r\n\t\t\txmlWriter.WriteStartElement (\u0022p\u0022);",
+      "StartLine": 549,
+      "EndLine": 555
+    },
+    {
+      "Id": 49,
+      "Type": "FIXME",
+      "File": "Xwt.XamMac\\Xwt.Mac\\RichTextViewBackend.cs",
+      "Line": 597,
+      "Text": "it appears NSTextView ignores \u0027title\u0027 when it\u0027s told to display",
+      "Context": "\t\t\txmlWriter.WriteStartElement (\u0022a\u0022);\r\n\t\t\txmlWriter.WriteAttributeString (\u0022href\u0022, href);\r\n\r\n\t\t\t// FIXME: it appears NSTextView ignores \u0027title\u0027 when it\u0027s told to display\r\n\t\t\t// link tooltips - it will use the URL instead. See if there\u0027s a way to make\r\n\t\t\t// it show the actual title\r\n\t\t\txmlWriter.WriteAttributeString (\u0022title\u0022, title);",
+      "StartLine": 594,
+      "EndLine": 600
+    },
+    {
+      "Id": 50,
+      "Type": "TODO",
+      "File": "Xwt.XamMac\\Xwt.Mac\\SpinButtonBackend.cs",
+      "Line": 240,
+      "Text": "implement key climb rate",
+      "Context": "\t\t\treturn false;\r\n\t\t}\r\n\r\n\t\t//TODO: implement key climb rate\r\n\t\tpublic double ClimbRate { get; set; }\r\n\r\n\t\tpublic int Digits {",
+      "StartLine": 237,
+      "EndLine": 243
+    },
+    {
+      "Id": 51,
+      "Type": "TODO",
+      "File": "Xwt.XamMac\\Xwt.Mac\\TableViewBackend.cs",
+      "Line": 267,
+      "Text": "",
+      "Context": "\r\n\t\tpublic void StartEditingCell (int row, CellView cell)\r\n\t\t{\r\n\t\t\t// TODO\r\n\t\t}\r\n\r\n\t\tpublic abstract object GetValue (object pos, int nField);",
+      "StartLine": 264,
+      "EndLine": 270
+    },
+    {
+      "Id": 52,
+      "Type": "FIXME",
+      "File": "Xwt.XamMac\\Xwt.Mac\\TableViewBackend.cs",
+      "Line": 450,
+      "Text": "when building using Xcode 12, macOS stops redrawing subviews on selection change",
+      "Context": "\t\t\t\t// if Selection has been changed.\r\n\t\t\t\tNeedsDisplay = true;\r\n\r\n\t\t\t\t// FIXME: when building using Xcode 12, macOS stops redrawing subviews on selection change\r\n\t\t\t\t// We have always a CompositeCell with Subviews for real cell views\r\n\t\t\t\tforeach (var sub in Subviews)\r\n\t\t\t\t{",
+      "StartLine": 447,
+      "EndLine": 453
+    },
+    {
+      "Id": 53,
+      "Type": "FIXME",
+      "File": "Xwt.XamMac\\Xwt.Mac\\TextLayoutBackendHandler.cs",
+      "Line": 250,
+      "Text": "we need to find a better way to accomplish this without the need to reset all attributes.",
+      "Context": "\t\t\t\t// before all other attributes are set, otherwise it will remove all other foreground colors.\r\n\t\t\t\tif (foregroundColor != null \u0026\u0026 !Attributes.Any (a =\u003E a is ColorTextAttribute \u0026\u0026 a.StartIndex == 0 \u0026\u0026 a.Count == Text.Length))\r\n\t\t\t\t{\r\n\t\t\t\t\t// FIXME: we need to find a better way to accomplish this without the need to reset all attributes.\r\n\t\t\t\t\tResetAttributes(NSColor.FromCGColor(foregroundColor));\r\n\t\t\t\t\ttempForegroundSet = true;\r\n\t\t\t\t}",
+      "StartLine": 247,
+      "EndLine": 253
+    },
+    {
+      "Id": 54,
+      "Type": "TODO",
+      "File": "Xwt.XamMac\\Xwt.Mac\\Util.cs",
+      "Line": 746,
+      "Text": "",
+      "Context": "\t\t\t\r\n\t\t\treturn Accessibility.Role.Custom;\r\n\r\n\t\t\t// TODO:\r\n\t\t\t//NSAccessibilityRoles.ApplicationRole;\r\n\t\t\t//NSAccessibilityRoles.BrowserRole;\r\n\t\t\t//NSAccessibilityRoles.BusyIndicatorRole;",
+      "StartLine": 743,
+      "EndLine": 749
+    },
+    {
+      "Id": 55,
+      "Type": "TODO",
+      "File": "Xwt.XamMac\\Xwt.Mac\\ViewBackend.cs",
+      "Line": 242,
+      "Text": "load transparent cursor",
+      "Context": "\t\t\telse if (cursor == CursorType.ResizeUpDown)\r\n\t\t\t\tCursor = NSCursor.ResizeUpDownCursor;\r\n\t\t\telse if (cursor == CursorType.Invisible)\r\n\t\t\t\t// TODO: load transparent cursor\r\n\t\t\t\tCursor = NSCursor.ArrowCursor;\r\n\t\t\telse if (cursor == CursorType.Move)\r\n\t\t\t\tCursor = NSCursor.ClosedHandCursor;",
+      "StartLine": 239,
+      "EndLine": 245
+    },
+    {
+      "Id": 56,
+      "Type": "TODO",
+      "File": "Xwt.XamMac\\Xwt.Mac\\WindowBackend.cs",
+      "Line": 66,
+      "Text": "do it only if mouse move events are enabled in a widget",
+      "Context": "\t\t\tContentView.AutoresizesSubviews = true;\r\n\t\t\tContentView.Hidden = true;\r\n\r\n\t\t\t// TODO: do it only if mouse move events are enabled in a widget\r\n\t\t\tAcceptsMouseMovedEvents = true;\r\n\r\n\t\t\tCenter ();",
+      "StartLine": 63,
+      "EndLine": 69
+    },
+    {
+      "Id": 57,
+      "Type": "TODO",
+      "File": "Xwt.XamMac\\Xwt.Mac\\WindowFrameBackend.cs",
+      "Line": 136,
+      "Text": "",
+      "Context": "\t\t\tset { Window.AlphaValue = (float)value; }\r\n\t\t}\r\n\r\n\t\tpublic bool Sensitive { // TODO\r\n\t\t\tget;\r\n\t\t\tset;\r\n\t\t}",
+      "StartLine": 133,
+      "EndLine": 139
+    },
+    {
+      "Id": 58,
+      "Type": "TODO",
+      "File": "Xwt.XamMac\\Xwt.Mac\\WindowFrameBackend.cs",
+      "Line": 249,
+      "Text": "",
+      "Context": "\t\tvoid EnableVisibilityEvent (WindowFrameEvent ev)\r\n\t\t{\r\n\t\t\tif (!VisibilityEventsEnabled ()) {\r\n\t\t\t\t// TODO\r\n\t\t\t}\r\n\t\t}\r\n",
+      "StartLine": 246,
+      "EndLine": 252
+    },
+    {
+      "Id": 59,
+      "Type": "TODO",
+      "File": "Xwt.XamMac\\Xwt.Mac\\WindowFrameBackend.cs",
+      "Line": 269,
+      "Text": "",
+      "Context": "\t\tvoid DisableVisibilityEvent ()\r\n\t\t{\r\n\t\t\tif (!VisibilityEventsEnabled ()) {\r\n\t\t\t\t// TODO\r\n\t\t\t}\r\n\t\t}\r\n",
+      "StartLine": 266,
+      "EndLine": 272
+    },
+    {
+      "Id": 60,
+      "Type": "TODO",
+      "File": "Xwt.XamMac\\Xwt.Mac\\WindowFrameBackend.cs",
+      "Line": 337,
+      "Text": "why this?",
+      "Context": "\r\n\t\tvoid IWindowFrameBackend.SetTransientFor (IWindowFrameBackend parent)\r\n\t\t{\r\n\t\t\t//TODO: why this?\r\n\t\t\tif (!((IWindowFrameBackend)this).ShowInTaskbar)\r\n\t\t\t\tWindow.StyleMask \u0026= ~NSWindowStyle.Miniaturizable;\r\n",
+      "StartLine": 334,
+      "EndLine": 340
+    },
+    {
+      "Id": 61,
+      "Type": "FIXME",
+      "File": "Xwt.XamMac\\Xwt.Mac.CellViews\\CellUtil.cs",
+      "Line": 73,
+      "Text": "although the cell views are based on XwtComponent, they don\u0027t implement",
+      "Context": "\t\t\tICellViewFrontend fr = cell;\r\n\t\t\tCellViewBackend backend = null;\r\n\t\t\ttry {\r\n\t\t\t\t//FIXME: although the cell views are based on XwtComponent, they don\u0027t implement\r\n\t\t\t\t//       the dynamic registration based backend creation and there is no way to\r\n\t\t\t\t//       identify whether the frontend has already a valid backend.\r\n\t\t\t\tbackend = cell.GetBackend () as CellViewBackend;",
+      "StartLine": 70,
+      "EndLine": 76
+    },
+    {
+      "Id": 62,
+      "Type": "TODO",
+      "File": "TestApps\\Samples\\Samples\\DrawingFigures.cs",
+      "Line": 201,
+      "Text": "same stuff with arc",
+      "Context": "\t\t\tpaint ();\r\n\t\t\tctx.Restore ();\r\n\t\t\t\r\n\t\t\t//Todo: same stuff with arc\r\n\t\t}\r\n\r\n\t\tpublic virtual void Curves2 (Context ctx, double sx, double sy)",
+      "StartLine": 198,
+      "EndLine": 204
+    }
+  ]
+}

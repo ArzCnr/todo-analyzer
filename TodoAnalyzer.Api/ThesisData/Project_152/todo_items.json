@@ -1,0 +1,415 @@
+{
+  "Project": "nicehash/NiceHashMiner-Archived",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "NiceHashMiner\\International.cs",
+      "Line": 36,
+      "Text": ", Globals.JsonSettings not sure since data must be localized",
+      "Context": "                {\r\n                    try\r\n                    {\r\n                        Language l = JsonConvert.DeserializeObject\u003CLanguage\u003E(File.ReadAllText(fi.FullName)); // TODO , Globals.JsonSettings not sure since data must be localized\r\n                        langs.Add(l);\r\n                    }\r\n                    catch (Exception ex)",
+      "StartLine": 33,
+      "EndLine": 39
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "NiceHashMiner\\Devices\\ComputeDevice.cs",
+      "Line": 201,
+      "Text": "probably not needed",
+      "Context": "                conf.NiceHashID = algo.NiceHashID;\r\n                conf.SecondaryNiceHashID = algo.SecondaryNiceHashID;\r\n                conf.MinerBaseType = algo.MinerBaseType;\r\n                conf.MinerName = algo.MinerName; // TODO probably not needed\r\n                conf.BenchmarkSpeed = algo.BenchmarkSpeed;\r\n                conf.SecondaryBenchmarkSpeed = algo.SecondaryBenchmarkSpeed;\r\n                conf.ExtraLaunchParameters = algo.ExtraLaunchParameters;",
+      "StartLine": 198,
+      "EndLine": 204
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "NiceHashMiner\\Devices\\ComputeDeviceManager.cs",
+      "Line": 168,
+      "Text": "update this to report undetected hardware",
+      "Context": "                // #5 uncheck CPU if GPUs present, call it after we Query all devices\r\n                Group.UncheckedCPU();\r\n\r\n                // TODO update this to report undetected hardware\r\n                // #6 check NVIDIA, AMD devices count\r\n                int NVIDIA_count = 0;\r\n                {",
+      "StartLine": 165,
+      "EndLine": 171
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "NiceHashMiner\\Devices\\ComputeDeviceManager.cs",
+      "Line": 351,
+      "Text": "important move this to settings",
+      "Context": "                        Avaliable.CPUsCount = 0;\r\n                    }\r\n\r\n                    // TODO important move this to settings\r\n                    int ThreadsPerCPUMask = ThreadsPerCPU;\r\n                    Globals.ThreadsPerCPU = ThreadsPerCPU;\r\n",
+      "StartLine": 348,
+      "EndLine": 354
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "NiceHashMiner\\Devices\\ComputeDeviceManager.cs",
+      "Line": 410,
+      "Text": "",
+      "Context": "                            }\r\n                        }\r\n                    } catch (Exception ex) {\r\n                        // TODO\r\n                        Helpers.ConsolePrint(TAG, \u0022CudaDevicesDetection threw Exception: \u0022 \u002B ex.Message);\r\n                    } finally {\r\n                        if (QueryCudaDevicesString != \u0022\u0022) {",
+      "StartLine": 407,
+      "EndLine": 413
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "NiceHashMiner\\Devices\\ComputeDeviceManager.cs",
+      "Line": 435,
+      "Text": "remove",
+      "Context": "                            //bool isOverSM6 = cudaDev.SM_major \u003E 6;\r\n                            bool skip = isUnderSM21;\r\n                            string skipOrAdd = skip ? \u0022SKIPED\u0022 : \u0022ADDED\u0022;\r\n                            string isDisabledGroupStr = \u0022\u0022; // TODO remove\r\n                            string etherumCapableStr = cudaDev.IsEtherumCapable() ? \u0022YES\u0022 : \u0022NO\u0022;\r\n                            stringBuilder.AppendLine(String.Format(\u0022\\t{0} device{1}:\u0022, skipOrAdd, isDisabledGroupStr));\r\n                            stringBuilder.AppendLine(String.Format(\u0022\\t\\tID: {0}\u0022, cudaDev.DeviceID.ToString()));",
+      "StartLine": 432,
+      "EndLine": 438
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "NiceHashMiner\\Devices\\ComputeDeviceManager.cs",
+      "Line": 516,
+      "Text": "",
+      "Context": "                            }\r\n                        }\r\n                    } catch (Exception ex) {\r\n                        // TODO\r\n                        Helpers.ConsolePrint(TAG, \u0022AMDOpenCLDeviceDetection threw Exception: \u0022 \u002B ex.Message);\r\n                    } finally {\r\n                        if (QueryOpenCLDevicesString != \u0022\u0022) {",
+      "StartLine": 513,
+      "EndLine": 519
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "NiceHashMiner\\Devices\\ComputeDeviceManager.cs",
+      "Line": 568,
+      "Text": "checking radeon drivers only?",
+      "Context": "                        deviceDriverOld[vidContrllr.Name] = false;\r\n                        deviceDriverNO_neoscrypt_lyra2re[vidContrllr.Name] = false;\r\n                        Version sgminer_NO_neoscrypt_lyra2re = new Version(\u002221.19.164.1\u0022);\r\n                        // TODO checking radeon drivers only?\r\n                        if ((vidContrllr.Name.Contains(\u0022AMD\u0022) || vidContrllr.Name.Contains(\u0022Radeon\u0022)) \u0026\u0026 ShowWarningDialog == false) {\r\n                            Version AMDDriverVersion = new Version(vidContrllr.DriverVersion);\r\n",
+      "StartLine": 565,
+      "EndLine": 571
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "NiceHashMiner\\Devices\\ComputeDeviceManager.cs",
+      "Line": 691,
+      "Text": "check discrete and integrated GPU separation",
+      "Context": "\r\n                                                            if (ADL.ADL_SUCCESS == ADLRet) {\r\n                                                                // we are looking for amd\r\n                                                                // TODO check discrete and integrated GPU separation\r\n                                                                var vendorID = OSAdapterInfoData.ADLAdapterInfo[i].VendorID;\r\n                                                                var devName = OSAdapterInfoData.ADLAdapterInfo[i].AdapterName;\r\n                                                                if (vendorID == AMD_VENDOR_ID",
+      "StartLine": 688,
+      "EndLine": 694
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "NiceHashMiner\\Devices\\ComputeDeviceManager.cs",
+      "Line": 751,
+      "Text": "",
+      "Context": "                                        if (null != ADL.ADL_Main_Control_Destroy)\r\n                                            ADL.ADL_Main_Control_Destroy();\r\n                                    } else {\r\n                                        // TODO\r\n                                        Helpers.ConsolePrint(TAG, \u0022ADL_Main_Control_Create() returned error code \u0022 \u002B ADLRet.ToString());\r\n                                        Helpers.ConsolePrint(TAG, \u0022Check if ADL is properly installed!\u0022);\r\n                                        isAdlInit = false;",
+      "StartLine": 748,
+      "EndLine": 754
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "NiceHashMiner\\Forms\\Form_3rdParty_TOS.cs",
+      "Line": 17,
+      "Text": "update 3rd party TOS",
+      "Context": "        public Form_3rdParty_TOS() {\r\n            InitializeComponent();\r\n\r\n            // TODO update 3rd party TOS\r\n            this.Text = International.GetText(\u0022Form_Main_3rdParty_Title\u0022);\r\n            this.label_Tos.Text = International.GetText(\u0022Form_Main_3rdParty_Text\u0022);\r\n            this.button_Agree.Text = International.GetText(\u0022Form_Main_3rdParty_Button_Agree_Text\u0022);",
+      "StartLine": 14,
+      "EndLine": 20
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "NiceHashMiner\\Forms\\Form_Benchmark.cs",
+      "Line": 184,
+      "Text": ") {",
+      "Context": "                //// enable disable status, NOT needed\r\n                //if (cdvo.IsEnabled \u0026\u0026 _benchmarkDevicesAlgorithmStatus[uuid] \u003E= BenchmarkSettingsStatus.DISABLED_NONE) {\r\n                //    _benchmarkDevicesAlgorithmStatus[uuid] -= 2;\r\n                //} else if (!cdvo.IsEnabled \u0026\u0026 _benchmarkDevicesAlgorithmStatus[uuid] \u003C= BenchmarkSettingsStatus.TODO) {\r\n                //    _benchmarkDevicesAlgorithmStatus[uuid] \u002B= 2;\r\n                //}\r\n            }",
+      "StartLine": 181,
+      "EndLine": 187
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "NiceHashMiner\\Forms\\Form_Benchmark.cs",
+      "Line": 295,
+      "Text": "fix locale for benchmark enabled label",
+      "Context": "            StartStopBtn.Text = International.GetText(\u0022SubmitResultDialog_StartBtn\u0022);\r\n            CloseBtn.Text = International.GetText(\u0022SubmitResultDialog_CloseBtn\u0022);\r\n\r\n            // TODO fix locale for benchmark enabled label\r\n            devicesListViewEnableControl1.InitLocale();\r\n            benchmarkOptions1.InitLocale();\r\n            algorithmsListView1.InitLocale();",
+      "StartLine": 292,
+      "EndLine": 298
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "NiceHashMiner\\Forms\\Form_Benchmark.cs",
+      "Line": 336,
+      "Text": "add list for safety and kill all miners",
+      "Context": "            CloseBtn.Enabled = true;\r\n        }\r\n\r\n        // TODO add list for safety and kill all miners\r\n        private void StopButonClick() {\r\n            _benchmarkingTimer.Stop();\r\n            _inBenchmark = false;",
+      "StartLine": 333,
+      "EndLine": 339
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "NiceHashMiner\\Forms\\Form_Benchmark.cs",
+      "Line": 370,
+      "Text": "benchmark check scope",
+      "Context": "                    return false;\r\n                }\r\n            }\r\n            // device todo benchmark check scope\r\n            {\r\n                bool nothingToBench = true;\r\n                foreach (var statusKpv in _benchmarkDevicesAlgorithmStatus) {",
+      "StartLine": 367,
+      "EndLine": 373
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "NiceHashMiner\\Forms\\Form_Main.cs",
+      "Line": 200,
+      "Text": "add loading step",
+      "Context": "            StartupTimer = null;\r\n\r\n            // Internals Init\r\n            // TODO add loading step\r\n            MinersSettingsManager.Init();\r\n\r\n            if (!Helpers.InternalCheckIsWow64()) {",
+      "StartLine": 197,
+      "EndLine": 203
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "NiceHashMiner\\Forms\\MinerFileNotFoundDialog.cs",
+      "Line": 11,
+      "Text": "probably remove",
+      "Context": "\r\nnamespace NiceHashMiner\r\n{\r\n    // TODO probably remove\r\n    public partial class MinerFileNotFoundDialog : Form\r\n    {\r\n        public bool DisableDetection;",
+      "StartLine": 8,
+      "EndLine": 14
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "NiceHashMiner\\Miners\\Miner.cs",
+      "Line": 84,
+      "Text": "check this",
+      "Context": "        public bool IsRunning { get; protected set; }\r\n        protected string Path { get; private set; }\r\n        protected string LastCommandLine { get; set; }\r\n        // TODO check this \r\n        protected double PreviousTotalMH;\r\n        // the defaults will be \r\n        protected string WorkingDirectory { get; private set; }",
+      "StartLine": 81,
+      "EndLine": 87
+    },
+    {
+      "Id": 19,
+      "Type": "TODO",
+      "File": "NiceHashMiner\\Miners\\Miner.cs",
+      "Line": 112,
+      "Text": "maybe set for individual miner cooldown/retries logic variables",
+      "Context": "        protected List\u003Cstring\u003E bench_lines;\r\n\r\n        \r\n        // TODO maybe set for individual miner cooldown/retries logic variables\r\n        // this replaces MinerAPIGraceSeconds(AMD)\r\n        private const int _MIN_CooldownTimeInMilliseconds = 5 * 1000; // 5 seconds\r\n        //private const int _MIN_CooldownTimeInMilliseconds = 1000; // TESTING",
+      "StartLine": 109,
+      "EndLine": 115
+    },
+    {
+      "Id": 20,
+      "Type": "TODO",
+      "File": "NiceHashMiner\\Miners\\Miner.cs",
+      "Line": 314,
+      "Text": "remove algorithm",
+      "Context": "            return timeInSeconds \u002B 120; // wait time plus two minutes\r\n        }\r\n\r\n        // TODO remove algorithm\r\n        abstract protected string BenchmarkCreateCommandLine(Algorithm algorithm, int time);\r\n\r\n        // The benchmark config and algorithm must guarantee that they are compatible with miner",
+      "StartLine": 311,
+      "EndLine": 317
+    },
+    {
+      "Id": 21,
+      "Type": "TODO",
+      "File": "NiceHashMiner\\Miners\\Miner.cs",
+      "Line": 759,
+      "Text": "aname",
+      "Context": "\r\n        protected APIData GetSummaryCPU_CCMINER() {\r\n            string resp;\r\n            // TODO aname\r\n            string aname = null;\r\n            APIData ad = new APIData(MiningSetup.CurrentAlgorithmType);\r\n",
+      "StartLine": 756,
+      "EndLine": 762
+    },
+    {
+      "Id": 22,
+      "Type": "TODO",
+      "File": "NiceHashMiner\\Miners\\MiningSession.cs",
+      "Line": 200,
+      "Text": "FOR NOW USD ONLY",
+      "Context": "\r\n        // full of state\r\n        private bool CheckIfProfitable(double CurrentProfit, bool log = true) {\r\n            // TODO FOR NOW USD ONLY\r\n            var currentProfitUSD = (CurrentProfit * Globals.BitcoinUSDRate);\r\n            IsProfitable = \r\n                IsMiningRegardlesOfProfit",
+      "StartLine": 197,
+      "EndLine": 203
+    },
+    {
+      "Id": 23,
+      "Type": "TODO",
+      "File": "NiceHashMiner\\Miners\\MiningSession.cs",
+      "Line": 358,
+      "Text": "check if DaggerHashimoto",
+      "Context": "                            if (newAlgoType != _runningGroupMiners[runningGroupKey].AlgorithmType) {\r\n                                // remove current one and schedule to stop mining\r\n                                toStopGroupMiners[runningGroupKey] = _runningGroupMiners[runningGroupKey];\r\n                                // create new one TODO check if DaggerHashimoto\r\n                                GroupMiner newGroupMiner = null;\r\n                                if (newAlgoType == AlgorithmType.DaggerHashimoto) {\r\n                                    if (_ethminerNVIDIAPaused != null \u0026\u0026 _ethminerNVIDIAPaused.Key == runningGroupKey) {",
+      "StartLine": 355,
+      "EndLine": 361
+    },
+    {
+      "Id": 24,
+      "Type": "TODO",
+      "File": "NiceHashMiner\\Miners\\MiningSession.cs",
+      "Line": 389,
+      "Text": "check if daggerHashimoto and save",
+      "Context": "                foreach (var toStop in toStopGroupMiners.Values) {\r\n                    toStop.Stop();\r\n                    _runningGroupMiners.Remove(toStop.Key);\r\n                    // TODO check if daggerHashimoto and save\r\n                    if(toStop.AlgorithmType == AlgorithmType.DaggerHashimoto) {\r\n                        if (toStop.DeviceType == DeviceType.NVIDIA) {\r\n                            _ethminerNVIDIAPaused = toStop;",
+      "StartLine": 386,
+      "EndLine": 392
+    },
+    {
+      "Id": 25,
+      "Type": "TODO",
+      "File": "NiceHashMiner\\Miners\\sgminer.cs",
+      "Line": 276,
+      "Text": "_currentMinerReadStatus",
+      "Context": "\r\n        #endregion // Decoupled benchmarking routines\r\n\r\n        // TODO _currentMinerReadStatus\r\n        public override APIData GetSummary() {\r\n            string resp;\r\n            APIData ad = new APIData(MiningSetup.CurrentAlgorithmType);",
+      "StartLine": 273,
+      "EndLine": 279
+    },
+    {
+      "Id": 26,
+      "Type": "TODO",
+      "File": "NiceHashMiner\\Utils\\Helpers.cs",
+      "Line": 164,
+      "Text": "could have multiple cpus",
+      "Context": "            return serial;\r\n        }\r\n\r\n        // TODO could have multiple cpus\r\n        public static string GetCpuID() {\r\n            string id = \u0022N/A\u0022;\r\n            try {",
+      "StartLine": 161,
+      "EndLine": 167
+    },
+    {
+      "Id": 27,
+      "Type": "TODO",
+      "File": "NiceHashMiner\\Utils\\MinersDownloader.cs",
+      "Line": 99,
+      "Text": "handle Cancelled",
+      "Context": "            _stopwatch = null;\r\n\r\n            if (e.Cancelled == true) {\r\n                // TODO handle Cancelled\r\n                Helpers.ConsolePrint(TAG, \u0022DownloadCompleted Cancelled\u0022);\r\n            } else {\r\n                // TODO handle Success",
+      "StartLine": 96,
+      "EndLine": 102
+    },
+    {
+      "Id": 28,
+      "Type": "TODO",
+      "File": "NiceHashMiner\\Utils\\MinersDownloader.cs",
+      "Line": 102,
+      "Text": "handle Success",
+      "Context": "                // TODO handle Cancelled\r\n                Helpers.ConsolePrint(TAG, \u0022DownloadCompleted Cancelled\u0022);\r\n            } else {\r\n                // TODO handle Success\r\n                Helpers.ConsolePrint(TAG, \u0022DownloadCompleted Success\u0022);\r\n                // wait one second for binary to exist\r\n                System.Threading.Thread.Sleep(1000);",
+      "StartLine": 99,
+      "EndLine": 105
+    },
+    {
+      "Id": 29,
+      "Type": "TODO",
+      "File": "NiceHashMiner\\Configs\\Data\\GeneralConfig.cs",
+      "Line": 33,
+      "Text": "deprecate this",
+      "Context": "        public int MinerRestartDelayMS = 500;\r\n\r\n        public BenchmarkTimeLimitsConfig BenchmarkTimeLimits = new BenchmarkTimeLimitsConfig();\r\n        // TODO deprecate this\r\n        public DeviceDetectionConfig DeviceDetection = new DeviceDetectionConfig();\r\n\r\n        public bool DisableAMDTempControl = true;",
+      "StartLine": 30,
+      "EndLine": 36
+    },
+    {
+      "Id": 30,
+      "Type": "TODO",
+      "File": "NiceHashMiner\\Forms\\Components\\AlgorithmSettingsControl.cs",
+      "Line": 93,
+      "Text": "this should not be null",
+      "Context": "                secondaryFieldBoxBenchmarkSpeed.Enabled = _currentlySelectedAlgorithm.SecondaryNiceHashID != AlgorithmType.NONE;\r\n                this.Update();\r\n            } else {\r\n                // TODO this should not be null\r\n            }\r\n        }\r\n",
+      "StartLine": 90,
+      "EndLine": 96
+    },
+    {
+      "Id": 31,
+      "Type": "TODO",
+      "File": "NiceHashMiner\\Forms\\Components\\AlgorithmsListView.cs",
+      "Line": 162,
+      "Text": "handle numbers",
+      "Context": "                    foreach (ListViewItem lvi in listViewAlgorithms.Items) {\r\n                        Algorithm algo = lvi.Tag as Algorithm;\r\n                        if (algo != null \u0026\u0026 algo.AlgorithmStringID == algorithm.AlgorithmStringID) {\r\n                            // TODO handle numbers\r\n                            lvi.SubItems[SPEED].Text = algorithm.BenchmarkSpeedString();\r\n                            lvi.SubItems[RATE].Text = algorithm.CurPayingRate;\r\n                            lvi.SubItems[RATIO].Text = algorithm.CurPayingRatio;",
+      "StartLine": 159,
+      "EndLine": 165
+    },
+    {
+      "Id": 32,
+      "Type": "TODO",
+      "File": "NiceHashMiner\\Forms\\Components\\BenchmarkLimitControl.cs",
+      "Line": 48,
+      "Text": "old implementation has textBox tooltips that don\u0027t work",
+      "Context": "        }\r\n\r\n        public void SetToolTip(ref ToolTip toolTip, string groupTypeName) {\r\n            // TODO old implementation has textBox tooltips that don\u0027t work\r\n            toolTip.SetToolTip(labelQuick, String.Format(International.GetText(\u0022Form_Settings_ToolTip_BenchmarkTimeLimits\u0022), International.GetText(\u0022Quick\u0022), groupTypeName) \u002B \u0022.\u0022);\r\n            toolTip.SetToolTip(labelStandard, String.Format(International.GetText(\u0022Form_Settings_ToolTip_BenchmarkTimeLimits\u0022), International.GetText(\u0022Standard\u0022), groupTypeName) \u002B \u0022.\u0022);\r\n            toolTip.SetToolTip(labelPrecise, String.Format(International.GetText(\u0022Form_Settings_ToolTip_BenchmarkTimeLimits\u0022), International.GetText(\u0022Standard\u0022), groupTypeName) \u002B \u0022.\u0022);",
+      "StartLine": 45,
+      "EndLine": 51
+    },
+    {
+      "Id": 33,
+      "Type": "TODO",
+      "File": "NiceHashMiner\\Forms\\Components\\BenchmarkLimitControl.cs",
+      "Line": 60,
+      "Text": "replace  TextChanged Events with TextBox exit events",
+      "Context": "            labelPrecise.Text = International.GetText(\u0022Precise\u0022) \u002B \u0022:\u0022;\r\n        }\r\n\r\n        // TODO replace  TextChanged Events with TextBox exit events\r\n        #region Events\r\n        private void textBoxQuick_TextChanged(object sender, EventArgs e) {\r\n            setTimeLimit(BenchmarkPerformanceType.Quick, textBoxQuick.Text);",
+      "StartLine": 57,
+      "EndLine": 63
+    },
+    {
+      "Id": 34,
+      "Type": "TODO",
+      "File": "NiceHashMiner\\Miners\\Equihash\\nheqBase.cs",
+      "Line": 66,
+      "Text": "nvidia extras",
+      "Context": "        }\r\n\r\n        protected override string BenchmarkCreateCommandLine(Algorithm algorithm, int time) {\r\n            // TODO nvidia extras\r\n            String ret = \u0022-b \u0022 \u002B GetDevicesCommandString();\r\n            return ret;\r\n        }",
+      "StartLine": 63,
+      "EndLine": 69
+    },
+    {
+      "Id": 35,
+      "Type": "TODO",
+      "File": "NiceHashMiner\\Miners\\ethminer\\MinerEtherumOCL.cs",
+      "Line": 12,
+      "Text": "for NOW ONLY AMD",
+      "Context": "\r\nnamespace NiceHashMiner.Miners {\r\n\r\n    // TODO for NOW ONLY AMD\r\n    // AMD or TODO it could be something else\r\n    public class MinerEtherumOCL : MinerEtherum {\r\n",
+      "StartLine": 9,
+      "EndLine": 15
+    },
+    {
+      "Id": 36,
+      "Type": "TODO",
+      "File": "NiceHashMiner\\Miners\\ethminer\\MinerEtherumOCL.cs",
+      "Line": 13,
+      "Text": "it could be something else",
+      "Context": "namespace NiceHashMiner.Miners {\r\n\r\n    // TODO for NOW ONLY AMD\r\n    // AMD or TODO it could be something else\r\n    public class MinerEtherumOCL : MinerEtherum {\r\n\r\n        // reference to all MinerEtherumOCL make sure to clear this after miner Stop",
+      "StartLine": 10,
+      "EndLine": 16
+    },
+    {
+      "Id": 37,
+      "Type": "TODO",
+      "File": "NiceHashMiner\\Miners\\Grouping\\MinerPaths.cs",
+      "Line": 102,
+      "Text": "make a list of valid miner paths and check that instead",
+      "Context": "        }\r\n\r\n        public static bool IsValidMinerPath(string minerPath) {\r\n            // TODO make a list of valid miner paths and check that instead\r\n            return minerPath != null \u0026\u0026 Data.NONE != minerPath \u0026\u0026 minerPath != \u0022\u0022; \r\n        }\r\n",
+      "StartLine": 99,
+      "EndLine": 105
+    },
+    {
+      "Id": 38,
+      "Type": "TODO",
+      "File": "NiceHashMiner\\Miners\\Grouping\\MinerPaths.cs",
+      "Line": 159,
+      "Text": "wrong case?",
+      "Context": "                if (nvidiaGroup == DeviceGroupType.NVIDIA_5_x || nvidiaGroup == DeviceGroupType.NVIDIA_6_x) {\r\n                    return NVIDIA_GROUPS.ccminer_sm5x_or_sm6x(algorithmType);\r\n                }\r\n                // TODO wrong case?\r\n                return Data.NONE; // should not happen\r\n            }\r\n",
+      "StartLine": 156,
+      "EndLine": 162
+    },
+    {
+      "Id": 39,
+      "Type": "TODO",
+      "File": "NiceHashMiner\\Miners\\Grouping\\MinerPaths.cs",
+      "Line": 170,
+      "Text": "wrong case?",
+      "Context": "                        return Data.ccminer_x11gost;\r\n                    }\r\n                }\r\n                // TODO wrong case?\r\n                return Data.NONE; // should not happen\r\n            }\r\n        }",
+      "StartLine": 167,
+      "EndLine": 173
+    },
+    {
+      "Id": 40,
+      "Type": "TODO",
+      "File": "NiceHashMiner\\Miners\\Parsing\\ExtraLaunchParameters.cs",
+      "Line": 27,
+      "Text": "check default",
+      "Context": "                new List\u003CMinerOption\u003E() {\r\n                    new MinerOption(\u0022Launch\u0022, \u0022-l\u0022, \u0022--launch=\u0022, \u00228x20\u0022, MinerOptionFlagType.MultiParam, \u0022,\u0022), // default is 8x20\r\n                    new MinerOption(\u0022Bfactor\u0022, \u0022\u0022, \u0022--bfactor=\u0022, \u00220\u0022, MinerOptionFlagType.MultiParam, \u0022,\u0022),\r\n                    new MinerOption(\u0022Bsleep\u0022, \u0022\u0022, \u0022--bsleep=\u0022, \u00220\u0022, MinerOptionFlagType.MultiParam, \u0022,\u0022) // TODO check default\r\n                },\r\n                new List\u003CMinerOption\u003E()\r\n            ),",
+      "StartLine": 24,
+      "EndLine": 30
+    },
+    {
+      "Id": 41,
+      "Type": "TODO",
+      "File": "NiceHashMiner\\Miners\\Parsing\\ExtraLaunchParameters.cs",
+      "Line": 54,
+      "Text": "IMPORTANT check defaults",
+      "Context": "                    new MinerOption(\u0022KeccakUnroll\u0022, \u0022\u0022, \u0022--keccak-unroll\u0022, \u00220\u0022, MinerOptionFlagType.SingleParam, \u0022\u0022),\r\n                    new MinerOption(\u0022HamsiExpandBig\u0022, \u0022\u0022, \u0022--hamsi-expand-big\u0022, \u00224\u0022, MinerOptionFlagType.SingleParam, \u0022\u0022),\r\n                    new MinerOption(\u0022Nfactor\u0022, \u0022\u0022, \u0022--nfactor\u0022, \u002210\u0022, MinerOptionFlagType.SingleParam, \u0022\u0022),\r\n                    // MultiParam TODO IMPORTANT check defaults\r\n                    new MinerOption(\u0022Intensity\u0022, \u0022-I\u0022, \u0022--intensity\u0022, \u0022d\u0022, MinerOptionFlagType.MultiParam, \u0022,\u0022), // default is \u0022d\u0022 check if -1 works\r\n                    new MinerOption(\u0022Xintensity\u0022, \u0022-X\u0022, \u0022--xintensity\u0022, \u0022-1\u0022, MinerOptionFlagType.MultiParam, \u0022,\u0022), // default none\r\n                    new MinerOption(\u0022Rawintensity\u0022, \u0022\u0022, \u0022--rawintensity\u0022, \u0022-1\u0022, MinerOptionFlagType.MultiParam, \u0022,\u0022), // default none",
+      "StartLine": 51,
+      "EndLine": 57
+    }
+  ]
+}

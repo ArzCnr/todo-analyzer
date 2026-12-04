@@ -1,0 +1,2675 @@
+{
+  "Project": "gradientspace/geometry3Sharp",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "approximation\\BiArcFit2.cs",
+      "Line": 188,
+      "Text": "]",
+      "Context": "\r\n\r\n\r\n        // [TODO]\r\n        //    - we could get a better fit to the original curve if we use the ability to have separate\r\n        //      d1 and d2 values. There is a point where d1 \u003E 0 and d2 \u003E 0 where we will get a best-fit.\r\n        //",
+      "StartLine": 185,
+      "EndLine": 191
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "approximation\\BiArcFit2.cs",
+      "Line": 305,
+      "Text": "] this might not be right for semi-circle...",
+      "Context": "\t\t\t\tjoint \u002B= (vDotT2 - d1*t1DotT2) * t2;\r\n\r\n\t\t\t\t// construct arcs\r\n\t\t\t\t// [TODO] this might not be right for semi-circle...\r\n\t\t\t\tSetArcFromEdge(0, p1, t1, joint, true);\r\n\t\t\t\tSetArcFromEdge(1, p2, t2, joint, false);\r\n",
+      "StartLine": 302,
+      "EndLine": 308
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "approximation\\QuadraticFit2.cs",
+      "Line": 160,
+      "Text": "Guard against zero divide?",
+      "Context": "\t\t\tdouble[] evector = new double[4];\r\n\t\t\tes.GetEigenvector(0, evector);\r\n\r\n\t\t\tdouble inv = 1.0 / evector[3];  // TODO: Guard against zero divide?\r\n\t\t\tVector3d coefficients = Vector3d.Zero;\r\n\t\t\tfor (int row = 0; row \u003C 3; \u002B\u002Brow) {\r\n\t\t\t\tcoefficients[row] = inv * evector[row];",
+      "StartLine": 157,
+      "EndLine": 163
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "comp_geom\\Arrangement2d.cs",
+      "Line": 17,
+      "Text": "] multi-level segment has to accelerate find_intersecting_edges()",
+      "Context": "    /// of correctness. \r\n    /// \r\n    /// \r\n    /// [TODO] multi-level segment has to accelerate find_intersecting_edges()\r\n    /// [TODO] maybe smarter handling\r\n    /// \r\n    /// \u003C/summary\u003E",
+      "StartLine": 14,
+      "EndLine": 20
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "comp_geom\\Arrangement2d.cs",
+      "Line": 18,
+      "Text": "] maybe smarter handling",
+      "Context": "    /// \r\n    /// \r\n    /// [TODO] multi-level segment has to accelerate find_intersecting_edges()\r\n    /// [TODO] maybe smarter handling\r\n    /// \r\n    /// \u003C/summary\u003E\r\n    public class Arrangement2d",
+      "StartLine": 15,
+      "EndLine": 21
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "comp_geom\\GraphSplitter2d.cs",
+      "Line": 14,
+      "Text": "]",
+      "Context": "    /// \r\n    /// Computations are done in double precision. Use at your own risk.\r\n    /// \r\n    /// [TODO]\r\n    ///   - computation of signs for a split-line is currently O(N). If inserting many\r\n    ///     parallel lines, can improve this using standard sorting.\r\n    /// \u003C/summary\u003E",
+      "StartLine": 11,
+      "EndLine": 17
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "comp_geom\\SphericalFibonacciPointSet.cs",
+      "Line": 121,
+      "Text": "] should we be clamping this??",
+      "Context": "                }\r\n            }\r\n\r\n            // [TODO] should we be clamping this??\r\n            return (int)j;\r\n        }\r\n",
+      "StartLine": 118,
+      "EndLine": 124
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "core\\DijkstraGraphDistance.cs",
+      "Line": 292,
+      "Text": "] can reimplement this w/ internal call to ComputeToNode(func) ?",
+      "Context": "        /// \u003Csummary\u003E\r\n        /// Compute distances until node_id is frozen, or (optional) max distance is reached\r\n        /// Terminates early, so Queue may not be empty\r\n        /// [TODO] can reimplement this w/ internal call to ComputeToNode(func) ?\r\n        /// \u003C/summary\u003E\r\n        public void ComputeToNode(int node_id, float fMaxDistance = InvalidValue)\r\n        {",
+      "StartLine": 289,
+      "EndLine": 295
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "core\\DVector.cs",
+      "Line": 105,
+      "Text": "make this more efficient?",
+      "Context": "\r\n        public void Add(T[] values)\r\n        {\r\n            // TODO make this more efficient?\r\n            for (int i = 0; i \u003C values.Length; \u002B\u002Bi)\r\n                Add(values[i]);\r\n        }",
+      "StartLine": 102,
+      "EndLine": 108
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "core\\DVector.cs",
+      "Line": 232,
+      "Text": "",
+      "Context": "\r\n\r\n\r\n        // TODO: \r\n        //   - iterate through blocks in above to avoid div/mod for each element\r\n        //   - provide function that takes lambda?\r\n",
+      "StartLine": 229,
+      "EndLine": 235
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "core\\DVector.cs",
+      "Line": 244,
+      "Text": "deprecate this...",
+      "Context": "            for (int k = 0; k \u003C nLen; \u002B\u002Bk)\r\n                data[k] = this[k];\r\n        }\r\n        public T[] GetBuffer()      // todo: deprecate this...\r\n        {\r\n            T[] data = new T[this.Length];\r\n            for (int k = 0; k \u003C this.Length; \u002B\u002Bk)",
+      "StartLine": 241,
+      "EndLine": 247
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "core\\HBitArray.cs",
+      "Line": 112,
+      "Text": "] only need to propagate up if our current field was zero",
+      "Context": "                    bits[byte_i][byte_o] = true;\r\n                    count\u002B\u002B;\r\n\r\n                    // [TODO] only need to propagate up if our current field was zero\r\n                    for (int li = 0; li \u003C layerCount; \u002B\u002Bli) {\r\n                        int layer_i = byte_i / 32;\r\n                        int layer_o = byte_i - (32 * layer_i);",
+      "StartLine": 109,
+      "EndLine": 115
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "core\\HBitArray.cs",
+      "Line": 127,
+      "Text": "] only need to propagate up if our current field becomes zero",
+      "Context": "                    count--;\r\n\r\n                    // [RMS] [June 6 2017] not sure if this comment is still true or not. Need to experiment.\r\n                    // [TODO] only need to propagate up if our current field becomes zero\r\n                    //ACK NO THIS IS WRONG! only clear parent bit if our entire bit is zero!\r\n\r\n                    for (int li = 0; li \u003C layerCount; \u002B\u002Bli) {",
+      "StartLine": 124,
+      "EndLine": 130
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "core\\IndexPriorityQueue.cs",
+      "Line": 36,
+      "Text": "] could make this sparse using SparseList...",
+      "Context": "        DVector\u003CQueueNode\u003E nodes;       // tree of allocated nodes, stored linearly. active up to num_nodes (allocated may be larger)\r\n        int num_nodes;                  // count of active nodes\r\n        int[] id_to_index;              // mapping from external ids to internal node indices\r\n                                        // [TODO] could make this sparse using SparseList...\r\n\r\n\r\n        /// \u003Csummary\u003E",
+      "StartLine": 33,
+      "EndLine": 39
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "core\\RefCountVector.cs",
+      "Line": 200,
+      "Text": "",
+      "Context": "            ref_counts[index] = count;\r\n        }\r\n\r\n        // todo:\r\n        //   remove\r\n        //   clear\r\n",
+      "StartLine": 197,
+      "EndLine": 203
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "core\\SparseList.cs",
+      "Line": 116,
+      "Text": "can we combine these classes somehow?",
+      "Context": "    /// \u003Csummary\u003E\r\n    /// variant of SparseList for class objects, then \u0022zero\u0022 is null\r\n    /// \r\n    /// TODO: can we combine these classes somehow?\r\n    /// \u003C/summary\u003E\r\n    public class SparseObjectList\u003CT\u003E  where T : class\r\n    {",
+      "StartLine": 113,
+      "EndLine": 119
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "core\\Units.cs",
+      "Line": 110,
+      "Text": "] could switch on first character? would be more efficient",
+      "Context": "\r\n        public static Linear ParseLinear(string units)\r\n        {\r\n            // [TODO] could switch on first character? would be more efficient\r\n            if (units == \u0022nm\u0022)\r\n                return Linear.Nanometers;\r\n            else if (units == \u0022um\u0022)",
+      "StartLine": 107,
+      "EndLine": 113
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "curve\\Arc2.cs",
+      "Line": 28,
+      "Text": "] handle full arcs, which should be circles?",
+      "Context": "\t\t\tif ( AngleEndDeg \u003C AngleStartDeg )\r\n\t\t\t\tAngleEndDeg \u002B= 360;\r\n\r\n\t\t\t// [TODO] handle full arcs, which should be circles?\r\n\t\t}\r\n\r\n",
+      "StartLine": 25,
+      "EndLine": 31
+    },
+    {
+      "Id": 19,
+      "Type": "TODO",
+      "File": "curve\\Arc2.cs",
+      "Line": 165,
+      "Text": "] we should only ever need to check at most 4 here, right? then we have gone a circle...",
+      "Context": "                int stop_k = (int)(AngleEndDeg / 90);       \r\n                if (stop_k * 90 \u003E AngleEndDeg)\r\n                    stop_k--;\r\n                // [TODO] we should only ever need to check at most 4 here, right? then we have gone a circle...\r\n                AxisAlignedBox2d bounds = AxisAlignedBox2d.Empty;\r\n                while (k \u003C= stop_k) {\r\n                    int i = k\u002B\u002B % 4;",
+      "StartLine": 162,
+      "EndLine": 168
+    },
+    {
+      "Id": 20,
+      "Type": "TODO",
+      "File": "curve\\BezierCurve2.cs",
+      "Line": 176,
+      "Text": "could support closed bezier?",
+      "Context": "         * IParametricCurve2d implementation\r\n         */\r\n\r\n        // TODO: could support closed bezier?\r\n        public bool IsClosed {\r\n            get { return false; }\r\n        }",
+      "StartLine": 173,
+      "EndLine": 179
+    },
+    {
+      "Id": 21,
+      "Type": "TODO",
+      "File": "curve\\CurveResampler.cs",
+      "Line": 100,
+      "Text": "is this right? shouldn\u0027t we just",
+      "Context": "                }\r\n\r\n                // if we have been accumulating collapses, then we need to\r\n                // drop a new vertex  (todo: is this right? shouldn\u0027t we just\r\n                //   continue from previous?)\r\n                if ( collapse_accum \u003E 0 ) {\r\n                    vNew.Add(prev);",
+      "StartLine": 97,
+      "EndLine": 103
+    },
+    {
+      "Id": 22,
+      "Type": "TODO",
+      "File": "curve\\CurveUtils2.cs",
+      "Line": 158,
+      "Text": "] this is pretty hacky...could be better in lots of ways...",
+      "Context": "        /// you set bPerVertexDistances = false, then distance to original polygon\r\n        /// is used (which is much more expensive)\r\n        /// \r\n        /// [TODO] this is pretty hacky...could be better in lots of ways...\r\n        /// \r\n        /// \u003C/summary\u003E\r\n        public static void LaplacianSmoothConstrained(Polygon2d poly, double alpha, int iterations, ",
+      "StartLine": 155,
+      "EndLine": 161
+    },
+    {
+      "Id": 23,
+      "Type": "TODO",
+      "File": "curve\\DCurve3.cs",
+      "Line": 14,
+      "Text": "] use dvector? or double-indirection indexing?",
+      "Context": "    /// \u003C/summary\u003E\r\n    public class DCurve3 : ISampledCurve3d\r\n    {\r\n        // [TODO] use dvector? or double-indirection indexing?\r\n        //   question is how to insert efficiently...\r\n        protected List\u003CVector3d\u003E vertices;\r\n        public bool Closed { get; set; }",
+      "StartLine": 11,
+      "EndLine": 17
+    },
+    {
+      "Id": 24,
+      "Type": "TODO",
+      "File": "curve\\DCurve3.cs",
+      "Line": 309,
+      "Text": "] skip tiny segments?",
+      "Context": "        ///   - if opening angle is \u003E flat_thresh, we skip the vertex entirely (simplification)\r\n        /// This is mainly useful to get nicer polylines to use as the basis for (eg) creating 3D tubes, rendering, etc\r\n        /// \r\n        /// [TODO] skip tiny segments?\r\n        /// \u003C/summary\u003E\r\n        public DCurve3 ResampleSharpTurns(double sharp_thresh = 90, double flat_thresh = 189, double corner_t = 0.01)\r\n        {",
+      "StartLine": 306,
+      "EndLine": 312
+    },
+    {
+      "Id": 25,
+      "Type": "TODO",
+      "File": "curve\\DGraph.cs",
+      "Line": 419,
+      "Text": "] if we are down to a single triangle (a,b,c), then",
+      "Context": "            List\u003Cint\u003E edges_b = vertex_edges[b];\r\n            List\u003Cint\u003E edges_a = vertex_edges[a];\r\n\r\n            // [TODO] if we are down to a single triangle (a,b,c), then\r\n            //   this will happily discard vtx c and edges ac,bc, leaving us\r\n            //   with a single edge...\r\n",
+      "StartLine": 416,
+      "EndLine": 422
+    },
+    {
+      "Id": 26,
+      "Type": "TODO",
+      "File": "curve\\DGraph2Util.cs",
+      "Line": 168,
+      "Text": "] this will not match across junctions!",
+      "Context": "            //to_process.Clear(); to_process.AddRange(remaining); remaining.Clear();\r\n\r\n            // now incrementally merge together unique matches\r\n            // [TODO] this will not match across junctions!\r\n            bContinue = true;\r\n            while (bContinue \u0026\u0026 to_process.Count \u003E 0) {\r\n                bContinue = false;",
+      "StartLine": 165,
+      "EndLine": 171
+    },
+    {
+      "Id": 27,
+      "Type": "TODO",
+      "File": "curve\\DGraph2Util.cs",
+      "Line": 207,
+      "Text": "] now that we have found all loops, we can chain in dangling curves",
+      "Context": "\r\n            c.Paths.AddRange(to_process);\r\n\r\n            // [TODO] now that we have found all loops, we can chain in dangling curves\r\n\r\n            c.Paths.AddRange(dangling);\r\n",
+      "StartLine": 204,
+      "EndLine": 210
+    },
+    {
+      "Id": 28,
+      "Type": "TODO",
+      "File": "curve\\DGraph2Util.cs",
+      "Line": 279,
+      "Text": "] currently there is no DGraph2.SetEdge(), so the \u0027other\u0027 edges",
+      "Context": "        /// At a junction, the pair of best-aligned (ie straightest) edges are left \r\n        /// connected, and all the other edges are disconnected\r\n        /// \r\n        /// [TODO] currently there is no DGraph2.SetEdge(), so the \u0027other\u0027 edges\r\n        /// are deleted and new edges inserted. Hence, edge IDs are not preserved.\r\n        /// \u003C/summary\u003E\r\n        public static int DisconnectJunctions(DGraph2 graph)",
+      "StartLine": 276,
+      "EndLine": 282
+    },
+    {
+      "Id": 29,
+      "Type": "TODO",
+      "File": "curve\\Ellipse2.cs",
+      "Line": 283,
+      "Text": "] could use RombergIntegral like BaseCurve2, but need",
+      "Context": "\r\n\r\n\r\n        // [TODO] could use RombergIntegral like BaseCurve2, but need\r\n        // first-derivative function\r\n\r\n\t\tpublic bool HasArcLength { get {return false;} }",
+      "StartLine": 280,
+      "EndLine": 286
+    },
+    {
+      "Id": 30,
+      "Type": "TODO",
+      "File": "curve\\EllipseArc2.cs",
+      "Line": 127,
+      "Text": "] could use RombergIntegral like BaseCurve2, but need",
+      "Context": "\r\n\r\n\r\n\t\t// [TODO] could use RombergIntegral like BaseCurve2, but need\r\n\t\t// first-derivative function\r\n\r\n\t\tpublic bool HasArcLength { get {return false;} }",
+      "StartLine": 124,
+      "EndLine": 130
+    },
+    {
+      "Id": 31,
+      "Type": "TODO",
+      "File": "curve\\GeneralPolygon2d.cs",
+      "Line": 290,
+      "Text": "] should make sure that holes stay inside Outer!!",
+      "Context": "                              double lineDeviationTol = 0.01,\r\n                              bool bSimplifyStraightLines = true)\r\n        {\r\n            // [TODO] should make sure that holes stay inside Outer!!\r\n            Outer.Simplify(clusterTol, lineDeviationTol, bSimplifyStraightLines);\r\n            foreach (var hole in holes)\r\n                hole.Simplify(clusterTol, lineDeviationTol, bSimplifyStraightLines);",
+      "StartLine": 287,
+      "EndLine": 293
+    },
+    {
+      "Id": 32,
+      "Type": "TODO",
+      "File": "curve\\NURBSCurve2.cs",
+      "Line": 467,
+      "Text": "] knot multiplicity does not mean non-smoothness. EG Bezier represnted",
+      "Context": "\t\t// multiplicity 1, where curve would be continuous. Idea is to\r\n\t\t// get \u0022smooth\u0022 intervals, for sampling/etc, because some real-world\r\n\t\t// curves have crazy #\u0027s of knots/CVs.\r\n\t\t// [TODO] knot multiplicity does not mean non-smoothness. EG Bezier represnted\r\n\t\t// as b-spline has count=3 at each CV but can still be C^2. Really should be\r\n\t\t// checking incoming/outgoing tangents at repeated CVs...\r\n\t\tpublic List\u003Cdouble\u003E GetContinuousParamIntervals() {",
+      "StartLine": 464,
+      "EndLine": 470
+    },
+    {
+      "Id": 33,
+      "Type": "TODO",
+      "File": "curve\\Polygon2d.cs",
+      "Line": 322,
+      "Text": "] fast bbox check?",
+      "Context": "\r\n\t\tpublic bool Contains(Polygon2d o) {\r\n\r\n\t\t\t// [TODO] fast bbox check?\r\n\r\n\t\t\tint N = o.VertexCount;\r\n\t\t\tfor ( int i = 0; i \u003C N; \u002B\u002Bi ) {",
+      "StartLine": 319,
+      "EndLine": 325
+    },
+    {
+      "Id": 34,
+      "Type": "TODO",
+      "File": "curve\\Polygon2d.cs",
+      "Line": 341,
+      "Text": "] Add bbox check",
+      "Context": "        /// \u003C/summary\u003E\r\n        public bool Contains(Segment2d o)\r\n        {\r\n            // [TODO] Add bbox check\r\n            if (Contains(o.P0) == false || Contains(o.P1) == false)\r\n                return false;\r\n",
+      "StartLine": 338,
+      "EndLine": 344
+    },
+    {
+      "Id": 35,
+      "Type": "TODO",
+      "File": "curve\\Polygon2d.cs",
+      "Line": 371,
+      "Text": "] Add bbox check",
+      "Context": "        /// \u003C/summary\u003E\r\n        public bool Intersects(Segment2d o)\r\n        {\r\n            // [TODO] Add bbox check\r\n            if (Contains(o.P0) == true || Contains(o.P1) == true)\r\n                return true;\r\n",
+      "StartLine": 368,
+      "EndLine": 374
+    },
+    {
+      "Id": 36,
+      "Type": "TODO",
+      "File": "curve\\Polygon2d.cs",
+      "Line": 375,
+      "Text": "] Add bbox check",
+      "Context": "            if (Contains(o.P0) == true || Contains(o.P1) == true)\r\n                return true;\r\n\r\n            // [TODO] Add bbox check\r\n            foreach (Segment2d seg in SegmentItr())\r\n            {\r\n                if (seg.Intersects(o))",
+      "StartLine": 372,
+      "EndLine": 378
+    },
+    {
+      "Id": 37,
+      "Type": "TODO",
+      "File": "curve\\Polygon2d.cs",
+      "Line": 543,
+      "Text": "] possibly can do with half as many normalizes if we do w/ sequential edges,",
+      "Context": "        /// \u003C/summary\u003E\r\n        public void PolyOffset(double dist)\r\n        {\r\n            // [TODO] possibly can do with half as many normalizes if we do w/ sequential edges,\r\n            //  rather than centering on each v?\r\n            Vector2d[] newv = new Vector2d[vertices.Count];\r\n            for ( int k = 0; k \u003C vertices.Count; \u002B\u002Bk ) {",
+      "StartLine": 540,
+      "EndLine": 546
+    },
+    {
+      "Id": 38,
+      "Type": "TODO",
+      "File": "curve\\Polygon2d.cs",
+      "Line": 721,
+      "Text": "document what this means sign-wise",
+      "Context": "                }\r\n\r\n                double angle = Vector2d.AngleD(cp, cn);\r\n                // TODO document what this means sign-wise\r\n                double sign = cp.Perp.Dot(cn);\r\n                bool bConcave = (sign \u003E 0);\r\n",
+      "StartLine": 718,
+      "EndLine": 724
+    },
+    {
+      "Id": 39,
+      "Type": "TODO",
+      "File": "curve\\PolyLine2f.cs",
+      "Line": 190,
+      "Text": "] should we close the loop here ??",
+      "Context": "\t\t\t\tnLastEdge = nWhichEdge;\r\n\t\t\t}\r\n\r\n            // [RMS TODO] should we close the loop here ??\r\n            newEdges[newEi\u002B\u002B] = new Edge(nCurVertex, 0);\r\n\r\n\t\t\t// replace edges and vertices of this stroke, and clear normals",
+      "StartLine": 187,
+      "EndLine": 193
+    },
+    {
+      "Id": 40,
+      "Type": "TODO",
+      "File": "curve\\PolySimplification2.cs",
+      "Line": 22,
+      "Text": "] currently doing greedy search in 1,3. Could do more optimal search.",
+      "Context": "    ///      from sequential-points-segment, unless they are required to preserve\r\n    ///      straight segments\r\n    ///      \r\n    /// [TODO] currently doing greedy search in 1,3. Could do more optimal search.\r\n    /// [TODO] currently measuring deviation of p1...pN-1 from line [p0,pN] for points [p0,p1,...pN].\r\n    ///   could alternately fit best segment to p1...pN (p0 is already fixed).\r\n    /// [TODO] 2d variant of variational shape segmentation?",
+      "StartLine": 19,
+      "EndLine": 25
+    },
+    {
+      "Id": 41,
+      "Type": "TODO",
+      "File": "curve\\PolySimplification2.cs",
+      "Line": 23,
+      "Text": "] currently measuring deviation of p1...pN-1 from line [p0,pN] for points [p0,p1,...pN].",
+      "Context": "    ///      straight segments\r\n    ///      \r\n    /// [TODO] currently doing greedy search in 1,3. Could do more optimal search.\r\n    /// [TODO] currently measuring deviation of p1...pN-1 from line [p0,pN] for points [p0,p1,...pN].\r\n    ///   could alternately fit best segment to p1...pN (p0 is already fixed).\r\n    /// [TODO] 2d variant of variational shape segmentation?\r\n    /// ",
+      "StartLine": 20,
+      "EndLine": 26
+    },
+    {
+      "Id": 42,
+      "Type": "TODO",
+      "File": "curve\\PolySimplification2.cs",
+      "Line": 25,
+      "Text": "] 2d variant of variational shape segmentation?",
+      "Context": "    /// [TODO] currently doing greedy search in 1,3. Could do more optimal search.\r\n    /// [TODO] currently measuring deviation of p1...pN-1 from line [p0,pN] for points [p0,p1,...pN].\r\n    ///   could alternately fit best segment to p1...pN (p0 is already fixed).\r\n    /// [TODO] 2d variant of variational shape segmentation?\r\n    /// \r\n    /// \u003C/summary\u003E\r\n    public class PolySimplification2",
+      "StartLine": 22,
+      "EndLine": 28
+    },
+    {
+      "Id": 43,
+      "Type": "TODO",
+      "File": "distance\\Distance.cs",
+      "Line": 8,
+      "Text": "] get rid of this!!",
+      "Context": "\r\nnamespace g3\r\n{\r\n    // [TODO] get rid of this!!\r\n    public static class Distance\r\n    {\r\n        public static float ClosestPointOnLineT(Vector3f p0, Vector3f dir, Vector3f pt)",
+      "StartLine": 5,
+      "EndLine": 11
+    },
+    {
+      "Id": 44,
+      "Type": "TODO",
+      "File": "distance\\DistPoint3Cylinder3.cs",
+      "Line": 101,
+      "Text": "only compute sqr here",
+      "Context": "            if ( inf_closest.z \u003E= height ) {\r\n                result_closest = (bOutside) ? inf_closest : P;\r\n                result_closest.z = height;\r\n                result_distance = result_closest.Distance(P);       // TODO: only compute sqr here\r\n                bOutside = true;\r\n            } else if ( inf_closest.z \u003C= -height ) {\r\n                result_closest = (bOutside) ? inf_closest : P;",
+      "StartLine": 98,
+      "EndLine": 104
+    },
+    {
+      "Id": 45,
+      "Type": "TODO",
+      "File": "distance\\DistPoint3Cylinder3.cs",
+      "Line": 106,
+      "Text": "only compute sqr here",
+      "Context": "            } else if ( inf_closest.z \u003C= -height ) {\r\n                result_closest = (bOutside) ? inf_closest : P;\r\n                result_closest.z = -height;\r\n                result_distance = result_closest.Distance(P);       // TODO: only compute sqr here\r\n                bOutside = true;\r\n            } else if ( bOutside == false ) {\r\n                if (inf_closest.z \u003E 0 \u0026\u0026 Math.Abs(inf_closest.z - height) \u003C Math.Abs(inf_distance)) {",
+      "StartLine": 103,
+      "EndLine": 109
+    },
+    {
+      "Id": 46,
+      "Type": "TODO",
+      "File": "distance\\DistPoint3Cylinder3.cs",
+      "Line": 112,
+      "Text": "only compute sqr here",
+      "Context": "                if (inf_closest.z \u003E 0 \u0026\u0026 Math.Abs(inf_closest.z - height) \u003C Math.Abs(inf_distance)) {\r\n                    result_closest = P;\r\n                    result_closest.z = height;\r\n                    result_distance = result_closest.Distance(P);       // TODO: only compute sqr here\r\n                } else if ( inf_closest.z \u003C 0 \u0026\u0026 Math.Abs(inf_closest.z - -height) \u003C Math.Abs(inf_distance) ) {\r\n                    result_closest = P;\r\n                    result_closest.z = -height;",
+      "StartLine": 109,
+      "EndLine": 115
+    },
+    {
+      "Id": 47,
+      "Type": "TODO",
+      "File": "distance\\DistPoint3Cylinder3.cs",
+      "Line": 116,
+      "Text": "only compute sqr here",
+      "Context": "                } else if ( inf_closest.z \u003C 0 \u0026\u0026 Math.Abs(inf_closest.z - -height) \u003C Math.Abs(inf_distance) ) {\r\n                    result_closest = P;\r\n                    result_closest.z = -height;\r\n                    result_distance = result_closest.Distance(P);       // TODO: only compute sqr here\r\n                }\r\n            } \r\n            SignedDistance = (bOutside) ? Math.Abs(result_distance) : -Math.Abs(result_distance);",
+      "StartLine": 113,
+      "EndLine": 119
+    },
+    {
+      "Id": 48,
+      "Type": "TODO",
+      "File": "implicit\\CachingGridImplicit3d.cs",
+      "Line": 77,
+      "Text": "] it is possible to implement lerps here as a\u002B(b-a)*t, saving a multiply and a variable.",
+      "Context": "            // compute trilinear interpolant. The code below tries to do this with the fewest \r\n            // number of variables, in hopes that optimizer will be clever about re-using registers, etc.\r\n            // Commented code at bottom is fully-expanded version.\r\n            // [TODO] it is possible to implement lerps here as a\u002B(b-a)*t, saving a multiply and a variable.\r\n            //   This is numerically worse, but since the grid values are floats and\r\n            //   we are computing in doubles, does it matter?\r\n            double xa, xb;",
+      "StartLine": 74,
+      "EndLine": 80
+    },
+    {
+      "Id": 49,
+      "Type": "TODO",
+      "File": "implicit\\CachingGridImplicit3d.cs",
+      "Line": 172,
+      "Text": "] can re-order this to vastly reduce number of ops!",
+      "Context": "            double fV011, fV111;\r\n            get_value_pair(x0, y1, z1, out fV011, out fV111);\r\n\r\n            // [TODO] can re-order this to vastly reduce number of ops!\r\n            double gradX =\r\n                -fV000 * (1 - fAy) * (1 - fAz) \u002B\r\n                -fV001 * (1 - fAy) * (fAz) \u002B",
+      "StartLine": 169,
+      "EndLine": 175
+    },
+    {
+      "Id": 50,
+      "Type": "TODO",
+      "File": "implicit\\CachingMeshSDF.cs",
+      "Line": 472,
+      "Text": "] it is possible to implement lerps here as a\u002B(b-a)*t, saving a multiply and a variable.",
+      "Context": "            // compute trilinear interpolant. The code below tries to do this with the fewest \r\n            // number of variables, in hopes that optimizer will be clever about re-using registers, etc.\r\n            // Commented code at bottom is fully-expanded version.\r\n            // [TODO] it is possible to implement lerps here as a\u002B(b-a)*t, saving a multiply and a variable.\r\n            //   This is numerically worse, but since the grid values are floats and\r\n            //   we are computing in doubles, does it matter?\r\n            double xa, xb;",
+      "StartLine": 469,
+      "EndLine": 475
+    },
+    {
+      "Id": 51,
+      "Type": "TODO",
+      "File": "implicit\\CachingMeshSDF.cs",
+      "Line": 549,
+      "Text": "] can re-order this to vastly reduce number of ops!",
+      "Context": "            double fV011, fV111;\r\n            get_value_pair(x0, y1, z1, out fV011, out fV111);\r\n\r\n            // [TODO] can re-order this to vastly reduce number of ops!\r\n            double gradX =\r\n                -fV000 * (1 - fAy) * (1 - fAz) \u002B\r\n                -fV001 * (1 - fAy) * (fAz) \u002B",
+      "StartLine": 546,
+      "EndLine": 552
+    },
+    {
+      "Id": 52,
+      "Type": "TODO",
+      "File": "implicit\\GridImplicits3d.cs",
+      "Line": 75,
+      "Text": "] it is possible to implement lerps here as a\u002B(b-a)*t, saving a multiply and a variable.",
+      "Context": "            // compute trilinear interpolant. The code below tries to do this with the fewest \r\n            // number of variables, in hopes that optimizer will be clever about re-using registgers, etc.\r\n            // Commented code at bottom is fully-expanded version.\r\n            // [TODO] it is possible to implement lerps here as a\u002B(b-a)*t, saving a multiply and a variable.\r\n            //   This is numerically worse, but since the grid values are floats and\r\n            //   we are computing in doubles, does it matter?\r\n            double xa, xb;",
+      "StartLine": 72,
+      "EndLine": 78
+    },
+    {
+      "Id": 53,
+      "Type": "TODO",
+      "File": "implicit\\GridImplicits3d.cs",
+      "Line": 144,
+      "Text": "] can re-order this to vastly reduce number of ops!",
+      "Context": "            double fV011, fV111;\r\n            Grid.get_x_pair(x0, y1, z1, out fV011, out fV111);\r\n\r\n            // [TODO] can re-order this to vastly reduce number of ops!\r\n            double gradX =\r\n                -fV000 * (1 - fAy) * (1 - fAz) \u002B\r\n                -fV001 * (1 - fAy) * (fAz) \u002B",
+      "StartLine": 141,
+      "EndLine": 147
+    },
+    {
+      "Id": 54,
+      "Type": "TODO",
+      "File": "implicit\\Implicit3d.cs",
+      "Line": 249,
+      "Text": "] intersect boxes",
+      "Context": "\r\n\t\tpublic AxisAlignedBox3d Bounds()\r\n\t\t{\r\n            // [TODO] intersect boxes\r\n\t\t\tvar box = A.Bounds();\r\n\t\t\tbox.Contain(B.Bounds());\r\n\t\t\treturn box;",
+      "StartLine": 246,
+      "EndLine": 252
+    },
+    {
+      "Id": 55,
+      "Type": "TODO",
+      "File": "implicit\\Implicit3d.cs",
+      "Line": 275,
+      "Text": "] can actually subtract B.Bounds() here...",
+      "Context": "\r\n\t\tpublic AxisAlignedBox3d Bounds()\r\n\t\t{\r\n\t\t\t// [TODO] can actually subtract B.Bounds() here...\r\n\t\t\treturn A.Bounds();\r\n\t\t}\r\n\t}",
+      "StartLine": 272,
+      "EndLine": 278
+    },
+    {
+      "Id": 56,
+      "Type": "TODO",
+      "File": "implicit\\Implicit3d.cs",
+      "Line": 371,
+      "Text": "] could actually subtract other bounds here...",
+      "Context": "\r\n\t\tpublic AxisAlignedBox3d Bounds()\r\n\t\t{\r\n\t\t\t// [TODO] could actually subtract other bounds here...\r\n\t\t\treturn A.Bounds();\r\n\t\t}\r\n\t}",
+      "StartLine": 368,
+      "EndLine": 374
+    },
+    {
+      "Id": 57,
+      "Type": "TODO",
+      "File": "implicit\\MarchingQuads.cs",
+      "Line": 9,
+      "Text": "] this is very, very old code. Should at minimum rewrite using current",
+      "Context": "{\r\n\t/// \u003Csummary\u003E\r\n\t/// 2D MarchingQuads polyline extraction from scalar field\r\n    /// [TODO] this is very, very old code. Should at minimum rewrite using current\r\n    /// vector classes/etc.\r\n\t/// \u003C/summary\u003E\r\n\tpublic class MarchingQuads",
+      "StartLine": 6,
+      "EndLine": 12
+    },
+    {
+      "Id": 58,
+      "Type": "TODO",
+      "File": "intersection\\Intersector1.cs",
+      "Line": 12,
+      "Text": "] could this be struct? is not used in contexts where we necessarily need a new object...",
+      "Context": "\t// and -MAX_REAL are allowed, and degenerate intervals are allowed:\r\n\t// u0 = u1 or v0 = v1.\r\n\t//\r\n    // [TODO] could this be struct? is not used in contexts where we necessarily need a new object...\r\n    //\r\n\tpublic class Intersector1 \r\n\t{",
+      "StartLine": 9,
+      "EndLine": 15
+    },
+    {
+      "Id": 59,
+      "Type": "TODO",
+      "File": "intersection\\Intersector1.cs",
+      "Line": 30,
+      "Text": "] validate 0 \u003C 1",
+      "Context": "\t\tprivate Interval1d Intersections = Interval1d.Zero;\r\n\r\n\t\tpublic Intersector1(double u0, double u1, double v0, double v1) {\r\n\t\t\t// [TODO] validate 0 \u003C 1\r\n\t\t\tU = new Interval1d(u0,u1);\r\n\t\t\tV = new Interval1d(v0,v1);\r\n\t\t}",
+      "StartLine": 27,
+      "EndLine": 33
+    },
+    {
+      "Id": 60,
+      "Type": "TODO",
+      "File": "intersection\\IntrLine3AxisAlignedBox3.cs",
+      "Line": 74,
+      "Text": "lots of useless dot products below!! left over from obox conversion]",
+      "Context": "\r\n\r\n\r\n        // [RMS TODO: lots of useless dot products below!! left over from obox conversion]\r\n\t\tpublic bool Test ()\r\n\t\t{\r\n\t\t\tVector3d AWdU = Vector3d.Zero;",
+      "StartLine": 71,
+      "EndLine": 77
+    },
+    {
+      "Id": 61,
+      "Type": "TODO",
+      "File": "intersection\\IntrTriangle2Triangle2.cs",
+      "Line": 6,
+      "Text": "] Vector2d 6-tuple, to avoid internal arrays",
+      "Context": "namespace g3 \r\n{\r\n\t// ported from WildMagic5 \r\n    // [TODO] Vector2d 6-tuple, to avoid internal arrays\r\n\tpublic class IntrTriangle2Triangle2\r\n\t{\r\n\t\tTriangle2d triangle0;",
+      "StartLine": 3,
+      "EndLine": 9
+    },
+    {
+      "Id": 62,
+      "Type": "TODO",
+      "File": "io\\gSerialization.cs",
+      "Line": 458,
+      "Text": "] these could be a lot faster if DVector had a block-iterator...",
+      "Context": "        }\r\n\r\n\r\n        // [TODO] these could be a lot faster if DVector had a block-iterator...\r\n        public static void Store(DVector\u003Cdouble\u003E vec, BinaryWriter writer)\r\n        {\r\n            byte[] buffer = new byte[vec.BlockCount * sizeof(double)];",
+      "StartLine": 455,
+      "EndLine": 461
+    },
+    {
+      "Id": 63,
+      "Type": "TODO",
+      "File": "io\\MaterialTypes.cs",
+      "Line": 58,
+      "Text": "] texture materials",
+      "Context": "        public string decal;\r\n        public string refl;\r\n\r\n        // [TODO] texture materials\r\n\r\n\r\n        public OBJMaterial()",
+      "StartLine": 55,
+      "EndLine": 61
+    },
+    {
+      "Id": 64,
+      "Type": "TODO",
+      "File": "io\\OBJReader.cs",
+      "Line": 17,
+      "Text": "] major current limitation is that we do not support multiple UVs per-vertex",
+      "Context": "\t///   1) parse OBJ into internal data structures that represent OBJ exactly\r\n\t///   2) convert to mesh objects based on options/etc\r\n\t/// \r\n\t/// [TODO] major current limitation is that we do not support multiple UVs per-vertex\r\n\t///   (this is a limitation of DMesh3). Similarly no multiple normals per-vertex. So,\r\n\t///   in the current code, such vertices are duplicated. See append_vertex() and use\r\n\t///   of Index3i triplet (vi,ni,ui) to represent vertex in BuildMeshes_X() functions",
+      "StartLine": 14,
+      "EndLine": 20
+    },
+    {
+      "Id": 65,
+      "Type": "TODO",
+      "File": "io\\OBJReader.cs",
+      "Line": 22,
+      "Text": "] only a single material can be assigned to a mesh, this is a current limitation",
+      "Context": "\t///   in the current code, such vertices are duplicated. See append_vertex() and use\r\n\t///   of Index3i triplet (vi,ni,ui) to represent vertex in BuildMeshes_X() functions\r\n\t/// \r\n\t/// [TODO] only a single material can be assigned to a mesh, this is a current limitation\r\n\t///   of DMesh3Builder. So, in this case we are splitting the input mesh by material, IE\r\n\t///   multiple meshes are returned for a single input mesh, each with one material.\r\n\t/// ",
+      "StartLine": 19,
+      "EndLine": 25
+    },
+    {
+      "Id": 66,
+      "Type": "TODO",
+      "File": "io\\OBJReader.cs",
+      "Line": 235,
+      "Text": "] support non-per-vertex normals/colors",
+      "Context": "            if (vTriangles.Length == 0)\r\n                return new IOReadResult(IOCode.GarbageDataError, \u0022No triangles in file\u0022);\r\n\r\n            // [TODO] support non-per-vertex normals/colors\r\n            bool bHaveNormals = (vNormals.Length == vPositions.Length);\r\n            bool bHaveColors = (vColors.Length == vPositions.Length);\r\n            bool bHaveUVs = (vUVs.Length/2 == vPositions.Length/3);",
+      "StartLine": 232,
+      "EndLine": 238
+    },
+    {
+      "Id": 67,
+      "Type": "TODO",
+      "File": "io\\OBJReader.cs",
+      "Line": 249,
+      "Text": "] this doesn\u0027t handle missing vertices...",
+      "Context": "                mapV[k] = append_vertex(builder, vk, bHaveNormals, bHaveColors, bHaveUVs);\r\n            }\r\n\r\n            // [TODO] this doesn\u0027t handle missing vertices...\r\n            for (int k = 0; k \u003C vTriangles.Length; \u002B\u002Bk)\r\n                append_triangle(builder, k, mapV);\r\n",
+      "StartLine": 246,
+      "EndLine": 252
+    },
+    {
+      "Id": 68,
+      "Type": "TODO",
+      "File": "io\\OBJReader.cs",
+      "Line": 435,
+      "Text": "multi-object support",
+      "Context": "                        }\r\n\r\n                    } else if (tokens[0][0] == \u0027o\u0027) {\r\n                        // TODO multi-object support\r\n\r\n                    } else if (tokens[0] == \u0022mtllib\u0022 \u0026\u0026 options.ReadMaterials) {\r\n                        if (MTLFileSearchPaths.Count == 0)",
+      "StartLine": 432,
+      "EndLine": 438
+    },
+    {
+      "Id": 69,
+      "Type": "TODO",
+      "File": "io\\OBJWriter.cs",
+      "Line": 12,
+      "Text": "] if mesh has groups, usemtl lines will not be written (see TODO below)",
+      "Context": "\t/// \u003Csummary\u003E\r\n\t/// gradientspace OBJ writer\r\n\t/// \r\n\t/// [TODO] if mesh has groups, usemtl lines will not be written (see TODO below)\r\n\t/// [TODO] options to preserve vertex and triangle indices\r\n\t/// \r\n\t/// \u003C/summary\u003E",
+      "StartLine": 9,
+      "EndLine": 15
+    },
+    {
+      "Id": 70,
+      "Type": "TODO",
+      "File": "io\\OBJWriter.cs",
+      "Line": 13,
+      "Text": "] options to preserve vertex and triangle indices",
+      "Context": "\t/// gradientspace OBJ writer\r\n\t/// \r\n\t/// [TODO] if mesh has groups, usemtl lines will not be written (see TODO below)\r\n\t/// [TODO] options to preserve vertex and triangle indices\r\n\t/// \r\n\t/// \u003C/summary\u003E\r\n    public class OBJWriter : IMeshWriter",
+      "StartLine": 10,
+      "EndLine": 16
+    },
+    {
+      "Id": 71,
+      "Type": "TODO",
+      "File": "io\\OBJWriter.cs",
+      "Line": 108,
+      "Text": "] do we really need a map here? is just integer shift, no?",
+      "Context": "                if ( vMeshes[mi].UVs != null ) {\r\n                    uvSet = vMeshes[mi].UVs;\r\n                    int nUV = uvSet.UVs.Length;\r\n\t\t\t\t\tIndexMap fullMap = new IndexMap(false, nUV);   // [TODO] do we really need a map here? is just integer shift, no?\r\n                    for (int ui = 0; ui \u003C nUV; \u002B\u002Bui) {\r\n                        writer.WriteLine(\u0022vt {0:F8} {1:F8}\u0022, uvSet.UVs[ui].x, uvSet.UVs[ui].y);\r\n\t\t\t\t\t\tfullMap[ui] = nAccumCountUV\u002B\u002B;",
+      "StartLine": 105,
+      "EndLine": 111
+    },
+    {
+      "Id": 72,
+      "Type": "TODO",
+      "File": "io\\OBJWriter.cs",
+      "Line": 122,
+      "Text": "] support writing materials when mesh has groups!!",
+      "Context": "                        \u0026\u0026 vMeshes[mi].Materials != null ;\r\n\r\n\t\t\t\t// various ways we can write triangles to minimize state changes...\r\n\t\t\t\t// [TODO] support writing materials when mesh has groups!!\r\n                if (options.bWriteGroups \u0026\u0026 mesh.HasTriangleGroups)\r\n                    write_triangles_bygroup(writer, mesh, mapV, uvSet, mapUV, bNormals);\r\n                else",
+      "StartLine": 119,
+      "EndLine": 125
+    },
+    {
+      "Id": 73,
+      "Type": "TODO",
+      "File": "io\\OFFWriter.cs",
+      "Line": 38,
+      "Text": "] can skip this if input is a single mesh!",
+      "Context": "\r\n\t\t\t// OFF only supports one mesh, so have to collapse all input meshes\r\n\t\t\t// into a single list, with mapping for triangles\r\n\t\t\t// [TODO] can skip this if input is a single mesh!\r\n            int[][] mapV = new int[N][];\r\n            for ( int mi = 0; mi \u003C N; \u002B\u002Bmi ) {\r\n                nTotalV \u002B= vMeshes[mi].Mesh.VertexCount;",
+      "StartLine": 35,
+      "EndLine": 41
+    },
+    {
+      "Id": 74,
+      "Type": "TODO",
+      "File": "io\\STLReader.cs",
+      "Line": 19,
+      "Text": "document welding strategies. There is no \u0022best\u0022 one, they all fail",
+      "Context": "    /// which algorithm is used. If you are using via StandardMeshReader, you can add\r\n    /// .StrategyFlag to ReadOptions.CustomFlags to set this flag.\r\n    /// \r\n    /// TODO: document welding strategies. There is no \u0022best\u0022 one, they all fail\r\n    /// in some cases, because STL is a stupid and horrible format.\r\n    /// \r\n    /// STL Binary supports a per-triangle short-int that is usually used to specify color.",
+      "StartLine": 16,
+      "EndLine": 22
+    },
+    {
+      "Id": 75,
+      "Type": "TODO",
+      "File": "math\\AxisAlignedBox3d.cs",
+      "Line": 152,
+      "Text": "",
+      "Context": "        }\r\n\r\n\r\n        // TODO\r\n        ////! 0 == bottom-left, 1 = bottom-right, 2 == top-right, 3 == top-left\r\n        //public Vector3d GetCorner(int i) {\r\n        //    return new Vector3d((i % 3 == 0) ? Min.x : Max.x, (i \u003C 2) ? Min.y : Max.y);",
+      "StartLine": 149,
+      "EndLine": 155
+    },
+    {
+      "Id": 76,
+      "Type": "TODO",
+      "File": "math\\AxisAlignedBox3d.cs",
+      "Line": 319,
+      "Text": "] we have handled corner cases, but not edge cases!",
+      "Context": "        }\r\n\r\n\r\n        // [TODO] we have handled corner cases, but not edge cases!\r\n        //   those are 2D, so it would be like (dx \u003E width \u0026\u0026 dy \u003E height)\r\n        //public double Distance(Vector3d v)\r\n        //{",
+      "StartLine": 316,
+      "EndLine": 322
+    },
+    {
+      "Id": 77,
+      "Type": "TODO",
+      "File": "math\\AxisAlignedBox3i.cs",
+      "Line": 131,
+      "Text": "",
+      "Context": "        }\r\n\r\n\r\n        // TODO\r\n        ////! 0 == bottom-left, 1 = bottom-right, 2 == top-right, 3 == top-left\r\n        //public Vector3i GetCorner(int i) {\r\n        //    return new Vector3i((i % 3 == 0) ? Min.x : Max.x, (i \u003C 2) ? Min.y : Max.y);",
+      "StartLine": 128,
+      "EndLine": 134
+    },
+    {
+      "Id": 78,
+      "Type": "TODO",
+      "File": "math\\Box3.cs",
+      "Line": 113,
+      "Text": "] probably more efficient way to do this...at minimum can move center-shift",
+      "Context": "\r\n        public AxisAlignedBox3d ToAABB()\r\n        {\r\n            // [TODO] probably more efficient way to do this...at minimum can move center-shift\r\n            // to after the containments...\r\n \t\t\tVector3d extAxis0 = Extent.x*AxisX;\r\n\t\t\tVector3d extAxis1 = Extent.y*AxisY;",
+      "StartLine": 110,
+      "EndLine": 116
+    },
+    {
+      "Id": 79,
+      "Type": "TODO",
+      "File": "math\\Box3.cs",
+      "Line": 536,
+      "Text": "] probably more efficient way to do this...at minimum can move center-shift",
+      "Context": "\r\n        public AxisAlignedBox3f ToAABB()\r\n        {\r\n            // [TODO] probably more efficient way to do this...at minimum can move center-shift\r\n            // to after the containments...\r\n \t\t\tVector3f extAxis0 = Extent.x*AxisX;\r\n\t\t\tVector3f extAxis1 = Extent.y*AxisY;",
+      "StartLine": 533,
+      "EndLine": 539
+    },
+    {
+      "Id": 80,
+      "Type": "TODO",
+      "File": "math\\Frame3f.cs",
+      "Line": 199,
+      "Text": "] check that mapping preserves orientation?",
+      "Context": "\r\n        /// \u003Csummary\u003E\r\n        /// map from 2D coordinates in frame-axes plane perpendicular to normal axis, to 3D\r\n        /// [TODO] check that mapping preserves orientation?\r\n        /// \u003C/summary\u003E\r\n        public Vector3f FromPlaneUV(Vector2f v, int nPlaneNormalAxis)\r\n        {",
+      "StartLine": 196,
+      "EndLine": 202
+    },
+    {
+      "Id": 81,
+      "Type": "TODO",
+      "File": "math\\Frame3f.cs",
+      "Line": 219,
+      "Text": "] check that mapping preserves orientation?",
+      "Context": "\r\n        /// \u003Csummary\u003E\r\n        /// Project p onto plane axes\r\n        /// [TODO] check that mapping preserves orientation?\r\n        /// \u003C/summary\u003E\r\n        public Vector2f ToPlaneUV(Vector3f p, int nNormal)\r\n        {",
+      "StartLine": 216,
+      "EndLine": 222
+    },
+    {
+      "Id": 82,
+      "Type": "TODO",
+      "File": "math\\Interval1d.cs",
+      "Line": 6,
+      "Text": "should check that a \u003C= b !!",
+      "Context": "namespace g3\r\n{\r\n\t// interval [a,b] on Real line. \r\n\t//   TODO: should check that a \u003C= b !!\r\n    public struct Interval1d\r\n    {\r\n\t\tpublic double a;",
+      "StartLine": 3,
+      "EndLine": 9
+    },
+    {
+      "Id": 83,
+      "Type": "TODO",
+      "File": "math\\Interval1i.cs",
+      "Line": 11,
+      "Text": "should check that a \u003C= b !!",
+      "Context": "    // Note that Interval1i has an enumerator, so you can directly\r\n    //  enumerate over the range of values (inclusive!!)\r\n    //\r\n\t//   TODO: should check that a \u003C= b !!\r\n    public struct Interval1i : IEnumerable\u003Cint\u003E\r\n    {\r\n\t\tpublic int a;",
+      "StartLine": 8,
+      "EndLine": 14
+    },
+    {
+      "Id": 84,
+      "Type": "TODO",
+      "File": "math\\Quaterniond.cs",
+      "Line": 200,
+      "Text": "] this page seems to have optimized version:",
+      "Context": "\r\n        // this function can take non-normalized vectors vFrom and vTo (normalizes internally)\r\n        public void SetFromTo(Vector3d vFrom, Vector3d vTo) {\r\n            // [TODO] this page seems to have optimized version:\r\n            //    http://lolengine.net/blog/2013/09/18/beautiful-maths-quaternion-from-vectors\r\n\r\n            // [RMS] not ideal to explicitly normalize here, but if we don\u0027t,",
+      "StartLine": 197,
+      "EndLine": 203
+    },
+    {
+      "Id": 85,
+      "Type": "TODO",
+      "File": "math\\Quaterniond.cs",
+      "Line": 326,
+      "Text": "] should we be normalizing in these casts??",
+      "Context": "        }\r\n\r\n\r\n        // [TODO] should we be normalizing in these casts??\r\n        public static implicit operator Quaterniond(Quaternionf q) {\r\n            return new Quaterniond(q.x, q.y, q.z, q.w);\r\n        }",
+      "StartLine": 323,
+      "EndLine": 329
+    },
+    {
+      "Id": 86,
+      "Type": "TODO",
+      "File": "math\\Quaternionf.cs",
+      "Line": 241,
+      "Text": "] this page seems to have optimized version:",
+      "Context": "\r\n        // this function can take non-normalized vectors vFrom and vTo (normalizes internally)\r\n        public void SetFromTo(Vector3f vFrom, Vector3f vTo) {\r\n            // [TODO] this page seems to have optimized version:\r\n            //    http://lolengine.net/blog/2013/09/18/beautiful-maths-quaternion-from-vectors\r\n\r\n            // [RMS] not ideal to explicitly normalize here, but if we don\u0027t,",
+      "StartLine": 238,
+      "EndLine": 244
+    },
+    {
+      "Id": 87,
+      "Type": "TODO",
+      "File": "math\\ScalarMap.cs",
+      "Line": 8,
+      "Text": "] could we make this a template?",
+      "Context": "{\r\n    /// \u003Csummary\u003E\r\n    /// Scalar version of a ColorMap (ie interpolate between sample points)\r\n    /// [TODO] could we make this a template?\r\n    /// \u003C/summary\u003E\r\n    public class ScalarMap\r\n    {",
+      "StartLine": 5,
+      "EndLine": 11
+    },
+    {
+      "Id": 88,
+      "Type": "TODO",
+      "File": "math\\Segment2.cs",
+      "Line": 112,
+      "Text": "] subtract Center from test?",
+      "Context": "        /// \u003C/summary\u003E\r\n        public int WhichSide(Vector2d test, double tol = 0)\r\n        {\r\n            // [TODO] subtract Center from test?\r\n            Vector2d vec0 = Center \u002B Extent * Direction;\r\n            Vector2d vec1 = Center - Extent * Direction;\r\n            double x0 = test.x - vec0.x;",
+      "StartLine": 109,
+      "EndLine": 115
+    },
+    {
+      "Id": 89,
+      "Type": "TODO",
+      "File": "mesh\\DMesh3.cs",
+      "Line": 100,
+      "Text": "",
+      "Context": "\t// Use this to test your code, both for mesh construction and editing!!\r\n\t// \r\n    //\r\n    // TODO:\r\n    //  - DVector w/ \u0027stride\u0027 option, so that we can guarantee that tuples are in single block.\r\n    //    The can have custom accessor that looks up entire tuple\r\n    public partial class DMesh3 : IDeformableMesh",
+      "StartLine": 97,
+      "EndLine": 103
+    },
+    {
+      "Id": 90,
+      "Type": "TODO",
+      "File": "mesh\\DMesh3.cs",
+      "Line": 120,
+      "Text": "] this is optional if we only want to use this class as an iterable mesh-with-nbrs",
+      "Context": "\t\tDVector\u003Cfloat\u003E colors;\r\n\t\tDVector\u003Cfloat\u003E uv;\r\n\r\n        // [TODO] this is optional if we only want to use this class as an iterable mesh-with-nbrs\r\n        //   make it optional with a flag? (however find_edge depends on it...)\r\n        SmallListSet vertex_edges;\r\n",
+      "StartLine": 117,
+      "EndLine": 123
+    },
+    {
+      "Id": 91,
+      "Type": "TODO",
+      "File": "mesh\\DMesh3.cs",
+      "Line": 228,
+      "Text": "] if we knew some of these were dense we could copy directly...",
+      "Context": "            uv = (bUVs \u0026\u0026 copy.uv != null) ? new DVector\u003Cfloat\u003E() : null;\r\n            triangle_groups = (copy.triangle_groups != null) ? new DVector\u003Cint\u003E() : null;\r\n\r\n            // [TODO] if we knew some of these were dense we could copy directly...\r\n\r\n            NewVertexInfo vinfo = new NewVertexInfo();\r\n            int[] mapV = new int[copy.MaxVertexID];",
+      "StartLine": 225,
+      "EndLine": 231
+    },
+    {
+      "Id": 92,
+      "Type": "TODO",
+      "File": "mesh\\DMesh3.cs",
+      "Line": 237,
+      "Text": "] would be much faster to explicitly copy triangle \u0026 edge data structures!!",
+      "Context": "                mapV[vid] = AppendVertex(vinfo);\r\n            }\r\n\r\n            // [TODO] would be much faster to explicitly copy triangle \u0026 edge data structures!!\r\n\r\n            foreach ( int tid in copy.triangles_refcount ) {\r\n                Index3i t = copy.GetTriangle(tid);",
+      "StartLine": 234,
+      "EndLine": 240
+    },
+    {
+      "Id": 93,
+      "Type": "TODO",
+      "File": "mesh\\DMesh3.cs",
+      "Line": 279,
+      "Text": "] if we get dense hint, we could be smarter w/ vertex map, etc",
+      "Context": "\r\n        /// \u003Csummary\u003E\r\n        /// Copy IMesh into this mesh. Currently always compacts.\r\n        /// [TODO] if we get dense hint, we could be smarter w/ vertex map, etc\r\n        /// \u003C/summary\u003E\r\n        public CompactInfo Copy(IMesh copy, MeshHints hints, bool bNormals = true, bool bColors = true, bool bUVs = true)\r\n        {",
+      "StartLine": 276,
+      "EndLine": 282
+    },
+    {
+      "Id": 94,
+      "Type": "TODO",
+      "File": "mesh\\DMesh3.cs",
+      "Line": 299,
+      "Text": "] if we knew some of these were dense we could copy directly...",
+      "Context": "            triangle_groups = (copy.HasTriangleGroups) ? new DVector\u003Cint\u003E() : null;\r\n\r\n\r\n            // [TODO] if we knew some of these were dense we could copy directly...\r\n\r\n            NewVertexInfo vinfo = new NewVertexInfo();\r\n            int[] mapV = new int[copy.MaxVertexID];",
+      "StartLine": 296,
+      "EndLine": 302
+    },
+    {
+      "Id": 95,
+      "Type": "TODO",
+      "File": "mesh\\DMesh3.cs",
+      "Line": 308,
+      "Text": "] would be much faster to explicitly copy triangle \u0026 edge data structures!!",
+      "Context": "                mapV[vid] = AppendVertex(vinfo);\r\n            }\r\n\r\n            // [TODO] would be much faster to explicitly copy triangle \u0026 edge data structures!!\r\n\r\n            foreach (int tid in copy.TriangleIndices()) {\r\n                Index3i t = copy.GetTriangle(tid);",
+      "StartLine": 305,
+      "EndLine": 311
+    },
+    {
+      "Id": 96,
+      "Type": "TODO",
+      "File": "mesh\\DMesh3.cs",
+      "Line": 837,
+      "Text": "can be more efficient here, probably...",
+      "Context": "\r\n        /// \u003Csummary\u003E\r\n        /// compute internal angle at vertex i of triangle (where i is 0,1,2);\r\n        /// TODO can be more efficient here, probably...\r\n        /// \u003C/summary\u003E\r\n        public double GetTriInternalAngleR(int tID, int i)\r\n        {",
+      "StartLine": 834,
+      "EndLine": 840
+    },
+    {
+      "Id": 97,
+      "Type": "TODO",
+      "File": "mesh\\DMesh3.cs",
+      "Line": 1405,
+      "Text": "] there was a comment here saying this does more work than necessary??",
+      "Context": "        /// \u003C/summary\u003E\r\n        public Index2i GetEdgeOpposingV(int eID)\r\n        {\r\n            // [TODO] there was a comment here saying this does more work than necessary??\r\n\t\t\t// ** it is important that verts returned maintain [c,d] order!!\r\n\t\t\tint i = 4*eID;\r\n            int a = edges[i], b = edges[i \u002B 1];",
+      "StartLine": 1402,
+      "EndLine": 1408
+    },
+    {
+      "Id": 98,
+      "Type": "TODO",
+      "File": "mesh\\DMesh3.cs",
+      "Line": 2278,
+      "Text": "] vertex_edges is not compacted. does not affect indices, but does keep memory.",
+      "Context": "        /// Compact mesh in-place, by moving vertices around and rewriting indices.\r\n        /// Should be faster if the amount of compacting is not too significant, and\r\n        /// is useful in some places.\r\n        /// [TODO] vertex_edges is not compacted. does not affect indices, but does keep memory.\r\n        /// \r\n        /// If bComputeCompactInfo=false, the returned CompactInfo is not initialized\r\n        /// \u003C/summary\u003E",
+      "StartLine": 2275,
+      "EndLine": 2281
+    },
+    {
+      "Id": 99,
+      "Type": "TODO",
+      "File": "mesh\\DMesh3.cs",
+      "Line": 2351,
+      "Text": "] vertex_edges!!!",
+      "Context": "            if (uv != null)\r\n                uv.resize(VertexCount * 2);\r\n\r\n            // [TODO] vertex_edges!!!\r\n\r\n            /** shift triangles **/\r\n",
+      "StartLine": 2348,
+      "EndLine": 2354
+    },
+    {
+      "Id": 100,
+      "Type": "TODO",
+      "File": "mesh\\DMesh3_edge_operators.cs",
+      "Line": 199,
+      "Text": "] check that we are not going to create invalid stuff...",
+      "Context": "            }\r\n\r\n\r\n            // [TODO] check that we are not going to create invalid stuff...\r\n\r\n            // Remove triangle from its edges. if edge has no triangles left, then it is removed.\r\n            for (int j = 0; j \u003C 3; \u002B\u002Bj) {",
+      "StartLine": 196,
+      "EndLine": 202
+    },
+    {
+      "Id": 101,
+      "Type": "TODO",
+      "File": "mesh\\DMesh3_edge_operators.cs",
+      "Line": 378,
+      "Text": "OPT] could use ordering to reduce # of compares here",
+      "Context": "                    SetVertexUV(f, Vector2f.Lerp(GetVertexUV(a), GetVertexUV(b), (float)split_t));\r\n\r\n                // look up edges that we are going to need to update\r\n                // [TODO OPT] could use ordering to reduce # of compares here\r\n                Index3i T0te = GetTriEdges(t0);\r\n\t\t\t\tint ebc = T0te[IndexUtil.find_edge_index_in_tri( b, c, T0tv_array )];\r\n\t\t\t\tIndex3i T1te = GetTriEdges(t1);",
+      "StartLine": 375,
+      "EndLine": 381
+    },
+    {
+      "Id": 102,
+      "Type": "TODO",
+      "File": "mesh\\DMesh3_edge_operators.cs",
+      "Line": 601,
+      "Text": "] if we had tri iterator for a, couldn\u0027t we check each tri for b  (skipping t0 and t1) ?",
+      "Context": "\t\t\t// We cannot collapse if edge lists of a and b share vertices other\r\n\t\t\t//  than c and d  (because then we will make a triangle [x b b].\r\n\t\t\t//  Unfortunately I cannot see a way to do this more efficiently than brute-force search\r\n\t\t\t//  [TODO] if we had tri iterator for a, couldn\u0027t we check each tri for b  (skipping t0 and t1) ?\r\n            int edges_a_count = vertex_edges.Count(a); \r\n            int eac = InvalidID, ead = InvalidID, ebc = InvalidID, ebd = InvalidID;\r\n            foreach ( int eid_a in vertex_edges.ValueItr(a) ) { ",
+      "StartLine": 598,
+      "EndLine": 604
+    },
+    {
+      "Id": 103,
+      "Type": "TODO",
+      "File": "mesh\\DMesh3_edge_operators.cs",
+      "Line": 684,
+      "Text": "] perhaps we can already have unique tri list because of the manifold-nbrhood check we need to do...",
+      "Context": "                    vertex_edges.Insert(b, eid);\r\n\t\t\t\t}\r\n\r\n\t\t\t\t// [TODO] perhaps we can already have unique tri list because of the manifold-nbrhood check we need to do...\r\n\t\t\t\tfor (int j = 0; j \u003C 2; \u002B\u002Bj) {\r\n\t\t\t\t\tint t_j = edges[4*eid \u002B 2 \u002B j];\r\n\t\t\t\t\tif (t_j != InvalidID \u0026\u0026 t_j != t0 \u0026\u0026 t_j != t1) {",
+      "StartLine": 681,
+      "EndLine": 687
+    },
+    {
+      "Id": 104,
+      "Type": "TODO",
+      "File": "mesh\\DMesh3_edge_operators.cs",
+      "Line": 880,
+      "Text": "] this acts on each interior tri twice. could avoid using vtx-tri iterator?",
+      "Context": "            }\r\n            \r\n\r\n            // [TODO] this acts on each interior tri twice. could avoid using vtx-tri iterator?\r\n            if (a != c) {\r\n\t\t\t\t// replace c w/ a in edges and tris connected to c, and move edges to a\r\n                foreach ( int eid in vertex_edges.ValueItr(c)) { ",
+      "StartLine": 877,
+      "EndLine": 883
+    },
+    {
+      "Id": 105,
+      "Type": "TODO",
+      "File": "mesh\\EdgeLoopRemesher.cs",
+      "Line": 13,
+      "Text": "] avoid rebuild_edge_list(). requires handling various cases below...",
+      "Context": "    /// The loop vertices are smoothed along the loop, ie using curve laplacian\r\n    /// rather than one-ring laplacian.\r\n    /// \r\n    /// [TODO] avoid rebuild_edge_list(). requires handling various cases below...\r\n    /// [TODO] Precompute() seems overly expensive...?\r\n    /// [TODO] local-smoothing impl is not very efficient. Should not be necessary to\r\n    ///    rebuild nbrhood each time if we are not changing it.",
+      "StartLine": 10,
+      "EndLine": 16
+    },
+    {
+      "Id": 106,
+      "Type": "TODO",
+      "File": "mesh\\EdgeLoopRemesher.cs",
+      "Line": 14,
+      "Text": "] Precompute() seems overly expensive...?",
+      "Context": "    /// rather than one-ring laplacian.\r\n    /// \r\n    /// [TODO] avoid rebuild_edge_list(). requires handling various cases below...\r\n    /// [TODO] Precompute() seems overly expensive...?\r\n    /// [TODO] local-smoothing impl is not very efficient. Should not be necessary to\r\n    ///    rebuild nbrhood each time if we are not changing it.\r\n    /// \u003C/summary\u003E",
+      "StartLine": 11,
+      "EndLine": 17
+    },
+    {
+      "Id": 107,
+      "Type": "TODO",
+      "File": "mesh\\EdgeLoopRemesher.cs",
+      "Line": 15,
+      "Text": "] local-smoothing impl is not very efficient. Should not be necessary to",
+      "Context": "    /// \r\n    /// [TODO] avoid rebuild_edge_list(). requires handling various cases below...\r\n    /// [TODO] Precompute() seems overly expensive...?\r\n    /// [TODO] local-smoothing impl is not very efficient. Should not be necessary to\r\n    ///    rebuild nbrhood each time if we are not changing it.\r\n    /// \u003C/summary\u003E\r\n    public class EdgeLoopRemesher : Remesher",
+      "StartLine": 12,
+      "EndLine": 18
+    },
+    {
+      "Id": 108,
+      "Type": "TODO",
+      "File": "mesh\\FaceGroupOptimizer.cs",
+      "Line": 65,
+      "Text": "] not efficient! checks each nbr 3 times !! ugh!!",
+      "Context": "        // return true if we filled any ears.\r\n        public int FillEars(bool bFillTinyHoles)\r\n        {\r\n            // [TODO] not efficient! checks each nbr 3 times !! ugh!!\r\n            int filled = 0;\r\n            var triangles = GetEnumeratorF();\r\n            foreach (int tid in triangles ) {",
+      "StartLine": 62,
+      "EndLine": 68
+    },
+    {
+      "Id": 109,
+      "Type": "TODO",
+      "File": "mesh\\FaceGroupOptimizer.cs",
+      "Line": 113,
+      "Text": "] [OPTIMIZE] on rings \u003E 0, we only need to check around tris we added in first pass, right??",
+      "Context": "        /// \u003C/summary\u003E\r\n        public int DilateAllGroups(int nRings)\r\n        {\r\n            // [TODO] [OPTIMIZE] on rings \u003E 0, we only need to check around tris we added in first pass, right??\r\n\r\n            int tCount = 0;\r\n            for (int k = 0; k \u003C nRings; \u002B\u002Bk) {",
+      "StartLine": 110,
+      "EndLine": 116
+    },
+    {
+      "Id": 110,
+      "Type": "TODO",
+      "File": "mesh\\MeshDecomposition.cs",
+      "Line": 19,
+      "Text": "]",
+      "Context": "\r\n\r\n\r\n    // [TODO] \r\n    //    - build strategy using AABB tree traversal\r\n    //    - option to store components here (currently if client does not hold, we are discarding)\r\n    public class MeshDecomposition",
+      "StartLine": 16,
+      "EndLine": 22
+    },
+    {
+      "Id": 111,
+      "Type": "TODO",
+      "File": "mesh\\MeshDecomposition.cs",
+      "Line": 97,
+      "Text": "] perhaps manager can request smaller chunks?",
+      "Context": "                int max_subv;\r\n                Component new_comp = extract_submesh(subi\u002B\u002B, cur_subt, subti, mapToCur, cur_subv, out mapRange, out max_subv);\r\n\r\n                // [TODO] perhaps manager can request smaller chunks?\r\n                Manager.AddComponent(new_comp);\r\n\r\n                Array.Clear(cur_subt, 0, subti);",
+      "StartLine": 94,
+      "EndLine": 100
+    },
+    {
+      "Id": 112,
+      "Type": "TODO",
+      "File": "mesh\\MeshEditor.cs",
+      "Line": 44,
+      "Text": "] could compute normals here...",
+      "Context": "                Vector3d va = f.Origin \u002B (float)span.a * f.Y;\r\n                Vector3d vb = f.Origin \u002B (float)span.b * f.Y;\r\n\r\n                // [TODO] could compute normals here...\r\n\r\n                int a = Mesh.AppendVertex(va);\r\n                int b = Mesh.AppendVertex(vb);",
+      "StartLine": 41,
+      "EndLine": 47
+    },
+    {
+      "Id": 113,
+      "Type": "TODO",
+      "File": "mesh\\MeshEditor.cs",
+      "Line": 137,
+      "Text": "] check and fail on bad orientation",
+      "Context": "        /// \u003Csummary\u003E\r\n        /// Trivial back-and-forth stitch between two vertex loops with same length. \r\n        /// Loops must have appropriate orientation (which is...??)\r\n        /// [TODO] check and fail on bad orientation\r\n        /// \u003C/summary\u003E\r\n        public virtual int[] StitchLoop(int[] vloop1, int[] vloop2, int group_id = -1)\r\n        {",
+      "StartLine": 134,
+      "EndLine": 140
+    },
+    {
+      "Id": 114,
+      "Type": "TODO",
+      "File": "mesh\\MeshEditor.cs",
+      "Line": 306,
+      "Text": "] check and fail on bad orientation",
+      "Context": "        /// \u003Csummary\u003E\r\n        /// Trivial back-and-forth stitch between two vertex spans with same length. \r\n        /// vertex ordering must reslut in appropriate orientation (which is...??)\r\n        /// [TODO] check and fail on bad orientation\r\n        /// \u003C/summary\u003E\r\n        public virtual int[] StitchSpan(IList\u003Cint\u003E vspan1, IList\u003Cint\u003E vspan2, int group_id = -1)\r\n        {",
+      "StartLine": 303,
+      "EndLine": 309
+    },
+    {
+      "Id": 115,
+      "Type": "TODO",
+      "File": "mesh\\MeshEditor.cs",
+      "Line": 355,
+      "Text": "] cannot back-out this operation right now",
+      "Context": "\r\n\r\n\r\n        // [TODO] cannot back-out this operation right now\r\n        //\r\n        // Remove list of triangles. Values of triangles[] set to InvalidID are ignored.\r\n        public bool RemoveTriangles(IList\u003Cint\u003E triangles, bool bRemoveIsolatedVerts)",
+      "StartLine": 352,
+      "EndLine": 358
+    },
+    {
+      "Id": 116,
+      "Type": "TODO",
+      "File": "mesh\\MeshEditor.cs",
+      "Line": 372,
+      "Text": "] cannot back-out this operation right now",
+      "Context": "            return bAllOK;\r\n        }\r\n\r\n        // [TODO] cannot back-out this operation right now\r\n        //\r\n        // Remove list of triangles. Values of triangles[] set to InvalidID are ignored.\r\n        public bool RemoveTriangles(IEnumerable\u003Cint\u003E triangles, bool bRemoveIsolatedVerts)",
+      "StartLine": 369,
+      "EndLine": 375
+    },
+    {
+      "Id": 117,
+      "Type": "TODO",
+      "File": "mesh\\MeshEditor.cs",
+      "Line": 390,
+      "Text": "] cannot back-out this operation right now",
+      "Context": "            return bAllOK;\r\n        }\r\n\r\n        // [TODO] cannot back-out this operation right now\r\n        //\r\n        // Remove all triangles identified by selectorF returning true\r\n        public bool RemoveTriangles(Func\u003Cint,bool\u003E selectorF, bool bRemoveIsolatedVerts)",
+      "StartLine": 387,
+      "EndLine": 393
+    },
+    {
+      "Id": 118,
+      "Type": "TODO",
+      "File": "mesh\\MeshEditor.cs",
+      "Line": 436,
+      "Text": "] if we are repeating, construct face selection from nbrs of first list and iterate over that on future passes!",
+      "Context": "        /// Removing one fin can create another, by default will keep iterating\r\n        /// until all fins removed (in a not very efficient way!).\r\n        /// Pass bRepeatToConvergence=false to only do one pass.\r\n        /// [TODO] if we are repeating, construct face selection from nbrs of first list and iterate over that on future passes!\r\n        /// \u003C/summary\u003E\r\n        public static int RemoveFinTriangles(DMesh3 mesh, Func\u003CDMesh3, int, bool\u003E removeF = null, bool bRepeatToConvergence = true)\r\n        {",
+      "StartLine": 433,
+      "EndLine": 439
+    },
+    {
+      "Id": 119,
+      "Type": "TODO",
+      "File": "mesh\\MeshEditor.cs",
+      "Line": 469,
+      "Text": "] currently boundary-edge behaviour is to *not* duplicate boundary verts",
+      "Context": "        /// Disconnect the given triangles from their neighbours, by duplicating \u0022boundary\u0022 vertices, ie\r\n        /// vertices on edges for which one triangle is in-set and the other is not. \r\n        /// If bComputeEdgePairs is true, we return list of old/new edge pairs (useful for stitching)\r\n        /// [TODO] currently boundary-edge behaviour is to *not* duplicate boundary verts\r\n        /// \u003C/summary\u003E\r\n        public bool SeparateTriangles(IEnumerable\u003Cint\u003E triangles, bool bComputeEdgePairs, out List\u003CIndex2i\u003E EdgePairs)\r\n        {",
+      "StartLine": 466,
+      "EndLine": 472
+    },
+    {
+      "Id": 120,
+      "Type": "TODO",
+      "File": "mesh\\MeshEditor.cs",
+      "Line": 490,
+      "Text": "] what about behavior where we want to also duplicate boundary verts??",
+      "Context": "\r\n                for ( int j = 0; j \u003C 3; \u002B\u002Bj ) {\r\n                    Index2i et = Mesh.GetEdgeT(te[j]);\r\n                    // [TODO] what about behavior where we want to also duplicate boundary verts??\r\n                    if (et.b == DMesh3.InvalidID ||  (et.a == tid \u0026\u0026 in_set.Contains(et.b)) || (et.b == tid \u0026\u0026 in_set.Contains(et.a)))\r\n                        te[j] = -1;\r\n                }",
+      "StartLine": 487,
+      "EndLine": 493
+    },
+    {
+      "Id": 121,
+      "Type": "TODO",
+      "File": "mesh\\MeshNormals.cs",
+      "Line": 65,
+      "Text": "parallel version, cache tri normals",
+      "Context": "\r\n\r\n\r\n        // TODO: parallel version, cache tri normals\r\n        void Compute_FaceAvg_AreaWeighted()\r\n        {\r\n            int NV = Mesh.MaxVertexID;",
+      "StartLine": 62,
+      "EndLine": 68
+    },
+    {
+      "Id": 122,
+      "Type": "TODO",
+      "File": "mesh\\MeshUtil.cs",
+      "Line": 51,
+      "Text": "normals",
+      "Context": "\t\t\t\tVector3d vNew = f.FromFrameP(ref vScaledInF);\r\n\t\t\t\tmesh.SetVertex(vid, vNew);\r\n\r\n\t\t\t\t// TODO: normals\r\n\t\t\t}\r\n\t\t}\r\n",
+      "StartLine": 48,
+      "EndLine": 54
+    },
+    {
+      "Id": 123,
+      "Type": "TODO",
+      "File": "mesh\\Reducer.cs",
+      "Line": 366,
+      "Text": "] if we have constraints, we should apply them here, for same reason as bdry above...",
+      "Context": "                }\r\n            }\r\n\r\n            // [TODO] if we have constraints, we should apply them here, for same reason as bdry above...\r\n\r\n\t\t\tif (MinimizeQuadricPositionError == false) {\r\n\t\t\t\treturn project( (mesh.GetVertex(ea) \u002B mesh.GetVertex(eb)) * 0.5 );",
+      "StartLine": 363,
+      "EndLine": 369
+    },
+    {
+      "Id": 124,
+      "Type": "TODO",
+      "File": "mesh\\Reducer.cs",
+      "Line": 574,
+      "Text": "] could we skip this one-ring check in CollapseEdge? pass in hints?",
+      "Context": "\r\n            // check if this collapse will create a normal flip. Also checks\r\n            // for invalid collapse nbrhood, since we are doing one-ring iter anyway.\r\n            // [TODO] could we skip this one-ring check in CollapseEdge? pass in hints?\r\n\t\t\tif ( collapse_creates_flip_or_invalid(a, b, ref vNewPos, t0, t1) ||  collapse_creates_flip_or_invalid(b, a, ref vNewPos, t0,t1) ) {\r\n\t\t\t\tretVal = ProcessResult.Ignored_CreatesFlip;\r\n\t\t\t\tgoto skip_to_end;",
+      "StartLine": 571,
+      "EndLine": 577
+    },
+    {
+      "Id": 125,
+      "Type": "TODO",
+      "File": "mesh\\RegionRemesher.cs",
+      "Line": 82,
+      "Text": "] do we need to repeat this more than once? I don\u0027t think so...",
+      "Context": "        // internal edge in the submesh (which presumably we were remeshing anyway, so changes are ok).\r\n        public void RepairPossibleNonManifoldEdges()\r\n        {\r\n            // [TODO] do we need to repeat this more than once? I don\u0027t think so...\r\n\r\n            // repair submesh\r\n            int NE = Region.SubMesh.MaxEdgeID;",
+      "StartLine": 79,
+      "EndLine": 85
+    },
+    {
+      "Id": 126,
+      "Type": "TODO",
+      "File": "mesh\\Remesher.cs",
+      "Line": 335,
+      "Text": "be smart about picking b (keep vtx).",
+      "Context": "                    }\r\n                }\r\n\r\n                // TODO be smart about picking b (keep vtx). \r\n                //    - swap if one is bdry vtx, for example?\r\n                // lots of cases where we cannot collapse, but we should just let\r\n                // mesh sort that out, right?",
+      "StartLine": 332,
+      "EndLine": 338
+    },
+    {
+      "Id": 127,
+      "Type": "TODO",
+      "File": "mesh\\Remesher.cs",
+      "Line": 603,
+      "Text": "] can probably use block-parallel here...",
+      "Context": "\r\n        protected virtual void ApplyVertexBuffer(bool bParallel)\r\n        {\r\n            // [TODO] can probably use block-parallel here...\r\n            if (bParallel) {\r\n                gParallel.BlockStartEnd(0, mesh.MaxVertexID-1, (a,b) =\u003E {\r\n                    for (int vid = a; vid \u003C= b; vid\u002B\u002B) {",
+      "StartLine": 600,
+      "EndLine": 606
+    },
+    {
+      "Id": 128,
+      "Type": "TODO",
+      "File": "mesh\\RemesherPro.cs",
+      "Line": 205,
+      "Text": "] would like to still do splits and maybe sometimes flips here.",
+      "Context": "                    SmoothSpeedT *= 0.9f;\r\n            }\r\n\r\n            // [TODO] would like to still do splits and maybe sometimes flips here. \r\n            // Perhaps this could be something more combinatorial? Like, test all the\r\n            // edges we queued in the projection pass, if we can get better alignment\r\n            // after a with flip or split, do it",
+      "StartLine": 202,
+      "EndLine": 208
+    },
+    {
+      "Id": 129,
+      "Type": "TODO",
+      "File": "mesh\\RemesherPro.cs",
+      "Line": 373,
+      "Text": "optimize the queuing here, are over-doing it!",
+      "Context": "                    Index2i ev = mesh.GetEdgeV(cur_eid);\r\n                    Index2i ov = mesh.GetEdgeOpposingV(cur_eid);\r\n\r\n                    // TODO: optimize the queuing here, are over-doing it!\r\n                    // TODO: be able to queue w/o flip (eg queue from smooth never requires flip check)\r\n\r\n                    processedLastPass\u002B\u002B;",
+      "StartLine": 370,
+      "EndLine": 376
+    },
+    {
+      "Id": 130,
+      "Type": "TODO",
+      "File": "mesh\\RemesherPro.cs",
+      "Line": 374,
+      "Text": "be able to queue w/o flip (eg queue from smooth never requires flip check)",
+      "Context": "                    Index2i ov = mesh.GetEdgeOpposingV(cur_eid);\r\n\r\n                    // TODO: optimize the queuing here, are over-doing it!\r\n                    // TODO: be able to queue w/o flip (eg queue from smooth never requires flip check)\r\n\r\n                    processedLastPass\u002B\u002B;\r\n                    ProcessResult result = ProcessEdge(cur_eid);",
+      "StartLine": 371,
+      "EndLine": 377
+    },
+    {
+      "Id": 131,
+      "Type": "TODO",
+      "File": "mesh\\RemesherPro.cs",
+      "Line": 485,
+      "Text": "] projection pass",
+      "Context": "\r\n\r\n\r\n        // [TODO] projection pass\r\n        //   - only project vertices modified by smooth pass?\r\n        //   - and/or verts in set of modified edges? \r\n        protected virtual void TrackedProjectionPass(bool bParallel)",
+      "StartLine": 482,
+      "EndLine": 488
+    },
+    {
+      "Id": 132,
+      "Type": "TODO",
+      "File": "mesh\\RemesherPro.cs",
+      "Line": 578,
+      "Text": "] projection pass",
+      "Context": "\r\n\r\n\r\n        // [TODO] projection pass\r\n        //   - only project vertices modified by smooth pass?\r\n        //   - and/or verts in set of modified edges? \r\n        protected virtual void TrackedFaceProjectionPass()",
+      "StartLine": 575,
+      "EndLine": 581
+    },
+    {
+      "Id": 133,
+      "Type": "TODO",
+      "File": "mesh_generators\\BoxGenerators.cs",
+      "Line": 69,
+      "Text": "] allow varying EdgeVertices in each dimension (tricky...)",
+      "Context": "    /// \u003Csummary\u003E\r\n    /// Generate a mesh of a box that has \u0022gridded\u0022 faces, ie grid of triangulated quads, \r\n    /// with EdgeVertices verts along each edge.\r\n    /// [TODO] allow varying EdgeVertices in each dimension (tricky...)\r\n    /// \u003C/summary\u003E\r\n    public class GridBox3Generator : MeshGenerator\r\n    {",
+      "StartLine": 66,
+      "EndLine": 72
+    },
+    {
+      "Id": 134,
+      "Type": "TODO",
+      "File": "mesh_generators\\BoxGenerators.cs",
+      "Line": 142,
+      "Text": "don\u0027t use a map (?)  how do we do that, though...",
+      "Context": "                int[] faceIndicesV = new int[N2];\r\n\r\n                // add edge vertices and store in this map\r\n                // todo: don\u0027t use a map (?)  how do we do that, though...\r\n                //   - each index is in range [0,N). If we have (i,j,k), then for a given\r\n                //     i, we have a finite number of j and k (\u003C 2N?).\r\n                //     make N array of 2N length, key on i, linear search for matching j/k?",
+      "StartLine": 139,
+      "EndLine": 145
+    },
+    {
+      "Id": 135,
+      "Type": "TODO",
+      "File": "mesh_generators\\GenCylGenerators.cs",
+      "Line": 36,
+      "Text": "] Frame3d ??",
+      "Context": "\r\n        public bool ClosedLoop = false;\r\n\r\n        // [TODO] Frame3d ??\r\n        public Frame3f Frame = Frame3f.Identity;\r\n\r\n        // set to true if you are going to texture this or want sharp edges",
+      "StartLine": 33,
+      "EndLine": 39
+    },
+    {
+      "Id": 136,
+      "Type": "TODO",
+      "File": "mesh_generators\\MarchingCubes.cs",
+      "Line": 14,
+      "Text": "] support locking on Implicit.Value()? May not be thread-safe!!",
+      "Context": "    /// Basic implementation of marching cubes mesh generation, which can be applied to\r\n    /// arbitrary Implicit function. Multi-threading enabled by default.\r\n    /// \r\n    /// [TODO] support locking on Implicit.Value()? May not be thread-safe!!\r\n    /// [TODO] extension that tracks set of triangles in each cube, so we can do partial updates?\r\n    /// [TODO] is hash table on vertex x/y/z the best idea?\r\n    /// [TODO] hash table for edge vtx-indices instead, like old polygonizer? (how did we index edges?!?)",
+      "StartLine": 11,
+      "EndLine": 17
+    },
+    {
+      "Id": 137,
+      "Type": "TODO",
+      "File": "mesh_generators\\MarchingCubes.cs",
+      "Line": 15,
+      "Text": "] extension that tracks set of triangles in each cube, so we can do partial updates?",
+      "Context": "    /// arbitrary Implicit function. Multi-threading enabled by default.\r\n    /// \r\n    /// [TODO] support locking on Implicit.Value()? May not be thread-safe!!\r\n    /// [TODO] extension that tracks set of triangles in each cube, so we can do partial updates?\r\n    /// [TODO] is hash table on vertex x/y/z the best idea?\r\n    /// [TODO] hash table for edge vtx-indices instead, like old polygonizer? (how did we index edges?!?)\r\n    /// ",
+      "StartLine": 12,
+      "EndLine": 18
+    },
+    {
+      "Id": 138,
+      "Type": "TODO",
+      "File": "mesh_generators\\MarchingCubes.cs",
+      "Line": 16,
+      "Text": "] is hash table on vertex x/y/z the best idea?",
+      "Context": "    /// \r\n    /// [TODO] support locking on Implicit.Value()? May not be thread-safe!!\r\n    /// [TODO] extension that tracks set of triangles in each cube, so we can do partial updates?\r\n    /// [TODO] is hash table on vertex x/y/z the best idea?\r\n    /// [TODO] hash table for edge vtx-indices instead, like old polygonizer? (how did we index edges?!?)\r\n    /// \r\n    /// \u003C/summary\u003E",
+      "StartLine": 13,
+      "EndLine": 19
+    },
+    {
+      "Id": 139,
+      "Type": "TODO",
+      "File": "mesh_generators\\MarchingCubes.cs",
+      "Line": 17,
+      "Text": "] hash table for edge vtx-indices instead, like old polygonizer? (how did we index edges?!?)",
+      "Context": "    /// [TODO] support locking on Implicit.Value()? May not be thread-safe!!\r\n    /// [TODO] extension that tracks set of triangles in each cube, so we can do partial updates?\r\n    /// [TODO] is hash table on vertex x/y/z the best idea?\r\n    /// [TODO] hash table for edge vtx-indices instead, like old polygonizer? (how did we index edges?!?)\r\n    /// \r\n    /// \u003C/summary\u003E\r\n    public class MarchingCubes",
+      "StartLine": 14,
+      "EndLine": 20
+    },
+    {
+      "Id": 140,
+      "Type": "TODO",
+      "File": "mesh_generators\\MarchingCubes.cs",
+      "Line": 209,
+      "Text": "] maybe shouldn\u0027t alway use Z axis here?",
+      "Context": "            mesh_lock = new SpinLock();\r\n            bParallel = true;\r\n\r\n            // [TODO] maybe shouldn\u0027t alway use Z axis here?\r\n            gParallel.ForEach(Interval1i.Range(CellDimensions.z), (zi) =\u003E {\r\n                GridCell cell = new GridCell();\r\n                Vector3d[] vertlist = new Vector3d[12];",
+      "StartLine": 206,
+      "EndLine": 212
+    },
+    {
+      "Id": 141,
+      "Type": "TODO",
+      "File": "mesh_generators\\MarchingCubesPro.cs",
+      "Line": 153,
+      "Text": "we do not actually need to store i, we just need the min-corner!",
+      "Context": "\r\n            public GridCell()\r\n            {\r\n                // TODO we do not actually need to store i, we just need the min-corner!\r\n                i = new Vector3i[8];\r\n                f = new double[8];\r\n            }",
+      "StartLine": 150,
+      "EndLine": 156
+    },
+    {
+      "Id": 142,
+      "Type": "TODO",
+      "File": "mesh_generators\\MarchingCubesPro.cs",
+      "Line": 416,
+      "Text": "] maybe shouldn\u0027t alway use Z axis here?",
+      "Context": "            mesh_lock = new SpinLock();\r\n            parallel_mesh_access = true;\r\n\r\n            // [TODO] maybe shouldn\u0027t alway use Z axis here?\r\n            gParallel.ForEach(Interval1i.Range(CellDimensions.z), (zi) =\u003E {\r\n                GridCell cell = new GridCell();\r\n                int[] vertlist = new int[12];",
+      "StartLine": 413,
+      "EndLine": 419
+    },
+    {
+      "Id": 143,
+      "Type": "TODO",
+      "File": "mesh_generators\\PlaneGenerators.cs",
+      "Line": 103,
+      "Text": "] allow varying EdgeVertices in each dimension (tricky...)",
+      "Context": "    /// \u003Csummary\u003E\r\n    /// Generate a mesh of a rect that has \u0022gridded\u0022 faces, ie grid of triangulated quads, \r\n    /// with EdgeVertices verts along each edge.\r\n    /// [TODO] allow varying EdgeVertices in each dimension (tricky...)\r\n    /// \u003C/summary\u003E\r\n    public class GriddedRectGenerator : TrivialRectGenerator\r\n    {",
+      "StartLine": 100,
+      "EndLine": 106
+    },
+    {
+      "Id": 144,
+      "Type": "TODO",
+      "File": "mesh_generators\\RevolveGenerator.cs",
+      "Line": 53,
+      "Text": "] this is not efficient...use Matrix3f?",
+      "Context": "                for (int j = 0; j \u003C nRingSize; \u002B\u002Bj) {\r\n                    float angle = (float)j * fDelta;\r\n\r\n                    // [TODO] this is not efficient...use Matrix3f?\r\n                    Vector3f v_rot = Quaternionf.AxisAngleR(Vector3f.AxisY, angle) * v_frame;\r\n                    Vector3d v_new = f.FromFrameP(v_rot);\r\n                    int k = nStartR \u002B j;",
+      "StartLine": 50,
+      "EndLine": 56
+    },
+    {
+      "Id": 145,
+      "Type": "TODO",
+      "File": "mesh_generators\\RevolveGenerator.cs",
+      "Line": 62,
+      "Text": "] proper normal",
+      "Context": "                    float uv_around = (float)j / (float)(nRingSize);\r\n                    uv[k] = new Vector2f(uv_along, uv_around);\r\n\r\n                    // [TODO] proper normal\r\n                    Vector3f n = (Vector3f)(v_new - f.Origin).Normalized;\r\n                    normals[k] = n;\r\n                }",
+      "StartLine": 59,
+      "EndLine": 65
+    },
+    {
+      "Id": 146,
+      "Type": "TODO",
+      "File": "mesh_generators\\RevolveGenerator.cs",
+      "Line": 222,
+      "Text": "] this is not efficient...use Matrix3f?",
+      "Context": "                for (int j = 0; j \u003C nRingSize; \u002B\u002Bj) {\r\n                    float angle = (float)j * fDelta;\r\n\r\n                    // [TODO] this is not efficient...use Matrix3f?\r\n                    Vector3f v_rot = Quaternionf.AxisAngleR(Vector3f.AxisY, angle) * v_frame;\r\n                    Vector3d v_new = fCur.FromFrameP(v_rot);\r\n                    int k = nStartR \u002B j;",
+      "StartLine": 219,
+      "EndLine": 225
+    },
+    {
+      "Id": 147,
+      "Type": "TODO",
+      "File": "mesh_generators\\RevolveGenerator.cs",
+      "Line": 231,
+      "Text": "] proper normal",
+      "Context": "                    float uv_around = (float)j / (float)(nRingSize);\r\n                    uv[k] = new Vector2f(uv_along, uv_around);\r\n\r\n                    // [TODO] proper normal\r\n                    Vector3f n = (Vector3f)(v_new - fCur.Origin).Normalized;\r\n                    normals[k] = n;\r\n                }",
+      "StartLine": 228,
+      "EndLine": 234
+    },
+    {
+      "Id": 148,
+      "Type": "TODO",
+      "File": "mesh_ops\\MergeCoincidentEdges.cs",
+      "Line": 73,
+      "Text": "] could replace remaining hashset w/ PQ, and use conservative count?",
+      "Context": "\t\t\t\t}\r\n\t\t\t}\r\n\r\n\t\t\t// [TODO] could replace remaining hashset w/ PQ, and use conservative count?\r\n\r\n\t\t\t// add potential duplicate edges to priority queue, sorted by\r\n\t\t\t// number of possible matches. ",
+      "StartLine": 70,
+      "EndLine": 76
+    },
+    {
+      "Id": 149,
+      "Type": "TODO",
+      "File": "mesh_ops\\MergeCoincidentEdges.cs",
+      "Line": 77,
+      "Text": "] Does this need to be a PQ? Not updating PQ below anyway...",
+      "Context": "\r\n\t\t\t// add potential duplicate edges to priority queue, sorted by\r\n\t\t\t// number of possible matches. \r\n\t\t\t// [TODO] Does this need to be a PQ? Not updating PQ below anyway...\r\n\t\t\tDynamicPriorityQueue\u003CDuplicateEdge\u003E Q = new DynamicPriorityQueue\u003CDuplicateEdge\u003E();\r\n\t\t\tforeach ( int i in remaining ) {\r\n                if (OnlyUniquePairs) {",
+      "StartLine": 74,
+      "EndLine": 80
+    },
+    {
+      "Id": 150,
+      "Type": "TODO",
+      "File": "mesh_ops\\MergeCoincidentEdges.cs",
+      "Line": 102,
+      "Text": "] how to make good decisions here? prefer planarity?",
+      "Context": "\t\t\t\tList\u003Cint\u003E equiv = EquivSets[e.eid];\r\n\r\n\t\t\t\t// find viable match\r\n\t\t\t\t// [TODO] how to make good decisions here? prefer planarity?\r\n\t\t\t\tbool merged = false;\r\n\t\t\t\tint failed = 0;\r\n\t\t\t\tfor (int i = 0; i \u003C equiv.Count \u0026\u0026 merged == false; \u002B\u002Bi ) {",
+      "StartLine": 99,
+      "EndLine": 105
+    },
+    {
+      "Id": 151,
+      "Type": "TODO",
+      "File": "mesh_ops\\MeshAssembly.cs",
+      "Line": 57,
+      "Text": "] should remove duplicate triangles here?",
+      "Context": "\r\n                useSourceMesh = new DMesh3(SourceMesh);\r\n\r\n                // [TODO] should remove duplicate triangles here?\r\n                RemoveDuplicateTriangles dupes = new RemoveDuplicateTriangles(useSourceMesh);\r\n                dupes.Apply();\r\n",
+      "StartLine": 54,
+      "EndLine": 60
+    },
+    {
+      "Id": 152,
+      "Type": "TODO",
+      "File": "mesh_ops\\MeshAssembly.cs",
+      "Line": 76,
+      "Text": "] check if this is a mesh w/ cracks, in which case we",
+      "Context": "\r\n            foreach ( DMesh3 mesh in components ) {\r\n\r\n                // [TODO] check if this is a mesh w/ cracks, in which case we\r\n                // can do other processing?\r\n\r\n                bool closed = mesh.CachedIsClosed;",
+      "StartLine": 73,
+      "EndLine": 79
+    },
+    {
+      "Id": 153,
+      "Type": "TODO",
+      "File": "mesh_ops\\MeshAssembly.cs",
+      "Line": 109,
+      "Text": "] maybe we can have special tags that extract out certain meshes?",
+      "Context": "\r\n        List\u003CDMesh3\u003E process_solids(List\u003CDMesh3\u003E solid_components)\r\n        {\r\n            // [TODO] maybe we can have special tags that extract out certain meshes?\r\n\r\n            DMesh3 combinedSolid = new DMesh3(SourceMesh.Components | MeshComponents.FaceGroups);\r\n            MeshEditor editor = new MeshEditor(combinedSolid);",
+      "StartLine": 106,
+      "EndLine": 112
+    },
+    {
+      "Id": 154,
+      "Type": "TODO",
+      "File": "mesh_ops\\MeshAutoRepair.cs",
+      "Line": 14,
+      "Text": "",
+      "Context": "    /// \u003Csummary\u003E\r\n    /// Mesh Auto Repair top-level driver.\r\n    /// \r\n    /// TODO:\r\n    ///   - remove degenerate *faces*  (which may still have all edges \u003E length)\r\n    ///       - this is tricky, in many CAD meshes these faces can\u0027t just be collapsed. But can often remove via flipping...?\r\n    /// ",
+      "StartLine": 11,
+      "EndLine": 17
+    },
+    {
+      "Id": 155,
+      "Type": "TODO",
+      "File": "mesh_ops\\MeshAutoRepair.cs",
+      "Line": 30,
+      "Text": "] interior components?",
+      "Context": "        public int ErosionIterations = 5;\r\n\r\n\r\n        // [TODO] interior components?\r\n        public enum RemoveModes {\r\n\t\t\tNone = 0, Interior = 1, Occluded = 2\r\n\t\t};",
+      "StartLine": 27,
+      "EndLine": 33
+    },
+    {
+      "Id": 156,
+      "Type": "TODO",
+      "File": "mesh_ops\\MeshAutoRepair.cs",
+      "Line": 74,
+      "Text": "maybe we need to repair orientation first? if we want to use MWN...",
+      "Context": "\r\n            /*\r\n             * Remove parts of the mesh we don\u0027t want before we bother with anything else\r\n             * TODO: maybe we need to repair orientation first? if we want to use MWN...\r\n             */\r\n\t\t\tdo_remove_inside();\r\n                if (Cancelled()) return false;",
+      "StartLine": 71,
+      "EndLine": 77
+    },
+    {
+      "Id": 157,
+      "Type": "TODO",
+      "File": "mesh_ops\\MeshAutoRepair.cs",
+      "Line": 84,
+      "Text": "what about mobius strip problems?",
+      "Context": "\r\n            /*\r\n             * make sure orientation of connected components is consistent\r\n             * TODO: what about mobius strip problems?\r\n             */\r\n            repair_orientation(false);\r\n                if (Cancelled()) return false;",
+      "StartLine": 81,
+      "EndLine": 87
+    },
+    {
+      "Id": 158,
+      "Type": "TODO",
+      "File": "mesh_ops\\MeshAutoRepair.cs",
+      "Line": 112,
+      "Text": "mobius strips again",
+      "Context": "\r\n            /*\r\n             * Possibly we have joined regions with different orientation (is it?), fix that\r\n             * TODO: mobius strips again\r\n             */\r\n            repair_orientation(false);\r\n                if (Cancelled()) return false;",
+      "StartLine": 109,
+      "EndLine": 115
+    },
+    {
+      "Id": 159,
+      "Type": "TODO",
+      "File": "mesh_ops\\MeshExtrudeFaces.cs",
+      "Line": 17,
+      "Text": "] implement this behavior",
+      "Context": "    ///    - not sure it works for multiple regions?\r\n    ///    - boundary vertices are currently attached to offset region, rather than also duplicated\r\n    ///      and then connected w/ strip\r\n    ///      [TODO] implement this behavior\r\n    /// \u003C/summary\u003E\r\n    public class MeshExtrudeFaces\r\n    {",
+      "StartLine": 14,
+      "EndLine": 20
+    },
+    {
+      "Id": 160,
+      "Type": "TODO",
+      "File": "mesh_ops\\MeshExtrudeFaces.cs",
+      "Line": 65,
+      "Text": "] check that boundary is ok",
+      "Context": "\r\n        public virtual ValidationStatus Validate()\r\n        {\r\n            // [todo] check that boundary is ok\r\n\r\n\r\n            return ValidationStatus.Ok;",
+      "StartLine": 62,
+      "EndLine": 68
+    },
+    {
+      "Id": 161,
+      "Type": "TODO",
+      "File": "mesh_ops\\MeshICP.cs",
+      "Line": 275,
+      "Text": "] is this right? We are solving for a translation and",
+      "Context": "            Matrix3d RotUpdateM = new Matrix3d(RotUpdate);\r\n            Quaterniond RotUpdateQ = new Quaterniond(RotUpdateM);\r\n\r\n            // [TODO] is this right? We are solving for a translation and\r\n            //  rotation of the current From points, but when we fold these\r\n            //  into Translation \u0026 Rotation variables, we have essentially\r\n            //  changed the order of operations...",
+      "StartLine": 272,
+      "EndLine": 278
+    },
+    {
+      "Id": 162,
+      "Type": "TODO",
+      "File": "mesh_ops\\MeshInsertPolygon.cs",
+      "Line": 47,
+      "Text": "] maybe we could be a bit more robust about this? at least",
+      "Context": "\r\n\r\n            // find a triangle connected to loop that is inside the polygon\r\n            //   [TODO] maybe we could be a bit more robust about this? at least\r\n            //   check if triangle is too degenerate...\r\n            int seed_tri = -1;\r\n            EdgeLoop outer_loop = OuterInsert.Loops[0];",
+      "StartLine": 44,
+      "EndLine": 50
+    },
+    {
+      "Id": 163,
+      "Type": "TODO",
+      "File": "mesh_ops\\MeshInsertProjectedPolygon.cs",
+      "Line": 44,
+      "Text": "] currently we construct a planar BVTree (but 3D) to map the new vertices to",
+      "Context": "    /// subclass and override BackPropagate().\r\n    /// \r\n    /// \r\n    /// [TODO] currently we construct a planar BVTree (but 3D) to map the new vertices to\r\n    /// 3D via barycentric interpolation. However we could do this inline. MeshInsertUVPolyCurve \r\n    /// needs to fully support working on separate coordinate set (it tries via Get/Set PointF, but\r\n    /// it is not 100% working), and it needs to let client know about poke and split events, w/",
+      "StartLine": 41,
+      "EndLine": 47
+    },
+    {
+      "Id": 164,
+      "Type": "TODO",
+      "File": "mesh_ops\\MeshInsertProjectedPolygon.cs",
+      "Line": 176,
+      "Text": "] can we use a better spatial DS here, that takes advantage of 2D?",
+      "Context": "\r\n            // save a copy of 2D mesh and construct bvtree. we will use\r\n            // this later to project back to 3d\r\n            // [TODO] can we use a better spatial DS here, that takes advantage of 2D?\r\n            DMesh3 projectMesh = new DMesh3(roiMesh);\r\n            DMeshAABBTree3 projecter = new DMeshAABBTree3(projectMesh, true);\r\n",
+      "StartLine": 173,
+      "EndLine": 179
+    },
+    {
+      "Id": 165,
+      "Type": "TODO",
+      "File": "mesh_ops\\MeshInsertProjectedPolygon.cs",
+      "Line": 217,
+      "Text": "] somehow re-use exact positions from regionOp maps?",
+      "Context": "            Vector3d a = Vector3d.Zero, b = Vector3d.Zero, c = Vector3d.Zero;\r\n            foreach ( int vid in roiMesh.VertexIndices() ) {\r\n                \r\n                // [TODO] somehow re-use exact positions from regionOp maps?\r\n\r\n                // construct new 3D pos w/ barycentric interpolation\r\n                Vector3d v = roiMesh.GetVertex(vid);",
+      "StartLine": 214,
+      "EndLine": 220
+    },
+    {
+      "Id": 166,
+      "Type": "TODO",
+      "File": "mesh_ops\\MeshInsertUVPolyCurve.cs",
+      "Line": 224,
+      "Text": "also case where curve point is right on mesh border edge,",
+      "Context": "                    }\r\n                }\r\n\r\n                // TODO: also case where curve point is right on mesh border edge,\r\n                // and so it ends up being outside all triangles?\r\n\r\n",
+      "StartLine": 221,
+      "EndLine": 227
+    },
+    {
+      "Id": 167,
+      "Type": "TODO",
+      "File": "mesh_ops\\MeshInsertUVPolyCurve.cs",
+      "Line": 364,
+      "Text": "] could walk along mesh from a to b, rather than computing for entire mesh?",
+      "Context": "                    vertices = segVertices;\r\n\r\n                // compute edge-crossing signs\r\n                // [TODO] could walk along mesh from a to b, rather than computing for entire mesh?\r\n                if ( signs.Length \u003C MaxVID )\r\n                    signs = new sbyte[2*MaxVID];\r\n                gParallel.ForEach(vertices, (vid) =\u003E {",
+      "StartLine": 361,
+      "EndLine": 367
+    },
+    {
+      "Id": 168,
+      "Type": "TODO",
+      "File": "mesh_ops\\MeshInsertUVPolyCurve.cs",
+      "Line": 459,
+      "Text": "] what about if this edge is degenerate?",
+      "Context": "                    // this case happens if we aren\u0027t \u0022on-segment\u0022 but after we do the test the intersection pt \r\n                    // is within epsilon of one end of the edge. This is a spurious t-intersection and we\r\n                    // can ignore it. Some other edge should exist that picks up this vertex as part of it.\r\n                    // [TODO] what about if this edge is degenerate?\r\n                    bool x_in_segment = Math.Abs(edge_seg.Project(x)) \u003C (edge_seg.Extent - SpatialEpsilon);\r\n                    if (! x_in_segment ) {\r\n                        continue;",
+      "StartLine": 456,
+      "EndLine": 462
+    },
+    {
+      "Id": 169,
+      "Type": "TODO",
+      "File": "mesh_ops\\MeshInsertUVPolyCurve.cs",
+      "Line": 605,
+      "Text": "] what about if vert appears more than twice in list? we should check for that!",
+      "Context": "            Spans = new List\u003CEdgeSpan\u003E();\r\n            Loops = new List\u003CEdgeLoop\u003E();\r\n\r\n            // [TODO] what about if vert appears more than twice in list? we should check for that!\r\n\r\n            HashSet\u003Cint\u003E Remaining = new HashSet\u003Cint\u003E(CutEdges);\r\n            while ( Remaining.Count \u003E 0 ) {",
+      "StartLine": 602,
+      "EndLine": 608
+    },
+    {
+      "Id": 170,
+      "Type": "TODO",
+      "File": "mesh_ops\\MeshIsoCurves.cs",
+      "Line": 267,
+      "Text": "] should convert this to a utility function",
+      "Context": "        }\r\n\r\n\r\n        // [TODO] should convert this to a utility function\r\n        Vector3d find_crossing(Vector3d a, Vector3d b, double fA, double fB)\r\n        {\r\n            if (fB \u003C fA) {",
+      "StartLine": 264,
+      "EndLine": 270
+    },
+    {
+      "Id": 171,
+      "Type": "TODO",
+      "File": "mesh_ops\\MeshIsoCurves.cs",
+      "Line": 327,
+      "Text": "] do we want to return any info here??",
+      "Context": "        /// \u003Csummary\u003E\r\n        /// Split the mesh edges at the iso-crossings, unless edge is\r\n        /// shorter than min_len, or inserted point would be within min_len or vertex\r\n        /// [TODO] do we want to return any info here??\r\n        /// \u003C/summary\u003E\r\n        public void SplitAtIsoCrossings(double min_len = 0)\r\n        {",
+      "StartLine": 324,
+      "EndLine": 330
+    },
+    {
+      "Id": 172,
+      "Type": "TODO",
+      "File": "mesh_ops\\MeshLoopClosure.cs",
+      "Line": 12,
+      "Text": "] auto-mode for this option",
+      "Context": "        public DMesh3 Mesh;\r\n        public EdgeLoop InitialBorderLoop;\r\n\r\n        // [TODO] auto-mode for this option\r\n        public Frame3f FlatClosePlane;\r\n\r\n        public double TargetEdgeLen = 0;",
+      "StartLine": 9,
+      "EndLine": 15
+    },
+    {
+      "Id": 173,
+      "Type": "TODO",
+      "File": "mesh_ops\\MeshLoopClosure.cs",
+      "Line": 180,
+      "Text": "] geodesic nbrhoold instead of # of rings",
+      "Context": "\r\n        // smooths embedded loop in mesh, by first smoothing edge loop and then\r\n        // smoothing vertex neighbourhood\r\n        // [TODO] geodesic nbrhoold instead of # of rings\r\n        // [TODO] reprojection?\r\n        public static void smooth_loop(DMesh3 mesh, EdgeLoop loop, int nRings)\r\n        {",
+      "StartLine": 177,
+      "EndLine": 183
+    },
+    {
+      "Id": 174,
+      "Type": "TODO",
+      "File": "mesh_ops\\MeshLoopClosure.cs",
+      "Line": 181,
+      "Text": "] reprojection?",
+      "Context": "        // smooths embedded loop in mesh, by first smoothing edge loop and then\r\n        // smoothing vertex neighbourhood\r\n        // [TODO] geodesic nbrhoold instead of # of rings\r\n        // [TODO] reprojection?\r\n        public static void smooth_loop(DMesh3 mesh, EdgeLoop loop, int nRings)\r\n        {\r\n            MeshFaceSelection roi_t = new MeshFaceSelection(mesh);",
+      "StartLine": 178,
+      "EndLine": 184
+    },
+    {
+      "Id": 175,
+      "Type": "TODO",
+      "File": "mesh_ops\\MeshLoopClosure.cs",
+      "Line": 210,
+      "Text": "] use geodesic distance instead of fixed # of rings?",
+      "Context": "        // This function does local remeshing around a boundary loop within a fixed # of\r\n        // rings, to try to \u0027massage\u0027 it into a cleaner shape/topology.\r\n        // The result_edges list is the mapped edges of loop on the resulting mesh, but it is *not* in-order\r\n        // [TODO] use geodesic distance instead of fixed # of rings?\r\n        public static void cleanup_boundary(DMesh3 mesh, EdgeLoop loop, double target_edge_len, out List\u003Cint\u003E result_edges, int nRings = 3)\r\n        {\r\n            Debug.Assert(loop.IsBoundaryLoop());",
+      "StartLine": 207,
+      "EndLine": 213
+    },
+    {
+      "Id": 176,
+      "Type": "TODO",
+      "File": "mesh_ops\\MeshMeshCut.cs",
+      "Line": 14,
+      "Text": "",
+      "Context": "    /// \u003Csummary\u003E\r\n    /// \r\n    /// \r\n    /// TODO:\r\n    ///    - track descendant triangles of each input face\r\n    ///    - for missing segments, can resolve in 2D in plane of face\r\n    /// ",
+      "StartLine": 11,
+      "EndLine": 17
+    },
+    {
+      "Id": 177,
+      "Type": "TODO",
+      "File": "mesh_ops\\MeshMeshCut.cs",
+      "Line": 32,
+      "Text": "still missing some vertices??",
+      "Context": "\r\n        // List of vertices in output Target that are on the\r\n        // cut path, after calling RemoveContained. \r\n        // TODO: still missing some vertices??\r\n        public List\u003Cint\u003E CutVertices;\r\n\r\n",
+      "StartLine": 29,
+      "EndLine": 35
+    },
+    {
+      "Id": 178,
+      "Type": "TODO",
+      "File": "mesh_ops\\MeshMeshCut.cs",
+      "Line": 177,
+      "Text": "intersection polygons",
+      "Context": "            Dictionary\u003CVector3d, SegmentVtx\u003E SegVtxMap = new Dictionary\u003CVector3d, SegmentVtx\u003E();\r\n\r\n            // find intersection segments\r\n            // TODO: intersection polygons\r\n            // TODO: do we need to care about intersection vertices?\r\n            DMeshAABBTree3 targetSpatial = new DMeshAABBTree3(Target, true);\r\n            DMeshAABBTree3 cutSpatial = new DMeshAABBTree3(CutMesh, true);",
+      "StartLine": 174,
+      "EndLine": 180
+    },
+    {
+      "Id": 179,
+      "Type": "TODO",
+      "File": "mesh_ops\\MeshMeshCut.cs",
+      "Line": 178,
+      "Text": "do we need to care about intersection vertices?",
+      "Context": "\r\n            // find intersection segments\r\n            // TODO: intersection polygons\r\n            // TODO: do we need to care about intersection vertices?\r\n            DMeshAABBTree3 targetSpatial = new DMeshAABBTree3(Target, true);\r\n            DMeshAABBTree3 cutSpatial = new DMeshAABBTree3(CutMesh, true);\r\n            var intersections = targetSpatial.FindAllIntersections(cutSpatial);",
+      "StartLine": 175,
+      "EndLine": 181
+    },
+    {
+      "Id": 180,
+      "Type": "TODO",
+      "File": "mesh_ops\\MeshMeshCut.cs",
+      "Line": 313,
+      "Text": "] should use PrimalQuery2d for this!",
+      "Context": "                }\r\n            }\r\n\r\n            // [TODO] should use PrimalQuery2d for this!\r\n            for ( int j = 0; j \u003C 3; \u002B\u002Bj ) {\r\n                if ( is_in_triangle(pokeTris[j], sv.v) ) {\r\n                    sv.type = 2;",
+      "StartLine": 310,
+      "EndLine": 316
+    },
+    {
+      "Id": 181,
+      "Type": "TODO",
+      "File": "mesh_ops\\MeshMeshCut.cs",
+      "Line": 429,
+      "Text": "in many cases there is an edge we added during a",
+      "Context": "                if (eid != DMesh3.InvalidID)\r\n                    continue;       // already connected\r\n\r\n                // TODO: in many cases there is an edge we added during a\r\n                // poke or split that we could flip to get edge AB. \r\n                // this is much faster and we should do it where possible!\r\n                // HOWEVER we need to know which edges we can and cannot flip",
+      "StartLine": 426,
+      "EndLine": 432
+    },
+    {
+      "Id": 182,
+      "Type": "TODO",
+      "File": "mesh_ops\\MeshMeshCut.cs",
+      "Line": 585,
+      "Text": "need to check if we need to save edge AB to connect vertices!",
+      "Context": "            Index2i et = Target.GetEdgeT(eid);\r\n            if (get_parent(et.a) != get_parent(et.b))\r\n                return false;\r\n            // TODO need to check if we need to save edge AB to connect vertices!\r\n            throw new Exception(\u0022not done yet!\u0022);\r\n            return true;\r\n        }",
+      "StartLine": 582,
+      "EndLine": 588
+    },
+    {
+      "Id": 183,
+      "Type": "TODO",
+      "File": "mesh_ops\\MeshPlaneCut.cs",
+      "Line": 21,
+      "Text": "] could run into trouble w/ on-plane degenerate triangles. Should optionally",
+      "Context": "    ///    4) (optionally) collapse any degenerate boundary edges \r\n\t///    5) find loops through valid boundary edges (ie connected to splits, or on-plane edges)\r\n\t/// \r\n\t/// [TODO] could run into trouble w/ on-plane degenerate triangles. Should optionally\r\n\t///   discard any triangles with all vertex distances \u003C epsilon. But this complicates\r\n\t///   boundary edge tracking...\r\n\t/// ",
+      "StartLine": 18,
+      "EndLine": 24
+    },
+    {
+      "Id": 184,
+      "Type": "TODO",
+      "File": "mesh_ops\\MeshPlaneCut.cs",
+      "Line": 65,
+      "Text": "]",
+      "Context": "\r\n\t\tpublic virtual ValidationStatus Validate()\r\n\t\t{\r\n\t\t\t// [TODO]\r\n\t\t\treturn ValidationStatus.Ok;\r\n\t\t}\r\n",
+      "StartLine": 62,
+      "EndLine": 68
+    },
+    {
+      "Id": 185,
+      "Type": "TODO",
+      "File": "mesh_ops\\MeshRepairOrientation.cs",
+      "Line": 42,
+      "Text": "",
+      "Context": "\r\n\r\n\r\n\t\t// TODO:\r\n\t\t//  - (in merge coincident) don\u0027t merge tris with same/opposite normals (option)\r\n\t\t//  - after orienting components, try to find adjacent open components and\r\n\t\t//    transfer orientation between them",
+      "StartLine": 39,
+      "EndLine": 45
+    },
+    {
+      "Id": 186,
+      "Type": "TODO",
+      "File": "mesh_ops\\MeshSpatialSort.cs",
+      "Line": 126,
+      "Text": "] this is 90% of compute time...",
+      "Context": "            Dictionary\u003Cint, List\u003Cint\u003E\u003E ContainedParents = new Dictionary\u003Cint, List\u003Cint\u003E\u003E();\r\n            SpinLock dataLock = new SpinLock();\r\n\r\n            // [TODO] this is 90% of compute time...\r\n            //   - if I know X contains Y, and Y contains Z, then I don\u0027t have to check that X contains Z\r\n            //   - can we exploit this somehow?\r\n            //   - if j contains i, then it cannot be that i contains j. But we are",
+      "StartLine": 123,
+      "EndLine": 129
+    },
+    {
+      "Id": 187,
+      "Type": "TODO",
+      "File": "mesh_ops\\MeshStitchLoops.cs",
+      "Line": 15,
+      "Text": "]",
+      "Context": "    /// Stitch together two edge loops without any constraint that they have the same vertex count\r\n    /// (otherwise can use MeshEditor.StitchLoop / StitchUnorderedEdges).\r\n    /// \r\n    /// [TODO]\r\n    ///    - something smarter than stitch_span_simple(). For example, equalize length we have\r\n    ///      travelled along the span. Could also use normals to try to keep span \u0022smooth\u0022\r\n    ///    - currently Loop0 and Loop1 need to be reversed/not depending on whether we are",
+      "StartLine": 12,
+      "EndLine": 18
+    },
+    {
+      "Id": 188,
+      "Type": "TODO",
+      "File": "mesh_ops\\MeshTrimLoop.cs",
+      "Line": 24,
+      "Text": "",
+      "Context": "    /// (But basically there is no way around having a full mesh copy...)\r\n    /// \r\n    /// \r\n    /// TODO:\r\n    /// - output boundary EdgeLoop that has been aligned w/ trim curve\r\n    /// - handle cases where input mesh has open borders\r\n    /// \u003C/summary\u003E",
+      "StartLine": 21,
+      "EndLine": 27
+    },
+    {
+      "Id": 189,
+      "Type": "TODO",
+      "File": "mesh_ops\\MeshTrimLoop.cs",
+      "Line": 71,
+      "Text": "]",
+      "Context": "\r\n        public virtual ValidationStatus Validate()\r\n\t\t{\r\n\t\t\t// [TODO]\r\n\t\t\treturn ValidationStatus.Ok;\r\n\t\t}\r\n",
+      "StartLine": 68,
+      "EndLine": 74
+    },
+    {
+      "Id": 190,
+      "Type": "TODO",
+      "File": "mesh_ops\\MeshTrimLoop.cs",
+      "Line": 116,
+      "Text": "] to support trimming mesh w/ existing holes, we need to figure out which",
+      "Context": "                return false;\r\n\r\n\r\n            // [TODO] to support trimming mesh w/ existing holes, we need to figure out which\r\n            // loop we created in RemoveTriangles above!\r\n            if (loops.Count \u003E 1)\r\n                return false;",
+      "StartLine": 113,
+      "EndLine": 119
+    },
+    {
+      "Id": 191,
+      "Type": "TODO",
+      "File": "mesh_ops\\MeshTrimLoop.cs",
+      "Line": 155,
+      "Text": "] output loop somehow...use MeshConstraints.FindConstrainedEdgesBySetID(set_id)...",
+      "Context": "\r\n            remesh.BackPropropagate();\r\n\r\n            // [TODO] output loop somehow...use MeshConstraints.FindConstrainedEdgesBySetID(set_id)...\r\n\r\n            return true;\r\n",
+      "StartLine": 152,
+      "EndLine": 158
+    },
+    {
+      "Id": 192,
+      "Type": "TODO",
+      "File": "mesh_ops\\PlanarHoleFiller.cs",
+      "Line": 125,
+      "Text": "] if we have multiple components in input mesh, we could do this per-component.",
+      "Context": "\r\n            Dictionary\u003CPlanarComplex.Element, int\u003E ElemToLoopMap = new Dictionary\u003CPlanarComplex.Element, int\u003E();\r\n\r\n            // [TODO] if we have multiple components in input mesh, we could do this per-component.\r\n            // This also helps avoid nested shells creating holes.\r\n            // *However*, we shouldn\u0027t *have* to because FindSolidRegions will do the right thing if\r\n            // the polygons have the same orientation",
+      "StartLine": 122,
+      "EndLine": 128
+    },
+    {
+      "Id": 193,
+      "Type": "TODO",
+      "File": "mesh_ops\\PlanarHoleFiller.cs",
+      "Line": 148,
+      "Text": "] could do scale/translate here, per-polygon would be more precise",
+      "Context": "                var gpoly = solids.Polygons[fi];\r\n                PlanarComplex.GeneralSolid gsolid = solids.PolygonsSources[fi];\r\n\r\n                // [TODO] could do scale/translate here, per-polygon would be more precise\r\n\r\n                // generate planar mesh that we will insert polygons into\r\n                MeshGenerator meshgen;",
+      "StartLine": 145,
+      "EndLine": 151
+    },
+    {
+      "Id": 194,
+      "Type": "TODO",
+      "File": "mesh_ops\\PlanarHoleFiller.cs",
+      "Line": 197,
+      "Text": "] degenerate triangle handling? may be \u0027on\u0027 edge of gpoly...",
+      "Context": "                }\r\n\r\n                // remove any triangles not contained in gpoly\r\n                // [TODO] degenerate triangle handling? may be \u0027on\u0027 edge of gpoly...\r\n                List\u003Cint\u003E removeT = new List\u003Cint\u003E();\r\n                foreach (int tid in FillMesh.TriangleIndices()) {\r\n                    Vector3d v = FillMesh.GetTriCentroid(tid);",
+      "StartLine": 194,
+      "EndLine": 200
+    },
+    {
+      "Id": 195,
+      "Type": "TODO",
+      "File": "mesh_ops\\PlanarHoleFiller.cs",
+      "Line": 222,
+      "Text": "] should check that edges (ie sequential verts) are boundary edges on fill mesh",
+      "Context": "                //Util.WriteDebugMesh(MeshEditor.Combine(FillMesh, Mesh), \u0022c:\\\\scratch\\\\FILLED_MESH.obj\u0022);\r\n\r\n                // figure out map between new mesh and original edge loops\r\n                // [TODO] should check that edges (ie sequential verts) are boundary edges on fill mesh\r\n                //    if not, can try to delete nbr tris to repair\r\n                IndexMap mergeMapV = new IndexMap(true);\r\n                if (MergeFillBoundary) {",
+      "StartLine": 219,
+      "EndLine": 225
+    },
+    {
+      "Id": 196,
+      "Type": "TODO",
+      "File": "mesh_ops\\PlanarHoleFiller.cs",
+      "Line": 253,
+      "Text": "] should verify that we actually merged all the loops. If there are bad_indices",
+      "Context": "                int[] mapV;\r\n                editor.AppendMesh(FillMesh, mergeMapV, out mapV, Mesh.AllocateTriangleGroup());\r\n\r\n                // [TODO] should verify that we actually merged all the loops. If there are bad_indices\r\n                // we could fill them\r\n            }\r\n",
+      "StartLine": 250,
+      "EndLine": 256
+    },
+    {
+      "Id": 197,
+      "Type": "TODO",
+      "File": "mesh_ops\\PlanarHoleFiller.cs",
+      "Line": 276,
+      "Text": "] we could do better in many cases...",
+      "Context": "        /// \r\n        /// Currently only returns unique correspondences. If any vertex\r\n        /// matches with multiple input vertices it is not merged. \r\n        /// [TODO] we could do better in many cases...\r\n        /// \r\n        /// Return value is list of indices into fillLoopV that were not merged\r\n        /// \u003C/summary\u003E",
+      "StartLine": 273,
+      "EndLine": 279
+    },
+    {
+      "Id": 198,
+      "Type": "TODO",
+      "File": "mesh_ops\\PlanarSpansFiller.cs",
+      "Line": 124,
+      "Text": "] degenerate triangle handling? may be \u0027on\u0027 edge of gpoly...",
+      "Context": "                return false;\r\n            \r\n            // remove any triangles not contained in gpoly\r\n            // [TODO] degenerate triangle handling? may be \u0027on\u0027 edge of gpoly...\r\n            List\u003Cint\u003E removeT = new List\u003Cint\u003E();\r\n            foreach (int tid in FillMesh.TriangleIndices()) {\r\n                Vector3d v = FillMesh.GetTriCentroid(tid);",
+      "StartLine": 121,
+      "EndLine": 127
+    },
+    {
+      "Id": 199,
+      "Type": "TODO",
+      "File": "mesh_ops\\PlanarSpansFiller.cs",
+      "Line": 149,
+      "Text": "] if # of verts is different, we can still find correspondence, it is just harder",
+      "Context": "            //Util.WriteDebugMesh(MeshEditor.Combine(FillMesh, Mesh), \u0022c:\\\\scratch\\\\FILLED_MESH.obj\u0022);\r\n\r\n            // figure out map between new mesh and original edge loops\r\n            // [TODO] if # of verts is different, we can still find correspondence, it is just harder\r\n            // [TODO] should check that edges (ie sequential verts) are boundary edges on fill mesh\r\n            //    if not, can try to delete nbr tris to repair\r\n            IndexMap mergeMapV = new IndexMap(true);",
+      "StartLine": 146,
+      "EndLine": 152
+    },
+    {
+      "Id": 200,
+      "Type": "TODO",
+      "File": "mesh_ops\\PlanarSpansFiller.cs",
+      "Line": 150,
+      "Text": "] should check that edges (ie sequential verts) are boundary edges on fill mesh",
+      "Context": "\r\n            // figure out map between new mesh and original edge loops\r\n            // [TODO] if # of verts is different, we can still find correspondence, it is just harder\r\n            // [TODO] should check that edges (ie sequential verts) are boundary edges on fill mesh\r\n            //    if not, can try to delete nbr tris to repair\r\n            IndexMap mergeMapV = new IndexMap(true);\r\n            if (MergeFillBoundary \u0026\u0026 polyVertices != null) {",
+      "StartLine": 147,
+      "EndLine": 153
+    },
+    {
+      "Id": 201,
+      "Type": "TODO",
+      "File": "mesh_ops\\PlanarSpansFiller.cs",
+      "Line": 176,
+      "Text": "] should verify that we actually merged the loops...",
+      "Context": "            int[] mapV;\r\n            editor.AppendMesh(FillMesh, mergeMapV, out mapV, Mesh.AllocateTriangleGroup());\r\n\r\n            // [TODO] should verify that we actually merged the loops...\r\n\r\n            return true;\r\n        }",
+      "StartLine": 173,
+      "EndLine": 179
+    },
+    {
+      "Id": 202,
+      "Type": "TODO",
+      "File": "mesh_ops\\RegionOperator.cs",
+      "Line": 12,
+      "Text": "] Nearly all the code here is duplicated from RegionRemesher. Maybe this could be a base class for that?",
+      "Context": "    /// This class automatically extracts a submesh from a mesh, and can re-insert it after you have\r\n    /// edited it, as long as you have not messed up the boundary\r\n    /// \r\n    /// [TODO] Nearly all the code here is duplicated from RegionRemesher. Maybe this could be a base class for that?\r\n    /// [TODO] ReinsertSubToBaseMapT is not returned by the MeshEditor.ReinsertSubmesh, instead we are\r\n    ///   trying to guess it here, by making some assumptions about what happens. It works for now, but\r\n    ///   it would better if MeshEditor returned this information.",
+      "StartLine": 9,
+      "EndLine": 15
+    },
+    {
+      "Id": 203,
+      "Type": "TODO",
+      "File": "mesh_ops\\RegionOperator.cs",
+      "Line": 13,
+      "Text": "] ReinsertSubToBaseMapT is not returned by the MeshEditor.ReinsertSubmesh, instead we are",
+      "Context": "    /// edited it, as long as you have not messed up the boundary\r\n    /// \r\n    /// [TODO] Nearly all the code here is duplicated from RegionRemesher. Maybe this could be a base class for that?\r\n    /// [TODO] ReinsertSubToBaseMapT is not returned by the MeshEditor.ReinsertSubmesh, instead we are\r\n    ///   trying to guess it here, by making some assumptions about what happens. It works for now, but\r\n    ///   it would better if MeshEditor returned this information.\r\n    /// \u003C/summary\u003E",
+      "StartLine": 10,
+      "EndLine": 16
+    },
+    {
+      "Id": 204,
+      "Type": "TODO",
+      "File": "mesh_ops\\RegionOperator.cs",
+      "Line": 98,
+      "Text": "] do we need to repeat this more than once? I don\u0027t think so...",
+      "Context": "        // internal edge in the submesh (which presumably we were remeshing anyway, so changes are ok).\r\n        public void RepairPossibleNonManifoldEdges()\r\n        {\r\n            // [TODO] do we need to repeat this more than once? I don\u0027t think so...\r\n\r\n            // repair submesh\r\n            int NE = Region.SubMesh.MaxEdgeID;",
+      "StartLine": 95,
+      "EndLine": 101
+    },
+    {
+      "Id": 205,
+      "Type": "TODO",
+      "File": "mesh_ops\\SimpleHoleFiller.cs",
+      "Line": 51,
+      "Text": "] 4-case? could check nbr normals to figure out best internal edge...",
+      "Context": "                return true;\r\n            }\r\n\r\n            // [TODO] 4-case? could check nbr normals to figure out best internal edge...\r\n\r\n\r\n            // compute centroid",
+      "StartLine": 48,
+      "EndLine": 54
+    },
+    {
+      "Id": 206,
+      "Type": "TODO",
+      "File": "mesh_ops\\SmoothedHoleFill.cs",
+      "Line": 38,
+      "Text": "] currently only has effect if ConstrainToHoleInterior==true  (otherwise ROI expands each iteration...)",
+      "Context": "        public bool EnableLaplacianSmooth = true;\r\n\r\n        // higher iterations == smoother result, but more expensive\r\n        // [TODO] currently only has effect if ConstrainToHoleInterior==true  (otherwise ROI expands each iteration...)\r\n        public int SmoothSolveIterations = 1;\r\n\r\n        /// \u003Csummary\u003EIf this is true, we don\u0027t modify any triangles outside hole (often results in lower-quality fill)\u003C/summary\u003E",
+      "StartLine": 35,
+      "EndLine": 41
+    },
+    {
+      "Id": 207,
+      "Type": "TODO",
+      "File": "mesh_selection\\MeshBoundaryLoops.cs",
+      "Line": 172,
+      "Text": "] might make sense to precompute some things here, like num_be for each bdry vtx?",
+      "Context": "            // probably always small but in pathological cases it could be large...\r\n            int[] all_e = new int[16];\r\n\r\n            // [TODO] might make sense to precompute some things here, like num_be for each bdry vtx?\r\n\r\n            // process all edges of mesh\r\n            for ( int eid = 0; eid \u003C NE; \u002B\u002Beid ) {",
+      "StartLine": 169,
+      "EndLine": 175
+    },
+    {
+      "Id": 208,
+      "Type": "TODO",
+      "File": "mesh_selection\\MeshBoundaryLoops.cs",
+      "Line": 349,
+      "Text": "] cache this in a dictionary? we will not need very many, but we will",
+      "Context": "\r\n\r\n\r\n        // [TODO] cache this in a dictionary? we will not need very many, but we will\r\n        //   need each multiple times!\r\n        Vector3d get_vtx_normal(int vid)\r\n        {",
+      "StartLine": 346,
+      "EndLine": 352
+    },
+    {
+      "Id": 209,
+      "Type": "TODO",
+      "File": "mesh_selection\\MeshBoundaryLoops.cs",
+      "Line": 368,
+      "Text": "] handle degenerate edges. what do we do then? Currently will only chose",
+      "Context": "        // So, we compute the tangent plane at bowtie_v, and then the signed angle for each\r\n        // viable edge in this plane. \r\n        //\r\n        // [TODO] handle degenerate edges. what do we do then? Currently will only chose\r\n        //  degenerate edge if there are no other options (I think...)\r\n        int find_left_turn_edge(int incoming_e, int bowtie_v, int[] bdry_edges, int bdry_edges_count, BitArray used_edges  )\r\n        {",
+      "StartLine": 365,
+      "EndLine": 371
+    },
+    {
+      "Id": 210,
+      "Type": "TODO",
+      "File": "mesh_selection\\MeshConnectedComponents.cs",
+      "Line": 103,
+      "Text": "] could use Euler formula to determine if mesh is closed genus-0...",
+      "Context": "\r\n            int NT = Mesh.MaxTriangleID;\r\n\r\n            // [TODO] could use Euler formula to determine if mesh is closed genus-0...\r\n\r\n            Func\u003Cint, bool\u003E filter_func = (i) =\u003E { return Mesh.IsTriangle(i); };\r\n            if (FilterF != null)",
+      "StartLine": 100,
+      "EndLine": 106
+    },
+    {
+      "Id": 211,
+      "Type": "TODO",
+      "File": "mesh_selection\\MeshEdgeSelection.cs",
+      "Line": 46,
+      "Text": "] if minCount == 1, and convertV is small, it is faster to iterate over convertV!!",
+      "Context": "        {\r\n            minCount = MathUtil.Clamp(minCount, 1, 2);\r\n\r\n            // [TODO] if minCount == 1, and convertV is small, it is faster to iterate over convertV!!\r\n\r\n            foreach ( int eid in mesh.EdgeIndices() ) {\r\n                Index2i ev = mesh.GetEdgeV(eid);",
+      "StartLine": 43,
+      "EndLine": 49
+    },
+    {
+      "Id": 212,
+      "Type": "TODO",
+      "File": "mesh_selection\\MeshFaceSelection.cs",
+      "Line": 386,
+      "Text": "] border vertices are pushed onto the temp list multiple times.",
+      "Context": "        {\r\n            temp.Clear();   // border vertices\r\n\r\n            // [TODO] border vertices are pushed onto the temp list multiple times.\r\n            // minor inefficiency, but maybe we could improve it?\r\n\r\n            // find set of vertices on border",
+      "StartLine": 383,
+      "EndLine": 389
+    },
+    {
+      "Id": 213,
+      "Type": "TODO",
+      "File": "mesh_selection\\MeshFaceSelection.cs",
+      "Line": 471,
+      "Text": "] not efficient! checks each nbr 3 times !! ugh!!",
+      "Context": "        // return true if we filled any ears.\r\n        public bool FillEars(bool bFillTinyHoles)\r\n        {\r\n            // [TODO] not efficient! checks each nbr 3 times !! ugh!!\r\n            temp.Clear();\r\n            foreach (int tid in Selected) {\r\n                Index3i nbr_tris = Mesh.GetTriNeighbourTris(tid);",
+      "StartLine": 468,
+      "EndLine": 474
+    },
+    {
+      "Id": 214,
+      "Type": "TODO",
+      "File": "mesh_selection\\MeshFacesFromLoop.cs",
+      "Line": 159,
+      "Text": "] handle cases with \u003E 2 components...right now only second-largest component",
+      "Context": "\r\n\r\n\r\n            // [TODO] handle cases with \u003E 2 components...right now only second-largest component\r\n            //   will be included, any smaller will be ignored...\r\n\r\n            // [RMS] this code doesn\u0027t work because using triangle count is not a reliable way",
+      "StartLine": 156,
+      "EndLine": 162
+    },
+    {
+      "Id": 215,
+      "Type": "TODO",
+      "File": "mesh_selection\\MeshFacesFromLoop.cs",
+      "Line": 229,
+      "Text": "] use distances here? if already in set, could check and replace w/ shortest distance?",
+      "Context": "\r\n        void push_onto_sequence(int parentID)\r\n        {\r\n            // [TODO] use distances here? if already in set, could check and replace w/ shortest distance?\r\n            //   - could store index in TriWithParent to make finding faster...\r\n\r\n            Index3i nbrs = Mesh.GetTriNeighbourTris(parentID);",
+      "StartLine": 226,
+      "EndLine": 232
+    },
+    {
+      "Id": 216,
+      "Type": "TODO",
+      "File": "mesh_selection\\MeshFacesFromLoop.cs",
+      "Line": 246,
+      "Text": "A* style that searches towards t2...",
+      "Context": "        // set does *not* contain t1 or t2\r\n        List\u003Cint\u003E find_path(int t1, int t2)\r\n        {\r\n            // TODO: A* style that searches towards t2...\r\n\r\n            buffer.Clear();\r\n            sequence.Clear();",
+      "StartLine": 243,
+      "EndLine": 249
+    },
+    {
+      "Id": 217,
+      "Type": "TODO",
+      "File": "mesh_selection\\MeshRegionBoundaryLoops.cs",
+      "Line": 206,
+      "Text": "] can do this more efficienty?",
+      "Context": "                bool bClosed = false;\r\n                while ( ! bClosed ) {\r\n\r\n                    // [TODO] can do this more efficienty?\r\n                    int tid_in = DMesh3.InvalidID, tid_out = DMesh3.InvalidID;\r\n                    edge_is_boundary(eCur, ref tid_in, ref tid_out);\r\n",
+      "StartLine": 203,
+      "EndLine": 209
+    },
+    {
+      "Id": 218,
+      "Type": "TODO",
+      "File": "mesh_selection\\MeshRegionBoundaryLoops.cs",
+      "Line": 295,
+      "Text": "] cache this in a dictionary? we will not need very many, but we will",
+      "Context": "\r\n\r\n\r\n        // [TODO] cache this in a dictionary? we will not need very many, but we will\r\n        //   need each multiple times!\r\n        Vector3d get_vtx_normal(int vid)\r\n        {",
+      "StartLine": 292,
+      "EndLine": 298
+    },
+    {
+      "Id": 219,
+      "Type": "TODO",
+      "File": "mesh_selection\\MeshRegionBoundaryLoops.cs",
+      "Line": 309,
+      "Text": "] for internal vertices, there is no ambiguity in which is the left-turn edge,",
+      "Context": "\r\n\r\n        //\r\n        // [TODO] for internal vertices, there is no ambiguity in which is the left-turn edge,\r\n        //   we should be using \u0027closest\u0027 left-neighbour edge.\r\n        //\r\n        // ok, bdry_edges[0...bdry_edges_count] contains the boundary edges coming out of bowtie_v.",
+      "StartLine": 306,
+      "EndLine": 312
+    },
+    {
+      "Id": 220,
+      "Type": "TODO",
+      "File": "mesh_selection\\MeshRegionBoundaryLoops.cs",
+      "Line": 334,
+      "Text": "] can do this more efficienty?",
+      "Context": "                    continue;       // this edge is already used\r\n\r\n\r\n                // [TODO] can do this more efficienty?\r\n                int tid_in = DMesh3.InvalidID, tid_out = DMesh3.InvalidID;\r\n                edge_is_boundary(bdry_eid, ref tid_in, ref tid_out);\r\n                Index2i bdry_ev = get_oriented_edgev(bdry_eid, tid_in, tid_out);",
+      "StartLine": 331,
+      "EndLine": 337
+    },
+    {
+      "Id": 221,
+      "Type": "TODO",
+      "File": "mesh_selection\\MeshVertexSelection.cs",
+      "Line": 260,
+      "Text": "] should do this more efficiently, like MeshFaceSelection",
+      "Context": "        }\r\n\r\n\r\n        // [TODO] should do this more efficiently, like MeshFaceSelection\r\n        public void ExpandToOneRingNeighbours(int nRings, Func\u003Cint, bool\u003E FilterF = null)\r\n        {\r\n            for (int k = 0; k \u003C nRings; \u002B\u002Bk)",
+      "StartLine": 257,
+      "EndLine": 263
+    },
+    {
+      "Id": 222,
+      "Type": "TODO",
+      "File": "queries\\MeshQueries.cs",
+      "Line": 155,
+      "Text": "isect has bary-coords already!!",
+      "Context": "                return false;\r\n            Vector3d surfPt = ray.PointAt(isect.RayParameter);\r\n            if (mesh.HasVertexNormals \u0026\u0026 bForceFaceNormal == false)\r\n                hitPosFrame = SurfaceFrame(mesh, tid, surfPt);      // TODO isect has bary-coords already!!\r\n            else\r\n                hitPosFrame = new Frame3f(surfPt, mesh.GetTriNormal(tid));\r\n            return true;",
+      "StartLine": 152,
+      "EndLine": 158
+    },
+    {
+      "Id": 223,
+      "Type": "TODO",
+      "File": "queries\\MeshQueries.cs",
+      "Line": 404,
+      "Text": "] optimize this",
+      "Context": "            Triangle3d tri = new Triangle3d();\r\n            foreach ( int ti in mesh.TriangleIndices() ) {\r\n\r\n                // [TODO] optimize this\r\n                mesh.GetTriVertices(ti, ref tri.V0, ref tri.V1, ref tri.V2);\r\n                IntrRay3Triangle3 ray_tri_hit = new IntrRay3Triangle3(ray, tri);\r\n                if ( ray_tri_hit.Find() ) {",
+      "StartLine": 401,
+      "EndLine": 407
+    },
+    {
+      "Id": 224,
+      "Type": "TODO",
+      "File": "solvers\\DenseMatrix.cs",
+      "Line": 109,
+      "Text": "]: do not need to make new matrix for this case anymore...right?",
+      "Context": "        public void TransposeInPlace()\r\n        {\r\n            if (N != M) {\r\n\t\t\t\t// [TODO]: do not need to make new matrix for this case anymore...right?\r\n                double[] d2 = new double[M*N];\r\n                for ( int r = 0; r \u003C N; \u002B\u002Br ) {\r\n                    for (int c = 0; c \u003C M; \u002B\u002Bc)",
+      "StartLine": 106,
+      "EndLine": 112
+    },
+    {
+      "Id": 225,
+      "Type": "TODO",
+      "File": "solvers\\FastQuaternionSVD.cs",
+      "Line": 27,
+      "Text": "",
+      "Context": "    ///   - quaternions are rotations, there are no mirrors like in normal SVD\r\n    ///   \r\n    /// \r\n    /// TODO:\r\n    ///   - SymmetricMatrix3d currently a class, could make a struct (see comments)\r\n    /// \r\n    /// \u003C/summary\u003E",
+      "StartLine": 24,
+      "EndLine": 30
+    },
+    {
+      "Id": 226,
+      "Type": "TODO",
+      "File": "solvers\\FastQuaternionSVD.cs",
+      "Line": 34,
+      "Text": "characterize...",
+      "Context": "    public class FastQuaternionSVD\r\n    {\r\n        int NumJacobiIterations = 4;   // increase this to get higher accuracy\r\n                                       // TODO: characterize...\r\n\r\n        public Quaterniond U;\r\n        public Quaterniond V;",
+      "StartLine": 31,
+      "EndLine": 37
+    },
+    {
+      "Id": 227,
+      "Type": "TODO",
+      "File": "solvers\\FastQuaternionSVD.cs",
+      "Line": 135,
+      "Text": "] can use fast reciprocal square root here...",
+      "Context": "                sh = 0.5 * B.entries[5];\r\n            }\r\n\r\n            // [TODO] can use fast reciprocal square root here...\r\n            double omega = 1.0 / Math.Sqrt(ch * ch \u002B sh * sh);\r\n            ch *= omega;\r\n            sh *= omega;",
+      "StartLine": 132,
+      "EndLine": 138
+    },
+    {
+      "Id": 228,
+      "Type": "TODO",
+      "File": "solvers\\FastQuaternionSVD.cs",
+      "Line": 199,
+      "Text": "] can use fast reciprocal square root here...",
+      "Context": "                double tmp = sh; sh = ch; ch = tmp;\r\n            }\r\n\r\n            // [TODO] can use fast reciprocal square root here...\r\n            double omega = 1.0 / Math.Sqrt(ch * ch \u002B sh * sh);\r\n            ch *= omega;\r\n            sh *= omega;",
+      "StartLine": 196,
+      "EndLine": 202
+    },
+    {
+      "Id": 229,
+      "Type": "TODO",
+      "File": "solvers\\FastQuaternionSVD.cs",
+      "Line": 359,
+      "Text": "] could replace entries w/ 2 Vector3d,",
+      "Context": "    /// \u003C/summary\u003E\r\n    class SymmetricMatrix3d\r\n    {\r\n        // [TODO] could replace entries w/ 2 Vector3d, \r\n        // one for diag and one for off-diags. Then this can be a struct.\r\n        public double[] entries = new double[6];\r\n",
+      "StartLine": 356,
+      "EndLine": 362
+    },
+    {
+      "Id": 230,
+      "Type": "TODO",
+      "File": "solvers\\PackedSparseMatrix.cs",
+      "Line": 40,
+      "Text": "] this should be enum w/ 3 states (yes, no, unknown)",
+      "Context": "        }\r\n        public StorageModes StorageMode = StorageModes.Full;\r\n\r\n        // [TODO] this should be enum w/ 3 states (yes, no, unknown)\r\n        public bool IsSymmetric = false;\r\n\r\n",
+      "StartLine": 37,
+      "EndLine": 43
+    },
+    {
+      "Id": 231,
+      "Type": "TODO",
+      "File": "solvers\\SingularValueDecomposition.cs",
+      "Line": 75,
+      "Text": "Allow the caller to",
+      "Context": "\r\n                // Compute \u0027threshold = multiplier*epsilon*|B|\u0027 as the threshold for\r\n                // diagonal entries effectively zero; that is, |d| \u003C= |threshold|\r\n                // implies that d is (effectively) zero.  TODO: Allow the caller to\r\n                // pass \u0027multiplier\u0027 to the constructor.\r\n                //\r\n                // We will use the L2-norm |B|, which is the length of the elements",
+      "StartLine": 72,
+      "EndLine": 78
+    },
+    {
+      "Id": 232,
+      "Type": "TODO",
+      "File": "solvers\\SingularValueDecomposition.cs",
+      "Line": 100,
+      "Text": "Expose to caller.",
+      "Context": "                    norm = maxAbsComp * Math.Sqrt(norm);\r\n                }\r\n\r\n                double multiplier = (double)8;  // TODO: Expose to caller.\r\n                double epsilon = double.Epsilon;\r\n                double threshold = multiplier * epsilon * norm;\r\n",
+      "StartLine": 97,
+      "EndLine": 103
+    },
+    {
+      "Id": 233,
+      "Type": "TODO",
+      "File": "solvers\\SparseMatrix.cs",
+      "Line": 295,
+      "Text": "optimize this - exploit symmetry, etc",
+      "Context": "        }\r\n        void get_row_nonzeros(int r, List\u003Cmval\u003E buf)\r\n        {\r\n            // TODO: optimize this - exploit symmetry, etc\r\n            int N = Rows;\r\n            for ( int i = 0; i \u003C N; \u002B\u002Bi ) {\r\n                double d = this[r, i];",
+      "StartLine": 292,
+      "EndLine": 298
+    },
+    {
+      "Id": 234,
+      "Type": "TODO",
+      "File": "spatial\\DCurveBoxTree.cs",
+      "Line": 13,
+      "Text": "] is this the best strategy? is there maybe some kind of sorting/sweepline algo?",
+      "Context": "    /// tree of Oriented Boxes (OBB) for a DCurve3. \r\n    /// Construction is sequential, ie pairs of segments are merged into boxes, then pairs of boxes, and so on\r\n    /// \r\n    /// [TODO] is this the best strategy? is there maybe some kind of sorting/sweepline algo?\r\n    /// [TODO] would it make more sense to have more than just 2 segments at lowest level?\r\n    /// \r\n    /// \u003C/summary\u003E",
+      "StartLine": 10,
+      "EndLine": 16
+    },
+    {
+      "Id": 235,
+      "Type": "TODO",
+      "File": "spatial\\DCurveBoxTree.cs",
+      "Line": 14,
+      "Text": "] would it make more sense to have more than just 2 segments at lowest level?",
+      "Context": "    /// Construction is sequential, ie pairs of segments are merged into boxes, then pairs of boxes, and so on\r\n    /// \r\n    /// [TODO] is this the best strategy? is there maybe some kind of sorting/sweepline algo?\r\n    /// [TODO] would it make more sense to have more than just 2 segments at lowest level?\r\n    /// \r\n    /// \u003C/summary\u003E\r\n    public class DCurve3BoxTree",
+      "StartLine": 11,
+      "EndLine": 17
+    },
+    {
+      "Id": 236,
+      "Type": "TODO",
+      "File": "spatial\\DCurveBoxTree.cs",
+      "Line": 117,
+      "Text": "not 100% sure this is working properly... ?",
+      "Context": "\r\n        /// \u003Csummary\u003E\r\n        /// Find min-distance between ray and curve. Pass max_dist if you only care about a certain distance\r\n        /// TODO: not 100% sure this is working properly... ?\r\n        /// \u003C/summary\u003E\r\n        public double SquaredDistance(Ray3d ray, out int iNearSeg, out double fNearSegT, out double fRayT, double max_dist = double.MaxValue)\r\n        {",
+      "StartLine": 114,
+      "EndLine": 120
+    },
+    {
+      "Id": 237,
+      "Type": "TODO",
+      "File": "spatial\\DCurveBoxTree.cs",
+      "Line": 166,
+      "Text": "verify that this intersection strategy makes sense?",
+      "Context": "            }\r\n\r\n            // test both boxes and recurse\r\n            // TODO: verify that this intersection strategy makes sense?\r\n            int prev_layer = iLayer - 1;\r\n            int prev_count = layer_counts[prev_layer];\r\n            int prev_start = iLayerStart - prev_count;",
+      "StartLine": 163,
+      "EndLine": 169
+    },
+    {
+      "Id": 238,
+      "Type": "TODO",
+      "File": "spatial\\DCurveBoxTree.cs",
+      "Line": 192,
+      "Text": "not 100% sure this is working properly... ?",
+      "Context": "\r\n        /// \u003Csummary\u003E\r\n        /// Find min-distance between ray and curve. Pass max_dist if you only care about a certain distance\r\n        /// TODO: not 100% sure this is working properly... ?\r\n        /// \u003C/summary\u003E\r\n        public bool FindClosestRayIntersction(Ray3d ray, double radius, out int hitSegment, out double fRayT)\r\n        {",
+      "StartLine": 189,
+      "EndLine": 195
+    },
+    {
+      "Id": 239,
+      "Type": "TODO",
+      "File": "spatial\\DCurveBoxTree.cs",
+      "Line": 231,
+      "Text": "verify that this intersection strategy makes sense?",
+      "Context": "            }\r\n\r\n            // test both boxes and recurse\r\n            // TODO: verify that this intersection strategy makes sense?\r\n            int prev_layer = iLayer - 1;\r\n            int prev_count = layer_counts[prev_layer];\r\n            int prev_start = iLayerStart - prev_count;",
+      "StartLine": 228,
+      "EndLine": 234
+    },
+    {
+      "Id": 240,
+      "Type": "TODO",
+      "File": "spatial\\DMeshAABBTree.cs",
+      "Line": 595,
+      "Text": "] could we do efficient box.intersects(transform(box)) test?",
+      "Context": "                // ok we hit triangles on our side but we need to still reach triangles on\r\n                // the other side, so we descend \u0022their\u0022 children\r\n\r\n                // [TODO] could we do efficient box.intersects(transform(box)) test?\r\n                //   ( Contains() on each xformed point? )\r\n                AxisAlignedBox3d bounds = get_boxd(iBox);\r\n",
+      "StartLine": 592,
+      "EndLine": 598
+    },
+    {
+      "Id": 241,
+      "Type": "TODO",
+      "File": "spatial\\DMeshAABBTree.cs",
+      "Line": 607,
+      "Text": "] could descend one w/ larger overlap volume first??",
+      "Context": "                        return find_any_intersection(iBox, otherTree, TransformF, oBox, depth \u002B 1);\r\n\r\n                } else {                            // 2 children\r\n                    oChild1 = oChild1 - 1;          // [TODO] could descend one w/ larger overlap volume first??\r\n                    int oChild2 = otherTree.index_list[odx \u002B 1] - 1;\r\n\r\n                    bool intersects = false;",
+      "StartLine": 604,
+      "EndLine": 610
+    },
+    {
+      "Id": 242,
+      "Type": "TODO",
+      "File": "spatial\\DMeshAABBTree.cs",
+      "Line": 635,
+      "Text": "] could descend one w/ larger overlap volume first??",
+      "Context": "                        return find_any_intersection(iChild1, otherTree, TransformF, oBox, depth \u002B 1);\r\n\r\n                } else {                            // 2 children\r\n                    iChild1 = iChild1 - 1;          // [TODO] could descend one w/ larger overlap volume first??\r\n                    int iChild2 = index_list[idx \u002B 1] - 1;\r\n\r\n                    bool intersects = false;",
+      "StartLine": 632,
+      "EndLine": 638
+    },
+    {
+      "Id": 243,
+      "Type": "TODO",
+      "File": "spatial\\DMeshAABBTree.cs",
+      "Line": 760,
+      "Text": "] could we do efficient box.intersects(transform(box)) test?",
+      "Context": "                // ok we hit triangles on our side but we need to still reach triangles on\r\n                // the other side, so we descend \u0022their\u0022 children\r\n\r\n                // [TODO] could we do efficient box.intersects(transform(box)) test?\r\n                //   ( Contains() on each xformed point? )\r\n                AxisAlignedBox3d bounds = get_boxd(iBox);\r\n",
+      "StartLine": 757,
+      "EndLine": 763
+    },
+    {
+      "Id": 244,
+      "Type": "TODO",
+      "File": "spatial\\DMeshAABBTree.cs",
+      "Line": 1152,
+      "Text": "] profile this? would be nice to have a functional relationship, but it is not linear...",
+      "Context": "            // If the mesh is large, we can use larger caches, but on a small mesh it may result in\r\n            // not actually getting that many caches, which is les compute-efficient. \r\n            // So, we step up as the threshold the mesh gets larger.\r\n            // [TODO] profile this? would be nice to have a functional relationship, but it is not linear...\r\n            int WINDING_CACHE_THRESH = 100;\r\n            if (Mesh.TriangleCount \u003E 250000)\r\n                WINDING_CACHE_THRESH = 500;",
+      "StartLine": 1149,
+      "EndLine": 1155
+    },
+    {
+      "Id": 245,
+      "Type": "TODO",
+      "File": "spatial\\DMeshAABBTree.cs",
+      "Line": 1938,
+      "Text": "] instead merge that extra box into on of parents? Reduces tree depth by 1",
+      "Context": "        // Turn a span of N boxes into N/2 boxes, by pairing boxes\r\n        // Except, of course, if N is odd, then we get N/2\u002B1, where the \u002B1\r\n        // box has a single child box (ie just a copy).\r\n        // [TODO] instead merge that extra box into on of parents? Reduces tree depth by 1\r\n        int cluster_boxes(int iStart, int iCount, ref int iBoxCur, ref int iIndicesCur)\r\n        {\r\n            int[] indices = new int[iCount];",
+      "StartLine": 1935,
+      "EndLine": 1941
+    },
+    {
+      "Id": 246,
+      "Type": "TODO",
+      "File": "spatial\\DMeshAABBTree.cs",
+      "Line": 1975,
+      "Text": "] could we merge with last other box? need a way to tell",
+      "Context": "                box_extents.insert(extent, iBox);\r\n            }\r\n\r\n            // [todo] could we merge with last other box? need a way to tell\r\n            //   that there are 3 children though...could use negative index for that?\r\n            if ( nLeft \u003E 0 ) {\r\n                if (nLeft \u003E 1)",
+      "StartLine": 1972,
+      "EndLine": 1978
+    },
+    {
+      "Id": 247,
+      "Type": "TODO",
+      "File": "spatial\\DMeshAABBTree.cs",
+      "Line": 1995,
+      "Text": "] instead merge that extra box into on of parents? Reduces tree depth by 1",
+      "Context": "        // Turn a span of N boxes into N/2 boxes, by pairing boxes\r\n        // Except, of course, if N is odd, then we get N/2\u002B1, where the \u002B1\r\n        // box has a single child box (ie just a copy).\r\n        // [TODO] instead merge that extra box into on of parents? Reduces tree depth by 1\r\n        int cluster_boxes_nearsearch(int iStart, int iCount, ref int iBoxCur, ref int iIndicesCur)\r\n        {\r\n            int[] indices = new int[iCount];",
+      "StartLine": 1992,
+      "EndLine": 1998
+    },
+    {
+      "Id": 248,
+      "Type": "TODO",
+      "File": "spatial\\DMeshAABBTree.cs",
+      "Line": 2065,
+      "Text": "] could we merge with last other box? need a way to tell",
+      "Context": "                indices[pj] = -(indices[pj]\u002B1);\r\n            }\r\n\r\n            // [todo] could we merge with last other box? need a way to tell\r\n            //   that there are 3 children though...could use negative index for that?\r\n            if (nLeft \u003E 0) {\r\n                int iLeft = -1;",
+      "StartLine": 2062,
+      "EndLine": 2068
+    },
+    {
+      "Id": 249,
+      "Type": "TODO",
+      "File": "spatial\\DMeshAABBTree.cs",
+      "Line": 2158,
+      "Text": "] could we merge with last other box? need a way to tell",
+      "Context": "                indices[sj] = -(indices[sj]\u002B1);\r\n            }\r\n\r\n            // [todo] could we merge with last other box? need a way to tell\r\n            //   that there are 3 children though...could use negative index for that?\r\n            if (nLeft \u003E 0) {\r\n                int iLeft = -1;",
+      "StartLine": 2155,
+      "EndLine": 2161
+    },
+    {
+      "Id": 250,
+      "Type": "TODO",
+      "File": "spatial\\DMeshAABBTree.cs",
+      "Line": 2252,
+      "Text": "] could compute this w/o constructing box",
+      "Context": "\r\n        bool box_box_intersect(int iBox, ref AxisAlignedBox3d testBox)\r\n        {\r\n            // [TODO] could compute this w/o constructing box\r\n            Vector3d c = (Vector3d)box_centers[iBox];\r\n            Vector3f e = box_extents[iBox];\r\n            AxisAlignedBox3d box = new AxisAlignedBox3d(ref c, e.x \u002B box_eps, e.y \u002B box_eps, e.z \u002B box_eps);",
+      "StartLine": 2249,
+      "EndLine": 2255
+    },
+    {
+      "Id": 251,
+      "Type": "TODO",
+      "File": "spatial\\DMeshAABBTree.cs",
+      "Line": 2262,
+      "Text": "] could compute this w/o constructing box",
+      "Context": "\r\n        double box_box_distsqr(int iBox, ref AxisAlignedBox3d testBox)\r\n        {\r\n            // [TODO] could compute this w/o constructing box\r\n            Vector3d c = (Vector3d)box_centers[iBox];\r\n            Vector3f e = box_extents[iBox];\r\n            AxisAlignedBox3d box = new AxisAlignedBox3d(ref c, e.x \u002B box_eps, e.y \u002B box_eps, e.z \u002B box_eps);",
+      "StartLine": 2259,
+      "EndLine": 2265
+    },
+    {
+      "Id": 252,
+      "Type": "TODO",
+      "File": "spatial\\DMeshAABBTree.cs",
+      "Line": 2272,
+      "Text": "] could compute this w/o constructing box",
+      "Context": "\r\n        double box_distance_sqr(int iBox, Vector3d p)\r\n        {\r\n            // [TODO] could compute this w/o constructing box\r\n            Vector3d c = (Vector3d)box_centers[iBox];\r\n            Vector3f e = box_extents[iBox];\r\n            AxisAlignedBox3d box = new AxisAlignedBox3d(ref c, e.x \u002B box_eps, e.y \u002B box_eps, e.z \u002B box_eps);",
+      "StartLine": 2269,
+      "EndLine": 2275
+    },
+    {
+      "Id": 253,
+      "Type": "TODO",
+      "File": "spatial\\DMeshAABBTree.cs",
+      "Line": 2283,
+      "Text": "] this could be way faster...",
+      "Context": "\r\n        protected bool box_contains(int iBox, Vector3d p)\r\n        {\r\n            // [TODO] this could be way faster...\r\n            Vector3d c = (Vector3d)box_centers[iBox];\r\n            Vector3f e = box_extents[iBox];\r\n            AxisAlignedBox3d box = new AxisAlignedBox3d(ref c, e.x \u002B box_eps, e.y \u002B box_eps, e.z \u002B box_eps);",
+      "StartLine": 2280,
+      "EndLine": 2286
+    },
+    {
+      "Id": 254,
+      "Type": "TODO",
+      "File": "spatial\\MeshScalarSamplingGrid.cs",
+      "Line": 16,
+      "Text": "",
+      "Context": "    /// compute values around a specific iso-contour and then fill in rest of grid\r\n    /// with correctly-signed values via fast sweeping (this is the default)\r\n    /// \r\n    /// TODO: \r\n    ///   - I think we are over-exploring the grid most of the time. eg along an x-ray that\r\n    ///     intersects the surface, we only need at most 2 cells, but we are computing at least 3,\r\n    ///     and possibly 5. ",
+      "StartLine": 13,
+      "EndLine": 19
+    },
+    {
+      "Id": 255,
+      "Type": "TODO",
+      "File": "spatial\\MeshWindingNumberGrid.cs",
+      "Line": 16,
+      "Text": "",
+      "Context": "    /// compute MWN values along a specific iso-contour and then fill in rest of grid\r\n    /// with correctly-signed values via fast sweeping (this is the default)\r\n    /// \r\n    /// TODO: \r\n    ///   - I think we are over-exploring the grid most of the time. eg along an x-ray that\r\n    ///     intersects the surface, we only need at most 2 cells, but we are computing at least 3,\r\n    ///     and possibly 5. ",
+      "StartLine": 13,
+      "EndLine": 19
+    },
+    {
+      "Id": 256,
+      "Type": "TODO",
+      "File": "spatial\\PointAABBTree3.cs",
+      "Line": 13,
+      "Text": "no timestamp support right now...",
+      "Context": "    /// Hierarchical Axis-Aligned-Bounding-Box tree for an IPointSet\r\n    /// \r\n    /// \r\n    /// TODO: no timestamp support right now...\r\n    /// \r\n    /// \u003C/summary\u003E\r\n    public class PointAABBTree3",
+      "StartLine": 10,
+      "EndLine": 16
+    },
+    {
+      "Id": 257,
+      "Type": "TODO",
+      "File": "spatial\\PointAABBTree3.cs",
+      "Line": 761,
+      "Text": "] this could be way faster...",
+      "Context": "\r\n        protected bool box_contains(int iBox, Vector3d p)\r\n        {\r\n            // [TODO] this could be way faster...\r\n            Vector3d c = (Vector3d)box_centers[iBox];\r\n            Vector3d e = box_extents[iBox];\r\n            AxisAlignedBox3d box = new AxisAlignedBox3d(ref c, e.x \u002B box_eps, e.y \u002B box_eps, e.z \u002B box_eps);",
+      "StartLine": 758,
+      "EndLine": 764
+    },
+    {
+      "Id": 258,
+      "Type": "TODO",
+      "File": "spatial\\PointHashGrid3d.cs",
+      "Line": 18,
+      "Text": "if a lot of points are in the same spot, this is still a disaster.",
+      "Context": "    /// you must also know it\u0027s 3D coordinate, so we can look up the cell coordinates.\r\n    /// Hence, to \u0027update\u0027 a point, you need to know both it\u0027s old and new 3D coordinates.\r\n    /// \r\n    /// TODO: if a lot of points are in the same spot, this is still a disaster.\r\n    /// What if we had a second level of hashing, where once a list at a level gets too\r\n    /// big, we build a sub-hash there?\r\n    /// ",
+      "StartLine": 15,
+      "EndLine": 21
+    },
+    {
+      "Id": 259,
+      "Type": "TODO",
+      "File": "spatial\\PointSetHashtable.cs",
+      "Line": 72,
+      "Text": "] could iterate over fewer cells here, if r is bounded by CellSize,",
+      "Context": "\t\t\t}\r\n\r\n\t\t\t// if we are close enough to cell border we need to check nbrs\r\n\t\t\t// [TODO] could iterate over fewer cells here, if r is bounded by CellSize,\r\n            // then we should only ever need to look at 3, depending on which octant we are in.\r\n\t\t\tif ( (pt-center).MaxAbs \u002B r \u003E halfCell ) {\r\n\t\t\t\tfor (int ci = 0; ci \u003C 26; \u002B\u002Bci) {",
+      "StartLine": 69,
+      "EndLine": 75
+    },
+    {
+      "Id": 260,
+      "Type": "TODO",
+      "File": "spatial\\Polygon2dBoxTree.cs",
+      "Line": 80,
+      "Text": "] is this the best strategy? is there maybe some kind of sorting/sweepline algo?",
+      "Context": "    /// tree of Oriented Boxes (OBB) for a Polygon2d. \r\n    /// Construction is sequential, ie pairs of segments are merged into boxes, then pairs of boxes, and so on\r\n    /// \r\n    /// [TODO] is this the best strategy? is there maybe some kind of sorting/sweepline algo?\r\n    /// [TODO] would it make more sense to have more than just 2 segments at lowest level?\r\n    /// \r\n    /// \u003C/summary\u003E",
+      "StartLine": 77,
+      "EndLine": 83
+    },
+    {
+      "Id": 261,
+      "Type": "TODO",
+      "File": "spatial\\Polygon2dBoxTree.cs",
+      "Line": 81,
+      "Text": "] would it make more sense to have more than just 2 segments at lowest level?",
+      "Context": "    /// Construction is sequential, ie pairs of segments are merged into boxes, then pairs of boxes, and so on\r\n    /// \r\n    /// [TODO] is this the best strategy? is there maybe some kind of sorting/sweepline algo?\r\n    /// [TODO] would it make more sense to have more than just 2 segments at lowest level?\r\n    /// \r\n    /// \u003C/summary\u003E\r\n    public class Polygon2dBoxTree",
+      "StartLine": 78,
+      "EndLine": 84
+    },
+    {
+      "Id": 262,
+      "Type": "TODO",
+      "File": "spatial\\SegmentHashGrid.cs",
+      "Line": 19,
+      "Text": "] make a multi-level hash",
+      "Context": "    /// distance queries is expanded by this extent. \r\n    /// \r\n    /// So, distance queries **ARE NOT EFFICIENT** if you even one very long segment.\r\n    /// [TODO] make a multi-level hash\r\n    /// \r\n    /// Does not actually store 2D segments. So, to remove a segment\r\n    /// you must also know it\u0027s 2D center, so we can look up the cell coordinates.",
+      "StartLine": 16,
+      "EndLine": 22
+    },
+    {
+      "Id": 263,
+      "Type": "TODO",
+      "File": "spatial\\SegmentSet2d.cs",
+      "Line": 6,
+      "Text": "] some kind of spatial sorting!!",
+      "Context": "\r\nnamespace g3\r\n{\r\n\t// [TODO] some kind of spatial sorting!!\r\n\tpublic class SegmentSet2d\r\n\t{\r\n\t\tList\u003CSegment2d\u003E Segments;",
+      "StartLine": 3,
+      "EndLine": 9
+    },
+    {
+      "Id": 264,
+      "Type": "TODO",
+      "File": "spatial\\SpatialFunctions.cs",
+      "Line": 8,
+      "Text": "] delete this file if nobody is using NormalOffset",
+      "Context": "namespace g3\r\n{\r\n\r\n    // [TODO] delete this file if nobody is using NormalOffset\r\n\r\n    // collection of utility classes\r\n    public static class SpatialFunctions",
+      "StartLine": 5,
+      "EndLine": 11
+    },
+    {
+      "Id": 265,
+      "Type": "TODO",
+      "File": "spatial\\SpatialInterfaces.cs",
+      "Line": 6,
+      "Text": "] this should be called IMeshSpatial? it is specific to triangles.",
+      "Context": "\r\nnamespace g3\r\n{\r\n    // [TODO] this should be called IMeshSpatial? it is specific to triangles.\r\n    public interface ISpatial\r\n    {\r\n        bool SupportsNearestTriangle { get; }",
+      "StartLine": 3,
+      "EndLine": 9
+    },
+    {
+      "Id": 266,
+      "Type": "TODO",
+      "File": "spatial\\TriangleBinsGrid2d.cs",
+      "Line": 19,
+      "Text": "] currently each triangle is inserted into every bin that it\u0027s *bounding box*",
+      "Context": "    /// has a fixed size, so you must provide a bounding box on construction. \r\n    /// Each triangle is inserted into every bin that it overlaps. \r\n    /// \r\n    /// [TODO] currently each triangle is inserted into every bin that it\u0027s *bounding box*\r\n    /// overlaps. Need conservative rasterization to improve this. Can implement by\r\n    /// testing each bin bbox for intersection w/ triangle\r\n    /// \u003C/summary\u003E",
+      "StartLine": 16,
+      "EndLine": 22
+    },
+    {
+      "Id": 267,
+      "Type": "TODO",
+      "File": "spatial\\TriangleBinsGrid2d.cs",
+      "Line": 152,
+      "Text": "] actually want to conservatively rasterize triangles here, not just",
+      "Context": "            while (threadsafe == true \u0026\u0026 lockTaken == false)\r\n                spinlock.Enter(ref lockTaken);\r\n\r\n            // [TODO] actually want to conservatively rasterize triangles here, not just\r\n            // store in every cell in bbox!\r\n\r\n            AxisAlignedBox2d bounds = BoundsUtil.Bounds(ref a, ref b, ref c);",
+      "StartLine": 149,
+      "EndLine": 155
+    }
+  ]
+}

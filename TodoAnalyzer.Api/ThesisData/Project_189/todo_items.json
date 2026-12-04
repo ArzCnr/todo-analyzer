@@ -1,0 +1,335 @@
+{
+  "Project": "Umbranoxio/BeatSaberModInstaller",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "BeatSaberModManager\\Dependencies\\ICSharpCode.SharpZipLib\\Core\\NameFilter.cs",
+      "Line": 198,
+      "Text": "Check to see if combining RE\u0027s makes it faster/smaller.",
+      "Context": "\t\t/// \u003C/summary\u003E\r\n\t\tvoid Compile()\r\n\t\t{\r\n\t\t\t// TODO: Check to see if combining RE\u0027s makes it faster/smaller.\r\n\t\t\t// simple scheme would be to have one RE for inclusion and one for exclusion.\r\n\t\t\tif (filter_ == null) {\r\n\t\t\t\treturn;",
+      "StartLine": 195,
+      "EndLine": 201
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "BeatSaberModManager\\Dependencies\\ICSharpCode.SharpZipLib\\Tar\\TarArchive.cs",
+      "Line": 789,
+      "Text": "TarArchive - Is there a better way to test for a text file?",
+      "Context": "\t\t\t}\r\n\t\t}\r\n\r\n\t\t// TODO: TarArchive - Is there a better way to test for a text file?\r\n\t\t// It no longer reads entire files into memory but is still a weak test!\r\n\t\t// This assumes that byte values 0-7, 14-31 or 255 are binary\r\n\t\t// and that all non text files contain one of these values",
+      "StartLine": 786,
+      "EndLine": 792
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "BeatSaberModManager\\Dependencies\\ICSharpCode.SharpZipLib\\Tar\\TarExtendedHeaderReader.cs",
+      "Line": 83,
+      "Text": "Check for invalid state? -NM 2018-07-01",
+      "Context": "\t\t{\r\n\t\t\tget\r\n\t\t\t{\r\n\t\t\t\t// TODO: Check for invalid state? -NM 2018-07-01\r\n\t\t\t\treturn headers;\r\n\t\t\t}\r\n\t\t}",
+      "StartLine": 80,
+      "EndLine": 86
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "BeatSaberModManager\\Dependencies\\ICSharpCode.SharpZipLib\\Tar\\TarInputStream.cs",
+      "Line": 323,
+      "Text": "REVIEW efficiency of TarInputStream.Skip",
+      "Context": "\t\t/// \u003C/param\u003E\r\n\t\tpublic void Skip(long skipCount)\r\n\t\t{\r\n\t\t\t// TODO: REVIEW efficiency of TarInputStream.Skip\r\n\t\t\t// This is horribly inefficient, but it ensures that we\r\n\t\t\t// properly skip over bytes via the TarBuffer...\r\n\t\t\t//",
+      "StartLine": 320,
+      "EndLine": 326
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "BeatSaberModManager\\Dependencies\\ICSharpCode.SharpZipLib\\Tar\\TarInputStream.cs",
+      "Line": 475,
+      "Text": "could show volume name when verbose",
+      "Context": "\t\t\t\t\t\tSkipToNextEntry();\r\n\t\t\t\t\t\theaderBuf = this.tarBuffer.ReadBlock();\r\n\t\t\t\t\t} else if (header.TypeFlag == TarHeader.LF_GNU_VOLHDR) {\r\n\t\t\t\t\t\t// TODO: could show volume name when verbose\r\n\t\t\t\t\t\tSkipToNextEntry();\r\n\t\t\t\t\t\theaderBuf = this.tarBuffer.ReadBlock();\r\n\t\t\t\t\t} else if (header.TypeFlag != TarHeader.LF_NORMAL \u0026\u0026",
+      "StartLine": 472,
+      "EndLine": 478
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "BeatSaberModManager\\Dependencies\\ICSharpCode.SharpZipLib\\Tar\\TarInputStream.cs",
+      "Line": 502,
+      "Text": "Review How do we resolve this discrepancy?!",
+      "Context": "\r\n\t\t\t\t\tentryOffset = 0;\r\n\r\n\t\t\t\t\t// TODO: Review How do we resolve this discrepancy?!\r\n\t\t\t\t\tentrySize = this.currentEntry.Size;\r\n\t\t\t\t} catch (InvalidHeaderException ex) {\r\n\t\t\t\t\tentrySize = 0;",
+      "StartLine": 499,
+      "EndLine": 505
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "BeatSaberModManager\\Dependencies\\ICSharpCode.SharpZipLib\\Tar\\TarOutputStream.cs",
+      "Line": 344,
+      "Text": "REVIEW Maybe this should be in TarBuffer? Could that help to",
+      "Context": "\t\t\t// We have to deal with assembly!!!\r\n\t\t\t// The programmer can be writing little 32 byte chunks for all\r\n\t\t\t// we know, and we must assemble complete blocks for writing.\r\n\t\t\t// TODO  REVIEW Maybe this should be in TarBuffer? Could that help to\r\n\t\t\t//        eliminate some of the buffer copying.\r\n\t\t\t//\r\n\t\t\tif (assemblyBufferLength \u003E 0) {",
+      "StartLine": 341,
+      "EndLine": 347
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "BeatSaberModManager\\Dependencies\\ICSharpCode.SharpZipLib\\Zip\\FastZip.cs",
+      "Line": 437,
+      "Text": "Path.GetDirectory can fail here on invalid characters.",
+      "Context": "\t\t\t\twhile (continueRunning_ \u0026\u0026 enumerator.MoveNext()) {\r\n\t\t\t\t\tvar entry = (ZipEntry)enumerator.Current;\r\n\t\t\t\t\tif (entry.IsFile) {\r\n\t\t\t\t\t\t// TODO Path.GetDirectory can fail here on invalid characters.\r\n\t\t\t\t\t\tif (directoryFilter_.IsMatch(Path.GetDirectoryName(entry.Name)) \u0026\u0026 fileFilter_.IsMatch(entry.Name)) {\r\n\t\t\t\t\t\t\tExtractEntry(entry);\r\n\t\t\t\t\t\t}",
+      "StartLine": 434,
+      "EndLine": 440
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "BeatSaberModManager\\Dependencies\\ICSharpCode.SharpZipLib\\Zip\\FastZip.cs",
+      "Line": 561,
+      "Text": "FastZip - Setting of other file attributes on extraction is a little trickier.",
+      "Context": "\r\n\t\t\t\t\t\tif (RestoreAttributesOnExtract \u0026\u0026 entry.IsDOSEntry \u0026\u0026 (entry.ExternalFileAttributes != -1)) {\r\n\t\t\t\t\t\t\tvar fileAttributes = (FileAttributes)entry.ExternalFileAttributes;\r\n\t\t\t\t\t\t\t// TODO: FastZip - Setting of other file attributes on extraction is a little trickier.\r\n\t\t\t\t\t\t\tfileAttributes \u0026= (FileAttributes.Archive | FileAttributes.Normal | FileAttributes.ReadOnly | FileAttributes.Hidden);\r\n\t\t\t\t\t\t\tFile.SetAttributes(targetName, fileAttributes);\r\n\t\t\t\t\t\t}",
+      "StartLine": 558,
+      "EndLine": 564
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "BeatSaberModManager\\Dependencies\\ICSharpCode.SharpZipLib\\Zip\\FastZip.cs",
+      "Line": 592,
+      "Text": "Fire delegate/throw exception were compression method not supported, or name is invalid?",
+      "Context": "\t\t\t\tdoExtraction = !(string.IsNullOrEmpty(targetName));\r\n\t\t\t}\r\n\r\n\t\t\t// TODO: Fire delegate/throw exception were compression method not supported, or name is invalid?\r\n\r\n\t\t\tstring dirName = null;\r\n",
+      "StartLine": 589,
+      "EndLine": 595
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "BeatSaberModManager\\Dependencies\\ICSharpCode.SharpZipLib\\Zip\\WindowsNameTransform.cs",
+      "Line": 202,
+      "Text": "Were is CLR version of MaxPath defined?  Can\u0027t find it in Environment.",
+      "Context": "\t\t\t}\r\n\r\n\t\t\t// Check for names greater than MaxPath characters.\r\n\t\t\t// TODO: Were is CLR version of MaxPath defined?  Can\u0027t find it in Environment.\r\n\t\t\tif (name.Length \u003E MaxPath) {\r\n\t\t\t\tthrow new PathTooLongException();\r\n\t\t\t}",
+      "StartLine": 199,
+      "EndLine": 205
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "BeatSaberModManager\\Dependencies\\ICSharpCode.SharpZipLib\\Zip\\ZipEntry.cs",
+      "Line": 573,
+      "Text": "A better estimation of the true limit based on compression overhead should be used",
+      "Context": "\t\t\t\t\t\ttrueCompressedSize \u002B= ZipConstants.CryptoHeaderSize;\r\n\t\t\t\t\t}\r\n\r\n\t\t\t\t\t// TODO: A better estimation of the true limit based on compression overhead should be used\r\n\t\t\t\t\t// to determine when an entry should use Zip64.\r\n\t\t\t\t\tresult =\r\n\t\t\t\t\t\t((this.size \u003E= uint.MaxValue) || (trueCompressedSize \u003E= uint.MaxValue)) \u0026\u0026",
+      "StartLine": 570,
+      "EndLine": 576
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "BeatSaberModManager\\Dependencies\\ICSharpCode.SharpZipLib\\Zip\\ZipEntry.cs",
+      "Line": 784,
+      "Text": "This is slightly safer but less efficient.  Think about wether it should change.",
+      "Context": "\t\tpublic byte[] ExtraData {\r\n\r\n\t\t\tget {\r\n\t\t\t\t// TODO: This is slightly safer but less efficient.  Think about wether it should change.\r\n\t\t\t\t//\t\t\t\treturn (byte[]) extra.Clone();\r\n\t\t\t\treturn extra;\r\n\t\t\t}",
+      "StartLine": 781,
+      "EndLine": 787
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "BeatSaberModManager\\Dependencies\\ICSharpCode.SharpZipLib\\Zip\\ZipExtraData.cs",
+      "Line": 6,
+      "Text": "Sort out wether tagged data is useful and what a good implementation might look like.",
+      "Context": "\r\nnamespace ICSharpCode.SharpZipLib.Zip\r\n{\r\n\t// TODO: Sort out wether tagged data is useful and what a good implementation might look like.\r\n\t// Its just a sketch of an idea at the moment.\r\n\r\n\t/// \u003Csummary\u003E",
+      "StartLine": 3,
+      "EndLine": 9
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "BeatSaberModManager\\Dependencies\\ICSharpCode.SharpZipLib\\Zip\\ZipFile.cs",
+      "Line": 648,
+      "Text": "This will be slow as the next ice age for huge archives!",
+      "Context": "\t\t\t\tthrow new ObjectDisposedException(\u0022ZipFile\u0022);\r\n\t\t\t}\r\n\r\n\t\t\t// TODO: This will be slow as the next ice age for huge archives!\r\n\t\t\tfor (int i = 0; i \u003C entries_.Length; i\u002B\u002B) {\r\n\t\t\t\tif (string.Compare(name, entries_[i].Name, ignoreCase ? StringComparison.OrdinalIgnoreCase : StringComparison.Ordinal) == 0) {\r\n\t\t\t\t\treturn i;",
+      "StartLine": 645,
+      "EndLine": 651
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "BeatSaberModManager\\Dependencies\\ICSharpCode.SharpZipLib\\Zip\\ZipFile.cs",
+      "Line": 891,
+      "Text": "the \u0027Corrina Johns\u0027 test where local headers are missing from",
+      "Context": "\t\t\t\t\tresultHandler(status, null);\r\n\t\t\t\t}\r\n\r\n\t\t\t\t// TODO: the \u0027Corrina Johns\u0027 test where local headers are missing from\r\n\t\t\t\t// the central directory.  They are therefore invisible to many archivers.\r\n\t\t\t} catch (Exception ex) {\r\n\t\t\t\tstatus.AddError();",
+      "StartLine": 888,
+      "EndLine": 894
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "BeatSaberModManager\\Dependencies\\ICSharpCode.SharpZipLib\\Zip\\ZipFile.cs",
+      "Line": 1085,
+      "Text": "make test more correct...  can\u0027t compare lengths as was done originally as this can fail for MBCS strings",
+      "Context": "\t\t\t\t\t\t}\r\n\t\t\t\t\t}\r\n\r\n\t\t\t\t\t// TODO: make test more correct...  can\u0027t compare lengths as was done originally as this can fail for MBCS strings\r\n\t\t\t\t\t// Assuming a code page at this point is not valid?  Best is to store the name length in the ZipEntry probably\r\n\t\t\t\t\tif (entry.Name.Length \u003E storedNameLength) {\r\n\t\t\t\t\t\tthrow new ZipException(\u0022File name length mismatch\u0022);",
+      "StartLine": 1082,
+      "EndLine": 1088
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "BeatSaberModManager\\Dependencies\\ICSharpCode.SharpZipLib\\Zip\\ZipFile.cs",
+      "Line": 1754,
+      "Text": "Local offset will require adjusting for multi-disk zip files.",
+      "Context": "\t\t{\r\n\t\t\tZipEntry entry = update.OutEntry;\r\n\r\n\t\t\t// TODO: Local offset will require adjusting for multi-disk zip files.\r\n\t\t\tentry.Offset = baseStream_.Position;\r\n\r\n\t\t\t// TODO: Need to clear any entry flags that dont make sense or throw an exception here.",
+      "StartLine": 1751,
+      "EndLine": 1757
+    },
+    {
+      "Id": 19,
+      "Type": "TODO",
+      "File": "BeatSaberModManager\\Dependencies\\ICSharpCode.SharpZipLib\\Zip\\ZipFile.cs",
+      "Line": 1757,
+      "Text": "Need to clear any entry flags that dont make sense or throw an exception here.",
+      "Context": "\t\t\t// TODO: Local offset will require adjusting for multi-disk zip files.\r\n\t\t\tentry.Offset = baseStream_.Position;\r\n\r\n\t\t\t// TODO: Need to clear any entry flags that dont make sense or throw an exception here.\r\n\t\t\tif (update.Command != UpdateCommand.Copy) {\r\n\t\t\t\tif (entry.CompressionMethod == CompressionMethod.Deflated) {\r\n\t\t\t\t\tif (entry.Size == 0) {",
+      "StartLine": 1754,
+      "EndLine": 1760
+    },
+    {
+      "Id": 20,
+      "Type": "TODO",
+      "File": "BeatSaberModManager\\Dependencies\\ICSharpCode.SharpZipLib\\Zip\\ZipFile.cs",
+      "Line": 2305,
+      "Text": "This is slow if the changes don\u0027t effect the data!!",
+      "Context": "\t\t\tworkFile.WriteLocalEntryHeader(update);\r\n\t\t\tlong dataStart = workFile.baseStream_.Position;\r\n\r\n\t\t\t// TODO: This is slow if the changes don\u0027t effect the data!!\r\n\t\t\tif (update.Entry.IsFile \u0026\u0026 (update.Filename != null)) {\r\n\t\t\t\tusing (Stream output = workFile.GetOutputStream(update.OutEntry)) {\r\n\t\t\t\t\tusing (Stream source = this.GetInputStream(update.Entry)) {",
+      "StartLine": 2302,
+      "EndLine": 2308
+    },
+    {
+      "Id": 21,
+      "Type": "TODO",
+      "File": "BeatSaberModManager\\Dependencies\\ICSharpCode.SharpZipLib\\Zip\\ZipFile.cs",
+      "Line": 2332,
+      "Text": "Add base for SFX friendly handling",
+      "Context": "\r\n\t\t\tconst int NameLengthOffset = 26;\r\n\r\n\t\t\t// TODO: Add base for SFX friendly handling\r\n\t\t\tlong entryDataOffset = update.Entry.Offset \u002B NameLengthOffset;\r\n\r\n\t\t\tbaseStream_.Seek(entryDataOffset, SeekOrigin.Begin);",
+      "StartLine": 2329,
+      "EndLine": 2335
+    },
+    {
+      "Id": 22,
+      "Type": "TODO",
+      "File": "BeatSaberModManager\\Dependencies\\ICSharpCode.SharpZipLib\\Zip\\ZipFile.cs",
+      "Line": 2338,
+      "Text": "Stop re-reading name and data length in CopyEntryDirect.",
+      "Context": "\t\t\tbaseStream_.Seek(entryDataOffset, SeekOrigin.Begin);\r\n\r\n\t\t\t// Clumsy way of handling retrieving the original name and extra data length for now.\r\n\t\t\t// TODO: Stop re-reading name and data length in CopyEntryDirect.\r\n\t\t\tuint nameLength = ReadLEUshort();\r\n\t\t\tuint extraLength = ReadLEUshort();\r\n",
+      "StartLine": 2335,
+      "EndLine": 2341
+    },
+    {
+      "Id": 23,
+      "Type": "TODO",
+      "File": "BeatSaberModManager\\Dependencies\\ICSharpCode.SharpZipLib\\Zip\\ZipFile.cs",
+      "Line": 2348,
+      "Text": "Find out why this calculation comes up 4 bytes short on some entries in ODT (Office Document Text) archives.",
+      "Context": "\t\t\t\tif (update.OffsetBasedSize != -1)\r\n\t\t\t\t\tdestinationPosition \u002B= update.OffsetBasedSize;\r\n\t\t\t\telse\r\n\t\t\t\t\t// TODO: Find out why this calculation comes up 4 bytes short on some entries in ODT (Office Document Text) archives.\r\n\t\t\t\t\t// WinZip produces a warning on these entries:\r\n\t\t\t\t\t// \u0022caution: value of lrec.csize (compressed size) changed from ...\u0022\r\n\t\t\t\t\tdestinationPosition \u002B=",
+      "StartLine": 2345,
+      "EndLine": 2351
+    },
+    {
+      "Id": 24,
+      "Type": "TODO",
+      "File": "BeatSaberModManager\\Dependencies\\ICSharpCode.SharpZipLib\\Zip\\ZipFile.cs",
+      "Line": 2371,
+      "Text": "This wont work for SFX files!",
+      "Context": "\r\n\t\t\t\tlong entryDataOffset = update.Entry.Offset \u002B NameLengthOffset;\r\n\r\n\t\t\t\t// TODO: This wont work for SFX files!\r\n\t\t\t\tbaseStream_.Seek(entryDataOffset, SeekOrigin.Begin);\r\n\r\n\t\t\t\tuint nameLength = ReadLEUshort();",
+      "StartLine": 2368,
+      "EndLine": 2374
+    },
+    {
+      "Id": 25,
+      "Type": "TODO",
+      "File": "BeatSaberModManager\\Dependencies\\ICSharpCode.SharpZipLib\\Zip\\ZipFile.cs",
+      "Line": 2419,
+      "Text": "archiveStorage wasnt originally intended for this use.",
+      "Context": "\t\t\t\tbaseStream_ = null;\r\n\t\t\t} else {\r\n\t\t\t\tif (archiveStorage_.UpdateMode == FileUpdateMode.Direct) {\r\n\t\t\t\t\t// TODO: archiveStorage wasnt originally intended for this use.\r\n\t\t\t\t\t// Need to revisit this to tidy up handling as archive storage currently doesnt \r\n\t\t\t\t\t// handle the original stream well.\r\n\t\t\t\t\t// The problem is when using an existing zip archive with an in memory archive storage.",
+      "StartLine": 2416,
+      "EndLine": 2422
+    },
+    {
+      "Id": 26,
+      "Type": "TODO",
+      "File": "BeatSaberModManager\\Dependencies\\ICSharpCode.SharpZipLib\\Zip\\ZipFile.cs",
+      "Line": 2547,
+      "Text": "Direct modifying of an entry will take some legwork.",
+      "Context": "\t\t\t\t\t\t\t\tbreak;\r\n\r\n\t\t\t\t\t\t\tcase UpdateCommand.Modify:\r\n\t\t\t\t\t\t\t\t// TODO: Direct modifying of an entry will take some legwork.\r\n\t\t\t\t\t\t\t\tModifyEntry(workFile, update);\r\n\t\t\t\t\t\t\t\tbreak;\r\n",
+      "StartLine": 2544,
+      "EndLine": 2550
+    },
+    {
+      "Id": 27,
+      "Type": "TODO",
+      "File": "BeatSaberModManager\\Dependencies\\ICSharpCode.SharpZipLib\\Zip\\ZipFile.cs",
+      "Line": 2987,
+      "Text": "Difficulty with Zip64 and SFX offset handling needs resolution - maths?",
+      "Context": "\t\t\t// Or are appended as a resource to an executable.\r\n\t\t\t// Zip files created by some archivers have the offsets altered to reflect the true offsets\r\n\t\t\t// and so dont require any adjustment here...\r\n\t\t\t// TODO: Difficulty with Zip64 and SFX offset handling needs resolution - maths?\r\n\t\t\tif (!isZip64 \u0026\u0026 (offsetOfCentralDir \u003C locatedEndOfCentralDir - (4 \u002B (long)centralDirSize))) {\r\n\t\t\t\toffsetOfFirstEntry = locatedEndOfCentralDir - (4 \u002B (long)centralDirSize \u002B offsetOfCentralDir);\r\n\t\t\t\tif (offsetOfFirstEntry \u003C= 0) {",
+      "StartLine": 2984,
+      "EndLine": 2990
+    },
+    {
+      "Id": 28,
+      "Type": "TODO",
+      "File": "BeatSaberModManager\\Dependencies\\ICSharpCode.SharpZipLib\\Zip\\ZipHelperStream.cs",
+      "Line": 166,
+      "Text": "ZipHelperStream.WriteLocalHeader is not yet used and needs checking for ZipFile and ZipOuptutStream usage",
+      "Context": "\t\t#endregion\r\n\r\n\t\t// Write the local file header\r\n\t\t// TODO: ZipHelperStream.WriteLocalHeader is not yet used and needs checking for ZipFile and ZipOuptutStream usage\r\n\t\tvoid WriteLocalHeader(ZipEntry entry, EntryPatchData patchData)\r\n\t\t{\r\n\t\t\tCompressionMethod method = entry.CompressionMethod;",
+      "StartLine": 163,
+      "EndLine": 169
+    },
+    {
+      "Id": 29,
+      "Type": "TODO",
+      "File": "BeatSaberModManager\\Dependencies\\ICSharpCode.SharpZipLib\\Zip\\ZipHelperStream.cs",
+      "Line": 274,
+      "Text": "This loop could be optimised for speed.",
+      "Context": "\r\n\t\t\tlong giveUpMarker = Math.Max(pos - maximumVariableData, 0);\r\n\r\n\t\t\t// TODO: This loop could be optimised for speed.\r\n\t\t\tdo {\r\n\t\t\t\tif (pos \u003C giveUpMarker) {\r\n\t\t\t\t\treturn -1;",
+      "StartLine": 271,
+      "EndLine": 277
+    },
+    {
+      "Id": 30,
+      "Type": "TODO",
+      "File": "BeatSaberModManager\\Dependencies\\ICSharpCode.SharpZipLib\\Zip\\ZipHelperStream.cs",
+      "Line": 338,
+      "Text": "ZipFile Multi disk handling not done",
+      "Context": "\r\n\t\t\tWriteLEInt(ZipConstants.EndOfCentralDirectorySignature);\r\n\r\n\t\t\t// TODO: ZipFile Multi disk handling not done\r\n\t\t\tWriteLEShort(0);                    // number of this disk\r\n\t\t\tWriteLEShort(0);                    // no of disk with start of central dir\r\n",
+      "StartLine": 335,
+      "EndLine": 341
+    },
+    {
+      "Id": 31,
+      "Type": "TODO",
+      "File": "BeatSaberModManager\\Dependencies\\ICSharpCode.SharpZipLib\\Zip\\ZipOutputStream.cs",
+      "Line": 100,
+      "Text": "Its not yet clear how to handle unicode comments here.",
+      "Context": "\t\t/// \u003C/exception\u003E\r\n\t\tpublic void SetComment(string comment)\r\n\t\t{\r\n\t\t\t// TODO: Its not yet clear how to handle unicode comments here.\r\n\t\t\tbyte[] commentBytes = ZipStrings.ConvertToArray(comment);\r\n\t\t\tif (commentBytes.Length \u003E 0xffff) {\r\n\t\t\t\tthrow new ArgumentOutOfRangeException(nameof(comment));",
+      "StartLine": 97,
+      "EndLine": 103
+    },
+    {
+      "Id": 32,
+      "Type": "TODO",
+      "File": "BeatSaberModManager\\Dependencies\\ICSharpCode.SharpZipLib\\Zip\\ZipOutputStream.cs",
+      "Line": 293,
+      "Text": "Refactor header writing.  Its done in several places.",
+      "Context": "\t\t\tWriteLeShort((byte)entry.CompressionMethodForHeader);\r\n\t\t\tWriteLeInt((int)entry.DosTime);\r\n\r\n\t\t\t// TODO: Refactor header writing.  Its done in several places.\r\n\t\t\tif (headerInfoAvailable) {\r\n\t\t\t\tWriteLeInt((int)entry.Crc);\r\n\t\t\t\tif (entry.LocalHeaderRequiresZip64) {",
+      "StartLine": 290,
+      "EndLine": 296
+    },
+    {
+      "Id": 33,
+      "Type": "TODO",
+      "File": "BeatSaberModManager\\Dependencies\\ICSharpCode.SharpZipLib\\Zip\\Compression\\Inflater.cs",
+      "Line": 782,
+      "Text": "This should be a long?",
+      "Context": "\t\t/// The number of bytes of the input which have not been processed.\r\n\t\t/// \u003C/returns\u003E\r\n\t\tpublic int RemainingInput {\r\n\t\t\t// TODO: This should be a long?\r\n\t\t\tget {\r\n\t\t\t\treturn input.AvailableBytes;\r\n\t\t\t}",
+      "StartLine": 779,
+      "EndLine": 785
+    }
+  ]
+}

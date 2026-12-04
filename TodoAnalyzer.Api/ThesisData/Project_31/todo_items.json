@@ -1,0 +1,135 @@
+{
+  "Project": "git-ecosystem/git-credential-manager",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "src\\Atlassian.Bitbucket\\BitbucketHostProvider.cs",
+      "Line": 408,
+      "Text": "ideally we\u0027d also check if the credentials have expired based on some local metadata",
+      "Context": "                return false;\r\n            }\r\n\r\n            // TODO: ideally we\u0027d also check if the credentials have expired based on some local metadata\r\n            // (once/if we get such metadata storage), and return false if they have.\r\n            // This would be more efficient than having to make REST API calls to check.\r\n            Uri remoteUri = request.GetRemoteUri();",
+      "StartLine": 405,
+      "EndLine": 411
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "src\\Core\\GenericHostProvider.cs",
+      "Line": 272,
+      "Text": "Determined user info from a webcall? ID token? Need OIDC support",
+      "Context": "\r\n        private async Task\u003CICredential\u003E GetOAuthAccessToken(Uri remoteUri, string userName, GenericOAuthConfig config)\r\n        {\r\n            // TODO: Determined user info from a webcall? ID token? Need OIDC support\r\n            string oauthUser = userName ?? config.DefaultUserName;\r\n\r\n            var client = new OAuth2Client(",
+      "StartLine": 269,
+      "EndLine": 275
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "src\\Core\\Git.cs",
+      "Line": 175,
+      "Text": "don\u0027t read in all the data at once; stream it",
+      "Context": "                git.StartInfo.RedirectStandardError = true;\r\n                git.Start();\r\n                // To avoid deadlocks, always read the output stream first and then wait\r\n                // TODO: don\u0027t read in all the data at once; stream it\r\n                string data = git.StandardOutput.ReadToEnd();\r\n                string stderr = git.StandardError.ReadToEnd();\r\n                git.WaitForExit();",
+      "StartLine": 172,
+      "EndLine": 178
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "src\\Core\\GitConfiguration.cs",
+      "Line": 501,
+      "Text": "don\u0027t read in all the data at once; stream it",
+      "Context": "            {\r\n                git.Start();\r\n                // To avoid deadlocks, always read the output stream first and then wait\r\n                // TODO: don\u0027t read in all the data at once; stream it\r\n                string data = git.StandardOutput.ReadToEnd();\r\n                git.WaitForExit();\r\n",
+      "StartLine": 498,
+      "EndLine": 504
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "src\\Core\\GitConfiguration.cs",
+      "Line": 586,
+      "Text": "don\u0027t read in all the data at once; stream it",
+      "Context": "            {\r\n                git.Start();\r\n                // To avoid deadlocks, always read the output stream first and then wait\r\n                // TODO: don\u0027t read in all the data at once; stream it\r\n                string data = git.StandardOutput.ReadToEnd();\r\n                git.WaitForExit();\r\n",
+      "StartLine": 583,
+      "EndLine": 589
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "src\\Core\\GitConfiguration.cs",
+      "Line": 723,
+      "Text": "don\u0027t read in all the data at once; stream it",
+      "Context": "            {\r\n                git.Start();\r\n                // To avoid deadlocks, always read the output stream first and then wait\r\n                // TODO: don\u0027t read in all the data at once; stream it\r\n                string data = git.StandardOutput.ReadToEnd();\r\n                git.WaitForExit();\r\n",
+      "StartLine": 720,
+      "EndLine": 726
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "src\\Core\\GitConfiguration.cs",
+      "Line": 769,
+      "Text": "don\u0027t read in all the data at once; stream it",
+      "Context": "            {\r\n                git.Start();\r\n                // To avoid deadlocks, always read the output stream first and then wait\r\n                // TODO: don\u0027t read in all the data at once; stream it\r\n                string data = git.StandardOutput.ReadToEnd();\r\n                git.WaitForExit();\r\n",
+      "StartLine": 766,
+      "EndLine": 772
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "src\\Atlassian.Bitbucket\\Cloud\\CloudConstants.cs",
+      "Line": 10,
+      "Text": "use the GCM client ID and secret once we have this approved.",
+      "Context": "        public const string BitbucketBaseUrlHost = \u0022bitbucket.org\u0022;\r\n        public static readonly Uri BitbucketApiUri = new Uri(\u0022https://api.bitbucket.org\u0022);\r\n\r\n        // TODO: use the GCM client ID and secret once we have this approved.\r\n        // Until then continue to use Sourcetree\u0027s values like GCM Windows.\r\n        //public const string OAuth2ClientId = \u0022b5AKdPfpgFdEGpKzPE\u0022;\r\n        //public const string OAuth2ClientSecret = \u00227NUP5qUtSR3SxdFK4xAGaU6PMNvNdE59\u0022;",
+      "StartLine": 7,
+      "EndLine": 13
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "src\\Core\\Diagnostics\\GitDiagnostic.cs",
+      "Line": 32,
+      "Text": "don\u0027t read in all the data at once; stream it",
+      "Context": "            ChildProcess configProc = Context.Git.CreateProcess(\u0022config --list --show-origin\u0022);\r\n            configProc.Start();\r\n            // To avoid deadlocks, always read the output stream first and then wait\r\n            // TODO: don\u0027t read in all the data at once; stream it\r\n            string gitConfig = configProc.StandardOutput.ReadToEnd().TrimEnd();\r\n            configProc.WaitForExit();\r\n            reporter.ReportInfo(\u0022Git configuration:\u0022);",
+      "StartLine": 29,
+      "EndLine": 35
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "src\\Core\\Authentication\\Entra\\EntraAuthentication.PublicClient.cs",
+      "Line": 131,
+      "Text": "show prompt in-proc",
+      "Context": "                throw new Exception(\u0022Missing or invalid interaction_mode in response\u0022);\r\n            }\r\n\r\n            // TODO: show prompt in-proc\r\n        }\r\n\r\n        // Show prompt in tty",
+      "StartLine": 128,
+      "EndLine": 134
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "src\\Core\\Authentication\\Entra\\EntraAuthentication.PublicClient.cs",
+      "Line": 722,
+      "Text": "check for desktop session once embedded web view is added back",
+      "Context": "    }\r\n\r\n    private bool IsEmbeddedWebViewAvailable() =\u003E\r\n        // TODO: check for desktop session once embedded web view is added back\r\n        // return Context.SessionManager.IsDesktopSession;\r\n        false;\r\n",
+      "StartLine": 719,
+      "EndLine": 725
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "src\\Core\\Interop\\MacOS\\MacOSFileSystem.cs",
+      "Line": 26,
+      "Text": "determine if file system is case-sensitive",
+      "Context": "            a = ResolveSymbolicLinks(a);\r\n            b = ResolveSymbolicLinks(b);\r\n\r\n            // TODO: determine if file system is case-sensitive\r\n            // By default HFS\u002B/APFS is NOT case-sensitive...\r\n            return StringComparer.OrdinalIgnoreCase.Equals(a, b);\r\n        }",
+      "StartLine": 23,
+      "EndLine": 29
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "src\\Core\\Interop\\Windows\\WindowsSystemPrompts.cs",
+      "Line": 27,
+      "Text": "make this a parameter?",
+      "Context": "            var credUiInfo = new CredUi.CredentialUiInfo\r\n            {\r\n                BannerArt = IntPtr.Zero,\r\n                CaptionText = \u0022Git Credential Manager\u0022, // TODO: make this a parameter?\r\n                Parent = _parentHwd,\r\n                MessageText = message,\r\n                Size = Marshal.SizeOf\u003CCredUi.CredentialUiInfo\u003E()",
+      "StartLine": 24,
+      "EndLine": 30
+    }
+  ]
+}

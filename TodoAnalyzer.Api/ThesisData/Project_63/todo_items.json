@@ -1,0 +1,115 @@
+{
+  "Project": "arimger/Unity-Editor-Toolbox",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "Assets\\Editor Toolbox\\Editor\\ToolboxEditorHierarchy.cs",
+      "Line": 112,
+      "Text": "draw label without prefix",
+      "Context": "        /// \u003C/summary\u003E\r\n        private static void DrawEmptyItemLabel(Rect rect, GameObject gameObject, string label)\r\n        {\r\n            //TODO: draw label without prefix\r\n        }\r\n\r\n        /// \u003Csummary\u003E",
+      "StartLine": 109,
+      "EndLine": 115
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "Assets\\Editor Toolbox\\Editor\\Drawers\\ToolboxDrawersManager.cs",
+      "Line": 10,
+      "Text": "",
+      "Context": "\r\nnamespace Toolbox.Editor.Drawers\r\n{\r\n    //TODO:\r\n    //1. dedicated class to initialize and hold drawer-related data\r\n    //2. dedicated class used for settings initialization\r\n    //3. separate logic for resettings active drawers",
+      "StartLine": 7,
+      "EndLine": 13
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "Assets\\Editor Toolbox\\Editor\\Drawers\\ToolboxDrawersManager.cs",
+      "Line": 462,
+      "Text": "move to utilities",
+      "Context": "\r\n        internal static bool ToolboxDrawersAllowed { get; set; }\r\n\r\n        //TODO: move to utilities\r\n        //NOTE: unfortunately there is no valid, non-reflection way to check if property has a custom native drawer\r\n        private static readonly MethodInfo getDrawerTypeForTypeMethod =\r\n            ReflectionUtility.GetEditorMethod(\u0022UnityEditor.ScriptAttributeUtility\u0022, \u0022GetDrawerTypeForType\u0022,",
+      "StartLine": 459,
+      "EndLine": 465
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "Assets\\Editor Toolbox\\Editor\\Drawers\\ToolboxPropertyHandler.cs",
+      "Line": 166,
+      "Text": "move these attributes to validation drawers",
+      "Context": "        {\r\n            //NOTE: setting tooltip and labels is valid only for parent or single properties\r\n            //it\u0027s a bit ugly but, it\u0027s the only semi-acceptable way to support built-in TooltipAttribute\r\n            //TODO: move these attributes to validation drawers\r\n            switch (attribute)\r\n            {\r\n                case TooltipAttribute a:",
+      "StartLine": 163,
+      "EndLine": 169
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "Assets\\Editor Toolbox\\Editor\\Drawers\\ToolboxPropertyHandler.cs",
+      "Line": 369,
+      "Text": "replace this method with validation attributes",
+      "Context": "            return ToolboxDrawersManager.GetConditionDrawer(conditionAttribute)?.OnGuiValidate(property, conditionAttribute) ?? PropertyCondition.Valid;\r\n        }\r\n\r\n        //TODO: replace this method with validation attributes\r\n        private void ProcessLabel(SerializedProperty property, GUIContent label)\r\n        {\r\n            if (labelProcessorAttribute == null)",
+      "StartLine": 366,
+      "EndLine": 372
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "Assets\\Editor Toolbox\\Editor\\Hierarchy\\HierarchyPropertyLabel.cs",
+      "Line": 10,
+      "Text": "refactor: replace labels with drawers (similar approach to the Inspector), possibility to define drawers and implement them using a dedicated base class \u0026 SerializeReference approach",
+      "Context": "\r\nnamespace Toolbox.Editor.Hierarchy\r\n{\r\n    //TODO: refactor: replace labels with drawers (similar approach to the Inspector), possibility to define drawers and implement them using a dedicated base class \u0026 SerializeReference approach\r\n\r\n    /// \u003Csummary\u003E\r\n    /// Base class for all custom, Hierarchy-related labels based on targeted \u003Csee cref=\u0022GameObject\u0022/\u003E.",
+      "StartLine": 7,
+      "EndLine": 13
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "Assets\\Editor Toolbox\\Editor\\Hierarchy\\HierarchyPropertyLabel.cs",
+      "Line": 182,
+      "Text": "properties to expose when switching to SerializedReference-based implementation:",
+      "Context": "\r\n        private class HierarchyScriptLabel : HierarchyPropertyLabel\r\n        {\r\n            //TODO: properties to expose when switching to SerializedReference-based implementation:\r\n            // - max components\r\n            // - how to render standard scripts without custom icons\r\n",
+      "StartLine": 179,
+      "EndLine": 185
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "Assets\\Editor Toolbox\\Editor\\Hierarchy\\HierarchyPropertyLabel.cs",
+      "Line": 332,
+      "Text": "properties to expose when switching to SerializedReference-based implementation:",
+      "Context": "\r\n        private class HierarchyTreeLinesLabel : HierarchyPropertyLabel, IDisposable\r\n        {\r\n            //TODO: properties to expose when switching to SerializedReference-based implementation:\r\n            // - color\r\n            // - isDashed\r\n            // - tickness",
+      "StartLine": 329,
+      "EndLine": 335
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "Assets\\Editor Toolbox\\Editor\\Management\\ToolboxManager.cs",
+      "Line": 161,
+      "Text": "instead of relying on validation events let\u0027s prepare appropriate initialize/deinitialize process for all sub-systems",
+      "Context": "            //try to get proper settings asset from the provided guid\r\n            if (Settings = AssetDatabase.LoadAssetAtPath\u003CToolboxEditorSettings\u003E(SettingsPath))\r\n            {\r\n                //TODO: instead of relying on validation events let\u0027s prepare appropriate initialize/deinitialize process for all sub-systems\r\n\r\n                //subscribe to all related events\r\n                Settings.OnHierarchySettingsChanged \u002B= ManageHierarchyCore;",
+      "StartLine": 158,
+      "EndLine": 164
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "Assets\\Editor Toolbox\\Editor\\Drawers\\Regular\\PresetAttributeDrawer.cs",
+      "Line": 138,
+      "Text": "handle this case",
+      "Context": "        {\r\n            var parentObject = property.GetDeclaringObject();\r\n            //NOTE: reflection won\u0027t work properly on nested structs because of boxing\r\n            //TODO: handle this case\r\n            return !parentObject.GetType().IsValueType;\r\n        }\r\n",
+      "StartLine": 135,
+      "EndLine": 141
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "Assets\\Editor Toolbox\\Editor\\Drawers\\Toolbox\\PropertyList\\ScrollableItemsAttributeDrawer.cs",
+      "Line": 73,
+      "Text": "apply custom styling for the drawer",
+      "Context": "\r\n        private static class Style\r\n        {\r\n            //TODO: apply custom styling for the drawer\r\n            internal static readonly GUIStyle scrollViewStyle = new GUIStyle(\u0022verticalScrollbar\u0022);\r\n            internal static readonly GUIStyle spaceLabelStyle = new GUIStyle(\u0022label\u0022)\r\n            {",
+      "StartLine": 70,
+      "EndLine": 76
+    }
+  ]
+}

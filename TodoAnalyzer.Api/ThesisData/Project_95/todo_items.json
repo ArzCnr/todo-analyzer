@@ -1,0 +1,115 @@
+{
+  "Project": "microsoft/VSSDK-Extensibility-Samples",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "ErrorList\\C#\\SpellChecker.cs",
+      "Line": 51,
+      "Text": "we should listen for the file changing its name (ITextDocument.FileActionOccurred)",
+      "Context": "            {\r\n                this.FilePath = document.FilePath;\r\n\r\n                // TODO we should listen for the file changing its name (ITextDocument.FileActionOccurred)\r\n            }\r\n\r\n            // turn on spell checking for the box we\u0027re using to do spell checking.",
+      "StartLine": 48,
+      "EndLine": 54
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "Todo_Classification\\C#\\Classifier.cs",
+      "Line": 26,
+      "Text": "tag classifier finds every instance of ToDoTag within a given span.",
+      "Context": "namespace ToDoGlyphFactory\r\n{\r\n    /// \u003Csummary\u003E\r\n    /// ToDo tag classifier finds every instance of ToDoTag within a given span.\r\n    /// \u003C/summary\u003E\r\n    class ToDoClassifier : IClassifier\r\n    {",
+      "StartLine": 23,
+      "EndLine": 29
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "Todo_Classification\\C#\\Classifier.cs",
+      "Line": 43,
+      "Text": "tags\u003C/param\u003E",
+      "Context": "        /// Get every ToDoTag instance within the given span. Generally, the span in \r\n        /// question is the displayed portion of the file currently open in the Editor\r\n        /// \u003C/summary\u003E\r\n        /// \u003Cparam name=\u0022span\u0022\u003EThe span of text that will be searched for ToDo tags\u003C/param\u003E\r\n        /// \u003Creturns\u003EA list of every relevant tag in the given span\u003C/returns\u003E\r\n        public IList\u003CClassificationSpan\u003E GetClassificationSpans(SnapshotSpan span)\r\n        {",
+      "StartLine": 40,
+      "EndLine": 46
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "Todo_Classification\\C#\\TodoTagger.cs",
+      "Line": 42,
+      "Text": "implement tagging",
+      "Context": "        /// \u003Creturns\u003EThe list of ToDoTag TagSpans.\u003C/returns\u003E\r\n        IEnumerable\u003CITagSpan\u003CToDoTag\u003E\u003E ITagger\u003CToDoTag\u003E.GetTags(NormalizedSnapshotSpanCollection spans)\r\n        {\r\n            //todo: implement tagging\r\n            foreach (SnapshotSpan curSpan in spans)\r\n            {\r\n                int loc = curSpan.GetText().ToLower().IndexOf(_searchText);",
+      "StartLine": 39,
+      "EndLine": 45
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "ArchivedSamples\\Options_Page\\C#\\OptionsPagePackage.cs",
+      "Line": 36,
+      "Text": "add initialization code here",
+      "Context": "        protected override void Initialize()\r\n        {\r\n            base.Initialize();\r\n            // TODO: add initialization code here\r\n        }\r\n    }\r\n}",
+      "StartLine": 33,
+      "EndLine": 39
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "ArchivedSamples\\Source_Code_Control_Provider\\C#\\DataStreamFromComStream.cs",
+      "Line": 225,
+      "Text": "Localize this.",
+      "Context": "\r\n                comStream.Write(b, (uint)count, out bytesWritten);\r\n                if (bytesWritten != count)\r\n                    throw new IOException(\u0022Didn\u0027t write enough bytes to IStream!\u0022);  // @TODO: Localize this.\r\n\r\n                if (index != 0)\r\n                {",
+      "StartLine": 222,
+      "EndLine": 228
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "ArchivedSamples\\Source_Code_Control_Provider\\C#\\SccProviderOptionsControl.cs",
+      "Line": 46,
+      "Text": "Add any initialization after the InitializeComponent call",
+      "Context": "\t\t\t// This call is required by the Windows.Forms Form Designer.\r\n\t\t\tInitializeComponent();\r\n\r\n\t\t\t// TODO: Add any initialization after the InitializeComponent call\r\n\t\t}\r\n\r\n\t\t/// \u003Csummary\u003E ",
+      "StartLine": 43,
+      "EndLine": 49
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "ArchivedSamples\\Source_Control_Provider_Status_Bar_Integration\\C#\\DataStreamFromComStream.cs",
+      "Line": 221,
+      "Text": "Localize this.",
+      "Context": "\r\n                comStream.Write(b, (uint)count, out bytesWritten);\r\n                if (bytesWritten != count)\r\n                    throw new IOException(\u0022Didn\u0027t write enough bytes to IStream!\u0022);  // @TODO: Localize this.\r\n\r\n                if (index != 0)\r\n                {",
+      "StartLine": 218,
+      "EndLine": 224
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "ArchivedSamples\\Source_Control_Provider_Status_Bar_Integration\\C#\\SccProviderOptionsControl.cs",
+      "Line": 43,
+      "Text": "Add any initialization after the InitializeComponent call",
+      "Context": "\t\t\t// This call is required by the Windows.Forms Form Designer.\r\n\t\t\tInitializeComponent();\r\n\r\n\t\t\t// TODO: Add any initialization after the InitializeComponent call\r\n\r\n\t\t}\r\n",
+      "StartLine": 40,
+      "EndLine": 46
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "Open_Folder_Extensibility\\C#\\VSIX\\PackageIds.cs",
+      "Line": 9,
+      "Text": ", look into why Command ID 0x100 creates an extra entry in the context menu based on the display name of the command.",
+      "Context": "    {\r\n        // Guids from VSCT file.\r\n        public static readonly Guid GuidVsPackageCmdSet = new Guid(\u00228F79B0C8-352F-4594-BDF1-793320C049CA\u0022);\r\n        public const int WordCountCmdId = 0x0101; // ToDo, look into why Command ID 0x100 creates an extra entry in the context menu based on the display name of the command.\r\n        public const int ToggleWordCountCmdId = 0x0102;\r\n\r\n        // Guid to associate file action factories.",
+      "StartLine": 6,
+      "EndLine": 12
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "Windows_Forms_Controls_Installer\\C#\\WinformsControlsInstaller\\WinformsControlsInstallerPackage.cs",
+      "Line": 63,
+      "Text": "add initialization code here",
+      "Context": "        protected override void Initialize()\r\n        {\r\n            base.Initialize();\r\n            // TODO: add initialization code here\r\n        }\r\n        #endregion\r\n",
+      "StartLine": 60,
+      "EndLine": 66
+    }
+  ]
+}

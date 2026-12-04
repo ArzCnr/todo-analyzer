@@ -1,0 +1,325 @@
+{
+  "Project": "RupertAvery/DiffusionToolkit",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "Diffusion.Database\\DataStore.Folder.cs",
+      "Line": 474,
+      "Text": "implement properly",
+      "Context": "\r\n            db.BeginTransaction();\r\n\r\n            // TODO: implement properly\r\n            //var whereClause = string.Join(\u0022 AND \u0022, watchedFolders.Select(f =\u003E $\u0022PATH NOT LIKE \u0027{f}\\\\%\u0027\u0022));\r\n\r\n            //var deletedIds = InsertIds(db, \u0022DeletedIds\u0022, whereClause);",
+      "StartLine": 471,
+      "EndLine": 477
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "Diffusion.Database\\DataStore.Folder.cs",
+      "Line": 514,
+      "Text": "Change to use folderIDs?",
+      "Context": "\r\n                var updatedIds = InsertIds(db, \u0022UpdatedIds\u0022, \u0022PATH LIKE @Path || \u0027\\\\%\u0027\u0022, new Dictionary\u003Cstring, object\u003E() { { \u0022@Path\u0022, path } });\r\n\r\n                // TODO: Change to use folderIDs?\r\n                var updateQuery = $\u0022UPDATE Image SET Path = @NewPath || SUBSTR(Path, length(@Path) \u002B 1) WHERE Id IN {updatedIds}\u0022;\r\n                var updateCommand = db.CreateCommand(updateQuery);\r\n                updateCommand.Bind(\u0022@Path\u0022, path);",
+      "StartLine": 511,
+      "EndLine": 517
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "Diffusion.Database\\DataStore.Search.cs",
+      "Line": 486,
+      "Text": "Try converting the prompt into a list of numbers (vocabulary), then perform hamming on the numbers instead of the whole prompt",
+      "Context": "                            .ToList();\r\n                    }\r\n\r\n                    // TODO: Try converting the prompt into a list of numbers (vocabulary), then perform hamming on the numbers instead of the whole prompt\r\n                    if (distance \u003E 0)\r\n                    {\r\n                        foreach (var result in allResults.Where(r =\u003E r.Prompt != null \u0026\u0026 r.Prompt.Length \u003E= prompt.Length))",
+      "StartLine": 483,
+      "EndLine": 489
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "Diffusion.Database\\DataStore.Search.cs",
+      "Line": 575,
+      "Text": "Try converting the prompt into a list of numbers (vocabulary), then perform hamming on the numbers instead of the whole prompt",
+      "Context": "                            .ToList();\r\n                    }\r\n\r\n                    // TODO: Try converting the prompt into a list of numbers (vocabulary), then perform hamming on the numbers instead of the whole prompt\r\n                    if (distance \u003E 0)\r\n                    {\r\n                        foreach (var result in allResults.Where(r =\u003E r.Prompt.Length \u003E= prompt.Length))",
+      "StartLine": 572,
+      "EndLine": 578
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "Diffusion.Database\\SQLite.cs",
+      "Line": 464,
+      "Text": "Doesn\u0027t call sqlite3_mprintf(\u0022%Q\u0022, u) because we\u0027re waiting on https://github.com/ericsink/SQLitePCL.raw/issues/153",
+      "Context": "        /// \u003Cparam name=\u0022unsafeString\u0022\u003EThe unsafe string to quote.\u003C/param\u003E\r\n        static string Quote(string unsafeString)\r\n        {\r\n            // TODO: Doesn\u0027t call sqlite3_mprintf(\u0022%Q\u0022, u) because we\u0027re waiting on https://github.com/ericsink/SQLitePCL.raw/issues/153\r\n            if (unsafeString == null)\r\n                return \u0022NULL\u0022;\r\n            var safe = unsafeString.Replace(\u0022\u0027\u0022, \u0022\u0027\u0027\u0022);",
+      "StartLine": 461,
+      "EndLine": 467
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "Diffusion.Database\\SQLite.cs",
+      "Line": 1520,
+      "Text": "This rollback failsafe should be localized to all throw sites.",
+      "Context": "                    {\r\n                        // It is recommended that applications respond to the errors listed below\r\n                        //    by explicitly issuing a ROLLBACK command.\r\n                        // TODO: This rollback failsafe should be localized to all throw sites.\r\n                        switch (sqlExp.Result)\r\n                        {\r\n                            case SQLite3.Result.IOError:",
+      "StartLine": 1517,
+      "EndLine": 1523
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "Diffusion.Database\\SQLite.cs",
+      "Line": 1574,
+      "Text": "This rollback failsafe should be localized to all throw sites.",
+      "Context": "                {\r\n                    // It is recommended that applications respond to the errors listed below\r\n                    //    by explicitly issuing a ROLLBACK command.\r\n                    // TODO: This rollback failsafe should be localized to all throw sites.\r\n                    switch (sqlExp.Result)\r\n                    {\r\n                        case SQLite3.Result.IOError:",
+      "StartLine": 1571,
+      "EndLine": 1577
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "Diffusion.Database\\SQLite.cs",
+      "Line": 1690,
+      "Text": "Mild race here, but inescapable without locking almost everywhere.",
+      "Context": "                int depth;\r\n                if (Int32.TryParse(savepoint.Substring(firstLen \u002B 1), out depth))\r\n                {\r\n                    // TODO: Mild race here, but inescapable without locking almost everywhere.\r\n                    if (0 \u003C= depth \u0026\u0026 depth \u003C _transactionDepth)\r\n                    {\r\n#if NETFX_CORE || USE_SQLITEPCL_RAW || NETCORE",
+      "StartLine": 1687,
+      "EndLine": 1693
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "Diffusion.Scanner\\Metadata.cs",
+      "Line": 27,
+      "Text": "Fix possible duplicate path",
+      "Context": "    public static List\u003Cstring\u003E GetDirectoryTextFileCache(string path)\r\n    {\r\n        var files = Dir.GetFiles(path, \u0022*.txt\u0022).ToList();\r\n        // TODO: Fix possible duplicate path\r\n        return DirectoryTextFileCache.AddOrUpdate(path, files, (a, b) =\u003E\r\n        {\r\n            return b.Concat(files).Distinct().ToList();",
+      "StartLine": 24,
+      "EndLine": 30
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "Diffusion.Toolkit\\MainWindow.xaml.Albums.cs",
+      "Line": 152,
+      "Text": "Detect whether we need to refresh?",
+      "Context": "\r\n                    UpdateImageAlbums();\r\n\r\n                    // TODO: Detect whether we need to refresh?\r\n                    _search.ReloadMatches(null);\r\n                }\r\n            });",
+      "StartLine": 149,
+      "EndLine": 155
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "Diffusion.Toolkit\\MainWindow.xaml.cs",
+      "Line": 137,
+      "Text": "Remove",
+      "Context": "\r\n                _model.Refresh = new RelayCommand\u003Cobject\u003E((o) =\u003E Refresh());\r\n\r\n                // TODO: Remove\r\n                _model.QuickCopy = new RelayCommand\u003Cobject\u003E((o) =\u003E\r\n                {\r\n                    var win = new QuickCopy();",
+      "StartLine": 134,
+      "EndLine": 140
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "Diffusion.Toolkit\\MainWindow.xaml.cs",
+      "Line": 196,
+      "Text": "Find a better eay that doesn\u0027t get called even when mouseover?",
+      "Context": "\r\n                string menuLanguage= null;\r\n\r\n                // TODO: Find a better eay that doesn\u0027t get called even when mouseover?\r\n                // Maybe only when the language has changed?\r\n                Menu.LayoutUpdated \u002B= (sender, args) =\u003E\r\n                {",
+      "StartLine": 193,
+      "EndLine": 199
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "Diffusion.Toolkit\\MainWindow.xaml.cs",
+      "Line": 354,
+      "Text": "better implementation for StartNavigation events",
+      "Context": "\r\n                _previewWindow.Owner = this;\r\n\r\n                // TODO: better implementation for StartNavigation events\r\n                _previewWindow.PreviewKeyUp \u002B= _search.ExtOnKeyUp;\r\n                _previewWindow.PreviewKeyDown \u002B= _search.ExtOnKeyDown;\r\n",
+      "StartLine": 351,
+      "EndLine": 357
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "Diffusion.Toolkit\\MainWindow.xaml.cs",
+      "Line": 564,
+      "Text": "Find a better place to put this:",
+      "Context": "            }\r\n\r\n\r\n            // TODO: Find a better place to put this:\r\n            // Set defaults for new version features\r\n\r\n",
+      "StartLine": 561,
+      "EndLine": 567
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "Diffusion.Toolkit\\MainWindow.xaml.cs",
+      "Line": 648,
+      "Text": "Get rid of globals",
+      "Context": "            _model.HideUnavailable = _settings.HideUnavailable;\r\n            _model.PermanentlyDelete = _settings.PermanentlyDelete;\r\n\r\n            // TODO: Get rid of globals\r\n            QueryBuilder.HideNSFW = _model.HideNSFW;\r\n            QueryBuilder.HideDeleted = _model.HideDeleted;\r\n            QueryBuilder.HideUnavailable = _model.HideUnavailable;",
+      "StartLine": 645,
+      "EndLine": 651
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "Diffusion.Toolkit\\MainWindow.xaml.cs",
+      "Line": 725,
+      "Text": "Fix",
+      "Context": "\r\n                    var isInPath = false;\r\n\r\n                    // TODO: Fix\r\n                    throw new NotImplementedException(\u0022Too Lazy to fix\u0022);\r\n\r\n                    // Check if the target path is in the list of selected diffusion folders",
+      "StartLine": 722,
+      "EndLine": 728
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "Diffusion.Toolkit\\MainWindow.xaml.Events.cs",
+      "Line": 111,
+      "Text": "Move these to the property changed handlers and trigger on setting change",
+      "Context": "            _settings.ThumbnailViewMode = thumbnailViewMode;\r\n        }\r\n\r\n        // TODO: Move these to the property changed handlers and trigger on setting change\r\n\r\n        private void ToggleHideNSFW()\r\n        {",
+      "StartLine": 108,
+      "EndLine": 114
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "Diffusion.Toolkit\\MainWindow.xaml.Models.cs",
+      "Line": 82,
+      "Text": "Fix",
+      "Context": "                return;\r\n            }\r\n\r\n            // TODO: Fix    \r\n            // TODO: Localize\r\n\r\n            var message = \u0022This will download Civitai model info.\\r\\n\\r\\n\u0022 \u002B \u0022Are you sure you want to continue?\u0022;",
+      "StartLine": 79,
+      "EndLine": 85
+    },
+    {
+      "Id": 19,
+      "Type": "TODO",
+      "File": "Diffusion.Toolkit\\MainWindow.xaml.Models.cs",
+      "Line": 83,
+      "Text": "Localize",
+      "Context": "            }\r\n\r\n            // TODO: Fix    \r\n            // TODO: Localize\r\n\r\n            var message = \u0022This will download Civitai model info.\\r\\n\\r\\n\u0022 \u002B \u0022Are you sure you want to continue?\u0022;\r\n",
+      "StartLine": 80,
+      "EndLine": 86
+    },
+    {
+      "Id": 20,
+      "Type": "TODO",
+      "File": "Diffusion.Toolkit\\MainWindow.xaml.Scanning.cs",
+      "Line": 157,
+      "Text": "When will this be called?",
+      "Context": "\r\n        \r\n\r\n        // TODO: When will this be called?\r\n        private async void CleanExcludedPaths()\r\n        {\r\n            var message = \u0022This will remove any remaining images in excluded folders from the database. The images on disk will not be deleted.\\r\\n\\r\\n\u0022 \u002B",
+      "StartLine": 154,
+      "EndLine": 160
+    },
+    {
+      "Id": 21,
+      "Type": "TODO",
+      "File": "Diffusion.Toolkit\\MainWindow.xaml.Tags.cs",
+      "Line": 132,
+      "Text": "Detect whether we need to refresh?",
+      "Context": "\r\n                    LoadTags();\r\n\r\n                    // TODO: Detect whether we need to refresh?\r\n                    _search.ReloadMatches(null);\r\n                }\r\n            });",
+      "StartLine": 129,
+      "EndLine": 135
+    },
+    {
+      "Id": 22,
+      "Type": "TODO",
+      "File": "Diffusion.Toolkit\\Controls\\ThumbnailView.xaml.cs",
+      "Line": 822,
+      "Text": "Randomly hangs?",
+      "Context": "                    dataObject.SetData(DataFormats.FileDrop, items.Select(t =\u003E t.Path).ToArray());\r\n                    dataObject.SetData(DragAndDrop.DragFiles, items.ToArray());\r\n\r\n                    // TODO : Randomly hangs?\r\n                    DragDrop.DoDragDrop(source, dataObject, DragDropEffects.Move | DragDropEffects.Copy);\r\n                    _dragStarted = false;\r\n                    e.Handled = true;",
+      "StartLine": 819,
+      "EndLine": 825
+    },
+    {
+      "Id": 23,
+      "Type": "TODO",
+      "File": "Diffusion.Toolkit\\Models\\MainModel.cs",
+      "Line": 747,
+      "Text": "Consolidate these",
+      "Context": "        set =\u003E SetField(ref field, value);\r\n    }\r\n\r\n    // TODO: Consolidate these\r\n    public ImageEntry SelectedImageEntry\r\n    {\r\n        get;",
+      "StartLine": 744,
+      "EndLine": 750
+    },
+    {
+      "Id": 24,
+      "Type": "TODO",
+      "File": "Diffusion.Toolkit\\Models\\SearchModel.cs",
+      "Line": 365,
+      "Text": "merge this into above",
+      "Context": "    }\r\n\r\n\r\n    // TODO: merge this into above\r\n    public string FolderPath\r\n    {\r\n        get;",
+      "StartLine": 362,
+      "EndLine": 368
+    },
+    {
+      "Id": 25,
+      "Type": "TODO",
+      "File": "Diffusion.Toolkit\\Pages\\Search.xaml.cs",
+      "Line": 1320,
+      "Text": "Better way to determine if root folders view",
+      "Context": "\r\n            var foldersEntries = new List\u003CImageEntry\u003E();\r\n\r\n            // TODO: Better way to determine if root folders view\r\n\r\n            if (QueryOptions.Folder == null)\r\n            {",
+      "StartLine": 1317,
+      "EndLine": 1323
+    },
+    {
+      "Id": 26,
+      "Type": "TODO",
+      "File": "Diffusion.Toolkit\\Pages\\Search.xaml.cs",
+      "Line": 1585,
+      "Text": "What happens when we switch from a folder to an image?",
+      "Context": "                    var dest = _model.Images[offset \u002B i];\r\n                    var src = imageEntries[i];\r\n\r\n                    // TODO: What happens when we switch from a folder to an image?\r\n                    // \r\n\r\n                    dest.PropertyChanged -= ImageEntry_OnPropertyChanged;",
+      "StartLine": 1582,
+      "EndLine": 1588
+    },
+    {
+      "Id": 27,
+      "Type": "TODO",
+      "File": "Diffusion.Toolkit\\Pages\\Search.xaml.Folders.cs",
+      "Line": 52,
+      "Text": "implement autocomplete",
+      "Context": "                ((TextBox)sender).SelectionLength = 0;\r\n\r\n            }\r\n            // TODO: implement autocomplete\r\n            //else if(e.Key is \u003E= Key.A and \u003C= Key.Z or \u003E= Key.D0 and \u003C= Key.D9)\r\n            //{\r\n            //    var textbox = (TextBox)sender;",
+      "StartLine": 49,
+      "EndLine": 55
+    },
+    {
+      "Id": 28,
+      "Type": "TODO",
+      "File": "Diffusion.Toolkit\\Services\\FileService.cs",
+      "Line": 98,
+      "Text": "Why delete twice?",
+      "Context": "                var fileName = Path.GetFileNameWithoutExtension(imagePath.Path);\r\n                var textFilePath = Path.Join(dir, $\u0022{fileName}.txt\u0022);\r\n\r\n                // TODO: Why delete twice?\r\n                //ServiceLocator.FileService.Delete(imagePath.Path);\r\n\r\n                if (File.Exists(textFilePath))",
+      "StartLine": 95,
+      "EndLine": 101
+    },
+    {
+      "Id": 29,
+      "Type": "TODO",
+      "File": "Diffusion.Toolkit\\Services\\FolderService.cs",
+      "Line": 598,
+      "Text": "prevent updating of state and MainModel.Folders if no visual update is required",
+      "Context": "        {\r\n            var subFolders = ServiceLocator.FolderService.GetSubFolders(targetFolder).ToList();\r\n\r\n            // TODO: prevent updating of state and MainModel.Folders if no visual update is required\r\n\r\n            ServiceLocator.Dispatcher.Invoke(() =\u003E\r\n            {",
+      "StartLine": 595,
+      "EndLine": 601
+    },
+    {
+      "Id": 30,
+      "Type": "TODO",
+      "File": "Diffusion.Toolkit\\Services\\FolderService.cs",
+      "Line": 797,
+      "Text": "BUggy when a folder is copied in",
+      "Context": "                    if (!IsExcludedOrArchived(e.FullPath))\r\n                    {\r\n                        //var parent = Path.GetDirectoryName(e.FullPath);\r\n                        ////TODO: BUggy when a folder is copied in\r\n                        //UpdateFolderChildrenByPath(parent);\r\n\r\n                        //ServiceLocator.ProgressService.StartTask().ContinueWith(t =\u003E",
+      "StartLine": 794,
+      "EndLine": 800
+    },
+    {
+      "Id": 31,
+      "Type": "TODO",
+      "File": "Diffusion.Toolkit\\Services\\FolderService.cs",
+      "Line": 938,
+      "Text": "what about RemoveFolderDialog?",
+      "Context": "            }\r\n        }\r\n\r\n        //TODO: what about RemoveFolderDialog?\r\n\r\n        public async Task\u003Cbool\u003E ShowDeleteFolderDialog(List\u003CFolderViewModel\u003E selectedFolders)\r\n        {",
+      "StartLine": 935,
+      "EndLine": 941
+    },
+    {
+      "Id": 32,
+      "Type": "TODO",
+      "File": "Diffusion.Toolkit\\Services\\FolderService.cs",
+      "Line": 1213,
+      "Text": "Check that destinationPath is under a watched folder",
+      "Context": "\r\n        //private async Task\u003Cbool\u003E MovePath(SQLiteConnection db, string sourcePath, string destinationPath)\r\n        //{\r\n        //    //TODO: Check that destinationPath is under a watched folder\r\n        //    var moved = 0;\r\n\r\n        //    if (await ServiceLocator.ProgressService.TryStartTask())",
+      "StartLine": 1210,
+      "EndLine": 1216
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "Project": "NModbus/NModbus",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "NModbus.IntegrationTests\\IntegrationTestBase.cs",
+      "Line": 81,
+      "Text": "Add way more tests",
+      "Context": "            });\r\n        }\r\n\r\n        //TODO: Add way more tests\r\n\r\n        protected async Task TestAsync(Func\u003CIntegrationTestContext, Task\u003E test)\r\n        {",
+      "StartLine": 78,
+      "EndLine": 84
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "Samples\\Program.cs",
+      "Line": 538,
+      "Text": "",
+      "Context": "        /// \u003C/summary\u003E\r\n        public static void StartModbusSerialUsbAsciiSlave()\r\n        {\r\n            // TODO\r\n        }\r\n\r\n        /// \u003Csummary\u003E",
+      "StartLine": 535,
+      "EndLine": 541
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "Samples\\Program.cs",
+      "Line": 546,
+      "Text": "",
+      "Context": "        /// \u003C/summary\u003E\r\n        public static void StartModbusSerialUsbRtuSlave()\r\n        {\r\n            // TODO\r\n        }\r\n\r\n        /// \u003Csummary\u003E",
+      "StartLine": 543,
+      "EndLine": 549
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "NModbus\\Device\\ModbusMasterTcpConnection.cs",
+      "Line": 106,
+      "Text": "Determine if this is appropriate",
+      "Context": "            \r\n                   if (slave != null)\r\n                   {\r\n                       //TODO: Determine if this is appropriate\r\n            \r\n                       // perform action and build response\r\n                       IModbusMessage response = slave.ApplyRequest(request);",
+      "StartLine": 103,
+      "EndLine": 109
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "NModbus\\Device\\ModbusTcpSlaveNetwork.cs",
+      "Line": 115,
+      "Text": "add state {stopped, listening} and check it before starting",
+      "Context": "        public override async Task ListenAsync(CancellationToken cancellationToken = new CancellationToken())\r\n        {\r\n            Logger.Information(\u0022Start Modbus Tcp Server.\u0022);\r\n            // TODO: add state {stopped, listening} and check it before starting\r\n            Server.Start();\r\n            // Cancellation code based on https://stackoverflow.com/a/47049129/11066760\r\n            using (cancellationToken.Register(() =\u003E Server.Stop()))",
+      "StartLine": 112,
+      "EndLine": 118
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "NModbus\\Message\\ReadWriteMultipleRegistersRequest.cs",
+      "Line": 37,
+      "Text": "ugly hack for all ModbusSerialTransport-inheritances (ModbusIpTransport would not need this, as it implements complete different BuildMessageFrame)",
+      "Context": "                startWriteAddress,\r\n                writeData);\r\n\r\n            // TODO: ugly hack for all ModbusSerialTransport-inheritances (ModbusIpTransport would not need this, as it implements complete different BuildMessageFrame)\r\n\r\n            // fake ByteCount, Data can hold only even number of bytes\r\n            ByteCount = (ProtocolDataUnit[1]);",
+      "StartLine": 34,
+      "EndLine": 40
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "NModbus\\Message\\ReadWriteMultipleRegistersRequest.cs",
+      "Line": 115,
+      "Text": "ugly hack for all ModbusSerialTransport-inheritances (ModbusIpTransport would not need this, as it implements complete different BuildMessageFrame)",
+      "Context": "            _readRequest = ModbusMessageFactory.CreateModbusMessage\u003CReadHoldingInputRegistersRequest\u003E(readFrame);\r\n            _writeRequest = ModbusMessageFactory.CreateModbusMessage\u003CWriteMultipleRegistersRequest\u003E(writeFrame);\r\n\r\n            // TODO: ugly hack for all ModbusSerialTransport-inheritances (ModbusIpTransport would not need this, as it implements complete different BuildMessageFrame)\r\n\r\n            // fake ByteCount, Data can hold only even number of bytes\r\n            ByteCount = (ProtocolDataUnit[1]);",
+      "StartLine": 112,
+      "EndLine": 118
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "NModbus.UnitTests\\IO\\ModbusTransportFixture.cs",
+      "Line": 281,
+      "Text": "uncomment test below and rewrite with Moq",
+      "Context": "            mock.VerifyAll();\r\n        }\r\n\r\n        // TODO: uncomment test below and rewrite with Moq\r\n\r\n        ////[Theory]\r\n        ////[InlineData(typeof(TimeoutException))]",
+      "StartLine": 278,
+      "EndLine": 284
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "NModbus.UnitTests\\Message\\ModbusMessageFactoryFixture.cs",
+      "Line": 239,
+      "Text": "Bring this test back from the dead.",
+      "Context": "                { 17, ModbusFunctionCodes.WriteMultipleCoils, 0, 19, 0 }));\r\n        }\r\n\r\n        //TODO: Bring this test back from the dead.\r\n        //[Fact]\r\n        //public void CreateModbusMessageReadWriteMultipleRegistersRequest()\r\n        //{",
+      "StartLine": 236,
+      "EndLine": 242
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "NModbus\\Extensions\\Functions\\RegisterFunctions.cs",
+      "Line": 178,
+      "Text": ":Convert to function pass in everything it needs",
+      "Context": "      return registers;\r\n    }\r\n\r\n    private static byte[][] ConvertRegistersToValues(ushort[] registers, int registerMultiplier) //TODO::Convert to function pass in everything it needs\r\n    {\r\n      if ((registers.Length % registerMultiplier) != 0)\r\n      {",
+      "StartLine": 175,
+      "EndLine": 181
+    }
+  ]
+}

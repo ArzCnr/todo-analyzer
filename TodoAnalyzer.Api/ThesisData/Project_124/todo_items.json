@@ -1,0 +1,235 @@
+{
+  "Project": "icsharpcode/WpfDesigner",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "WpfDesign\\Project\\Metadata.cs",
+      "Line": 48,
+      "Text": "do we really want to store these values in a static dictionary?",
+      "Context": "\t\t\treturn p.OwnerType.FullName \u002B \u0022.\u0022 \u002B p.Name;\r\n\t\t}\r\n\r\n\t\t// TODO: do we really want to store these values in a static dictionary?\r\n\t\t// Why not per-design context (as a service?)\r\n\t\tstatic Dictionary\u003CType, List\u003Cobject\u003E\u003E standardValues = new Dictionary\u003CType, List\u003Cobject\u003E\u003E();\r\n\t\tstatic Dictionary\u003CDependencyProperty, object[]\u003E standardValuesForDependencyPropertys = new Dictionary\u003CDependencyProperty, object[]\u003E();",
+      "StartLine": 45,
+      "EndLine": 51
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "WpfDesign.Designer\\Project\\DesignSurface.cs",
+      "Line": 285,
+      "Text": "Do not select layout root",
+      "Context": "\t\t\treturn DesignContext != null;\r\n\t\t}\r\n\r\n\t\t//TODO: Do not select layout root\r\n\t\tpublic void SelectAll()\r\n\t\t{\r\n\t\t\tvar items = Descendants(DesignContext.RootItem).Where(item =\u003E ModelTools.CanSelectComponent(item)).ToArray();",
+      "StartLine": 282,
+      "EndLine": 288
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "WpfDesign.Designer\\Project\\DesignSurface.cs",
+      "Line": 297,
+      "Text": "Share with Outline / PlacementBehavior",
+      "Context": "\t\t\tDesignContext.Services.Selection.SetSelectedComponents(null);\r\n\t\t}\r\n\r\n\t\t//TODO: Share with Outline / PlacementBehavior\r\n\t\tpublic static IEnumerable\u003CDesignItem\u003E DescendantsAndSelf(DesignItem item)\r\n\t\t{\r\n\t\t\tyield return item;",
+      "StartLine": 294,
+      "EndLine": 300
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "WpfDesign.XamlDom\\Project\\MarkupExtensionParser.cs",
+      "Line": 317,
+      "Text": "",
+      "Context": "\t\t\t\t\tctorParams[i] = XamlParser.CreateObjectFromAttributeText(positionalArgs[i], paramType, parent);\r\n\t\t\t\t}\r\n\t\t\t\tinstance = ctor.Invoke(ctorParams);\r\n\t\t\t\t//TODO\r\n\t\t\t\t//XamlObject.ConstructorArgsProperty - args collection\r\n\t\t\t\t//Reinvoke ctor when needed\r\n\t\t\t}",
+      "StartLine": 314,
+      "EndLine": 320
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "WpfDesign.XamlDom\\Project\\XamlDocument.cs",
+      "Line": 246,
+      "Text": "this is a hacky fix, because Brush Editor doesn\u0027t",
+      "Context": "\r\n\t\t\tif (hasStringConverter \u0026\u0026 (XamlObject.GetContentPropertyName(elementType) != null || IsNativeType(instance))) {\r\n\t\t\t\txml.InnerText = c.ConvertToInvariantString(instance);\r\n\t\t\t} else if (instance is Brush \u0026\u0026 forProperty != null) {  // TODO: this is a hacky fix, because Brush Editor doesn\u0027t\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t// edit Design Items and so we have no XML, only the Brush \r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t// object and we need to parse the Brush to XAML!\r\n\t\t\t\tvar s = new MemoryStream();",
+      "StartLine": 243,
+      "EndLine": 249
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "WpfDesign.XamlDom\\Project\\XamlObject.cs",
+      "Line": 250,
+      "Text": "PropertyValue still there",
+      "Context": "\t\t\t\t\telement.ParentNode.RemoveChild(element);\r\n\t\t\t\t}\r\n\t\t\t}\r\n\t\t\t//TODO: PropertyValue still there\r\n\t\t\t//UpdateMarkupExtensionChain();\r\n\t\t}\r\n",
+      "StartLine": 247,
+      "EndLine": 253
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "WpfDesign.XamlDom\\Project\\XamlObject.cs",
+      "Line": 254,
+      "Text": "reseting path property for binding doesn\u0027t work in XamlProperty",
+      "Context": "\t\t\t//UpdateMarkupExtensionChain();\r\n\t\t}\r\n\r\n\t\t//TODO: reseting path property for binding doesn\u0027t work in XamlProperty\r\n\t\t//use CanResetValue()\r\n\t\tinternal void OnPropertyChanged(XamlProperty property)\r\n\t\t{",
+      "StartLine": 251,
+      "EndLine": 257
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "WpfDesign.XamlDom\\Project\\XamlObject.cs",
+      "Line": 667,
+      "Text": "XamlObject.Clone()",
+      "Context": "\t\t{\r\n\t\t\tvar target = XamlObject.Instance as BindingBase;\r\n\t\t\tDebug.Assert(target != null);\r\n\t\t\t//TODO: XamlObject.Clone()\r\n\t\t\tvar b = CopyBinding(target);\r\n\t\t\treturn b.ProvideValue(XamlObject.ServiceProvider);\r\n\t\t}",
+      "StartLine": 664,
+      "EndLine": 670
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "SimpleSample\\Arrow\\Extensions\\ArrowLineExtension.cs",
+      "Line": 102,
+      "Text": "Remove all hide/show extensions from here.",
+      "Context": "\t\t#region eventhandlers\r\n\r\n\r\n\t\t// TODO : Remove all hide/show extensions from here.\r\n\t\tprotected virtual void drag_Started(DragListener drag)\r\n\t\t{\r\n\t\t\tArrowLine al = ExtendedItem.View as ArrowLine;",
+      "StartLine": 99,
+      "EndLine": 105
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "WpfDesign.Designer\\Project\\Extensions\\GridPlacementSupport.cs",
+      "Line": 282,
+      "Text": "combine the width of the deleted column with the previous column",
+      "Context": "\t\t\tbase.LeaveContainer(operation);\r\n\t\t\tforeach (PlacementInformation info in operation.PlacedItems) {\r\n\t\t\t\tif (info.Item.ComponentType == typeof(ColumnDefinition)) {\r\n\t\t\t\t\t// TODO: combine the width of the deleted column with the previous column\r\n\t\t\t\t\tthis.ExtendedItem.Properties[\u0022ColumnDefinitions\u0022].CollectionElements.Remove(info.Item);\r\n\t\t\t\t} else if (info.Item.ComponentType == typeof(RowDefinition)) {\r\n\t\t\t\t\tthis.ExtendedItem.Properties[\u0022RowDefinitions\u0022].CollectionElements.Remove(info.Item);",
+      "StartLine": 279,
+      "EndLine": 285
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "WpfDesign.Designer\\Project\\Extensions\\LineHandlerExtension.cs",
+      "Line": 101,
+      "Text": "Remove all hide/show extensions from here.",
+      "Context": "\t\t#region eventhandlers\r\n\r\n\r\n\t\t// TODO : Remove all hide/show extensions from here.\r\n\t\tprotected virtual void drag_Started(DragListener drag)\r\n\t\t{\r\n\t\t\tLine al = ExtendedItem.View as Line;",
+      "StartLine": 98,
+      "EndLine": 104
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "WpfDesign.Designer\\Project\\Extensions\\PathHandlerExtension.cs",
+      "Line": 274,
+      "Text": "",
+      "Context": "\t\t\t\t\tpathFigure.Segments.Insert(idx\u002B2, p2);\r\n\t\t\t\t\tidx\u002B\u002B;\r\n\t\t\t\t} else if (pathSegment is PolyBezierSegment) {\r\n\t\t\t\t\t//TODO\r\n\t\t\t\t} else if (pathSegment is PolyQuadraticBezierSegment) {\r\n\t\t\t\t\t//TODO\r\n\t\t\t\t}",
+      "StartLine": 271,
+      "EndLine": 277
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "WpfDesign.Designer\\Project\\Extensions\\PathHandlerExtension.cs",
+      "Line": 276,
+      "Text": "",
+      "Context": "\t\t\t\t} else if (pathSegment is PolyBezierSegment) {\r\n\t\t\t\t\t//TODO\r\n\t\t\t\t} else if (pathSegment is PolyQuadraticBezierSegment) {\r\n\t\t\t\t\t//TODO\r\n\t\t\t\t}\r\n\r\n\t\t\t\tpathFigure.Segments.RemoveAt(idx);",
+      "StartLine": 273,
+      "EndLine": 279
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "WpfDesign.Designer\\Project\\Extensions\\PathHandlerExtension.cs",
+      "Line": 371,
+      "Text": "Remove all hide/show extensions from here.",
+      "Context": "\t\t\t}\r\n\t\t}\r\n\r\n\t\t// TODO : Remove all hide/show extensions from here.\r\n\t\tprotected void drag_Started(DragListener drag)\r\n\t\t{\r\n\t\t\t//get current thumb",
+      "StartLine": 368,
+      "EndLine": 374
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "WpfDesign.Designer\\Project\\Extensions\\PolyLineHandlerExtension.cs",
+      "Line": 131,
+      "Text": "Remove all hide/show extensions from here.",
+      "Context": "\t\t\t}\r\n\t\t}\r\n\r\n\t\t// TODO : Remove all hide/show extensions from here.\r\n\t\tprotected void drag_Started(DragListener drag)\r\n\t\t{\r\n\t\t\t//get current thumb",
+      "StartLine": 128,
+      "EndLine": 134
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "WpfDesign.Designer\\Project\\Extensions\\ResizeThumbExtension.cs",
+      "Line": 118,
+      "Text": "Remove all hide/show extensions from here.",
+      "Context": "\r\n\t\tSize oldSize;\r\n\t\t\r\n\t\t// TODO : Remove all hide/show extensions from here.\r\n\t\tvoid drag_Started(DragListener drag)\r\n\t\t{\r\n\t\t\t/* Abort editing Text if it was editing, because it interferes with the undo stack. */",
+      "StartLine": 115,
+      "EndLine": 121
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "WpfDesign.Designer\\Project\\Extensions\\SnaplinePlacementBehavior.cs",
+      "Line": 462,
+      "Text": "GlyphRun must be used",
+      "Context": "\t\t\tsurface.Children.Add(line2);\r\n\t\t}\r\n\t\t\r\n\t\t//TODO: GlyphRun must be used\r\n\t\tstatic double? GetBaseline(UIElement element) {\r\n\t\t\tvar textBox = element as TextBox;\r\n\t\t\tif (textBox != null) {",
+      "StartLine": 459,
+      "EndLine": 465
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "WpfDesign.Designer\\Project\\OutlineView\\DragTreeView.cs",
+      "Line": 335,
+      "Text": "",
+      "Context": "\t\t\tif (!dropCopy) {\r\n\t\t\t\tforeach (var item in Selection.ToArray()) {\r\n\t\t\t\t\tvar parent = ItemsControl.ItemsControlFromItemContainer(item) as DragTreeViewItem;\r\n\t\t\t\t\t//TODO\r\n\t\t\t\t\tif (parent != null) {\r\n\t\t\t\t\t\tRemove(parent, item);\r\n\t\t\t\t\t}",
+      "StartLine": 332,
+      "EndLine": 338
+    },
+    {
+      "Id": 19,
+      "Type": "TODO",
+      "File": "WpfDesign.Designer\\Project\\OutlineView\\OutlineNodeBase.cs",
+      "Line": 77,
+      "Text": "",
+      "Context": "\t\t\t\t_isDesignTimeLocked = true;\r\n\t\t\t}\r\n\r\n\t\t\t//TODO\r\n\r\n\t\t\tDesignItem.NameChanged \u002B= new EventHandler(DesignItem_NameChanged);\r\n",
+      "StartLine": 74,
+      "EndLine": 80
+    },
+    {
+      "Id": 20,
+      "Type": "TODO",
+      "File": "WpfDesign.Designer\\Project\\Services\\CreateComponentTool.cs",
+      "Line": 98,
+      "Text": "dropLayer in designPanel",
+      "Context": "\r\n\t\t\t\tif (moveLogic == null) {\r\n\t\t\t\t\tif (e.Data.GetData(this.GetType()) != this) return;\r\n\t\t\t\t\t// TODO: dropLayer in designPanel\r\n\t\t\t\t\tdesignPanel.IsAdornerLayerHitTestVisible = false;\r\n\t\t\t\t\tDesignPanelHitTestResult result = designPanel.HitTest(p, false, true, HitTestType.Default);\r\n\t\t\t\t\t",
+      "StartLine": 95,
+      "EndLine": 101
+    },
+    {
+      "Id": 21,
+      "Type": "TODO",
+      "File": "WpfDesign.Designer\\Project\\Xaml\\XamlComponentService.cs",
+      "Line": 63,
+      "Text": "this must not be a dictionary because there\u0027s no way to unregister components",
+      "Context": "\t\t\r\n\t\tpublic event EventHandler\u003CDesignItemEventArgs\u003E ComponentRemoved;\r\n\t\t\r\n\t\t// TODO: this must not be a dictionary because there\u0027s no way to unregister components\r\n\t\t// however, this isn\u0027t critical because our design items will stay alive for the lifetime of the\r\n\t\t// designer anyway if we don\u0027t limit the Undo stack.\r\n\t\tDictionary\u003Cobject, XamlDesignItem\u003E _sites = new Dictionary\u003Cobject, XamlDesignItem\u003E(IdentityEqualityComparer.Instance);",
+      "StartLine": 60,
+      "EndLine": 66
+    },
+    {
+      "Id": 22,
+      "Type": "TODO",
+      "File": "WpfDesign.Designer\\Tests\\Designer\\SetPropertyTests.cs",
+      "Line": 46,
+      "Text": "maybe we should support positional arguments from ctors as well =\u003E {StaticResource MyBrush}?",
+      "Context": "\t\t\tDesignItem button = CreateCanvasContext(@\u0022\u003CButton Width=\u0027100\u0027 Height=\u0027200\u0027/\u003E\u0022);\r\n\t\t\tbutton.Properties.GetProperty(\u0022Content\u0022).SetValue(new StaticResourceExtension());\r\n\t\t\tbutton.Properties.GetProperty(\u0022Content\u0022).Value.Properties[\u0022ResourceKey\u0022].SetValue(\u0022MyBrush\u0022);\r\n\t\t\t// TODO : maybe we should support positional arguments from ctors as well =\u003E {StaticResource MyBrush}?\r\n\t\t\tAssertCanvasDesignerOutput(\u0022\u003CButton Width=\\\u0022100\\\u0022 Height=\\\u0022200\\\u0022 Content=\\\u0022{StaticResource MyBrush}\\\u0022 /\u003E\u0022, button.Context);\r\n\t\t}\r\n\t\t",
+      "StartLine": 43,
+      "EndLine": 49
+    },
+    {
+      "Id": 23,
+      "Type": "TODO",
+      "File": "WpfDesign.Designer\\Tests\\XamlDom\\ExampleService.cs",
+      "Line": 67,
+      "Text": "add this test, check for correct setting of NameScope",
+      "Context": "\t\tprotected override void OnPropertyChanged(DependencyPropertyChangedEventArgs e)\r\n\t\t{\r\n\t\t\tbase.OnPropertyChanged(e);\r\n\t\t\t// TODO: add this test, check for correct setting of NameScope\r\n\t\t\t//TestHelperLog.Log(\u0022ExampleDependencyObject.OnPropertyChanged \u0022 \u002B e.Property.Name);\r\n\t\t}\r\n\t\t",
+      "StartLine": 64,
+      "EndLine": 70
+    }
+  ]
+}

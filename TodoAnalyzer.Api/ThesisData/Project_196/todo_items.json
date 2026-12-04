@@ -1,0 +1,145 @@
+{
+  "Project": "Lunat1q/Catchem-PoGo",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "Source\\PoGo.PokeMobBot.Logic\\Common\\Translations.cs",
+      "Line": 846,
+      "Text": "make json to fill default values as it won\u0027t do it now",
+      "Context": "                try\r\n                {\r\n                    translations = JsonConvert.DeserializeObject\u003CTranslation\u003E(input, jsonSettings);\r\n                    //TODO make json to fill default values as it won\u0027t do it now\r\n\r\n                    var defaultTranslation = new Translation();\r\n",
+      "StartLine": 843,
+      "EndLine": 849
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "Source\\PoGo.PokeMobBot.Logic\\PoGoUtils\\PokemonMoveInfo.cs",
+      "Line": 574,
+      "Text": "moveset dps calculations or other rankings",
+      "Context": "{GetMoveSetCombinationIndex(PokemonId.Onix,PokemonMove.TackleFast,PokemonMove.RockSlide), new PokemonMoveSet {Pokemon=PokemonId.Onix, Move1=PokemonMove.TackleFast,Move2 = PokemonMove.RockSlide, RankVsTypes = new int[] {459,450,463,460,465,462,464,450,464,444,462,462,459,465,464,463,465,461,464,460}}}       ,\r\n{GetMoveSetCombinationIndex(PokemonId.Dugtrio,PokemonMove.SuckerPunchFast,PokemonMove.MudBomb), new PokemonMoveSet {Pokemon=PokemonId.Dugtrio, Move1=PokemonMove.SuckerPunchFast,Move2 = PokemonMove.MudBomb, RankVsTypes = new int[] {465,463,459,452,459,465,459,457,459,463,450,465,450,456,463,465,455,465,463,460}}}\r\n        };\r\n        //todo: moveset dps calculations or other rankings\r\n    }\r\n}",
+      "StartLine": 571,
+      "EndLine": 576
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "Source\\PoGo.PokeMobBot.Logic\\Tasks\\EvolveSpecificPokemonTask.cs",
+      "Line": 118,
+      "Text": "CHECK THAT, Or should resend that poke as buddy",
+      "Context": "                });\r\n                if (isBuddy)\r\n                {\r\n                    session.BuddyPokemon = evolveResponse.EvolvedPokemonData; //TODO: CHECK THAT, Or should resend that poke as buddy\r\n                }\r\n            }\r\n            session.EventDispatcher.Send(new PokemonActionDoneEvent { Uid = pokemonId });",
+      "StartLine": 115,
+      "EndLine": 121
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "Source\\PoGo.PokeMobBot.Logic\\Tasks\\FarmPokestopsTask.cs",
+      "Line": 49,
+      "Text": "run through this with a fine-tooth comb and optimize it.",
+      "Context": "            //might increase xp/hr not stopping every 5 stops. - Pocket\r\n\r\n\r\n            //TODO: run through this with a fine-tooth comb and optimize it.\r\n            var pokestopList = await GetPokeStops(session);\r\n\r\n            session.EventDispatcher.Send(new PokeStopListEvent { Forts = pokestopList.Select(x =\u003E x.BaseFortData).ToList() });",
+      "StartLine": 46,
+      "EndLine": 52
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "Source\\POGOProtos\\Inventory\\EggIncubator.cs",
+      "Line": 122,
+      "Text": "Check if is PokemonType",
+      "Context": "    public const int PokemonIdFieldNumber = 5;\r\n    private ulong pokemonId_;\r\n    /// \u003Csummary\u003E\r\n    ///  TODO: Check if is PokemonType\r\n    /// \u003C/summary\u003E\r\n    public ulong PokemonId {\r\n      get { return pokemonId_; }",
+      "StartLine": 119,
+      "EndLine": 125
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "Source\\POGOProtos\\Inventory\\POGOProtosInventory.cs",
+      "Line": 473,
+      "Text": "Check if is PokemonType",
+      "Context": "    public const int PokemonIdFieldNumber = 5;\r\n    private ulong pokemonId_;\r\n    /// \u003Csummary\u003E\r\n    ///  TODO: Check if is PokemonType\r\n    /// \u003C/summary\u003E\r\n    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]\r\n    public ulong PokemonId {",
+      "StartLine": 470,
+      "EndLine": 476
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "Source\\PoGoAPI\\PoGo.RocketAPI\\Extensions\\HttpClientExtensions.cs",
+      "Line": 85,
+      "Text": "multi-payload support",
+      "Context": "            strategy.HandleApiSuccess(requestEnvelope, response);\r\n\r\n            //Decode payload\r\n            //todo: multi-payload support\r\n            var payload = response.Returns[0];\r\n            var parsedPayload = new TResponsePayload();\r\n            parsedPayload.MergeFrom(payload);",
+      "StartLine": 82,
+      "EndLine": 88
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "Source\\PoGoAPI\\PoGo.RocketAPI\\Helpers\\RetryHandler.cs",
+      "Line": 30,
+      "Text": "proper implementation",
+      "Context": "                    var response = await base.SendAsync(request, cancellationToken);\r\n                    if (response.StatusCode == HttpStatusCode.BadGateway ||\r\n                        response.StatusCode == HttpStatusCode.InternalServerError)\r\n                        throw new Exception($\u0022{response.StatusCode}\u0022); //todo: proper implementation\r\n\r\n                    return response;\r\n                }",
+      "StartLine": 27,
+      "EndLine": 33
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "Source\\PoGoAPI\\PoGo.RocketAPI\\Login\\GoogleLogin.cs",
+      "Line": 29,
+      "Text": "captcha/2fa implementation",
+      "Context": "            if (response.ContainsKey(\u0022Error\u0022))\r\n                throw new GoogleException(response[\u0022Error\u0022]);\r\n\r\n            //Todo: captcha/2fa implementation\r\n\r\n            if (!response.ContainsKey(\u0022Auth\u0022))\r\n                throw new GoogleOfflineException();",
+      "StartLine": 26,
+      "EndLine": 32
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "Source\\PoGoAPI\\PoGo.RocketAPI\\Login\\GoogleLoginGPSOAuth.cs",
+      "Line": 23,
+      "Text": "captcha/2fa implementation",
+      "Context": "            if(response.ContainsKey(\u0022Error\u0022))\r\n                throw new GoogleException(response[\u0022Error\u0022]);\r\n\r\n            //Todo: captcha/2fa implementation\r\n\r\n            if(!response.ContainsKey(\u0022Auth\u0022))\r\n                throw new GoogleOfflineException();",
+      "StartLine": 20,
+      "EndLine": 26
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "Source\\POGOProtos\\Data\\Player\\POGOProtosDataPlayer.cs",
+      "Line": 509,
+      "Text": "repeated PokemonType ??",
+      "Context": "    public const int PokemonCaughtByTypeFieldNumber = 22;\r\n    private pb::ByteString pokemonCaughtByType_ = pb::ByteString.Empty;\r\n    /// \u003Csummary\u003E\r\n    ///  TODO: repeated PokemonType ??\r\n    /// \u003C/summary\u003E\r\n    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]\r\n    public pb::ByteString PokemonCaughtByType {",
+      "StartLine": 506,
+      "EndLine": 512
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "Source\\POGOProtos\\Networking\\Responses\\CheckCodenameAvailableResponse.cs",
+      "Line": 46,
+      "Text": "Might be incorrect, please test.",
+      "Context": "  }\r\n  #region Messages\r\n  /// \u003Csummary\u003E\r\n  ///  TODO: Might be incorrect, please test.\r\n  /// \u003C/summary\u003E\r\n  public sealed partial class CheckCodenameAvailableResponse : pb::IMessage\u003CCheckCodenameAvailableResponse\u003E {\r\n    private static readonly pb::MessageParser\u003CCheckCodenameAvailableResponse\u003E _parser = new pb::MessageParser\u003CCheckCodenameAvailableResponse\u003E(() =\u003E new CheckCodenameAvailableResponse());",
+      "StartLine": 43,
+      "EndLine": 49
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "Source\\POGOProtos\\Networking\\Requests\\Messages\\GetInventoryMessage.cs",
+      "Line": 88,
+      "Text": "Find out what this is.",
+      "Context": "    public const int ItemBeenSeenFieldNumber = 2;\r\n    private int itemBeenSeen_;\r\n    /// \u003Csummary\u003E\r\n    ///  TODO: Find out what this is.\r\n    /// \u003C/summary\u003E\r\n    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]\r\n    public int ItemBeenSeen {",
+      "StartLine": 85,
+      "EndLine": 91
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "Source\\POGOProtos\\Networking\\Requests\\Messages\\POGOProtosNetworkingRequestsMessages.cs",
+      "Line": 2068,
+      "Text": "Find out what this is.",
+      "Context": "    public const int ItemBeenSeenFieldNumber = 2;\r\n    private int itemBeenSeen_;\r\n    /// \u003Csummary\u003E\r\n    ///  TODO: Find out what this is.\r\n    /// \u003C/summary\u003E\r\n    [global::System.Diagnostics.DebuggerNonUserCodeAttribute]\r\n    public int ItemBeenSeen {",
+      "StartLine": 2065,
+      "EndLine": 2071
+    }
+  ]
+}

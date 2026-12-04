@@ -1,0 +1,535 @@
+{
+  "Project": "microsoft/node-api-dotnet",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "test\\HostedClrTests.cs",
+      "Line": 64,
+      "Text": "Support compiling TS files to JS.",
+      "Context": "            Assert.Fail(\u0022Build failed. Check the log for details: \u0022 \u002B buildLogFilePath);\r\n        }\r\n\r\n        // TODO: Support compiling TS files to JS.\r\n        string jsFilePath = Path.Combine(TestCasesDirectory, moduleName, testCasePath \u002B \u0022.js\u0022);\r\n\r\n        string runLogFilePath = GetRunLogFilePath(\u0022hosted\u0022, moduleName, testCasePath);",
+      "StartLine": 61,
+      "EndLine": 67
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "test\\HostedClrTests.cs",
+      "Line": 115,
+      "Text": "Compile TypeScript code, if the test uses TS.",
+      "Context": "\r\n    private static void BuildTestModuleTypeScript(string _ /*testCaseName*/)\r\n    {\r\n        // TODO: Compile TypeScript code, if the test uses TS.\r\n        // Reference the generated type definitions from the C#?\r\n    }\r\n}",
+      "StartLine": 112,
+      "EndLine": 118
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "test\\NativeAotTests.cs",
+      "Line": 62,
+      "Text": "Support compiling TS files to JS.",
+      "Context": "            Assert.Fail(\u0022Build failed. Check the log for details: \u0022 \u002B buildLogFilePath);\r\n        }\r\n\r\n        // TODO: Support compiling TS files to JS.\r\n        string jsFilePath = Path.Join(TestCasesDirectory, moduleName, testCasePath \u002B \u0022.js\u0022);\r\n\r\n        string runLogFilePath = GetRunLogFilePath(\u0022aot\u0022, moduleName, testCasePath);",
+      "StartLine": 59,
+      "EndLine": 65
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "test\\NativeAotTests.cs",
+      "Line": 111,
+      "Text": "Compile TypeScript code, if the test uses TS.",
+      "Context": "\r\n    private static void BuildTestModuleTypeScript(string _ /*testCaseName*/)\r\n    {\r\n        // TODO: Compile TypeScript code, if the test uses TS.\r\n        // Reference the generated type definitions from the C#?\r\n    }\r\n}",
+      "StartLine": 108,
+      "EndLine": 114
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "examples\\winui-fluid\\CollabEditBox.xaml.cs",
+      "Line": 66,
+      "Text": "Replace code in this method with some form of [JSImport] and source-generation.",
+      "Context": "\r\n    private void LoadFluidClient(string fluidServiceUri)\r\n    {\r\n        // TODO: Replace code in this method with some form of [JSImport] and source-generation.\r\n        this.nodejs.Run(() =\u003E\r\n        {\r\n            JSValue logFunction = JSValue.CreateFunction(\u0022send\u0022, (args) =\u003E",
+      "StartLine": 63,
+      "EndLine": 69
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "examples\\winui-fluid\\CollabEditBox.xaml.cs",
+      "Line": 103,
+      "Text": "Improve marsahlling of this object.",
+      "Context": "    {\r\n        get\r\n        {\r\n            // TODO: Improve marsahlling of this object.\r\n            JSValue sharedStringClass = this.nodejs.Import(\u0022fluid-framework\u0022, \u0022SharedString\u0022);\r\n            JSValue sharedMapClass = this.nodejs.Import(\u0022fluid-framework\u0022, \u0022SharedMap\u0022);\r\n            Debug.Assert(sharedStringClass.IsFunction() \u0026\u0026 sharedMapClass.IsFunction());",
+      "StartLine": 100,
+      "EndLine": 106
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "examples\\winui-fluid\\CollabEditBox.xaml.cs",
+      "Line": 121,
+      "Text": "Automatic event marshalling.",
+      "Context": "        JSValue sharedString = this.fluidContainer!.InitialObjects.GetProperty(\r\n            DocumentSharedStringName);\r\n\r\n        // TODO: Automatic event marshalling.\r\n        sharedString.CallMethod(\r\n            \u0022on\u0022,\r\n            \u0022sequenceDelta\u0022,",
+      "StartLine": 118,
+      "EndLine": 124
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "examples\\winui-fluid\\CollabEditBox.xaml.cs",
+      "Line": 135,
+      "Text": "Automatic event marshalling.",
+      "Context": "        JSValue sharedMap = this.fluidContainer!.InitialObjects.GetProperty(\r\n            SelectionsSharedMapName);\r\n\r\n        // TODO: Automatic event marshalling.\r\n        sharedMap.CallMethod(\r\n           \u0022on\u0022,\r\n           \u0022valueChanged\u0022,",
+      "StartLine": 132,
+      "EndLine": 138
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "examples\\winui-fluid\\CollabEditBox.xaml.cs",
+      "Line": 631,
+      "Text": "Render selection highlight.",
+      "Context": "        selection.Caret.SetValue(Canvas.LeftProperty, padding.Left \u002B selectionPoint.X \u002B 2);\r\n        selection.Caret.SetValue(Canvas.TopProperty, padding.Top \u002B selectionPoint.Y);\r\n\r\n        // TODO: Render selection highlight.\r\n    }\r\n\r\n    private class CollabSelection",
+      "StartLine": 628,
+      "EndLine": 634
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "src\\NodeApi\\JSSymbol.cs",
+      "Line": 184,
+      "Text": "Add static properties for other well-known symbols.",
+      "Context": "    /// \u003C/summary\u003E\r\n    public static JSSymbol AsyncIterator =\u003E Get(\u0022asyncIterator\u0022, ref s_asyncIteratorSymbol);\r\n\r\n    // TODO: Add static properties for other well-known symbols.\r\n\r\n    /// \u003Csummary\u003E\r\n    /// Compares two JS values using JS \u0022strict\u0022 equality.",
+      "StartLine": 181,
+      "EndLine": 187
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "src\\NodeApi\\JSTypedArray.cs",
+      "Line": 12,
+      "Text": "Add support for Uint8ClampedArray",
+      "Context": "\r\nnamespace Microsoft.JavaScript.NodeApi;\r\n\r\n//TODO: Add support for Uint8ClampedArray\r\npublic readonly struct JSTypedArray\u003CT\u003E : IJSValue\u003CJSTypedArray\u003CT\u003E\u003E\r\n    where T : struct\r\n{",
+      "StartLine": 9,
+      "EndLine": 15
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "src\\NodeApi\\JSValue.cs",
+      "Line": 1166,
+      "Text": "(vmoroz) What env parameter does here?",
+      "Context": "                (napi_key_conversion)conversion,\r\n                out napi_value result).ThrowIfFailed(result);\r\n\r\n    //TODO: (vmoroz) What env parameter does here?\r\n    //TODO: (vmoroz) Move instance data to somewhere else. It must be not in the public API\r\n    internal static unsafe void SetInstanceData(napi_env env, object? data)\r\n    {",
+      "StartLine": 1163,
+      "EndLine": 1169
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "src\\NodeApi\\JSValue.cs",
+      "Line": 1167,
+      "Text": "(vmoroz) Move instance data to somewhere else. It must be not in the public API",
+      "Context": "                out napi_value result).ThrowIfFailed(result);\r\n\r\n    //TODO: (vmoroz) What env parameter does here?\r\n    //TODO: (vmoroz) Move instance data to somewhere else. It must be not in the public API\r\n    internal static unsafe void SetInstanceData(napi_env env, object? data)\r\n    {\r\n        JSRuntime runtime = CurrentRuntime;",
+      "StartLine": 1164,
+      "EndLine": 1170
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "src\\NodeApi\\JSValue.cs",
+      "Line": 1451,
+      "Text": "[vmoroz] In future we will be not allowed to run JS in finalizers.",
+      "Context": "        JSRuntimeContext context = (JSRuntimeContext)contextHandle.Target!;\r\n        try\r\n        {\r\n            // TODO: [vmoroz] In future we will be not allowed to run JS in finalizers.\r\n            // We must remove creation of the scope.\r\n            using var scope = new JSValueScope(JSValueScopeType.Callback);\r\n            ((Action)gcHandle.Target!)();",
+      "StartLine": 1448,
+      "EndLine": 1454
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "src\\NodeApi.DotNetHost\\JSInterfaceMarshaller.cs",
+      "Line": 427,
+      "Text": "Consider defining delegate types as needed for method signatures so the",
+      "Context": "             * return this.DynamicInvoke(_method, new object[] { Value, args... });\r\n             */\r\n\r\n            // TODO: Consider defining delegate types as needed for method signatures so the\r\n            // delegate invocations are not \u0022dynamic\u0022. It would avoid boxing value types.\r\n\r\n            // Load the static field for the delegate that implements the method by marshalling",
+      "StartLine": 424,
+      "EndLine": 430
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "src\\NodeApi.DotNetHost\\JSInterfaceMarshaller.cs",
+      "Line": 495,
+      "Text": "Implement event add method.",
+      "Context": "\r\n            ILGenerator il = addMethodBuilder.GetILGenerator();\r\n\r\n            // TODO: Implement event add method.\r\n            il.Emit(OpCodes.Ret);\r\n\r\n            eventBuilder.SetAddOnMethod(addMethodBuilder);",
+      "StartLine": 492,
+      "EndLine": 498
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "src\\NodeApi.DotNetHost\\JSInterfaceMarshaller.cs",
+      "Line": 514,
+      "Text": "Implement event remove method.",
+      "Context": "\r\n            ILGenerator il2 = removeMethodBuilder.GetILGenerator();\r\n\r\n            // TODO: Implement event remove method.\r\n            il2.Emit(OpCodes.Ret);\r\n\r\n            eventBuilder.SetRemoveOnMethod(removeMethodBuilder);",
+      "StartLine": 511,
+      "EndLine": 517
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "src\\NodeApi.DotNetHost\\JSMarshaller.cs",
+      "Line": 224,
+      "Text": "Support IReadOnlySet on .NET Framework / .NET Standard 2.0.",
+      "Context": "#if READONLY_SET\r\n            type == typeof(IReadOnlySet\u003C\u003E) ||\r\n#else\r\n            // TODO: Support IReadOnlySet on .NET Framework / .NET Standard 2.0.\r\n#endif\r\n            type == typeof(IList\u003C\u003E) ||\r\n            type == typeof(IReadOnlyList\u003C\u003E) ||",
+      "StartLine": 221,
+      "EndLine": 227
+    },
+    {
+      "Id": 19,
+      "Type": "TODO",
+      "File": "src\\NodeApi.DotNetHost\\JSMarshaller.cs",
+      "Line": 1293,
+      "Text": "Default parameter values",
+      "Context": "\r\n        for (int i = 0; i \u003C constructors.Length; i\u002B\u002B)\r\n        {\r\n            // TODO: Default parameter values\r\n\r\n            Type[] parameterTypes = constructors[i].GetParameters()\r\n                .Select(p =\u003E EnsureObjectCollectionTypeForOverloadResolution(p.ParameterType))",
+      "StartLine": 1290,
+      "EndLine": 1296
+    },
+    {
+      "Id": 20,
+      "Type": "TODO",
+      "File": "src\\NodeApi.DotNetHost\\JSMarshaller.cs",
+      "Line": 1384,
+      "Text": "Default parameter values",
+      "Context": "\r\n        for (int i = 0; i \u003C methods.Length; i\u002B\u002B)\r\n        {\r\n            // TODO: Default parameter values\r\n\r\n            Type[] parameterTypes = methods[i].GetParameters()\r\n                .Select(p =\u003E EnsureObjectCollectionTypeForOverloadResolution(p.ParameterType))",
+      "StartLine": 1381,
+      "EndLine": 1387
+    },
+    {
+      "Id": 21,
+      "Type": "TODO",
+      "File": "src\\NodeApi.DotNetHost\\JSMarshaller.cs",
+      "Line": 3113,
+      "Text": "Support IReadOnlySet on .NET Framework / .NET Standard 2.0.",
+      "Context": "#if READONLY_SET\r\n            typeDefinition == typeof(IReadOnlySet\u003C\u003E) ||\r\n#else\r\n            // TODO: Support IReadOnlySet on .NET Framework / .NET Standard 2.0.\r\n#endif\r\n            typeDefinition == typeof(IList\u003C\u003E) ||\r\n            typeDefinition == typeof(IReadOnlyList\u003C\u003E))",
+      "StartLine": 3110,
+      "EndLine": 3116
+    },
+    {
+      "Id": 22,
+      "Type": "TODO",
+      "File": "src\\NodeApi.DotNetHost\\JSMarshaller.cs",
+      "Line": 3408,
+      "Text": "Support IReadOnlySet on .NET Framework / .NET Standard 2.0.",
+      "Context": "#if READONLY_SET\r\n            typeDefinition == typeof(IReadOnlySet\u003C\u003E) ||\r\n#else\r\n    // TODO: Support IReadOnlySet on .NET Framework / .NET Standard 2.0.\r\n#endif\r\n            typeDefinition == typeof(ISet\u003C\u003E))\r\n        {",
+      "StartLine": 3405,
+      "EndLine": 3411
+    },
+    {
+      "Id": 23,
+      "Type": "TODO",
+      "File": "src\\NodeApi.DotNetHost\\JSMarshaller.cs",
+      "Line": 3874,
+      "Text": "Use temporary variables to avoid this limitation.",
+      "Context": "            // Ref/out parameters cannot be used within a lambda expression. So interface\r\n            // methods with ref/out parameters will not automatically switch to the JS thread.\r\n            // (The caller must be already on the JS thread.)\r\n            // TODO: Use temporary variables to avoid this limitation.\r\n            return Expression.Lambda(\r\n                _delegates.Value.GetToJSDelegateType(returnType, parameters),\r\n                Expression.Block(",
+      "StartLine": 3871,
+      "EndLine": 3877
+    },
+    {
+      "Id": 24,
+      "Type": "TODO",
+      "File": "src\\NodeApi.DotNetHost\\JSMarshallerDelegates.cs",
+      "Line": 134,
+      "Text": "Consider caching custom delegate types?",
+      "Context": "\r\n    private TypeInfo MakeCustomDelegate(Type[] parameterTypes, Type returnType)\r\n    {\r\n        // TODO: Consider caching custom delegate types?\r\n\r\n        const TypeAttributes typeAttributes =\r\n            TypeAttributes.Class |",
+      "StartLine": 131,
+      "EndLine": 137
+    },
+    {
+      "Id": 25,
+      "Type": "TODO",
+      "File": "src\\NodeApi.DotNetHost\\JSRuntimeContextExtensions.cs",
+      "Line": 69,
+      "Text": "ImportAsync()",
+      "Context": "        return scope.RuntimeContext.Import\u003CT\u003E(module, property, esModule, marshaller);\r\n    }\r\n\r\n    // TODO: ImportAsync()\r\n}",
+      "StartLine": 66,
+      "EndLine": 70
+    },
+    {
+      "Id": 26,
+      "Type": "TODO",
+      "File": "src\\NodeApi.DotNetHost\\TypeExporter.cs",
+      "Line": 1078,
+      "Text": "Support multiple generic types with same name and differing type arg counts.",
+      "Context": "        Type type,\r\n        Func\u003CType, JSValue\u003E exportConstructedGeneric)\r\n    {\r\n        // TODO: Support multiple generic types with same name and differing type arg counts.\r\n\r\n        if (_exportedTypes.TryGetValue(type, out JSReference? genericTypeFunctionReference))\r\n        {",
+      "StartLine": 1075,
+      "EndLine": 1081
+    },
+    {
+      "Id": 27,
+      "Type": "TODO",
+      "File": "src\\NodeApi.DotNetHost\\TypeProxy.cs",
+      "Line": 151,
+      "Text": "Find or create the constructed generic type proxy, then add the derived type to it.",
+      "Context": "        if (Type.IsGenericTypeDefinition \u0026\u0026 derivedTypeProxy.Type.IsConstructedGenericType)\r\n        {\r\n            // It is is derived from a generic type constructed from this generic type definition.\r\n            // TODO: Find or create the constructed generic type proxy, then add the derived type to it.\r\n            return;\r\n        }\r\n",
+      "StartLine": 148,
+      "EndLine": 154
+    },
+    {
+      "Id": 28,
+      "Type": "TODO",
+      "File": "src\\NodeApi.Generator\\ModuleGenerator.cs",
+      "Line": 126,
+      "Text": "Check for a public constructor that takes a single JSRuntimeContext argument.",
+      "Context": "                        \u0022Module class must have public visibility.\u0022);\r\n                }\r\n\r\n                // TODO: Check for a public constructor that takes a single JSRuntimeContext argument.\r\n\r\n                moduleInitializers.Add(type);\r\n            }",
+      "StartLine": 123,
+      "EndLine": 129
+    },
+    {
+      "Id": 29,
+      "Type": "TODO",
+      "File": "src\\NodeApi.Generator\\ModuleGenerator.cs",
+      "Line": 137,
+      "Text": "Check method parameter and return types.",
+      "Context": "                    if (member.GetAttributes().Any(\r\n                        (a) =\u003E a.AttributeClass?.AsType() == typeof(JSModuleAttribute)))\r\n                    {\r\n                        // TODO: Check method parameter and return types.\r\n                        if (member is not IMethodSymbol)\r\n                        {\r\n                            ReportError(",
+      "StartLine": 134,
+      "EndLine": 140
+    },
+    {
+      "Id": 30,
+      "Type": "TODO",
+      "File": "src\\NodeApi.Generator\\ModuleGenerator.cs",
+      "Line": 636,
+      "Text": "If the base type is not exported, export members from the base type on this type?",
+      "Context": "\r\n        bool isStreamClass = typeof(System.IO.Stream).IsAssignableFrom(type.AsType());\r\n\r\n        // TODO: If the base type is not exported, export members from the base type on this type?\r\n\r\n        IEnumerable\u003CISymbol\u003E members = type.GetMembers()\r\n            .Where((m) =\u003E m.DeclaredAccessibility == Accessibility.Public)",
+      "StartLine": 633,
+      "EndLine": 639
+    },
+    {
+      "Id": 31,
+      "Type": "TODO",
+      "File": "src\\NodeApi.Generator\\ModuleGenerator.cs",
+      "Line": 689,
+      "Text": "Support exporting generic methods.",
+      "Context": "      IEnumerable\u003CIMethodSymbol\u003E methods,\r\n      string exportName)\r\n    {\r\n        // TODO: Support exporting generic methods.\r\n        methods = methods.Where((m) =\u003E !m.IsGenericMethod);\r\n\r\n        IMethodSymbol? method = methods.FirstOrDefault();",
+      "StartLine": 686,
+      "EndLine": 692
+    },
+    {
+      "Id": 32,
+      "Type": "TODO",
+      "File": "src\\NodeApi.Generator\\SymbolExtensions.cs",
+      "Line": 510,
+      "Text": "Events",
+      "Context": "            }\r\n            else if (memberSymbol is IEventSymbol eventSymbol)\r\n            {\r\n                // TODO: Events\r\n            }\r\n            else if (memberSymbol is IFieldSymbol fieldSymbol)\r\n            {",
+      "StartLine": 507,
+      "EndLine": 513
+    },
+    {
+      "Id": 33,
+      "Type": "TODO",
+      "File": "src\\NodeApi.Generator\\SymbolExtensions.cs",
+      "Line": 514,
+      "Text": "Fields (at least const fields)",
+      "Context": "            }\r\n            else if (memberSymbol is IFieldSymbol fieldSymbol)\r\n            {\r\n                // TODO: Fields (at least const fields)\r\n            }\r\n            else if (memberSymbol is INamedTypeSymbol nestedTypeSymbol)\r\n            {",
+      "StartLine": 511,
+      "EndLine": 517
+    },
+    {
+      "Id": 34,
+      "Type": "TODO",
+      "File": "src\\NodeApi.Generator\\SymbolExtensions.cs",
+      "Line": 527,
+      "Text": "Handle nested enum members (fields).",
+      "Context": "                    attributes,\r\n                    parent: nestedTypeSymbol.TypeKind == TypeKind.Enum ? typeof(Enum) : null);\r\n\r\n                // TODO: Handle nested enum members (fields).\r\n                BuildSymbolicTypeMembers(\r\n                    nestedTypeSymbol, nestedTypeBuilder, genericTypeParameters);\r\n            }",
+      "StartLine": 524,
+      "EndLine": 530
+    },
+    {
+      "Id": 35,
+      "Type": "TODO",
+      "File": "src\\NodeApi.Generator\\TypeDefinitionsGenerator.cs",
+      "Line": 737,
+      "Text": "Events, const fields?",
+      "Context": "        }\r\n        else\r\n        {\r\n            // TODO: Events, const fields?\r\n        }\r\n    }\r\n",
+      "StartLine": 734,
+      "EndLine": 740
+    },
+    {
+      "Id": 36,
+      "Type": "TODO",
+      "File": "src\\NodeApi.Generator\\TypeDefinitionsGenerator.cs",
+      "Line": 1069,
+      "Text": "Instead of \u0060any\u0060 here, use TypeScript to map each generic type arg to JS.",
+      "Context": "        string typeParams = string.Join(\u0022, \u0022, typeArgs.Select((t) =\u003E $\u0022{t.Name}: IType\u0022));\r\n        string typeParamsAsAny = string.Join(\u0022, \u0022, typeArgs.Select((_) =\u003E $\u0022any\u0022));\r\n\r\n        // TODO: Instead of \u0060any\u0060 here, use TypeScript to map each generic type arg to JS.\r\n        s \u002B= $\u0022export function {exportName}$({typeParams}): \u0022 \u002B\r\n            (type.IsInterface || type.BaseType?.FullName == typeof(MulticastDelegate).FullName ?\r\n            \u0022IType;\u0022 : $\u0022typeof {exportName}${typeArgs.Length}\u003C{typeParamsAsAny}\u003E;\u0022);",
+      "StartLine": 1066,
+      "EndLine": 1072
+    },
+    {
+      "Id": 37,
+      "Type": "TODO",
+      "File": "src\\NodeApi.Generator\\TypeDefinitionsGenerator.cs",
+      "Line": 2356,
+      "Text": "Resolve generic type paramter names.",
+      "Context": "                    int.TryParse(target.Substring(genericCountIndex \u002B 1), out int genericCount))\r\n#pragma warning restore CA1846\r\n                {\r\n                    // TODO: Resolve generic type paramter names.\r\n                    target = target.Substring(0, genericCountIndex);\r\n                    target \u002B= $\u0022\u003C{new string(\u0027,\u0027, genericCount - 1)}\u003E\u0022;\r\n                }",
+      "StartLine": 2353,
+      "EndLine": 2359
+    },
+    {
+      "Id": 38,
+      "Type": "TODO",
+      "File": "examples\\winui-fluid\\Fluid\\IFluidContainer.cs",
+      "Line": 16,
+      "Text": "Marshal as \u0022disposed\u0022 property.",
+      "Context": "\r\n    public bool IsDirty { get; }\r\n\r\n    // TODO: Marshal as \u0022disposed\u0022 property.\r\n    public bool IsDisposed { get; }\r\n\r\n    public JSValue InitialObjects { get; set; }",
+      "StartLine": 13,
+      "EndLine": 19
+    },
+    {
+      "Id": 39,
+      "Type": "TODO",
+      "File": "examples\\winui-fluid\\Fluid\\IFluidContainer.cs",
+      "Line": 21,
+      "Text": "Marshal attribute to indicate the dictionary should be marshalled as object (not Map).",
+      "Context": "\r\n    public JSValue InitialObjects { get; set; }\r\n\r\n    // TODO: Marshal attribute to indicate the dictionary should be marshalled as object (not Map).\r\n    ////[JSMarshalAs(JSMarshal.Object)]\r\n    ////public IDictionary\u003Cstring, JSValue\u003E InitialObjects { get; set; }\r\n",
+      "StartLine": 18,
+      "EndLine": 24
+    },
+    {
+      "Id": 40,
+      "Type": "TODO",
+      "File": "examples\\winui-fluid\\Fluid\\IFluidContainer.cs",
+      "Line": 25,
+      "Text": "Automatic marshalling of stringified enums.",
+      "Context": "    ////[JSMarshalAs(JSMarshal.Object)]\r\n    ////public IDictionary\u003Cstring, JSValue\u003E InitialObjects { get; set; }\r\n\r\n    // TODO: Automatic marshalling of stringified enums.\r\n    public string AttachState { get; }\r\n\r\n    public Task\u003Cstring\u003E Attach();",
+      "StartLine": 22,
+      "EndLine": 28
+    },
+    {
+      "Id": 41,
+      "Type": "TODO",
+      "File": "examples\\winui-fluid\\Fluid\\IFluidContainer.cs",
+      "Line": 36,
+      "Text": "Events",
+      "Context": "\r\n    ////public Task\u003CT\u003E Create\u003CT\u003E();\r\n\r\n    // TODO: Events\r\n    /*\r\n    public event EventHandler\u003CEventArgs\u003E Connected;\r\n    public event EventHandler\u003CEventArgs\u003E Disconnected;",
+      "StartLine": 33,
+      "EndLine": 39
+    },
+    {
+      "Id": 42,
+      "Type": "TODO",
+      "File": "examples\\winui-fluid\\Fluid\\ITinyliciousClient.cs",
+      "Line": 71,
+      "Text": "This should be a delegate type, when the marshaller supports it.",
+      "Context": "{\r\n    public bool SupportsTags { get; set; }\r\n\r\n    // TODO: This should be a delegate type, when the marshaller supports it.\r\n    public JSValue Send { get; set; }\r\n}\r\n",
+      "StartLine": 68,
+      "EndLine": 74
+    },
+    {
+      "Id": 43,
+      "Type": "TODO",
+      "File": "src\\NodeApi\\DotNetHost\\HostFxr.cs",
+      "Line": 56,
+      "Text": "Port more of the logic to find hostfxr path from",
+      "Context": "\r\n    private static string GetHostFxrPath(Version targetVersion, bool allowPrerelease)\r\n    {\r\n        // TODO: Port more of the logic to find hostfxr path from\r\n        // https://github.com/dotnet/runtime/blob/main/src/native/corehost/nethost/nethost.cpp\r\n        // (Select the correct architecture.)\r\n        string libraryName = GetLibHostFxrFileName();",
+      "StartLine": 53,
+      "EndLine": 59
+    },
+    {
+      "Id": 44,
+      "Type": "TODO",
+      "File": "src\\NodeApi\\DotNetHost\\NativeHost.cs",
+      "Line": 413,
+      "Text": "Get the correct assembly version (and publickeytoken) somehow.",
+      "Context": "            out load_assembly_and_get_function_pointer loadAssembly);\r\n        CheckStatus(status, \u0022Failed to get CLR load-assembly function.\u0022);\r\n\r\n        // TODO Get the correct assembly version (and publickeytoken) somehow.\r\n        string managedHostTypeName = $\u0022{s_managedHostTypeName}, {managedHostAssemblyName}\u0022 \u002B\r\n            \u0022, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null\u0022;\r\n        Trace(\u0022    Loading managed host type: \u0022 \u002B managedHostTypeName);",
+      "StartLine": 410,
+      "EndLine": 416
+    },
+    {
+      "Id": 45,
+      "Type": "TODO",
+      "File": "src\\NodeApi\\Interop\\JSCallbackOverload.cs",
+      "Line": 718,
+      "Text": "Check for required (non-nullable) properties in the JS object?",
+      "Context": "            }\r\n            else if (jsType == JSValue.Global[\u0022Object\u0022])\r\n            {\r\n                // TODO: Check for required (non-nullable) properties in the JS object?\r\n                // For now, assume any plain JS object can be marshalled as a .NET struct.\r\n                return true;\r\n            }",
+      "StartLine": 715,
+      "EndLine": 721
+    },
+    {
+      "Id": 46,
+      "Type": "TODO",
+      "File": "src\\NodeApi\\Interop\\JSRuntimeContext.cs",
+      "Line": 46,
+      "Text": "Consider an optimization that avoids dictionary lookups:",
+      "Context": "    // .NET objects to be automatically wrapped when returned to JS, and re-wrapped as needed\r\n    // if the (weakly-referenced) JS wrapper has been released.\r\n\r\n    // TODO: Consider an optimization that avoids dictionary lookups:\r\n    // If an exported class is declared as partial, then the generator can add a\r\n    // static \u0060JSConstructor\u0060 property and an instance \u0060JSWrapper\u0060 property to the class.\r\n    // (The dictionary mappings could still be used to export external/non-partial classes.)",
+      "StartLine": 43,
+      "EndLine": 49
+    },
+    {
+      "Id": 47,
+      "Type": "TODO",
+      "File": "src\\NodeApi\\Interop\\JSRuntimeContext.cs",
+      "Line": 633,
+      "Text": "Consider what to do if the imported property is undefined",
+      "Context": "\r\n        JSReference reference = _importMap.GetOrAdd((module, property, esModule), (_) =\u003E\r\n        {\r\n            // TODO: Consider what to do if the imported property is undefined\r\n            // or not a referenceable type.\r\n\r\n            if (module == null || module == \u0022global\u0022)",
+      "StartLine": 630,
+      "EndLine": 636
+    },
+    {
+      "Id": 48,
+      "Type": "TODO",
+      "File": "src\\NodeApi\\Interop\\JSThreadSafeFunction.cs",
+      "Line": 149,
+      "Text": ".ThrowIfFailed();",
+      "Context": "        {\r\n            if (--_refCount == 0)\r\n            {\r\n                _runtime.UnrefThreadSafeFunction((napi_env)JSValueScope.Current, _tsfn); //TODO: .ThrowIfFailed();\r\n            }\r\n        }\r\n    }",
+      "StartLine": 146,
+      "EndLine": 152
+    },
+    {
+      "Id": 49,
+      "Type": "TODO",
+      "File": "src\\NodeApi\\Interop\\JSThreadSafeFunction.cs",
+      "Line": 186,
+      "Text": "Consider throwing exceptions for status codes other than napi_ok.",
+      "Context": "            callbackOrDataHandle.Free();\r\n        }\r\n\r\n        // TODO: Consider throwing exceptions for status codes other than napi_ok.\r\n        // Note some error statuses are expected:\r\n        // - napi_queue_full: The queue is full, the nonblocking call should be retried later.\r\n        // - napi_closing: The thread-safe function is closing (typically due to env shutdown).",
+      "StartLine": 183,
+      "EndLine": 189
+    },
+    {
+      "Id": 50,
+      "Type": "TODO",
+      "File": "src\\NodeApi\\Interop\\NodeStream.Proxy.cs",
+      "Line": 41,
+      "Text": "Consider implementing writev() ?",
+      "Context": "            JSPropertyDescriptor.Function(\u0022_write\u0022, Write, JSPropertyAttributes.DefaultMethod),\r\n            JSPropertyDescriptor.Function(\u0022_final\u0022, Final, JSPropertyAttributes.DefaultMethod),\r\n            JSPropertyDescriptor.Function(\u0022_destroy\u0022, Destroy, JSPropertyAttributes.DefaultMethod),\r\n            // TODO: Consider implementing writev() ?\r\n        }).ToArray();\r\n\r\n        return JSValue.DefineClass(",
+      "StartLine": 38,
+      "EndLine": 44
+    },
+    {
+      "Id": 51,
+      "Type": "TODO",
+      "File": "src\\NodeApi\\Interop\\NodeStream.Proxy.cs",
+      "Line": 109,
+      "Text": "Consider implementing writev() ?",
+      "Context": "                [\u0022write\u0022] = JSValue.CreateFunction(\u0022write\u0022, Write),\r\n                [\u0022final\u0022] = JSValue.CreateFunction(\u0022final\u0022, Final),\r\n                [\u0022destroy\u0022] = JSValue.CreateFunction(\u0022destroy\u0022, Destroy)\r\n                // TODO: Consider implementing writev() ?\r\n            };\r\n\r\n            s_duplexStreamAdapterReference = new JSReference(streamAdapter);",
+      "StartLine": 106,
+      "EndLine": 112
+    },
+    {
+      "Id": 52,
+      "Type": "TODO",
+      "File": "src\\NodeApi\\Interop\\NodeStream.Proxy.cs",
+      "Line": 143,
+      "Text": "Consider implementing writev() ?",
+      "Context": "                [\u0022write\u0022] = JSValue.CreateFunction(\u0022write\u0022, Write),\r\n                [\u0022final\u0022] = JSValue.CreateFunction(\u0022final\u0022, Final),\r\n                [\u0022destroy\u0022] = JSValue.CreateFunction(\u0022destroy\u0022, Destroy)\r\n                // TODO: Consider implementing writev() ?\r\n            };\r\n\r\n            s_writableStreamAdapterReference = new JSReference(streamAdapter);",
+      "StartLine": 140,
+      "EndLine": 146
+    },
+    {
+      "Id": 53,
+      "Type": "TODO",
+      "File": "src\\NodeApi\\Interop\\NodeWorker.cs",
+      "Line": 83,
+      "Text": "This isn\u0027t fullly implemented yet: the require(\u0027node-api-dotnet\u0027) in the worker",
+      "Context": "        RegisterEventHandlers(worker);\r\n        _workerRef = new JSReference(worker);\r\n\r\n        // TODO: This isn\u0027t fullly implemented yet: the require(\u0027node-api-dotnet\u0027) in the worker\r\n        // script currently fails. We\u0027ll need a way to override the require() function in the\r\n        // worker context.\r\n        throw new NotImplementedException();",
+      "StartLine": 80,
+      "EndLine": 86
+    }
+  ]
+}

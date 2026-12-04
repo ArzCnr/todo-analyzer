@@ -1,0 +1,325 @@
+{
+  "Project": "FreyaHolmer/Mathfs",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "Editor\\Codegen\\SplineCodegen.cs",
+      "Line": 213,
+      "Text": "set would be possible! setting the points based on a curve",
+      "Context": "\r\n\t\t\t\t\t\t\tcode.AppendLine( \u0022);\u0022 );\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t\t// todo: set would be possible! setting the points based on a curve\r\n\t\t\t\t\t}\r\n\r\n\t\t\t\t\tcode.AppendLine( $\u0022public {pointMatrixType} PointMatrix {{[MethodImpl( INLINE )] get =\u003E pointMatrix; [MethodImpl( INLINE )] set =\u003E _ = ( pointMatrix = value, validCoefficients = false ); }}\u0022 );",
+      "StartLine": 210,
+      "EndLine": 216
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "Editor\\Codegen\\SplineCodegen.cs",
+      "Line": 316,
+      "Text": "hermite slerp",
+      "Context": "\r\n\t\t\t\t\t// special case slerps for cubic beziers in 2D and 3D\r\n\t\t\t\t\tif( dim is 2 or 3 \u0026\u0026 type == typeBezier ) {\r\n\t\t\t\t\t\t// todo: hermite slerp\r\n\t\t\t\t\t\tstring slerpCast = dim == 2 ? \u0022(Vector2)\u0022 : \u0022\u0022;\r\n\t\t\t\t\t\tcode.LineBreak();\r\n\t\t\t\t\t\tcode.Summary( $\u0022Returns a linear blend between two {type.prettyNameLower} curves, where the tangent directions are spherically interpolated\u0022 );",
+      "StartLine": 313,
+      "EndLine": 319
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "Editor\\Codegen\\StaticAccessExtensions.cs",
+      "Line": 38,
+      "Text": "",
+      "Context": "\t\tpublic static readonly Dictionary\u003CType, NumericTypeInfo\u003E numericInfo = new() {\r\n\t\t\t{ typeof(rat), new(typeof(rat), NumType.Rational, dims: 1, TypeSource.Mathfs) },\r\n\t\t\t{ typeof(rat2), new(typeof(rat2), NumType.Rational, dims: 2, TypeSource.Mathfs) },\r\n\t\t\t// { typeof(rat3), new(typeof(rat3), NumType.Rational, dims: 3, TypeSource.Mathfs) }, // todo\r\n\t\t\t// { typeof(rat4), new(typeof(rat4), NumType.Rational, dims: 4, TypeSource.Mathfs) },\r\n\r\n\t\t\t{ typeof(inth), new(typeof(inth), NumType.IntHalf, dims: 1, TypeSource.Mathfs) },",
+      "StartLine": 35,
+      "EndLine": 41
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "Editor\\Codegen\\StaticAccessExtensions.cs",
+      "Line": 43,
+      "Text": "",
+      "Context": "\r\n\t\t\t{ typeof(inth), new(typeof(inth), NumType.IntHalf, dims: 1, TypeSource.Mathfs) },\r\n\t\t\t{ typeof(inth2), new(typeof(inth2), NumType.IntHalf, dims: 2, TypeSource.Mathfs) },\r\n\t\t\t// { typeof(inth3), new(typeof(inth3), NumType.IntHalf, dims: 3, TypeSource.Mathfs) }, // todo\r\n\t\t\t// { typeof(inth4), new(typeof(inth4), NumType.IntHalf, dims: 4, TypeSource.Mathfs) },\r\n\r\n\t\t\t{ typeof(bool), new(typeof(bool), NumType.Bool2, dims: 1, TypeSource.CsNative) },",
+      "StartLine": 40,
+      "EndLine": 46
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "Editor\\Codegen\\StaticAccessExtensions.cs",
+      "Line": 71,
+      "Text": "Colors have a bunch of exceptions, disabling for now",
+      "Context": "\t\t\t{ typeof(int4), new(typeof(int4), NumType.Int32, dims: 4, TypeSource.UnityMath) },\r\n\t\t\t// { typeof(Vector4Int), new(typeof(Vector4Int), NumType.Int32, dims: 4, TypeSource.Unity) }, // Unity doesn\u0027t define this\r\n\r\n\t\t\t// todo: Colors have a bunch of exceptions, disabling for now\r\n\t\t\t// { typeof(Color32), new(typeof(Color32), NumType.Int32, dims: 4, TypeSource.Unity) }, // basically a byte4 type\r\n\t\t\t// { typeof(Color), new(typeof(Color), NumType.Float32, dims: 4, TypeSource.Unity) },\r\n",
+      "StartLine": 68,
+      "EndLine": 74
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "Editor\\Codegen\\StaticAccessExtensions.cs",
+      "Line": 75,
+      "Text": "Unity\u0027s half types become floats under basic operations, so they require a lot of exceptions in the codegen. Disabling for now",
+      "Context": "\t\t\t// { typeof(Color32), new(typeof(Color32), NumType.Int32, dims: 4, TypeSource.Unity) }, // basically a byte4 type\r\n\t\t\t// { typeof(Color), new(typeof(Color), NumType.Float32, dims: 4, TypeSource.Unity) },\r\n\r\n\t\t\t// todo: Unity\u0027s half types become floats under basic operations, so they require a lot of exceptions in the codegen. Disabling for now\r\n\t\t\t// { typeof(half), new(typeof(half), NumType.Half16, dims: 1, TypeSource.UnityMath) }, // exception: unity defines this\r\n\t\t\t// { typeof(half2), new(typeof(half2), NumType.Half16, dims: 2, TypeSource.UnityMath) },\r\n\t\t\t// { typeof(half3), new(typeof(half3), NumType.Half16, dims: 3, TypeSource.UnityMath) },",
+      "StartLine": 72,
+      "EndLine": 78
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "Editor\\Codegen\\StaticAccessExtensions.cs",
+      "Line": 135,
+      "Text": "only 2D vectors so far",
+      "Context": "\t\t\t\t\tbreak;\r\n\t\t\t}\r\n\r\n\t\t\t// todo: only 2D vectors so far\r\n\t\t\t// if( info.dims == 2 ) // typeof(IVec2\u003CV, C, D, W, M\u003E)\r\n\t\t\t// \telse\r\n",
+      "StartLine": 132,
+      "EndLine": 138
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "Runtime\\Geometric Algebra\\Rotor3.cs",
+      "Line": 65,
+      "Text": "does not work - this does R \u2B50v R* instead of R* \u2B50v R",
+      "Context": "\t\t\t// hodge variant\r\n\t\t\tBivector3 vHodge = new(v.x, v.y, v.z);\r\n\t\t\treturn ( this.Conjugate * vHodge * this ).b.HodgeDual;\r\n\t\t\t// // todo: does not work - this does R \u2B50v R* instead of R* \u2B50v R\r\n\t\t\t// float r2 = r * r;\r\n\t\t\t// float yz2 = yz * yz;\r\n\t\t\t// float zx2 = zx * zx;",
+      "StartLine": 62,
+      "EndLine": 68
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "Runtime\\Geometric Shapes\\Circle.cs",
+      "Line": 170,
+      "Text": "this is effectively:",
+      "Context": "\r\n\t\t/// \u003Cinheritdoc cref=\u0022Circle2D.FromThreePoints\u0022/\u003E\r\n\t\tpublic static bool FromThreePoints( Vector3 a, Vector3 b, Vector3 c, out Circle3D circle ) {\r\n\t\t\t// todo: this is effectively:\r\n\t\t\t// \u2022 bisector plane-plane intersection -\u003E Line\r\n\t\t\t// \u2022 plane-line intersection for center\r\n\t\t\t// \u2022 vector length check for radius",
+      "StartLine": 167,
+      "EndLine": 173
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "Runtime\\Geometric Shapes\\Triangle.cs",
+      "Line": 105,
+      "Text": "verify clockwise vs ccw",
+      "Context": "\t\t/// \u003Csummary\u003EThe area of the triangle\u003C/summary\u003E\r\n\t\tpublic float Area =\u003E MathF.Abs( SignedArea );\r\n\r\n\t\t// todo: verify clockwise vs ccw\r\n\t\t/// \u003Csummary\u003EThe signed area of the triangle. When the triangle is defined clockwise, the area will be negative\u003C/summary\u003E\r\n\t\tpublic float SignedArea =\u003E Determinant( b - a, c - a ) / 2f;\r\n\t}",
+      "StartLine": 102,
+      "EndLine": 108
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "Runtime\\Geometric Shapes\\Triangle.cs",
+      "Line": 204,
+      "Text": "3D incircle",
+      "Context": "\t}\r\n\r\n\tpublic partial struct Triangle3D {\r\n\t\t// todo: 3D incircle\r\n\t\t// todo: 3D circumcircle\r\n\t}\r\n",
+      "StartLine": 201,
+      "EndLine": 207
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "Runtime\\Geometric Shapes\\Triangle.cs",
+      "Line": 205,
+      "Text": "3D circumcircle",
+      "Context": "\r\n\tpublic partial struct Triangle3D {\r\n\t\t// todo: 3D incircle\r\n\t\t// todo: 3D circumcircle\r\n\t}\r\n\r\n\t#endregion",
+      "StartLine": 202,
+      "EndLine": 208
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "Runtime\\Geometric Shapes\\Triangle.cs",
+      "Line": 232,
+      "Text": "contains checks here are a little strange.",
+      "Context": "\t}\r\n\r\n\tpublic partial struct Triangle3D {\r\n\t\t// todo: contains checks here are a little strange. \r\n\t\t// todo: you\u0027d kinda only be able to check against flattened 2D triangles / an infinite triangular prism\r\n\t\t// todo: or, actual contains checks with a distance threshold, but that\u0027s also a little weird? idk\r\n\t}",
+      "StartLine": 229,
+      "EndLine": 235
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "Runtime\\Geometric Shapes\\Triangle.cs",
+      "Line": 233,
+      "Text": "you\u0027d kinda only be able to check against flattened 2D triangles / an infinite triangular prism",
+      "Context": "\r\n\tpublic partial struct Triangle3D {\r\n\t\t// todo: contains checks here are a little strange. \r\n\t\t// todo: you\u0027d kinda only be able to check against flattened 2D triangles / an infinite triangular prism\r\n\t\t// todo: or, actual contains checks with a distance threshold, but that\u0027s also a little weird? idk\r\n\t}\r\n",
+      "StartLine": 230,
+      "EndLine": 236
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "Runtime\\Geometric Shapes\\Triangle.cs",
+      "Line": 234,
+      "Text": "or, actual contains checks with a distance threshold, but that\u0027s also a little weird? idk",
+      "Context": "\tpublic partial struct Triangle3D {\r\n\t\t// todo: contains checks here are a little strange. \r\n\t\t// todo: you\u0027d kinda only be able to check against flattened 2D triangles / an infinite triangular prism\r\n\t\t// todo: or, actual contains checks with a distance threshold, but that\u0027s also a little weird? idk\r\n\t}\r\n\r\n\t#endregion",
+      "StartLine": 231,
+      "EndLine": 237
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "Runtime\\Numerics\\inth.cs",
+      "Line": 64,
+      "Text": "this is a little wasteful prolly",
+      "Context": "\r\n\t\tpublic static implicit operator rat( inth ih ) =\u003E new(ih.h, 2);\r\n\t\tpublic static implicit operator inth( int i ) =\u003E new() { h = i * 2 };\r\n\t\tpublic static explicit operator float( inth i ) =\u003E i.h / 2f; // todo: this is a little wasteful prolly\r\n\r\n\t\t// unary operations\r\n\t\tpublic static inth operator -( inth ih ) =\u003E new() { h = -ih.h };",
+      "StartLine": 61,
+      "EndLine": 67
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "Runtime\\Numerics\\mathfs.cs",
+      "Line": 11,
+      "Text": "this file is under construction",
+      "Context": "\r\n\t/// \u003Csummary\u003EStatic functions appropriate for \u003Cc\u003Eusing static\u003C/c\u003E\u003C/summary\u003E\r\n\tpublic static partial class mathfs {\r\n\t\t// todo: this file is under construction\r\n\r\n\t\tconst MethodImplOptions INLINE = MethodImplOptions.AggressiveInlining;\r\n",
+      "StartLine": 8,
+      "EndLine": 14
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "Runtime\\Numerics\\mathfs.cs",
+      "Line": 34,
+      "Text": "sort these:",
+      "Context": "\t\t\t\t_ =\u003E ( new int2( \u002B1, 00 ), new int2( 00, \u002B1 ) )\r\n\t\t\t};\r\n\r\n\t\t// todo: sort these:\r\n\t\tpublic static rat round( rat r, rat interval, RoundingDirection rounding = RoundingDirection.ToEven ) =\u003E ( r / interval ).round( rounding ) * interval;\r\n\t\tpublic static rat2 round( rat2 r, rat interval, RoundingDirection rounding = RoundingDirection.ToEven ) =\u003E new(round( r.x, interval ), round( r.y, interval ));\r\n\t\tpublic static rat2 round( rat2 r, rat2 intervals, RoundingDirection rounding = RoundingDirection.ToEven ) =\u003E new(round( r.x, intervals.x ), round( r.y, intervals.y ));",
+      "StartLine": 31,
+      "EndLine": 37
+    },
+    {
+      "Id": 19,
+      "Type": "TODO",
+      "File": "Runtime\\Numerics\\mathfs.cs",
+      "Line": 39,
+      "Text": "these should probably move to codegen",
+      "Context": "\t\tpublic static rat2 round( rat2 r, rat interval, RoundingDirection rounding = RoundingDirection.ToEven ) =\u003E new(round( r.x, interval ), round( r.y, interval ));\r\n\t\tpublic static rat2 round( rat2 r, rat2 intervals, RoundingDirection rounding = RoundingDirection.ToEven ) =\u003E new(round( r.x, intervals.x ), round( r.y, intervals.y ));\r\n\r\n\t\t// todo: these should probably move to codegen\r\n\t\tpublic static int csum( this bool b ) =\u003E b ? 1 : 0;\r\n\t\tpublic static int csum( this bool2 b ) =\u003E math.csum( (int2)b );\r\n\t\tpublic static int csum( this bool3 b ) =\u003E math.csum( (int3)b );",
+      "StartLine": 36,
+      "EndLine": 42
+    },
+    {
+      "Id": 20,
+      "Type": "TODO",
+      "File": "Runtime\\Numerics\\mathfs.cs",
+      "Line": 55,
+      "Text": "codegen freya pls",
+      "Context": "\t\t\treturn 2;\r\n\t\t}\r\n\r\n\t\t// todo: codegen freya pls\r\n\t\t/// \u003Csummary\u003EAlways -1 or 1. Returns 1 if x is 0 or NaN\u003C/summary\u003E\r\n\t\tpublic static int safeSign( this float x ) =\u003E x \u003C 0 ? -1 : 1;\r\n",
+      "StartLine": 52,
+      "EndLine": 58
+    },
+    {
+      "Id": 21,
+      "Type": "TODO",
+      "File": "Runtime\\Numerics\\mathfs.cs",
+      "Line": 228,
+      "Text": "codegen pls",
+      "Context": "\t\t\treturn math.clamp( v \u002B v.rot90(), new int2( -m, -m ), new int2( m, m ) );\r\n\t\t}\r\n\r\n\t\t// todo: codegen pls\r\n\t\tpublic static float projectionTValue( float2 v, float2 n ) =\u003E math.dot( v, n ) / math.dot( n, n );\r\n\t\tpublic static float projectionTValue( float3 v, float3 n ) =\u003E math.dot( v, n ) / math.dot( n, n );\r\n\t\tpublic static float projectionTValue( float4 v, float4 n ) =\u003E math.dot( v, n ) / math.dot( n, n );",
+      "StartLine": 225,
+      "EndLine": 231
+    },
+    {
+      "Id": 22,
+      "Type": "TODO",
+      "File": "Runtime\\Numerics\\rat.cs",
+      "Line": 105,
+      "Text": "work out which rounding method this is",
+      "Context": "\t\tpublic rat min( rat other ) =\u003E this \u003C other ? this : other;\r\n\t\tpublic rat to( rat target ) =\u003E target - this;\r\n\t\tpublic int sign =\u003E MathF.Sign( n );\r\n\t\tpublic int round( RoundingDirection rounding = RoundingDirection.ToEven ) =\u003E ( n \u003C 0 == d \u003C 0 ? ( n \u002B d / 2 ) / d : ( n - d / 2 ) / d ); // todo: work out which rounding method this is\r\n\t\tpublic int floorToward0 =\u003E n \u003C 0 ? ceil : floor;\r\n\t\tpublic int ceilAwayFrom0 =\u003E n \u003C 0 ? floor : ceil;\r\n\t\tpublic int floor =\u003E ( n \u003C 0 ? n - d \u002B 1 : n ) / d;",
+      "StartLine": 102,
+      "EndLine": 108
+    },
+    {
+      "Id": 23,
+      "Type": "TODO",
+      "File": "Runtime\\Numerics\\Interfaces\\IDotProduct.cs",
+      "Line": 12,
+      "Text": "special case",
+      "Context": "\t}\r\n\r\n\tpublic static partial class mathfs {\r\n\t\t// todo: special case\r\n\t\t/// \u003Cinheritdoc cref=\u0022IDotProduct{B,D}.dot\u0022 /\u003E\r\n\t\tpublic static rat dot( int2 a, rat2 b ) =\u003E b.dot( b );\r\n\t}",
+      "StartLine": 9,
+      "EndLine": 15
+    },
+    {
+      "Id": 24,
+      "Type": "TODO",
+      "File": "Runtime\\Numerics\\Interfaces\\IVec4.cs",
+      "Line": 4,
+      "Text": ", IWedgeProduct\u003CV, W\u003E",
+      "Context": "namespace Freya {\r\n\r\n\t/// \u003Csummary\u003EOperations that are unique to 4D vectors\u003C/summary\u003E\r\n\tpublic interface IVec4\u003CV, C, D\u003E : IVec4Base\u003CV, C, D\u003E /*todo: , IWedgeProduct\u003CV, W\u003E*/ {}\r\n\r\n}",
+      "StartLine": 1,
+      "EndLine": 6
+    },
+    {
+      "Id": 25,
+      "Type": "TODO",
+      "File": "Runtime\\Numerics\\Interfaces\\IVecComponents.cs",
+      "Line": 6,
+      "Text": "coooould make a C Component\u003CV,C\u003E( V elem, int iAxis )",
+      "Context": "namespace Freya {\r\n\r\n\tpublic interface IVecComponents\u003CC\u003E {\r\n\t\t// todo: coooould make a C Component\u003CV,C\u003E( V elem, int iAxis )\r\n\t\t/// \u003Csummary\u003EReturns a component of this vector by index\u003C/summary\u003E\r\n\t\tpublic C this[ int i ] { get; }\r\n\t\t/// \u003Csummary\u003EThe minimum of the components of this vector\u003C/summary\u003E",
+      "StartLine": 3,
+      "EndLine": 9
+    },
+    {
+      "Id": 26,
+      "Type": "TODO",
+      "File": "Runtime\\Numerics\\Interfaces\\IVectorMath.cs",
+      "Line": 159,
+      "Text": "quaternions, as a treat. this is untested and unported basically lol",
+      "Context": "\t\t}\r\n\t}\r\n\r\n\t// todo: quaternions, as a treat. this is untested and unported basically lol\r\n\tpublic struct VectorMathQuat : IVectorMath\u003CQuaternion\u003E {\r\n\t\tconst MethodImplOptions INLINE = MethodImplOptions.AggressiveInlining;\r\n\t\t[MethodImpl( INLINE )] public Quaternion Zero() =\u003E new(0, 0, 0, 0);",
+      "StartLine": 156,
+      "EndLine": 162
+    },
+    {
+      "Id": 27,
+      "Type": "TODO",
+      "File": "Runtime\\Splines\\Multi-Segment Splines\\BSpline2D.cs",
+      "Line": 198,
+      "Text": "verify this, I just hacked it in, seems sus af",
+      "Context": "\t\t\t// u = knot value\r\n\t\t\tk--;\r\n\t\t\tif( k == 0 ) {\r\n\t\t\t\tif( p == knots.Length - 2 ) // todo: verify this, I just hacked it in, seems sus af\r\n\t\t\t\t\treturn knots[p] \u003C= u \u0026\u0026 u \u003C= knots[p \u002B 1] ? 1 : 0;\r\n\t\t\t\treturn knots[p] \u003C= u \u0026\u0026 u \u003C knots[p \u002B 1] ? 1 : 0;\r\n\t\t\t}",
+      "StartLine": 195,
+      "EndLine": 201
+    },
+    {
+      "Id": 28,
+      "Type": "TODO",
+      "File": "Runtime\\Splines\\Multi-Segment Splines\\CatRom2DSpline.cs",
+      "Line": 234,
+      "Text": "it\u0027s possible to cache and optimize these distance checks",
+      "Context": "\t\t\t\t\tSetKnotInternal( i, i );\r\n\t\t\t} else { // non-uniform\r\n\t\t\t\tSetKnotInternal( 0, 0 ); // first knot is 0\r\n\t\t\t\t// todo: it\u0027s possible to cache and optimize these distance checks\r\n\t\t\t\t// todo: by caching distances and only recalculating the necessary ones\r\n\t\t\t\tfor( int i = 1; i \u003C ControlPointCount; i\u002B\u002B ) {\r\n\t\t\t\t\tfloat sqDist = Vector2.SqrMagnitude( nodes[i - 1].pos - nodes[i].pos );",
+      "StartLine": 231,
+      "EndLine": 237
+    },
+    {
+      "Id": 29,
+      "Type": "TODO",
+      "File": "Runtime\\Splines\\Multi-Segment Splines\\CatRom2DSpline.cs",
+      "Line": 235,
+      "Text": "by caching distances and only recalculating the necessary ones",
+      "Context": "\t\t\t} else { // non-uniform\r\n\t\t\t\tSetKnotInternal( 0, 0 ); // first knot is 0\r\n\t\t\t\t// todo: it\u0027s possible to cache and optimize these distance checks\r\n\t\t\t\t// todo: by caching distances and only recalculating the necessary ones\r\n\t\t\t\tfor( int i = 1; i \u003C ControlPointCount; i\u002B\u002B ) {\r\n\t\t\t\t\tfloat sqDist = Vector2.SqrMagnitude( nodes[i - 1].pos - nodes[i].pos );\r\n\t\t\t\t\tSetKnotInternal( i, SplineUtils.CalcCatRomKnot( nodes[i - 1].knot, sqDist, alpha, true ) );",
+      "StartLine": 232,
+      "EndLine": 238
+    },
+    {
+      "Id": 30,
+      "Type": "TODO",
+      "File": "Runtime\\Splines\\Multi-Segment Splines\\CatRom2DSpline.cs",
+      "Line": 351,
+      "Text": "linear search, but, might want to use binary search if more than ~30 nodes",
+      "Context": "\t\t\t\treturn 0;\r\n\t\t\tif( u \u003E= GetKnot( ControlPointCount - 2 ) )\r\n\t\t\t\treturn ControlPointCount - 2; // very last knot is never used as an interval (fencepost issue |-|-|)\r\n\t\t\t// todo: linear search, but, might want to use binary search if more than ~30 nodes\r\n\t\t\tfor( int i = 0; i \u003C ControlPointCount - 1; i\u002B\u002B ) {\r\n\t\t\t\tif( u \u003C GetKnot( i \u002B 1 ) )\r\n\t\t\t\t\treturn i;",
+      "StartLine": 348,
+      "EndLine": 354
+    },
+    {
+      "Id": 31,
+      "Type": "TODO",
+      "File": "Runtime\\Splines\\Multi-Segment Splines\\NURBS2D.cs",
+      "Line": 51,
+      "Text": "unnecessary, don\u0027t do all points",
+      "Context": "\t\t\tVector2 sum = default;\r\n\r\n\t\t\tfloat norm = 0;\r\n\t\t\tfor( int i = 0; i \u003C PointCount; i\u002B\u002B ) { // todo: unnecessary, don\u0027t do all points\r\n\t\t\t\tfloat basis = Basis( i, Order, t );\r\n\t\t\t\tif( weighted ) norm \u002B= ( basis *= weights[i] );\r\n\t\t\t\tsum \u002B= points[i] * basis;",
+      "StartLine": 48,
+      "EndLine": 54
+    },
+    {
+      "Id": 32,
+      "Type": "TODO",
+      "File": "Runtime\\Splines\\Multi-Segment Splines\\NURBS2D.cs",
+      "Line": 86,
+      "Text": "wasteful as heck",
+      "Context": "\t\t\treturn W( i, k, t ) * Basis( i, k, t ) \u002B ( 1f - W( i \u002B 1, k, t ) ) * Basis( i \u002B 1, k, t );\r\n\t\t}\r\n\r\n\t\t// todo: wasteful as heck\r\n\t\tpublic float WeightedBasis( int i, int k, float t ) {\r\n\t\t\tbool weighted = Rational;\r\n\t\t\tfloat norm = 0;",
+      "StartLine": 83,
+      "EndLine": 89
+    }
+  ]
+}

@@ -1,0 +1,395 @@
+{
+  "Project": "Monika1313/Wu.CommTool",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "Modules\\Wu.CommTool.Modules.JsonTool\\Models\\JsonNode.cs",
+      "Line": 103,
+      "Text": "\u5F53\u6570\u7EC4\u503C\u4E3A\u7A7A\u65F6 \u4F1A\u5F02\u5E38",
+      "Context": "    //\u901A\u8FC7JToken\u5B9E\u4F8B\u5316\r\n    public static JsonNode FromJToken(JToken jtoken)\r\n    {\r\n        //TODO \u5F53\u6570\u7EC4\u503C\u4E3A\u7A7A\u65F6 \u4F1A\u5F02\u5E38\r\n\r\n        if (jtoken == null)\r\n            throw new ArgumentNullException(\u0022jtoken\u0022);",
+      "StartLine": 100,
+      "EndLine": 106
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "Modules\\Wu.CommTool.Modules.JsonTool\\Models\\JsonNode.cs",
+      "Line": 132,
+      "Text": "\u82E5\u6570\u7EC4\u5185\u5BB9\u4E0D\u662FJValue \u5219\u9700\u8981\u518D\u5206\u5B50\u8282\u70B9",
+      "Context": "            var children = jcontainer.Children().Select(c =\u003E FromJToken(c));\r\n            string header = string.Empty;\r\n\r\n            //Todo \u82E5\u6570\u7EC4\u5185\u5BB9\u4E0D\u662FJValue \u5219\u9700\u8981\u518D\u5206\u5B50\u8282\u70B9\r\n            //\u6570\u7EC4\u5C06\u5408\u5E76\u663E\u793A\r\n            bool IsMerge = typeof(JArray).IsAssignableFrom(type)\r\n                \u0026\u0026 children is not null",
+      "StartLine": 129,
+      "EndLine": 135
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "Modules\\Wu.CommTool.Modules.ModbusRtu\\ModbusRtuModels\\ModbusRtuFrameCreator.cs",
+      "Line": 290,
+      "Text": "0x05\u8BF7\u6C42\u5E27\u7684\u8F93\u51FA\u503C\u53EA\u80FD\u662F0xFF00\u62160x0000",
+      "Context": "            case ModbusRtuFrameType._0x04\u8BF7\u6C42\u5E27:\r\n            case ModbusRtuFrameType._0x05\u8BF7\u6C42\u5E27:\r\n            case ModbusRtuFrameType._0x06\u8BF7\u6C42\u5E27:\r\n                //TODO 0x05\u8BF7\u6C42\u5E27\u7684\u8F93\u51FA\u503C\u53EA\u80FD\u662F0xFF00\u62160x0000\r\n                unCrcFrame = $\u0022{SlaveId:X2} {Function:X2} {StartAddr:X4} {RegisterNum:X4} \u0022;\r\n                CrcCode = Wu.Utils.Crc.Crc16Modbus(unCrcFrame.GetBytes());\r\n                return Wu.CommTool.Core.Common.ModbusUtils.StrCombineCrcCode(unCrcFrame);",
+      "StartLine": 287,
+      "EndLine": 293
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "Modules\\Wu.CommTool.Modules.ModbusRtu\\Models\\ModbusRtuFrame.cs",
+      "Line": 290,
+      "Text": "0x14\u7684\u6570\u636E\u7C7B\u578B\u6709\u90E8\u5206\u672A\u505A",
+      "Context": "                    messages.Add(new MessageSubContent($\u0022{DatasFormat(CrcCode)}\u0022, ModbusRtuMessageType.CrcCode));\r\n                    break;\r\n\r\n                //TODO 0x14\u7684\u6570\u636E\u7C7B\u578B\u6709\u90E8\u5206\u672A\u505A\r\n                case ModbusRtuFrameType._0x14\u8BF7\u6C42\u5E27:\r\n                    messages.Add(new MessageSubContent($\u0022{SlaveId:X2}\u0022, ModbusRtuMessageType.SlaveId));\r\n                    messages.Add(new MessageSubContent($\u0022{(byte)Function:X2}\u0022, ModbusRtuMessageType.Function));",
+      "StartLine": 287,
+      "EndLine": 293
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "Modules\\Wu.CommTool.Modules.ModbusRtu\\Models\\ModbusRtuFrame.cs",
+      "Line": 310,
+      "Text": "\u672A\u5904\u7406\u7684\u5E27",
+      "Context": "                    messages.Add(new MessageSubContent($\u0022{DatasFormat(CrcCode)}\u0022, ModbusRtuMessageType.CrcCode));\r\n                    break;\r\n\r\n                //TODO \u672A\u5904\u7406\u7684\u5E27\r\n                //case ModbusRtuFrameType._0x15\u8BF7\u6C42\u5E27:\r\n                //    break;\r\n                //case ModbusRtuFrameType._0x15\u54CD\u5E94\u5E27:",
+      "StartLine": 307,
+      "EndLine": 313
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "Modules\\Wu.CommTool.Modules.ModbusRtu\\Models\\ModbusRtuFrame.cs",
+      "Line": 363,
+      "Text": "\u76EE\u524D\u4EC5\u5904\u7406\u5E27\u683C\u5F0F, \u4E0D\u89E3\u6790\u5E27\u5185\u5BB9\u662F\u5426\u7B26\u5408\u8981\u6C42",
+      "Context": "    {\r\n        try\r\n        {\r\n            //Todo \u76EE\u524D\u4EC5\u5904\u7406\u5E27\u683C\u5F0F, \u4E0D\u89E3\u6790\u5E27\u5185\u5BB9\u662F\u5426\u7B26\u5408\u8981\u6C42\r\n            switch (Type)\r\n            {\r\n                case ModbusRtuFrameType.\u6821\u9A8C\u5931\u8D25:",
+      "StartLine": 360,
+      "EndLine": 366
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "Modules\\Wu.CommTool.Modules.ModbusRtu\\Models\\ModbusRtuFrame.cs",
+      "Line": 451,
+      "Text": "\u4EC5\u5B9E\u73B0\u4E86\u90E8\u5206\u529F\u80FD\u7801",
+      "Context": "        SlaveId = Frame[0];                             //\u4ECE\u7AD9\u5730\u5740\r\n        Function = (ModbusRtuFunctionCode)Frame[1];     //\u529F\u80FD\u7801\r\n\r\n        //Todo \u4EC5\u5B9E\u73B0\u4E86\u90E8\u5206\u529F\u80FD\u7801\r\n        //todo \u6839\u636E\u6D88\u606F\u5185\u5BB9\u5224\u65AD\u6D88\u606F\u7684\u6709\u6548\u6027, \r\n        switch (Function)\r\n        {",
+      "StartLine": 448,
+      "EndLine": 454
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "Modules\\Wu.CommTool.Modules.ModbusRtu\\Models\\ModbusRtuFrame.cs",
+      "Line": 452,
+      "Text": "\u6839\u636E\u6D88\u606F\u5185\u5BB9\u5224\u65AD\u6D88\u606F\u7684\u6709\u6548\u6027,",
+      "Context": "        Function = (ModbusRtuFunctionCode)Frame[1];     //\u529F\u80FD\u7801\r\n\r\n        //Todo \u4EC5\u5B9E\u73B0\u4E86\u90E8\u5206\u529F\u80FD\u7801\r\n        //todo \u6839\u636E\u6D88\u606F\u5185\u5BB9\u5224\u65AD\u6D88\u606F\u7684\u6709\u6548\u6027, \r\n        switch (Function)\r\n        {\r\n            //0x01\u8BFB\u7EBF\u5708",
+      "StartLine": 449,
+      "EndLine": 455
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "Modules\\Wu.CommTool.Modules.ModbusRtu\\Models\\ModbusRtuFrame.cs",
+      "Line": 805,
+      "Text": "\u8BFB\u6587\u4EF6\u8BB0\u5F55\u529F\u80FD\u7801\u9700\u8981\u89E3\u6790",
+      "Context": "                }\r\n                break;\r\n\r\n            //TODO \u8BFB\u6587\u4EF6\u8BB0\u5F55\u529F\u80FD\u7801\u9700\u8981\u89E3\u6790\r\n            case ModbusRtuFunctionCode._0x14:\r\n                if (Frame.Length==12)\r\n                {",
+      "StartLine": 802,
+      "EndLine": 808
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "Modules\\Wu.CommTool.Modules.ModbusRtu\\Models\\ModbusRtuModel.cs",
+      "Line": 643,
+      "Text": "\u7531\u4E8E\u76D1\u63A7\u4E32\u53E3\u7F51\u7EDC\u65F6,\u8BF7\u6C42\u5E27\u548C\u5E94\u7B54\u5E27\u65F6\u95F4\u95F4\u9694\u8F83\u77ED,\u4F1A\u7167\u6210\u63A5\u6536\u7C98\u5305  \u901A\u8FC7\u5148\u622A\u53D6\u4E00\u6BB5\u6570\u636E\u5206\u6790\u662F\u5426\u4E3A\u8BF7\u6C42\u5E27,\u4E3A\u8BF7\u6C42\u5E27\u5219\u5C06\u540E\u9762\u7684\u89E3\u6790\u4E3A\u53E6\u4E00\u5E27",
+      "Context": "\r\n    //        #region \u63A5\u6536\u6570\u636E\r\n\r\n    //        //TODO \u7531\u4E8E\u76D1\u63A7\u4E32\u53E3\u7F51\u7EDC\u65F6,\u8BF7\u6C42\u5E27\u548C\u5E94\u7B54\u5E27\u65F6\u95F4\u95F4\u9694\u8F83\u77ED,\u4F1A\u7167\u6210\u63A5\u6536\u7C98\u5305  \u901A\u8FC7\u5148\u622A\u53D6\u4E00\u6BB5\u6570\u636E\u5206\u6790\u662F\u5426\u4E3A\u8BF7\u6C42\u5E27,\u4E3A\u8BF7\u6C42\u5E27\u5219\u5C06\u540E\u9762\u7684\u89E3\u6790\u4E3A\u53E6\u4E00\u5E27\r\n    //        //0X01\u8BF7\u6C42\u5E278\u5B57\u8282 0x02\u8BF7\u6C42\u5E278\u5B57\u8282 0x03\u8BF7\u6C42\u5E278\u5B57\u8282 0x04\u8BF7\u6C42\u5E278\u5B57\u8282 0x05\u8BF7\u6C42\u5E278\u5B57\u8282  0x06\u8BF7\u6C42\u5E278\u5B57\u8282 0x0F\u8BF7\u6C42\u5E27\u4E0D\u91CF\u4E0D\u5B9A 0x10\u8BF7\u6C42\u5E27\u4E0D\u91CF\u4E0D\u5B9A\r\n    //        //\u7531\u4E8E\u5927\u90E8\u5206\u8BF7\u6C42\u5E27\u957F\u5EA6\u4E3A8\u5B57\u8282 \u6545\u5BF9\u63A5\u6536\u5B57\u8282\u524D8\u5B57\u8282\u622A\u53D6\u6821\u9A8C\u5224\u65AD\u662F\u5426\u4E3A\u4E00\u5E27\u53EF\u4EE5\u89E3\u51B3\u5927\u90E8\u5206\u7C98\u5305\u95EE\u9898\r\n",
+      "StartLine": 640,
+      "EndLine": 646
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "Modules\\Wu.CommTool.Modules.ModbusRtu\\Models\\ModbusRtuModel.cs",
+      "Line": 781,
+      "Text": "\u6839\u636E\u63A5\u6536\u6570\u636E\u4E2D\u529F\u80FD\u7801\u4F4D\u7F6E\u8C03\u6574\u5E27\u81F3\u6B63\u786E\u7684\u8D77\u59CB\u4F4D\u7F6E",
+      "Context": "                    #region \u6839\u636E\u529F\u80FD\u7801\u8C03\u6574\u5E27\u81F3\u6B63\u786E\u7684\u8D77\u59CB\u4F4D\u7F6E(\u7531\u4E8E\u6570\u636E\u4E2D\u53EF\u80FD\u5B58\u5728\u7C7B\u4F3C\u529F\u80FD\u7801\u7684\u6570\u636E, \u53EF\u80FD\u4F1A\u6709\u9519\u8BEF)\r\n                    if (ComConfig.AutoFrame == Enable.\u542F\u7528 \u0026\u0026 frameCache.Count \u003E= 8 \u0026\u0026 (times \u003E 1))\r\n                    {\r\n                        //TODO \u6839\u636E\u63A5\u6536\u6570\u636E\u4E2D\u529F\u80FD\u7801\u4F4D\u7F6E\u8C03\u6574\u5E27\u81F3\u6B63\u786E\u7684\u8D77\u59CB\u4F4D\u7F6E\r\n                        //\u83B7\u53D6\u7F13\u5B58\u4E2D\u6240\u6709\u7684\u529F\u80FD\u7801\u4F4D\u7F6E\r\n                        var funcs = ModbusUtils.GetIndicesOfFunctions(frameCache);\r\n                        //\u63A5\u6536\u7F13\u5B58\u81F3\u5C112\u5B57\u8282,\u4E14\u529F\u80FD\u7801\u81F3\u5C111\u4E2A",
+      "StartLine": 778,
+      "EndLine": 784
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "Modules\\Wu.CommTool.Modules.ModbusRtu\\Models\\ModbusRtuModel.cs",
+      "Line": 834,
+      "Text": "0x03\u30010x04\u30010x10\u7C98\u5305\u95EE\u9898\u5DF2\u5904\u7406 \u5176\u4ED6\u529F\u80FD\u7801\u7684\u672A\u505A",
+      "Context": "                        var crcOk = IsModbusCrcOk(frame);       //\u5148\u9A8C\u8BC1\u524D8\u5B57\u8282\u662F\u5426\u80FD\u6821\u9A8C\u6210\u529F\r\n\r\n                        #region TODO \u8FD9\u90E8\u5206\u672A\u5B8C\u6210\r\n                        //TODO 0x03\u30010x04\u30010x10\u7C98\u5305\u95EE\u9898\u5DF2\u5904\u7406 \u5176\u4ED6\u529F\u80FD\u7801\u7684\u672A\u505A\r\n                        //\u82E58\u5B57\u8282\u6821\u9A8C\u672A\u901A\u8FC7,\u5219\u53EF\u80FD\u4E0D\u662F\u4E0A\u8FF0\u63CF\u8FF0\u7684\u8BF7\u6C42\u5E27,\u5E94\u6839\u636E\u5BF9\u5E94\u5E27\u7684\u5177\u4F53\u5185\u5BB9\u5177\u4F53\u89E3\u6790\r\n\r\n                        byte functionCode = frame[1];//\u4ECE\u5E27\u4E2D\u83B7\u53D6\u5230\u5F53\u524D\u7684\u529F\u80FD\u7801",
+      "StartLine": 831,
+      "EndLine": 837
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "Modules\\Wu.CommTool.Modules.ModbusRtu\\Models\\ModbusRtuModel.cs",
+      "Line": 876,
+      "Text": "\u6682\u65F6\u652F\u6301\u8BFB\u4E00\u6761\u6587\u4EF6\u8BB0\u5F55",
+      "Context": "                                case 0x14:\r\n                                    {\r\n                                        //0x14\u8BF7\u6C42\u5E27 \u5E27\u957F\u5EA6\u9700\u8981\u6839\u636E\u5E27\u7684\u5B9E\u9645\u60C5\u51B5\u8BA1\u7B97 \u957F\u5EA6=5\u002B7N\u4E14(N\u003E=1)   \u4ECE\u7AD9ID(1) \u529F\u80FD\u7801(1) \u5B57\u8282\u6570(1) [\u53C2\u8003\u7C7B\u578B(1) \u6587\u4EF6\u53F7(2) \u8BB0\u5F55\u53F7(2) \u8BB0\u5F55\u957F\u5EA6(2)]*N   \u6821\u9A8C\u7801(2)\r\n                                        //TODO \u6682\u65F6\u652F\u6301\u8BFB\u4E00\u6761\u6587\u4EF6\u8BB0\u5F55\r\n                                        if (frameCache.Count \u003E= 12)\r\n                                        {\r\n                                            var tempF = frameCache.Take(12).ToList();//\u622A\u53D6\u4E00\u6BB5\u8FDB\u884C\u6821\u9A8C",
+      "StartLine": 873,
+      "EndLine": 879
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "Modules\\Wu.CommTool.Modules.ModbusRtu\\Models\\ModbusRtuModel.cs",
+      "Line": 1119,
+      "Text": "\u4E34\u65F6\u6DFB\u52A0 \u81EA\u7531\u53E3\u534F\u8BAE\u81EA\u52A8\u5E94\u7B54, \u8BE5\u534F\u8BAE\u4E0D\u662Fmodbus \u6821\u9A8C\u4E0D\u4F1A\u901A\u8FC7",
+      "Context": "                {\r\n                    ShowReceiveMessage(mFrame);\r\n\r\n                    //todo \u4E34\u65F6\u6DFB\u52A0 \u81EA\u7531\u53E3\u534F\u8BAE\u81EA\u52A8\u5E94\u7B54, \u8BE5\u534F\u8BAE\u4E0D\u662Fmodbus \u6821\u9A8C\u4E0D\u4F1A\u901A\u8FC7\r\n                    #region \u81EA\u52A8\u5E94\u7B54\r\n                    if (IsAutoResponse)\r\n                    {",
+      "StartLine": 1116,
+      "EndLine": 1122
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "Modules\\Wu.CommTool.Modules.ModbusRtu\\Models\\ModbusRtuModel.cs",
+      "Line": 1194,
+      "Text": "\u89E3\u6790\u6570\u636E",
+      "Context": "    /// \u003C/summary\u003E\r\n    private void Analyse(List\u003Cbyte\u003E list)\r\n    {\r\n        //TODO \u89E3\u6790\u6570\u636E\r\n        //\u76EE\u524D\u4EC5\u652F\u630103\u529F\u80FD\u7801\u548C04\u529F\u80FD\u7801\r\n\r\n        //\u5224\u65AD\u5B57\u8282\u6570\u4E3A\u5947\u6570\u8FD8\u662F\u5076\u6570",
+      "StartLine": 1191,
+      "EndLine": 1197
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "Modules\\Wu.CommTool.Modules.ModbusRtu\\Models\\ModbusRtuModel.cs",
+      "Line": 1579,
+      "Text": "\u4F7F\u7528\u6B63\u5219\u9A8C\u8BC1\u503C\u4E3A\u6570\u503C",
+      "Context": "                ShowErrorMessage(\u0022\u672A\u6253\u5F00\u4E32\u53E3,\u65E0\u6CD5\u5199\u5165...\u0022);\r\n                return;\r\n            }\r\n            //todo \u4F7F\u7528\u6B63\u5219\u9A8C\u8BC1\u503C\u4E3A\u6570\u503C\r\n            if (obj.WriteValue == null)\r\n            {\r\n                ShowErrorMessage(\u0022\u5199\u5165\u503C\u4E0D\u80FD\u4E3A\u7A7A...\u0022);",
+      "StartLine": 1576,
+      "EndLine": 1582
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "Modules\\Wu.CommTool.Modules.ModbusRtu\\Models\\ModbusRtuModel.cs",
+      "Line": 1809,
+      "Text": "\u5C06\u4FEE\u6539\u540E\u7684\u5185\u5BB9\u5199\u5165",
+      "Context": "        //        param.Add(\u0022Value\u0022, obj);\r\n        //    var dialogResult = await dialogHost.ShowDialog(nameof(ModbusRtuAutoResponseDataEditView), param, nameof(ModbusRtuView));\r\n\r\n        //    //TODO \u5C06\u4FEE\u6539\u540E\u7684\u5185\u5BB9\u5199\u5165\r\n        //    if (dialogResult.Result == ButtonResult.OK)\r\n        //    {\r\n        //        try",
+      "StartLine": 1806,
+      "EndLine": 1812
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "Modules\\Wu.CommTool.Modules.ModbusRtu\\Models\\MrtuSerialPort.cs",
+      "Line": 190,
+      "Text": "\u6839\u636E\u63A5\u6536\u6570\u636E\u4E2D\u529F\u80FD\u7801\u4F4D\u7F6E\u8C03\u6574\u5E27\u81F3\u6B63\u786E\u7684\u8D77\u59CB\u4F4D\u7F6E",
+      "Context": "                    //\u505A\u4E3B\u7AD9\u4E0D\u9700\u8981\u8BE5\u529F\u80FD\r\n                    //if (comConfig.AutoFrame == Enable.\u542F\u7528 \u0026\u0026 frameCache.Count \u003E= 8 \u0026\u0026 (times \u003E 1))\r\n                    //{\r\n                    //    //TODO \u6839\u636E\u63A5\u6536\u6570\u636E\u4E2D\u529F\u80FD\u7801\u4F4D\u7F6E\u8C03\u6574\u5E27\u81F3\u6B63\u786E\u7684\u8D77\u59CB\u4F4D\u7F6E\r\n                    //    //\u83B7\u53D6\u7F13\u5B58\u4E2D\u6240\u6709\u7684\u529F\u80FD\u7801\u4F4D\u7F6E\r\n                    //    var funcs = ModbusUtils.GetIndicesOfFunctions(frameCache);\r\n                    //    //\u63A5\u6536\u7F13\u5B58\u81F3\u5C112\u5B57\u8282,\u4E14\u529F\u80FD\u7801\u81F3\u5C111\u4E2A",
+      "StartLine": 187,
+      "EndLine": 193
+    },
+    {
+      "Id": 19,
+      "Type": "TODO",
+      "File": "Modules\\Wu.CommTool.Modules.ModbusRtu\\Models\\MrtuSerialPort.cs",
+      "Line": 237,
+      "Text": "\u8FD9\u90E8\u5206\u672A\u5B8C\u6210",
+      "Context": "                    //    frame = frameCache.Take(8).ToList();   //\u622A\u53D6frameCache\u524D8\u4E2A\u5B57\u8282 \u5BF9\u5176\u8FDB\u884Ccrc\u6821\u9A8C,\u9A8C\u8BC1\u901A\u8FC7\u5219\u4E3A\u4E00\u5E27\r\n                    //    var crcOk = ModbusUtils.IsModbusCrcOk(frame);       //\u5148\u9A8C\u8BC1\u524D8\u5B57\u8282\u662F\u5426\u80FD\u6821\u9A8C\u6210\u529F\r\n\r\n                    //    #region TODO \u8FD9\u90E8\u5206\u672A\u5B8C\u6210\r\n                    //    //TODO 0x03\u30010x04\u30010x10\u7C98\u5305\u95EE\u9898\u5DF2\u5904\u7406 \u5176\u4ED6\u529F\u80FD\u7801\u7684\u672A\u505A\r\n                    //    //\u82E58\u5B57\u8282\u6821\u9A8C\u672A\u901A\u8FC7,\u5219\u53EF\u80FD\u4E0D\u662F\u4E0A\u8FF0\u63CF\u8FF0\u7684\u8BF7\u6C42\u5E27,\u5E94\u6839\u636E\u5BF9\u5E94\u5E27\u7684\u5177\u4F53\u5185\u5BB9\u5177\u4F53\u89E3\u6790\r\n                    //    if (!crcOk)",
+      "StartLine": 234,
+      "EndLine": 240
+    },
+    {
+      "Id": 20,
+      "Type": "TODO",
+      "File": "Modules\\Wu.CommTool.Modules.ModbusRtu\\Models\\MrtuSerialPort.cs",
+      "Line": 238,
+      "Text": "0x03\u30010x04\u30010x10\u7C98\u5305\u95EE\u9898\u5DF2\u5904\u7406 \u5176\u4ED6\u529F\u80FD\u7801\u7684\u672A\u505A",
+      "Context": "                    //    var crcOk = ModbusUtils.IsModbusCrcOk(frame);       //\u5148\u9A8C\u8BC1\u524D8\u5B57\u8282\u662F\u5426\u80FD\u6821\u9A8C\u6210\u529F\r\n\r\n                    //    #region TODO \u8FD9\u90E8\u5206\u672A\u5B8C\u6210\r\n                    //    //TODO 0x03\u30010x04\u30010x10\u7C98\u5305\u95EE\u9898\u5DF2\u5904\u7406 \u5176\u4ED6\u529F\u80FD\u7801\u7684\u672A\u505A\r\n                    //    //\u82E58\u5B57\u8282\u6821\u9A8C\u672A\u901A\u8FC7,\u5219\u53EF\u80FD\u4E0D\u662F\u4E0A\u8FF0\u63CF\u8FF0\u7684\u8BF7\u6C42\u5E27,\u5E94\u6839\u636E\u5BF9\u5E94\u5E27\u7684\u5177\u4F53\u5185\u5BB9\u5177\u4F53\u89E3\u6790\r\n                    //    if (!crcOk)\r\n                    //    {",
+      "StartLine": 235,
+      "EndLine": 241
+    },
+    {
+      "Id": 21,
+      "Type": "TODO",
+      "File": "Modules\\Wu.CommTool.Modules.ModbusRtu\\Models\\MrtuSerialPort.cs",
+      "Line": 399,
+      "Text": "\u53D6\u6D88\u4E86\u8BE5\u5904\u7684\u7B49\u5F85",
+      "Context": "    //                Debug.Write($\u0022\u53D1\u9001:{frame.Item1}\\n\u0022);\r\n    //                ExecutePublishMessage(frame.Item1);              //\u8BF7\u6C42\u53D1\u9001\u6570\u636E\u5E27\r\n    //                //await Task.Delay(50);            //\u7B49\u5F85\u4E00\u6BB5\u65F6\u95F4\r\n    //                //TODO \u53D6\u6D88\u4E86\u8BE5\u5904\u7684\u7B49\u5F85\r\n    //                await Task.Delay(frame.Item2);            //\u7B49\u5F85\u4E00\u6BB5\u65F6\u95F4\r\n    //            }\r\n    //        }",
+      "StartLine": 396,
+      "EndLine": 402
+    },
+    {
+      "Id": 22,
+      "Type": "TODO",
+      "File": "Modules\\Wu.CommTool.Modules.ModbusRtu\\Models\\RegisterValue.cs",
+      "Line": 113,
+      "Text": "\u5B57\u8282\u5E8F\u5904\u7406",
+      "Context": "//            {\r\n//                return val;\r\n//            }\r\n//            //TODO \u5B57\u8282\u5E8F\u5904\u7406\r\n//            switch (byteOrder)\r\n//            {\r\n//                case ModbusByteOrder.ABCD:",
+      "StartLine": 110,
+      "EndLine": 116
+    },
+    {
+      "Id": 23,
+      "Type": "TODO",
+      "File": "Modules\\Wu.CommTool.Modules.ModbusRtu\\Models\\UartModel.cs",
+      "Line": 582,
+      "Text": "\u6839\u636E\u63A5\u6536\u6570\u636E\u4E2D\u529F\u80FD\u7801\u4F4D\u7F6E\u8C03\u6574\u5E27\u81F3\u6B63\u786E\u7684\u8D77\u59CB\u4F4D\u7F6E",
+      "Context": "                    #region \u6839\u636E\u529F\u80FD\u7801\u8C03\u6574\u5E27\u81F3\u6B63\u786E\u7684\u8D77\u59CB\u4F4D\u7F6E(\u7531\u4E8E\u6570\u636E\u4E2D\u53EF\u80FD\u5B58\u5728\u7C7B\u4F3C\u529F\u80FD\u7801\u7684\u6570\u636E, \u53EF\u80FD\u4F1A\u6709\u9519\u8BEF)\r\n                    if (ComConfig.AutoFrame == Enable.\u542F\u7528 \u0026\u0026 frameCache.Count \u003E= 8 \u0026\u0026 (times \u003E 1))\r\n                    {\r\n                        //TODO \u6839\u636E\u63A5\u6536\u6570\u636E\u4E2D\u529F\u80FD\u7801\u4F4D\u7F6E\u8C03\u6574\u5E27\u81F3\u6B63\u786E\u7684\u8D77\u59CB\u4F4D\u7F6E\r\n                        //\u83B7\u53D6\u7F13\u5B58\u4E2D\u6240\u6709\u7684\u529F\u80FD\u7801\u4F4D\u7F6E\r\n                        var funcs = ModbusUtils.GetIndicesOfFunctions(frameCache);\r\n                        //\u63A5\u6536\u7F13\u5B58\u81F3\u5C112\u5B57\u8282,\u4E14\u529F\u80FD\u7801\u81F3\u5C111\u4E2A",
+      "StartLine": 579,
+      "EndLine": 585
+    },
+    {
+      "Id": 24,
+      "Type": "TODO",
+      "File": "Modules\\Wu.CommTool.Modules.ModbusRtu\\Models\\UartModel.cs",
+      "Line": 633,
+      "Text": "0x03\u30010x04\u30010x10\u7C98\u5305\u95EE\u9898\u5DF2\u5904\u7406 \u5176\u4ED6\u529F\u80FD\u7801\u7684\u672A\u505A",
+      "Context": "                        var crcOk = UartUtils.IsModbusCrcOk(frame);       //\u5148\u9A8C\u8BC1\u524D8\u5B57\u8282\u662F\u5426\u80FD\u6821\u9A8C\u6210\u529F\r\n\r\n                        #region TODO \u8FD9\u90E8\u5206\u672A\u5B8C\u6210\r\n                        //TODO 0x03\u30010x04\u30010x10\u7C98\u5305\u95EE\u9898\u5DF2\u5904\u7406 \u5176\u4ED6\u529F\u80FD\u7801\u7684\u672A\u505A\r\n                        //\u82E58\u5B57\u8282\u6821\u9A8C\u672A\u901A\u8FC7,\u5219\u53EF\u80FD\u4E0D\u662F\u4E0A\u8FF0\u63CF\u8FF0\u7684\u8BF7\u6C42\u5E27,\u5E94\u6839\u636E\u5BF9\u5E94\u5E27\u7684\u5177\u4F53\u5185\u5BB9\u5177\u4F53\u89E3\u6790\r\n\r\n                        byte functionCode = frame[1];//\u4ECE\u5E27\u4E2D\u83B7\u53D6\u5230\u5F53\u524D\u7684\u529F\u80FD\u7801",
+      "StartLine": 630,
+      "EndLine": 636
+    },
+    {
+      "Id": 25,
+      "Type": "TODO",
+      "File": "Modules\\Wu.CommTool.Modules.ModbusRtu\\Models\\UartModel.cs",
+      "Line": 675,
+      "Text": "\u6682\u65F6\u652F\u6301\u8BFB\u4E00\u6761\u6587\u4EF6\u8BB0\u5F55",
+      "Context": "                                case 0x14:\r\n                                    {\r\n                                        //0x14\u8BF7\u6C42\u5E27 \u5E27\u957F\u5EA6\u9700\u8981\u6839\u636E\u5E27\u7684\u5B9E\u9645\u60C5\u51B5\u8BA1\u7B97 \u957F\u5EA6=5\u002B7N\u4E14(N\u003E=1)   \u4ECE\u7AD9ID(1) \u529F\u80FD\u7801(1) \u5B57\u8282\u6570(1) [\u53C2\u8003\u7C7B\u578B(1) \u6587\u4EF6\u53F7(2) \u8BB0\u5F55\u53F7(2) \u8BB0\u5F55\u957F\u5EA6(2)]*N   \u6821\u9A8C\u7801(2)\r\n                                        //TODO \u6682\u65F6\u652F\u6301\u8BFB\u4E00\u6761\u6587\u4EF6\u8BB0\u5F55\r\n                                        if (frameCache.Count \u003E= 12)\r\n                                        {\r\n                                            var tempF = frameCache.Take(12).ToList();//\u622A\u53D6\u4E00\u6BB5\u8FDB\u884C\u6821\u9A8C",
+      "StartLine": 672,
+      "EndLine": 678
+    },
+    {
+      "Id": 26,
+      "Type": "TODO",
+      "File": "Modules\\Wu.CommTool.Modules.ModbusTcp\\Models\\MtcpDevice.cs",
+      "Line": 140,
+      "Text": "\u89E3\u6790\u63A5\u6536\u7684\u6570\u636E",
+      "Context": "            var responseFrame = new MtcpFrame(obj);\r\n            ShowReceiveMessage(responseFrame);\r\n\r\n            //TODO \u89E3\u6790\u63A5\u6536\u7684\u6570\u636E\r\n            #region \u89E3\u6790\u63A5\u6536\u7684\u6570\u636E\u503C\r\n\r\n            MtcpFrame requestFrame;",
+      "StartLine": 137,
+      "EndLine": 143
+    },
+    {
+      "Id": 27,
+      "Type": "TODO",
+      "File": "Modules\\Wu.CommTool.Modules.ModbusTcp\\Models\\MtcpFrame.cs",
+      "Line": 45,
+      "Text": "\u89E3\u6790\u5E27\u7C7B\u578B",
+      "Context": "        //PDU\u90E8\u5206\r\n        FunctionCode = (MtcpFunctionCode)PDU[0];\r\n\r\n        //TODO \u89E3\u6790\u5E27\u7C7B\u578B\r\n        switch (FunctionCode)\r\n        {\r\n            case MtcpFunctionCode._0x01:",
+      "StartLine": 42,
+      "EndLine": 48
+    },
+    {
+      "Id": 28,
+      "Type": "TODO",
+      "File": "Modules\\Wu.CommTool.Modules.ModbusTcp\\ViewModels\\ModbusTcpCustomFrameViewModel.cs",
+      "Line": 74,
+      "Text": "\u5B57\u8282\u5E8F\u4F20\u53C2",
+      "Context": "            DialogParameters param = new()\r\n            {\r\n                { \u0022Value\u0022, data.MtcpFrame },\r\n                //TODO \u5B57\u8282\u5E8F\u4F20\u53C2\r\n                //{ \u0022ModbusByteOrder\u0022, ModbusRtuModel.ByteOrder }\r\n            };\r\n            var dialogResult = await dialogHost.ShowDialog(nameof(AnalyzeMtcpFrameView), param, nameof(ModbusTcpView));",
+      "StartLine": 71,
+      "EndLine": 77
+    },
+    {
+      "Id": 29,
+      "Type": "TODO",
+      "File": "Modules\\Wu.CommTool.Modules.MqttClient\\ViewModels\\MqttClientViewModel.cs",
+      "Line": 628,
+      "Text": "\u5728\u505A\u4E00\u4E2A\u53EF\u4EE5\u4E00\u6B21\u8BA2\u9605\u591A\u4E2A\u4E3B\u9898\u7684\u65B9\u6CD5",
+      "Context": "\r\n    /// \u003Csummary\u003E\r\n    /// \u8BA2\u9605\u4E3B\u9898 \u8FD9\u4E2A\u65B9\u6CD5\u4E00\u6B21\u53EA\u80FD\u8BA2\u9605\u4E00\u4E2A\u4E3B\u9898\r\n    /// TODO \u5728\u505A\u4E00\u4E2A\u53EF\u4EE5\u4E00\u6B21\u8BA2\u9605\u591A\u4E2A\u4E3B\u9898\u7684\u65B9\u6CD5\r\n    /// \u003C/summary\u003E\r\n    /// \u003Creturns\u003E\u003C/returns\u003E\r\n    private async Task SubscribeTopic(MqttTopic mqttTopic)",
+      "StartLine": 625,
+      "EndLine": 631
+    },
+    {
+      "Id": 30,
+      "Type": "TODO",
+      "File": "Modules\\Wu.CommTool.Modules.MrtuSlave\\Models\\ModbusRtuFrame.cs",
+      "Line": 290,
+      "Text": "0x14\u7684\u6570\u636E\u7C7B\u578B\u6709\u90E8\u5206\u672A\u505A",
+      "Context": "                    messages.Add(new MessageSubContent($\u0022{DatasFormat(CrcCode)}\u0022, ModbusRtuMessageType.CrcCode));\r\n                    break;\r\n\r\n                //TODO 0x14\u7684\u6570\u636E\u7C7B\u578B\u6709\u90E8\u5206\u672A\u505A\r\n                case ModbusRtuFrameType._0x14\u8BF7\u6C42\u5E27:\r\n                    messages.Add(new MessageSubContent($\u0022{SlaveId:X2}\u0022, ModbusRtuMessageType.SlaveId));\r\n                    messages.Add(new MessageSubContent($\u0022{(byte)Function:X2}\u0022, ModbusRtuMessageType.Function));",
+      "StartLine": 287,
+      "EndLine": 293
+    },
+    {
+      "Id": 31,
+      "Type": "TODO",
+      "File": "Modules\\Wu.CommTool.Modules.MrtuSlave\\Models\\ModbusRtuFrame.cs",
+      "Line": 310,
+      "Text": "\u672A\u5904\u7406\u7684\u5E27",
+      "Context": "                    messages.Add(new MessageSubContent($\u0022{DatasFormat(CrcCode)}\u0022, ModbusRtuMessageType.CrcCode));\r\n                    break;\r\n\r\n                //TODO \u672A\u5904\u7406\u7684\u5E27\r\n                //case ModbusRtuFrameType._0x15\u8BF7\u6C42\u5E27:\r\n                //    break;\r\n                //case ModbusRtuFrameType._0x15\u54CD\u5E94\u5E27:",
+      "StartLine": 307,
+      "EndLine": 313
+    },
+    {
+      "Id": 32,
+      "Type": "TODO",
+      "File": "Modules\\Wu.CommTool.Modules.MrtuSlave\\Models\\ModbusRtuFrame.cs",
+      "Line": 363,
+      "Text": "\u76EE\u524D\u4EC5\u5904\u7406\u5E27\u683C\u5F0F, \u4E0D\u89E3\u6790\u5E27\u5185\u5BB9\u662F\u5426\u7B26\u5408\u8981\u6C42",
+      "Context": "    {\r\n        try\r\n        {\r\n            //Todo \u76EE\u524D\u4EC5\u5904\u7406\u5E27\u683C\u5F0F, \u4E0D\u89E3\u6790\u5E27\u5185\u5BB9\u662F\u5426\u7B26\u5408\u8981\u6C42\r\n            switch (Type)\r\n            {\r\n                case ModbusRtuFrameType.\u6821\u9A8C\u5931\u8D25:",
+      "StartLine": 360,
+      "EndLine": 366
+    },
+    {
+      "Id": 33,
+      "Type": "TODO",
+      "File": "Modules\\Wu.CommTool.Modules.MrtuSlave\\Models\\ModbusRtuFrame.cs",
+      "Line": 451,
+      "Text": "\u4EC5\u5B9E\u73B0\u4E86\u90E8\u5206\u529F\u80FD\u7801",
+      "Context": "        SlaveId = Frame[0];                             //\u4ECE\u7AD9\u5730\u5740\r\n        Function = (ModbusRtuFunctionCode)Frame[1];     //\u529F\u80FD\u7801\r\n\r\n        //Todo \u4EC5\u5B9E\u73B0\u4E86\u90E8\u5206\u529F\u80FD\u7801\r\n        //todo \u6839\u636E\u6D88\u606F\u5185\u5BB9\u5224\u65AD\u6D88\u606F\u7684\u6709\u6548\u6027, \r\n        switch (Function)\r\n        {",
+      "StartLine": 448,
+      "EndLine": 454
+    },
+    {
+      "Id": 34,
+      "Type": "TODO",
+      "File": "Modules\\Wu.CommTool.Modules.MrtuSlave\\Models\\ModbusRtuFrame.cs",
+      "Line": 452,
+      "Text": "\u6839\u636E\u6D88\u606F\u5185\u5BB9\u5224\u65AD\u6D88\u606F\u7684\u6709\u6548\u6027,",
+      "Context": "        Function = (ModbusRtuFunctionCode)Frame[1];     //\u529F\u80FD\u7801\r\n\r\n        //Todo \u4EC5\u5B9E\u73B0\u4E86\u90E8\u5206\u529F\u80FD\u7801\r\n        //todo \u6839\u636E\u6D88\u606F\u5185\u5BB9\u5224\u65AD\u6D88\u606F\u7684\u6709\u6548\u6027, \r\n        switch (Function)\r\n        {\r\n            //0x01\u8BFB\u7EBF\u5708",
+      "StartLine": 449,
+      "EndLine": 455
+    },
+    {
+      "Id": 35,
+      "Type": "TODO",
+      "File": "Modules\\Wu.CommTool.Modules.MrtuSlave\\Models\\ModbusRtuFrame.cs",
+      "Line": 801,
+      "Text": "\u8BFB\u6587\u4EF6\u8BB0\u5F55\u529F\u80FD\u7801\u9700\u8981\u89E3\u6790",
+      "Context": "                }\r\n                break;\r\n\r\n            //TODO \u8BFB\u6587\u4EF6\u8BB0\u5F55\u529F\u80FD\u7801\u9700\u8981\u89E3\u6790\r\n            case ModbusRtuFunctionCode._0x14:\r\n                if (Frame.Length==12)\r\n                {",
+      "StartLine": 798,
+      "EndLine": 804
+    },
+    {
+      "Id": 36,
+      "Type": "TODO",
+      "File": "Modules\\Wu.CommTool.Modules.MrtuSlave\\Models\\MrtuSlaveModel.cs",
+      "Line": 736,
+      "Text": "0x03\u30010x04\u30010x10\u7C98\u5305\u95EE\u9898\u5DF2\u5904\u7406 \u5176\u4ED6\u529F\u80FD\u7801\u7684\u672A\u505A",
+      "Context": "                        var crcOk = IsModbusCrcOk(frame);       //\u5148\u9A8C\u8BC1\u524D8\u5B57\u8282\u662F\u5426\u80FD\u6821\u9A8C\u6210\u529F\r\n\r\n                        #region TODO \u8FD9\u90E8\u5206\u672A\u5B8C\u6210\r\n                        //TODO 0x03\u30010x04\u30010x10\u7C98\u5305\u95EE\u9898\u5DF2\u5904\u7406 \u5176\u4ED6\u529F\u80FD\u7801\u7684\u672A\u505A\r\n                        //\u82E58\u5B57\u8282\u6821\u9A8C\u672A\u901A\u8FC7,\u5219\u53EF\u80FD\u4E0D\u662F\u4E0A\u8FF0\u63CF\u8FF0\u7684\u8BF7\u6C42\u5E27,\u5E94\u6839\u636E\u5BF9\u5E94\u5E27\u7684\u5177\u4F53\u5185\u5BB9\u5177\u4F53\u89E3\u6790\r\n\r\n                        byte functionCode = frame[1];//\u4ECE\u5E27\u4E2D\u83B7\u53D6\u5230\u5F53\u524D\u7684\u529F\u80FD\u7801",
+      "StartLine": 733,
+      "EndLine": 739
+    },
+    {
+      "Id": 37,
+      "Type": "TODO",
+      "File": "Modules\\Wu.CommTool.Modules.MrtuSlave\\Models\\MrtuSlaveModel.cs",
+      "Line": 778,
+      "Text": "\u6682\u65F6\u652F\u6301\u8BFB\u4E00\u6761\u6587\u4EF6\u8BB0\u5F55",
+      "Context": "                                case 0x14:\r\n                                    {\r\n                                        //0x14\u8BF7\u6C42\u5E27 \u5E27\u957F\u5EA6\u9700\u8981\u6839\u636E\u5E27\u7684\u5B9E\u9645\u60C5\u51B5\u8BA1\u7B97 \u957F\u5EA6=5\u002B7N\u4E14(N\u003E=1)   \u4ECE\u7AD9ID(1) \u529F\u80FD\u7801(1) \u5B57\u8282\u6570(1) [\u53C2\u8003\u7C7B\u578B(1) \u6587\u4EF6\u53F7(2) \u8BB0\u5F55\u53F7(2) \u8BB0\u5F55\u957F\u5EA6(2)]*N   \u6821\u9A8C\u7801(2)\r\n                                        //TODO \u6682\u65F6\u652F\u6301\u8BFB\u4E00\u6761\u6587\u4EF6\u8BB0\u5F55\r\n                                        if (frameCache.Count \u003E= 12)\r\n                                        {\r\n                                            var tempF = frameCache.Take(12).ToList();//\u622A\u53D6\u4E00\u6BB5\u8FDB\u884C\u6821\u9A8C",
+      "StartLine": 775,
+      "EndLine": 781
+    },
+    {
+      "Id": 38,
+      "Type": "TODO",
+      "File": "Modules\\Wu.CommTool.Modules.NetworkTool\\ViewModels\\NetworkToolViewModel.cs",
+      "Line": 108,
+      "Text": "\u6D4B\u8BD5\u7528netsh\u548Ccmd\u90FD\u53EA\u80FD\u4E00\u6B21\u6267\u884C\u4E00\u6761\u547D\u4EE4,\u8FD8\u9700\u8981\u518D\u4F18\u5316",
+      "Context": "\r\n            NetworkCardConfig xx = SelectedConfig;//\u5C06\u9009\u4E2D\u9879\u4F5C\u4E3A\u914D\u7F6E\u6587\u4EF6\u8BBE\u7F6E\r\n\r\n            //TODO \u6D4B\u8BD5\u7528netsh\u548Ccmd\u90FD\u53EA\u80FD\u4E00\u6B21\u6267\u884C\u4E00\u6761\u547D\u4EE4,\u8FD8\u9700\u8981\u518D\u4F18\u5316\r\n            #region \u4F7F\u7528cmd\u6267\u884C\r\n            string cmd = $\u0022netsh interface ipv4 set address \\\u0022{nwc.NetConnectionId}\\\u0022 static {xx.Ipv4s[0].Address} {xx.Ipv4s[0].SubnetMask} {xx.Ipv4s[0].DefaultGateway}\u0022;\r\n            results.Add(ExecuteCommands(cmd));",
+      "StartLine": 105,
+      "EndLine": 111
+    },
+    {
+      "Id": 39,
+      "Type": "TODO",
+      "File": "Modules\\Wu.CommTool.Modules.NetworkTool\\ViewModels\\NetworkToolViewModel.cs",
+      "Line": 228,
+      "Text": "\u82E5\u5DF2\u7ECF\u542F\u7528DHCP\u5219\u4F1A\u62A5\u9519, \u9700\u8981\u8BBE\u7F6E\u5DF2\u542F\u7528DHCP\u65F6\u6309\u94AE\u4E0D\u53EF\u7528",
+      "Context": "\r\n            var result = ExecuteNetshCommand(netshCmd);\r\n\r\n            //TODO \u82E5\u5DF2\u7ECF\u542F\u7528DHCP\u5219\u4F1A\u62A5\u9519, \u9700\u8981\u8BBE\u7F6E\u5DF2\u542F\u7528DHCP\u65F6\u6309\u94AE\u4E0D\u53EF\u7528\r\n            if (result.Status)\r\n            {\r\n                HcGrowlExtensions.Success(\u0022\u542F\u7528Dhcp\u6210\u529F\u0022);",
+      "StartLine": 225,
+      "EndLine": 231
+    }
+  ]
+}

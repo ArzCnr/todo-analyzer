@@ -1,0 +1,105 @@
+{
+  "Project": "Jonno12345/TileIconifier",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "TileIconifier.Core\\Shortcut\\ShortcutItem.cs",
+      "Line": 101,
+      "Text": "merge this with property IconifiedByTileIconifier at some point, should be a better indicator but won\u0027t work retroactively",
+      "Context": "\r\n        public bool IsValidForIconification =\u003E !string.IsNullOrEmpty(TargetInfo.FilePath) \u0026\u0026 File.Exists(TargetInfo.FilePath);\r\n\r\n        //todo: merge this with property IconifiedByTileIconifier at some point, should be a better indicator but won\u0027t work retroactively\r\n        public bool IsIconified =\u003E File.Exists(VisualElementManifestPath)\r\n                                   \u0026\u0026 Directory.Exists(VisualElementsPath)\r\n                                   \u0026\u0026 File.Exists(FullMediumIconPath)",
+      "StartLine": 98,
+      "EndLine": 104
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "TileIconifier.Core\\Shortcut\\ShortcutItemImage.cs",
+      "Line": 119,
+      "Text": "Find an immutable way?",
+      "Context": "\r\n        public override int GetHashCode()\r\n        {\r\n            // Getting hash codes from volatile variables doesn\u0027t seem a good move... //TODO Find an immutable way?\r\n            var hashCode = Bytes?.GetHashCode() ?? 0;\r\n            hashCode = (hashCode*397) ^ X;\r\n            hashCode = (hashCode*397) ^ Y;",
+      "StartLine": 116,
+      "EndLine": 122
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "TileIconifier\\Controls\\IconifierPanel\\TileIconifierPanel.cs",
+      "Line": 280,
+      "Text": "Set this with the output size",
+      "Context": "\r\n        private void SetupPannablePictureBoxes()\r\n        {\r\n            //TODO: Set this with the output size\r\n            _panPctMediumIcon.TextOverlayLocation = new Point(6, 78);\r\n\r\n            _pannablePictureBoxMetaDatas.Add(new PannablePictureBoxMetaData",
+      "StartLine": 277,
+      "EndLine": 283
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "TileIconifier\\Controls\\IconifierPanel\\TileIconifierPanel.cs",
+      "Line": 304,
+      "Text": "",
+      "Context": "\r\n        private void ResetValidation()\r\n        {\r\n            //TODO\r\n            colorPanel.ResetValidation();\r\n        }\r\n",
+      "StartLine": 301,
+      "EndLine": 307
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "TileIconifier\\Controls\\IconifierPanel\\TileIconifierPanel.cs",
+      "Line": 333,
+      "Text": "",
+      "Context": "            return valid \u0026\u0026 colorPanelValid;\r\n        }\r\n\r\n        //TODO\r\n        private void AddEventHandlers()\r\n        {\r\n            colorPanel.ColorUpdate \u002B= ColorPanelColorUpdate;",
+      "StartLine": 330,
+      "EndLine": 336
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "TileIconifier.Core\\Custom\\WindowsStoreShellMethod\\WindowsStoreLibrary.cs",
+      "Line": 134,
+      "Text": "improve this...",
+      "Context": "        private static string GetIconPath(string iconTag)\r\n        {\r\n            //this is a somewhat hit and miss method... get the highest resolution icon with the file name and in the folder specified.\r\n            //TODO: improve this...\r\n\r\n            Match iconPathRegex;\r\n            try",
+      "StartLine": 131,
+      "EndLine": 137
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "TileIconifier\\Controls\\IconifierPanel\\PictureBox\\PannablePictureBox.cs",
+      "Line": 755,
+      "Text": "Pass these values in if there is ever a new tile type available",
+      "Context": "            {\r\n                //get the width of the text before any manipulation\r\n                var textWidth = e.Graphics.MeasureString(TextOverlay, overlayFont).Width;\r\n                //maximum length for a string, without spaces, to fit on the initial line - TODO: Pass these values in if there is ever a new tile type available\r\n                var maxSingleLineLength = 90 * scaleFactor;\r\n                //maximum length of a line before truncating with ellipsis\r\n                var ellipsisLength = 91 * scaleFactor;",
+      "StartLine": 752,
+      "EndLine": 758
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "TileIconifier\\Controls\\IconifierPanel\\PictureBox\\PannablePictureBox.cs",
+      "Line": 837,
+      "Text": "16 should really be passed in if new tile types ever become available",
+      "Context": "                        }\r\n                    }\r\n\r\n                    //draw our lines, first line 16px higher than the default (?) TODO: 16 should really be passed in if new tile types ever become available\r\n                    e.Graphics.DrawString(firstLine, overlayFont, overlayBrush,\r\n                        new PointF(overlayLoc.X, overlayLoc.Y - 16 * scaleFactor));\r\n                    e.Graphics.DrawString(secondLine, overlayFont, overlayBrush, overlayLoc);",
+      "StartLine": 834,
+      "EndLine": 840
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "TileIconifier.Core\\Custom\\Steam\\KeyValues\\KeyValues.cs",
+      "Line": 293,
+      "Text": "Find an immutable way?",
+      "Context": "        {\r\n            unchecked\r\n            {\r\n                // Getting hash codes from volatile variables doesn\u0027t seem a good move... //TODO Find an immutable way?\r\n                var result = Name?.GetHashCode() ?? 0;\r\n                result = (result * 397) ^ (KeyNameValues?.GetHashCode() ?? 0);\r\n                result = (result * 397) ^ (KeyChilds?.GetHashCode() ?? 0);",
+      "StartLine": 290,
+      "EndLine": 296
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "TileIconifier.Core\\Custom\\Steam\\KeyValues\\KeyValues_Data.cs",
+      "Line": 154,
+      "Text": "Find an immutable way?",
+      "Context": "        /// \u003Cfilterpriority\u003E2\u003C/filterpriority\u003E\r\n        public override int GetHashCode()\r\n        {\r\n            // Getting hash codes from volatile variables doesn\u0027t seem a good move... //TODO Find an immutable way?\r\n\r\n            var result = Key?.GetHashCode() ?? 0;\r\n            result = (result*397) ^ (Value?.GetHashCode() ?? 0);",
+      "StartLine": 151,
+      "EndLine": 157
+    }
+  ]
+}

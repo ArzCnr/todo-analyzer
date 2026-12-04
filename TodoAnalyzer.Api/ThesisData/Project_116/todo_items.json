@@ -1,0 +1,125 @@
+{
+  "Project": "willowlab1083/roblox-enhanced-launcher",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "Bloxstrap\\App.xaml.cs",
+      "Line": 16,
+      "Text": "move the rest of these to StaticContent.cs at some point",
+      "Context": "    /// \u003C/summary\u003E\r\n    public partial class App : Application\r\n    {\r\n        // TODO: move the rest of these to StaticContent.cs at some point\r\n#if QA_BUILD\r\n        public const string ProjectName = \u0022roblox-enhanced-launcher-QA\u0022;\r\n#else",
+      "StartLine": 13,
+      "EndLine": 19
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "Bloxstrap\\Bootstrapper.cs",
+      "Line": 917,
+      "Text": "this is too expensive",
+      "Context": "\r\n                if (dirName != App.PlayerState.Prop.VersionGuid \u0026\u0026 dirName != App.StudioState.Prop.VersionGuid)\r\n                {\r\n                    // TODO: this is too expensive\r\n                    //Filesystem.AssertReadOnlyDirectory(dir);\r\n\r\n                    // check if it\u0027s still being used first",
+      "StartLine": 914,
+      "EndLine": 920
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "Bloxstrap\\Installer.cs",
+      "Line": 625,
+      "Text": "translation?",
+      "Context": "                        }\r\n                    }\r\n\r\n                    // TODO: translation?\r\n                    Frontend.ShowMessageBox(\r\n                        $\u0022As of November 28th 2026, Bloxstrap has been renamed to roblox-enhanced-launcher. Read [the news]({StaticContent.WebsiteBase}/newsletter/2026-11-28-bloxstrap-is-now-roblox-enhanced-launcher) to learn more about the change.\u0022,\r\n                        MessageBoxImage.Information);",
+      "StartLine": 622,
+      "EndLine": 628
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "Bloxstrap\\Installer.cs",
+      "Line": 671,
+      "Text": "this is obsolete now",
+      "Context": "                        releaseNoteVersion = currentVer;\r\n                    }\r\n\r\n                    // TODO: this is obsolete now\r\n                    Utilities.ShellExecute($\u0022https://github.com/{App.ProjectRepository}/wiki/Release-notes-for-roblox-enhanced-launcher-v{releaseNoteVersion}\u0022);\r\n                }\r\n#pragma warning restore CS0162 // Unreachable code detected",
+      "StartLine": 668,
+      "EndLine": 674
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "Bloxstrap\\Utility\\Thumbnails.cs",
+      "Line": 11,
+      "Text": "remove requests from list once they\u0027re finished or failed",
+      "Context": "{\r\n    internal static class Thumbnails\r\n    {\r\n        // TODO: remove requests from list once they\u0027re finished or failed\r\n        /// \u003Cremarks\u003E\r\n        /// Returned array may contain null values\r\n        /// \u003C/remarks\u003E",
+      "StartLine": 8,
+      "EndLine": 14
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "Bloxstrap\\Models\\APIs\\Roblox\\ThumbnailRequest.cs",
+      "Line": 12,
+      "Text": "make this an enum",
+      "Context": "        public ulong TargetId { get; set; }\r\n\r\n        /// \u003Csummary\u003E\r\n        /// TODO: make this an enum\r\n        /// List of valid types can be found at https://thumbnails.roblox.com//docs/index.html\r\n        /// \u003C/summary\u003E\r\n        [JsonPropertyName(\u0022type\u0022)]",
+      "StartLine": 9,
+      "EndLine": 15
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "Bloxstrap\\Models\\APIs\\Roblox\\ThumbnailRequest.cs",
+      "Line": 25,
+      "Text": "make this an enum",
+      "Context": "        public string Size { get; set; } = \u002230x30\u0022;\r\n\r\n        /// \u003Csummary\u003E\r\n        /// TODO: make this an enum\r\n        /// List of valid types can be found at https://thumbnails.roblox.com//docs/index.html\r\n        /// \u003C/summary\u003E\r\n        [JsonPropertyName(\u0022format\u0022)]",
+      "StartLine": 22,
+      "EndLine": 28
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "Bloxstrap\\UI\\Elements\\Bootstrapper\\CustomDialog.Elements.cs",
+      "Line": 399,
+      "Text": "put elementgrid inside a border?",
+      "Context": "\r\n            // set the margin \u0026 padding on the element grid\r\n            dialog.ElementGrid.Margin = dialog.Margin;\r\n            // TODO: put elementgrid inside a border?\r\n\r\n            dialog.Margin = new Thickness(0, 0, 0, 0);\r\n            dialog.Padding = new Thickness(0, 0, 0, 0);",
+      "StartLine": 396,
+      "EndLine": 402
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "Bloxstrap\\UI\\Elements\\Bootstrapper\\CustomDialog.Utilities.cs",
+      "Line": 208,
+      "Text": "this is bad :(",
+      "Context": "            if (sourcePath == null)\r\n                return null;\r\n\r\n            // TODO: this is bad :(\r\n            return sourcePath.Replace(\u0022theme://\u0022, $\u0022{dialog.ThemeDir}\\\\\u0022);\r\n        }\r\n",
+      "StartLine": 205,
+      "EndLine": 211
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "Bloxstrap\\UI\\Elements\\Controls\\MarkdownTextBlock.cs",
+      "Line": 64,
+      "Text": "better colour?",
+      "Context": "                    case \u0027=\u0027: // marked\r\n                        {\r\n                            var childInline = new Span(GetWpfInlineFromMarkdownInline(emphasisInline.FirstChild));\r\n                            childInline.Background = new SolidColorBrush(Color.FromArgb(50, 255, 255, 255)); // TODO: better colour?\r\n                            return childInline;\r\n                        }\r\n                }",
+      "StartLine": 61,
+      "EndLine": 67
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "Bloxstrap\\UI\\Elements\\Dialogs\\AddCustomThemeDialog.xaml.cs",
+      "Line": 45,
+      "Text": "this sucks",
+      "Context": "            int i = count \u002B 1;\r\n            string name = string.Format(Strings.CustomTheme_DefaultName, i);\r\n\r\n            // TODO: this sucks\r\n            if (File.Exists(GetThemePath(name)))\r\n                name = string.Format(Strings.CustomTheme_DefaultName, $\u0022{i}-{Random.Shared.Next(1, 100000)}\u0022); // easy\r\n",
+      "StartLine": 42,
+      "EndLine": 48
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "Bloxstrap\\UI\\ViewModels\\Settings\\AppearanceViewModel.cs",
+      "Line": 95,
+      "Text": "only fire when needed",
+      "Context": "            set\r\n            {\r\n                App.Settings.Prop.BootstrapperStyle = value;\r\n                OnPropertyChanged(nameof(CustomThemesExpanded)); // TODO: only fire when needed\r\n            }\r\n        }\r\n",
+      "StartLine": 92,
+      "EndLine": 98
+    }
+  ]
+}

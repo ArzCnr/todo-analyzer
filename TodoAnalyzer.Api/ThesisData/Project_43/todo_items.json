@@ -1,0 +1,125 @@
+{
+  "Project": "aaubry/YamlDotNet",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "YamlDotNet.Analyzers.StaticGenerator\\StaticTypeInspectorFile.cs",
+      "Line": 261,
+      "Text": "replace null with the class for the typeconverter.",
+      "Context": "                var converterType = (Type)argument.Value!;\r\n                Write($\u0022typeof({converterType.FullName})\u0022, false);\r\n            }\r\n            Write($\u0022){finalChar}\u0022); //TODO: replace null with the class for the typeconverter.\r\n        }\r\n    }\r\n}",
+      "StartLine": 258,
+      "EndLine": 264
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "YamlDotNet\\Core\\CharacterAnalyzer.cs",
+      "Line": 160,
+      "Text": "using it this way doesn\u0027t break anything, it\u0027s not really wrong...",
+      "Context": "\r\n        public bool Check(string expectedCharacters, int offset = 0)\r\n        {\r\n            // Todo: using it this way doesn\u0027t break anything, it\u0027s not really wrong...\r\n            Debug.Assert(expectedCharacters.Length \u003E 1, \u0022Use Check(char, int) instead.\u0022);\r\n\r\n            var character = Buffer.Peek(offset);",
+      "StartLine": 157,
+      "EndLine": 163
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "YamlDotNet\\Core\\Emitter.cs",
+      "Line": 177,
+      "Text": "well, move into StateMachine() then",
+      "Context": "                finally\r\n                {\r\n                    // Only dequeue after calling state_machine because it checks how many events are in the queue.\r\n                    // Todo: well, move into StateMachine() then\r\n                    events.Dequeue();\r\n                }\r\n            }",
+      "StartLine": 174,
+      "EndLine": 180
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "YamlDotNet\\Core\\Emitter.cs",
+      "Line": 1350,
+      "Text": "isn\u0027t this what CharacterAnalyser is for?",
+      "Context": "            }\r\n        }\r\n\r\n        // Todo: isn\u0027t this what CharacterAnalyser is for?\r\n        private static bool IsSpace(char character)\r\n        {\r\n            return character == \u0027 \u0027;",
+      "StartLine": 1347,
+      "EndLine": 1353
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "YamlDotNet\\RepresentationModel\\YamlMappingNode.cs",
+      "Line": 205,
+      "Text": "The representation model should be redesigned, because here the anchor could be null but that would be invalid YAML",
+      "Context": "                if (entry.Key is YamlAliasNode)\r\n                {\r\n                    keysToUpdate ??= [];\r\n                    // TODO: The representation model should be redesigned, because here the anchor could be null but that would be invalid YAML\r\n                    keysToUpdate.Add(entry.Key, state.GetNode(entry.Key.Anchor!, entry.Key.Start, entry.Key.End));\r\n                }\r\n                if (entry.Value is YamlAliasNode)",
+      "StartLine": 202,
+      "EndLine": 208
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "YamlDotNet\\RepresentationModel\\YamlMappingNode.cs",
+      "Line": 211,
+      "Text": "The representation model should be redesigned, because here the anchor could be null but that would be invalid YAML",
+      "Context": "                if (entry.Value is YamlAliasNode)\r\n                {\r\n                    valuesToUpdate ??= [];\r\n                    // TODO: The representation model should be redesigned, because here the anchor could be null but that would be invalid YAML\r\n                    valuesToUpdate.Add(entry.Key, state.GetNode(entry.Value.Anchor!, entry.Value.Start, entry.Value.End));\r\n                }\r\n            }",
+      "StartLine": 208,
+      "EndLine": 214
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "YamlDotNet.Test\\Core\\EmitterTests.cs",
+      "Line": 226,
+      "Text": "Why involve the rep. model when testing the Emitter? Can we match using a regex?",
+      "Context": "\r\n            var yaml = EmittedTextFrom(StreamedDocumentWith(events));\r\n\r\n            // Todo: Why involve the rep. model when testing the Emitter? Can we match using a regex?\r\n            var stream = new YamlStream();\r\n            stream.Load(new StringReader(yaml));\r\n            var sequence = (YamlSequenceNode)stream.Documents[0].RootNode;",
+      "StartLine": 223,
+      "EndLine": 229
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "YamlDotNet.Test\\Serialization\\SerializationTests.cs",
+      "Line": 479,
+      "Text": "use RegEx once FluentAssertions 2.2 is released",
+      "Context": "            Serializer.Serialize(writer, input, input.GetType());\r\n            var text = writer.ToString();\r\n\r\n            // Todo: use RegEx once FluentAssertions 2.2 is released\r\n            text.TrimEnd(\u0027\\r\u0027, \u0027\\n\u0027).Should().Be(\u0022fourthTest: Fourth\u0022);\r\n\r\n            var output = Deserializer.Deserialize\u003CNameConvention\u003E(UsingReaderFor(text));",
+      "StartLine": 476,
+      "EndLine": 482
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "YamlDotNet.Test\\Serialization\\SerializationTests.cs",
+      "Line": 506,
+      "Text": "use RegEx once FluentAssertions 2.2 is released",
+      "Context": "            serializer.Serialize(writer, input, input.GetType());\r\n            var text = writer.ToString();\r\n\r\n            // Todo: use RegEx once FluentAssertions 2.2 is released\r\n            text.TrimEnd(\u0027\\r\u0027, \u0027\\n\u0027).Should().Be(\u0022fourthOverride: Fourth\u0022);\r\n\r\n            DeserializerBuilder.WithAttributeOverride\u003CNameConvention\u003E(n =\u003E n.AliasTest, attribute);",
+      "StartLine": 503,
+      "EndLine": 509
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "YamlDotNet.Test\\Serialization\\SerializationTests.cs",
+      "Line": 516,
+      "Text": "is the assert on the string necessary?",
+      "Context": "        }\r\n\r\n        [Fact]\r\n        // Todo: is the assert on the string necessary?\r\n        public void RoundtripDerivedClass()\r\n        {\r\n            var obj = new InheritanceExample",
+      "StartLine": 513,
+      "EndLine": 519
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "YamlDotNet.Test\\Serialization\\SerializationTests.cs",
+      "Line": 929,
+      "Text": "this is actually roundtrip",
+      "Context": "        }\r\n\r\n        [Fact]\r\n        // Todo: this is actually roundtrip\r\n        public void DeserializationOfDefaultsWorkInJson()\r\n        {\r\n            var writer = new StringWriter();",
+      "StartLine": 926,
+      "EndLine": 932
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "YamlDotNet.Test\\Spec\\SerializerSpecTests.cs",
+      "Line": 41,
+      "Text": "research why these are ignored",
+      "Context": "\r\n        private static readonly List\u003Cstring\u003E ignoredSuites = new List\u003Cstring\u003E\r\n        {\r\n            //TODO: research why these are ignored\r\n            \u002226DV\u0022, \u00222AUY\u0022, \u00222JQS\u0022, \u00222LFX\u0022, \u00222SXE\u0022, \u00222XXW\u0022, \u002233X3\u0022, \u002235KP\u0022, \u002236F6\u0022, \u00223GZX\u0022, \u00223R3P\u0022, \u00223UYS\u0022, \u00224ABK\u0022, \u00224CQQ\u0022, \u00224GC6\u0022,\r\n            \u00224QFQ\u0022, \u00224UYU\u0022, \u00224ZYM\u0022, \u002252DL\u0022, \u0022565N\u0022, \u002257H4\u0022, \u00225BVJ\u0022, \u00225GBF\u0022, \u00225MUD\u0022, \u00225TYM\u0022, \u00225WE3\u0022, \u00226BFJ\u0022, \u00226CK3\u0022, \u00226FWR\u0022, \u00226HB6\u0022,\r\n            \u00226JQW\u0022, \u00226JWB\u0022, \u00226KGN\u0022, \u00226LVF\u0022, \u00226M2F\u0022, \u00226PBE\u0022, \u00226SLA\u0022, \u00226WLZ\u0022, \u00226XDY\u0022, \u00226ZKB\u0022, \u0022735Y\u0022, \u002274H7\u0022, \u0022753E\u0022, \u00227BMT\u0022, \u00227BUB\u0022,",
+      "StartLine": 38,
+      "EndLine": 44
+    }
+  ]
+}

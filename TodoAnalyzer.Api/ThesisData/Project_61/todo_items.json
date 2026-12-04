@@ -1,0 +1,165 @@
+{
+  "Project": "microsoft/sbom-tool",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Sbom.Api\\Config\\ApiConfigurationBuilder.cs",
+      "Line": 126,
+      "Text": "update to SPDX 3.0 for default.",
+      "Context": "            throw new ArgumentException($\u0022\u0027{nameof(outputPath)}\u0027 cannot be null or whitespace.\u0022, nameof(outputPath));\r\n        }\r\n\r\n        // TODO: update to SPDX 3.0 for default.\r\n        if (specifications is null || specifications.Count == 0)\r\n        {\r\n            specifications = ApiConstants.SupportedSbomSpecifications;",
+      "StartLine": 123,
+      "EndLine": 129
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Sbom.Api\\Entities\\FileValidationResult.cs",
+      "Line": 31,
+      "Text": "Deprecate FileValidationResult to use EntityError",
+      "Context": "    /// \u003C/summary\u003E\r\n    public string? Identifier { get; set; }\r\n\r\n    // TODO: Deprecate FileValidationResult to use EntityError\r\n    public EntityError ToEntityError()\r\n    {\r\n        var errorType = EntityErrorType.Other;",
+      "StartLine": 28,
+      "EndLine": 34
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Sbom.Api\\Executors\\ComponentToPackageInfoConverter.cs",
+      "Line": 28,
+      "Text": "Remove and use interface",
+      "Context": "    private readonly ILogger log;\r\n    private readonly IOSUtils osUtils;\r\n\r\n    // TODO: Remove and use interface\r\n    // For unit testing only\r\n    public ComponentToPackageInfoConverter() { }\r\n",
+      "StartLine": 25,
+      "EndLine": 31
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Sbom.Api\\Hashing\\HashCodeGenerator.cs",
+      "Line": 46,
+      "Text": "make this be bytes instead of converting to string.",
+      "Context": "            {\r\n                Algorithm = hashAlgorithmName,\r\n\r\n                // TODO make this be bytes instead of converting to string.\r\n                ChecksumValue = BitConverter.ToString(checksum).Replace(\u0022-\u0022, string.Empty)\r\n            };\r\n",
+      "StartLine": 43,
+      "EndLine": 49
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Sbom.Api\\Hashing\\HashCodeGenerator.cs",
+      "Line": 51,
+      "Text": "check if using multiple streams is cheaper than resuing the same stream.",
+      "Context": "            };\r\n\r\n            // Seek to origin for the next hashing algorithm\r\n            // TODO check if using multiple streams is cheaper than resuing the same stream.\r\n            bufferedStream.Seek(0, SeekOrigin.Begin);\r\n        }\r\n",
+      "StartLine": 48,
+      "EndLine": 54
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Sbom.Api\\Manifest\\ManifestParserProvider.cs",
+      "Line": 33,
+      "Text": "implement getHashCode() in manifest interface.",
+      "Context": "            var supportedManifestFormats = manifestInterface.RegisterManifest();\r\n            foreach (var manifestFormat in supportedManifestFormats)\r\n            {\r\n                // TODO implement getHashCode() in manifest interface.\r\n                manifestMap[$\u0022{manifestFormat.Name}:{manifestFormat.Version}\u0022] = manifestInterface;\r\n            }\r\n        }",
+      "StartLine": 30,
+      "EndLine": 36
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Sbom.Api\\MetaData\\LocalMetadataProvider.cs",
+      "Line": 50,
+      "Text": "get tool version from dll manifest.",
+      "Context": "            {\r\n                { MetadataKey.SbomToolName, ProductName },\r\n\r\n                // TODO get tool version from dll manifest.\r\n                { MetadataKey.SbomToolVersion, Version.Value }\r\n            };\r\n",
+      "StartLine": 47,
+      "EndLine": 53
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Sbom.Api\\Output\\FileOutputWriter.cs",
+      "Line": 12,
+      "Text": "Use serilog.",
+      "Context": "\r\n/// \u003Csummary\u003E\r\n/// Writes a string to a file.\r\n/// TODO Use serilog.\r\n/// \u003C/summary\u003E\r\npublic class FileOutputWriter : IOutputWriter\r\n{",
+      "StartLine": 9,
+      "EndLine": 15
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Sbom.Api\\Utils\\Constants.cs",
+      "Line": 29,
+      "Text": "move to test csproj",
+      "Context": "        Version = \u00223.0\u0022\r\n    };\r\n\r\n    // TODO: move to test csproj\r\n    public static ManifestInfo TestManifestInfo = new ManifestInfo\r\n    {\r\n        Name = \u0022TestManifest\u0022,",
+      "StartLine": 26,
+      "EndLine": 32
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Sbom.Api\\Workflows\\SbomGenerationWorkflow.cs",
+      "Line": 150,
+      "Text": "Create EntityError with exception message and record to surface unexpected exceptions to client.",
+      "Context": "                    deleteSbomDir = true;\r\n                }\r\n\r\n                // TODO: Create EntityError with exception message and record to surface unexpected exceptions to client.\r\n                return false;\r\n            }\r\n            finally",
+      "StartLine": 147,
+      "EndLine": 153
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Sbom.Extensions\\Entities\\ExternalDocumentReferenceInfo.cs",
+      "Line": 12,
+      "Text": "Move to Contracts",
+      "Context": "/// \u003Csummary\u003E\r\n/// Represents the property that is needed to generate External Document Reference.\r\n/// \u003C/summary\u003E\r\npublic class ExternalDocumentReferenceInfo // TODO: Move to Contracts\r\n{\r\n    /// \u003Csummary\u003E\r\n    /// Gets or sets the name of the external SBOM document.",
+      "StartLine": 9,
+      "EndLine": 15
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Sbom.Extensions\\Entities\\GenerationData.cs",
+      "Line": 12,
+      "Text": "Move to contracts",
+      "Context": "/// \u003Csummary\u003E\r\n/// A data structure that is used to store the data generated during SBOM generation.\r\n/// \u003C/summary\u003E\r\npublic class GenerationData // TODO: Move to contracts\r\n{\r\n    /// \u003Csummary\u003E\r\n    /// Gets or sets a list of checksums for all the files that were traversed during SBOM generation.",
+      "StartLine": 9,
+      "EndLine": 15
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Sbom.Extensions\\Entities\\ManifestData.cs",
+      "Line": 12,
+      "Text": "move to contracts",
+      "Context": "/// \u003Csummary\u003E\r\n/// The manifest object that is returned by the parser.\r\n/// \u003C/summary\u003E\r\npublic class ManifestData // TODO:  move to contracts\r\n{\r\n    /// \u003Csummary\u003E\r\n    /// Gets or sets the count of the number of files in this manifest.",
+      "StartLine": 9,
+      "EndLine": 15
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Sbom.Api\\Workflows\\Helpers\\FileArrayGenerator.cs",
+      "Line": 75,
+      "Text": "fix errors.",
+      "Context": "\r\n                await foreach (var error in errors.ReadAllAsync())\r\n                {\r\n                    // TODO fix errors.\r\n                    if (error.ErrorType != ErrorType.ManifestFolder)\r\n                    {\r\n                        totalErrors.Add(error);",
+      "StartLine": 72,
+      "EndLine": 78
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "test\\Microsoft.Sbom.Api.Tests\\VersionSpecificPins\\Version_4_0\\InterfaceConcretionTests.cs",
+      "Line": 53,
+      "Text": "Use reflection to ensure that our tyes haven\u0027t broken by any changes.",
+      "Context": "    [TestMethod]\r\n    public void Future_CheckDependentTypes()\r\n    {\r\n        // TODO: Use reflection to ensure that our tyes haven\u0027t broken by any changes.\r\n        // For now, just let the test pass.\r\n    }\r\n",
+      "StartLine": 50,
+      "EndLine": 56
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "test\\Microsoft.Sbom.Api.Tests\\VersionSpecificPins\\Version_4_0\\InterfaceConcretionTests.cs",
+      "Line": 343,
+      "Text": "Data Types",
+      "Context": "        public SettingSource Source { get =\u003E throw new NotImplementedException(); set =\u003E throw new NotImplementedException(); }\r\n    }\r\n\r\n    // TODO: Data Types\r\n    // AlgorithmName\r\n    // Annotation\r\n    // Checksum",
+      "StartLine": 340,
+      "EndLine": 346
+    }
+  ]
+}

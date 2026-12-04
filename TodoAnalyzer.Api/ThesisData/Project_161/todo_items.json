@@ -1,0 +1,155 @@
+{
+  "Project": "KellanHiggins/AsciiFBXExporterForUnity",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "Assets\\com.8bitgoose.asciifbxexporter\\Runtime\\FBXExporter.cs",
+      "Line": 318,
+      "Text": "figure out if this count matters",
+      "Context": "            sb.AppendLine(\u0022\\t}\u0022);\r\n\r\n            sb.AppendLine(\u0022\\tObjectType: \\\u0022Model\\\u0022 {\u0022);\r\n            sb.AppendLine(\u0022\\t\\tCount: 1\u0022); // TODO figure out if this count matters\r\n            sb.AppendLine(\u0022\\t\\tPropertyTemplate: \\\u0022FbxNode\\\u0022 {\u0022);\r\n            sb.AppendLine(\u0022\\t\\t\\tProperties70:  {\u0022);\r\n            sb.AppendLine(\u0022\\t\\t\\t\\tP: \\\u0022QuaternionInterpolate\\\u0022, \\\u0022enum\\\u0022, \\\u0022\\\u0022, \\\u0022\\\u0022,0\u0022);",
+      "StartLine": 315,
+      "EndLine": 321
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "Assets\\com.8bitgoose.asciifbxexporter\\Runtime\\FBXExporter.cs",
+      "Line": 398,
+      "Text": "- this must be set by the number of items being placed.",
+      "Context": "\r\n            // The geometry, this is IMPORTANT\r\n            sb.AppendLine(\u0022\\tObjectType: \\\u0022Geometry\\\u0022 {\u0022);\r\n            sb.AppendLine(\u0022\\t\\tCount: 1\u0022); // TODO - this must be set by the number of items being placed.\r\n            sb.AppendLine(\u0022\\t\\tPropertyTemplate: \\\u0022FbxMesh\\\u0022 {\u0022);\r\n            sb.AppendLine(\u0022\\t\\t\\tProperties70:  {\u0022);\r\n            sb.AppendLine(\u0022\\t\\t\\t\\tP: \\\u0022Color\\\u0022, \\\u0022ColorRGB\\\u0022, \\\u0022Color\\\u0022, \\\u0022\\\u0022,0.8,0.8,0.8\u0022);",
+      "StartLine": 395,
+      "EndLine": 401
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "Assets\\com.8bitgoose.asciifbxexporter\\Runtime\\FBXExporter.cs",
+      "Line": 444,
+      "Text": "- figure out if this texture number is important",
+      "Context": "\r\n            // Explanation of how textures work\r\n            sb.AppendLine(\u0022\\tObjectType: \\\u0022Texture\\\u0022 {\u0022);\r\n            sb.AppendLine(\u0022\\t\\tCount: 2\u0022); // TODO - figure out if this texture number is important\r\n            sb.AppendLine(\u0022\\t\\tPropertyTemplate: \\\u0022FbxFileTexture\\\u0022 {\u0022);\r\n            sb.AppendLine(\u0022\\t\\t\\tProperties70:  {\u0022);\r\n            sb.AppendLine(\u0022\\t\\t\\t\\tP: \\\u0022TextureTypeUse\\\u0022, \\\u0022enum\\\u0022, \\\u0022\\\u0022, \\\u0022\\\u0022,0\u0022);",
+      "StartLine": 441,
+      "EndLine": 447
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "Assets\\com.8bitgoose.asciifbxexporter\\Runtime\\FBXUnityMaterialGetter.cs",
+      "Line": 125,
+      "Text": "Figure out if this property can be written to the FBX file",
+      "Context": "\t\t\t\ttempObjectSb.AppendFormat(\u0022\\t\\t\\tP: \\\u0022DiffuseColor\\\u0022, \\\u0022Color\\\u0022, \\\u0022\\\u0022, \\\u0022A\\\u0022,{0},{1},{2}\u0022, FE.FBXFormat(mat.color.r), FE.FBXFormat(mat.color.g), FE.FBXFormat(mat.color.b));\r\n\t\t\t\ttempObjectSb.AppendLine();\r\n\r\n\t\t\t\t// TODO: Figure out if this property can be written to the FBX file\r\n\t\t\t\t//if(mat.HasProperty(\u0022_MetallicGlossMap\u0022))\r\n\t\t\t\t//{\r\n\t\t\t\t//\tDebug.Log(\u0022has metallic gloss map\u0022);",
+      "StartLine": 122,
+      "EndLine": 128
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "Assets\\com.8bitgoose.asciifbxexporter\\Runtime\\FBXUnityMaterialGetter.cs",
+      "Line": 156,
+      "Text": "Add option if it is a cutout",
+      "Context": "                            break;\r\n\r\n                        case 1: // Map is a cutout\r\n                                //  TODO: Add option if it is a cutout\r\n                            break;\r\n\r\n                        case 2: // Map is a fade",
+      "StartLine": 153,
+      "EndLine": 159
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "Assets\\com.8bitgoose.asciifbxexporter\\Runtime\\FBXUnityMaterialGetter.cs",
+      "Line": 193,
+      "Text": "Add these to the file based on their relation to the PBR files",
+      "Context": "\t\t\t\t\ttempObjectSb.AppendLine();\r\n\t\t\t\t}\r\n\r\n\t\t\t\t// TODO: Add these to the file based on their relation to the PBR files\r\n\t\t\t\t//tempObjectSb.AppendLine(\u0022\\t\\t\\tP: \\\u0022AmbientColor\\\u0022, \\\u0022Color\\\u0022, \\\u0022\\\u0022, \\\u0022A\\\u0022,0,0,0\u0022);\r\n\t\t\t\t//tempObjectSb.AppendLine(\u0022\\t\\t\\tP: \\\u0022ShininessExponent\\\u0022, \\\u0022Number\\\u0022, \\\u0022\\\u0022, \\\u0022A\\\u0022,6.31179285049438\u0022);\r\n\t\t\t\t//tempObjectSb.AppendLine(\u0022\\t\\t\\tP: \\\u0022Ambient\\\u0022, \\\u0022Vector3D\\\u0022, \\\u0022Vector\\\u0022, \\\u0022\\\u0022,0,0,0\u0022);",
+      "StartLine": 190,
+      "EndLine": 196
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "Assets\\com.8bitgoose.asciifbxexporter\\Runtime\\FBXUnityMaterialGetter.cs",
+      "Line": 239,
+      "Text": "FBX import currently only supports Diffuse Color and Normal Map",
+      "Context": "\t\t\t\t\t\t\t\t\t\t\t\tout string connections,\r\n\t\t\t\t\t\t\t\t\t\t\t\tstring relativeTexturesFolderName = \u0022Textures/\u0022)\r\n\t\t{\r\n\t\t\t// TODO: FBX import currently only supports Diffuse Color and Normal Map\r\n\t\t\t// Because it is undocumented, there is no way to easily find out what other textures\r\n\t\t\t// can be attached to an FBX file so it is imported into the PBR shaders at the same time.\r\n",
+      "StartLine": 236,
+      "EndLine": 242
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "Assets\\com.8bitgoose.asciifbxexporter\\Runtime\\FBXUnityMaterialGetter.cs",
+      "Line": 383,
+      "Text": "- test out different reference names to get one that doesn\u0027t load a _MainTex when importing.",
+      "Context": "\r\n\t\t\tlong textureReferenceId = texReference.TextureId;\r\n\r\n\t\t\t// TODO - test out different reference names to get one that doesn\u0027t load a _MainTex when importing.\r\n\t\t\tobjectsSb.AppendLine(\u0022\\tTexture: \u0022 \u002B textureReferenceId \u002B \u0022, \\\u0022Texture::\u0022 \u002B materialName \u002B \u0022\\\u0022, \\\u0022\\\u0022 {\u0022);\r\n\t\t\tobjectsSb.AppendLine(\u0022\\t\\tType: \\\u0022TextureVideoClip\\\u0022\u0022);\r\n\t\t\tobjectsSb.AppendLine(\u0022\\t\\tVersion: 202\u0022);",
+      "StartLine": 380,
+      "EndLine": 386
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "Assets\\com.8bitgoose.asciifbxexporter\\Runtime\\FBXUnityMaterialGetter.cs",
+      "Line": 401,
+      "Text": "If we don\u0027t copy the textures to a relative path, we must find a relative path to write down here",
+      "Context": "\t\t\tobjectsSb.AppendLine(\u0022\\\u0022\u0022);\r\n\r\n\t\t\t// Sets the relative path for the copied texture\r\n\t\t\t// TODO: If we don\u0027t copy the textures to a relative path, we must find a relative path to write down here\r\n\t\t\tif(copyTextures)\r\n\t\t\t\tobjectsSb.AppendLine(\u0022\\t\\tRelativeFilename: \\\u0022\u0022 \u002B texReference.TextureRelativePath \u002B \u0022\\\u0022\u0022);\r\n",
+      "StartLine": 398,
+      "EndLine": 404
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "Assets\\com.8bitgoose.asciifbxexporter\\Runtime\\FBXUnityMaterialGetter.cs",
+      "Line": 405,
+      "Text": "Figure out how to get the UV translation into here",
+      "Context": "\t\t\tif(copyTextures)\r\n\t\t\t\tobjectsSb.AppendLine(\u0022\\t\\tRelativeFilename: \\\u0022\u0022 \u002B texReference.TextureRelativePath \u002B \u0022\\\u0022\u0022);\r\n\r\n\t\t\tobjectsSb.AppendLine(\u0022\\t\\tModelUVTranslation: 0,0\u0022); // TODO: Figure out how to get the UV translation into here\r\n\t\t\tobjectsSb.AppendLine(\u0022\\t\\tModelUVScaling: 1,1\u0022); // TODO: Figure out how to get the UV scaling into here\r\n\t\t\tobjectsSb.AppendLine(\u0022\\t\\tTexture_Alpha_Source: \\\u0022None\\\u0022\u0022); // TODO: Add alpha source here if the file is a cutout.\r\n\t\t\tobjectsSb.AppendLine(\u0022\\t\\tCropping: 0,0,0,0\u0022);",
+      "StartLine": 402,
+      "EndLine": 408
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "Assets\\com.8bitgoose.asciifbxexporter\\Runtime\\FBXUnityMaterialGetter.cs",
+      "Line": 406,
+      "Text": "Figure out how to get the UV scaling into here",
+      "Context": "\t\t\t\tobjectsSb.AppendLine(\u0022\\t\\tRelativeFilename: \\\u0022\u0022 \u002B texReference.TextureRelativePath \u002B \u0022\\\u0022\u0022);\r\n\r\n\t\t\tobjectsSb.AppendLine(\u0022\\t\\tModelUVTranslation: 0,0\u0022); // TODO: Figure out how to get the UV translation into here\r\n\t\t\tobjectsSb.AppendLine(\u0022\\t\\tModelUVScaling: 1,1\u0022); // TODO: Figure out how to get the UV scaling into here\r\n\t\t\tobjectsSb.AppendLine(\u0022\\t\\tTexture_Alpha_Source: \\\u0022None\\\u0022\u0022); // TODO: Add alpha source here if the file is a cutout.\r\n\t\t\tobjectsSb.AppendLine(\u0022\\t\\tCropping: 0,0,0,0\u0022);\r\n\t\t\tobjectsSb.AppendLine(\u0022\\t}\u0022);",
+      "StartLine": 403,
+      "EndLine": 409
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "Assets\\com.8bitgoose.asciifbxexporter\\Runtime\\FBXUnityMaterialGetter.cs",
+      "Line": 407,
+      "Text": "Add alpha source here if the file is a cutout.",
+      "Context": "\r\n\t\t\tobjectsSb.AppendLine(\u0022\\t\\tModelUVTranslation: 0,0\u0022); // TODO: Figure out how to get the UV translation into here\r\n\t\t\tobjectsSb.AppendLine(\u0022\\t\\tModelUVScaling: 1,1\u0022); // TODO: Figure out how to get the UV scaling into here\r\n\t\t\tobjectsSb.AppendLine(\u0022\\t\\tTexture_Alpha_Source: \\\u0022None\\\u0022\u0022); // TODO: Add alpha source here if the file is a cutout.\r\n\t\t\tobjectsSb.AppendLine(\u0022\\t\\tCropping: 0,0,0,0\u0022);\r\n\t\t\tobjectsSb.AppendLine(\u0022\\t}\u0022);\r\n",
+      "StartLine": 404,
+      "EndLine": 410
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "Assets\\com.8bitgoose.asciifbxexporter\\Runtime\\FBXUnityMeshGetter.cs",
+      "Line": 407,
+      "Text": "Add more UV saving if FBX supports it",
+      "Context": "                    tempObjectSb.AppendLine(\u0022\\t\\t}\u0022);\r\n                }\r\n\r\n\t\t\t\t// TODO: Add more UV saving if FBX supports it\r\n\r\n                // -- Smoothing\r\n                // TODO: Smoothing doesn\u0027t seem to do anything when importing. This maybe should be added. -KBH",
+      "StartLine": 404,
+      "EndLine": 410
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "Assets\\com.8bitgoose.asciifbxexporter\\Runtime\\FBXUnityMeshGetter.cs",
+      "Line": 410,
+      "Text": "Smoothing doesn\u0027t seem to do anything when importing. This maybe should be added. -KBH",
+      "Context": "\t\t\t\t// TODO: Add more UV saving if FBX supports it\r\n\r\n                // -- Smoothing\r\n                // TODO: Smoothing doesn\u0027t seem to do anything when importing. This maybe should be added. -KBH\r\n\r\n                // ============ MATERIALS =============\r\n",
+      "StartLine": 407,
+      "EndLine": 413
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "Assets\\com.8bitgoose.asciifbxexporter\\Runtime\\FBXUnityMeshGetter.cs",
+      "Line": 446,
+      "Text": "Optimize this search pattern",
+      "Context": "\t\t\t\t\tfor(int i = 0; i \u003C numberOfSubmeshes; i\u002B\u002B)\r\n\t\t\t\t\t\tallSubmeshes.Add(mesh.GetIndices(i));\r\n\r\n\t\t\t\t\t// TODO: Optimize this search pattern\r\n\t\t\t\t\tfor(int i = 0; i \u003C triangles.Length; i \u002B= 3)\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\tfor(int subMeshIndex = 0; subMeshIndex \u003C allSubmeshes.Count; subMeshIndex\u002B\u002B)",
+      "StartLine": 443,
+      "EndLine": 449
+    }
+  ]
+}

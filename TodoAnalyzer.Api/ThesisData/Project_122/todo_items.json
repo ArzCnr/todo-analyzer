@@ -1,0 +1,735 @@
+{
+  "Project": "CommunityToolkit/Windows",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "components\\ColorPicker\\samples\\ColorPickerSample.xaml.cs",
+      "Line": 27,
+      "Text": "See https://github.com/CommunityToolkit/Labs-Windows/issues/149",
+      "Context": "        this.InitializeComponent();\r\n    }\r\n\r\n    // TODO: See https://github.com/CommunityToolkit/Labs-Windows/issues/149\r\n    public static ColorSpectrumShape ConvertStringToColorSpectrumShape(string shape) =\u003E shape switch\r\n    {\r\n        \u0022Ring\u0022 =\u003E ColorSpectrumShape.Ring,",
+      "StartLine": 24,
+      "EndLine": 30
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "components\\ColorPicker\\src\\ColorPicker.cs",
+      "Line": 228,
+      "Text": "This will also connect events after, can we optimize vs. doing it twice with the ConnectEvents above?",
+      "Context": "        this.isInitialized = true;\r\n\r\n        this.SetActiveColorRepresentation(ColorRepresentation.Rgba);\r\n        this.UpdateColorControlValues(); // TODO: This will also connect events after, can we optimize vs. doing it twice with the ConnectEvents above?\r\n    }\r\n\r\n    /// \u003Csummary\u003E",
+      "StartLine": 225,
+      "EndLine": 231
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "components\\ColorPicker\\src\\ColorPicker.cs",
+      "Line": 1140,
+      "Text": "Coerce the value if Alpha is disabled, is this handled in the base ColorPicker?",
+      "Context": "    /// \u003C/summary\u003E\r\n    private void OnColorChanged(DependencyObject d, DependencyProperty e)\r\n    {\r\n        // TODO: Coerce the value if Alpha is disabled, is this handled in the base ColorPicker?\r\n        if ((this.savedHsvColor != null) \u0026\u0026\r\n            (object.Equals(d.GetValue(e), this.savedHsvColorRgbEquivalent) == false))\r\n        {",
+      "StartLine": 1137,
+      "EndLine": 1143
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "components\\ColorPicker\\src\\ColorPickerButton.cs",
+      "Line": 123,
+      "Text": "Expose Placement",
+      "Context": "        {\r\n            Flyout = new Flyout()\r\n            {\r\n                // TODO: Expose Placement\r\n                Placement = FlyoutPlacementMode.BottomEdgeAlignedLeft,\r\n                FlyoutPresenterStyle = FlyoutPresenterStyle,\r\n                Content = ColorPicker",
+      "StartLine": 120,
+      "EndLine": 126
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "components\\ColorPicker\\src\\ColorPickerButton.cs",
+      "Line": 161,
+      "Text": "Check initialization",
+      "Context": "        if (sender is Border border)\r\n        {\r\n            await ColorPickerRenderingHelpers.UpdateBorderBackgroundWithCheckerAsync(border,\r\n          ColorPicker.CheckerBackgroundColor); // TODO: Check initialization\r\n        }\r\n    }\r\n}",
+      "StartLine": 158,
+      "EndLine": 164
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "components\\ColorPicker\\src\\ColorPickerSlider.cs",
+      "Line": 15,
+      "Text": "Combine this with the ColorPicker field or make a property",
+      "Context": "/// \u003C/summary\u003E\r\npublic partial class ColorPickerSlider : Slider\r\n{\r\n    // TODO Combine this with the ColorPicker field or make a property\r\n    internal Color CheckerBackgroundColor { get; set; } = Color.FromArgb(0x19, 0x80, 0x80, 0x80); // Overridden later\r\n\r\n    private Size oldSize = Size.Empty;",
+      "StartLine": 12,
+      "EndLine": 18
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "components\\Converters\\src\\IFormattableToStringConverter.cs",
+      "Line": 13,
+      "Text": "Provide property to set a IFormatProvider for the 2nd parameter to ToString",
+      "Context": "/// \u003C/summary\u003E\r\npublic partial class IFormattableToStringConverter : IValueConverter\r\n{\r\n    // TODO: Provide property to set a IFormatProvider for the 2nd parameter to ToString\r\n\r\n    /// \u003Csummary\u003E\r\n    /// Convert an \u003Csee cref=\u0022IFormattable\u0022/\u003E value to a formatted \u003Csee cref=\u0022string\u0022/\u003E.",
+      "StartLine": 10,
+      "EndLine": 16
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "components\\Converters\\src\\ResourceNameToResourceStringConverter.cs",
+      "Line": 5,
+      "Text": "Need to better understand how this works/maps on Uno between Uno.UI/Uno.WinUI,",
+      "Context": "// The .NET Foundation licenses this file to you under the MIT license.\r\n// See the LICENSE file in the project root for more information.\r\n\r\n// TODO: Need to better understand how this works/maps on Uno between Uno.UI/Uno.WinUI,\r\n// This should be the equivalent code from Uno.WinUI from: https://github.com/unoplatform/Uno.WindowsCommunityToolkit/blob/uno/CommunityToolkit.WinUI.UI/Converters/ResourceNameToResourceStringConverter.cs\r\n#if WINAPPSDK \u0026\u0026 !HAS_UNO\r\nusing Microsoft.Windows.ApplicationModel.Resources;",
+      "StartLine": 2,
+      "EndLine": 8
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "components\\Converters\\tests\\Test_TaskResultConverter.cs",
+      "Line": 92,
+      "Text": "Think there may still be a problem for value types in x:Bind expressions, represented by these tests here,",
+      "Context": "\r\n        Assert.AreEqual(null, converter.Convert(null, null, null, null));\r\n\r\n        // TODO: Think there may still be a problem for value types in x:Bind expressions, represented by these tests here,\r\n        // but was going to be too big a change for 7.1.3, will have to get more feedback and evaluate later.\r\n        /*Assert.AreEqual(0, (int)converter.Convert(null, typeof(int), null, null));\r\n",
+      "StartLine": 89,
+      "EndLine": 95
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "components\\Extensions\\tests\\DispatcherQueueExtensionTests.cs",
+      "Line": 341,
+      "Text": "https://github.com/CommunityToolkit/Tooling-Windows-Submodule/issues/121",
+      "Context": "\r\n    [Ignore]\r\n    [TestCategory(\u0022DispatcherQueueExtensions\u0022)]\r\n    ////[UIThreadTestMethod] - TODO: https://github.com/CommunityToolkit/Tooling-Windows-Submodule/issues/121\r\n    public async Task DispatcherQueueHelper_FuncOfTaskOfT_Exception()\r\n    {\r\n        var task = DispatcherQueue.GetForCurrentThread().EnqueueAsync(new Func\u003CTask\u003Cint\u003E\u003E(() =\u003E",
+      "StartLine": 338,
+      "EndLine": 344
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "components\\Extensions\\tests\\Test_VisualTreeExtensions.cs",
+      "Line": 515,
+      "Text": "Add another Ascendants test where we have something like a ListView which creates a container.",
+      "Context": "        });\r\n    }\r\n\r\n    // TODO: Add another Ascendants test where we have something like a ListView which creates a container.\r\n}",
+      "StartLine": 512,
+      "EndLine": 516
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "components\\Helpers\\src\\ThemeListener.cs",
+      "Line": 14,
+      "Text": "Fix tests for WinUI3",
+      "Context": "using Microsoft.UI.Dispatching;\r\n#endif\r\n\r\n// TODO: Fix tests for WinUI3\r\n// [assembly: InternalsVisibleTo(\u0022UnitTests.XamlIslands.UWPApp\u0022)]\r\nnamespace CommunityToolkit.WinUI.Helpers;\r\n",
+      "StartLine": 11,
+      "EndLine": 17
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "components\\Helpers\\src\\ThemeListener.cs",
+      "Line": 113,
+      "Text": "This doesn\u0027t stop the multiple calls if we\u0027re in our faked \u0027White\u0027 HighContrast Mode below.",
+      "Context": "        return DispatcherQueue.EnqueueAsync(\r\n            () =\u003E\r\n            {\r\n                // TODO: This doesn\u0027t stop the multiple calls if we\u0027re in our faked \u0027White\u0027 HighContrast Mode below.\r\n                if (CurrentTheme != Application.Current.RequestedTheme ||\r\n                    IsHighContrast != _accessible.HighContrast)\r\n                {",
+      "StartLine": 110,
+      "EndLine": 116
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "components\\Helpers\\src\\ThemeListener.cs",
+      "Line": 144,
+      "Text": "Not sure if HighContrastScheme names are localized?",
+      "Context": "    /// \u003C/summary\u003E\r\n    private void UpdateProperties()\r\n    {\r\n        // TODO: Not sure if HighContrastScheme names are localized?\r\n        if (_accessible.HighContrast \u0026\u0026 _accessible.HighContrastScheme.IndexOf(\u0022white\u0022, StringComparison.OrdinalIgnoreCase) != -1)\r\n        {\r\n            // If our HighContrastScheme is ON \u0026 a lighter one, then we should remain in \u0027Light\u0027 theme mode for Monaco Themes Perspective",
+      "StartLine": 141,
+      "EndLine": 147
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "components\\Helpers\\tests\\Test_ConnectionHelper.cs",
+      "Line": 9,
+      "Text": "Need Mock to WinRT Issue #3196 - https://github.com/CommunityToolkit/WindowsCommunityToolkit/issues/3196",
+      "Context": "\r\nnamespace HelpersTests;\r\n\r\n//// TODO: Need Mock to WinRT Issue #3196 - https://github.com/CommunityToolkit/WindowsCommunityToolkit/issues/3196\r\n[TestClass]\r\npublic class Test_ConnectionHelper\r\n{",
+      "StartLine": 6,
+      "EndLine": 12
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "components\\Primitives\\samples\\WrapPanelSample.xaml.cs",
+      "Line": 7,
+      "Text": "Discuss with Uno folks about their own internal WrapPanel implementation.",
+      "Context": "\r\nusing CommunityToolkit.WinUI;\r\n\r\n// TODO: Discuss with Uno folks about their own internal WrapPanel implementation.\r\nusing WrapPanel = CommunityToolkit.WinUI.Controls.WrapPanel;\r\n\r\nnamespace PrimitivesExperiment.Samples;",
+      "StartLine": 4,
+      "EndLine": 10
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "components\\Primitives\\tests\\Test_UniformGrid_Dimensions.cs",
+      "Line": 106,
+      "Text": "We don\u0027t expose this piece of the UniformGrid, but want to test this here for now.",
+      "Context": "\r\n        Assert.AreEqual(8, grid.Children.Count());\r\n\r\n        // TODO: We don\u0027t expose this piece of the UniformGrid, but want to test this here for now.\r\n        var visible = grid.Children.Where(item =\u003E item.Visibility != Visibility.Collapsed \u0026\u0026 item is FrameworkElement).Select(item =\u003E item as FrameworkElement).ToArray();\r\n\r\n        Assert.AreEqual(4, visible.Count());",
+      "StartLine": 103,
+      "EndLine": 109
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "components\\Primitives\\tests\\Test_WrapPanel_Visibility.cs",
+      "Line": 73,
+      "Text": "Add matching tests with spacing inbetween.",
+      "Context": "        });\r\n    }\r\n\r\n    //// TODO: Add matching tests with spacing inbetween.\r\n\r\n    [TestCategory(\u0022WrapPanel\u0022)]\r\n    [TestMethod]",
+      "StartLine": 70,
+      "EndLine": 76
+    },
+    {
+      "Id": 19,
+      "Type": "TODO",
+      "File": "components\\Primitives\\tests\\Test_WrapPanel_Visibility.cs",
+      "Line": 195,
+      "Text": "Add test for toggling visibility",
+      "Context": "        });\r\n    }\r\n\r\n    //// TODO: Add test for toggling visibility\r\n    //// TODO: Add tests for wrapping lines based on size.\r\n    //// TODO: Add a test with StretchChild behavior as well after...\r\n}",
+      "StartLine": 192,
+      "EndLine": 198
+    },
+    {
+      "Id": 20,
+      "Type": "TODO",
+      "File": "components\\Primitives\\tests\\Test_WrapPanel_Visibility.cs",
+      "Line": 196,
+      "Text": "Add tests for wrapping lines based on size.",
+      "Context": "    }\r\n\r\n    //// TODO: Add test for toggling visibility\r\n    //// TODO: Add tests for wrapping lines based on size.\r\n    //// TODO: Add a test with StretchChild behavior as well after...\r\n}",
+      "StartLine": 193,
+      "EndLine": 198
+    },
+    {
+      "Id": 21,
+      "Type": "TODO",
+      "File": "components\\Primitives\\tests\\Test_WrapPanel_Visibility.cs",
+      "Line": 197,
+      "Text": "Add a test with StretchChild behavior as well after...",
+      "Context": "\r\n    //// TODO: Add test for toggling visibility\r\n    //// TODO: Add tests for wrapping lines based on size.\r\n    //// TODO: Add a test with StretchChild behavior as well after...\r\n}",
+      "StartLine": 194,
+      "EndLine": 198
+    },
+    {
+      "Id": 22,
+      "Type": "TODO",
+      "File": "components\\RadialGauge\\src\\RadialGauge.cs",
+      "Line": 79,
+      "Text": "We should just use a WeakEventListener for ThemeChanged here, but ours currently doesn\u0027t support it.",
+      "Context": "\r\n    private void RadialGauge_Unloaded(object sender, RoutedEventArgs e)\r\n    {\r\n        // TODO: We should just use a WeakEventListener for ThemeChanged here, but ours currently doesn\u0027t support it.\r\n        // See proposal for general helper here: https://github.com/CommunityToolkit/dotnet/issues/404\r\n        ThemeListener.ThemeChanged -= ThemeListener_ThemeChanged;\r\n        PointerReleased -= RadialGauge_PointerReleased;",
+      "StartLine": 76,
+      "EndLine": 82
+    },
+    {
+      "Id": 23,
+      "Type": "TODO",
+      "File": "components\\RangeSelector\\tests\\RangeSelectorTestPage.xaml.cs",
+      "Line": 63,
+      "Text": "(2021.04.28) - document that this order for changing these props is the most predicable.",
+      "Context": "            \u0026\u0026 TryDoubleFromTextBox(inputMaximum, out var max))\r\n        {\r\n            // This order is important.\r\n            // TODO (2021.04.28) - document that this order for changing these props is the most predicable.\r\n            rangeSelector.Minimum = min;\r\n            rangeSelector.Maximum = max;\r\n            rangeSelector.StepFrequency = sf;",
+      "StartLine": 60,
+      "EndLine": 66
+    },
+    {
+      "Id": 24,
+      "Type": "TODO",
+      "File": "components\\RichSuggestBox\\src\\RichSuggestBox.Document.cs",
+      "Line": 52,
+      "Text": "Figure out how to expand selection without breaking selection flow (with Shift select or pointer sweep select)",
+      "Context": "                if ((tokenRange.StartPosition \u003C= selection.StartPosition \u0026\u0026 selection.EndPosition \u003C tokenRange.EndPosition) ||\r\n                    (tokenRange.StartPosition \u003C selection.StartPosition \u0026\u0026 selection.EndPosition \u003C= tokenRange.EndPosition))\r\n                {\r\n                    // TODO: Figure out how to expand selection without breaking selection flow (with Shift select or pointer sweep select)\r\n                    selection.Expand(TextRangeUnit.Link);\r\n                    InvokeTokenSelected(selection);\r\n                }",
+      "StartLine": 49,
+      "EndLine": 55
+    },
+    {
+      "Id": 25,
+      "Type": "TODO",
+      "File": "components\\RichSuggestBox\\src\\RichSuggestBox.Helpers.cs",
+      "Line": 28,
+      "Text": "Remove when DisplayInformation.ScreenHeightInRawPixels alternative is available",
+      "Context": "        // Tracking issues:\r\n        // https://github.com/microsoft/WindowsAppSDK/issues/114\r\n        // https://github.com/microsoft/microsoft-ui-xaml/issues/4228\r\n        // TODO: Remove when DisplayInformation.ScreenHeightInRawPixels alternative is available\r\n#if !WINAPPSDK\r\n        if (CoreWindow.GetForCurrentThread() == null)\r\n        {",
+      "StartLine": 25,
+      "EndLine": 31
+    },
+    {
+      "Id": 26,
+      "Type": "TODO",
+      "File": "components\\Segmented\\samples\\SegmentedBasicSample.xaml.cs",
+      "Line": 24,
+      "Text": "See https://github.com/CommunityToolkit/Labs-Windows/issues/149",
+      "Context": "        this.InitializeComponent();\r\n    }\r\n\r\n    // TODO: See https://github.com/CommunityToolkit/Labs-Windows/issues/149\r\n    public static ListViewSelectionMode ConvertStringToSelectionMode(string selectionMode) =\u003E selectionMode switch\r\n    {\r\n        \u0022Single\u0022 =\u003E ListViewSelectionMode.Single,",
+      "StartLine": 21,
+      "EndLine": 27
+    },
+    {
+      "Id": 27,
+      "Type": "TODO",
+      "File": "components\\Sizers\\src\\SizerBase.Events.cs",
+      "Line": 21,
+      "Text": "Do we want Ctrl/Shift to be a small increment (kind of inverse to old GridSplitter logic)?",
+      "Context": "            return;\r\n        }\r\n\r\n        //// TODO: Do we want Ctrl/Shift to be a small increment (kind of inverse to old GridSplitter logic)?\r\n        //// var ctrl = Window.Current.CoreWindow.GetKeyState(VirtualKey.Control);\r\n        //// if (ctrl.HasFlag(CoreVirtualKeyStates.Down))\r\n        //// Note: WPF doesn\u0027t do anything here.",
+      "StartLine": 18,
+      "EndLine": 24
+    },
+    {
+      "Id": 28,
+      "Type": "TODO",
+      "File": "components\\TabbedCommandBar\\src\\TabbedCommandBar.cs",
+      "Line": 56,
+      "Text": "We could maybe optimize and use a lower-level Loaded event for what\u0027s hosting the MenuItems",
+      "Context": "        _tabbedCommandBarContentBorder = GetTemplateChild(\u0022PART_TabbedCommandBarContentBorder\u0022) as Border;\r\n        _tabChangedStoryboard = GetTemplateChild(\u0022TabChangedStoryboard\u0022) as Storyboard;\r\n\r\n        // TODO: We could maybe optimize and use a lower-level Loaded event for what\u0027s hosting the MenuItems\r\n        // to set SelectedItem, but then we may have to pull in another template part, so think we\u0027re OK\r\n        // to do the Loaded event at the top level.\r\n    }",
+      "StartLine": 53,
+      "EndLine": 59
+    },
+    {
+      "Id": 29,
+      "Type": "FIXME",
+      "File": "components\\TabbedCommandBar\\src\\TabbedCommandBar.cs",
+      "Line": 102,
+      "Text": "This will cause WinUI to throw an exception if run",
+      "Context": "        // If the item is not visible, default to the first tab\r\n        if (sender.GetValue(dp) is Visibility vis \u0026\u0026 vis == Visibility.Collapsed)\r\n        {\r\n            // FIXME: This will cause WinUI to throw an exception if run\r\n            // when the tabs overflow\r\n            SelectedItem = MenuItems.FirstOrDefault();\r\n        }",
+      "StartLine": 99,
+      "EndLine": 105
+    },
+    {
+      "Id": 30,
+      "Type": "TODO",
+      "File": "components\\TokenizingTextBox\\src\\InterspersedObservableCollection.cs",
+      "Line": 119,
+      "Text": "ListView doesn\u0027t like this notification and throws a visual tree duplication exception...",
+      "Context": "\r\n                ReadjustKeys();\r\n\r\n                // TODO: ListView doesn\u0027t like this notification and throws a visual tree duplication exception...\r\n                // Not sure what to do with that yet...\r\n                CollectionChanged?.Invoke(this, eventArgs);\r\n                break;",
+      "StartLine": 116,
+      "EndLine": 122
+    },
+    {
+      "Id": 31,
+      "Type": "TODO",
+      "File": "components\\TokenizingTextBox\\src\\InterspersedObservableCollection.cs",
+      "Line": 257,
+      "Text": "Deal with bounds (0 / Count)? Or is it the same?",
+      "Context": "            ThrowArgumentOutOfRangeException();\r\n        }\r\n\r\n        //// TODO: Deal with bounds (0 / Count)? Or is it the same?\r\n\r\n        var keys = _interspersedObjects.OrderBy(v =\u003E v.Key);\r\n",
+      "StartLine": 254,
+      "EndLine": 260
+    },
+    {
+      "Id": 32,
+      "Type": "TODO",
+      "File": "components\\TokenizingTextBox\\src\\InterspersedObservableCollection.cs",
+      "Line": 313,
+      "Text": "handle manipulation/notification if not observable",
+      "Context": "        // Insert into original collection\r\n        ItemsSource.Insert(index, obj);\r\n\r\n        // TODO: handle manipulation/notification if not observable\r\n    }\r\n\r\n    public IEnumerator\u003Cobject\u003E GetEnumerator()",
+      "StartLine": 310,
+      "EndLine": 316
+    },
+    {
+      "Id": 33,
+      "Type": "TODO",
+      "File": "components\\TokenizingTextBox\\src\\InterspersedObservableCollection.cs",
+      "Line": 354,
+      "Text": "If the collection isn\u0027t observable, we should do manipulations/notifications here...?",
+      "Context": "\r\n    public int Add(object value)\r\n    {\r\n        var index = ItemsSource.Add(value); //// TODO: If the collection isn\u0027t observable, we should do manipulations/notifications here...?\r\n        return ToOuterIndex(index);\r\n    }\r\n",
+      "StartLine": 351,
+      "EndLine": 357
+    },
+    {
+      "Id": 34,
+      "Type": "TODO",
+      "File": "components\\TokenizingTextBox\\src\\InterspersedObservableCollection.cs",
+      "Line": 415,
+      "Text": "If not observable, update indices?",
+      "Context": "        }\r\n        else\r\n        {\r\n            ItemsSource.Remove(value); // TODO: If not observable, update indices?\r\n        }\r\n    }\r\n",
+      "StartLine": 412,
+      "EndLine": 418
+    },
+    {
+      "Id": 35,
+      "Type": "TODO",
+      "File": "components\\TokenizingTextBox\\src\\TokenizingTextBox.cs",
+      "Line": 78,
+      "Text": "Test this still will let us bind to ItemsSource in XAML?",
+      "Context": "#pragma warning restore CS8618 // Non-nullable field must contain a non-null value when exiting constructor. Consider declaring as nullable.\r\n    {\r\n        // Setup our base state of our collection\r\n        _innerItemsSource = new InterspersedObservableCollection(new ObservableCollection\u003Cobject\u003E()); // TODO: Test this still will let us bind to ItemsSource in XAML?\r\n        _currentTextEdit = _lastTextEdit = new PretokenStringContainer(true);\r\n        _innerItemsSource.Insert(_innerItemsSource.Count, _currentTextEdit);\r\n        ItemsSource = _innerItemsSource;",
+      "StartLine": 75,
+      "EndLine": 81
+    },
+    {
+      "Id": 36,
+      "Type": "TODO",
+      "File": "components\\TokenizingTextBox\\src\\TokenizingTextBox.cs",
+      "Line": 82,
+      "Text": "Consolidate with callback below for ItemsSourceProperty changed?",
+      "Context": "        _currentTextEdit = _lastTextEdit = new PretokenStringContainer(true);\r\n        _innerItemsSource.Insert(_innerItemsSource.Count, _currentTextEdit);\r\n        ItemsSource = _innerItemsSource;\r\n        //// TODO: Consolidate with callback below for ItemsSourceProperty changed?\r\n\r\n        DefaultStyleKey = typeof(TokenizingTextBox);\r\n",
+      "StartLine": 79,
+      "EndLine": 85
+    },
+    {
+      "Id": 37,
+      "Type": "TODO",
+      "File": "components\\TokenizingTextBox\\src\\TokenizingTextBox.cs",
+      "Line": 86,
+      "Text": "Do we want to support ItemsSource better? Need to investigate how that works with adding...",
+      "Context": "\r\n        DefaultStyleKey = typeof(TokenizingTextBox);\r\n\r\n        // TODO: Do we want to support ItemsSource better? Need to investigate how that works with adding...\r\n        RegisterPropertyChangedCallback(ItemsSourceProperty, ItemsSource_PropertyChanged);\r\n        PreviewKeyDown \u002B= TokenizingTextBox_PreviewKeyDown;\r\n        PreviewKeyUp \u002B= TokenizingTextBox_PreviewKeyUp;",
+      "StartLine": 83,
+      "EndLine": 89
+    },
+    {
+      "Id": 38,
+      "Type": "TODO",
+      "File": "components\\TokenizingTextBox\\src\\TokenizingTextBoxItem.AutoSuggestBox.cs",
+      "Line": 154,
+      "Text": "Need to pass index?",
+      "Context": "\r\n        if (chosenItem != null)\r\n        {\r\n            await Owner.AddTokenAsync(chosenItem); // TODO: Need to pass index?\r\n            sender.Text = string.Empty;\r\n            Owner.Text = string.Empty;\r\n            sender.Focus(FocusState.Programmatic);",
+      "StartLine": 151,
+      "EndLine": 157
+    },
+    {
+      "Id": 39,
+      "Type": "TODO",
+      "File": "components\\TokenizingTextBox\\src\\TokenizingTextBoxItem.AutoSuggestBox.cs",
+      "Line": 230,
+      "Text": "Pass Index?",
+      "Context": "                token = token.Trim();\r\n                if (token.Length \u003E 0)\r\n                {\r\n                    _ = Owner.AddTokenAsync(token); //// TODO: Pass Index?\r\n                }\r\n            }\r\n",
+      "StartLine": 227,
+      "EndLine": 233
+    },
+    {
+      "Id": 40,
+      "Type": "TODO",
+      "File": "components\\TokenizingTextBox\\src\\TokenizingTextBoxItem.cs",
+      "Line": 66,
+      "Text": "only add these if token?",
+      "Context": "    {\r\n        DefaultStyleKey = typeof(TokenizingTextBoxItem);\r\n\r\n        // TODO: only add these if token?\r\n        RightTapped \u002B= TokenizingTextBoxItem_RightTapped;\r\n        KeyDown \u002B= TokenizingTextBoxItem_KeyDown;\r\n    }",
+      "StartLine": 63,
+      "EndLine": 69
+    },
+    {
+      "Id": 41,
+      "Type": "TODO",
+      "File": "components\\TokenizingTextBox\\tests\\Test_TokenizingTextBox_General.cs",
+      "Line": 100,
+      "Text": "We should have test for individual removal as well.",
+      "Context": "            // Should have the same number of items left\r\n            Assert.AreEqual(5, tokenBox.Items.Count, \u0022Cancelled Clear Failed \u0022);\r\n\r\n            // TODO: We should have test for individual removal as well.\r\n        });\r\n    }\r\n",
+      "StartLine": 97,
+      "EndLine": 103
+    },
+    {
+      "Id": 42,
+      "Type": "TODO",
+      "File": "components\\TokenizingTextBox\\tests\\Test_TokenizingTextBox_General.cs",
+      "Line": 267,
+      "Text": "When in Labs, we should inject text via keyboard here vs. setting an initial value (more independent of SetInitialText test).",
+      "Context": "            Assert.IsNotNull(tokenBox, \u0022Could not find TokenizingTextBox in tree.\u0022);\r\n            Assert.AreEqual(1, tokenBox.Items.Count, \u0022Token default items failed\u0022); // AutoSuggestBox\r\n\r\n            // TODO: When in Labs, we should inject text via keyboard here vs. setting an initial value (more independent of SetInitialText test).\r\n\r\n            // Test initial value of property\r\n            Assert.AreEqual(\u0022Some Text\u0022, tokenBox.Text, \u0022Token text not equal to starting value.\u0022);",
+      "StartLine": 264,
+      "EndLine": 270
+    },
+    {
+      "Id": 43,
+      "Type": "TODO",
+      "File": "components\\TokenizingTextBox\\tests\\Test_TokenizingTextBox_General.cs",
+      "Line": 312,
+      "Text": "Wait for a loaded event?",
+      "Context": "\r\n            Assert.AreEqual(\u0022Token 1, Token 2, Token 3\u0022, tokenBox.Text, \u0022Token text not equal to starting value.\u0022);\r\n\r\n            await Task.Delay(500); // TODO: Wait for a loaded event?\r\n\r\n            Assert.AreEqual(1 \u002B 2, tokenBox.Items.Count, \u0022Tokens not created\u0022);\r\n",
+      "StartLine": 309,
+      "EndLine": 315
+    },
+    {
+      "Id": 44,
+      "Type": "TODO",
+      "File": "components\\TokenizingTextBox\\tests\\Test_TokenizingTextBox_General.cs",
+      "Line": 351,
+      "Text": "Wait for a loaded event?",
+      "Context": "\r\n            Assert.AreEqual(\u0022Token 1, Token 2, Token 3,   \u0022, tokenBox.Text, \u0022Token text not equal to starting value.\u0022);\r\n\r\n            await Task.Delay(500); // TODO: Wait for a loaded event?\r\n\r\n            Assert.AreEqual(1 \u002B 3, tokenBox.Items.Count, \u0022Tokens not created\u0022);\r\n",
+      "StartLine": 348,
+      "EndLine": 354
+    },
+    {
+      "Id": 45,
+      "Type": "TODO",
+      "File": "components\\Behaviors\\src\\Animations\\StartAnimationAction.cs",
+      "Line": 66,
+      "Text": "Tidy... apply same pattern to Activities?",
+      "Context": "            {\r\n                Animation.Start(TargetObject);\r\n            }\r\n            else if (Animation.ParentReference?.TryGetTarget(out parent) == true) //// TODO: Tidy... apply same pattern to Activities?\r\n            {\r\n                Animation.Start(parent!);\r\n            }",
+      "StartLine": 63,
+      "EndLine": 69
+    },
+    {
+      "Id": 46,
+      "Type": "TODO",
+      "File": "components\\Behaviors\\src\\Animations\\StopAnimationAction.cs",
+      "Line": 66,
+      "Text": "Tidy...",
+      "Context": "            {\r\n                Animation.Stop(TargetObject);\r\n            }\r\n            else if (Animation.ParentReference?.TryGetTarget(out parent) == true) //// TODO: Tidy...\r\n            {\r\n                Animation.Stop(parent);\r\n            }",
+      "StartLine": 63,
+      "EndLine": 69
+    },
+    {
+      "Id": 47,
+      "Type": "TODO",
+      "File": "components\\Behaviors\\src\\Headers\\HeaderBehaviorBase.cs",
+      "Line": 88,
+      "Text": "We probably want checks which provide better guidance if we detect we\u0027re not attached correctly?",
+      "Context": "\r\n        if (_scrollViewer == null)\r\n        {\r\n            // TODO: We probably want checks which provide better guidance if we detect we\u0027re not attached correctly?\r\n            _scrollViewer = AssociatedObject.FindAscendant\u003CScrollViewer\u003E();\r\n        }\r\n",
+      "StartLine": 85,
+      "EndLine": 91
+    },
+    {
+      "Id": 48,
+      "Type": "TODO",
+      "File": "components\\Behaviors\\src\\Headers\\HeaderBehaviorBase.cs",
+      "Line": 131,
+      "Text": "Not sure if we need to provide an option to turn these events off, as FadeHeaderBehavior didn\u0027t use these two, unlike QuickReturn/Sticky did...",
+      "Context": "            return false;\r\n        }\r\n\r\n        // TODO: Not sure if we need to provide an option to turn these events off, as FadeHeaderBehavior didn\u0027t use these two, unlike QuickReturn/Sticky did...\r\n        AssociatedObject.SizeChanged -= ScrollHeader_SizeChanged;\r\n        AssociatedObject.SizeChanged \u002B= ScrollHeader_SizeChanged;\r\n",
+      "StartLine": 128,
+      "EndLine": 134
+    },
+    {
+      "Id": 49,
+      "Type": "TODO",
+      "File": "components\\Behaviors\\src\\Notification\\StackedNotificationsBehavior.cs",
+      "Line": 38,
+      "Text": "On WinUI 3 we can use the local DispatcherQueue, so we need to abstract better for UWP",
+      "Context": "    {\r\n        _stackedNotifications = new LinkedList\u003CNotification\u003E();\r\n\r\n        // TODO: On WinUI 3 we can use the local DispatcherQueue, so we need to abstract better for UWP\r\n        var dispatcherQueue = DQ.GetForCurrentThread();\r\n        _dismissTimer = dispatcherQueue.CreateTimer();\r\n        _dismissTimer.Tick \u002B= OnTimerTick;",
+      "StartLine": 35,
+      "EndLine": 41
+    },
+    {
+      "Id": 50,
+      "Type": "TODO",
+      "File": "components\\Collections\\src\\IncrementalLoadingCollection\\IncrementalLoadingCollection.cs",
+      "Line": 260,
+      "Text": "(2021.05.05): Make use common AsyncMutex class.",
+      "Context": "        uint resultCount = 0;\r\n        _cancellationToken = cancellationToken;\r\n\r\n        // TODO (2021.05.05): Make use common AsyncMutex class.\r\n        // AsyncMutex is located at CommunityToolkit.WinUI.UI.Media/Extensions/System.Threading.Tasks/AsyncMutex.cs at the time of this note.\r\n        await _mutex.WaitAsync();\r\n        try",
+      "StartLine": 257,
+      "EndLine": 263
+    },
+    {
+      "Id": 51,
+      "Type": "TODO",
+      "File": "components\\Extensions\\src\\Dispatcher\\DispatcherQueueExtensions.cs",
+      "Line": 30,
+      "Text": "Remove if update min version of UWP",
+      "Context": "#if WINAPPSDK\r\n        true;\r\n#else\r\n        //// Only available on 1903 (10.0.18362.0) UniversalApiContract v8.0 - TODO: Remove if update min version of UWP\r\n        ApiInformation.IsMethodPresent(\u0022Windows.System.DispatcherQueue\u0022, \u0022HasThreadAccess\u0022);\r\n#endif\r\n",
+      "StartLine": 27,
+      "EndLine": 33
+    },
+    {
+      "Id": 52,
+      "Type": "TODO",
+      "File": "components\\Extensions\\src\\Element\\FrameworkElementExtensions.Mouse.cs",
+      "Line": 16,
+      "Text": "Note: Windows App SDK doesn\u0027t support this (need to use Protected Cursor), but we still use this extension for Sizer controls.",
+      "Context": "\r\nnamespace CommunityToolkit.WinUI;\r\n\r\n// TODO: Note: Windows App SDK doesn\u0027t support this (need to use Protected Cursor), but we still use this extension for Sizer controls.\r\n// For now rather than not porting, we\u0027ll just exclude on Windows App SDK platforms. Fenced other blocks below and support both equivalent types, but don\u0027t have a general way to set cursor on window yet in PointerEntered/Exited. If in end, FrameworkElement gets non-protected Cursor property like WPF, then this extension also isn\u0027t needed.\r\n// See https://github.com/microsoft/microsoft-ui-xaml/issues/4834\r\n#if !WINAPPSDK",
+      "StartLine": 13,
+      "EndLine": 19
+    },
+    {
+      "Id": 53,
+      "Type": "TODO",
+      "File": "components\\Extensions\\src\\Markup\\EnumValuesExtension.cs",
+      "Line": 24,
+      "Text": "We should probably make a throw helper and throw here if type is null?",
+      "Context": "    /// \u003Cinheritdoc/\u003E\r\n    protected override object ProvideValue()\r\n    {\r\n        // TODO: We should probably make a throw helper and throw here if type is null?\r\n        return Enum.GetValues(Type!);\r\n    }\r\n}",
+      "StartLine": 21,
+      "EndLine": 27
+    },
+    {
+      "Id": 54,
+      "Type": "TODO",
+      "File": "components\\Extensions\\src\\Markup\\OnDeviceExtension.cs",
+      "Line": 7,
+      "Text": "For Uno we probably want to extend this with extra properties the light up on WASM/iOS/MacOS/Android/etc...?",
+      "Context": "\r\nusing Windows.System.Profile;\r\n\r\n// TODO: For Uno we probably want to extend this with extra properties the light up on WASM/iOS/MacOS/Android/etc...?\r\n//       Or is this just XAML conditional Markup that Uno provides? https://platform.uno/docs/articles/platform-specific-xaml.html\r\n// TODO: Do we want a Trigger version of this as well?\r\n",
+      "StartLine": 4,
+      "EndLine": 10
+    },
+    {
+      "Id": 55,
+      "Type": "TODO",
+      "File": "components\\Extensions\\src\\Markup\\OnDeviceExtension.cs",
+      "Line": 9,
+      "Text": "Do we want a Trigger version of this as well?",
+      "Context": "\r\n// TODO: For Uno we probably want to extend this with extra properties the light up on WASM/iOS/MacOS/Android/etc...?\r\n//       Or is this just XAML conditional Markup that Uno provides? https://platform.uno/docs/articles/platform-specific-xaml.html\r\n// TODO: Do we want a Trigger version of this as well?\r\n\r\nnamespace CommunityToolkit.WinUI;\r\n",
+      "StartLine": 6,
+      "EndLine": 12
+    },
+    {
+      "Id": 56,
+      "Type": "TODO",
+      "File": "components\\Extensions\\src\\Media\\VisualExtensions.cs",
+      "Line": 23,
+      "Text": "Investigate Uno Guard https://github.com/unoplatform/Uno.WindowsCommunityToolkit/blob/uno/CommunityToolkit.WinUI.UI/Extensions/VisualExtensions.cs#L20",
+      "Context": "/// \u003C/summary\u003E\r\npublic static class VisualExtensions\r\n{\r\n    // TODO: Investigate Uno Guard https://github.com/unoplatform/Uno.WindowsCommunityToolkit/blob/uno/CommunityToolkit.WinUI.UI/Extensions/VisualExtensions.cs#L20\r\n\r\n    /// \u003Csummary\u003E\r\n    /// Retrieves the \u003Csee cref=\u0022Visual\u0022/\u003E object of a \u003Csee cref=\u0022UIElement\u0022/\u003E",
+      "StartLine": 20,
+      "EndLine": 26
+    },
+    {
+      "Id": 57,
+      "Type": "TODO",
+      "File": "components\\Extensions\\src\\Shadows\\AttachedDropShadow.cs",
+      "Line": 92,
+      "Text": "Property Change",
+      "Context": "    /// The \u003Csee cref=\u0022DependencyProperty\u0022/\u003E for \u003Csee cref=\u0022CastTo\u0022/\u003E\r\n    /// \u003C/summary\u003E\r\n    public static readonly DependencyProperty CastToProperty =\r\n        DependencyProperty.Register(nameof(CastTo), typeof(FrameworkElement), typeof(AttachedDropShadow), new PropertyMetadata(null, OnCastToPropertyChanged)); // TODO: Property Change\r\n\r\n    private ContainerVisual? _container;\r\n",
+      "StartLine": 89,
+      "EndLine": 95
+    },
+    {
+      "Id": 58,
+      "Type": "TODO",
+      "File": "components\\Extensions\\src\\Shadows\\AttachedDropShadow.cs",
+      "Line": 161,
+      "Text": "Should we use ActualWidth/Height instead of RenderSize?",
+      "Context": "        {\r\n            if (context.IsInitialized)\r\n            {\r\n                // TODO: Should we use ActualWidth/Height instead of RenderSize?\r\n                OnSizeChanged(context, context.Element.RenderSize, context.Element.RenderSize);\r\n            }\r\n        }",
+      "StartLine": 158,
+      "EndLine": 164
+    },
+    {
+      "Id": 59,
+      "Type": "TODO",
+      "File": "components\\Extensions\\src\\Shadows\\AttachedShadowBase.cs",
+      "Line": 28,
+      "Text": "If we ever bump UWP min-version, remove this, as available after 1903.",
+      "Context": "public abstract partial class AttachedShadowBase : DependencyObject, IAttachedShadow\r\n{\r\n#if !WINAPPSDK\r\n    // TODO: If we ever bump UWP min-version, remove this, as available after 1903.\r\n    /// \u003Csummary\u003E\r\n    /// Gets a value indicating whether or not Composition\u0027s VisualSurface is supported.\r\n    /// \u003C/summary\u003E",
+      "StartLine": 25,
+      "EndLine": 31
+    },
+    {
+      "Id": 60,
+      "Type": "TODO",
+      "File": "components\\Extensions\\src\\Text\\StringExtensions.Localization.cs",
+      "Line": 5,
+      "Text": "Need to better understand how this works/maps on Uno between Uno.UI/Uno.WinUI",
+      "Context": "// The .NET Foundation licenses this file to you under the MIT license.\r\n// See the LICENSE file in the project root for more information.\r\n\r\n// TODO: Need to better understand how this works/maps on Uno between Uno.UI/Uno.WinUI\r\n// Differences to understand with https://github.com/unoplatform/Uno.WindowsCommunityToolkit/blob/uno/CommunityToolkit.WinUI/Extensions/StringExtensions.cs\r\n#if WINAPPSDK \u0026\u0026 !HAS_UNO\r\nusing Microsoft.Windows.ApplicationModel.Resources;",
+      "StartLine": 2,
+      "EndLine": 8
+    },
+    {
+      "Id": 61,
+      "Type": "TODO",
+      "File": "components\\Extensions\\src\\Text\\StringExtensions.Localization.cs",
+      "Line": 42,
+      "Text": "We may need to understand this better moving forward.",
+      "Context": "        }\r\n    }\r\n\r\n    //// Note: WindowsAppSDK doesn\u0027t have a UIContext, so there\u0027s no similar notion of a View specific resource? Thus, no GetViewLocalized currently... TODO: We may need to understand this better moving forward.\r\n#if !WINAPPSDK\r\n    /// \u003Csummary\u003E\r\n    /// Retrieves the provided resource for the current view context.",
+      "StartLine": 39,
+      "EndLine": 45
+    },
+    {
+      "Id": 62,
+      "Type": "TODO",
+      "File": "components\\Extensions\\src\\Text\\TextBoxExtensions.Mask.Internals.cs",
+      "Line": 21,
+      "Text": "We should think about if we want to adopt this pattern, but have a DiagnosticSupressor to prevent warning for non-braced if that we should set in .editorconfig.",
+      "Context": "\r\n    private static void InitTextBoxMask(DependencyObject d, DependencyPropertyChangedEventArgs e)\r\n    {\r\n        // TODO: We should think about if we want to adopt this pattern, but have a DiagnosticSupressor to prevent warning for non-braced if that we should set in .editorconfig.\r\n        if (d is not TextBox textbox) return;\r\n\r\n        textbox.SelectionChanged -= Textbox_SelectionChanged;",
+      "StartLine": 18,
+      "EndLine": 24
+    },
+    {
+      "Id": 63,
+      "Type": "TODO",
+      "File": "components\\Extensions\\src\\Text\\TextBoxExtensions.Mask.Internals.cs",
+      "Line": 356,
+      "Text": "Should do bounds check",
+      "Context": "                                textbox.Text[textbox.SelectionStart - 1] :\r\n                                placeHolder;\r\n\r\n            // TODO: Should do bounds check\r\n            var maskChar = escapedMask![newSelectionIndex];\r\n\r\n            // If dynamic character a,9,* or custom",
+      "StartLine": 353,
+      "EndLine": 359
+    },
+    {
+      "Id": 64,
+      "Type": "TODO",
+      "File": "components\\Extensions\\src\\Text\\TextBoxExtensions.Mask.Internals.cs",
+      "Line": 404,
+      "Text": "Should have bounds check above?",
+      "Context": "                i \u003C (oldSelectionStart - deleteBackspaceIndex \u002B singleOrMultiSelectionIndex);\r\n                i\u002B\u002B)\r\n            {\r\n                // TODO: Should have bounds check above?\r\n                var maskChar = escapedMask![i];\r\n\r\n                // If dynamic character a,9,* or custom",
+      "StartLine": 401,
+      "EndLine": 407
+    },
+    {
+      "Id": 65,
+      "Type": "TODO",
+      "File": "components\\Extensions\\src\\Text\\TextBoxExtensions.SurfaceDial.cs",
+      "Line": 10,
+      "Text": "We should figure out how to annotate this better so we can fill-in our documentation with what\u0027s supported and what\u0027s not...",
+      "Context": "namespace CommunityToolkit.WinUI;\r\n\r\n// Doesn\u0027t look like Uno supports SurfaceDial (and there\u0027s a polyfill needed for Math.Clamp, so for now just disabling this whole class)\r\n// TODO: We should figure out how to annotate this better so we can fill-in our documentation with what\u0027s supported and what\u0027s not...\r\n#if !HAS_UNO\r\n\r\n/// \u003Cinheritdoc cref=\u0022TextBoxExtensions\u0022/\u003E",
+      "StartLine": 7,
+      "EndLine": 13
+    },
+    {
+      "Id": 66,
+      "Type": "TODO",
+      "File": "components\\Extensions\\tests\\Element\\FrameworkElementExtensionsTests.RelativeAncestor.cs",
+      "Line": 63,
+      "Text": "https://github.com/CommunityToolkit/Tooling-Windows-Submodule/issues/121",
+      "Context": "\r\n    [Ignore]\r\n    [TestCategory(\u0022FrameworkElementExtension\u0022)]\r\n    ////[UIThreadTestMethod] - TODO: https://github.com/CommunityToolkit/Tooling-Windows-Submodule/issues/121\r\n    public async Task FrameworkElementExtension_RelativeAncestor_FreeParent(FrameworkElementRelativeAncestorDataTemplateTestPage page)\r\n    {\r\n        var list = page.FindDescendant\u003CListView\u003E();",
+      "StartLine": 60,
+      "EndLine": 66
+    },
+    {
+      "Id": 67,
+      "Type": "TODO",
+      "File": "components\\Extensions\\tests\\Element\\FrameworkElementExtensionsTests.RelativeAncestor.cs",
+      "Line": 90,
+      "Text": "https://github.com/CommunityToolkit/Tooling-Windows-Submodule/issues/121",
+      "Context": "\r\n    [Ignore]\r\n    [TestCategory(\u0022FrameworkElementExtension\u0022)]\r\n    ////[UIThreadTestMethod] - TODO: https://github.com/CommunityToolkit/Tooling-Windows-Submodule/issues/121\r\n    public async Task FrameworkElementExtension_RelativeAncestor_FreePageNavigation()\r\n    {\r\n        TaskCompletionSource\u003Cbool?\u003E taskCompletionSource = new();",
+      "StartLine": 87,
+      "EndLine": 93
+    },
+    {
+      "Id": 68,
+      "Type": "TODO",
+      "File": "components\\Primitives\\src\\ConstrainedBox\\ConstrainedBox.cs",
+      "Line": 19,
+      "Text": "Should be FrameworkElement directly, see https://github.com/microsoft/microsoft-ui-xaml/issues/5530",
+      "Context": "/// with borders and not using \u003Csee cref=\u0022ContentPresenter.ContentTemplate\u0022/\u003E for future compatibility of your\r\n/// code if moving to WinUI 3 in the future.\r\n/// \u003C/remarks\u003E\r\npublic partial class ConstrainedBox : ContentPresenter // TODO: Should be FrameworkElement directly, see https://github.com/microsoft/microsoft-ui-xaml/issues/5530\r\n{\r\n    //// Value used to determine when we re-calculate in the arrange step or re-use a previous calculation. Within roughly a pixel seems like a good value?\r\n    private const double CalculationTolerance = 1.5;",
+      "StartLine": 16,
+      "EndLine": 22
+    },
+    {
+      "Id": 69,
+      "Type": "TODO",
+      "File": "components\\Primitives\\src\\UniformGrid\\UniformGrid.cs",
+      "Line": 111,
+      "Text": "Need to tie this into iterator",
+      "Context": "\r\n                        if (rowspan \u003E 1 || colspan \u003E 1)\r\n                        {\r\n                            // TODO: Need to tie this into iterator\r\n                            spotref.Fill(true, row, column, colspan, rowspan);\r\n                        }\r\n                    }",
+      "StartLine": 108,
+      "EndLine": 114
+    },
+    {
+      "Id": 70,
+      "Type": "TODO",
+      "File": "components\\SettingsControls\\src\\SettingsExpander\\SettingsExpander.ItemsControl.cs",
+      "Line": 93,
+      "Text": "Get item from args.Index?",
+      "Context": "            args.Element is FrameworkElement element \u0026\u0026\r\n            element.ReadLocalValue(FrameworkElement.StyleProperty) == DependencyProperty.UnsetValue)\r\n        {\r\n            // TODO: Get item from args.Index?\r\n            element.Style = ItemContainerStyleSelector.SelectStyle(null, element);\r\n        }\r\n    }",
+      "StartLine": 90,
+      "EndLine": 96
+    },
+    {
+      "Id": 71,
+      "Type": "TODO",
+      "File": "components\\Sizers\\src\\GridSplitter\\GridSplitter.cs",
+      "Line": 35,
+      "Text": "Can we just use our Visual/Logical Tree extensions for this?",
+      "Context": "                return this;\r\n            }\r\n\r\n            // TODO: Can we just use our Visual/Logical Tree extensions for this?\r\n            var parent = Parent;\r\n            for (int i = 2; i \u003C ParentLevel; i\u002B\u002B) // TODO: Why is this 2? We need better documentation on ParentLevel\r\n            {",
+      "StartLine": 32,
+      "EndLine": 38
+    },
+    {
+      "Id": 72,
+      "Type": "TODO",
+      "File": "components\\Sizers\\src\\GridSplitter\\GridSplitter.cs",
+      "Line": 37,
+      "Text": "Why is this 2? We need better documentation on ParentLevel",
+      "Context": "\r\n            // TODO: Can we just use our Visual/Logical Tree extensions for this?\r\n            var parent = Parent;\r\n            for (int i = 2; i \u003C ParentLevel; i\u002B\u002B) // TODO: Why is this 2? We need better documentation on ParentLevel\r\n            {\r\n                if (parent is FrameworkElement frameworkElement)\r\n                {",
+      "StartLine": 34,
+      "EndLine": 40
+    },
+    {
+      "Id": 73,
+      "Type": "TODO",
+      "File": "components\\Animations\\src\\Xaml\\Abstract\\ShadowAnimation{TValue,TKeyFrame}.cs",
+      "Line": 64,
+      "Text": "Find better way!!!",
+      "Context": "        if (Target is IAttachedShadow allShadows)\r\n        {\r\n            // In this case we\u0027ll animate all the shadows being used\r\n            foreach (var context in allShadows.EnumerateElementContexts()) //// TODO: Find better way!!!\r\n            {\r\n                if (context.Shadow is not DropShadow shadow)\r\n                {",
+      "StartLine": 61,
+      "EndLine": 67
+    }
+  ]
+}

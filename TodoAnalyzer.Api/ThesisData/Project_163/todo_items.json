@@ -1,0 +1,545 @@
+{
+  "Project": "dwmkerr/sharpgl",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "extensions\\Seeds\\WinformsTemplate\\SharpGLForm.cs",
+      "Line": 86,
+      "Text": "Initialise OpenGL here.",
+      "Context": "        /// \u003Cparam name=\u0022e\u0022\u003EThe \u003Csee cref=\u0022System.EventArgs\u0022/\u003E instance containing the event data.\u003C/param\u003E\r\n        private void openGLControl_OpenGLInitialized(object sender, EventArgs e)\r\n        {\r\n            //  TODO: Initialise OpenGL here.\r\n\r\n            //  Get the OpenGL object.\r\n            OpenGL gl = openGLControl.OpenGL;",
+      "StartLine": 83,
+      "EndLine": 89
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "extensions\\Seeds\\WinformsTemplate\\SharpGLForm.cs",
+      "Line": 102,
+      "Text": "Set the projection matrix here.",
+      "Context": "        /// \u003Cparam name=\u0022e\u0022\u003EThe \u003Csee cref=\u0022System.EventArgs\u0022/\u003E instance containing the event data.\u003C/param\u003E\r\n        private void openGLControl_Resized(object sender, EventArgs e)\r\n        {\r\n            //  TODO: Set the projection matrix here.\r\n\r\n            //  Get the OpenGL object.\r\n            OpenGL gl = openGLControl.OpenGL;",
+      "StartLine": 99,
+      "EndLine": 105
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "extensions\\Seeds\\WpfTemplate\\MainWindow.xaml.cs",
+      "Line": 90,
+      "Text": "Initialise OpenGL here.",
+      "Context": "        /// \u003Cparam name=\u0022args\u0022\u003EThe \u003Csee cref=\u0022SharpGL.SceneGraph.OpenGLEventArgs\u0022/\u003E instance containing the event data.\u003C/param\u003E\r\n        private void openGLControl_OpenGLInitialized(object sender, OpenGLEventArgs args)\r\n        {\r\n            //  TODO: Initialise OpenGL here.\r\n\r\n            //  Get the OpenGL object.\r\n            OpenGL gl = openGLControl.OpenGL;",
+      "StartLine": 87,
+      "EndLine": 93
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "extensions\\Seeds\\WpfTemplate\\MainWindow.xaml.cs",
+      "Line": 106,
+      "Text": "Set the projection matrix here.",
+      "Context": "        /// \u003Cparam name=\u0022args\u0022\u003EThe \u003Csee cref=\u0022SharpGL.SceneGraph.OpenGLEventArgs\u0022/\u003E instance containing the event data.\u003C/param\u003E\r\n        private void openGLControl_Resized(object sender, OpenGLEventArgs args)\r\n        {\r\n            //  TODO: Set the projection matrix here.\r\n\r\n            //  Get the OpenGL object.\r\n            OpenGL gl = openGLControl.OpenGL;",
+      "StartLine": 103,
+      "EndLine": 109
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "extensions\\SharpGL\\WinformsTemplateProject\\SharpGLForm.cs",
+      "Line": 86,
+      "Text": "Initialise OpenGL here.",
+      "Context": "        /// \u003Cparam name=\u0022e\u0022\u003EThe \u003Csee cref=\u0022System.EventArgs\u0022/\u003E instance containing the event data.\u003C/param\u003E\r\n        private void openGLControl_OpenGLInitialized(object sender, EventArgs e)\r\n        {\r\n            //  TODO: Initialise OpenGL here.\r\n\r\n            //  Get the OpenGL object.\r\n            OpenGL gl = openGLControl.OpenGL;",
+      "StartLine": 83,
+      "EndLine": 89
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "extensions\\SharpGL\\WinformsTemplateProject\\SharpGLForm.cs",
+      "Line": 102,
+      "Text": "Set the projection matrix here.",
+      "Context": "        /// \u003Cparam name=\u0022e\u0022\u003EThe \u003Csee cref=\u0022System.EventArgs\u0022/\u003E instance containing the event data.\u003C/param\u003E\r\n        private void openGLControl_Resized(object sender, EventArgs e)\r\n        {\r\n            //  TODO: Set the projection matrix here.\r\n\r\n            //  Get the OpenGL object.\r\n            OpenGL gl = openGLControl.OpenGL;",
+      "StartLine": 99,
+      "EndLine": 105
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "extensions\\SharpGL\\WpfTemplateProject\\MainWindow.xaml.cs",
+      "Line": 90,
+      "Text": "Initialise OpenGL here.",
+      "Context": "        /// \u003Cparam name=\u0022args\u0022\u003EThe \u003Csee cref=\u0022SharpGL.SceneGraph.OpenGLEventArgs\u0022/\u003E instance containing the event data.\u003C/param\u003E\r\n        private void openGLControl_OpenGLInitialized(object sender, OpenGLEventArgs args)\r\n        {\r\n            //  TODO: Initialise OpenGL here.\r\n\r\n            //  Get the OpenGL object.\r\n            OpenGL gl = openGLControl.OpenGL;",
+      "StartLine": 87,
+      "EndLine": 93
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "extensions\\SharpGL\\WpfTemplateProject\\MainWindow.xaml.cs",
+      "Line": 106,
+      "Text": "Set the projection matrix here.",
+      "Context": "        /// \u003Cparam name=\u0022args\u0022\u003EThe \u003Csee cref=\u0022SharpGL.SceneGraph.OpenGLEventArgs\u0022/\u003E instance containing the event data.\u003C/param\u003E\r\n        private void openGLControl_Resized(object sender, OpenGLEventArgs args)\r\n        {\r\n            //  TODO: Set the projection matrix here.\r\n\r\n            //  Get the OpenGL object.\r\n            OpenGL gl = openGLControl.OpenGL;",
+      "StartLine": 103,
+      "EndLine": 109
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "extensions\\SharpGL.2010\\WinformsTemplateProject.2010\\SharpGLForm.cs",
+      "Line": 86,
+      "Text": "Initialise OpenGL here.",
+      "Context": "        /// \u003Cparam name=\u0022e\u0022\u003EThe \u003Csee cref=\u0022System.EventArgs\u0022/\u003E instance containing the event data.\u003C/param\u003E\r\n        private void openGLControl_OpenGLInitialized(object sender, EventArgs e)\r\n        {\r\n            //  TODO: Initialise OpenGL here.\r\n\r\n            //  Get the OpenGL object.\r\n            OpenGL gl = openGLControl.OpenGL;",
+      "StartLine": 83,
+      "EndLine": 89
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "extensions\\SharpGL.2010\\WinformsTemplateProject.2010\\SharpGLForm.cs",
+      "Line": 102,
+      "Text": "Set the projection matrix here.",
+      "Context": "        /// \u003Cparam name=\u0022e\u0022\u003EThe \u003Csee cref=\u0022System.EventArgs\u0022/\u003E instance containing the event data.\u003C/param\u003E\r\n        private void openGLControl_Resized(object sender, EventArgs e)\r\n        {\r\n            //  TODO: Set the projection matrix here.\r\n\r\n            //  Get the OpenGL object.\r\n            OpenGL gl = openGLControl.OpenGL;",
+      "StartLine": 99,
+      "EndLine": 105
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "extensions\\SharpGL.2010\\WpfTemplateProject.2010\\MainWindow.xaml.cs",
+      "Line": 90,
+      "Text": "Initialise OpenGL here.",
+      "Context": "        /// \u003Cparam name=\u0022args\u0022\u003EThe \u003Csee cref=\u0022SharpGL.SceneGraph.OpenGLEventArgs\u0022/\u003E instance containing the event data.\u003C/param\u003E\r\n        private void openGLControl_OpenGLInitialized(object sender, OpenGLEventArgs args)\r\n        {\r\n            //  TODO: Initialise OpenGL here.\r\n\r\n            //  Get the OpenGL object.\r\n            OpenGL gl = openGLControl.OpenGL;",
+      "StartLine": 87,
+      "EndLine": 93
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "extensions\\SharpGL.2010\\WpfTemplateProject.2010\\MainWindow.xaml.cs",
+      "Line": 106,
+      "Text": "Set the projection matrix here.",
+      "Context": "        /// \u003Cparam name=\u0022args\u0022\u003EThe \u003Csee cref=\u0022SharpGL.SceneGraph.OpenGLEventArgs\u0022/\u003E instance containing the event data.\u003C/param\u003E\r\n        private void openGLControl_Resized(object sender, OpenGLEventArgs args)\r\n        {\r\n            //  TODO: Set the projection matrix here.\r\n\r\n            //  Get the OpenGL object.\r\n            OpenGL gl = openGLControl.OpenGL;",
+      "StartLine": 103,
+      "EndLine": 109
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "source\\SharpGL\\Core\\SharpGL.SceneGraph\\OpenGLSceneGraphExtensions.cs",
+      "Line": 102,
+      "Text": "debug this.",
+      "Context": "        /// \u003Cparam name=\u0022pointer\u0022\u003EThe pointer.\u003C/param\u003E\r\n        public static void VertexPointer(this OpenGL gl, int size, uint type, int stride, Vertex[] pointer)\r\n        {\r\n            //  TODO debug this.\r\n            var handle = GCHandle.Alloc(pointer, GCHandleType.Pinned);\r\n            gl.VertexPointer(size, type, stride, handle.AddrOfPinnedObject());\r\n            handle.Free();",
+      "StartLine": 99,
+      "EndLine": 105
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "source\\SharpGL\\Core\\SharpGL.SceneGraph\\Scene.cs",
+      "Line": 119,
+      "Text": "we must decide what to do about drawing - are",
+      "Context": "\t\t/// \u003C/summary\u003E\r\n\t\tpublic virtual void Draw(Camera camera = null)\r\n\t\t{\r\n            //  TODO: we must decide what to do about drawing - are \r\n            //  cameras completely outside of the responsibility of the scene?\r\n            //  If no camera has been provided, use the current one.\r\n            if (camera == null)",
+      "StartLine": 116,
+      "EndLine": 122
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "source\\SharpGL\\Core\\SharpGL.SceneGraph\\Scene.cs",
+      "Line": 143,
+      "Text": "Adding this code here re-enables textures- it should work without it but it",
+      "Context": "            //  of the scene tree.\r\n            RenderElement(SceneContainer, RenderMode.Design);\r\n\r\n            //  TODO: Adding this code here re-enables textures- it should work without it but it\r\n            //  doesn\u0027t, look into this.\r\n            //gl.BindTexture(OpenGL.GL_TEXTURE_2D, 0);\r\n            //gl.Enable(OpenGL.GL_TEXTURE_2D);",
+      "StartLine": 140,
+      "EndLine": 146
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "source\\SharpGL\\Core\\SharpGL.SceneGraph\\Scene.cs",
+      "Line": 322,
+      "Text": "tidy up (into render options?)",
+      "Context": "        /// \u003Cvalue\u003E\r\n        /// \t\u003Cc\u003Etrue\u003C/c\u003E if [render bounding volumes]; otherwise, \u003Cc\u003Efalse\u003C/c\u003E.\r\n        /// \u003C/value\u003E\r\n        //todo tidy up (into render options?)\r\n        public bool RenderBoundingVolumes\r\n        {\r\n            get;",
+      "StartLine": 319,
+      "EndLine": 325
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "source\\SharpGL\\Core\\SharpGL.WPF\\OpenGLControl.xaml.cs",
+      "Line": 328,
+      "Text": "We have to remove the alpha channel - for some reason it comes out as 0.0",
+      "Context": "        /// \u003Creturns\u003EReturns the new format converted bitmap.\u003C/returns\u003E\r\n        private static FormatConvertedBitmap GetFormatedBitmapSource(IntPtr hBitmap)\r\n        {\r\n            //  TODO: We have to remove the alpha channel - for some reason it comes out as 0.0 \r\n            //  meaning the drawing comes out transparent.\r\n\r\n            FormatConvertedBitmap newFormatedBitmapSource = new FormatConvertedBitmap();",
+      "StartLine": 325,
+      "EndLine": 331
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "source\\SharpGL\\Core\\SharpGL.WPF\\SceneView.xaml.cs",
+      "Line": 106,
+      "Text": "We have to remove the alpha channel - for some reason it comes out as 0.0",
+      "Context": "                {\r\n                    RenderContextProviders.DIBSectionRenderContextProvider provider = Scene.CurrentOpenGLContext.RenderContextProvider as RenderContextProviders.DIBSectionRenderContextProvider;\r\n\r\n                    //  TODO: We have to remove the alpha channel - for some reason it comes out as 0.0 \r\n                    //  meaning the drawing comes out transparent.\r\n                    FormatConvertedBitmap newFormatedBitmapSource = new FormatConvertedBitmap();\r\n                    newFormatedBitmapSource.BeginInit();",
+      "StartLine": 103,
+      "EndLine": 109
+    },
+    {
+      "Id": 19,
+      "Type": "TODO",
+      "File": "source\\SharpGL\\Core\\SharpGL.WPF\\SceneView.xaml.cs",
+      "Line": 121,
+      "Text": "We have to remove the alpha channel - for some reason it comes out as 0.0",
+      "Context": "                {\r\n                    RenderContextProviders.FBORenderContextProvider provider = Scene.CurrentOpenGLContext.RenderContextProvider as RenderContextProviders.FBORenderContextProvider;\r\n\r\n                    //  TODO: We have to remove the alpha channel - for some reason it comes out as 0.0 \r\n                    //  meaning the drawing comes out transparent.\r\n                    FormatConvertedBitmap newFormatedBitmapSource = new FormatConvertedBitmap();\r\n                    newFormatedBitmapSource.BeginInit();",
+      "StartLine": 118,
+      "EndLine": 124
+    },
+    {
+      "Id": 20,
+      "Type": "TODO",
+      "File": "source\\SharpGL\\Tools\\SceneBuilder\\SceneBuilderForm.cs",
+      "Line": 1404,
+      "Text": "",
+      "Context": "\r\n\t\tprivate void buttonImportPoly_Click(object sender, System.EventArgs e)\r\n\t\t{\r\n            /* todo\r\n\t\t\t//\tTry to load a polygon using the persistence engine.\r\n\t\t\tSharpGL.Persistence.PersistenceEngine engine = new SharpGL.Persistence.PersistenceEngine();\r\n",
+      "StartLine": 1401,
+      "EndLine": 1407
+    },
+    {
+      "Id": 21,
+      "Type": "TODO",
+      "File": "source\\SharpGL\\Tools\\SceneBuilder\\SceneBuilderForm.cs",
+      "Line": 1589,
+      "Text": "",
+      "Context": "\r\n\t\tprivate void menuItemOpen_Click(object sender, System.EventArgs e)\r\n\t\t{\r\n            /*todo\r\n\t\t\t//\tCreate a new persistence engine.\r\n\t\t\tSharpGL.Persistence.PersistenceEngine engine = new SharpGL.Persistence.PersistenceEngine();\r\n",
+      "StartLine": 1586,
+      "EndLine": 1592
+    },
+    {
+      "Id": 22,
+      "Type": "TODO",
+      "File": "source\\SharpGL\\Tools\\SceneBuilder\\SceneBuilderForm.cs",
+      "Line": 1612,
+      "Text": "",
+      "Context": "\r\n\t\tprivate void menuItemSaveAs_Click(object sender, System.EventArgs e)\r\n\t\t{\r\n            /*todo\r\n\t\t\t//\tCreate a new persistence engine.\r\n\t\t\tSharpGL.Persistence.PersistenceEngine engine = new SharpGL.Persistence.PersistenceEngine();\r\n",
+      "StartLine": 1609,
+      "EndLine": 1615
+    },
+    {
+      "Id": 23,
+      "Type": "TODO",
+      "File": "source\\SharpGL\\Tools\\SceneBuilder\\SceneBuilderForm.cs",
+      "Line": 1646,
+      "Text": "",
+      "Context": "\r\n\t\tprivate void buttonImportMaterial_Click(object sender, System.EventArgs e)\r\n\t\t{\r\n            /*todo\r\n\t\t\t//\tTry to load a material object.\r\n\t\t\tSharpGL.Persistence.PersistenceEngine engine = new SharpGL.Persistence.PersistenceEngine();\r\n",
+      "StartLine": 1643,
+      "EndLine": 1649
+    },
+    {
+      "Id": 24,
+      "Type": "TODO",
+      "File": "source\\SharpGL\\Tools\\SceneBuilder\\SceneBuilderForm.cs",
+      "Line": 1757,
+      "Text": "Render to bitmap.",
+      "Context": "\r\n\t\t\tif(dialog.ShowDialog(this) == DialogResult.OK)\r\n\t\t\t{\r\n                //  TODO: Render to bitmap.\r\n\t\t\t\t//\tSave the file.\r\n                //Bitmap bitmap = openGLCtrlScene.OpenGL.OpenGLBitmap;\r\n\t\t\t\t//bitmap.Save(dialog.FileName);",
+      "StartLine": 1754,
+      "EndLine": 1760
+    },
+    {
+      "Id": 25,
+      "Type": "TODO",
+      "File": "source\\SharpGL\\Core\\SharpGL\\RenderContextProviders\\ExternalRenderContextProvider.cs",
+      "Line": 43,
+      "Text": "Should this do something in the case of an external context?",
+      "Context": "        /// \u003Cparam name=\u0022hdc\u0022\u003EThe HDC.\u003C/param\u003E\r\n        public override void Blit(IntPtr hdc)\r\n        {\r\n            // TODO: Should this do something in the case of an external context?\r\n            if (this.deviceContextHandle != IntPtr.Zero || this.windowHandle != IntPtr.Zero)\r\n            {\r\n                //Swap the buffers.",
+      "StartLine": 40,
+      "EndLine": 46
+    },
+    {
+      "Id": 26,
+      "Type": "TODO",
+      "File": "source\\SharpGL\\Core\\SharpGL\\RenderContextProviders\\ExternalRenderContextProvider.cs",
+      "Line": 56,
+      "Text": "Should this have an effect with an external context?",
+      "Context": "        /// \u003C/summary\u003E\r\n        public override void MakeCurrent()\r\n        {\r\n            // TODO: Should this have an effect with an external context?\r\n            // if (renderContextHandle != IntPtr.Zero)\r\n            //      Win32.wglMakeCurrent(deviceContextHandle, renderContextHandle);\r\n        }",
+      "StartLine": 53,
+      "EndLine": 59
+    },
+    {
+      "Id": 27,
+      "Type": "TODO",
+      "File": "source\\SharpGL\\Core\\SharpGL\\RenderContextProviders\\FBORenderContextProvider.cs",
+      "Line": 138,
+      "Text": "We should be able to just use the code below - however we",
+      "Context": "\r\n            DestroyFramebuffers();\r\n\r\n            //  TODO: We should be able to just use the code below - however we \r\n            //  get invalid dimension issues at the moment, so recreate for now.\r\n\r\n            /*",
+      "StartLine": 135,
+      "EndLine": 141
+    },
+    {
+      "Id": 28,
+      "Type": "TODO",
+      "File": "source\\SharpGL\\Core\\SharpGL\\RenderContextProviders\\RenderContextProvider.cs",
+      "Line": 115,
+      "Text": "can we actually get the real version?",
+      "Context": "            }\r\n            catch(Exception)\r\n            {\r\n                //  TODO: can we actually get the real version?\r\n                createdOpenGLVersion = OpenGLVersion.OpenGL2_1;\r\n            }\r\n        }",
+      "StartLine": 112,
+      "EndLine": 118
+    },
+    {
+      "Id": 29,
+      "Type": "TODO",
+      "File": "source\\SharpGL\\Core\\SharpGL\\Shaders\\ShaderProgram.cs",
+      "Line": 140,
+      "Text": "if it\u0027s not found, we should probably throw an exception.",
+      "Context": "            if (uniformNamesToLocations.ContainsKey(uniformName) == false)\r\n            {\r\n                uniformNamesToLocations[uniformName] = gl.GetUniformLocation(shaderProgramObject, uniformName);\r\n                //  TODO: if it\u0027s not found, we should probably throw an exception.\r\n            }\r\n\r\n            //  Return the uniform location.",
+      "StartLine": 137,
+      "EndLine": 143
+    },
+    {
+      "Id": 30,
+      "Type": "TODO",
+      "File": "source\\SharpGL\\Core\\SharpGL.SceneGraph\\Core\\ArcBall.cs",
+      "Line": 48,
+      "Text": "need solid tuple types.",
+      "Context": "        {\r\n            currentVector = MapToSphere((float)x, (float)y);\r\n\r\n            //  todo need solid tuple types.\r\n            //  Calculate the quaternion.\r\n            float[] quaternion = CalculateQuaternion();\r\n",
+      "StartLine": 45,
+      "EndLine": 51
+    },
+    {
+      "Id": 31,
+      "Type": "TODO",
+      "File": "source\\SharpGL\\Core\\SharpGL.SceneGraph\\Core\\VertexGrid.cs",
+      "Line": 62,
+      "Text": "draw vertex",
+      "Context": "\t\t\t\t{\r\n\t\t\t\t\t//\tSet the name, draw the vertex.\r\n\t\t\t\t\tgl.LoadName((uint)name\u002B\u002B);\r\n\t\t\t\t\t//todo draw vertex\r\n                    //((IInteractable)v).DrawPick(gl);\r\n\t\t\t\t}\r\n",
+      "StartLine": 59,
+      "EndLine": 65
+    },
+    {
+      "Id": 32,
+      "Type": "TODO",
+      "File": "source\\SharpGL\\Core\\SharpGL.SceneGraph\\Feedback\\Feedback.cs",
+      "Line": 43,
+      "Text": "Previously this would double the buffer size and prompt the user to try again. Now we throw.",
+      "Context": "            //\tCheck for buffer size.\r\n            if (values == -1)\r\n            {\r\n                //  TODO: Previously this would double the buffer size and prompt the user to try again. Now we throw.\r\n                //  We need a way to allow the caller to specify a larger buffer size.\r\n                throw new InvalidOperationException(\u0022The scene contained too much data! The data buffer is not large enough, you may need to allocate more data.\u0022);\r\n            }",
+      "StartLine": 40,
+      "EndLine": 46
+    },
+    {
+      "Id": 33,
+      "Type": "TODO",
+      "File": "source\\SharpGL\\Core\\SharpGL.SceneGraph\\OpenGLAttributes\\OpenGLAttributeGroup.cs",
+      "Line": 51,
+      "Text": "use get only, xmlignore and don\u0027t store them - return them on the fly.",
+      "Context": "\r\n        /// \u003Csummary\u003E\r\n        /// Gets the attribute flags.\r\n        /// todo use get only, xmlignore and don\u0027t store them - return them on the fly.\r\n        /// \u003C/summary\u003E\r\n        public AttributeMask AttributeFlags\r\n        {",
+      "StartLine": 48,
+      "EndLine": 54
+    },
+    {
+      "Id": 34,
+      "Type": "TODO",
+      "File": "source\\SharpGL\\Core\\SharpGL.SceneGraph\\OpenGLAttributes\\TextureAttributes.cs",
+      "Line": 24,
+      "Text": "",
+      "Context": "        {\r\n            AttributeFlags = AttributeMask.Texture;\r\n\r\n            /*TODO\r\n             * Enable bits for the four texture coordinates\r\n\r\nBorder color for each texture image",
+      "StartLine": 21,
+      "EndLine": 27
+    },
+    {
+      "Id": 35,
+      "Type": "TODO",
+      "File": "source\\SharpGL\\Core\\SharpGL.SceneGraph\\OpenGLAttributes\\TransformAttributes.cs",
+      "Line": 24,
+      "Text": "",
+      "Context": "        {\r\n            AttributeFlags = SharpGL.Enumerations.AttributeMask.Transform;\r\n\r\n            /*TODO\r\n             * Coefficients of the six clipping planes\r\n\r\nEnable bits for the user-definable clipping planes",
+      "StartLine": 21,
+      "EndLine": 27
+    },
+    {
+      "Id": 36,
+      "Type": "TODO",
+      "File": "source\\SharpGL\\Core\\SharpGL.SceneGraph\\Primitives\\Polygon.cs",
+      "Line": 156,
+      "Text": "use auto smoothing instead",
+      "Context": "                            Vertex vNormal = face.GetSurfaceNormal(this);\r\n                            vNormal.UnitLength();\r\n\r\n                            // todo use auto smoothing instead\r\n                            //\tAdd it to the normals, setting the index for next time.\r\n                            normals.Add(vNormal);\r\n                            index.Normal = normals.Count - 1;",
+      "StartLine": 153,
+      "EndLine": 159
+    },
+    {
+      "Id": 37,
+      "Type": "TODO",
+      "File": "source\\SharpGL\\Core\\SharpGL.SceneGraph\\Primitives\\Polygon.cs",
+      "Line": 466,
+      "Text": "ray.light \u002B= material.CalculateLighting(light, angle);",
+      "Context": "\t\t\t\t\t{\r\n\t\t\t\t\t\t//\tNow find out what this light complements to our color.\r\n\t\t\t\t\t\t//todofloat angle = light.Direction.ScalarProduct(intersect.normal);\r\n\t\t\t\t\t\t//todo ray.light \u002B= material.CalculateLighting(light, angle);\r\n\t\t\t\t\t\tray.light.Clamp();\r\n\t\t\t\t\t}\r\n\t\t\t\t}",
+      "StartLine": 463,
+      "EndLine": 469
+    },
+    {
+      "Id": 38,
+      "Type": "TODO",
+      "File": "source\\SharpGL\\Core\\SharpGL.SceneGraph\\Primitives\\Polygon.cs",
+      "Line": 580,
+      "Text": "clone lists.",
+      "Context": "            polygon.hasObjectSpaceHelper = hasObjectSpaceHelper.DeepClone();\r\n            polygon.freezableHelper = new FreezableHelper();\r\n\r\n            //  TODO clone lists.\r\n            return polygon;\r\n        }\r\n        ",
+      "StartLine": 577,
+      "EndLine": 583
+    },
+    {
+      "Id": 39,
+      "Type": "TODO",
+      "File": "source\\SharpGL\\Core\\SharpGL.SceneGraph\\Primitives\\Polygon.cs",
+      "Line": 708,
+      "Text": "; only create bv when vertices changed.",
+      "Context": "        {\r\n            get \r\n            {\r\n                //  todo; only create bv when vertices changed.\r\n                boundingVolumeHelper.BoundingVolume.FromVertices(vertices);\r\n                boundingVolumeHelper.BoundingVolume.Pad(0.1f); \r\n                return boundingVolumeHelper.BoundingVolume;",
+      "StartLine": 705,
+      "EndLine": 711
+    },
+    {
+      "Id": 40,
+      "Type": "TODO",
+      "File": "source\\SharpGL\\Core\\SharpGL.SceneGraph\\Shaders\\ShaderProgram.cs",
+      "Line": 175,
+      "Text": "uniform1,2,3,4",
+      "Context": "            }\r\n        }\r\n\r\n        /*todo uniform1,2,3,4\r\n        public void Uniform(float float1)\r\n        {\r\n            CurrentOpenGLContext.Uniform1(",
+      "StartLine": 172,
+      "EndLine": 178
+    },
+    {
+      "Id": 41,
+      "Type": "TODO",
+      "File": "source\\SharpGL\\Core\\SharpGL.Serialization\\Wavefront\\ObjFileFormat.cs",
+      "Line": 266,
+      "Text": "Handle illumination mode (illum)",
+      "Context": "                            SetAlphaForMaterial(mtl, alpha);\r\n                        }\r\n\r\n                        // TODO: Handle illumination mode (illum)                    \t                    \r\n                    }\r\n                }\r\n            }",
+      "StartLine": 263,
+      "EndLine": 269
+    },
+    {
+      "Id": 42,
+      "Type": "TODO",
+      "File": "source\\SharpGL\\Core\\SharpGL.Serialization\\Wavefront\\ObjFileFormat.cs",
+      "Line": 340,
+      "Text": "Handle shapes other than polygons.",
+      "Context": "        //        }\r\n        //    }\r\n\r\n        //    // TODO: Handle shapes other than polygons.\r\n\r\n        //    // Write out any child elements.\r\n        //    foreach (SceneElement child in element.Children)",
+      "StartLine": 337,
+      "EndLine": 343
+    },
+    {
+      "Id": 43,
+      "Type": "TODO",
+      "File": "source\\SharpGL\\Core\\SharpGL.Serialization\\Wavefront\\ObjFileFormat.cs",
+      "Line": 377,
+      "Text": "Shininess",
+      "Context": "        //            WriteMaterialColor(writer, \u0022Ka\u0022, mtl.Ambient);\r\n        //            WriteMaterialColor(writer, \u0022Kd\u0022, mtl.Diffuse);\r\n        //            WriteMaterialColor(writer, \u0022Ks\u0022, mtl.Specular);\r\n        //            // TODO: Shininess\t        \t\t\r\n        //            WriteMaterialValue(writer, \u0022Tr\u0022, (mtl.Diffuse.A / 255f).ToString(\u0022F6\u0022, CultureInfo.InvariantCulture));\r\n        //            // TODO: Illumination model\r\n        //            // TODO: Textures",
+      "StartLine": 374,
+      "EndLine": 380
+    },
+    {
+      "Id": 44,
+      "Type": "TODO",
+      "File": "source\\SharpGL\\Core\\SharpGL.Serialization\\Wavefront\\ObjFileFormat.cs",
+      "Line": 379,
+      "Text": "Illumination model",
+      "Context": "        //            WriteMaterialColor(writer, \u0022Ks\u0022, mtl.Specular);\r\n        //            // TODO: Shininess\t        \t\t\r\n        //            WriteMaterialValue(writer, \u0022Tr\u0022, (mtl.Diffuse.A / 255f).ToString(\u0022F6\u0022, CultureInfo.InvariantCulture));\r\n        //            // TODO: Illumination model\r\n        //            // TODO: Textures\r\n\r\n        //            writer.WriteLine();",
+      "StartLine": 376,
+      "EndLine": 382
+    },
+    {
+      "Id": 45,
+      "Type": "TODO",
+      "File": "source\\SharpGL\\Core\\SharpGL.Serialization\\Wavefront\\ObjFileFormat.cs",
+      "Line": 380,
+      "Text": "Textures",
+      "Context": "        //            // TODO: Shininess\t        \t\t\r\n        //            WriteMaterialValue(writer, \u0022Tr\u0022, (mtl.Diffuse.A / 255f).ToString(\u0022F6\u0022, CultureInfo.InvariantCulture));\r\n        //            // TODO: Illumination model\r\n        //            // TODO: Textures\r\n\r\n        //            writer.WriteLine();\r\n        //        }",
+      "StartLine": 377,
+      "EndLine": 383
+    },
+    {
+      "Id": 46,
+      "Type": "TODO",
+      "File": "source\\SharpGL\\Core\\SharpGL.WinForms\\NETDesignSurface\\DesignSurface.cs",
+      "Line": 15,
+      "Text": "When can we call this?",
+      "Context": "    {\r\n        public static void InitialiseDesignSurface()\r\n        {\r\n            //  TODO: When can we call this?\r\n\r\n            //  We cannot decorate the \u0027Texture\u0027, \u0027Vertex\u0027 and associated SceneGraph classes with the attributes which define\r\n            //  the type converters and editors, becauses the SceneGraph library is cross-platform. So we have to associate",
+      "StartLine": 12,
+      "EndLine": 18
+    },
+    {
+      "Id": 47,
+      "Type": "TODO",
+      "File": "source\\SharpGL\\Samples\\WPF\\ObjectLoadingSample\\Scene.cs",
+      "Line": 143,
+      "Text": "we should really set a default material here.",
+      "Context": "                else\r\n                {\r\n                    int i = 0;\r\n                    //  TODO: we should really set a default material here.\r\n                }\r\n                var vertexBufferArray = meshVertexBufferArrays[mesh];\r\n                vertexBufferArray.Bind(gl);",
+      "StartLine": 140,
+      "EndLine": 146
+    },
+    {
+      "Id": 48,
+      "Type": "TODO",
+      "File": "source\\SharpGL\\Samples\\WPF\\ObjectLoadingSample\\Scene.cs",
+      "Line": 171,
+      "Text": "cleanup old files.",
+      "Context": "\r\n        public void Load(OpenGL gl, string objectFilePath)\r\n        {\r\n            //  TODO: cleanup old files.\r\n\r\n            //  Destroy all of the vertex buffer arrays in the meshes.\r\n            foreach(var vertexBufferArray in meshVertexBufferArrays.Values)",
+      "StartLine": 168,
+      "EndLine": 174
+    },
+    {
+      "Id": 49,
+      "Type": "TODO",
+      "File": "source\\SharpGL\\Samples\\WPF\\ObjectLoadingSample\\Scene.cs",
+      "Line": 190,
+      "Text": "handle errors and warnings.",
+      "Context": "            //  Create textures for each texture map.\r\n            CreateTextures(gl, meshes);\r\n\r\n            //  TODO: handle errors and warnings.\r\n\r\n            //  TODO: cleanup\r\n",
+      "StartLine": 187,
+      "EndLine": 193
+    },
+    {
+      "Id": 50,
+      "Type": "TODO",
+      "File": "source\\SharpGL\\Samples\\WPF\\ObjectLoadingSample\\Scene.cs",
+      "Line": 192,
+      "Text": "cleanup",
+      "Context": "\r\n            //  TODO: handle errors and warnings.\r\n\r\n            //  TODO: cleanup\r\n\r\n        }\r\n",
+      "StartLine": 189,
+      "EndLine": 195
+    },
+    {
+      "Id": 51,
+      "Type": "TODO",
+      "File": "source\\SharpGL\\Tools\\SceneBuilder\\PolygonBuilder\\BuildablePolygon.cs",
+      "Line": 32,
+      "Text": ", IMouseInteractable",
+      "Context": "\r\nnamespace SceneBuilder\r\n{\r\n\tpublic class BuildablePolygon : Polygon//todo, IMouseInteractable\r\n\t{\r\n\t\tpublic BuildablePolygon()\r\n\t\t{",
+      "StartLine": 29,
+      "EndLine": 35
+    },
+    {
+      "Id": 52,
+      "Type": "TODO",
+      "File": "source\\SharpGL\\Tools\\SceneBuilder\\PolygonBuilder\\PolygonBuilder.cs",
+      "Line": 548,
+      "Text": "",
+      "Context": "\r\n\t\tprivate void buttonSave_Click(object sender, System.EventArgs e)\r\n\t\t{\r\n            /*TODO\r\n\t\t\t//\tSave the polygon.\r\n\t\t\tengine.UserSave(BuildingPolygon);\r\n             * */",
+      "StartLine": 545,
+      "EndLine": 551
+    },
+    {
+      "Id": 53,
+      "Type": "TODO",
+      "File": "source\\SharpGL\\Tools\\SceneBuilder\\PolygonBuilder\\PolygonBuilder.cs",
+      "Line": 556,
+      "Text": "",
+      "Context": "\r\n\t\tprivate void buttonLoad_Click(object sender, System.EventArgs e)\r\n\t\t{\r\n            /*TODO\r\n\t\t\t//\tLoad the polygon.\r\n\t\t\tobject data = engine.UserLoad(typeof(Polygon));\r\n",
+      "StartLine": 553,
+      "EndLine": 559
+    },
+    {
+      "Id": 54,
+      "Type": "TODO",
+      "File": "source\\SharpGL\\Samples\\WPF\\ObjectLoadingSample\\Extensions\\Texture2D.cs",
+      "Line": 11,
+      "Text": "Move into the core in version 3.0 when we reference Drawing.",
+      "Context": "namespace SharpGL.Textures\r\n{\r\n    /// \u003Csummary\u003E\r\n    /// TODO: Move into the core in version 3.0 when we reference Drawing.\r\n    /// \u003C/summary\u003E\r\n    public class Texture2D\r\n    {",
+      "StartLine": 8,
+      "EndLine": 14
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "Project": "punk-security/smbeagle",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "Program.cs",
+      "Line": 40,
+      "Text": "should we have an enum for exit codes?",
+      "Context": "\r\n            if (! RuntimeInformation.IsOSPlatform(OSPlatform.Windows))\r\n            {\r\n                // TODO: should we have an enum for exit codes?\r\n                if (opts.Username == null|| opts.Password == null)\r\n                {\r\n                    OutputHelper.WriteLine(\u0022ERROR: Username and Password required on none Windows platforms\u0022);",
+      "StartLine": 37,
+      "EndLine": 43
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "Program.cs",
+      "Line": 233,
+      "Text": "add none quiet output to show what we are scanning at this point - nets, hosts and exclusiosn",
+      "Context": "\r\n            OutputHelper.WriteLine(\u00224. Probing hosts and scanning networks for SMB port 445...\u0022);\r\n\r\n            //TODO: add none quiet output to show what we are scanning at this point - nets, hosts and exclusiosn\r\n\r\n            // Begin the scan for up hosts\r\n            HostFinder",
+      "StartLine": 230,
+      "EndLine": 236
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "Program.cs",
+      "Line": 367,
+      "Text": "know when elasticsearch sink has finished outputting",
+      "Context": "            OutputHelper.WriteLine(\u0022 -- AUDIT COMPLETE --\u0022);\r\n\r\n\r\n            // TODO: know when elasticsearch sink has finished outputting\r\n        }\r\n\r\n        static void OutputHelp\u003CT\u003E(ParserResult\u003CT\u003E result, IEnumerable\u003CError\u003E errs)",
+      "StartLine": 364,
+      "EndLine": 370
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "FileDiscovery\\CrossPlatformHelper.cs",
+      "Line": 31,
+      "Text": "optimise storing filestore somewhere",
+      "Context": "                Environment.Exit(1);\r\n            }\r\n            NTStatus status;\r\n            //TODO: optimise storing filestore somewhere\r\n            ISMBFileStore fileStore = file.ParentDirectory.Share.Host.Client.TreeConnect(file.ParentDirectory.Share.Name, out status);\r\n\r\n            if (status != NTStatus.STATUS_SUCCESS)",
+      "StartLine": 28,
+      "EndLine": 34
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "FileDiscovery\\CrossPlatformHelper.cs",
+      "Line": 47,
+      "Text": "Check file size and gate",
+      "Context": "        }\r\n\t\tpublic static void RetrieveFile(File file, string outputPath)\r\n\t\t{\r\n            //TODO: Check file size and gate\r\n\t\t\tNTStatus status;\r\n\t\t\tISMBFileStore fileStore = file.ParentDirectory.Share.Host.Client.TreeConnect(file.ParentDirectory.Share.Name, out status);\r\n\t\t\tif (status != NTStatus.STATUS_SUCCESS)",
+      "StartLine": 44,
+      "EndLine": 50
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "FileDiscovery\\Directory.cs",
+      "Line": 25,
+      "Text": "replace Base and Type with direct copy from parent then drop the ref",
+      "Context": "                    return $\u0022{Share.uncPath}{Path}\u0022;\r\n            }\r\n        }\r\n        //todo: replace Base and Type with direct copy from parent then drop the ref\r\n        #nullable enable\r\n        public Directory? Parent { get; set; } = null;\r\n        #nullable disable",
+      "StartLine": 22,
+      "EndLine": 28
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "FileDiscovery\\Directory.cs",
+      "Line": 110,
+      "Text": "can we filter on just files",
+      "Context": "                    if (status == NTStatus.STATUS_SUCCESS)\r\n                    {\r\n                        List\u003CQueryDirectoryFileInformation\u003E fileList;\r\n                        //TODO: can we filter on just files\r\n                        fileStore.QueryDirectory(out fileList, directoryHandle, \u0022*\u0022, FileInformationClass.FileDirectoryInformation);\r\n                        foreach (QueryDirectoryFileInformation f in fileList)\r\n                        {",
+      "StartLine": 107,
+      "EndLine": 113
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "FileDiscovery\\Directory.cs",
+      "Line": 147,
+      "Text": "Implement better error handling here, one explosion should not wipe out the whole enumeration",
+      "Context": "            }\r\n            catch \r\n            {\r\n                //TODO: Implement better error handling here, one explosion should not wipe out the whole enumeration\r\n            }\r\n        }\r\n        public void Clear()",
+      "StartLine": 144,
+      "EndLine": 150
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "FileDiscovery\\Directory.cs",
+      "Line": 180,
+      "Text": "can we filter on just files",
+      "Context": "                    if (status == NTStatus.STATUS_SUCCESS)\r\n                    {\r\n                        List\u003CQueryDirectoryFileInformation\u003E fileList;\r\n                        //TODO: can we filter on just files\r\n                        fileStore.QueryDirectory(out fileList, directoryHandle, \u0022*\u0022, FileInformationClass.FileDirectoryInformation);\r\n                        foreach (QueryDirectoryFileInformation f in fileList)\r\n                        {",
+      "StartLine": 177,
+      "EndLine": 183
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "FileDiscovery\\Directory.cs",
+      "Line": 204,
+      "Text": "Implement better error handling here, one explosion should not wipe out the whole enumeration",
+      "Context": "            }\r\n            catch \r\n            {\r\n                //TODO: Implement better error handling here, one explosion should not wipe out the whole enumeration\r\n            }\r\n        }\r\n        public void FindDirectoriesRecursively(bool crossPlatform, ref bool abort)",
+      "StartLine": 201,
+      "EndLine": 207
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "FileDiscovery\\FileFinder.cs",
+      "Line": 78,
+      "Text": "dedup share by host and name",
+      "Context": "                #pragma warning restore CA1416\r\n            }\r\n\r\n            foreach (Share share in shares) //TODO: dedup share by host and name\r\n            {\r\n                _directories.Add(new Directory(path: \u0022\u0022, share:share) { DirectoryType = Enums.DirectoryTypeEnum.SMB });\r\n            }",
+      "StartLine": 75,
+      "EndLine": 81
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "FileDiscovery\\FileFinder.cs",
+      "Line": 129,
+      "Text": "pass in the ignored extensions from the commandline",
+      "Context": "            {\r\n                abort = false;\r\n                OutputHelper.WriteLine($\u0022\\renumerating files in \u0027{dir.UNCPath}\u0027 - CTRL-BREAK or CTRL-PAUSE to SKIP                                          \u0022, 1, false);\r\n                // TODO: pass in the ignored extensions from the commandline\r\n                dir.FindFilesRecursively(crossPlatform: crossPlatform, ref abort, extensionsToIgnore: new List\u003Cstring\u003E() { \u0022.dll\u0022,\u0022.manifest\u0022,\u0022.cat\u0022 });\r\n                if (verbose)\r\n                    OutputHelper.WriteLine($\u0022\\rFound {dir.ChildDirectories.Count} child directories and {dir.RecursiveFiles.Count} files in \u0027{dir.UNCPath}\u0027\u0022,2);",
+      "StartLine": 126,
+      "EndLine": 132
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "FileDiscovery\\FileFinder.cs",
+      "Line": 148,
+      "Text": "Generate a Client on demand so we can download in parallel - https://github.com/TalAloni/SMBLibrary/issues/59",
+      "Context": "                        {\r\n                            tasks.Add(Task.Run(() =\u003E FetchFile(file, crossPlatform, outputDirectory)));\r\n                            if (crossPlatform)\r\n\t\t\t\t\t\t\t    Task.WaitAll(tasks.ToArray()); // TODO: Generate a Client on demand so we can download in parallel - https://github.com/TalAloni/SMBLibrary/issues/59\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t}\r\n                }",
+      "StartLine": 145,
+      "EndLine": 151
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "FileDiscovery\\FileFinder.cs",
+      "Line": 173,
+      "Text": "Reimplement at some point",
+      "Context": "            };\r\n        }\r\n\r\n        //TODO: Reimplement at some point\r\n        /*private List\u003CDirectory\u003E GetLocalDriveDirectories()\r\n        {\r\n            // Create dummy sahre",
+      "StartLine": 170,
+      "EndLine": 176
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "NetworkDiscovery\\Network.cs",
+      "Line": 83,
+      "Text": "Validate its a cidr?",
+      "Context": "        public NetworkDiscoverySourceEnum Source { get; }\r\n        public Network(string cidr, NetworkDiscoverySourceEnum source)\r\n        {\r\n            //TODO: Validate its a cidr?\r\n            Source = source;\r\n            _Net = IPNetwork2.Parse(cidr);\r\n            foreach (string name in _PrivateNetworks.Keys)",
+      "StartLine": 80,
+      "EndLine": 86
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "NetworkDiscovery\\NetworkFinder.cs",
+      "Line": 80,
+      "Text": "are there edge cases where we want to keep child nets?",
+      "Context": "                return; // return without storing if network is child of another already tracked\r\n            if (_Networks.Any(item =\u003E item.ContainsNetwork(network)))\r\n                return; // remove childnet if this network fully contains it\r\n            // todo: are there edge cases where we want to keep child nets?\r\n            List\u003CNetwork\u003E iter = new List\u003CNetwork\u003E(_Networks);\r\n            foreach ( Network net in iter)\r\n            {",
+      "StartLine": 77,
+      "EndLine": 83
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "Project": "simple-acme/simple-acme",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "src\\plugin.validation.dns.arsys\\Arsys.cs",
+      "Line": 27,
+      "Text": "you should generate your own GUID",
+      "Context": "    /// \r\n    /// Other parameters:\r\n    /// - GUID:                A unique identifier for the plugin:\r\n    ///                        TODO: you should generate your own GUID\r\n    /// - Trigger:             A human-readable name for the plugin, shown in the WACS UI and used \r\n    ///                        as command line option (e.g. --validation reference)\r\n    ///                        TODO: make this unique to your plugin",
+      "StartLine": 24,
+      "EndLine": 30
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "src\\plugin.validation.dns.arsys\\Arsys.cs",
+      "Line": 30,
+      "Text": "make this unique to your plugin",
+      "Context": "    ///                        TODO: you should generate your own GUID\r\n    /// - Trigger:             A human-readable name for the plugin, shown in the WACS UI and used \r\n    ///                        as command line option (e.g. --validation reference)\r\n    ///                        TODO: make this unique to your plugin\r\n    /// - Description:         A short description of what the plugin does, shown in the WACS UI\r\n    ///                        TODO: make this unique to your plugin\r\n    /// - External:            Indicates that this plugin is an external plugin, meaning it is not",
+      "StartLine": 27,
+      "EndLine": 33
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "src\\plugin.validation.dns.arsys\\Arsys.cs",
+      "Line": 32,
+      "Text": "make this unique to your plugin",
+      "Context": "    ///                        as command line option (e.g. --validation reference)\r\n    ///                        TODO: make this unique to your plugin\r\n    /// - Description:         A short description of what the plugin does, shown in the WACS UI\r\n    ///                        TODO: make this unique to your plugin\r\n    /// - External:            Indicates that this plugin is an external plugin, meaning it is not\r\n    ///                        part of the core WACS distribution\r\n    /// - Provider:            Use only if the DNS service has a strong seperate brand from its ",
+      "StartLine": 29,
+      "EndLine": 35
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "src\\plugin.validation.dns.arsys\\Arsys.cs",
+      "Line": 37,
+      "Text": "fill this only when applicable",
+      "Context": "    ///                        part of the core WACS distribution\r\n    /// - Provider:            Use only if the DNS service has a strong seperate brand from its \r\n    ///                        parent company, e.g. \u0022Route53\u0022 has provider \u0022Amazon AWS\u0022.\r\n    ///                        TODO: fill this only when applicable\r\n    /// \u003C/summary\u003E\r\n    /// \u003Cparam name=\u0022options\u0022\u003EThe options as stored in the JSON for the renewal\u003C/param\u003E\r\n    /// \u003Cparam name=\u0022dnsClient\u0022\u003ERequired for the base class to do DNS lookups\u003C/param\u003E",
+      "StartLine": 34,
+      "EndLine": 40
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "src\\plugin.validation.dns.reference\\Reference.cs",
+      "Line": 31,
+      "Text": "you should generate your own GUID",
+      "Context": "    /// \r\n    /// Other parameters:\r\n    /// - GUID:                A unique identifier for the plugin:\r\n    ///                        TODO: you should generate your own GUID\r\n    /// - Trigger:             A human-readable name for the plugin, shown in the WACS UI and used \r\n    ///                        as command line option (e.g. --validation reference)\r\n    ///                        TODO: make this unique to your plugin",
+      "StartLine": 28,
+      "EndLine": 34
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "src\\plugin.validation.dns.reference\\Reference.cs",
+      "Line": 34,
+      "Text": "make this unique to your plugin",
+      "Context": "    ///                        TODO: you should generate your own GUID\r\n    /// - Trigger:             A human-readable name for the plugin, shown in the WACS UI and used \r\n    ///                        as command line option (e.g. --validation reference)\r\n    ///                        TODO: make this unique to your plugin\r\n    /// - Description:         A short description of what the plugin does, shown in the WACS UI\r\n    ///                        TODO: make this unique to your plugin\r\n    /// - External:            Indicates that this plugin is an external plugin, meaning it is not",
+      "StartLine": 31,
+      "EndLine": 37
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "src\\plugin.validation.dns.reference\\Reference.cs",
+      "Line": 36,
+      "Text": "make this unique to your plugin",
+      "Context": "    ///                        as command line option (e.g. --validation reference)\r\n    ///                        TODO: make this unique to your plugin\r\n    /// - Description:         A short description of what the plugin does, shown in the WACS UI\r\n    ///                        TODO: make this unique to your plugin\r\n    /// - External:            Indicates that this plugin is an external plugin, meaning it is not\r\n    ///                        part of the core WACS distribution\r\n    /// - Provider:            Use only if the DNS service has a strong seperate brand from its ",
+      "StartLine": 33,
+      "EndLine": 39
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "src\\plugin.validation.dns.reference\\Reference.cs",
+      "Line": 41,
+      "Text": "fill this only when applicable",
+      "Context": "    ///                        part of the core WACS distribution\r\n    /// - Provider:            Use only if the DNS service has a strong seperate brand from its \r\n    ///                        parent company, e.g. \u0022Route53\u0022 has provider \u0022Amazon AWS\u0022.\r\n    ///                        TODO: fill this only when applicable\r\n    /// \u003C/summary\u003E\r\n    /// \u003Cparam name=\u0022options\u0022\u003EThe options as stored in the JSON for the renewal\u003C/param\u003E\r\n    /// \u003Cparam name=\u0022dnsClient\u0022\u003ERequired for the base class to do DNS lookups\u003C/param\u003E",
+      "StartLine": 38,
+      "EndLine": 44
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "src\\plugin.validation.http.sftp\\SftpClient.cs",
+      "Line": 40,
+      "Text": "Add Certificate authentication later on",
+      "Context": "                throw new InvalidOperationException(\u0022No credentials have been provided\u0022);\r\n            }\r\n            // Create connection information\r\n            // TODO Add Certificate authentication later on\r\n            var connectionInfo = new ConnectionInfo(\r\n                uri.Host, \r\n                uri.Port,",
+      "StartLine": 37,
+      "EndLine": 43
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "src\\plugin.validation.dns.arsys\\ArsysClient\\ArsysClient.cs",
+      "Line": 6,
+      "Text": "REMOVE THESE DIRECTIVES - the final code should be without any warnings",
+      "Context": "using System.ServiceModel.Channels;\r\nusing System.Threading.Tasks;\r\n\r\n// TODO: REMOVE THESE DIRECTIVES - the final code should be without any warnings\r\n#pragma warning disable CS1998\r\n#pragma warning disable CA1822\r\n#pragma warning disable IDE0060",
+      "StartLine": 3,
+      "EndLine": 9
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "src\\plugin.validation.dns.reference\\ReferenceClient\\ReferenceClient.cs",
+      "Line": 8,
+      "Text": "REMOVE THESE DIRECTIVES - the final code should be without any warnings",
+      "Context": "using System.Text.Json;\r\nusing System.Threading.Tasks;\r\n\r\n// TODO: REMOVE THESE DIRECTIVES - the final code should be without any warnings\r\n#pragma warning disable CS1998\r\n#pragma warning disable CA1822\r\n#pragma warning disable IDE0060",
+      "StartLine": 5,
+      "EndLine": 11
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "src\\plugin.validation.dns.reference\\ReferenceClient\\ReferenceClient.cs",
+      "Line": 20,
+      "Text": "handle authentication",
+      "Context": "        private readonly HttpClient _httpClient;\r\n\r\n        /// \u003Csummary\u003E\r\n        /// TODO: handle authentication \r\n        /// \u003C/summary\u003E\r\n        /// \u003Cparam name=\u0022httpClient\u0022\u003E\u003C/param\u003E\r\n        /// \u003Cparam name=\u0022clientId\u0022\u003E\u003C/param\u003E",
+      "StartLine": 17,
+      "EndLine": 23
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "src\\plugin.validation.dns.reference\\ReferenceClient\\ReferenceClient.cs",
+      "Line": 33,
+      "Text": "Use our client to get a list of zones",
+      "Context": "        }\r\n\r\n        /// \u003Csummary\u003E\r\n        /// TODO: Use our client to get a list of zones\r\n        /// Notes:\r\n        /// - 1. We should use async to avoid blocking the main thread\r\n        /// - 2. Sometimes it will be required to retrieve multiple pages ",
+      "StartLine": 30,
+      "EndLine": 36
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "src\\plugin.validation.dns.reference\\ReferenceClient\\ReferenceClient.cs",
+      "Line": 82,
+      "Text": "implement this method, be careful not to overwrite existing TXT records",
+      "Context": "        }\r\n\r\n        /// \u003Csummary\u003E\r\n        /// TODO: implement this method, be careful not to overwrite existing TXT records\r\n        /// \u003C/summary\u003E\r\n        /// \u003Cparam name=\u0022zone\u0022\u003E\u003C/param\u003E\r\n        /// \u003Cparam name=\u0022host\u0022\u003E\u003C/param\u003E",
+      "StartLine": 79,
+      "EndLine": 85
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "src\\plugin.validation.dns.reference\\ReferenceClient\\ReferenceClient.cs",
+      "Line": 94,
+      "Text": "implement this method, be careful not to delete other pre-existing",
+      "Context": "        }\r\n\r\n        /// \u003Csummary\u003E\r\n        /// TODO: implement this method, be careful not to delete other pre-existing \r\n        /// TXT records that the user may have had already before the plugin was used.\r\n        /// The \u0022value\u0022 parameter points exactly to the value that should be removed.\r\n        /// \u003C/summary\u003E",
+      "StartLine": 91,
+      "EndLine": 97
+    }
+  ]
+}

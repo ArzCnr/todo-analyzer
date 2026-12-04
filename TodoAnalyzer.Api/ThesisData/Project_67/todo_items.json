@@ -1,0 +1,185 @@
+{
+  "Project": "blake502/balatro-mobile-maker",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "balatro-mobile-maker\\Constants.cs",
+      "Line": 20,
+      "Text": "Find JDK links for all platforms",
+      "Context": "    public const string PlatformToolsLink = \u0022https://dl.google.com/android/repository/platform-tools-latest-windows.zip\u0022;\r\n\r\n    //OpenJDK Download Links\r\n    //TODO: Find JDK links for all platforms\r\n    //Win\r\n    public const string OpenJDKWinX64Link = \u0022https://aka.ms/download-jdk/microsoft-jdk-21.0.3-windows-x64.zip\u0022;\r\n    //public const string OpenJDKWinX86Link = \u0022\u0022; //Uh oh: https://learn.microsoft.com/en-us/java/openjdk/download",
+      "StartLine": 17,
+      "EndLine": 23
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "balatro-mobile-maker\\Patching.cs",
+      "Line": 140,
+      "Text": "Better command line args handling",
+      "Context": "            ApplyPatch(\u0022game.lua\u0022, \u0022G.SHADERS[\u0027CRT\u0027])\u0022, \u0022\u0022);\r\n        }\r\n\r\n        //TODO: Better command line args handling\r\n        if (Program.ArgsEnableAccessibleSave \u0026\u0026 AskQuestion(\u0022Would you like to apply the external storage patch? (NOT recommended)\u0022))\r\n            ApplyPatch(\u0022conf.lua\u0022, \u0022t.window.width = 0\u0022, \u0022    t.window.width = 0\\n    t.externalstorage = true\u0022);\r\n    }",
+      "StartLine": 137,
+      "EndLine": 143
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "balatro-mobile-maker\\Platform.cs",
+      "Line": 33,
+      "Text": "Implement ADB for OSX and Linux",
+      "Context": "            RunCommand(\u0022platform-tools\\\\platform-tools\\\\adb.exe\u0022, args);\r\n\r\n\r\n        //TODO: Implement ADB for OSX and Linux\r\n        if (isOSX) { /*...*/ }\r\n\r\n        if (isLinux) { /*...*/ }",
+      "StartLine": 30,
+      "EndLine": 36
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "balatro-mobile-maker\\Platform.cs",
+      "Line": 55,
+      "Text": "OSX and Linux implementation is purely speculative! Untested!!!",
+      "Context": "            RunCommand(\u0022jdk-21.0.3\u002B9\\\\bin\\\\java.exe\u0022, args);\r\n        }\r\n\r\n        //TODO: OSX and Linux implementation is purely speculative! Untested!!!\r\n        if (isOSX)\r\n        {\r\n            if (!fileExists(\u0022jdk-21.0.3\u002B9/Contents/Home/bin/java\u0022))",
+      "StartLine": 52,
+      "EndLine": 58
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "balatro-mobile-maker\\Platform.cs",
+      "Line": 91,
+      "Text": "uhh something maybe",
+      "Context": "        {\r\n            if (isX64)\r\n                return Constants.OpenJDKWinX64Link;\r\n            //TODO: uhh something maybe\r\n            //if (isX86)\r\n            //    return Constants.OpenJDKWinX86Link; \r\n            if (isArm64)",
+      "StartLine": 88,
+      "EndLine": 94
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "balatro-mobile-maker\\Platform.cs",
+      "Line": 124,
+      "Text": "Test Linux location",
+      "Context": "        if (isWindows)\r\n            return Environment.GetEnvironmentVariable(\u0022AppData\u0022) \u002B \u0022\\\\Balatro\u0022;\r\n\r\n        //TODO: Test Linux location\r\n        if (isLinux)\r\n            return Environment.GetFolderPath(Environment.SpecialFolder.UserProfile) \u002B \u0022/.local/share/Steam/steamapps/compatdata/2379780/pfx/drive_c/users/steamuser/AppData/Roaming/Balatro\u0022;\r\n",
+      "StartLine": 121,
+      "EndLine": 127
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "balatro-mobile-maker\\Platform.cs",
+      "Line": 128,
+      "Text": "Implement",
+      "Context": "        if (isLinux)\r\n            return Environment.GetFolderPath(Environment.SpecialFolder.UserProfile) \u002B \u0022/.local/share/Steam/steamapps/compatdata/2379780/pfx/drive_c/users/steamuser/AppData/Roaming/Balatro\u0022;\r\n\r\n        //TODO: Implement\r\n        if (isOSX)\r\n           return Environment.GetFolderPath(Environment.SpecialFolder.UserProfile) \u002B \u0022/Library/Application Support/Balatro\u0022;\r\n",
+      "StartLine": 125,
+      "EndLine": 131
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "balatro-mobile-maker\\Platform.cs",
+      "Line": 146,
+      "Text": "This isn\u0027t great, but it should work",
+      "Context": "\r\n        if (isOSX)\r\n        {\r\n            //TODO: This isn\u0027t great, but it should work\r\n            if (fileExists(\u0022Balatro.love\u0022))\r\n                fileCopy(\u0022Balatro.love\u0022, \u0022Balatro.exe\u0022);\r\n",
+      "StartLine": 143,
+      "EndLine": 149
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "balatro-mobile-maker\\Platform.cs",
+      "Line": 173,
+      "Text": "Test OSX and Linux locations!!!",
+      "Context": "        if (isWindows)\r\n            location = \u0022C:\\\\Program Files (x86)\\\\Steam\\\\steamapps\\\\common\\\\Balatro\\\\Balatro.exe\u0022;\r\n\r\n        //TODO: Test OSX and Linux locations!!!\r\n        if (isOSX)\r\n            location = Environment.GetFolderPath(Environment.SpecialFolder.UserProfile) \u002B \u0022/Library/Application Support/Steam/steamapps/common/Balatro/Balatro.app/Contents/Resources/Balatro.love\u0022;\r\n",
+      "StartLine": 170,
+      "EndLine": 176
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "balatro-mobile-maker\\Program.cs",
+      "Line": 11,
+      "Text": "Better command line args handling",
+      "Context": "{\r\n    public static bool _verboseMode;\r\n\r\n    //TODO: Better command line args handling\r\n    public static bool ArgsEnableAccessibleSave = false;\r\n\r\n    /// \u003Csummary\u003E",
+      "StartLine": 8,
+      "EndLine": 14
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "balatro-mobile-maker\\Program.cs",
+      "Line": 20,
+      "Text": "Better command line args handling",
+      "Context": "    /// \u003Cparam name=\u0022args\u0022\u003ECommand line arguments\u003C/param\u003E\r\n    public static void Main(string[] args)\r\n    {\r\n        //TODO: Better command line args handling \r\n        foreach (string s in args)\r\n            if(s == \u0022--enable-external-storage-patch\u0022)\r\n                ArgsEnableAccessibleSave = true;",
+      "StartLine": 17,
+      "EndLine": 23
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "balatro-mobile-maker\\Tools.cs",
+      "Line": 103,
+      "Text": "WebClient is Obsolete, and needs to be replaced.",
+      "Context": "        if (!File.Exists(fileName))\r\n        {\r\n            Log(\u0022Downloading \u0022 \u002B name \u002B \u0022...\u0022);\r\n            // TODO: WebClient is Obsolete, and needs to be replaced.\r\n            using (var client = new WebClient())\r\n            {\r\n                client.DownloadFile(link, fileName!);",
+      "StartLine": 100,
+      "EndLine": 106
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "balatro-mobile-maker\\View.cs",
+      "Line": 260,
+      "Text": "Implement for OSX and Linux!!!",
+      "Context": "            }\r\n        }\r\n\r\n        //TODO: Implement for OSX and Linux!!!\r\n        if ((!_iosBuild || _androidBuild) \u0026\u0026 Platform.isWindows)\r\n        {\r\n            #region Android options",
+      "StartLine": 257,
+      "EndLine": 263
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "balatro-mobile-maker\\View.cs",
+      "Line": 309,
+      "Text": "No xcopy",
+      "Context": "                    Log(\u0022Backing up your files...\u0022);\r\n                    if (!directoryExists(Platform.getGameSaveLocation() \u002B \u0022BACKUP\u0022))\r\n                        System.IO.Directory.CreateDirectory(Platform.getGameSaveLocation() \u002B \u0022BACKUP/\u0022);\r\n                    //TODO: No xcopy\r\n                    RunCommand(\u0022xcopy\u0022, \u0022\\\u0022\u0022 \u002B Platform.getGameSaveLocation() \u002B \u0022\\\u0022 \\\u0022\u0022 \u002B Platform.getGameSaveLocation() \u002B \u0022BACKUP\\\\\\\u0022 /E /H /Y /V\u0022);\r\n                    tryDelete(Platform.getGameSaveLocation());\r\n                    System.IO.Directory.CreateDirectory(Platform.getGameSaveLocation());",
+      "StartLine": 306,
+      "EndLine": 312
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "balatro-mobile-maker\\View.cs",
+      "Line": 364,
+      "Text": "remove when Android build changes",
+      "Context": "            Log(\u0022Deleting temporary files...\u0022);\r\n\r\n            tryDelete(\u0022love-11.5-android-embed.apk\u0022);\r\n            tryDelete(\u0022Balatro-APK-Patch.zip\u0022);//TODO: remove when Android build changes\r\n            //tryDelete(\u0022AndroidManifest.xml\u0022);//TODO: enable when Android build changes\r\n            tryDelete(\u0022apktool.jar\u0022);\r\n            tryDelete(\u0022uber-apk-signer.jar\u0022);",
+      "StartLine": 361,
+      "EndLine": 367
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "balatro-mobile-maker\\View.cs",
+      "Line": 365,
+      "Text": "enable when Android build changes",
+      "Context": "\r\n            tryDelete(\u0022love-11.5-android-embed.apk\u0022);\r\n            tryDelete(\u0022Balatro-APK-Patch.zip\u0022);//TODO: remove when Android build changes\r\n            //tryDelete(\u0022AndroidManifest.xml\u0022);//TODO: enable when Android build changes\r\n            tryDelete(\u0022apktool.jar\u0022);\r\n            tryDelete(\u0022uber-apk-signer.jar\u0022);\r\n            tryDelete(\u0022openjdk.zip\u0022);",
+      "StartLine": 362,
+      "EndLine": 368
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "balatro-mobile-maker\\View.cs",
+      "Line": 380,
+      "Text": "remove when Android build changes",
+      "Context": "\r\n            tryDelete(\u0022platform-tools\u0022);\r\n            tryDelete(\u0022jdk-21.0.3\u002B9\u0022);\r\n            tryDelete(\u0022Balatro-APK-Patch\u0022);//TODO: remove when Android build changes\r\n            //tryDelete(\u0022icons\u0022);//TODO: enable when Android build changes\r\n            tryDelete(\u0022Balatro\u0022);\r\n            tryDelete(\u0022balatro-apk\u0022);",
+      "StartLine": 377,
+      "EndLine": 383
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "balatro-mobile-maker\\View.cs",
+      "Line": 381,
+      "Text": "enable when Android build changes",
+      "Context": "            tryDelete(\u0022platform-tools\u0022);\r\n            tryDelete(\u0022jdk-21.0.3\u002B9\u0022);\r\n            tryDelete(\u0022Balatro-APK-Patch\u0022);//TODO: remove when Android build changes\r\n            //tryDelete(\u0022icons\u0022);//TODO: enable when Android build changes\r\n            tryDelete(\u0022Balatro\u0022);\r\n            tryDelete(\u0022balatro-apk\u0022);\r\n            if (!gameProvided)",
+      "StartLine": 378,
+      "EndLine": 384
+    }
+  ]
+}

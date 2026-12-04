@@ -1,0 +1,465 @@
+{
+  "Project": "QAX-A-Team/BrowserGhost",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "SQLite\\src\\analyze_c.cs",
+      "Line": 213,
+      "Text": "add collating sequence ****",
+      "Context": "        {\r\n          sqlite3VdbeAddOp3( v, OP_Column, iIdxCur, i, regCol );\r\n          sqlite3VdbeAddOp3( v, OP_Ne, regCol, 0, iMem \u002B nCol \u002B i \u002B 1 );\r\n          /**** TODO:  add collating sequence *****/\r\n          sqlite3VdbeChangeP5( v, SQLITE_JUMPIFNULL );\r\n        }\r\n        sqlite3VdbeAddOp2( v, OP_Goto, 0, endOfLoop );",
+      "StartLine": 210,
+      "EndLine": 216
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "SQLite\\src\\BtreeInt_h.cs",
+      "Line": 619,
+      "Text": "-- Convert PENDING_BYTE_PAGE to inline",
+      "Context": "    ** The database page the PENDING_BYTE occupies. This page is never used.\r\n    */\r\n    //# define PENDING_BYTE_PAGE(pBt) PAGER_MJ_PGNO(pBt)\r\n    // TODO -- Convert PENDING_BYTE_PAGE to inline\r\n    static u32 PENDING_BYTE_PAGE( BtShared pBt ) { return (u32)PAGER_MJ_PGNO( pBt.pPager ); }\r\n\r\n    /*",
+      "StartLine": 616,
+      "EndLine": 622
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "SQLite\\src\\btree_c.cs",
+      "Line": 5129,
+      "Text": "What if the cursor is in CURSOR_REQUIRESEEK but all table entries",
+      "Context": "    */\r\n    static bool sqlite3BtreeEof(BtCursor pCur)\r\n    {\r\n      /* TODO: What if the cursor is in CURSOR_REQUIRESEEK but all table entries\r\n      ** have been deleted? This API will need to change to return an error code\r\n      ** as well as the boolean result value.\r\n      */",
+      "StartLine": 5126,
+      "EndLine": 5132
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "SQLite\\src\\btree_c.cs",
+      "Line": 5928,
+      "Text": "-- Determine if the following Assert is needed under c#",
+      "Context": "\r\n      /* pPage is not necessarily writeable since pCell might be auxiliary\r\n      ** buffer space that is separate from the pPage buffer area */\r\n      // TODO -- Determine if the following Assert is needed under c#\r\n      //Debug.Assert( pCell \u003C pPage.aData || pCell \u003E= \u0026pPage.aData[pBt.pageSize]\r\n      //          || sqlite3PagerIswriteable(pPage.pDbPage) );\r\n",
+      "StartLine": 5925,
+      "EndLine": 5931
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "SQLite\\src\\btree_c.cs",
+      "Line": 6033,
+      "Text": "-- Determine if the following Assert is needed under c#",
+      "Context": "\r\n          /* If pPrior is part of the data area of pPage, then make sure pPage\r\n          ** is still writeable */\r\n          // TODO -- Determine if the following Assert is needed under c#\r\n          //Debug.Assert( pPrior \u003C pPage.aData || pPrior \u003E= \u0026pPage.aData[pBt.pageSize]\r\n          //      || sqlite3PagerIswriteable(pPage.pDbPage) );\r\n",
+      "StartLine": 6030,
+      "EndLine": 6036
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "SQLite\\src\\btree_c.cs",
+      "Line": 6054,
+      "Text": "-- Determine if the following Assert is needed under c#",
+      "Context": "\r\n        /* If pPayload is part of the data area of pPage, then make sure pPage\r\n        ** is still writeable */\r\n        // TODO -- Determine if the following Assert is needed under c#\r\n        //Debug.Assert( pPayload \u003C pPage.aData || pPayload \u003E= \u0026pPage.aData[pBt.pageSize]\r\n        //        || sqlite3PagerIswriteable(pPage.pDbPage) );\r\n",
+      "StartLine": 6051,
+      "EndLine": 6057
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "SQLite\\src\\Btree_h.cs",
+      "Line": 32,
+      "Text": "This definition is just included so other modules compile. It",
+      "Context": "    //#if !_BTREE_H_\r\n    //#define _BTREE_H_\r\n\r\n    /* TODO: This definition is just included so other modules compile. It\r\n    ** needs to be revisited.\r\n    */\r\n    const int SQLITE_N_BTREE_META = 10;",
+      "StartLine": 29,
+      "EndLine": 35
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "SQLite\\src\\build_c.cs",
+      "Line": 2894,
+      "Text": "Add a test to make sure that the same column is not named",
+      "Context": "      ** load the column indices into the Index structure.  Report an error\r\n      ** if any column is not found.\r\n      **\r\n      ** TODO:  Add a test to make sure that the same column is not named\r\n      ** more than once within the same index.  Only the first instance of\r\n      ** the column will ever be used by the optimizer.  Note that using the\r\n      ** same column more than once cannot be an error because that would",
+      "StartLine": 2891,
+      "EndLine": 2897
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "SQLite\\src\\loadext_c.cs",
+      "Line": 426,
+      "Text": "--",
+      "Context": "      //xInit = (int(*)(sqlite3*,char**,const sqlite3_api_routines*))\r\n      //                 sqlite3OsDlSym(pVfs, handle, zProc);\r\n      xInit = (dxInit)sqlite3OsDlSym( pVfs, handle, ref  zProc );\r\n      Debugger.Break(); // TODO --\r\n      //if( xInit==0 ){\r\n      //  if( pzErrMsg ){\r\n      //    zErrmsg = sqlite3StackAllocZero(db, nMsg);",
+      "StartLine": 423,
+      "EndLine": 429
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "SQLite\\src\\main_c.cs",
+      "Line": 446,
+      "Text": "--",
+      "Context": "#endif\r\n        case SQLITE_CONFIG_MALLOC:\r\n          {\r\n            Debugger.Break(); // TODO --\r\n            /* Specify an alternative malloc implementation */\r\n            sqlite3GlobalConfig.m = (sqlite3_mem_methods)va_arg( ap, \u0022sqlite3_mem_methods\u0022 );\r\n            break;",
+      "StartLine": 443,
+      "EndLine": 449
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "SQLite\\src\\main_c.cs",
+      "Line": 455,
+      "Text": "--//va_arg(ap, sqlite3_mem_methods*) =  sqlite3GlobalConfig.m;",
+      "Context": "          {\r\n            /* Retrieve the current malloc() implementation */\r\n            //if ( sqlite3GlobalConfig.m.xMalloc == null ) sqlite3MemSetDefault();\r\n            //Debugger.Break(); // TODO --//va_arg(ap, sqlite3_mem_methods*) =  sqlite3GlobalConfig.m;\r\n            break;\r\n          }\r\n        case SQLITE_CONFIG_MEMSTATUS:",
+      "StartLine": 452,
+      "EndLine": 458
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "SQLite\\src\\main_c.cs",
+      "Line": 485,
+      "Text": "--sqlite3GlobalConfig.pcache = (sqlite3_pcache_methods)va_arg(ap, \u0022sqlite3_pcache_methods\u0022);",
+      "Context": "        case SQLITE_CONFIG_PCACHE:\r\n          {\r\n            /* Specify an alternative page cache implementation */\r\n            Debugger.Break(); // TODO --sqlite3GlobalConfig.pcache = (sqlite3_pcache_methods)va_arg(ap, \u0022sqlite3_pcache_methods\u0022);\r\n            break;\r\n          }\r\n",
+      "StartLine": 482,
+      "EndLine": 488
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "SQLite\\src\\main_c.cs",
+      "Line": 495,
+      "Text": "-- *va_arg(ap, sqlite3_pcache_methods*) = sqlite3GlobalConfig.pcache;",
+      "Context": "            {\r\n              sqlite3PCacheSetDefault();\r\n            }\r\n            Debugger.Break(); // TODO -- *va_arg(ap, sqlite3_pcache_methods*) = sqlite3GlobalConfig.pcache;\r\n            break;\r\n          }\r\n",
+      "StartLine": 492,
+      "EndLine": 498
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "SQLite\\src\\main_c.cs",
+      "Line": 895,
+      "Text": "Why not roll the temp schema into",
+      "Context": "\r\n      /* The temp.database schema is allocated differently from the other schema\r\n      ** objects (using sqliteMalloc() directly, instead of sqlite3BtreeSchema()).\r\n      ** So it needs to be freed here. Todo: Why not roll the temp schema into\r\n      ** the same sqliteMalloc() as the one that allocates the database\r\n      ** structure?\r\n      */",
+      "StartLine": 892,
+      "EndLine": 898
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "SQLite\\src\\os_win_c.cs",
+      "Line": 2180,
+      "Text": "-- Fix This",
+      "Context": "    //  UNUSED_PARAMETER(pVfs);\r\n    //     FreeLibrary((HANDLE)pHandle);\r\n    //   }\r\n    //TODO -- Fix This\r\n    static HANDLE winDlOpen( sqlite3_vfs vfs, string zFilename ) { return new HANDLE(); }\r\n    static int winDlError( sqlite3_vfs vfs, int nByte, ref string zErrMsg ) { return 0; }\r\n    static HANDLE winDlSym( sqlite3_vfs vfs, HANDLE data, string zSymbol ) { return new HANDLE(); }",
+      "StartLine": 2177,
+      "EndLine": 2183
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "SQLite\\src\\pager_c.cs",
+      "Line": 214,
+      "Text": "Under what conditions is dbSizeValid set? Cleared?",
+      "Context": "    **   transaction was opened. The contents of all three of these variables is\r\n    **   only guaranteed to be correct if the boolean Pager.dbSizeValid is true.\r\n    **\r\n    **   TODO: Under what conditions is dbSizeValid set? Cleared?\r\n    **\r\n    ** changeCountDone\r\n    **",
+      "StartLine": 211,
+      "EndLine": 217
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "SQLite\\src\\pager_c.cs",
+      "Line": 273,
+      "Text": "It might be easier to set this variable in writeJournalHdr()",
+      "Context": "    **\r\n    ** needSync\r\n    **\r\n    **   TODO: It might be easier to set this variable in writeJournalHdr()\r\n    **   and writeMasterJournal() only. Change its meaning to \u0022unsynced data\r\n    **   has been written to the journal\u0022.\r\n    **",
+      "StartLine": 270,
+      "EndLine": 276
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "SQLite\\src\\pager_c.cs",
+      "Line": 1189,
+      "Text": "Why can we not reset the pager while in error state?",
+      "Context": "    ** Unless the pager is in error-state, discard all in-memory pages. If\r\n    ** the pager is in error-state, then this call is a no-op.\r\n    **\r\n    ** TODO: Why can we not reset the pager while in error state?\r\n    */\r\n    static void pager_reset( Pager pPager )\r\n    {",
+      "StartLine": 1186,
+      "EndLine": 1192
+    },
+    {
+      "Id": 19,
+      "Type": "TODO",
+      "File": "SQLite\\src\\pager_c.cs",
+      "Line": 1273,
+      "Text": "Really, this doesn\u0027t need to be cleared",
+      "Context": "\r\n        /* If the file is unlocked, somebody else might change it. The\r\n        ** values stored in Pager.dbSize etc. might become invalid if\r\n        ** this happens. TODO: Really, this doesn\u0027t need to be cleared\r\n        ** until the change-counter check fails in PagerSharedLock().\r\n        */\r\n        pPager.dbSizeValid = false;",
+      "StartLine": 1270,
+      "EndLine": 1276
+    },
+    {
+      "Id": 20,
+      "Type": "TODO",
+      "File": "SQLite\\src\\pager_c.cs",
+      "Line": 1507,
+      "Text": "Is this optimal? Why is the db size invalidated here",
+      "Context": "      pPager.needSync = false;\r\n      pPager.dbModified = false;\r\n\r\n      /* TODO: Is this optimal? Why is the db size invalidated here\r\n      ** when the database file is not unlocked? */\r\n      pPager.dbOrigSize = 0;\r\n      sqlite3PcacheTruncate( pPager.pPCache, pPager.dbSize );",
+      "StartLine": 1504,
+      "EndLine": 1510
+    },
+    {
+      "Id": 21,
+      "Type": "TODO",
+      "File": "SQLite\\src\\pager_c.cs",
+      "Line": 1845,
+      "Text": "This function allocates a single block of memory to load",
+      "Context": "    ** fails, SQLITE_NOMEM is returned. Otherwise, if no IO or malloc errors\r\n    ** occur, SQLITE_OK is returned.\r\n    **\r\n    ** TODO: This function allocates a single block of memory to load\r\n    ** the entire contents of the master journal file. This could be\r\n    ** a couple of kilobytes or so - potentially larger than the page\r\n    ** size.",
+      "StartLine": 1842,
+      "EndLine": 1848
+    },
+    {
+      "Id": 22,
+      "Type": "TODO",
+      "File": "SQLite\\src\\pager_c.cs",
+      "Line": 1876,
+      "Text": "--",
+      "Context": "      }\r\n      if ( rc != SQLITE_OK ) goto delmaster_out;\r\n\r\n      Debugger.Break();    //TODO --\r\n      //rc = sqlite3OsFileSize( pMaster, \u0026nMasterJournal );\r\n      //if ( rc != SQLITE_OK ) goto delmaster_out;\r\n",
+      "StartLine": 1873,
+      "EndLine": 1879
+    },
+    {
+      "Id": 23,
+      "Type": "TODO",
+      "File": "SQLite\\src\\pager_c.cs",
+      "Line": 1988,
+      "Text": "Is it safe to use Pager.dbFileSize here?",
+      "Context": "      if ( pPager.state \u003E= PAGER_EXCLUSIVE \u0026\u0026 isOpen( pPager.fd ) )\r\n      {\r\n        int currentSize = 0; int newSize;\r\n        /* TODO: Is it safe to use Pager.dbFileSize here? */\r\n        rc = sqlite3OsFileSize( pPager.fd, ref currentSize );\r\n        newSize = (int)( pPager.pageSize * nPage );\r\n        if ( rc == SQLITE_OK \u0026\u0026 currentSize != newSize )",
+      "StartLine": 1985,
+      "EndLine": 1991
+    },
+    {
+      "Id": 24,
+      "Type": "TODO",
+      "File": "SQLite\\src\\pager_c.cs",
+      "Line": 2137,
+      "Text": "Technically the following is an error because it assumes that",
+      "Context": "      ** present on disk, then the journal is not hot and does not need to be\r\n      ** played back.\r\n      **\r\n      ** TODO: Technically the following is an error because it assumes that\r\n      ** buffer Pager.pTmpSpace is (mxPathname\u002B1) bytes or larger. i.e. that\r\n      ** (pPager.pageSize \u003E= pPager.pVfs-\u003EmxPathname\u002B1). Using os_unix.c,\r\n      **  mxPathname is 512, which is the same as the minimum allowable value",
+      "StartLine": 2134,
+      "EndLine": 2140
+    },
+    {
+      "Id": 25,
+      "Type": "TODO",
+      "File": "SQLite\\src\\pager_c.cs",
+      "Line": 4075,
+      "Text": "Why are these cleared here? Is it necessary?",
+      "Context": "            goto failed;\r\n          }\r\n\r\n          /* TODO: Why are these cleared here? Is it necessary? */\r\n          pPager.journalStarted = false;\r\n          pPager.journalOff = 0;\r\n          pPager.setMaster = 0;",
+      "StartLine": 4072,
+      "EndLine": 4078
+    },
+    {
+      "Id": 26,
+      "Type": "TODO",
+      "File": "SQLite\\src\\pager_c.cs",
+      "Line": 4501,
+      "Text": "Is it really possible to get here with dbSizeValid==0? If not,",
+      "Context": "      ** an error state. */\r\n      if ( NEVER( pPager.errCode )!=0 ) return pPager.errCode;\r\n\r\n      /* TODO: Is it really possible to get here with dbSizeValid==0? If not,\r\n      ** the call to PagerPagecount() can be removed.\r\n      */\r\n      testcase( pPager.dbSizeValid == false );",
+      "StartLine": 4498,
+      "EndLine": 4504
+    },
+    {
+      "Id": 27,
+      "Type": "TODO",
+      "File": "SQLite\\src\\pager_c.cs",
+      "Line": 4545,
+      "Text": "Check if all of these are really required.",
+      "Context": "      */\r\n      if ( rc == SQLITE_OK )\r\n      {\r\n        /* TODO: Check if all of these are really required. */\r\n        pPager.dbOrigSize = pPager.dbSize;\r\n        pPager.journalStarted = false;\r\n        pPager.needSync = false;",
+      "StartLine": 4542,
+      "EndLine": 4548
+    },
+    {
+      "Id": 28,
+      "Type": "TODO",
+      "File": "SQLite\\src\\pager_c.cs",
+      "Line": 4580,
+      "Text": "Why handle temporary files differently?",
+      "Context": "    ** If this is not a temporary or in-memory file and, the journal file is\r\n    ** opened if it has not been already. For a temporary file, the opening\r\n    ** of the journal file is deferred until there is an actual need to\r\n    ** write to the journal. TODO: Why handle temporary files differently?\r\n    **\r\n    ** If the journal file is opened (or if it is already open), then a\r\n    ** journal-header is written to the start of it.",
+      "StartLine": 4577,
+      "EndLine": 4583
+    },
+    {
+      "Id": 29,
+      "Type": "TODO",
+      "File": "SQLite\\src\\parse_c.cs",
+      "Line": 1624,
+      "Text": "--",
+      "Context": "#if !NDEBUG\r\n              if (yyTraceFILE != null)\r\n              {\r\n                Debugger.Break(); // TODO --\r\n                //fprintf(yyTraceFILE, \u0022%sWILDCARD %s =\u003E %s\\n\u0022,\r\n                //   yyTracePrompt, yyTokenName[iLookAhead], yyTokenName[YYWILDCARD]);\r\n              }",
+      "StartLine": 1621,
+      "EndLine": 1627
+    },
+    {
+      "Id": 30,
+      "Type": "TODO",
+      "File": "SQLite\\src\\parse_c.cs",
+      "Line": 1688,
+      "Text": "--",
+      "Context": "#if !NDEBUG\r\n      if (yyTraceFILE != null)\r\n      {\r\n        Debugger.Break(); // TODO --\r\n        //fprintf(yyTraceFILE, \u0022%sStack Overflow!\\n\u0022, yyTracePrompt);\r\n      }\r\n#endif",
+      "StartLine": 1685,
+      "EndLine": 1691
+    },
+    {
+      "Id": 31,
+      "Type": "TODO",
+      "File": "SQLite\\src\\parse_c.cs",
+      "Line": 3751,
+      "Text": "--        fprintf(yyTraceFILE, \u0022%sFail!\\n\u0022, yyTracePrompt);",
+      "Context": "#if !NDEBUG\r\n      if (yyTraceFILE != null)\r\n      {\r\n        Debugger.Break(); // TODO --        fprintf(yyTraceFILE, \u0022%sFail!\\n\u0022, yyTracePrompt);\r\n      }\r\n#endif\r\n      while (yypParser.yyidx \u003E= 0) yy_pop_parser_stack(yypParser);",
+      "StartLine": 3748,
+      "EndLine": 3754
+    },
+    {
+      "Id": 32,
+      "Type": "TODO",
+      "File": "SQLite\\src\\parse_c.cs",
+      "Line": 3887,
+      "Text": "--            fprintf(yyTraceFILE, \u0022%sSyntax Error!\\n\u0022, yyTracePrompt);",
+      "Context": "#if !NDEBUG\r\n          if (yyTraceFILE != null)\r\n          {\r\n            Debugger.Break(); // TODO --            fprintf(yyTraceFILE, \u0022%sSyntax Error!\\n\u0022, yyTracePrompt);\r\n          }\r\n#endif\r\n#if YYERRORSYMBOL",
+      "StartLine": 3884,
+      "EndLine": 3890
+    },
+    {
+      "Id": 33,
+      "Type": "TODO",
+      "File": "SQLite\\src\\pragma_c.cs",
+      "Line": 240,
+      "Text": "Maybe it shouldn\u0027t be possible to change the ReadUncommitted",
+      "Context": "new sPragmaType( \u0022writable_schema\u0022,          SQLITE_WriteSchema|SQLITE_RecoveryMode ),\r\nnew sPragmaType( \u0022omit_readlock\u0022,            SQLITE_NoReadlock    ),\r\n\r\n/* TODO: Maybe it shouldn\u0027t be possible to change the ReadUncommitted\r\n** flag if there are any active statements. */\r\nnew sPragmaType( \u0022read_uncommitted\u0022,         SQLITE_ReadUncommitted ),\r\n};",
+      "StartLine": 237,
+      "EndLine": 243
+    },
+    {
+      "Id": 34,
+      "Type": "TODO",
+      "File": "SQLite\\src\\prepare_c.cs",
+      "Line": 975,
+      "Text": "--",
+      "Context": "** characters between zSql8 and zTail8, and then returning a pointer\r\n** the same number of characters into the UTF-16 string.\r\n*/\r\nDebugger.Break (); // TODO --\r\n//  int chars_parsed = sqlite3Utf8CharLen(zSql8, (int)(zTail8-zSql8));\r\n//  pzTail = (u8 *)zSql \u002B sqlite3Utf16ByteLen(zSql, chars_parsed);\r\n}",
+      "StartLine": 972,
+      "EndLine": 978
+    },
+    {
+      "Id": 35,
+      "Type": "TODO",
+      "File": "SQLite\\src\\sqlite3_h.cs",
+      "Line": 4131,
+      "Text": "\u003E Check on this \u003C/todo\u003E",
+      "Context": "    ** automatically rolled back because the database connection is closed.\r\n    ** The rollback callback is not invoked if a transaction is\r\n    ** rolled back because a commit callback returned non-zero.\r\n    ** \u003Ctodo\u003E Check on this \u003C/todo\u003E\r\n    **\r\n    ** See also the [sqlite3_update_hook()] interface.\r\n    **",
+      "StartLine": 4128,
+      "EndLine": 4134
+    },
+    {
+      "Id": 36,
+      "Type": "TODO",
+      "File": "SQLite\\src\\utf_c.cs",
+      "Line": 243,
+      "Text": "-",
+      "Context": "*/\r\nstatic int sqlite3VdbeMemTranslate(Mem pMem, int desiredEnc){\r\nint len;                    /* Maximum length of output string in bytes */\r\nDebugger.Break (); // TODO -\r\n//unsigned char *zOut;                  /* Output buffer */\r\n//unsigned char *zIn;                   /* Input iterator */\r\n//unsigned char *zTerm;                 /* End of input */",
+      "StartLine": 240,
+      "EndLine": 246
+    },
+    {
+      "Id": 37,
+      "Type": "TODO",
+      "File": "SQLite\\src\\utf_c.cs",
+      "Line": 268,
+      "Text": "-",
+      "Context": "** all that is required is to swap the byte order. This case is handled\r\n** differently from the others.\r\n*/\r\nDebugger.Break (); // TODO -\r\n//if( pMem-\u003Eenc!=SQLITE_UTF8 \u0026\u0026 desiredEnc!=SQLITE_UTF8 ){\r\n//  u8 temp;\r\n//  int rc;",
+      "StartLine": 265,
+      "EndLine": 271
+    },
+    {
+      "Id": 38,
+      "Type": "TODO",
+      "File": "SQLite\\src\\utf_c.cs",
+      "Line": 313,
+      "Text": "-",
+      "Context": "** Variable zOut is set to point at the output buffer, space obtained\r\n** from sqlite3Malloc().\r\n*/\r\nDebugger.Break (); // TODO -\r\n//zIn = (u8*)pMem.z;\r\n//zTerm = \u0026zIn[pMem-\u003En];\r\n//zOut = sqlite3DbMallocRaw(pMem-\u003Edb, len);",
+      "StartLine": 310,
+      "EndLine": 316
+    },
+    {
+      "Id": 39,
+      "Type": "TODO",
+      "File": "SQLite\\src\\utf_c.cs",
+      "Line": 409,
+      "Text": "-",
+      "Context": "rc = sqlite3VdbeMemMakeWriteable(pMem);\r\nif( rc==SQLITE_OK ){\r\npMem.n -= 2;\r\nDebugger.Break (); // TODO -\r\n//memmove(pMem.z, pMem.z[2], pMem.n);\r\n//pMem.z[pMem.n] = \u0027\\0\u0027;\r\n//pMem.z[pMem.n\u002B1] = \u0027\\0\u0027;",
+      "StartLine": 406,
+      "EndLine": 412
+    },
+    {
+      "Id": 40,
+      "Type": "TODO",
+      "File": "SQLite\\src\\utf_c.cs",
+      "Line": 486,
+      "Text": "-",
+      "Context": "** NULL is returned if there is an allocation error.\r\n*/\r\nstatic string sqlite3Utf16to8(sqlite3 db, string z, int nByte){\r\nDebugger.Break (); // TODO -\r\nMem m = new Mem();\r\n//  memset(\u0026m, 0, sizeof(m));\r\n//  m.db = db;",
+      "StartLine": 483,
+      "EndLine": 489
+    },
+    {
+      "Id": 41,
+      "Type": "TODO",
+      "File": "SQLite\\src\\VdbeInt_h.cs",
+      "Line": 264,
+      "Text": "-- Convert back to inline for speed",
+      "Context": "    */\r\n    //#define MemSetTypeFlag(p, f) \\\r\n    //   ((p)-\u003Eflags = ((p)-\u003Eflags\u0026~(MEM_TypeMask|MEM_Zero))|f)\r\n    static void MemSetTypeFlag( Mem p, int f ) { p.flags = (u16)( p.flags \u0026 ~( MEM_TypeMask | MEM_Zero ) | f ); }// TODO -- Convert back to inline for speed\r\n\r\n#if  SQLITE_OMIT_INCRBLOB\r\n    //#undef MEM_Zero",
+      "StartLine": 261,
+      "EndLine": 267
+    },
+    {
+      "Id": 42,
+      "Type": "TODO",
+      "File": "SQLite\\src\\vdbemem_c.cs",
+      "Line": 51,
+      "Text": "-- Convert to inline for speed",
+      "Context": "    */\r\n    //#define expandBlob(P) (((P)-\u003Eflags\u0026MEM_Zero)?sqlite3VdbeMemExpandBlob(P):0)\r\n    static void expandBlob( Mem P )\r\n    { if ( ( P.flags \u0026 MEM_Zero ) != 0 ) sqlite3VdbeMemExpandBlob( P ); } // TODO -- Convert to inline for speed\r\n\r\n    /*\r\n    ** If pMem is an object with a valid string representation, this routine",
+      "StartLine": 48,
+      "EndLine": 54
+    },
+    {
+      "Id": 43,
+      "Type": "TODO",
+      "File": "SQLite\\src\\vdbemem_c.cs",
+      "Line": 108,
+      "Text": "-- What do we want to do about this routine?",
+      "Context": "    */\r\n    static int sqlite3VdbeMemGrow( Mem pMem, int n, int preserve )\r\n    {\r\n      // TODO -- What do we want to do about this routine?\r\n      //Debug.Assert( 1 \u003E=\r\n      //  ((pMem.zMalloc !=null )? 1 : 0) \u002B //\u0026\u0026 pMem.zMalloc==pMem.z) ? 1 : 0) \u002B\r\n      //  (((pMem.flags \u0026 MEM_Dyn)!=0 \u0026\u0026 pMem.xDel!=null) ? 1 : 0) \u002B",
+      "StartLine": 105,
+      "EndLine": 111
+    },
+    {
+      "Id": 44,
+      "Type": "TODO",
+      "File": "SQLite\\src\\vdbemem_c.cs",
+      "Line": 140,
+      "Text": "--pMem.z = pMem.zMalloc;",
+      "Context": "        pMem.xDel( ref pMem.z );\r\n      }\r\n\r\n      // TODO --pMem.z = pMem.zMalloc;\r\n      if ( pMem.z == null )\r\n      {\r\n        pMem.flags = MEM_Null;",
+      "StartLine": 137,
+      "EndLine": 143
+    },
+    {
+      "Id": 45,
+      "Type": "TODO",
+      "File": "SQLite\\src\\vdbemem_c.cs",
+      "Line": 168,
+      "Text": "-- \u0026\u0026 pMem.z != pMem.zMalloc )",
+      "Context": "      Debug.Assert( ( pMem.flags \u0026 MEM_RowSet ) == 0 );\r\n      expandBlob( pMem );\r\n      f = pMem.flags;\r\n      if ( ( f \u0026 ( MEM_Str | MEM_Blob ) ) != 0 ) // TODO -- \u0026\u0026 pMem.z != pMem.zMalloc )\r\n      {\r\n        //if ( sqlite3VdbeMemGrow( pMem, pMem.n \u002B 2, 1 ) != 0 )\r\n        //{",
+      "StartLine": 165,
+      "EndLine": 171
+    },
+    {
+      "Id": 46,
+      "Type": "TODO",
+      "File": "SQLite\\src\\vdbe_c.cs",
+      "Line": 4289,
+      "Text": "If P1 is a pseudo-cursor and P2 is dynamically",
+      "Context": "          ** may be NULL. If it is not NULL, then the update-hook\r\n          ** (sqlite3.xUpdateCallback) is invoked following a successful insert.\r\n          **\r\n          ** (WARNING/TODO: If P1 is a pseudo-cursor and P2 is dynamically\r\n          ** allocated, then ownership of P2 is transferred to the pseudo-cursor\r\n          ** and register P2 becomes ephemeral.  If the cursor is changed, the\r\n          ** value of register P2 will then change.  Make sure this does not",
+      "StartLine": 4286,
+      "EndLine": 4292
+    }
+  ]
+}

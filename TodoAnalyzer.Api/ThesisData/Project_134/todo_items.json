@@ -1,0 +1,395 @@
+{
+  "Project": "sochix/TLSharp",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "TLSharp.Core\\Auth\\Step2_DHExchange.cs",
+      "Line": 108,
+      "Text": "!",
+      "Context": "\r\n                    byte[] nonceFromServer = responseReader.ReadBytes(16);\r\n\r\n                    // TODO:!\r\n                    /*\r\n\t\t\t\t\tif (!nonceFromServer.SequenceEqual(nonce))\r\n\t\t\t\t\t{",
+      "StartLine": 105,
+      "EndLine": 111
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "TLSharp.Core\\Auth\\Step2_DHExchange.cs",
+      "Line": 120,
+      "Text": "!",
+      "Context": "\r\n                    byte[] serverNonceFromServer = responseReader.ReadBytes(16);\r\n\r\n                    // TODO: !\r\n                    /*\r\n\t\t\t\t\tif (!serverNonceFromServer.SequenceEqual(serverNonce))\r\n\t\t\t\t\t{",
+      "StartLine": 117,
+      "EndLine": 123
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "TLSharp.Core\\Auth\\Step3_CompleteDHExchange.cs",
+      "Line": 90,
+      "Text": "retry_id",
+      "Context": "                    clientDhInnerDataWriter.Write(0x6643b654); // client_dh_inner_data\r\n                    clientDhInnerDataWriter.Write(nonce);\r\n                    clientDhInnerDataWriter.Write(serverNonce);\r\n                    clientDhInnerDataWriter.Write((long)0); // TODO: retry_id\r\n                    Serializers.Bytes.Write(clientDhInnerDataWriter, gb.ToByteArrayUnsigned());\r\n\r\n                    using (MemoryStream clientDhInnerDataWithHash = new MemoryStream())",
+      "StartLine": 87,
+      "EndLine": 93
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "TLSharp.Core\\Auth\\Step3_CompleteDHExchange.cs",
+      "Line": 148,
+      "Text": "",
+      "Context": "\r\n\r\n                        byte[] nonceFromServer = responseReader.ReadBytes(16);\r\n                        // TODO\r\n                        /*\r\n\t\t\t\t\t\tif (!nonceFromServer.SequenceEqual(nonce))\r\n\t\t\t\t\t\t{",
+      "StartLine": 145,
+      "EndLine": 151
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "TLSharp.Core\\Auth\\Step3_CompleteDHExchange.cs",
+      "Line": 159,
+      "Text": "",
+      "Context": "\r\n                        byte[] serverNonceFromServer = responseReader.ReadBytes(16);\r\n\r\n                        // TODO:\r\n\r\n                        /*\r\n\t\t\t\t\t\tif (!serverNonceFromServer.SequenceEqual(serverNonce))",
+      "StartLine": 156,
+      "EndLine": 162
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "TLSharp.Core\\Network\\MtProtoSender.cs",
+      "Line": 50,
+      "Text": "refactor",
+      "Context": "        {\r\n            token.ThrowIfCancellationRequested();\r\n\r\n            // TODO: refactor\r\n            if (needConfirmation.Any())\r\n            {\r\n                var ackRequest = new AckRequest(needConfirmation);",
+      "StartLine": 47,
+      "EndLine": 53
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "TLSharp.Core\\Network\\MtProtoSender.cs",
+      "Line": 123,
+      "Text": "check auth key id",
+      "Context": "                if (inputReader.BaseStream.Length \u003C 8)\r\n                    throw new InvalidOperationException($\u0022Can\u0027t decode packet\u0022);\r\n\r\n                ulong remoteAuthKeyId = inputReader.ReadUInt64(); // TODO: check auth key id\r\n                byte[] msgKey = inputReader.ReadBytes(16); // TODO: check msg_key correctness\r\n                AESKeyData keyData = Helpers.CalcKey(session.AuthKey.Data, msgKey, false);\r\n",
+      "StartLine": 120,
+      "EndLine": 126
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "TLSharp.Core\\Network\\MtProtoSender.cs",
+      "Line": 124,
+      "Text": "check msg_key correctness",
+      "Context": "                    throw new InvalidOperationException($\u0022Can\u0027t decode packet\u0022);\r\n\r\n                ulong remoteAuthKeyId = inputReader.ReadUInt64(); // TODO: check auth key id\r\n                byte[] msgKey = inputReader.ReadBytes(16); // TODO: check msg_key correctness\r\n                AESKeyData keyData = Helpers.CalcKey(session.AuthKey.Data, msgKey, false);\r\n\r\n                byte[] plaintext = AES.DecryptAES(keyData, inputReader.ReadBytes((int)(inputStream.Length - inputStream.Position)));",
+      "StartLine": 121,
+      "EndLine": 127
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "TLSharp.Core\\Network\\MtProtoSender.cs",
+      "Line": 180,
+      "Text": "check salt",
+      "Context": "        {\r\n            token.ThrowIfCancellationRequested();\r\n\r\n            // TODO: check salt\r\n            // TODO: check sessionid\r\n            // TODO: check seqno\r\n",
+      "StartLine": 177,
+      "EndLine": 183
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "TLSharp.Core\\Network\\MtProtoSender.cs",
+      "Line": 181,
+      "Text": "check sessionid",
+      "Context": "            token.ThrowIfCancellationRequested();\r\n\r\n            // TODO: check salt\r\n            // TODO: check sessionid\r\n            // TODO: check seqno\r\n\r\n            //logger.debug(\u0022processMessage: msg_id {0}, sequence {1}, data {2}\u0022, BitConverter.ToString(((MemoryStream)messageReader.BaseStream).GetBuffer(), (int) messageReader.BaseStream.Position, (int) (messageReader.BaseStream.Length - messageReader.BaseStream.Position)).Replace(\u0022-\u0022,\u0022\u0022).ToLower());",
+      "StartLine": 178,
+      "EndLine": 184
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "TLSharp.Core\\Network\\MtProtoSender.cs",
+      "Line": 182,
+      "Text": "check seqno",
+      "Context": "\r\n            // TODO: check salt\r\n            // TODO: check sessionid\r\n            // TODO: check seqno\r\n\r\n            //logger.debug(\u0022processMessage: msg_id {0}, sequence {1}, data {2}\u0022, BitConverter.ToString(((MemoryStream)messageReader.BaseStream).GetBuffer(), (int) messageReader.BaseStream.Position, (int) (messageReader.BaseStream.Length - messageReader.BaseStream.Position)).Replace(\u0022-\u0022,\u0022\u0022).ToLower());\r\n            needConfirmation.Add(messageId);",
+      "StartLine": 179,
+      "EndLine": 185
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "TLSharp.Core\\MTProto\\Crypto\\AES.cs",
+      "Line": 160,
+      "Text": "random padding",
+      "Context": "                plaintextBuffer.Write(originPlaintext, 0, originPlaintext.Length);\r\n                while (plaintextBuffer.Position % 16 != 0)\r\n                {\r\n                    plaintextBuffer.WriteByte(0); // TODO: random padding\r\n                }\r\n                plaintext = plaintextBuffer.ToArray();\r\n            }",
+      "StartLine": 157,
+      "EndLine": 163
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "TLSharp.Core\\MTProto\\Crypto\\BigInteger.cs",
+      "Line": 118,
+      "Text": "Parse 64 bits at a time",
+      "Context": "        public static readonly BigInteger Three = createUValueOf(3);\r\n        public static readonly BigInteger Ten = createUValueOf(10);\r\n\r\n        private static readonly int chunk2 = 1; // TODO Parse 64 bits at a time\r\n        private static readonly BigInteger radix2 = ValueOf(2);\r\n        private static readonly BigInteger radix2E = radix2.Pow(chunk2);\r\n",
+      "StartLine": 115,
+      "EndLine": 121
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "TLSharp.Core\\MTProto\\Crypto\\BigInteger.cs",
+      "Line": 241,
+      "Text": "Should this be HexNumber?",
+      "Context": "                    rE = radix10E;\r\n                    break;\r\n                case 16:\r\n                    // TODO Should this be HexNumber?\r\n                    style = NumberStyles.AllowHexSpecifier;\r\n                    chunk = chunk16;\r\n                    r = radix16;",
+      "StartLine": 238,
+      "EndLine": 244
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "TLSharp.Core\\MTProto\\Crypto\\BigInteger.cs",
+      "Line": 300,
+      "Text": "Need this because we are parsing in radix 10 above",
+      "Context": "                    switch (radix)\r\n                    {\r\n                        case 2:\r\n                            // TODO Need this because we are parsing in radix 10 above\r\n                            if (i \u003E 1)\r\n                                throw new FormatException(\u0022Bad character in radix 2 string: \u0022 \u002B s);\r\n",
+      "StartLine": 297,
+      "EndLine": 303
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "TLSharp.Core\\MTProto\\Crypto\\BigInteger.cs",
+      "Line": 304,
+      "Text": "Parse 64 bits at a time",
+      "Context": "                            if (i \u003E 1)\r\n                                throw new FormatException(\u0022Bad character in radix 2 string: \u0022 \u002B s);\r\n\r\n                            // TODO Parse 64 bits at a time\r\n                            b = b.ShiftLeft(1);\r\n                            break;\r\n                        case 16:",
+      "StartLine": 301,
+      "EndLine": 307
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "TLSharp.Core\\MTProto\\Crypto\\BigInteger.cs",
+      "Line": 336,
+      "Text": "Parse all bits at once",
+      "Context": "                        // NB: Can\u0027t reach here since we are parsing one char at a time\r\n                        Debug.Assert(false);\r\n\r\n                        // TODO Parse all bits at once\r\n                        //\t\t\t\t\t\tb = b.ShiftLeft(s.Length);\r\n                    }\r\n                    else if (radix == 16)",
+      "StartLine": 333,
+      "EndLine": 339
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "TLSharp.Core\\MTProto\\Crypto\\BigInteger.cs",
+      "Line": 382,
+      "Text": "Move this processing into MakeMagnitude (provide sign argument)",
+      "Context": "            if (length == 0)\r\n                throw new FormatException(\u0022Zero length BigInteger\u0022);\r\n\r\n            // TODO Move this processing into MakeMagnitude (provide sign argument)\r\n            if ((sbyte)bytes[offset] \u003C 0)\r\n            {\r\n                this.sign = -1;",
+      "StartLine": 379,
+      "EndLine": 385
+    },
+    {
+      "Id": 19,
+      "Type": "TODO",
+      "File": "TLSharp.Core\\MTProto\\Crypto\\BigInteger.cs",
+      "Line": 744,
+      "Text": "Optimise this case",
+      "Context": "\r\n            BigInteger result = new BigInteger(1, resultMag, true);\r\n\r\n            // TODO Optimise this case\r\n            if (resultNeg)\r\n            {\r\n                result = result.Not();",
+      "StartLine": 741,
+      "EndLine": 747
+    },
+    {
+      "Id": 20,
+      "Type": "TODO",
+      "File": "TLSharp.Core\\MTProto\\Crypto\\BigInteger.cs",
+      "Line": 767,
+      "Text": "Optimise this case",
+      "Context": "                {\r\n                    if (sign \u003C 0)\r\n                    {\r\n                        // TODO Optimise this case\r\n                        nBits = Not().BitCount;\r\n                    }\r\n                    else {",
+      "StartLine": 764,
+      "EndLine": 770
+    },
+    {
+      "Id": 21,
+      "Type": "TODO",
+      "File": "TLSharp.Core\\MTProto\\Crypto\\BigInteger.cs",
+      "Line": 1210,
+      "Text": "Make public?",
+      "Context": "            return sign \u003C 0 ? ~hc : hc;\r\n        }\r\n\r\n        // TODO Make public?\r\n        private BigInteger Inc()\r\n        {\r\n            if (this.sign == 0)",
+      "StartLine": 1207,
+      "EndLine": 1213
+    },
+    {
+      "Id": 22,
+      "Type": "TODO",
+      "File": "TLSharp.Core\\MTProto\\Crypto\\BigInteger.cs",
+      "Line": 1284,
+      "Text": "Special case for \u003C 10^16 (RabinMiller fixed list)",
+      "Context": "            }\r\n\r\n\r\n            // TODO Special case for \u003C 10^16 (RabinMiller fixed list)\r\n            //\t\t\tif (BitLength \u003C 30)\r\n            //\t\t\t{\r\n            //\t\t\t\tRabinMiller against 2, 3, 5, 7, 11, 13, 23 is sufficient",
+      "StartLine": 1281,
+      "EndLine": 1287
+    },
+    {
+      "Id": 23,
+      "Type": "TODO",
+      "File": "TLSharp.Core\\MTProto\\Crypto\\BigInteger.cs",
+      "Line": 1291,
+      "Text": "Is it worth trying to create a hybrid of these two?",
+      "Context": "            //\t\t\t}\r\n\r\n\r\n            // TODO Is it worth trying to create a hybrid of these two?\r\n            return RabinMillerTest(certainty, random);\r\n            //\t\t\treturn SolovayStrassenTest(certainty, random);\r\n",
+      "StartLine": 1288,
+      "EndLine": 1294
+    },
+    {
+      "Id": 24,
+      "Type": "TODO",
+      "File": "TLSharp.Core\\MTProto\\Crypto\\BigInteger.cs",
+      "Line": 1321,
+      "Text": "Make a method for random BigIntegers in range 0 \u003C x \u003C n)",
+      "Context": "\r\n            do\r\n            {\r\n                // TODO Make a method for random BigIntegers in range 0 \u003C x \u003C n)\r\n                // - Method can be optimized by only replacing examined bits at each trial\r\n                BigInteger a;\r\n                do",
+      "StartLine": 1318,
+      "EndLine": 1324
+    },
+    {
+      "Id": 25,
+      "Type": "TODO",
+      "File": "TLSharp.Core\\MTProto\\Crypto\\BigInteger.cs",
+      "Line": 1377,
+      "Text": "Check this is redundant given the way Jacobi() works?",
+      "Context": "        //\t\t\t\twhile (a.CompareTo(One) \u003C= 0 || a.CompareTo(n) \u003E= 0);\r\n        //\r\n        //\r\n        //\t\t\t\t// TODO Check this is redundant given the way Jacobi() works?\r\n        ////\t\t\t\tif (!a.Gcd(n).Equals(One))\r\n        ////\t\t\t\t\treturn false;\r\n        //",
+      "StartLine": 1374,
+      "EndLine": 1380
+    },
+    {
+      "Id": 26,
+      "Type": "TODO",
+      "File": "TLSharp.Core\\MTProto\\Crypto\\BigInteger.cs",
+      "Line": 1425,
+      "Text": "Confirm this is faster than later a1.Equals(One) test",
+      "Context": "        //\t\t\t\tif ((e \u0026 1) != 0 \u0026\u0026 ((bLsw \u0026 7) == 3 || (bLsw \u0026 7) == 5))\r\n        //\t\t\t\t\ttotalS = -totalS;\r\n        //\r\n        //\t\t\t\t// TODO Confirm this is faster than later a1.Equals(One) test\r\n        //\t\t\t\tif (a.BitLength == e \u002B 1)\r\n        //\t\t\t\t\tbreak;\r\n        //\t\t\t\tBigInteger a1 = a.ShiftRight(e);",
+      "StartLine": 1422,
+      "EndLine": 1428
+    },
+    {
+      "Id": 27,
+      "Type": "TODO",
+      "File": "TLSharp.Core\\MTProto\\Crypto\\BigInteger.cs",
+      "Line": 1493,
+      "Text": "Too slow at the moment",
+      "Context": "            if (m.sign \u003C 1)\r\n                throw new ArithmeticException(\u0022Modulus must be positive\u0022);\r\n\r\n            // TODO Too slow at the moment\r\n            //\t\t\t// \u0022Fast Key Exchange with Elliptic Curve Systems\u0022 R.Schoeppel\r\n            //\t\t\tif (m.TestBit(0))\r\n            //\t\t\t{",
+      "StartLine": 1490,
+      "EndLine": 1496
+    },
+    {
+      "Id": 28,
+      "Type": "TODO",
+      "File": "TLSharp.Core\\MTProto\\Crypto\\BigInteger.cs",
+      "Line": 2311,
+      "Text": "Make this func work on uint, and handle val == 1?",
+      "Context": "                    if (val == 1)\r\n                        return Zero;\r\n\r\n                    // TODO Make this func work on uint, and handle val == 1?\r\n                    int rem = Remainder(val);\r\n\r\n                    return rem == 0",
+      "StartLine": 2308,
+      "EndLine": 2314
+    },
+    {
+      "Id": 29,
+      "Type": "TODO",
+      "File": "TLSharp.Core\\MTProto\\Crypto\\BigInteger.cs",
+      "Line": 2326,
+      "Text": "Move before small values branch above?",
+      "Context": "            int[] result;\r\n            if (n.QuickPow2Check())  // n is power of two\r\n            {\r\n                // TODO Move before small values branch above?\r\n                result = LastNBits(n.Abs().BitLength - 1);\r\n            }\r\n            else {",
+      "StartLine": 2323,
+      "EndLine": 2329
+    },
+    {
+      "Id": 30,
+      "Type": "TODO",
+      "File": "TLSharp.Core\\MTProto\\Crypto\\BigInteger.cs",
+      "Line": 2723,
+      "Text": "Make this method work for other radices (ideally 2 \u003C= radix \u003C= 16)",
+      "Context": "        public string ToString(\r\n            int radix)\r\n        {\r\n            // TODO Make this method work for other radices (ideally 2 \u003C= radix \u003C= 16)\r\n\r\n            switch (radix)\r\n            {",
+      "StartLine": 2720,
+      "EndLine": 2726
+    },
+    {
+      "Id": 31,
+      "Type": "TODO",
+      "File": "TLSharp.Core\\MTProto\\Crypto\\BigInteger.cs",
+      "Line": 2988,
+      "Text": "Optimise this case",
+      "Context": "\r\n            BigInteger result = new BigInteger(1, resultMag, true);\r\n\r\n            // TODO Optimise this case\r\n            if (resultNeg)\r\n            {\r\n                result = result.Not();",
+      "StartLine": 2985,
+      "EndLine": 2991
+    },
+    {
+      "Id": 32,
+      "Type": "TODO",
+      "File": "TLSharp.Core\\MTProto\\Crypto\\BigInteger.cs",
+      "Line": 3014,
+      "Text": "Can just replace with sign != value.sign?",
+      "Context": "                ? value.magnitude\r\n                : value.Add(One).magnitude;\r\n\r\n            // TODO Can just replace with sign != value.sign?\r\n            bool resultNeg = (sign \u003C 0 \u0026\u0026 value.sign \u003E= 0) || (sign \u003E= 0 \u0026\u0026 value.sign \u003C 0);\r\n            int resultLength = System.Math.Max(aMag.Length, bMag.Length);\r\n            int[] resultMag = new int[resultLength];",
+      "StartLine": 3011,
+      "EndLine": 3017
+    },
+    {
+      "Id": 33,
+      "Type": "TODO",
+      "File": "TLSharp.Core\\MTProto\\Crypto\\BigInteger.cs",
+      "Line": 3047,
+      "Text": "Optimise this case",
+      "Context": "\r\n            BigInteger result = new BigInteger(1, resultMag, true);\r\n\r\n            // TODO Optimise this case\r\n            if (resultNeg)\r\n            {\r\n                result = result.Not();",
+      "StartLine": 3044,
+      "EndLine": 3050
+    },
+    {
+      "Id": 34,
+      "Type": "TODO",
+      "File": "TLSharp.Core\\MTProto\\Crypto\\BigInteger.cs",
+      "Line": 3065,
+      "Text": "Handle negative values and zero",
+      "Context": "            if (TestBit(n))\r\n                return this;\r\n\r\n            // TODO Handle negative values and zero\r\n            if (sign \u003E 0 \u0026\u0026 n \u003C (BitLength - 1))\r\n                return FlipExistingBit(n);\r\n",
+      "StartLine": 3062,
+      "EndLine": 3068
+    },
+    {
+      "Id": 35,
+      "Type": "TODO",
+      "File": "TLSharp.Core\\MTProto\\Crypto\\BigInteger.cs",
+      "Line": 3081,
+      "Text": "Handle negative values",
+      "Context": "            if (!TestBit(n))\r\n                return this;\r\n\r\n            // TODO Handle negative values\r\n            if (sign \u003E 0 \u0026\u0026 n \u003C (BitLength - 1))\r\n                return FlipExistingBit(n);\r\n",
+      "StartLine": 3078,
+      "EndLine": 3084
+    },
+    {
+      "Id": 36,
+      "Type": "TODO",
+      "File": "TLSharp.Core\\MTProto\\Crypto\\BigInteger.cs",
+      "Line": 3094,
+      "Text": "Handle negative values and zero",
+      "Context": "            if (n \u003C 0)\r\n                throw new ArithmeticException(\u0022Bit address less than zero\u0022);\r\n\r\n            // TODO Handle negative values and zero\r\n            if (sign \u003E 0 \u0026\u0026 n \u003C (BitLength - 1))\r\n                return FlipExistingBit(n);\r\n",
+      "StartLine": 3091,
+      "EndLine": 3097
+    },
+    {
+      "Id": 37,
+      "Type": "TODO",
+      "File": "TLSharp.Core\\MTProto\\Crypto\\Factorizator.cs",
+      "Line": 128,
+      "Text": "port pollard factorization",
+      "Context": "                return new FactorizedPair(BigInteger.ValueOf(divisor), BigInteger.ValueOf(pqlong / divisor));\r\n            }\r\n            else {\r\n                // TODO: port pollard factorization\r\n                throw new InvalidOperationException(\u0022pq too long; TODO: port the pollard algo\u0022);\r\n                // logger.error(\u0022pq too long; TODO: port the pollard algo\u0022);\r\n                // return null;",
+      "StartLine": 125,
+      "EndLine": 131
+    },
+    {
+      "Id": 38,
+      "Type": "TODO",
+      "File": "TLSharp.Core\\MTProto\\Crypto\\Factorizator.cs",
+      "Line": 130,
+      "Text": "port the pollard algo\u0022);",
+      "Context": "            else {\r\n                // TODO: port pollard factorization\r\n                throw new InvalidOperationException(\u0022pq too long; TODO: port the pollard algo\u0022);\r\n                // logger.error(\u0022pq too long; TODO: port the pollard algo\u0022);\r\n                // return null;\r\n            }\r\n        }",
+      "StartLine": 127,
+      "EndLine": 133
+    },
+    {
+      "Id": 39,
+      "Type": "TODO",
+      "File": "TLSharp.Core\\MTProto\\Crypto\\Salt.cs",
+      "Line": 59,
+      "Text": "get actual salt and other...",
+      "Context": "                return salts.Count;\r\n            }\r\n        }\r\n        // TODO: get actual salt and other...\r\n    }\r\n\r\n    public class GetFutureSaltsResponse",
+      "StartLine": 56,
+      "EndLine": 62
+    }
+  ]
+}

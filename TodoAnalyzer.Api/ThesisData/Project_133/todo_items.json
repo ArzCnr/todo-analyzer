@@ -1,0 +1,365 @@
+{
+  "Project": "aspnet/AspNetKatana",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "samples\\Katana.Sandbox.WebServer\\SameSiteCookieManager.cs",
+      "Line": 51,
+      "Text": "Use your User Agent library of choice here.",
+      "Context": "\r\n        public static bool DisallowsSameSiteNone(IOwinContext context)\r\n        {\r\n            // TODO: Use your User Agent library of choice here.\r\n            var userAgent = context.Request.Headers[\u0022User-Agent\u0022];\r\n            return DisallowsSameSiteNone(userAgent);\r\n        }",
+      "StartLine": 48,
+      "EndLine": 54
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Owin.FileSystems\\EmbeddedResourceFileSystem.cs",
+      "Line": 114,
+      "Text": "The list of resources in an assembly isn\u0027t going to change. Consider caching.",
+      "Context": "\r\n            IList\u003CIFileInfo\u003E entries = new List\u003CIFileInfo\u003E();\r\n\r\n            // TODO: The list of resources in an assembly isn\u0027t going to change. Consider caching.\r\n            string[] resources = _assembly.GetManifestResourceNames();\r\n            for (int i = 0; i \u003C resources.Length; i\u002B\u002B)\r\n            {",
+      "StartLine": 111,
+      "EndLine": 117
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Owin.Host.SystemWeb\\OwinHttpModule.cs",
+      "Line": 74,
+      "Text": "LOG",
+      "Context": "                    {\r\n                        // Stage markers added out of order will be ignored.\r\n                        // Out of order stages/middleware may be run earlier than expected.\r\n                        // TODO: LOG\r\n                        return next;\r\n                    }\r\n                    stage.EntryPoint = next;",
+      "StartLine": 71,
+      "EndLine": 77
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Owin.Security.Facebook\\FacebookAuthenticationHandler.cs",
+      "Line": 227,
+      "Text": "error responses",
+      "Context": "        {\r\n            if (Options.CallbackPath.HasValue \u0026\u0026 Options.CallbackPath == Request.Path)\r\n            {\r\n                // TODO: error responses\r\n\r\n                AuthenticationTicket ticket = await AuthenticateAsync();\r\n                if (ticket == null)",
+      "StartLine": 224,
+      "EndLine": 230
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Owin.Security.Google\\GoogleOAuth2AuthenticationHandler.cs",
+      "Line": 226,
+      "Text": "error responses",
+      "Context": "        {\r\n            if (Options.CallbackPath.HasValue \u0026\u0026 Options.CallbackPath == Request.Path)\r\n            {\r\n                // TODO: error responses\r\n\r\n                AuthenticationTicket ticket = await AuthenticateAsync();\r\n                if (ticket == null)",
+      "StartLine": 223,
+      "EndLine": 229
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Owin.Security.OpenIdConnect\\OpenidConnectAuthenticationHandler.cs",
+      "Line": 284,
+      "Text": "a delegate on OpenIdConnectAuthenticationOptions would allow for users to hook their own custom message.",
+      "Context": "                IFormCollection form = await Request.ReadFormAsync();\r\n                Request.Body.Seek(0, SeekOrigin.Begin);\r\n\r\n                // TODO: a delegate on OpenIdConnectAuthenticationOptions would allow for users to hook their own custom message.\r\n                authorizationResponse = new OpenIdConnectMessage(form);\r\n            }\r\n",
+      "StartLine": 281,
+      "EndLine": 287
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Owin.Security.WsFederation\\WsFederationAuthenticationHandler.cs",
+      "Line": 237,
+      "Text": "a delegate on WsFederationAuthenticationOptions would allow for users to hook their own custom message.",
+      "Context": "                IFormCollection form = await Request.ReadFormAsync();\r\n                Request.Body.Seek(0, SeekOrigin.Begin);\r\n    \r\n                // TODO: a delegate on WsFederationAuthenticationOptions would allow for users to hook their own custom message.\r\n                wsFederationMessage = new WsFederationMessage(form);\r\n            }\r\n",
+      "StartLine": 234,
+      "EndLine": 240
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Owin.StaticFiles\\StaticFileContext.cs",
+      "Line": 369,
+      "Text": "What if !CanSeek?",
+      "Context": "            }\r\n\r\n            Stream readStream = _fileInfo.CreateReadStream();\r\n            readStream.Seek(start, SeekOrigin.Begin); // TODO: What if !CanSeek?\r\n            var copyOperation = new StreamCopyOperation(readStream, _response.Body, length, _request.CallCancelled);\r\n            Task task = copyOperation.Start();\r\n            task.ContinueWith(resultTask =\u003E readStream.Close(), TaskContinuationOptions.ExecuteSynchronously);",
+      "StartLine": 366,
+      "EndLine": 372
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Owin.Testing\\ResponseStream.cs",
+      "Line": 101,
+      "Text": "Wait for data to drain?",
+      "Context": "                _writeLock.Release();\r\n            }\r\n\r\n            // TODO: Wait for data to drain?\r\n        }\r\n\r\n        public override Task FlushAsync(CancellationToken cancellationToken)",
+      "StartLine": 98,
+      "EndLine": 104
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Owin.Testing\\ResponseStream.cs",
+      "Line": 115,
+      "Text": "Wait for data to drain?",
+      "Context": "\r\n            Flush();\r\n\r\n            // TODO: Wait for data to drain?\r\n\r\n            return Task.FromResult\u003Cobject\u003E(null);\r\n        }",
+      "StartLine": 112,
+      "EndLine": 118
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Owin.Testing\\ResponseStream.cs",
+      "Line": 167,
+      "Text": "This option doesn\u0027t preserve the state object.",
+      "Context": "\r\n        public override IAsyncResult BeginRead(byte[] buffer, int offset, int count, AsyncCallback callback, object state)\r\n        {\r\n            // TODO: This option doesn\u0027t preserve the state object.\r\n            // return ReadAsync(buffer, offset, count);\r\n            return base.BeginRead(buffer, offset, count, callback, state);\r\n        }",
+      "StartLine": 164,
+      "EndLine": 170
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "tests\\Microsoft.Owin.Host.HttpListener.Tests\\OwinHttpListenerTests.cs",
+      "Line": 215,
+      "Text": "XUnit 2.0 adds support for Assert.Throws\u003C...\u003E(async () =\u003E await myTask);",
+      "Context": "\r\n            try\r\n            {\r\n                // TODO: XUnit 2.0 adds support for Assert.Throws\u003C...\u003E(async () =\u003E await myTask);\r\n                // that way we can specify the correct exception type.\r\n                Assert.Throws\u003CAggregateException\u003E(() =\u003E SendGetRequest(listener, HttpClientAddress).Result);\r\n            }",
+      "StartLine": 212,
+      "EndLine": 218
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Owin\\BuilderProperties\\AppProperties.cs",
+      "Line": 110,
+      "Text": "host.TraceSource TraceSource?",
+      "Context": "            set { Set(OwinConstants.CommonKeys.Capabilities, value.Dictionary); }\r\n        }\r\n\r\n        // TODO: host.TraceSource TraceSource?\r\n\r\n        /// \u003Csummary\u003E\r\n        /// Gets the underlying dictionary for this \u003Csee cref=\u0022T:Microsoft.Owin.BuilderProperties.AppProperties\u0022 /\u003E instance.",
+      "StartLine": 107,
+      "EndLine": 113
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Owin\\BuilderProperties\\Capabilities.cs",
+      "Line": 42,
+      "Text": "sendfile.Support IDictionary\u003Cstring, object\u003E containing sendfile.Concurrency. Only supported by HttpSys.",
+      "Context": "            set { Set(OwinConstants.SendFiles.Version, value); }\r\n        }\r\n\r\n        // TODO: sendfile.Support IDictionary\u003Cstring, object\u003E containing sendfile.Concurrency. Only supported by HttpSys.\r\n\r\n        /* TODO: Http.Sys only\r\n        /// \u003Csummary\u003E",
+      "StartLine": 39,
+      "EndLine": 45
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Owin\\BuilderProperties\\Capabilities.cs",
+      "Line": 44,
+      "Text": "Http.Sys only",
+      "Context": "\r\n        // TODO: sendfile.Support IDictionary\u003Cstring, object\u003E containing sendfile.Concurrency. Only supported by HttpSys.\r\n\r\n        /* TODO: Http.Sys only\r\n        /// \u003Csummary\u003E\r\n        /// opaque.Version\r\n        /// \u003C/summary\u003E",
+      "StartLine": 41,
+      "EndLine": 47
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Owin\\Infrastructure\\OwinHelpers.cs",
+      "Line": 252,
+      "Text": "- array of attrs",
+      "Context": "                    {\r\n                        \u002B\u002B_offset;\r\n                        char ch = _offset == _headerLength ? (char)0 : _header[_offset];\r\n                        // todo - array of attrs\r\n                        Attr attr = char.IsWhiteSpace(ch) ? Attr.Whitespace : ch == \u0027\\\u0022\u0027 ? Attr.Quote : (ch == \u0027,\u0027 || ch == (char)0) ? Attr.Delimiter : Attr.Value;\r\n\r\n                        switch (_mode)",
+      "StartLine": 249,
+      "EndLine": 255
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Owin\\Security\\AuthenticationManager.cs",
+      "Line": 136,
+      "Text": "refactor the signature to remove the .Wait() on this call path",
+      "Context": "\r\n        public IEnumerable\u003CAuthenticationDescription\u003E GetAuthenticationTypes(Func\u003CAuthenticationDescription, bool\u003E predicate)\r\n        {\r\n            // TODO: refactor the signature to remove the .Wait() on this call path\r\n            var descriptions = new List\u003CAuthenticationDescription\u003E();\r\n            GetAuthenticationTypes(rawDescription =\u003E\r\n            {",
+      "StartLine": 133,
+      "EndLine": 139
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Owin.Host.HttpListener\\RequestProcessing\\OwinHttpListenerContext.cs",
+      "Line": 104,
+      "Text": "LOG",
+      "Context": "                }\r\n                catch (AggregateException)\r\n                {\r\n                    // TODO: LOG\r\n                }\r\n            }\r\n        }",
+      "StartLine": 101,
+      "EndLine": 107
+    },
+    {
+      "Id": 19,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Owin.Host.HttpListener\\RequestProcessing\\OwinHttpListenerRequest.cs",
+      "Line": 47,
+      "Text": "Add delay sync load for folks that directly access the client cert key",
+      "Context": "\r\n            if (_request.IsSecureConnection)\r\n            {\r\n                // TODO: Add delay sync load for folks that directly access the client cert key\r\n                _environment.LoadClientCert = (Func\u003CTask\u003E)LoadClientCertAsync;\r\n            }\r\n        }",
+      "StartLine": 44,
+      "EndLine": 50
+    },
+    {
+      "Id": 20,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Owin.Host.HttpListener\\RequestProcessing\\OwinHttpListenerRequest.cs",
+      "Line": 86,
+      "Text": "LOG",
+      "Context": "            }\r\n            catch (HttpListenerException)\r\n            {\r\n                // TODO: LOG\r\n                return false;\r\n            }\r\n        }",
+      "StartLine": 83,
+      "EndLine": 89
+    },
+    {
+      "Id": 21,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Owin.Host.HttpListener\\RequestProcessing\\OwinHttpListenerRequest.cs",
+      "Line": 111,
+      "Text": "LOG",
+      "Context": "            {\r\n                _environment.ClientCert = null;\r\n                _environment.ClientCertErrors = null;\r\n                // TODO: LOG\r\n            }\r\n        }\r\n",
+      "StartLine": 108,
+      "EndLine": 114
+    },
+    {
+      "Id": 22,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Owin.Host.HttpListener\\RequestProcessing\\OwinHttpListenerResponse.cs",
+      "Line": 313,
+      "Text": "Trace",
+      "Context": "                }\r\n                catch (HttpListenerException)\r\n                {\r\n                    // TODO: Trace\r\n                }\r\n            }\r\n            else if (priorState == ResponseInProgress)",
+      "StartLine": 310,
+      "EndLine": 316
+    },
+    {
+      "Id": 23,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Owin.Host.HttpListener\\RequestProcessing\\ResponseHeadersDictionary.cs",
+      "Line": 98,
+      "Text": "what about a mixed format value like chunked, otherTransferEncoding?",
+      "Context": "            else if (header.Equals(Constants.TransferEncodingHeader, StringComparison.OrdinalIgnoreCase)\r\n                \u0026\u0026 value.Equals(\u0022chunked\u0022, StringComparison.OrdinalIgnoreCase))\r\n            {\r\n                // TODO: what about a mixed format value like chunked, otherTransferEncoding?\r\n                _response.SendChunked = true;\r\n            }\r\n            else if (header.Equals(Constants.ConnectionHeader, StringComparison.OrdinalIgnoreCase)",
+      "StartLine": 95,
+      "EndLine": 101
+    },
+    {
+      "Id": 24,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Owin.Host.HttpListener\\RequestProcessing\\ResponseHeadersDictionary.cs",
+      "Line": 140,
+      "Text": "what about a mixed format value like chunked, otherTransferEncoding?",
+      "Context": "            else if (header.Equals(Constants.TransferEncodingHeader, StringComparison.OrdinalIgnoreCase)\r\n                \u0026\u0026 value.Equals(\u0022chunked\u0022, StringComparison.OrdinalIgnoreCase))\r\n            {\r\n                // TODO: what about a mixed format value like chunked, otherTransferEncoding?\r\n                _response.SendChunked = true;\r\n            }\r\n            else if (header.Equals(Constants.ConnectionHeader, StringComparison.OrdinalIgnoreCase)",
+      "StartLine": 137,
+      "EndLine": 143
+    },
+    {
+      "Id": 25,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Owin.Host.HttpListener\\RequestProcessing\\ResponseHeadersDictionary.cs",
+      "Line": 199,
+      "Text": "what about a mixed format value like chunked, otherTransferEncoding?",
+      "Context": "            }\r\n            else if (header.Equals(Constants.TransferEncodingHeader, StringComparison.OrdinalIgnoreCase))\r\n            {\r\n                // TODO: what about a mixed format value like chunked, otherTransferEncoding?\r\n                _response.SendChunked = false;\r\n            }\r\n            else if (header.Equals(Constants.ConnectionHeader, StringComparison.OrdinalIgnoreCase))",
+      "StartLine": 196,
+      "EndLine": 202
+    },
+    {
+      "Id": 26,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Owin.Host.HttpListener\\RequestProcessing\\ResponseHeadersDictionary.cs",
+      "Line": 237,
+      "Text": "what about a mixed format value like chunked, otherTransferEncoding?",
+      "Context": "            }\r\n            else if (header.Equals(Constants.TransferEncodingHeader, StringComparison.OrdinalIgnoreCase))\r\n            {\r\n                // TODO: what about a mixed format value like chunked, otherTransferEncoding?\r\n                _response.SendChunked = false;\r\n            }\r\n            else if (header.Equals(Constants.ConnectionHeader, StringComparison.OrdinalIgnoreCase))",
+      "StartLine": 234,
+      "EndLine": 240
+    },
+    {
+      "Id": 27,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Owin.Host.SystemWeb\\IntegratedPipeline\\IntegratedPipelineContext.cs",
+      "Line": 219,
+      "Text": "trace fatal condition",
+      "Context": "\r\n            if (priorEnvironment != null || priorCompletionSource != null)\r\n            {\r\n                // TODO: trace fatal condition\r\n                throw new InvalidOperationException();\r\n            }\r\n        }",
+      "StartLine": 216,
+      "EndLine": 222
+    },
+    {
+      "Id": 28,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Owin.Hosting\\ServerFactory\\ServerFactoryAdapter.cs",
+      "Line": 106,
+      "Text": "AmbiguousMatchException is throw if there are multiple Create methods. Loop through them and try each.",
+      "Context": "                throw new ArgumentNullException(\u0022builder\u0022);\r\n            }\r\n\r\n            // TODO: AmbiguousMatchException is throw if there are multiple Create methods. Loop through them and try each.\r\n            MethodInfo serverFactoryMethod = _serverFactoryType.GetMethod(\u0022Create\u0022);\r\n            if (serverFactoryMethod == null)\r\n            {",
+      "StartLine": 103,
+      "EndLine": 109
+    },
+    {
+      "Id": 29,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Owin.Hosting\\ServerFactory\\ServerFactoryAdapter.cs",
+      "Line": 110,
+      "Text": "More detailed error message.",
+      "Context": "            MethodInfo serverFactoryMethod = _serverFactoryType.GetMethod(\u0022Create\u0022);\r\n            if (serverFactoryMethod == null)\r\n            {\r\n                // TODO: More detailed error message.\r\n                throw new MissingMethodException(\u0022ServerFactory\u0022, \u0022Create\u0022);\r\n            }\r\n",
+      "StartLine": 107,
+      "EndLine": 113
+    },
+    {
+      "Id": 30,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Owin.Hosting\\ServerFactory\\ServerFactoryAdapter.cs",
+      "Line": 114,
+      "Text": "IAppBuilder support? Initialize supports it.",
+      "Context": "                throw new MissingMethodException(\u0022ServerFactory\u0022, \u0022Create\u0022);\r\n            }\r\n\r\n            // TODO: IAppBuilder support? Initialize supports it.\r\n\r\n            ParameterInfo[] parameters = serverFactoryMethod.GetParameters();\r\n            if (parameters.Length != 2)",
+      "StartLine": 111,
+      "EndLine": 117
+    },
+    {
+      "Id": 31,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Owin.Hosting\\Starter\\HostingStarterFactory.cs",
+      "Line": 44,
+      "Text": "Is the attribute necessary? Can we load this using just a naming convention like we do for App and ServerFactory?",
+      "Context": "                return _hostingStarterActivator.Activate(typeof(DomainHostingStarter));\r\n            }\r\n\r\n            // TODO: Is the attribute necessary? Can we load this using just a naming convention like we do for App and ServerFactory?\r\n            Type hostingStarterType = LoadProvider(name)\r\n                .GetCustomAttributes(inherit: false, attributeType: typeof(HostingStarterAttribute))\r\n                .OfType\u003CHostingStarterAttribute\u003E()",
+      "StartLine": 41,
+      "EndLine": 47
+    },
+    {
+      "Id": 32,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Owin.Security\\DataHandler\\SecureDataFormat.cs",
+      "Line": 59,
+      "Text": "trace exception, but do not leak other information",
+      "Context": "            }\r\n            catch\r\n            {\r\n                // TODO trace exception, but do not leak other information\r\n                return default(TData);\r\n            }\r\n        }",
+      "StartLine": 56,
+      "EndLine": 62
+    },
+    {
+      "Id": 33,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Owin.Security\\Infrastructure\\OwinRequestExtensions.cs",
+      "Line": 12,
+      "Text": "comment function documentations",
+      "Context": "\r\nnamespace Microsoft.Owin.Security.Infrastructure\r\n{\r\n    // TODO: comment function documentations\r\n    using AuthenticateCallback = Action\u003CIIdentity, IDictionary\u003Cstring, string\u003E, IDictionary\u003Cstring, object\u003E, object\u003E;\r\n    using AuthenticateDelegate = Func\u003Cstring[], Action\u003CIIdentity, IDictionary\u003Cstring, string\u003E, IDictionary\u003Cstring, object\u003E, object\u003E, object, Task\u003E;\r\n",
+      "StartLine": 9,
+      "EndLine": 15
+    },
+    {
+      "Id": 34,
+      "Type": "TODO",
+      "File": "tests\\Microsoft.Owin.Hosting.Tests\\App_Packages\\TinyIoC.cs",
+      "Line": 2963,
+      "Text": "- find a better way to remove \u0022system\u0022 assemblies from the auto registration",
+      "Context": "\r\n        private bool IsIgnoredAssembly(Assembly assembly)\r\n        {\r\n            // TODO - find a better way to remove \u0022system\u0022 assemblies from the auto registration\r\n            var ignoreChecks = new List\u003CFunc\u003CAssembly, bool\u003E\u003E()\r\n            {\r\n                asm =\u003E asm.FullName.StartsWith(\u0022Microsoft.\u0022, StringComparison.Ordinal),",
+      "StartLine": 2960,
+      "EndLine": 2966
+    },
+    {
+      "Id": 35,
+      "Type": "TODO",
+      "File": "tests\\Microsoft.Owin.Hosting.Tests\\App_Packages\\TinyIoC.cs",
+      "Line": 2986,
+      "Text": "- find a better way to remove \u0022system\u0022 types from the auto registration",
+      "Context": "\r\n        private bool IsIgnoredType(Type type, Func\u003CType, bool\u003E registrationPredicate)\r\n        {\r\n            // TODO - find a better way to remove \u0022system\u0022 types from the auto registration\r\n            var ignoreChecks = new List\u003CFunc\u003CType, bool\u003E\u003E()\r\n            {\r\n                t =\u003E t.FullName.StartsWith(\u0022System.\u0022, StringComparison.Ordinal),",
+      "StartLine": 2983,
+      "EndLine": 2989
+    },
+    {
+      "Id": 36,
+      "Type": "TODO",
+      "File": "tests\\FunctionalTests\\Facts\\Security\\Twitter\\TwitterAuthentication.cs",
+      "Line": 231,
+      "Text": "How do we get status code back from Twitter?",
+      "Context": "                }\r\n                else if (formData[\u0022oauth_verifier\u0022] == \u0022invalid_oauth_verifier\u0022)\r\n                {\r\n                    //TODO: How do we get status code back from Twitter?\r\n                    response.StatusCode = HttpStatusCode.InternalServerError;\r\n                    response.Content = new StringContent(\u0022Cannot verify the oauth_token\u0022);\r\n                }",
+      "StartLine": 228,
+      "EndLine": 234
+    }
+  ]
+}

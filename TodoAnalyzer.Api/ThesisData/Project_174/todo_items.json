@@ -1,0 +1,285 @@
+{
+  "Project": "beckzhu/SimpleRemote",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "MahApps.Metro\\Actions\\CloseTabItemAction.cs",
+      "Line": 80,
+      "Text": "Raise a closing event to cancel this action",
+      "Context": "                    new Action(\r\n                        () =\u003E\r\n                            {\r\n                                // TODO Raise a closing event to cancel this action\r\n\r\n                                if (tabControl.ItemsSource == null)\r\n                                {",
+      "StartLine": 77,
+      "EndLine": 83
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "MahApps.Metro\\Controls\\MetroTabControl.cs",
+      "Line": 81,
+      "Text": "Rename this to TabItemClosing",
+      "Context": "        /// \u003Csummary\u003E\r\n        /// An event that is raised when a TabItem is closed.\r\n        /// \u003C/summary\u003E\r\n        // Todo Rename this to TabItemClosing\r\n        public event TabItemClosingEventHandler TabItemClosingEvent;\r\n\r\n        internal bool RaiseTabItemClosingEvent(MetroTabItem closingItem)",
+      "StartLine": 78,
+      "EndLine": 84
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "MahApps.Metro\\Controls\\WindowButtonCommands.cs",
+      "Line": 221,
+      "Text": "Change back to private once Window(Min/Max/Close)ButtonStyle properties are deleted from MetroWindow!",
+      "Context": "        }\r\n#pragma warning restore 618\r\n\r\n        // TODO: Change back to private once Window(Min/Max/Close)ButtonStyle properties are deleted from MetroWindow!\r\n        public void ApplyTheme()\r\n        {\r\n            if (close != null)",
+      "StartLine": 218,
+      "EndLine": 224
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "MahApps.Metro\\Controls\\WindowButtonCommands.cs",
+      "Line": 226,
+      "Text": "Delete this if statement once WindowCloseButtonStyle property is deleted from MetroWindow!",
+      "Context": "        {\r\n            if (close != null)\r\n            {\r\n                // TODO: Delete this if statement once WindowCloseButtonStyle property is deleted from MetroWindow!\r\n#pragma warning disable 618\r\n                if (ParentWindow?.WindowCloseButtonStyle != null)\r\n                {",
+      "StartLine": 223,
+      "EndLine": 229
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "MahApps.Metro\\Controls\\WindowButtonCommands.cs",
+      "Line": 240,
+      "Text": "Delete this if statement once WindowMaxButtonStyle property is deleted from MetroWindow!",
+      "Context": "            }\r\n            if (max != null)\r\n            {\r\n                // TODO: Delete this if statement once WindowMaxButtonStyle property is deleted from MetroWindow!\r\n#pragma warning disable 618\r\n                if (ParentWindow?.WindowMaxButtonStyle != null)\r\n                {",
+      "StartLine": 237,
+      "EndLine": 243
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "MahApps.Metro\\Controls\\WindowButtonCommands.cs",
+      "Line": 254,
+      "Text": "Delete this if statement once WindowMinButtonStyle property is deleted from MetroWindow!",
+      "Context": "            }\r\n            if (min != null)\r\n            {\r\n                // TODO: Delete this if statement once WindowMinButtonStyle property is deleted from MetroWindow!\r\n#pragma warning disable 618\r\n                if (ParentWindow?.WindowMinButtonStyle != null)\r\n                {",
+      "StartLine": 251,
+      "EndLine": 257
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "SimoleRemote\\Controls\\Dragablz\\DragablzColors.cs",
+      "Line": 17,
+      "Text": "listen to changes from the OS to provide updates",
+      "Context": "    /// \u003C/remarks\u003E\r\n    public static class DragablzColors\r\n    {\r\n        //TODO listen to changes from the OS to provide updates\r\n        public static Color WindowBaseColor = Color.FromRgb(217, 217, 217);\r\n        public static Brush WindowGlassBrush = GetWindowGlassBrush();\r\n        public static Brush WindowGlassBalancedBrush = GetBalancedWindowGlassBrush();",
+      "StartLine": 14,
+      "EndLine": 20
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "SimoleRemote\\Controls\\Dragablz\\DragablzItemsControl.cs",
+      "Line": 257,
+      "Text": "might not be too great for perf on larger lists",
+      "Context": "                    throw new ArgumentOutOfRangeException();\r\n            }            \r\n\r\n            //TODO might not be too great for perf on larger lists\r\n            var orderedEnumerable = sortedItems.OrderBy(di =\u003E sortedItems.IndexOf(di));\r\n\r\n            ItemsOrganiser.Organise(this, new Size(ItemsPresenterWidth, ItemsPresenterHeight), orderedEnumerable);",
+      "StartLine": 254,
+      "EndLine": 260
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "SimoleRemote\\Controls\\Dragablz\\DragablzWindow.cs",
+      "Line": 241,
+      "Text": "must try harder.",
+      "Context": "\r\n            width = Math.Max(MinWidth, width);\r\n            height = Math.Max(MinHeight, height);   \r\n            //TODO must try harder.\r\n            left = Math.Min(left, _windowLocationPointWhenResizeBegan.X \u002B _sizeWhenResizeBegan.Width - ResizeMargin*4);\r\n            //TODO must try harder.\r\n            top = Math.Min(top, _windowLocationPointWhenResizeBegan.Y \u002B _sizeWhenResizeBegan.Height - ResizeMargin * 4);",
+      "StartLine": 238,
+      "EndLine": 244
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "SimoleRemote\\Controls\\Dragablz\\DragablzWindow.cs",
+      "Line": 243,
+      "Text": "must try harder.",
+      "Context": "            height = Math.Max(MinHeight, height);   \r\n            //TODO must try harder.\r\n            left = Math.Min(left, _windowLocationPointWhenResizeBegan.X \u002B _sizeWhenResizeBegan.Width - ResizeMargin*4);\r\n            //TODO must try harder.\r\n            top = Math.Min(top, _windowLocationPointWhenResizeBegan.Y \u002B _sizeWhenResizeBegan.Height - ResizeMargin * 4);\r\n            SetCurrentValue(WidthProperty, width);\r\n            SetCurrentValue(HeightProperty, height);",
+      "StartLine": 240,
+      "EndLine": 246
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "SimoleRemote\\Controls\\Dragablz\\EmptyHeaderSizingHint.cs",
+      "Line": 16,
+      "Text": "implement EmptyHeaderSizingHint.Stretch",
+      "Context": "        /// The header size remains that of the last tab prior to the tab header becoming empty.\r\n        /// \u003C/summary\u003E\r\n        PreviousTab,\r\n        //TODO implement EmptyHeaderSizingHint.Stretch        \r\n        /// \u003Csummary\u003E\r\n        /// The header stretches along the according axis.\r\n        /// \u003C/summary\u003E",
+      "StartLine": 13,
+      "EndLine": 19
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "SimoleRemote\\Controls\\Dragablz\\TabablzControl.cs",
+      "Line": 1058,
+      "Text": "work this for vert tabs",
+      "Context": "                        .OrderBy(di=\u003E di.LogicalIndex)\r\n                        .Take(tc._dragablzItemsControl.FixedItemCount)\r\n                        .LastOrDefault();                    \r\n                    //TODO work this for vert tabs\r\n                    if (lastFixedItem != null)\r\n                        topLeft.Offset(lastFixedItem.X \u002B lastFixedItem.ActualWidth, 0);\r\n                    var bottomRight =",
+      "StartLine": 1055,
+      "EndLine": 1061
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "SimoleRemote\\Controls\\Dragablz\\Trapezoid.cs",
+      "Line": 81,
+      "Text": "Make better :)  do some funky beziers or summit",
+      "Context": "\r\n        private static PathGeometry CreateGeometry(Size contentDesiredSize)\r\n        {\r\n            //TODO Make better :)  do some funky beziers or summit\r\n            const double cheapRadiusBig = 6.0;\r\n            const double cheapRadiusSmall = cheapRadiusBig/2;\r\n            ",
+      "StartLine": 78,
+      "EndLine": 84
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "SimoleRemote\\Controls\\WpfDragDrop\\DragDrop.cs",
+      "Line": 164,
+      "Text": "Add default template for EffectAll",
+      "Context": "            switch (effect)\r\n            {\r\n                case DragDropEffects.All:\r\n                    // TODO: Add default template for EffectAll\r\n                    return GetEffectAllAdornerTemplate(target);\r\n                case DragDropEffects.Copy:\r\n                    return GetEffectCopyAdornerTemplate(target) ?? CreateDefaultEffectDataTemplate(target, IconFactory.EffectCopy, effectText == null ? \u0022\u590D\u5236\u5230\u0022 : effectText, destinationText);",
+      "StartLine": 161,
+      "EndLine": 167
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "SimoleRemote\\Controls\\WpfDragDrop\\DragDrop.cs",
+      "Line": 175,
+      "Text": "Add default template EffectScroll",
+      "Context": "                case DragDropEffects.None:\r\n                    return GetEffectNoneAdornerTemplate(target) ?? CreateDefaultEffectDataTemplate(target, IconFactory.EffectNone, effectText == null ? \u0022None\u0022 : effectText, destinationText);\r\n                case DragDropEffects.Scroll:\r\n                    // TODO: Add default template EffectScroll\r\n                    return GetEffectScrollAdornerTemplate(target);\r\n                default:\r\n                    return null;",
+      "StartLine": 172,
+      "EndLine": 178
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "SimoleRemote\\Controls\\Dragablz\\Core\\CollectionTeaser.cs",
+      "Line": 33,
+      "Text": ", *IF* we really wanted to we could get the consumer to inform us of the correct type",
+      "Context": "                var itemsType = items.GetType();\r\n                var genericCollectionType = typeof (ICollection\u003C\u003E);\r\n\r\n                //TODO, *IF* we really wanted to we could get the consumer to inform us of the correct type\r\n                //if there are multiple impls.  havent got time for this edge case right now though\r\n                var collectionImplType = itemsType.GetInterfaces().SingleOrDefault(x =\u003E\r\n                    x.IsGenericType \u0026\u0026",
+      "StartLine": 30,
+      "EndLine": 36
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "SimoleRemote\\Controls\\Dragablz\\Core\\MultiComparer.cs",
+      "Line": 65,
+      "Text": "handle ref types better",
+      "Context": "        private static FuncComparer\u003CTObject\u003E BuildAscendingComparer\u003CTAttribute\u003E(Func\u003CTObject, TAttribute\u003E accessor)\r\n             where TAttribute : IComparable\r\n        {\r\n            //TODO handle ref types better\r\n            return new FuncComparer\u003CTObject\u003E((x, y) =\u003E accessor(x).CompareTo(accessor(y)));\r\n            \r\n        }",
+      "StartLine": 62,
+      "EndLine": 68
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "SimoleRemote\\Controls\\Dragablz\\Core\\MultiComparer.cs",
+      "Line": 73,
+      "Text": "handle ref types better",
+      "Context": "        private static FuncComparer\u003CTObject\u003E BuildDescendingComparer\u003CTAttribute\u003E(Func\u003CTObject, TAttribute\u003E accessor)\r\n            where TAttribute : IComparable\r\n        {\r\n            //TODO handle ref types better\r\n            return new FuncComparer\u003CTObject\u003E((x, y) =\u003E accessor(y).CompareTo(accessor(x)));\r\n        }\r\n    }",
+      "StartLine": 70,
+      "EndLine": 76
+    },
+    {
+      "Id": 19,
+      "Type": "TODO",
+      "File": "SimoleRemote\\Controls\\Dragablz\\Dockablz\\FloatTransfer.cs",
+      "Line": 28,
+      "Text": "width and height transfer obsolete",
+      "Context": "        }\r\n\r\n        [Obsolete]\r\n        //TODO width and height transfer obsolete\r\n        public double Width\r\n        {\r\n            get { return _width; }",
+      "StartLine": 25,
+      "EndLine": 31
+    },
+    {
+      "Id": 20,
+      "Type": "TODO",
+      "File": "SimoleRemote\\Controls\\Dragablz\\Dockablz\\FloatTransfer.cs",
+      "Line": 35,
+      "Text": "width and height transfer obsolete",
+      "Context": "        }\r\n\r\n        [Obsolete]\r\n        //TODO width and height transfer obsolete\r\n        public double Height\r\n        {\r\n            get { return _height; }",
+      "StartLine": 32,
+      "EndLine": 38
+    },
+    {
+      "Id": 21,
+      "Type": "TODO",
+      "File": "SimoleRemote\\Controls\\Dragablz\\Dockablz\\Layout.cs",
+      "Line": 77,
+      "Text": "bad bad behaviour.  Pick up this from the template.",
+      "Context": "            CommandBindings.Add(new CommandBinding(TileFloatingItemsVerticallyCommand, TileFloatingItemsVerticallyExecuted));\r\n            CommandBindings.Add(new CommandBinding(TileFloatingItemsHorizontallyCommand, TileFloatingItemsHorizontallyExecuted));                        \r\n\r\n            //TODO bad bad behaviour.  Pick up this from the template.\r\n            _floatingItems = new DragablzItemsControl\r\n            {\r\n                ContainerCustomisations = new ContainerCustomisations(",
+      "StartLine": 74,
+      "EndLine": 80
+    },
+    {
+      "Id": 22,
+      "Type": "TODO",
+      "File": "SimoleRemote\\Controls\\Dragablz\\Dockablz\\Layout.cs",
+      "Line": 471,
+      "Text": "better halding when windows are layered over each other",
+      "Context": "                var pointFromScreen = myWindow.PointFromScreen(cursorPos);\r\n                var pointRelativeToDropZone = myWindow.TranslatePoint(pointFromScreen, dropZone);\r\n                var inputHitTest = dropZone.InputHitTest(pointRelativeToDropZone);\r\n                //TODO better halding when windows are layered over each other\r\n                if (inputHitTest != null)\r\n                {\r\n                    if (_currentlyOfferedDropZone != null)",
+      "StartLine": 468,
+      "EndLine": 474
+    },
+    {
+      "Id": 23,
+      "Type": "TODO",
+      "File": "SimoleRemote\\Controls\\Dragablz\\Dockablz\\Layout.cs",
+      "Line": 543,
+      "Text": "might need to improve this a bit, make it a bit more declarative for complex trees",
+      "Context": "                };\r\n                ((ContentControl) newContent).Dispatcher.BeginInvoke(new Action(() =\u003E\r\n                {\r\n                    //TODO might need to improve this a bit, make it a bit more declarative for complex trees\r\n                    var newTabControl = ((ContentControl)newContent).VisualTreeDepthFirstTraversal().OfType\u003CTabablzControl\u003E().FirstOrDefault();\r\n                    if (newTabControl == null) return;\r\n",
+      "StartLine": 540,
+      "EndLine": 546
+    },
+    {
+      "Id": 24,
+      "Type": "TODO",
+      "File": "SimoleRemote\\Controls\\Dragablz\\Dockablz\\Layout.cs",
+      "Line": 692,
+      "Text": "we need eq of IManualInterTabClient here, so consumer can control this op\u0027.",
+      "Context": "\r\n        private static void Float(Layout layout, DragablzItem dragablzItem)\r\n        {\r\n            //TODO we need eq of IManualInterTabClient here, so consumer can control this op\u0027.            \r\n\r\n            //remove from source\r\n            var sourceOfDragItemsControl = ItemsControl.ItemsControlFromItemContainer(dragablzItem) as DragablzItemsControl;",
+      "StartLine": 689,
+      "EndLine": 695
+    },
+    {
+      "Id": 25,
+      "Type": "TODO",
+      "File": "SimoleRemote\\Controls\\Dragablz\\Dockablz\\Layout.cs",
+      "Line": 756,
+      "Text": "might be nice to allow user a bit of control over sizing...especially the .75 thing i have handily hard coded.  shoot me.",
+      "Context": "\r\n            Dispatcher.BeginInvoke(new Action(() =\u003E\r\n            {\r\n                //TODO might be nice to allow user a bit of control over sizing...especially the .75 thing i have handily hard coded.  shoot me.\r\n                dragablzItem.Measure(new Size(_floatingItems.ActualWidth, _floatingItems.ActualHeight));\r\n                var newWidth = Math.Min(_floatingItems.ActualWidth*.75, dragablzItem.DesiredSize.Width);\r\n                var newHeight = Math.Min(_floatingItems.ActualHeight * .75, dragablzItem.DesiredSize.Height);",
+      "StartLine": 753,
+      "EndLine": 759
+    },
+    {
+      "Id": 26,
+      "Type": "TODO",
+      "File": "SimoleRemote\\Controls\\Dragablz\\Dockablz\\Layout.cs",
+      "Line": 871,
+      "Text": "...need a similar tp manual inter tab controlller here for the extra hook",
+      "Context": "\r\n            if (cancel) return;\r\n\r\n            //TODO ...need a similar tp manual inter tab controlller here for the extra hook\r\n\r\n            var item = _floatingItems.ItemContainerGenerator.ItemFromContainer(dragablzItem);\r\n",
+      "StartLine": 868,
+      "EndLine": 874
+    },
+    {
+      "Id": 27,
+      "Type": "TODO",
+      "File": "SimoleRemote\\Controls\\Dragablz\\Dockablz\\Layout.cs",
+      "Line": 946,
+      "Text": "passing the exemplar tab in here isnt ideal, as strictly speaking there isnt one.",
+      "Context": "\r\n            if (exemplarTabControl == null) return;\r\n\r\n            //TODO passing the exemplar tab in here isnt ideal, as strictly speaking there isnt one.\r\n            var newTabHost = exemplarTabControl.InterTabController.InterTabClient.GetNewHost(exemplarTabControl.InterTabController.InterTabClient,\r\n                exemplarTabControl.InterTabController.Partition, exemplarTabControl);\r\n            if (newTabHost == null || newTabHost.TabablzControl == null || newTabHost.Container == null)",
+      "StartLine": 943,
+      "EndLine": 949
+    },
+    {
+      "Id": 28,
+      "Type": "TODO",
+      "File": "SimoleRemote\\Controls\\Dragablz\\Dockablz\\LocationReport.cs",
+      "Line": 16,
+      "Text": "I\u0027ve internalised constructor for now, so I can come back and add Window without breaking.",
+      "Context": "        private readonly bool _isLeaf;\r\n        private readonly bool _isSecondLeaf;\r\n\r\n        //TODO I\u0027ve internalised constructor for now, so I can come back and add Window without breaking.\r\n\r\n        internal LocationReport(TabablzControl tabablzControl, Layout rootLayout)\r\n            : this(tabablzControl, rootLayout, null, false)",
+      "StartLine": 13,
+      "EndLine": 19
+    }
+  ]
+}

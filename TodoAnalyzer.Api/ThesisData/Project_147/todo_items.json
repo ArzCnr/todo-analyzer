@@ -1,0 +1,315 @@
+{
+  "Project": "spr1ngd/UnityCodes",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "Assets\\SpringGUI\\Scripts\\SpringGUI\\ColorPicker\\ColorPicker.cs",
+      "Line": 388,
+      "Text": "",
+      "Context": "                    switch (PaletteMode)\r\n                    {\r\n                        case E_PaletteMode.Hue:\r\n                            //todo\r\n                            break;\r\n                        case E_PaletteMode.Saturation:\r\n                            //todo ",
+      "StartLine": 385,
+      "EndLine": 391
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "Assets\\SpringGUI\\Scripts\\SpringGUI\\ColorPicker\\ColorPicker.cs",
+      "Line": 391,
+      "Text": "",
+      "Context": "                            //todo\r\n                            break;\r\n                        case E_PaletteMode.Saturation:\r\n                            //todo \r\n                            break;\r\n                        case E_PaletteMode.Brightness:\r\n                            //todo ",
+      "StartLine": 388,
+      "EndLine": 394
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "Assets\\SpringGUI\\Scripts\\SpringGUI\\ColorPicker\\ColorPicker.cs",
+      "Line": 394,
+      "Text": "",
+      "Context": "                            //todo \r\n                            break;\r\n                        case E_PaletteMode.Brightness:\r\n                            //todo \r\n                            break;\r\n                        case E_PaletteMode.Red:\r\n                            //todo ",
+      "StartLine": 391,
+      "EndLine": 397
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "Assets\\SpringGUI\\Scripts\\SpringGUI\\ColorPicker\\ColorPicker.cs",
+      "Line": 397,
+      "Text": "",
+      "Context": "                            //todo \r\n                            break;\r\n                        case E_PaletteMode.Red:\r\n                            //todo \r\n                            break;\r\n                        case E_PaletteMode.Green:\r\n                            //todo ",
+      "StartLine": 394,
+      "EndLine": 400
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "Assets\\SpringGUI\\Scripts\\SpringGUI\\ColorPicker\\ColorPicker.cs",
+      "Line": 400,
+      "Text": "",
+      "Context": "                            //todo \r\n                            break;\r\n                        case E_PaletteMode.Green:\r\n                            //todo \r\n                            break;\r\n                        case E_PaletteMode.Blue:\r\n                            //todo ",
+      "StartLine": 397,
+      "EndLine": 403
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "Assets\\SpringGUI\\Scripts\\SpringGUI\\ColorPicker\\ColorPicker.cs",
+      "Line": 403,
+      "Text": "",
+      "Context": "                            //todo \r\n                            break;\r\n                        case E_PaletteMode.Blue:\r\n                            //todo \r\n                            break;\r\n                    }\r\n                    break;",
+      "StartLine": 400,
+      "EndLine": 406
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "Assets\\SpringGUI\\Scripts\\SpringGUI\\ColorPicker\\ColorPicker.cs",
+      "Line": 815,
+      "Text": "",
+      "Context": "                            break;\r\n                        case E_PaletteMode.Saturation:\r\n                            m_nonius.localPosition = getPositionByMixedCT(Color);\r\n                            //todo \r\n                            break;\r\n                        case E_PaletteMode.Brightness:\r\n                            m_nonius.localPosition = getPositionByMixedCT(Color);",
+      "StartLine": 812,
+      "EndLine": 818
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "Assets\\SpringGUI\\Scripts\\SpringGUI\\ColorPicker\\ColorPicker.cs",
+      "Line": 819,
+      "Text": "",
+      "Context": "                            break;\r\n                        case E_PaletteMode.Brightness:\r\n                            m_nonius.localPosition = getPositionByMixedCT(Color);\r\n                            //todo \r\n                            break;\r\n                        case E_PaletteMode.Red:\r\n                            m_multiCT.SetColors(value , E_PaletteMode.Red);",
+      "StartLine": 816,
+      "EndLine": 822
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "Assets\\SpringGUI\\Scripts\\SpringGUI\\ColorPicker\\ColorPicker.cs",
+      "Line": 839,
+      "Text": "",
+      "Context": "                    switch ( PaletteMode )\r\n                    {\r\n                        case E_PaletteMode.Hue:\r\n                            //todo \r\n                            break;\r\n                        case E_PaletteMode.Saturation:\r\n                            //todo ",
+      "StartLine": 836,
+      "EndLine": 842
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "Assets\\SpringGUI\\Scripts\\SpringGUI\\ColorPicker\\ColorPicker.cs",
+      "Line": 842,
+      "Text": "",
+      "Context": "                            //todo \r\n                            break;\r\n                        case E_PaletteMode.Saturation:\r\n                            //todo \r\n                            break;\r\n                        case E_PaletteMode.Brightness:\r\n                            //todo ",
+      "StartLine": 839,
+      "EndLine": 845
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "Assets\\SpringGUI\\Scripts\\SpringGUI\\ColorPicker\\ColorPicker.cs",
+      "Line": 845,
+      "Text": "",
+      "Context": "                            //todo \r\n                            break;\r\n                        case E_PaletteMode.Brightness:\r\n                            //todo \r\n                            break;\r\n                        case E_PaletteMode.Red:\r\n                            //todo ",
+      "StartLine": 842,
+      "EndLine": 848
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "Assets\\SpringGUI\\Scripts\\SpringGUI\\ColorPicker\\ColorPicker.cs",
+      "Line": 848,
+      "Text": "",
+      "Context": "                            //todo \r\n                            break;\r\n                        case E_PaletteMode.Red:\r\n                            //todo \r\n                            break;\r\n                        case E_PaletteMode.Green:\r\n                            //todo ",
+      "StartLine": 845,
+      "EndLine": 851
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "Assets\\SpringGUI\\Scripts\\SpringGUI\\ColorPicker\\ColorPicker.cs",
+      "Line": 851,
+      "Text": "",
+      "Context": "                            //todo \r\n                            break;\r\n                        case E_PaletteMode.Green:\r\n                            //todo \r\n                            break;\r\n                        case E_PaletteMode.Blue:\r\n                            //todo ",
+      "StartLine": 848,
+      "EndLine": 854
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "Assets\\SpringGUI\\Scripts\\SpringGUI\\ColorPicker\\ColorPicker.cs",
+      "Line": 854,
+      "Text": "",
+      "Context": "                            //todo \r\n                            break;\r\n                        case E_PaletteMode.Blue:\r\n                            //todo \r\n                            break;\r\n                    }\r\n                    break;",
+      "StartLine": 851,
+      "EndLine": 857
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "Assets\\SpringGUI\\Scripts\\SpringGUI\\ColorPicker\\ColorPicker.cs",
+      "Line": 878,
+      "Text": "",
+      "Context": "                            break;\r\n                        case E_PaletteMode.Saturation:\r\n                            m_nonius.localPosition = getPositionByMixedCT(Color);\r\n                            //todo \r\n                            break;\r\n                        case E_PaletteMode.Brightness:\r\n                            m_nonius.localPosition = getPositionByMixedCT(Color);",
+      "StartLine": 875,
+      "EndLine": 881
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "Assets\\SpringGUI\\Scripts\\SpringGUI\\ColorPicker\\ColorPicker.cs",
+      "Line": 882,
+      "Text": "",
+      "Context": "                            break;\r\n                        case E_PaletteMode.Brightness:\r\n                            m_nonius.localPosition = getPositionByMixedCT(Color);\r\n                            //todo \r\n                            break;\r\n                        case E_PaletteMode.Red:\r\n                            m_nonius.localPosition = m_multiCT.GetPosition(Color , E_PaletteMode.Red);",
+      "StartLine": 879,
+      "EndLine": 885
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "Assets\\SpringGUI\\Scripts\\SpringGUI\\ColorPicker\\ColorPicker.cs",
+      "Line": 902,
+      "Text": "",
+      "Context": "                    switch ( PaletteMode )\r\n                    {\r\n                        case E_PaletteMode.Hue:\r\n                            //todo\r\n                            break;\r\n                        case E_PaletteMode.Saturation:\r\n                          ",
+      "StartLine": 899,
+      "EndLine": 905
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "Assets\\SpringGUI\\Scripts\\SpringGUI\\ColorPicker\\ColorPicker.cs",
+      "Line": 906,
+      "Text": "",
+      "Context": "                            break;\r\n                        case E_PaletteMode.Saturation:\r\n                          \r\n                            //todo \r\n                            break;\r\n                        case E_PaletteMode.Brightness:\r\n                            //todo ",
+      "StartLine": 903,
+      "EndLine": 909
+    },
+    {
+      "Id": 19,
+      "Type": "TODO",
+      "File": "Assets\\SpringGUI\\Scripts\\SpringGUI\\ColorPicker\\ColorPicker.cs",
+      "Line": 909,
+      "Text": "",
+      "Context": "                            //todo \r\n                            break;\r\n                        case E_PaletteMode.Brightness:\r\n                            //todo \r\n                            break;\r\n                        case E_PaletteMode.Red:\r\n                            //todo ",
+      "StartLine": 906,
+      "EndLine": 912
+    },
+    {
+      "Id": 20,
+      "Type": "TODO",
+      "File": "Assets\\SpringGUI\\Scripts\\SpringGUI\\ColorPicker\\ColorPicker.cs",
+      "Line": 912,
+      "Text": "",
+      "Context": "                            //todo \r\n                            break;\r\n                        case E_PaletteMode.Red:\r\n                            //todo \r\n                            break;\r\n                        case E_PaletteMode.Green:\r\n                            //todo ",
+      "StartLine": 909,
+      "EndLine": 915
+    },
+    {
+      "Id": 21,
+      "Type": "TODO",
+      "File": "Assets\\SpringGUI\\Scripts\\SpringGUI\\ColorPicker\\ColorPicker.cs",
+      "Line": 915,
+      "Text": "",
+      "Context": "                            //todo \r\n                            break;\r\n                        case E_PaletteMode.Green:\r\n                            //todo \r\n                            break;\r\n                        case E_PaletteMode.Blue:\r\n                            //todo ",
+      "StartLine": 912,
+      "EndLine": 918
+    },
+    {
+      "Id": 22,
+      "Type": "TODO",
+      "File": "Assets\\SpringGUI\\Scripts\\SpringGUI\\ColorPicker\\ColorPicker.cs",
+      "Line": 918,
+      "Text": "",
+      "Context": "                            //todo \r\n                            break;\r\n                        case E_PaletteMode.Blue:\r\n                            //todo \r\n                            break;\r\n                    }\r\n                    break;",
+      "StartLine": 915,
+      "EndLine": 921
+    },
+    {
+      "Id": 23,
+      "Type": "TODO",
+      "File": "Assets\\SpringGUI\\Scripts\\SpringGUI\\ColorPicker\\ColorPicker.cs",
+      "Line": 942,
+      "Text": "",
+      "Context": "                            break;\r\n                        case E_PaletteMode.Saturation:\r\n                            m_nonius.localPosition = getPositionByMixedCT(Color);\r\n                            //todo \r\n                            break;\r\n                        case E_PaletteMode.Brightness:\r\n                            m_nonius.localPosition = getPositionByMixedCT(Color);",
+      "StartLine": 939,
+      "EndLine": 945
+    },
+    {
+      "Id": 24,
+      "Type": "TODO",
+      "File": "Assets\\SpringGUI\\Scripts\\SpringGUI\\ColorPicker\\ColorPicker.cs",
+      "Line": 946,
+      "Text": "",
+      "Context": "                            break;\r\n                        case E_PaletteMode.Brightness:\r\n                            m_nonius.localPosition = getPositionByMixedCT(Color);\r\n                            //todo \r\n                            break;\r\n                        case E_PaletteMode.Red:\r\n                            m_nonius.localPosition = m_multiCT.GetPosition(Color , E_PaletteMode.Red);",
+      "StartLine": 943,
+      "EndLine": 949
+    },
+    {
+      "Id": 25,
+      "Type": "TODO",
+      "File": "Assets\\SpringGUI\\Scripts\\SpringGUI\\ColorPicker\\ColorPicker.cs",
+      "Line": 966,
+      "Text": "",
+      "Context": "                    switch ( PaletteMode )\r\n                    {\r\n                        case E_PaletteMode.Hue:\r\n                            //todo \r\n                            break;\r\n                        case E_PaletteMode.Saturation:\r\n                            //todo ",
+      "StartLine": 963,
+      "EndLine": 969
+    },
+    {
+      "Id": 26,
+      "Type": "TODO",
+      "File": "Assets\\SpringGUI\\Scripts\\SpringGUI\\ColorPicker\\ColorPicker.cs",
+      "Line": 969,
+      "Text": "",
+      "Context": "                            //todo \r\n                            break;\r\n                        case E_PaletteMode.Saturation:\r\n                            //todo \r\n                            break;\r\n                        case E_PaletteMode.Brightness:\r\n                            //todo ",
+      "StartLine": 966,
+      "EndLine": 972
+    },
+    {
+      "Id": 27,
+      "Type": "TODO",
+      "File": "Assets\\SpringGUI\\Scripts\\SpringGUI\\ColorPicker\\ColorPicker.cs",
+      "Line": 972,
+      "Text": "",
+      "Context": "                            //todo \r\n                            break;\r\n                        case E_PaletteMode.Brightness:\r\n                            //todo \r\n                            break;\r\n                        case E_PaletteMode.Red:\r\n                            //todo ",
+      "StartLine": 969,
+      "EndLine": 975
+    },
+    {
+      "Id": 28,
+      "Type": "TODO",
+      "File": "Assets\\SpringGUI\\Scripts\\SpringGUI\\ColorPicker\\ColorPicker.cs",
+      "Line": 975,
+      "Text": "",
+      "Context": "                            //todo \r\n                            break;\r\n                        case E_PaletteMode.Red:\r\n                            //todo \r\n                            break;\r\n                        case E_PaletteMode.Green:\r\n                            //todo ",
+      "StartLine": 972,
+      "EndLine": 978
+    },
+    {
+      "Id": 29,
+      "Type": "TODO",
+      "File": "Assets\\SpringGUI\\Scripts\\SpringGUI\\ColorPicker\\ColorPicker.cs",
+      "Line": 978,
+      "Text": "",
+      "Context": "                            //todo \r\n                            break;\r\n                        case E_PaletteMode.Green:\r\n                            //todo \r\n                            break;\r\n                        case E_PaletteMode.Blue:\r\n                            //todo ",
+      "StartLine": 975,
+      "EndLine": 981
+    },
+    {
+      "Id": 30,
+      "Type": "TODO",
+      "File": "Assets\\SpringGUI\\Scripts\\SpringGUI\\ColorPicker\\ColorPicker.cs",
+      "Line": 981,
+      "Text": "",
+      "Context": "                            //todo \r\n                            break;\r\n                        case E_PaletteMode.Blue:\r\n                            //todo \r\n                            break;\r\n                    }\r\n                    break;",
+      "StartLine": 978,
+      "EndLine": 984
+    },
+    {
+      "Id": 31,
+      "Type": "TODO",
+      "File": "Assets\\SpringGUI\\Scripts\\SpringGUI\\Data Graph\\RadarMap\\RadarBase\\RadarFactory\\RadarFactory1.cs",
+      "Line": 249,
+      "Text": "\u5982\u679C\u4F60\u60F3\u62D3\u5C55\u8BF7\u5728\u6B64\u5904\u7F16\u5199",
+      "Context": "        }\r\n    }\r\n\r\n    //todo \u5982\u679C\u4F60\u60F3\u62D3\u5C55\u8BF7\u5728\u6B64\u5904\u7F16\u5199\r\n}",
+      "StartLine": 246,
+      "EndLine": 250
+    }
+  ]
+}

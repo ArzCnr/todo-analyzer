@@ -1,0 +1,245 @@
+{
+  "Project": "davidfowl/BedrockFramework",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "samples\\ClientApplication\\DnsCachingConnectionFactory.cs",
+      "Line": 39,
+      "Text": "Lock etc",
+      "Context": "        {\r\n            if (endpoint is DnsEndPoint dnsEndPoint)\r\n            {\r\n                // TODO: Lock etc\r\n\r\n                // See if we have an IPEndPoint cached\r\n                var resolvedEndPoint = _memoryCache.Get\u003CIPEndPoint\u003E(dnsEndPoint.Host);",
+      "StartLine": 36,
+      "EndLine": 42
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "samples\\ClientApplication\\DnsCachingConnectionFactory.cs",
+      "Line": 53,
+      "Text": "Evict from the cache?",
+      "Context": "                    }\r\n                    catch (Exception)\r\n                    {\r\n                        // TODO: Evict from the cache?\r\n                    }\r\n                }\r\n",
+      "StartLine": 50,
+      "EndLine": 56
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "samples\\ClientApplication\\Program.cs",
+      "Line": 179,
+      "Text": "Missing scenarios",
+      "Context": "\r\nstatic async Task HttpClient(IServiceProvider serviceProvider)\r\n{\r\n    // TODO: Missing scenarios\r\n    // - HTTP/2 needs to set the ALPN parameters (hard)\r\n    // - Proxy support needs to know if the connection is secure\r\n",
+      "StartLine": 176,
+      "EndLine": 182
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "src\\Bedrock.Framework.Experimental\\Client\\ClientExtensions.cs",
+      "Line": 8,
+      "Text": "right now, this must be called after UseSockets",
+      "Context": "    {\r\n        public static ClientBuilder UseConnectionPooling(this ClientBuilder builder)\r\n        {\r\n            // TODO right now, this must be called after UseSockets\r\n            builder.Use(factory =\u003E new ConnectionPoolingFactory(factory));\r\n            return builder;\r\n        }",
+      "StartLine": 5,
+      "EndLine": 11
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "src\\Bedrock.Framework.Experimental\\Protocols\\Http1ResponseMessageReader.cs",
+      "Line": 53,
+      "Text": "Check",
+      "Context": "                    _httpResponseMessage.StatusCode = (HttpStatusCode)statusCode;\r\n                    var reasonPhrase = Encoding.ASCII.GetString(statusText);\r\n                    _httpResponseMessage.ReasonPhrase = reasonPhrase;\r\n                    _httpResponseMessage.Version = new Version(1, 1); // TODO: Check\r\n\r\n                    _state = State.Headers;\r\n",
+      "StartLine": 50,
+      "EndLine": 56
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "src\\Bedrock.Framework.Experimental\\Protocols\\Http2Protocol.cs",
+      "Line": 160,
+      "Text": "verify that payload is equal to the outgoing PING frame",
+      "Context": "\r\n            if (_incomingFrame.PingAck)\r\n            {\r\n                // TODO: verify that payload is equal to the outgoing PING frame\r\n                return Task.CompletedTask;\r\n            }\r\n",
+      "StartLine": 157,
+      "EndLine": 163
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "src\\Bedrock.Framework.Experimental\\Protocols\\HttpClientProtocol.cs",
+      "Line": 55,
+      "Text": "Handle upgrade",
+      "Context": "\r\n            var response = result.Message;\r\n\r\n            // TODO: Handle upgrade\r\n            if (content.Headers.ContentLength != null)\r\n            {\r\n                content.SetStream(new HttpBodyStream(_reader, new ContentLengthHttpBodyReader(response.Content.Headers.ContentLength.Value)));",
+      "StartLine": 52,
+      "EndLine": 58
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "src\\Bedrock.Framework.Experimental\\Protocols\\HttpServerProtocol.cs",
+      "Line": 34,
+      "Text": "Handle upgrade",
+      "Context": "\r\n            var request = result.Message;\r\n\r\n            // TODO: Handle upgrade\r\n            if (content.Headers.ContentLength != null)\r\n            {\r\n                content.SetStream(new HttpBodyStream(_reader, new ContentLengthHttpBodyReader(request.Content.Headers.ContentLength.Value)));",
+      "StartLine": 31,
+      "EndLine": 37
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "src\\Bedrock.Framework.Experimental\\Protocols\\Http2\\Http2FrameReader.cs",
+      "Line": 199,
+      "Text": "Extract constants",
+      "Context": "        {\r\n            switch (frame.Type)\r\n            {\r\n                // TODO: Extract constants\r\n                case Http2FrameType.DATA: // Variable 0 or 1\r\n                    return frame.DataHasPadding ? 1 : 0;\r\n                case Http2FrameType.HEADERS:",
+      "StartLine": 196,
+      "EndLine": 202
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "src\\Bedrock.Framework.Experimental\\Protocols\\Http2\\Http2PeerSettings.cs",
+      "Line": 33,
+      "Text": "Return the diff so we can react",
+      "Context": "\r\n        public uint MaxHeaderListSize { get; set; } = DefaultMaxHeaderListSize;\r\n\r\n        // TODO: Return the diff so we can react\r\n        public void Update(IList\u003CHttp2PeerSetting\u003E settings)\r\n        {\r\n            foreach (var setting in settings)",
+      "StartLine": 30,
+      "EndLine": 36
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "src\\Bedrock.Framework.Experimental\\Transports\\Pipes\\NamedPipeConnectionContext.cs",
+      "Line": 39,
+      "Text": "Abort the named pipe. Do we dispose the Stream?",
+      "Context": "\r\n        public override void Abort()\r\n        {\r\n            // TODO: Abort the named pipe. Do we dispose the Stream?\r\n            base.Abort();\r\n        }\r\n",
+      "StartLine": 36,
+      "EndLine": 42
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "src\\Bedrock.Framework.Experimental\\Transports\\Pooling\\EndPointPool.cs",
+      "Line": 55,
+      "Text": "handle context being invalid.",
+      "Context": "\r\n        public ValueTask ReturnAsync(ConnectionContext context)\r\n        {\r\n            // TODO handle context being invalid.\r\n            lock (_syncObj)\r\n            {\r\n                if (HasWaiter())",
+      "StartLine": 52,
+      "EndLine": 58
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "src\\Bedrock.Framework.Experimental\\Transports\\Pooling\\EndPointPool.cs",
+      "Line": 101,
+      "Text": "figure out how to get a connection lifetime via settings.",
+      "Context": "                return new ValueTask\u003CConnectionContext\u003E(Task.FromCanceled\u003CConnectionContext\u003E(cancellationToken));\r\n            }\r\n\r\n            // TODO figure out how to get a connection lifetime via settings.\r\n            var list = _idleConnections;\r\n            List\u003CConnectionContext\u003E _connectionsToDispose = null;\r\n            async ValueTask\u003CConnectionContext\u003E DisposeConnectionsAndReturn(List\u003CConnectionContext\u003E toDispose, ConnectionContext context)",
+      "StartLine": 98,
+      "EndLine": 104
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "src\\Bedrock.Framework.Experimental\\Transports\\Pooling\\EndPointPool.cs",
+      "Line": 135,
+      "Text": "check if the connection is expired.",
+      "Context": "                        var cachedConnection = list[list.Count - 1];\r\n                        list.RemoveAt(list.Count - 1);\r\n                        \r\n                        // TODO check if the connection is expired. \r\n                        if (!cachedConnection.ConnectionClosed.IsCancellationRequested)\r\n                        {\r\n                            if (_connectionsToDispose != null)",
+      "StartLine": 132,
+      "EndLine": 138
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "src\\Bedrock.Framework.Experimental\\Transports\\Pooling\\EndPointPool.cs",
+      "Line": 158,
+      "Text": "wrap connectionContext with a pooled version which returns to the pool.",
+      "Context": "                    {\r\n                        if (_connectionCount \u003C _maxConnectionCount)\r\n                        {\r\n                            // TODO wrap connectionContext with a pooled version which returns to the pool.\r\n                            return GetConnectionAsync(_endPoint, cancellationToken);\r\n                        }\r\n                        else",
+      "StartLine": 155,
+      "EndLine": 161
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "src\\Bedrock.Framework.Experimental\\Transports\\Pooling\\EndPointPool.cs",
+      "Line": 201,
+      "Text": "should we do anything with disposed connections?",
+      "Context": "            {\r\n                await connection.DisposeAsync();\r\n            }\r\n            // TODO should we do anything with disposed connections?\r\n        }\r\n    }\r\n}",
+      "StartLine": 198,
+      "EndLine": 204
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "src\\Bedrock.Framework.Experimental\\Protocols\\Http2\\HPack\\HPackEncoder.cs",
+      "Line": 145,
+      "Text": "use huffman encoding",
+      "Context": "\r\n            i \u002B= nameLength;\r\n\r\n            // TODO: use huffman encoding\r\n            for (var j = 0; j \u003C s.Length; j\u002B\u002B)\r\n            {\r\n                if (i \u003E= buffer.Length)",
+      "StartLine": 142,
+      "EndLine": 148
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "src\\Bedrock.Framework.Experimental\\Protocols\\Http2\\HPack\\Huffman.cs",
+      "Line": 10,
+      "Text": "this can be constructed from _decodingTable",
+      "Context": "{\r\n    internal class Huffman\r\n    {\r\n        // TODO: this can be constructed from _decodingTable\r\n        private static readonly (uint code, int bitLength)[] _encodingTable = new (uint code, int bitLength)[]\r\n        {\r\n            (0b11111111_11000000_00000000_00000000, 13),",
+      "StartLine": 7,
+      "EndLine": 13
+    },
+    {
+      "Id": 19,
+      "Type": "TODO",
+      "File": "src\\Bedrock.Framework.Experimental\\Protocols\\RabbitMQ\\Methods\\ChannelOpenOk.cs",
+      "Line": 27,
+      "Text": "trace error",
+      "Context": "            }\r\n            catch (Exception ex)\r\n            {\r\n                //TODO trace error\r\n                end = default;\r\n                return false;\r\n            }",
+      "StartLine": 24,
+      "EndLine": 30
+    },
+    {
+      "Id": 20,
+      "Type": "TODO",
+      "File": "src\\Bedrock.Framework.Experimental\\Protocols\\RabbitMQ\\Methods\\ConnectionOpenOk.cs",
+      "Line": 26,
+      "Text": "trace error",
+      "Context": "            }\r\n            catch (Exception ex)\r\n            {\r\n                //TODO trace error\r\n                end = default;\r\n                return false;\r\n            }",
+      "StartLine": 23,
+      "EndLine": 29
+    },
+    {
+      "Id": 21,
+      "Type": "TODO",
+      "File": "src\\Bedrock.Framework.Experimental\\Protocols\\RabbitMQ\\Methods\\ConnectionStart.cs",
+      "Line": 57,
+      "Text": "trace error",
+      "Context": "            }\r\n            catch(Exception ex)\r\n            {\r\n                //TODO trace error\r\n                end = default;\r\n                return false;\r\n            }           ",
+      "StartLine": 54,
+      "EndLine": 60
+    },
+    {
+      "Id": 22,
+      "Type": "TODO",
+      "File": "src\\Bedrock.Framework.Experimental\\Protocols\\RabbitMQ\\Methods\\ConnectionTune.cs",
+      "Line": 36,
+      "Text": "trace error",
+      "Context": "            }\r\n            catch (Exception ex)\r\n            {\r\n                //TODO trace error\r\n                end = default;\r\n                return false;\r\n            }",
+      "StartLine": 33,
+      "EndLine": 39
+    },
+    {
+      "Id": 23,
+      "Type": "TODO",
+      "File": "src\\Bedrock.Framework.Experimental\\Protocols\\RabbitMQ\\Methods\\QueueDeclareOk.cs",
+      "Line": 33,
+      "Text": "trace error",
+      "Context": "            }\r\n            catch (Exception ex)\r\n            {\r\n                //TODO trace error\r\n                end = default;\r\n                return false;\r\n            }",
+      "StartLine": 30,
+      "EndLine": 36
+    },
+    {
+      "Id": 24,
+      "Type": "TODO",
+      "File": "src\\Bedrock.Framework.Experimental\\Protocols\\RabbitMQ\\Methods\\QueueDeleteOk.cs",
+      "Line": 29,
+      "Text": "trace error",
+      "Context": "            }\r\n            catch (Exception ex)\r\n            {\r\n                //TODO trace error\r\n                end = default;\r\n                return false;\r\n            }",
+      "StartLine": 26,
+      "EndLine": 32
+    }
+  ]
+}

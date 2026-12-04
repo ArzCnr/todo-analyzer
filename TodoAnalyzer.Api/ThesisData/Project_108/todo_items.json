@@ -1,0 +1,125 @@
+{
+  "Project": "Snoothy/UCR",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "build\\Build.cs",
+      "Line": 155,
+      "Text": "This doesn\u0027t set all assembly versions",
+      "Context": "                .SetTargets(\u0022Rebuild\u0022)\r\n                .SetConfiguration(Configuration)\r\n                .SetVerbosity(MSBuildVerbosity.Normal)\r\n                // TODO This doesn\u0027t set all assembly versions\r\n                .SetAssemblyVersion(GitVersion.GetNormalizedAssemblyVersion())\r\n                .SetFileVersion(GitVersion.GetNormalizedFileVersion())\r\n                .SetInformationalVersion(GetFullSemanticVersion())",
+      "StartLine": 152,
+      "EndLine": 158
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "build\\Build.cs",
+      "Line": 195,
+      "Text": "keep a change log update",
+      "Context": "        .DependsOn(Versioning)\r\n        .Executes(() =\u003E\r\n        {\r\n            // TODO keep a change log update\r\n\r\n        });\r\n",
+      "StartLine": 192,
+      "EndLine": 198
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "build\\Build.cs",
+      "Line": 205,
+      "Text": "",
+      "Context": "        .DependsOn(Changelog)\r\n        .Executes(() =\u003E\r\n        {\r\n            // TODO\r\n        });\r\n\r\n    string GetCurrentVersion()",
+      "StartLine": 202,
+      "EndLine": 208
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "UCR\\Views\\MainWindow.xaml.cs",
+      "Line": 73,
+      "Text": "Deprecated, replace with property notifications",
+      "Context": "            return true;\r\n        }\r\n\r\n        // TODO Deprecated, replace with property notifications\r\n        private void ReloadProfileTree()\r\n        {\r\n            var profileTree = ProfileItem.GetProfileTree(Context.Profiles);",
+      "StartLine": 70,
+      "EndLine": 76
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "UCR\\Views\\MainWindow.xaml.cs",
+      "Line": 88,
+      "Text": "Move to dialog",
+      "Context": "            if (!GetSelectedItem(out var profileItem)) return;\r\n            if (!Context.SubscriptionsManager.ActivateProfile(profileItem.Profile))\r\n            {\r\n                // TODO Move to dialog\r\n                MessageBox.Show(\u0022The Profile could not be activated, see the log for more details\u0022, \u0022Profile failed to activate!\u0022, MessageBoxButton.OK, MessageBoxImage.Exclamation);\r\n            }\r\n        }",
+      "StartLine": 85,
+      "EndLine": 91
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "UCR\\Views\\MainWindow.xaml.cs",
+      "Line": 99,
+      "Text": "Move to dialog",
+      "Context": "            \r\n            if (!Context.SubscriptionsManager.DeactivateCurrentProfile())\r\n            {\r\n                // TODO Move to dialog\r\n                MessageBox.Show(\u0022The active Profile could not be deactivated, see the log for more details\u0022, \u0022Profile failed to deactivate!\u0022, MessageBoxButton.OK, MessageBoxImage.Exclamation);\r\n            }\r\n        }",
+      "StartLine": 96,
+      "EndLine": 102
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "UCR.Core\\Managers\\ProfilesManager.cs",
+      "Line": 57,
+      "Text": "Fix Configuration Guid and referenced DeviceBinding Guids",
+      "Context": "                _profiles.Add(newProfile);\r\n            }\r\n\r\n            // TODO Fix Configuration Guid and referenced DeviceBinding Guids\r\n            //newProfile.InputDeviceConfigurations.ForEach(configuration =\u003E configuration.Guid = Guid.NewGuid());\r\n            //newProfile.OutputDeviceConfigurations.ForEach(configuration =\u003E configuration.Guid = Guid.NewGuid());\r\n",
+      "StartLine": 54,
+      "EndLine": 60
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "UCR\\Utilities\\Commands\\MyCommands.cs",
+      "Line": 7,
+      "Text": "Refactor",
+      "Context": "\r\nnamespace HidWizards.UCR.Utilities.Commands\r\n{\r\n    // TODO Refactor\r\n    public static class MyCommands\r\n    {\r\n        private static readonly ICommand appCloseCmd = new ApplicationCloseCommand();",
+      "StartLine": 4,
+      "EndLine": 10
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "UCR\\Views\\Controls\\DeviceBindingControl.xaml.cs",
+      "Line": 38,
+      "Text": "Error logging",
+      "Context": "\r\n        private void UserControl_Loaded(object sender, RoutedEventArgs e)\r\n        {\r\n            if (DeviceBinding == null) return; // TODO Error logging\r\n            ReloadGui();\r\n            HasLoaded = true;\r\n        }",
+      "StartLine": 35,
+      "EndLine": 41
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "UCR.Core\\Utilities\\AxisHelpers\\AntiDeadZoneHelper.cs",
+      "Line": 62,
+      "Text": "Negative values can go up to -32777 (9 over), can this be improved?",
+      "Context": "            var adjustedValue = _antiDeadzoneStart \u002B (wideVal * _scaleFactor);\r\n            var newValue = (int) Math.Round(adjustedValue * sign);\r\n            \r\n            // TODO: Negative values can go up to -32777 (9 over), can this be improved?\r\n            if (newValue \u003C Constants.AxisMinValue) newValue = Constants.AxisMinValue;   \r\n            return (short) newValue;\r\n        }",
+      "StartLine": 59,
+      "EndLine": 65
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "UCR.Core\\Utilities\\AxisHelpers\\CircularDeadZoneHelper.cs",
+      "Line": 19,
+      "Text": "CHECK FOR NEG",
+      "Context": "        {\r\n            get =\u003E _percentage;\r\n            set\r\n            //TODO CHECK FOR NEG\r\n            {\r\n                _percentage = value;\r\n                PrecalculateValues();",
+      "StartLine": 16,
+      "EndLine": 22
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "UCR.Core\\Utilities\\AxisHelpers\\DeadZoneHelper.cs",
+      "Line": 65,
+      "Text": "Negative values can go up to -32777 (9 over), can this be improved?",
+      "Context": "            var sign = Math.Sign(value);\r\n            var adjustedValue = (wideVal - _deadzoneCutoff) * _scaleFactor;\r\n            var newValue = (int) Math.Round(adjustedValue * sign);\r\n            if (newValue \u003C -32768) newValue = -32768;   // ToDo: Negative values can go up to -32777 (9 over), can this be improved?\r\n            //Debug.WriteLine($\u0022Pre-DZ: {value}, Post-DZ: {newValue}, Cutoff: {_deadzoneCutoff}\u0022);\r\n            return (short) newValue;\r\n        }",
+      "StartLine": 62,
+      "EndLine": 68
+    }
+  ]
+}

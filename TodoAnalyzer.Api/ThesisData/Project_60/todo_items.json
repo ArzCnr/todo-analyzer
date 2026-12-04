@@ -1,0 +1,535 @@
+{
+  "Project": "CollaboratingPlatypus/PetaPoco",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "PetaPoco\\Database.cs",
+      "Line": 582,
+      "Text": "Not in IDatabase interface: \u0060OnException(Exception)\u0060, to allow GridReader\u0027s DI impl to accept IDatabase (IAsyncReader is able to correctly use the interface for it\u0027s IOC because it doesn\u0027t require the OnException))",
+      "Context": "\r\n        #region Exception Reporting and Logging\r\n\r\n        // TODO: Not in IDatabase interface: \u0060OnException(Exception)\u0060, to allow GridReader\u0027s DI impl to accept IDatabase (IAsyncReader is able to correctly use the interface for it\u0027s IOC because it doesn\u0027t require the OnException))\r\n\r\n        /// \u003Csummary\u003E\r\n        /// Called if an exception is thrown during a database operation, and invokes the \u003Csee cref=\u0022IDatabase.ExceptionThrown\u0022/\u003E event.",
+      "StartLine": 579,
+      "EndLine": 585
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "PetaPoco\\Database.cs",
+      "Line": 1754,
+      "Text": "Some, but not all operation methods use \u0060String.IsNullOrEmpty/IsNullOrWhiteSpace\u0060 for string param checks. Most only do null check. Shouldn\u0027t all string params check for empty value, in addition to null check?",
+      "Context": "\r\n        #endregion\r\n\r\n        // TODO: Some, but not all operation methods use \u0060String.IsNullOrEmpty/IsNullOrWhiteSpace\u0060 for string param checks. Most only do null check. Shouldn\u0027t all string params check for empty value, in addition to null check?\r\n\r\n        #region Single, SingleAsync\r\n",
+      "StartLine": 1751,
+      "EndLine": 1757
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "PetaPoco\\Database.cs",
+      "Line": 1929,
+      "Text": "Inconsistent use of \u0060ArgumentNullException\u0060 vs \u0060ArgumentException\u0060 for null/empty string params (find all)",
+      "Context": "        /// \u003Cexception cref=\u0022ArgumentNullException\u0022\u003E\u003Cparamref name=\u0022tableName\u0022/\u003E or \u003Cparamref name=\u0022poco\u0022/\u003E is null or empty.\u003C/exception\u003E\r\n        public object Insert(string tableName, object poco)\r\n        {\r\n            // TODO: Inconsistent use of \u0060ArgumentNullException\u0060 vs \u0060ArgumentException\u0060 for null/empty string params (find all)\r\n            if (string.IsNullOrEmpty(tableName))\r\n                throw new ArgumentNullException(nameof(tableName));\r\n",
+      "StartLine": 1926,
+      "EndLine": 1932
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "PetaPoco\\Database.cs",
+      "Line": 2820,
+      "Text": "Inconsistent exception types for same params. Save(string,string,object) throws: first 2 types (2 lines) from IsNew, last 3 types (1 line) from Insert and Update. \u0060primaryKeyName\u0060 overlaps with 2 different exception types.",
+      "Context": "            Save(pd.TableInfo.TableName, pd.TableInfo.PrimaryKey, poco);\r\n        }\r\n\r\n        // TODO: Inconsistent exception types for same params. Save(string,string,object) throws: first 2 types (2 lines) from IsNew, last 3 types (1 line) from Insert and Update. \u0060primaryKeyName\u0060 overlaps with 2 different exception types.\r\n\r\n        /// \u003Cinheritdoc/\u003E\r\n        /// \u003Cexception cref=\u0022ArgumentException\u0022\u003E\u003Cparamref name=\u0022primaryKeyName\u0022/\u003E is null or empty.\u003C/exception\u003E",
+      "StartLine": 2817,
+      "EndLine": 2823
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "PetaPoco\\IAsyncReader.cs",
+      "Line": 26,
+      "Text": "Missing overload: \u0060Task\u003Cbool\u003E ReadAsync(CancellationToken)\u0060",
+      "Context": "        /// \u003C/returns\u003E\r\n        Task\u003Cbool\u003E ReadAsync();\r\n\r\n        // TODO: Missing overload: \u0060Task\u003Cbool\u003E ReadAsync(CancellationToken)\u0060\r\n    }\r\n}",
+      "StartLine": 23,
+      "EndLine": 28
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "PetaPoco\\IDatabase.cs",
+      "Line": 144,
+      "Text": "Missing: \u0060event EventHandler\u003CDbConnectionEventArgs\u003E ConnectionOpening\u0060",
+      "Context": "        /// \u003C/summary\u003E\r\n        event EventHandler\u003CDbCommandEventArgs\u003E CommandExecuted;\r\n\r\n        // TODO: Missing: \u0060event EventHandler\u003CDbConnectionEventArgs\u003E ConnectionOpening\u0060\r\n\r\n        /// \u003Csummary\u003E\r\n        /// Occurs when a database connection has been opened.",
+      "StartLine": 141,
+      "EndLine": 147
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "PetaPoco\\IQuery.cs",
+      "Line": 512,
+      "Text": "Missing overload: \u0060bool IQuery.Exists\u003CT\u003E(Sql)\u0060",
+      "Context": "        /// langword=\u0022false\u0022/\u003E.\u003C/returns\u003E\r\n        bool Exists\u003CT\u003E(object pocoOrPrimaryKeyValue);\r\n\r\n        // TODO: Missing overload: \u0060bool IQuery.Exists\u003CT\u003E(Sql)\u0060\r\n\r\n        /// \u003Csummary\u003E\r\n        /// Determines whether a record exists that matches the conditions defined by the specified query.",
+      "StartLine": 509,
+      "EndLine": 515
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "PetaPoco\\Core\\DatabaseProvider.cs",
+      "Line": 104,
+      "Text": "Possible incorrect type name used when throwing ArgumentException?",
+      "Context": "                    break;\r\n            }\r\n\r\n            // TODO: Possible incorrect type name used when throwing ArgumentException?\r\n            if (ft == null)\r\n                throw new ArgumentException($\u0022Could not load the {GetType().Name} DbProviderFactory.\u0022);\r\n",
+      "StartLine": 101,
+      "EndLine": 107
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "PetaPoco\\Core\\GridReader.cs",
+      "Line": 79,
+      "Text": "Incorrect object name used when throwing ObjectDisposedException; should be \u0060nameof(_reader)\u0060",
+      "Context": "        /// \u003Cexception cref=\u0022InvalidOperationException\u0022\u003EResult records are consumed in the incorrect order, or more than once.\u003C/exception\u003E\r\n        private IEnumerable\u003CT\u003E SinglePocoFromIDataReader\u003CT\u003E(int index)\r\n        {\r\n            // TODO: Incorrect object name used when throwing ObjectDisposedException; should be \u0060nameof(_reader)\u0060\r\n            if (_reader == null)\r\n                throw new ObjectDisposedException(GetType().FullName, \u0022The data reader has been disposed\u0022);\r\n            if (_consumed)",
+      "StartLine": 76,
+      "EndLine": 82
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "PetaPoco\\Core\\GridReader.cs",
+      "Line": 137,
+      "Text": "Incorrect object name used when throwing ObjectDisposedException; should be \u0060nameof(_reader)\u0060",
+      "Context": "        /// \u003Cexception cref=\u0022InvalidOperationException\u0022\u003EResult records are consumed in the incorrect order, or more than once.\u003C/exception\u003E\r\n        private IEnumerable\u003CT\u003E MultiPocoFromIDataReader\u003CT\u003E(int index, Type[] types, object transformer)\r\n        {\r\n            // TODO: Incorrect object name used when throwing ObjectDisposedException; should be \u0060nameof(_reader)\u0060\r\n            if (_reader == null)\r\n                throw new ObjectDisposedException(GetType().FullName, \u0022The data reader has been disposed\u0022);\r\n            if (_consumed)",
+      "StartLine": 134,
+      "EndLine": 140
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "PetaPoco\\Core\\MultiPocoFactory.cs",
+      "Line": 64,
+      "Text": "InvalidOperationException using \u0060types[i]\u0060 in exception string; should probably be \u0060types[i].Name\u0060",
+      "Context": "                        handled = true;\r\n                    }\r\n\r\n                    // TODO: InvalidOperationException using \u0060types[i]\u0060 in exception string; should probably be \u0060types[i].Name\u0060\r\n                    if (!handled)\r\n                        throw new InvalidOperationException(string.Format(\u0022Can\u0027t auto join {0}\u0022, types[i]));\r\n                }",
+      "StartLine": 61,
+      "EndLine": 67
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "PetaPoco\\Core\\MultiPocoFactory.cs",
+      "Line": 103,
+      "Text": "InvalidOperationException using \u0060typeThis, typeNext\u0060 in exception string; should probably be \u0060typeThis.Name, typeNext.Name\u0060",
+      "Context": "                usedColumns.Add(fieldName, true);\r\n            }\r\n\r\n            // TODO: InvalidOperationException using \u0060typeThis, typeNext\u0060 in exception string; should probably be \u0060typeThis.Name, typeNext.Name\u0060\r\n            throw new InvalidOperationException(string.Format(\u0022Couldn\u0027t find split point between {0} and {1}\u0022, typeThis, typeNext));\r\n        }\r\n",
+      "StartLine": 100,
+      "EndLine": 106
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "PetaPoco\\Core\\PocoData.cs",
+      "Line": 209,
+      "Text": "No null check for converter?",
+      "Context": "\r\n                        // Get the converter\r\n                        Func\u003Cobject, object\u003E converter = mapper.GetFromDbConverter((PropertyInfo)null, srcType);\r\n                        // TODO: No null check for converter?\r\n\r\n                        // if (ForceDateTimesToUtc \u0026\u0026 converter == null \u0026\u0026 srcType == typeof(DateTime))\r\n                        //     converter = delegate(object src) { return new DateTime(((DateTime)src).Ticks, DateTimeKind.Utc); };",
+      "StartLine": 206,
+      "EndLine": 212
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "PetaPoco\\Providers\\FirebirdDatabaseProvider.cs",
+      "Line": 13,
+      "Text": "Rename class: FirebirdDatabaseProvider",
+      "Context": "\r\nnamespace PetaPoco.Providers\r\n{\r\n    // TODO: Rename class: FirebirdDatabaseProvider\r\n\r\n    /// \u003Csummary\u003E\r\n    /// Provides an implementation of \u003Csee cref=\u0022DatabaseProvider\u0022/\u003E for Firebird databases.",
+      "StartLine": 10,
+      "EndLine": 16
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "PetaPoco\\Providers\\MariaDBDatabaseProvider.cs",
+      "Line": 7,
+      "Text": "Rename class: MariaDBDatabaseProvider",
+      "Context": "\r\nnamespace PetaPoco.Providers\r\n{\r\n    // TODO: Rename class: MariaDBDatabaseProvider\r\n\r\n    /// \u003Csummary\u003E\r\n    /// Provides an implementation of \u003Csee cref=\u0022DatabaseProvider\u0022/\u003E for MariaDB databases.",
+      "StartLine": 4,
+      "EndLine": 10
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "PetaPoco\\Providers\\MSAccessDatabaseProvider.cs",
+      "Line": 13,
+      "Text": "Rename class: MSAccessDatabaseProvider",
+      "Context": "\r\nnamespace PetaPoco.Providers\r\n{\r\n    // TODO: Rename class: MSAccessDatabaseProvider\r\n\r\n    /// \u003Csummary\u003E\r\n    /// Provides an implementation of \u003Csee cref=\u0022DatabaseProvider\u0022/\u003E for Microsoft Access databases.",
+      "StartLine": 10,
+      "EndLine": 16
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "PetaPoco\\Providers\\PostgresDatabaseProvider.cs",
+      "Line": 11,
+      "Text": "Rename class: PostgresDatabaseProvider",
+      "Context": "\r\nnamespace PetaPoco.Providers\r\n{\r\n    // TODO: Rename class: PostgresDatabaseProvider\r\n\r\n    /// \u003Csummary\u003E\r\n    /// Provides an implementation of \u003Csee cref=\u0022DatabaseProvider\u0022/\u003E for PostgreSQL databases.",
+      "StartLine": 8,
+      "EndLine": 14
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "PetaPoco\\Providers\\SqlServerCeDatabaseProviders.cs",
+      "Line": 11,
+      "Text": "Rename class: SqlServerCeDatabaseProvider",
+      "Context": "\r\nnamespace PetaPoco.Providers\r\n{\r\n    // TODO: Rename class: SqlServerCeDatabaseProvider\r\n\r\n    /// \u003Csummary\u003E\r\n    /// Provides an implementation of \u003Csee cref=\u0022DatabaseProvider\u0022/\u003E for Microsoft SQL Server Compact Edition databases.",
+      "StartLine": 8,
+      "EndLine": 14
+    },
+    {
+      "Id": 19,
+      "Type": "TODO",
+      "File": "PetaPoco\\Providers\\SqlServerMSDataDatabaseProvider.cs",
+      "Line": 6,
+      "Text": "Rename class: SqlServerMSDataDatabaseProvider",
+      "Context": "\r\nnamespace PetaPoco.Providers\r\n{\r\n    // TODO: Rename class: SqlServerMSDataDatabaseProvider\r\n\r\n    /// \u003Csummary\u003E\r\n    /// Provides an implementation of \u003Csee cref=\u0022DatabaseProvider\u0022/\u003E for Microsoft SQL Server databases.",
+      "StartLine": 3,
+      "EndLine": 9
+    },
+    {
+      "Id": 20,
+      "Type": "TODO",
+      "File": "PetaPoco\\Utilities\\PagingHelper.cs",
+      "Line": 98,
+      "Text": "add String.IsNullOrWhiteSpace() check for sql param",
+      "Context": "        /// \u003Cinheritdoc/\u003E\r\n        public bool SplitSQL(string sql, out SQLParts parts)\r\n        {\r\n            // TODO: add String.IsNullOrWhiteSpace() check for sql param\r\n            // TODO: initialize parts in this method\r\n            parts.Sql = sql;\r\n            parts.SqlSelectRemoved = null;",
+      "StartLine": 95,
+      "EndLine": 101
+    },
+    {
+      "Id": 21,
+      "Type": "TODO",
+      "File": "PetaPoco\\Utilities\\PagingHelper.cs",
+      "Line": 99,
+      "Text": "initialize parts in this method",
+      "Context": "        public bool SplitSQL(string sql, out SQLParts parts)\r\n        {\r\n            // TODO: add String.IsNullOrWhiteSpace() check for sql param\r\n            // TODO: initialize parts in this method\r\n            parts.Sql = sql;\r\n            parts.SqlSelectRemoved = null;\r\n            parts.SqlCount = sql;",
+      "StartLine": 96,
+      "EndLine": 102
+    },
+    {
+      "Id": 22,
+      "Type": "TODO",
+      "File": "PetaPoco\\Utilities\\ParametersHelper.cs",
+      "Line": 67,
+      "Text": "Use same collection type for srcArgs and destArgs (\u0060object[]\u0060 vs \u0060List\u003Cobject\u003E\u0060)",
+      "Context": "        /// parameter.\u003C/exception\u003E\r\n        public static string ProcessQueryParams(string sql, object[] srcArgs, List\u003Cobject\u003E destArgs)\r\n        {\r\n            // TODO: Use same collection type for srcArgs and destArgs (\u0060object[]\u0060 vs \u0060List\u003Cobject\u003E\u0060)\r\n            return ParamPrefixRegex.Replace(sql, m =\u003E\r\n            {\r\n                string param = m.Value.Substring(1);",
+      "StartLine": 64,
+      "EndLine": 70
+    },
+    {
+      "Id": 23,
+      "Type": "TODO",
+      "File": "PetaPoco\\Utilities\\ParametersHelper.cs",
+      "Line": 173,
+      "Text": "Include second param \u0060paramName: nameof(args)\u0060 in thrown ArgumentException",
+      "Context": "                else\r\n                {\r\n                    var type = arg.GetType();\r\n                    // TODO: Include second param \u0060paramName: nameof(args)\u0060 in thrown ArgumentException\r\n                    if (type.IsValueType || type == typeof(string))\r\n                        throw new ArgumentException($\u0022Value type or string passed as stored procedure argument: {arg}\u0022);\r\n                    var readableProps = type.GetProperties().Where(p =\u003E p.CanRead);",
+      "StartLine": 170,
+      "EndLine": 176
+    },
+    {
+      "Id": 24,
+      "Type": "TODO",
+      "File": "PetaPoco.Tests.Integration\\Databases\\DatabaseTests.cs",
+      "Line": 15,
+      "Text": "Move to base class, combine with other test data",
+      "Context": "{\r\n    public abstract class DatabaseTests : BaseDbContext\r\n    {\r\n        // TODO: Move to base class, combine with other test data\r\n        #region Test Data\r\n\r\n        private readonly Note _note = new Note",
+      "StartLine": 12,
+      "EndLine": 18
+    },
+    {
+      "Id": 25,
+      "Type": "TODO",
+      "File": "PetaPoco.Tests.Integration\\Databases\\DeleteTests.cs",
+      "Line": 11,
+      "Text": "Move to base class, combine with other test data",
+      "Context": "{\r\n    public abstract class DeleteTests : BaseDbContext\r\n    {\r\n        // TODO: Move to base class, combine with other test data\r\n        #region Test Data\r\n\r\n        private Note _note = new Note",
+      "StartLine": 8,
+      "EndLine": 14
+    },
+    {
+      "Id": 26,
+      "Type": "TODO",
+      "File": "PetaPoco.Tests.Integration\\Databases\\DeleteTests.cs",
+      "Line": 57,
+      "Text": "Test with/without \u0022WHERE\u0022 keyword in sql string produce identical statements",
+      "Context": "        {\r\n        }\r\n\r\n        // TODO: Test with/without \u0022WHERE\u0022 keyword in sql string produce identical statements\r\n\r\n        [Fact]\r\n        public virtual void Delete_GivenPoco_ShouldDeletePoco()",
+      "StartLine": 54,
+      "EndLine": 60
+    },
+    {
+      "Id": 27,
+      "Type": "TODO",
+      "File": "PetaPoco.Tests.Integration\\Databases\\DeleteTests.cs",
+      "Line": 70,
+      "Text": "assert Delete returns 1",
+      "Context": "            DB.Insert(_orderLine);\r\n            DB.Insert(_note);\r\n\r\n            // TODO: assert Delete returns 1\r\n            // Act\r\n            DB.Delete(_orderLine);\r\n            DB.Delete(_order);",
+      "StartLine": 67,
+      "EndLine": 73
+    },
+    {
+      "Id": 28,
+      "Type": "TODO",
+      "File": "PetaPoco.Tests.Integration\\Databases\\DeleteTests.cs",
+      "Line": 184,
+      "Text": "assert DeleteAsync returns 1",
+      "Context": "            await DB.InsertAsync(_orderLine);\r\n            await DB.InsertAsync(_note);\r\n\r\n            // TODO: assert DeleteAsync returns 1\r\n            // Act\r\n            await DB.DeleteAsync(_orderLine);\r\n            await DB.DeleteAsync(_order);",
+      "StartLine": 181,
+      "EndLine": 187
+    },
+    {
+      "Id": 29,
+      "Type": "TODO",
+      "File": "PetaPoco.Tests.Integration\\Databases\\ExecuteTests.cs",
+      "Line": 12,
+      "Text": "Make this a protected accessor from the base test class",
+      "Context": "{\r\n    public abstract class ExecuteTests : BaseDbContext\r\n    {\r\n        // TODO: Make this a protected accessor from the base test class\r\n        private readonly PocoData _pd;\r\n\r\n        protected ExecuteTests(TestProvider provider)",
+      "StartLine": 9,
+      "EndLine": 15
+    },
+    {
+      "Id": 30,
+      "Type": "TODO",
+      "File": "PetaPoco.Tests.Integration\\Databases\\InsertTests.cs",
+      "Line": 11,
+      "Text": "Move to base class, combine with other test data",
+      "Context": "{\r\n    public abstract class InsertTests : BaseDbContext\r\n    {\r\n        // TODO: Move to base class, combine with other test data\r\n        #region Test Data\r\n\r\n        private readonly Note _note = new Note",
+      "StartLine": 8,
+      "EndLine": 14
+    },
+    {
+      "Id": 31,
+      "Type": "TODO",
+      "File": "PetaPoco.Tests.Integration\\Databases\\QueryLinqTests.cs",
+      "Line": 7,
+      "Text": "Use specific exception types when asserting thrown exceptions",
+      "Context": "using Shouldly;\r\nusing Xunit;\r\n\r\n// TODO: Use specific exception types when asserting thrown exceptions\r\n\r\nnamespace PetaPoco.Tests.Integration\r\n{",
+      "StartLine": 4,
+      "EndLine": 10
+    },
+    {
+      "Id": 32,
+      "Type": "TODO",
+      "File": "PetaPoco.Tests.Integration\\Databases\\QueryLinqTests.cs",
+      "Line": 13,
+      "Text": "Move to base class, combine with other test data",
+      "Context": "{\r\n    public abstract class QueryLinqTests : BaseDbContext\r\n    {\r\n        // TODO: Move to base class, combine with other test data\r\n        #region Test Data\r\n\r\n        private readonly Order _order = new Order",
+      "StartLine": 10,
+      "EndLine": 16
+    },
+    {
+      "Id": 33,
+      "Type": "TODO",
+      "File": "PetaPoco.Tests.Integration\\Databases\\QueryLinqTests.cs",
+      "Line": 60,
+      "Text": "Add tests for other apis with/without filter keyword in string (WHERE)",
+      "Context": "            Should.Throw\u003CException\u003E(() =\u003E DB.Single\u003CPerson\u003E(Guid.NewGuid()));\r\n        }\r\n\r\n        // TODO: Add tests for other apis with/without filter keyword in string (WHERE)\r\n        // TODO: Check throw conditions for Single/SingleAsync, SingleOrDefault/SingleOrDefaultAsync, Exists/ExistsAsync, First/FirstAsync, FirstOrDefault/FirstOrDefaultAsync (doc comments were incorrect on a couple)\r\n\r\n        [Fact]",
+      "StartLine": 57,
+      "EndLine": 63
+    },
+    {
+      "Id": 34,
+      "Type": "TODO",
+      "File": "PetaPoco.Tests.Integration\\Databases\\QueryLinqTests.cs",
+      "Line": 61,
+      "Text": "Check throw conditions for Single/SingleAsync, SingleOrDefault/SingleOrDefaultAsync, Exists/ExistsAsync, First/FirstAsync, FirstOrDefault/FirstOrDefaultAsync (doc comments were incorrect on a couple)",
+      "Context": "        }\r\n\r\n        // TODO: Add tests for other apis with/without filter keyword in string (WHERE)\r\n        // TODO: Check throw conditions for Single/SingleAsync, SingleOrDefault/SingleOrDefaultAsync, Exists/ExistsAsync, First/FirstAsync, FirstOrDefault/FirstOrDefaultAsync (doc comments were incorrect on a couple)\r\n\r\n        [Fact]\r\n        public virtual void Single_GivenSqlStringMatchingOneRecord_ShouldReturnPoco()",
+      "StartLine": 58,
+      "EndLine": 64
+    },
+    {
+      "Id": 35,
+      "Type": "FIXME",
+      "File": "PetaPoco.Tests.Integration\\Databases\\QueryTests.cs",
+      "Line": 23,
+      "Text": "create AddPeopleAsync for async tests; AddPeople uses synchronous api",
+      "Context": "\r\n        #region Test Helpers\r\n\r\n        // FIXME: create AddPeopleAsync for async tests; AddPeople uses synchronous api\r\n        protected void AddPeople(int petasToAdd, int sallysToAdd)\r\n        {\r\n            var c = petasToAdd \u003E sallysToAdd ? petasToAdd : sallysToAdd;",
+      "StartLine": 20,
+      "EndLine": 26
+    },
+    {
+      "Id": 36,
+      "Type": "FIXME",
+      "File": "PetaPoco.Tests.Integration\\Databases\\QueryTests.cs",
+      "Line": 53,
+      "Text": "create AddOrdersAsync for async tests; AddOrders uses synchronous api",
+      "Context": "            }\r\n        }\r\n\r\n        // FIXME: create AddOrdersAsync for async tests; AddOrders uses synchronous api\r\n        protected void AddOrders(int ordersToAdd)\r\n        {\r\n            var orderStatuses = Enum.GetValues(typeof(OrderStatus)).Cast\u003Cint\u003E().ToArray();",
+      "StartLine": 50,
+      "EndLine": 56
+    },
+    {
+      "Id": 37,
+      "Type": "TODO",
+      "File": "PetaPoco.Tests.Integration\\Databases\\QueryTests.cs",
+      "Line": 171,
+      "Text": "Are we testing extraneous escape characters? ie: [[FullName]], \u0060\u0060FullName\u0060\u0060, etc.",
+      "Context": "            page.Items.All(p =\u003E p.Name.StartsWith(\u0022Peta\u0022)).ShouldBeTrue();\r\n        }\r\n\r\n        // TODO: Are we testing extraneous escape characters? ie: [[FullName]], \u0060\u0060FullName\u0060\u0060, etc.\r\n\r\n        [Fact]\r\n        [Trait(\u0022Issue\u0022, \u0022#268\u0022)]",
+      "StartLine": 168,
+      "EndLine": 174
+    },
+    {
+      "Id": 38,
+      "Type": "TODO",
+      "File": "PetaPoco.Tests.Integration\\Databases\\QueryTests.cs",
+      "Line": 190,
+      "Text": "Async version of Page_ForPocoGivenSqlStringWithEscapedOrderByColumn_ShouldReturnValidPocoCollection",
+      "Context": "            page.TotalPages.ShouldBe(4);\r\n        }\r\n\r\n        // TODO: Async version of Page_ForPocoGivenSqlStringWithEscapedOrderByColumn_ShouldReturnValidPocoCollection\r\n\r\n        [Fact]\r\n        [Trait(\u0022DBFeature\u0022, \u0022Paging\u0022)]",
+      "StartLine": 187,
+      "EndLine": 193
+    },
+    {
+      "Id": 39,
+      "Type": "TODO",
+      "File": "PetaPoco.Tests.Integration\\Databases\\QueryTests.cs",
+      "Line": 301,
+      "Text": "More elegant way to handle these provider-specific cases (find on page \u0022Provider.GetType\u0022 for all instances)",
+      "Context": "            var pd = PocoData.ForType(typeof(Order), DB.DefaultMapper);\r\n            var sql = $\u0022WHERE {DB.Provider.EscapeSqlIdentifier(pd.Columns.Values.First(c =\u003E c.PropertyInfo.Name == \u0022Status\u0022).ColumnName)} = @Status AND @NullableProperty IS NULL\u0022;\r\n\r\n            // TODO: More elegant way to handle these provider-specific cases (find on page \u0022Provider.GetType\u0022 for all instances)\r\n            if (DB.Provider.GetType() == typeof(PostgreSQLDatabaseProvider))\r\n                sql = sql.Replace(\u0022@NullableProperty\u0022, \u0022CAST(@NullableProperty AS CHAR)\u0022);\r\n            else if (DB.Provider.GetType() == typeof(SqlServerCEDatabaseProviders))",
+      "StartLine": 298,
+      "EndLine": 304
+    },
+    {
+      "Id": 40,
+      "Type": "TODO",
+      "File": "PetaPoco.Tests.Integration\\Databases\\UpdateTests.cs",
+      "Line": 13,
+      "Text": "Move to base class, combine with other test data",
+      "Context": "{\r\n    public abstract class UpdateTests : BaseDbContext\r\n    {\r\n        // TODO: Move to base class, combine with other test data\r\n        #region Test Data\r\n\r\n        private Order _order = new Order",
+      "StartLine": 10,
+      "EndLine": 16
+    },
+    {
+      "Id": 41,
+      "Type": "FIXME",
+      "File": "PetaPoco.Tests.Integration\\Databases\\FirebirdTests\\FirebirdQueryTests.cs",
+      "Line": 114,
+      "Text": "Firebird does not support multiple statements in a single command? Any solution without resorting to stored procedures or execute blocks?",
+      "Context": "            order.Person.Age.ShouldBe(18);\r\n        }\r\n\r\n        // FIXME: Firebird does not support multiple statements in a single command? Any solution without resorting to stored procedures or execute blocks?\r\n        [Fact(Skip = \u0022Limited support for QueryMultiple by provider due to need for multiple statements in a single command.\u0022)]\r\n        public override void QueryMultiple_ForMultiResultsSetWithSinglePoco_ShouldReturnValidPocoCollection()\r\n        {",
+      "StartLine": 111,
+      "EndLine": 117
+    },
+    {
+      "Id": 42,
+      "Type": "FIXME",
+      "File": "PetaPoco.Tests.Integration\\Databases\\FirebirdTests\\FirebirdQueryTests.cs",
+      "Line": 149,
+      "Text": "Firebird does not support multiple statements in a single command? Any solution without resorting to stored procedures or execute blocks?",
+      "Context": "            order.Person.Age.ShouldBe(18);\r\n        }\r\n\r\n        // FIXME: Firebird does not support multiple statements in a single command? Any solution without resorting to stored procedures or execute blocks?\r\n        [Fact(Skip = \u0022Limited support for QueryMultiple by provider due to need for multiple statements in a single command.\u0022)]\r\n        public override void QueryMultiple_ForMultiResultsSetWithMultiPoco_ShouldReturnValidPocoCollection()\r\n        {",
+      "StartLine": 146,
+      "EndLine": 152
+    },
+    {
+      "Id": 43,
+      "Type": "TODO",
+      "File": "PetaPoco.Tests.Integration\\Databases\\MSAccessTests\\MSAccessQueryTests.cs",
+      "Line": 40,
+      "Text": "Async version of Page_ForPocoGivenSqlStringWithEscapedOrderByColumn_ShouldReturnValidPocoCollection",
+      "Context": "        [Fact(Skip = \u0022Paging not supported by provider.\u0022)]\r\n        public override async Task PageAsync_ForPocoGivenSqlWithOrderByParameterPageItemAndPerPage_ShouldReturnValidPocoCollection() =\u003E await Task.CompletedTask;\r\n\r\n        // TODO: Async version of Page_ForPocoGivenSqlStringWithEscapedOrderByColumn_ShouldReturnValidPocoCollection\r\n\r\n        [Fact]\r\n        public override void Query_ForMultiPocoWithWildcard_ShouldReturnValidPocoCollectionAfterColumnAdded()",
+      "StartLine": 37,
+      "EndLine": 43
+    },
+    {
+      "Id": 44,
+      "Type": "FIXME",
+      "File": "PetaPoco.Tests.Integration\\Databases\\MSAccessTests\\MSAccessQueryTests.cs",
+      "Line": 201,
+      "Text": "Shouldly.ShouldAssertException : result.Count should be 1 but was 0",
+      "Context": "            person.Age.ShouldBe(18);\r\n        }\r\n\r\n        // FIXME: Shouldly.ShouldAssertException : result.Count should be 1 but was 0\r\n        [Fact(Skip = \u0022Limited support for QueryMultiple by provider due to need for multiple statements in a single command.\u0022)]\r\n        public override void QueryMultiple_ForSingleResultsSetWithMultiPoco_ShouldReturnValidPocoCollection()\r\n        {",
+      "StartLine": 198,
+      "EndLine": 204
+    },
+    {
+      "Id": 45,
+      "Type": "FIXME",
+      "File": "PetaPoco.Tests.Integration\\Databases\\MSAccessTests\\MSAccessQueryTests.cs",
+      "Line": 255,
+      "Text": "System.Data.OleDb.OleDbException : Characters found after end of SQL statement.",
+      "Context": "            order.JoinablePerson.Age.ShouldBe(18);\r\n        }\r\n\r\n        // FIXME: System.Data.OleDb.OleDbException : Characters found after end of SQL statement.\r\n        [Fact(Skip = \u0022Limited support for QueryMultiple by provider due to need for multiple statements in a single command.\u0022)]\r\n        public override void QueryMultiple_ForMultiResultsSetWithSinglePoco_ShouldReturnValidPocoCollection()\r\n        {",
+      "StartLine": 252,
+      "EndLine": 258
+    },
+    {
+      "Id": 46,
+      "Type": "FIXME",
+      "File": "PetaPoco.Tests.Integration\\Databases\\MSAccessTests\\MSAccessQueryTests.cs",
+      "Line": 298,
+      "Text": "System.Data.OleDb.OleDbException : Characters found after end of SQL statement.",
+      "Context": "            order.Person.Age.ShouldBe(18);\r\n        }\r\n\r\n        // FIXME: System.Data.OleDb.OleDbException : Characters found after end of SQL statement.\r\n        [Fact(Skip = \u0022Limited support for QueryMultiple by provider due to need for multiple statements in a single command.\u0022)]\r\n        public override void QueryMultiple_ForMultiResultsSetWithMultiPoco_ShouldReturnValidPocoCollection()\r\n        {",
+      "StartLine": 295,
+      "EndLine": 301
+    },
+    {
+      "Id": 47,
+      "Type": "TODO",
+      "File": "PetaPoco.Tests.Integration\\Databases\\PostgresTests\\PostgresInsertTests.cs",
+      "Line": 16,
+      "Text": "Issue still open since 2016: https://github.com/CollaboratingPlatypus/PetaPoco/issues/318",
+      "Context": "        {\r\n        }\r\n\r\n        // TODO: Issue still open since 2016: https://github.com/CollaboratingPlatypus/PetaPoco/issues/318\r\n        [Fact]\r\n        [Trait(\u0022Issue\u0022, \u0022#318\u0022)]\r\n        public void Insert_GivenPocoWithJsonTypes_ShouldBeValid()",
+      "StartLine": 13,
+      "EndLine": 19
+    },
+    {
+      "Id": 48,
+      "Type": "TODO",
+      "File": "PetaPoco.Tests.Integration\\Databases\\PostgresTests\\PostgresUpdateTests.cs",
+      "Line": 16,
+      "Text": "Issue still open since 2016: https://github.com/CollaboratingPlatypus/PetaPoco/issues/318",
+      "Context": "        {\r\n        }\r\n\r\n        // TODO: Issue still open since 2016: https://github.com/CollaboratingPlatypus/PetaPoco/issues/318\r\n        [Fact]\r\n        [Trait(\u0022Issue\u0022, \u0022#318\u0022)]\r\n        public void Update_GivenPocoWithJsonTypes_ShouldBeValid()",
+      "StartLine": 13,
+      "EndLine": 19
+    },
+    {
+      "Id": 49,
+      "Type": "TODO",
+      "File": "PetaPoco.Tests.Integration\\Databases\\SqlServerCeTests\\SqlServerCeQueryTests.cs",
+      "Line": 16,
+      "Text": "Maybe move Query_ForEnumWithUnderlyingType_ShouldConvertValues to Base class",
+      "Context": "        {\r\n        }\r\n\r\n        // TODO: Maybe move Query_ForEnumWithUnderlyingType_ShouldConvertValues to Base class\r\n        [Fact]\r\n        public virtual void Query_ForEnumWithUnderlyingType_ShouldConvertValues()\r\n        {",
+      "StartLine": 13,
+      "EndLine": 19
+    },
+    {
+      "Id": 50,
+      "Type": "TODO",
+      "File": "PetaPoco.Tests.Integration\\Databases\\SqlServerCeTests\\SqlServerCeQueryTests.cs",
+      "Line": 33,
+      "Text": "Maybe move Query_ForNullableTypes_ShouldConvertValues to Base class",
+      "Context": "            }\r\n        }\r\n\r\n        // TODO: Maybe move Query_ForNullableTypes_ShouldConvertValues to Base class\r\n        [Fact]\r\n        public virtual void Query_ForNullableTypes_ShouldConvertValues()\r\n        {",
+      "StartLine": 30,
+      "EndLine": 36
+    },
+    {
+      "Id": 51,
+      "Type": "TODO",
+      "File": "PetaPoco.Tests.Integration\\Databases\\SqlServerTests\\SqlServerQueryTests.cs",
+      "Line": 19,
+      "Text": "Check dbms support and usage for SET/WITH/DECLARE keywords, possibly move to base or other derived classes",
+      "Context": "        {\r\n        }\r\n\r\n        // TODO: Check dbms support and usage for SET/WITH/DECLARE keywords, possibly move to base or other derived classes\r\n        [Fact]\r\n        [Trait(\u0022Issue\u0022, \u0022#250\u0022)]\r\n        [Trait(\u0022Issue\u0022, \u0022#251\u0022)]",
+      "StartLine": 16,
+      "EndLine": 22
+    },
+    {
+      "Id": 52,
+      "Type": "TODO",
+      "File": "PetaPoco.Tests.Integration\\Databases\\SqlServerTests\\SqlServerQueryTests.cs",
+      "Line": 43,
+      "Text": "Check dbms support and usage for SET/WITH/DECLARE keywords, possibly move to base or other derived classes",
+      "Context": "            });\r\n        }\r\n\r\n        // TODO: Check dbms support and usage for SET/WITH/DECLARE keywords, possibly move to base or other derived classes\r\n        [Fact]\r\n        [Trait(\u0022Issue\u0022, \u0022#250\u0022)]\r\n        [Trait(\u0022Issue\u0022, \u0022#251\u0022)]",
+      "StartLine": 40,
+      "EndLine": 46
+    },
+    {
+      "Id": 53,
+      "Type": "TODO",
+      "File": "PetaPoco.Tests.Integration\\Databases\\SqlServerTests\\SqlServerQueryTests.cs",
+      "Line": 67,
+      "Text": "Check dbms support and usage for SET/WITH/DECLARE keywords, possibly move to base or other derived classes",
+      "Context": "            });\r\n        }\r\n\r\n        // TODO: Check dbms support and usage for SET/WITH/DECLARE keywords, possibly move to base or other derived classes\r\n        [Fact]\r\n        [Trait(\u0022Issue\u0022, \u0022#250\u0022)]\r\n        [Trait(\u0022Issue\u0022, \u0022#251\u0022)]",
+      "StartLine": 64,
+      "EndLine": 70
+    }
+  ]
+}

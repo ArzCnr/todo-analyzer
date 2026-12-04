@@ -1,0 +1,455 @@
+{
+  "Project": "dotnet/MobileBlazorBindings",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "src\\BlinForms.Framework\\RootForm.cs",
+      "Line": 18,
+      "Text": "Need to think about whether this method is needed. There\u0027s no component for this element, so when",
+      "Context": "        public Control Control =\u003E this;\r\n        public object TargetElement =\u003E this;\r\n\r\n        // TODO: Need to think about whether this method is needed. There\u0027s no component for this element, so when\r\n        // would this get called?\r\n        public void ApplyAttribute(ulong attributeEventHandlerId, string attributeName, object attributeValue, string attributeEventUpdatesAttributeName)\r\n        {",
+      "StartLine": 15,
+      "EndLine": 21
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "src\\ComponentWrapperGenerator\\ComponentWrapperGenerator.cs",
+      "Line": 201,
+      "Text": "This is temporary; should be possible to add support later",
+      "Context": "        private static readonly List\u003CType\u003E DisallowedComponentPropertyTypes = new List\u003CType\u003E\r\n        {\r\n            typeof(Brush),\r\n            typeof(Button.ButtonContentLayout), // TODO: This is temporary; should be possible to add support later\r\n            typeof(ColumnDefinitionCollection),\r\n            typeof(ControlTemplate),\r\n            typeof(DataTemplate),",
+      "StartLine": 198,
+      "EndLine": 204
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "src\\ComponentWrapperGenerator\\ComponentWrapperGenerator.cs",
+      "Line": 206,
+      "Text": "This is temporary; should be possible to add support later",
+      "Context": "            typeof(ControlTemplate),\r\n            typeof(DataTemplate),\r\n            typeof(Element),\r\n            // typeof(Maui.Font), // TODO: This is temporary; should be possible to add support later\r\n            typeof(FormattedString),\r\n            typeof(Microsoft.Maui.Controls.Shapes.Geometry),\r\n            typeof(GradientStopCollection),",
+      "StartLine": 203,
+      "EndLine": 209
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "src\\ComponentWrapperGenerator\\ComponentWrapperGenerator.cs",
+      "Line": 219,
+      "Text": "This is temporary; should be possible to add support later",
+      "Context": "            typeof(ShellContent),\r\n            typeof(ShellItem),\r\n            typeof(ShellSection),\r\n            typeof(Style), // TODO: This is temporary; should be possible to add support later\r\n            typeof(IVisual),\r\n            typeof(View),\r\n            typeof(IView),",
+      "StartLine": 216,
+      "EndLine": 222
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "src\\ComponentWrapperGenerator\\ComponentWrapperGenerator.cs",
+      "Line": 391,
+      "Text": "Error?",
+      "Context": "            }\r\n            else\r\n            {\r\n                // TODO: Error?\r\n                Console.WriteLine($\u0022WARNING: Couldn\u0027t generate attribute render for {prop.DeclaringType.Name}.{prop.Name}\u0022);\r\n            }\r\n",
+      "StartLine": 388,
+      "EndLine": 394
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "src\\ComponentWrapperGenerator\\ComponentWrapperGenerator.cs",
+      "Line": 590,
+      "Text": "Error?",
+      "Context": "            }\r\n            else\r\n            {\r\n                // TODO: Error?\r\n                Console.WriteLine($\u0022WARNING: Couldn\u0027t generate property set for {prop.DeclaringType.Name}.{prop.Name}\u0022);\r\n            }\r\n",
+      "StartLine": 587,
+      "EndLine": 593
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "src\\Microsoft.MobileBlazorBindings.Core\\NativeComponentAdapter.cs",
+      "Line": 72,
+      "Text": "See whether siblingIndex is needed here",
+      "Context": "                        ApplySetAttribute(ref referenceFrames.Array[edit.ReferenceFrameIndex]);\r\n                        break;\r\n                    case RenderTreeEditType.RemoveAttribute:\r\n                        // TODO: See whether siblingIndex is needed here\r\n                        ApplyRemoveAttribute(edit.RemovedAttributeName);\r\n                        break;\r\n                    case RenderTreeEditType.UpdateText:",
+      "StartLine": 69,
+      "EndLine": 75
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "src\\Microsoft.MobileBlazorBindings.Core\\NativeComponentAdapter.cs",
+      "Line": 90,
+      "Text": "Need to implement this. For now it seems safe to ignore.",
+      "Context": "                        }\r\n                    case RenderTreeEditType.StepIn:\r\n                        {\r\n                            // TODO: Need to implement this. For now it seems safe to ignore.\r\n                            break;\r\n                        }\r\n                    case RenderTreeEditType.StepOut:",
+      "StartLine": 87,
+      "EndLine": 93
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "src\\Microsoft.MobileBlazorBindings.Core\\NativeComponentAdapter.cs",
+      "Line": 95,
+      "Text": "Need to implement this. For now it seems safe to ignore.",
+      "Context": "                        }\r\n                    case RenderTreeEditType.StepOut:\r\n                        {\r\n                            // TODO: Need to implement this. For now it seems safe to ignore.\r\n                            break;\r\n                        }\r\n                    case RenderTreeEditType.UpdateMarkup:",
+      "StartLine": 92,
+      "EndLine": 98
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "src\\Microsoft.MobileBlazorBindings.Core\\NativeComponentAdapter.cs",
+      "Line": 313,
+      "Text": "Consider in the future calling a new API to check if the elementHandler represents a native UI component:",
+      "Context": "        /// \u003C/summary\u003E\r\n        private void AddElementAsChildElement()\r\n        {\r\n            // TODO: Consider in the future calling a new API to check if the elementHandler represents a native UI component:\r\n            // if (Renderer.ElementManager.IsNativeElement(elementHandler)) { add to UI tree }\r\n            // else { do something with non-native element, e.g. notify parent to handle it }\r\n",
+      "StartLine": 310,
+      "EndLine": 316
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "src\\Microsoft.MobileBlazorBindings.Hosting\\BlazorHybridJSRuntime.cs",
+      "Line": 12,
+      "Text": "This used to be internal. Is it OK to be public now?",
+      "Context": "\r\nnamespace Microsoft.MobileBlazorBindings.Hosting\r\n{\r\n    // TODO: This used to be internal. Is it OK to be public now?\r\n    public class BlazorHybridJSRuntime : JSRuntime\r\n    {\r\n        private WebViewIPC _ipc;",
+      "StartLine": 9,
+      "EndLine": 15
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "src\\Microsoft.MobileBlazorBindings.Hosting\\BlazorHybridNavigationManager.cs",
+      "Line": 10,
+      "Text": "This used to be internal. Is it OK to be public now?",
+      "Context": "\r\nnamespace Microsoft.MobileBlazorBindings.Hosting\r\n{\r\n    // TODO: This used to be internal. Is it OK to be public now?\r\n    public class BlazorHybridNavigationManager : NavigationManager\r\n    {\r\n        private const string InteropPrefix = \u0022Blazor._internal.navigationManager.\u0022;",
+      "StartLine": 7,
+      "EndLine": 13
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "src\\Microsoft.MobileBlazorBindings.Hosting\\BlazorHybridRenderer.cs",
+      "Line": 95,
+      "Text": "Log duplicated batch ack.",
+      "Context": "\r\n            if (!_unacknowledgedRenderBatches.TryPeek(out var nextUnacknowledgedBatch) || incomingBatchId \u003C nextUnacknowledgedBatch.BatchId)\r\n            {\r\n                // TODO: Log duplicated batch ack.\r\n                return Task.CompletedTask;\r\n            }\r\n            else",
+      "StartLine": 92,
+      "EndLine": 98
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "src\\Microsoft.MobileBlazorBindings.Hosting\\BlazorHybridRenderer.cs",
+      "Line": 246,
+      "Text": "use delegate instead of reflection for more performance.",
+      "Context": "                var renderBatchWriter = Activator.CreateInstance(_writer, new object[] { memoryStream, false });\r\n                using (renderBatchWriter as IDisposable)\r\n                {\r\n                    // TODO: use delegate instead of reflection for more performance.\r\n                    _writeMethod.Invoke(renderBatchWriter, new object[] { batch });\r\n                }\r\n",
+      "StartLine": 243,
+      "EndLine": 249
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "src\\Microsoft.MobileBlazorBindings.Hosting\\WebViewIPC.cs",
+      "Line": 40,
+      "Text": "Need to figure out if this is needed",
+      "Context": "                }));\r\n            }\r\n#pragma warning disable CA1031 // Do not catch general exception types\r\n            // TODO: Need to figure out if this is needed\r\n            catch (Exception ex)\r\n#pragma warning restore CA1031 // Do not catch general exception types\r\n            {",
+      "StartLine": 37,
+      "EndLine": 43
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "src\\Microsoft.MobileBlazorBindings.Hosting\\WebViewIPC.cs",
+      "Line": 85,
+      "Text": "Change blazor.desktop.js to use a dedicated IPC call for these calls, not JS interop.",
+      "Context": "                // As a temporary hack, intercept blazor.desktop.js\u0027s JS interop calls for event notifications,\r\n                // and direct them to our own instance. This is to avoid needing a static BlazorHybridRenderer.Instance.\r\n                // Similar temporary hack for navigation notifications\r\n                // TODO: Change blazor.desktop.js to use a dedicated IPC call for these calls, not JS interop.\r\n\r\n                // !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!\r\n                // !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!",
+      "StartLine": 82,
+      "EndLine": 88
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "src\\Microsoft.MobileBlazorBindings.Hosting\\WebViewIPC.cs",
+      "Line": 91,
+      "Text": "TODO TODO: This is the wrong assembly name. Change to final name. Matches the code in Boot.Desktop.ts !!!!!!!!",
+      "Context": "                // !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!\r\n                // !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!\r\n                // !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!\r\n                // TODO TODO TODO: This is the wrong assembly name. Change to final name. Matches the code in Boot.Desktop.ts !!!!!!!!\r\n                // !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!\r\n                // !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!\r\n                // !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!",
+      "StartLine": 88,
+      "EndLine": 94
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "src\\Microsoft.MobileBlazorBindings.WebView.Android\\WebKitWebViewRenderer.cs",
+      "Line": 183,
+      "Text": "This API is internal so it can\u0027t be called. Is it needed? (There\u0027s no Designer here anyway.)",
+      "Context": "                webView.SetWebChromeClient(_webChromeClient);\r\n\r\n\r\n                // TODO: This API is internal so it can\u0027t be called. Is it needed? (There\u0027s no Designer here anyway.)\r\n                //if (Context.IsDesignerContext())\r\n                //{\r\n                //\tSetNativeControl(webView);",
+      "StartLine": 180,
+      "EndLine": 186
+    },
+    {
+      "Id": 19,
+      "Type": "TODO",
+      "File": "src\\Microsoft.MobileBlazorBindings.WebView.Android\\WebKitWebViewRenderer.cs",
+      "Line": 193,
+      "Text": "Eventually remove this",
+      "Context": "                webView.Settings.JavaScriptEnabled = true;\r\n                webView.Settings.DomStorageEnabled = true;\r\n\r\n                // TODO: Eventually remove this\r\n                AWebView.SetWebContentsDebuggingEnabled(true);\r\n\r\n                _postMessageJSInterface = new PostMessageJavaScriptInterface(PostMessageFromJS);",
+      "StartLine": 190,
+      "EndLine": 196
+    },
+    {
+      "Id": 20,
+      "Type": "TODO",
+      "File": "src\\Microsoft.MobileBlazorBindings.WindowsForms\\BlazorWebView.cs",
+      "Line": 207,
+      "Text": "Report errors",
+      "Context": "\r\n            if (_initOnParentSet)\r\n            {\r\n                // TODO: Report errors\r\n                RerenderAction = () =\u003E\r\n                {\r\n                    _ = Render(builder =\u003E",
+      "StartLine": 204,
+      "EndLine": 210
+    },
+    {
+      "Id": 21,
+      "Type": "TODO",
+      "File": "src\\Microsoft.MobileBlazorBindings.WindowsForms\\BlazorWebView.cs",
+      "Line": 335,
+      "Text": "This isn\u0027t the right way to trigger the init, because it wouldn\u0027t happen naturally if consuming",
+      "Context": "            return Uri.UnescapeDataString(uri.AbsolutePath[1..]);\r\n        }\r\n\r\n        // TODO: This isn\u0027t the right way to trigger the init, because it wouldn\u0027t happen naturally if consuming\r\n        // BlazorWebView directly from Xamarin Forms XAML. It only works from MBB.\r\n        public async Task InitAsync()\r\n        {",
+      "StartLine": 332,
+      "EndLine": 338
+    },
+    {
+      "Id": 22,
+      "Type": "TODO",
+      "File": "src\\Microsoft.MobileBlazorBindings.WindowsForms\\BlazorWebView.cs",
+      "Line": 355,
+      "Text": "This is also not the right way to trigger a render, as you wouldn\u0027t be able to call this if consuming",
+      "Context": "            _blazorHybridRenderer = new BlazorHybridRenderer(_ipc, scopeServiceProvider, loggerFactory, _jsRuntime, _dispatcher, ErrorHandler, RootComponentElementSelector);\r\n        }\r\n\r\n        // TODO: This is also not the right way to trigger a render, as you wouldn\u0027t be able to call this if consuming\r\n        // BlazorWebView directly from Xamarin Forms XAML. It only works from MBB.\r\n        public async Task Render(RenderFragment fragment)\r\n        {",
+      "StartLine": 352,
+      "EndLine": 358
+    },
+    {
+      "Id": 23,
+      "Type": "TODO",
+      "File": "src\\Microsoft.MobileBlazorBindings.WindowsForms\\BlazorWebView.cs",
+      "Line": 439,
+      "Text": "There isn\u0027t a standard disposal pattern for WPF controls. So how/when do we do the disposal?",
+      "Context": "            };\r\n        }\r\n\r\n        // TODO: There isn\u0027t a standard disposal pattern for WPF controls. So how/when do we do the disposal?\r\n        //public void Dispose()\r\n        //{\r\n        //    Dispose(true);",
+      "StartLine": 436,
+      "EndLine": 442
+    },
+    {
+      "Id": 24,
+      "Type": "TODO",
+      "File": "src\\Microsoft.MobileBlazorBindings.WPF\\BlazorWebView.cs",
+      "Line": 56,
+      "Text": "How to handle this?",
+      "Context": "\r\n        private static void OnComponentTypeChanged(DependencyObject d, DependencyPropertyChangedEventArgs e)\r\n        {\r\n            // TODO: How to handle this?\r\n        }\r\n\r\n        public BlazorWebView() : this(WPFDispatcher.Instance, initOnParentSet: true)",
+      "StartLine": 53,
+      "EndLine": 59
+    },
+    {
+      "Id": 25,
+      "Type": "TODO",
+      "File": "src\\Microsoft.MobileBlazorBindings.WPF\\BlazorWebView.cs",
+      "Line": 227,
+      "Text": "Report errors",
+      "Context": "\r\n            if (_initOnParentSet)\r\n            {\r\n                // TODO: Report errors\r\n                RerenderAction = () =\u003E\r\n                {\r\n                    _ = Render(builder =\u003E",
+      "StartLine": 224,
+      "EndLine": 230
+    },
+    {
+      "Id": 26,
+      "Type": "TODO",
+      "File": "src\\Microsoft.MobileBlazorBindings.WPF\\BlazorWebView.cs",
+      "Line": 355,
+      "Text": "This isn\u0027t the right way to trigger the init, because it wouldn\u0027t happen naturally if consuming",
+      "Context": "            return Uri.UnescapeDataString(uri.AbsolutePath[1..]);\r\n        }\r\n\r\n        // TODO: This isn\u0027t the right way to trigger the init, because it wouldn\u0027t happen naturally if consuming\r\n        // BlazorWebView directly from Xamarin Forms XAML. It only works from MBB.\r\n        public async Task InitAsync()\r\n        {",
+      "StartLine": 352,
+      "EndLine": 358
+    },
+    {
+      "Id": 27,
+      "Type": "TODO",
+      "File": "src\\Microsoft.MobileBlazorBindings.WPF\\BlazorWebView.cs",
+      "Line": 375,
+      "Text": "This is also not the right way to trigger a render, as you wouldn\u0027t be able to call this if consuming",
+      "Context": "            _blazorHybridRenderer = new BlazorHybridRenderer(_ipc, scopeServiceProvider, loggerFactory, _jsRuntime, _dispatcher, ErrorHandler, RootComponentElementSelector);\r\n        }\r\n\r\n        // TODO: This is also not the right way to trigger a render, as you wouldn\u0027t be able to call this if consuming\r\n        // BlazorWebView directly from Xamarin Forms XAML. It only works from MBB.\r\n#pragma warning disable CS1998 // Async method lacks \u0027await\u0027 operators and will run synchronously; this method is supposed to be async but the await\u0027ed call below isn\u0027t working right now (see comment below)\r\n        public async Task Render(RenderFragment fragment)",
+      "StartLine": 372,
+      "EndLine": 378
+    },
+    {
+      "Id": 28,
+      "Type": "TODO",
+      "File": "src\\Microsoft.MobileBlazorBindings.WPF\\BlazorWebView.cs",
+      "Line": 390,
+      "Text": "For some reason calling Render using Dispatcher.InvokeAsync() doesn\u0027t work. The render fragment never gets called",
+      "Context": "                return;\r\n            }\r\n\r\n            // TODO: For some reason calling Render using Dispatcher.InvokeAsync() doesn\u0027t work. The render fragment never gets called\r\n            capturedRender.RootRenderHandle.Render(fragment ?? EmptyRenderFragment);\r\n            //await capturedRender.Dispatcher.InvokeAsync(() =\u003E capturedRender.RootRenderHandle.Render(fragment ?? EmptyRenderFragment)).ConfigureAwait(false);\r\n        }",
+      "StartLine": 387,
+      "EndLine": 393
+    },
+    {
+      "Id": 29,
+      "Type": "TODO",
+      "File": "src\\Microsoft.MobileBlazorBindings.WPF\\BlazorWebView.cs",
+      "Line": 463,
+      "Text": "There isn\u0027t a standard disposal pattern for WPF controls. So how/when do we do the disposal?",
+      "Context": "            };\r\n        }\r\n\r\n        // TODO: There isn\u0027t a standard disposal pattern for WPF controls. So how/when do we do the disposal?\r\n        //public void Dispose()\r\n        //{\r\n        //    Dispose(true);",
+      "StartLine": 460,
+      "EndLine": 466
+    },
+    {
+      "Id": 30,
+      "Type": "TODO",
+      "File": "samples\\MobileBlazorBindingsWeather\\MobileBlazorBindingsWeather\\WeatherService.cs",
+      "Line": 16,
+      "Text": "Get this from an actual weather service!",
+      "Context": "        {\r\n            var rand = (new Random(_temperature).NextDouble() * 2d) - 1d; // rand = [-1.0, 1.0)\r\n\r\n            // TODO: Get this from an actual weather service!\r\n            return new WeatherReport(_temperature,\r\n                new[]\r\n                {",
+      "StartLine": 13,
+      "EndLine": 19
+    },
+    {
+      "Id": 31,
+      "Type": "TODO",
+      "File": "src\\Microsoft.MobileBlazorBindings\\Elements\\FlyoutPage.cs",
+      "Line": 22,
+      "Text": "This feels a bit hacky. This is really a property of the child control, but here we are defining",
+      "Context": "        {\r\n            builder.OpenComponent\u003CFlyoutFlyoutPage\u003E(0);\r\n            builder.AddAttribute(0, nameof(FlyoutFlyoutPage.ChildContent), Flyout);\r\n            // TODO: This feels a bit hacky. This is really a property of the child control, but here we are defining\r\n            // it on the container control and applying it to the child. What about other such properties?\r\n            builder.AddAttribute(1, \u0022Title\u0022, FlyoutTitle);\r\n            builder.CloseComponent();",
+      "StartLine": 19,
+      "EndLine": 25
+    },
+    {
+      "Id": 32,
+      "Type": "TODO",
+      "File": "src\\Microsoft.MobileBlazorBindings\\Elements\\ModalContainer.cs",
+      "Line": 36,
+      "Text": "Probably need to eventually have this contain various metadata (e.g. Modal vs. NonModal, animated, etc.)",
+      "Context": "\r\n            if (__ShowDialog)\r\n            {\r\n                // TODO: Probably need to eventually have this contain various metadata (e.g. Modal vs. NonModal, animated, etc.)\r\n                builder.AddAttribute(nameof(__ShowDialog), __ShowDialog);\r\n\r\n                // Set this so that the child content dialog will render.",
+      "StartLine": 33,
+      "EndLine": 39
+    },
+    {
+      "Id": 33,
+      "Type": "TODO",
+      "File": "src\\Microsoft.MobileBlazorBindings\\Elements\\ShellFlyoutHeader.cs",
+      "Line": 9,
+      "Text": "The base class for this type isn\u0027t quite right. It should be something more like View, because that\u0027s",
+      "Context": "\r\nnamespace Microsoft.MobileBlazorBindings.Elements\r\n{\r\n    // TODO: The base class for this type isn\u0027t quite right. It should be something more like View, because that\u0027s\r\n    // what Shell.FlyoutHeader requires. But View doesn\u0027t have a public ctor and isn\u0027t useful on its own, so\r\n    // ContentView is used, which has a settable Content property.\r\n#pragma warning disable CA1812 // Internal class that is apparently never instantiated; this class is instantiated generically",
+      "StartLine": 6,
+      "EndLine": 12
+    },
+    {
+      "Id": 34,
+      "Type": "TODO",
+      "File": "src\\Microsoft.MobileBlazorBindings\\Elements\\StyleSheet.cs",
+      "Line": 23,
+      "Text": "Consider adding properties for using the full set of StyleSheet factories:",
+      "Context": "        [Parameter] public string Resource { get; set; }\r\n        [Parameter] public string Text { get; set; }\r\n\r\n        // TODO: Consider adding properties for using the full set of StyleSheet factories:\r\n        // - OBSOLETE: public static StyleSheet FromAssemblyResource(Assembly assembly, string resourceId, IXmlLineInfo lineInfo = null);\r\n        // - public static StyleSheet FromResource(string resourcePath, Assembly assembly, IXmlLineInfo lineInfo = null);\r\n        // - public static StyleSheet FromString(string stylesheet);",
+      "StartLine": 20,
+      "EndLine": 26
+    },
+    {
+      "Id": 35,
+      "Type": "TODO",
+      "File": "src\\Microsoft.MobileBlazorBindings\\ShellNavigation\\ShellNavigationManager.cs",
+      "Line": 30,
+      "Text": "This route matching could be better. Can we use the ASPNEt version?",
+      "Context": "            FindRoutes();\r\n        }\r\n\r\n        //TODO This route matching could be better. Can we use the ASPNEt version?\r\n        private void FindRoutes()\r\n        {\r\n            var assembly = MC.Application.Current.GetType().Assembly;",
+      "StartLine": 27,
+      "EndLine": 33
+    },
+    {
+      "Id": 36,
+      "Type": "TODO",
+      "File": "src\\Microsoft.MobileBlazorBindings\\ShellNavigation\\ShellNavigationManager.cs",
+      "Line": 34,
+      "Text": "Could this be more efficient if it only looked for classes that are razor components? Or maybe thats an extra step that would slow things down. Profiler required.",
+      "Context": "        private void FindRoutes()\r\n        {\r\n            var assembly = MC.Application.Current.GetType().Assembly;\r\n            var pages = assembly.GetTypes().Where(x =\u003E x.GetCustomAttributes\u003CRouteAttribute\u003E().Any());//TODO: Could this be more efficient if it only looked for classes that are razor components? Or maybe thats an extra step that would slow things down. Profiler required.\r\n            foreach (var page in pages)\r\n            {\r\n                //Find each @page on a page. There can be multiple.",
+      "StartLine": 31,
+      "EndLine": 37
+    },
+    {
+      "Id": 37,
+      "Type": "TODO",
+      "File": "src\\Microsoft.MobileBlazorBindings.DualScreen\\Elements\\TwoPaneViewPane1.cs",
+      "Line": 15,
+      "Text": "This is not quite right, but it works for now. The TwoPaneView\u0027s Pane1 and Pane2 should",
+      "Context": "    {\r\n        static TwoPaneViewPane1()\r\n        {\r\n            // TODO: This is not quite right, but it works for now. The TwoPaneView\u0027s Pane1 and Pane2 should\r\n            // be placeholder controls and use ParentChildManager to set their children as the values of the\r\n            // Pane1 and Pane2 properties of the Xamarin.Forms control. Right now there is an XF.ContentView\r\n            // that is always instantiated and set as the Pane1 and Pane2 properties, and then their children",
+      "StartLine": 12,
+      "EndLine": 18
+    },
+    {
+      "Id": 38,
+      "Type": "TODO",
+      "File": "src\\Microsoft.MobileBlazorBindings.Hosting\\SharedSource\\RenderBatchWriter.cs",
+      "Line": 12,
+      "Text": "We should consider *not* having this type of infrastructure in the .Server",
+      "Context": "\r\nnamespace Microsoft.AspNetCore.Components.Server.Circuits\r\n{\r\n    // TODO: We should consider *not* having this type of infrastructure in the .Server\r\n    // project, but instead in some new project called .Remote or similar, since it\r\n    // would also be used in Desktop and possibly WebWorker cases.\r\n",
+      "StartLine": 9,
+      "EndLine": 15
+    },
+    {
+      "Id": 39,
+      "Type": "TODO",
+      "File": "src\\Microsoft.MobileBlazorBindings.Hosting\\SharedSource\\RenderBatchWriter.cs",
+      "Line": 134,
+      "Text": "Change this to write as a short, saving 2 bytes per frame",
+      "Context": "\r\n        private void Write(in RenderTreeFrame frame)\r\n        {\r\n            // TODO: Change this to write as a short, saving 2 bytes per frame\r\n            _binaryWriter.Write((int)frame.FrameType);\r\n\r\n            // We want each frame to take up the same number of bytes, so that the",
+      "StartLine": 131,
+      "EndLine": 137
+    },
+    {
+      "Id": 40,
+      "Type": "TODO",
+      "File": "src\\Microsoft.MobileBlazorBindings.WebView\\Elements\\BlazorWebView.cs",
+      "Line": 76,
+      "Text": "Report errors",
+      "Context": "\r\n            if (_initOnParentSet)\r\n            {\r\n                // TODO: Report errors\r\n                RerenderAction = () =\u003E\r\n                {\r\n                    _ = Render(builder =\u003E",
+      "StartLine": 73,
+      "EndLine": 79
+    },
+    {
+      "Id": 41,
+      "Type": "TODO",
+      "File": "src\\Microsoft.MobileBlazorBindings.WebView\\Elements\\BlazorWebView.cs",
+      "Line": 228,
+      "Text": "This isn\u0027t the right way to trigger the init, because it wouldn\u0027t happen naturally if consuming",
+      "Context": "            return Uri.UnescapeDataString(uri.AbsolutePath.Substring(1));\r\n        }\r\n\r\n        // TODO: This isn\u0027t the right way to trigger the init, because it wouldn\u0027t happen naturally if consuming\r\n        // BlazorWebView directly from Xamarin Forms XAML. It only works from MBB.\r\n        public async Task InitAsync()\r\n        {",
+      "StartLine": 225,
+      "EndLine": 231
+    },
+    {
+      "Id": 42,
+      "Type": "TODO",
+      "File": "src\\Microsoft.MobileBlazorBindings.WebView\\Elements\\BlazorWebView.cs",
+      "Line": 248,
+      "Text": "This is also not the right way to trigger a render, as you wouldn\u0027t be able to call this if consuming",
+      "Context": "            _blazorHybridRenderer = new BlazorHybridRenderer(_ipc, scopeServiceProvider, loggerFactory, _jsRuntime, _dispatcher, ErrorHandler, RootComponentElementSelector);\r\n        }\r\n\r\n        // TODO: This is also not the right way to trigger a render, as you wouldn\u0027t be able to call this if consuming\r\n        // BlazorWebView directly from Xamarin Forms XAML. It only works from MBB.\r\n        public async Task Render(RenderFragment fragment)\r\n        {",
+      "StartLine": 245,
+      "EndLine": 251
+    },
+    {
+      "Id": 43,
+      "Type": "TODO",
+      "File": "src\\Microsoft.MobileBlazorBindings\\Elements\\Handlers\\ModalContainerHandler.cs",
+      "Line": 84,
+      "Text": "This could probably be implemented at some point, but it isn\u0027t needed right now.",
+      "Context": "\r\n        public void RemoveChild(MC.Element child)\r\n        {\r\n            // TODO: This could probably be implemented at some point, but it isn\u0027t needed right now.\r\n        }\r\n\r\n        public bool IsParented()",
+      "StartLine": 81,
+      "EndLine": 87
+    },
+    {
+      "Id": 44,
+      "Type": "TODO",
+      "File": "src\\Microsoft.MobileBlazorBindings\\Elements\\Handlers\\ShellFlyoutHeaderHandler.cs",
+      "Line": 43,
+      "Text": "This could probably be implemented at some point, but it isn\u0027t needed right now",
+      "Context": "\r\n        public void RemoveChild(MC.Element child)\r\n        {\r\n            // TODO: This could probably be implemented at some point, but it isn\u0027t needed right now\r\n            throw new NotImplementedException();\r\n        }\r\n",
+      "StartLine": 40,
+      "EndLine": 46
+    },
+    {
+      "Id": 45,
+      "Type": "TODO",
+      "File": "src\\Microsoft.MobileBlazorBindings\\Elements\\Handlers\\StyleSheetHandler.cs",
+      "Line": 70,
+      "Text": "Add logic to ensure same resource isn\u0027t added multiple times",
+      "Context": "        {\r\n            if (_parentVisualElement != null)\r\n            {\r\n                // TODO: Add logic to ensure same resource isn\u0027t added multiple times\r\n                if (Resource != null)\r\n                {\r\n                    if (Assembly == null)",
+      "StartLine": 67,
+      "EndLine": 73
+    }
+  ]
+}

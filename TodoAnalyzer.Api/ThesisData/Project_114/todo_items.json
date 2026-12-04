@@ -1,0 +1,195 @@
+{
+  "Project": "indigo621/kerbal-mod-manager",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "AutoUpdate\\Main.cs",
+      "Line": 148,
+      "Text": "It would be really lovely (and safer!) to use the native system",
+      "Context": "        {\r\n            if (!IsOnWindows)\r\n            {\r\n                // TODO: It would be really lovely (and safer!) to use the native system\r\n                // call here: http://docs.go-mono.com/index.aspx?link=M:Mono.Unix.Native.Syscall.chmod\r\n\r\n                string command = string.Format(\u0022\u002Bx \\\u0022{0}\\\u0022\u0022, path);",
+      "StartLine": 145,
+      "EndLine": 151
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "GUI\\URLHandlers.cs",
+      "Line": 86,
+      "Text": "",
+      "Context": "                }\r\n                else if (Platform.IsMac)\r\n                {\r\n                    //TODO\r\n                }\r\n            }\r\n            catch (Exception ex)",
+      "StartLine": 83,
+      "EndLine": 89
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "Core\\AutoUpdate\\AutoUpdate.cs",
+      "Line": 93,
+      "Text": "It would be really lovely (and safer!) to use the native system",
+      "Context": "            // mark as executable if on Linux or Mac\r\n            if (Platform.IsUnix || Platform.IsMac)\r\n            {\r\n                // TODO: It would be really lovely (and safer!) to use the native system\r\n                // call here: http://docs.go-mono.com/index.aspx?link=M:Mono.Unix.Native.Syscall.chmod\r\n\r\n                string command = string.Format(\u0022\u002Bx \\\u0022{0}\\\u0022\u0022, fileName);",
+      "StartLine": 90,
+      "EndLine": 96
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "Core\\IO\\ModuleInstaller.cs",
+      "Line": 267,
+      "Text": "The name of this and InstallModule() need to be made more distinctive.",
+      "Context": "        /// Propagates a FileExistsKraken if we were going to overwrite a file.\r\n        /// Throws a FileNotFoundKraken if we can\u0027t find the downloaded module.\r\n        ///\r\n        /// TODO: The name of this and InstallModule() need to be made more distinctive.\r\n        /// \u003C/summary\u003E\r\n        private void Install(kerbal-mod-managerModule                                         module,\r\n                             bool                                               autoInstalled,",
+      "StartLine": 264,
+      "EndLine": 270
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "Core\\IO\\ModuleInstaller.cs",
+      "Line": 279,
+      "Text": "This really should be handled by higher-up code.",
+      "Context": "            CheckKindInstallationKraken(module);\r\n            var version = registry.InstalledVersion(module.identifier);\r\n\r\n            // TODO: This really should be handled by higher-up code.\r\n            if (version is not null and not UnmanagedModuleVersion)\r\n            {\r\n                User.RaiseMessage(Properties.Resources.ModuleInstallerAlreadyInstalled,",
+      "StartLine": 276,
+      "EndLine": 282
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "Core\\Net\\IDownloader.cs",
+      "Line": 6,
+      "Text": ". Have not specified the user of IUser to report progress as part of the interface",
+      "Context": "\r\nnamespace kerbal-mod-manager\r\n{\r\n    //Todo. Have not specified the user of IUser to report progress as part of the interface\r\n    // Need to decide if we wish to include a nicer method of reporting such a callbacks or events.\r\n    public interface IDownloader\r\n    {",
+      "StartLine": 3,
+      "EndLine": 9
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "Core\\Registry\\InstalledModule.cs",
+      "Line": 45,
+      "Text": "Our InstalledModuleFile already knows its path, so this could just",
+      "Context": "        [DefaultValue(false)]\r\n        private bool auto_installed;\r\n\r\n        // TODO: Our InstalledModuleFile already knows its path, so this could just\r\n        // be a list. However we\u0027ve left it as a dictionary for now to maintain\r\n        // registry format compatibility.\r\n        [JsonProperty]",
+      "StartLine": 42,
+      "EndLine": 48
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "Core\\Registry\\Registry.cs",
+      "Line": 28,
+      "Text": "It would be *great* for the registry to have a \u0027dirty\u0027 bit, that records if",
+      "Context": "    /// are contained in here.\r\n    /// \u003C/summary\u003E\r\n\r\n    // TODO: It would be *great* for the registry to have a \u0027dirty\u0027 bit, that records if\r\n    // anything has changed. But that would involve catching access to a lot of the data\r\n    // structures we pass back, and we\u0027re not doing that yet.\r\n",
+      "StartLine": 25,
+      "EndLine": 31
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "Core\\Relationships\\RelationshipResolver.cs",
+      "Line": 162,
+      "Text": "RR currently conducts a depth-first resolution of requirements. While we do the",
+      "Context": "            log.DebugFormat(\u0022Resolving dependencies for {0}\u0022, module.identifier);\r\n            ResolveStanza(module.depends, new SelectionReason.Depends(module), options, false, old_stanza);\r\n\r\n            // TODO: RR currently conducts a depth-first resolution of requirements. While we do the\r\n            // right thing in processing all dependencies first, then recommends, and then suggests,\r\n            // we could find that a recommendation many layers deep prevents a recommendation in the\r\n            // original mod\u0027s recommends list.",
+      "StartLine": 159,
+      "EndLine": 165
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "Core\\Relationships\\RelationshipResolverOptions.cs",
+      "Line": 5,
+      "Text": "It would be lovely to get rid of the \u0060without\u0060 fields,",
+      "Context": "\r\nnamespace kerbal-mod-manager\r\n{\r\n    // TODO: It would be lovely to get rid of the \u0060without\u0060 fields,\r\n    // and replace them with \u0060with\u0060 fields. Humans suck at inverting\r\n    // cases in their heads.\r\n    public class RelationshipResolverOptions",
+      "StartLine": 2,
+      "EndLine": 8
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "Core\\Types\\kerbal-mod-managerModule.cs",
+      "Line": 402,
+      "Text": "There\u0027s got to be a better way of doing this, right?",
+      "Context": "        private void DeSerialisationFixes(StreamingContext like_i_could_care)\r\n        {\r\n            // Make sure our version fields are populated.\r\n            // TODO: There\u0027s got to be a better way of doing this, right?\r\n\r\n            // Now see if we\u0027ve got version with version min/max.\r\n            if (ksp_version != null \u0026\u0026 (ksp_version_max != null || ksp_version_min != null))",
+      "StartLine": 399,
+      "EndLine": 405
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "Netkan\\Transformers\\AvcTransformer.cs",
+      "Line": 58,
+      "Text": "DBB: Dummy version necessary to the next statement doesn\u0027t throw",
+      "Context": "                var json = metadata.Json();\r\n                if (noVersion)\r\n                {\r\n                    json[\u0022version\u0022] = \u00220\u0022; // TODO: DBB: Dummy version necessary to the next statement doesn\u0027t throw\r\n                }\r\n\r\n                var mod = kerbal-mod-managerModule.FromJson(json.ToString());",
+      "StartLine": 55,
+      "EndLine": 61
+    },
+    {
+      "Id": 13,
+      "Type": "FIXME",
+      "File": "Tests\\Data\\TestData.cs",
+      "Line": 15,
+      "Text": "Come up with a better solution for test data",
+      "Context": "    public static class TestData\r\n    {\r\n        public static readonly string DataDir =\r\n            // FIXME: Come up with a better solution for test data\r\n            // 1. This is fragile with respect to changes in directory structure.\r\n            // 2. This forces us to disable ReSharper\u0027s test assembly shadow copying\r\n            // 3. \u0022Quick\u0022 solution is to embed test data as an archive and extract it on demand to a known temporary location.",
+      "StartLine": 12,
+      "EndLine": 18
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "Netkan\\Sources\\Spacedock\\SpacedockApi.cs",
+      "Line": 70,
+      "Text": "There\u0027s got to be a better way than using regexps.",
+      "Context": "\r\n        private string? Call(string path)\r\n        {\r\n            // TODO: There\u0027s got to be a better way than using regexps.\r\n            // new Uri (spacedock_api, path) doesn\u0027t work, it only uses the *base* of the first arg,\r\n            // and hence drops the /api path.\r\n",
+      "StartLine": 67,
+      "EndLine": 73
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "Tests\\Core\\Configuration\\JsonConfigurationTests.cs",
+      "Line": 180,
+      "Text": "Migration tests.",
+      "Context": "        }\r\n\r\n#if !NETCOREAPP\r\n        // TODO: Migration tests.\r\n\r\n        // I don\u0027t see any good way to do these without overwriting the\r\n        // registry values, which is fine for the build server but may be",
+      "StartLine": 177,
+      "EndLine": 183
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "Tests\\Core\\Net\\Net.cs",
+      "Line": 17,
+      "Text": "Test certificate errors. How?",
+      "Context": "    [TestFixture]\r\n    public class NetTests\r\n    {\r\n        // TODO: Test certificate errors. How?\r\n\r\n        [TestCase(\u0022example.txt\u0022)]\r\n        public void Download_WithFilename_ReturnsSavefileNameAndSavefileExists(string savefile)",
+      "StartLine": 14,
+      "EndLine": 20
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "Tests\\Core\\Registry\\RegistryManager.cs",
+      "Line": 26,
+      "Text": "Give the RegistryManager a way to read-only query",
+      "Context": "            using (var repoData = new TemporaryRepositoryData(user))\r\n            using (var ksp = new DisposableKSP())\r\n            {\r\n                // TODO: Give the RegistryManager a way to read-only query\r\n                // the registry location.\r\n                var manager = RegistryManager.Instance(ksp.KSP, repoData.Manager);\r\n",
+      "StartLine": 23,
+      "EndLine": 29
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "Tests\\Core\\Types\\ModuleInstallDescriptorTests.cs",
+      "Line": 125,
+      "Text": "It would be nice to merge this and the above function into one super",
+      "Context": "            }\r\n        }\r\n\r\n        // TODO: It would be nice to merge this and the above function into one super\r\n        // test.\r\n        [Test]\r\n        public void AllowInstallsToScenarios()",
+      "StartLine": 122,
+      "EndLine": 128
+    },
+    {
+      "Id": 19,
+      "Type": "TODO",
+      "File": "Core\\Games\\KerbalSpaceProgram\\GameVersionProviders\\KspBuildMap.cs",
+      "Line": 34,
+      "Text": "Need a way for the client to configure this",
+      "Context": "    // ReSharper disable once ClassNeverInstantiated.Global\r\n    public sealed class KspBuildMap : IKspBuildMap\r\n    {\r\n        // TODO: Need a way for the client to configure this\r\n        private static readonly Uri BuildMapUri =\r\n            new Uri(\u0022https://raw.githubusercontent.com/KSP-kerbal-mod-manager/kerbal-mod-manager-meta/master/builds.json\u0022);\r\n        private static readonly string cachedBuildMapPath =",
+      "StartLine": 31,
+      "EndLine": 37
+    }
+  ]
+}

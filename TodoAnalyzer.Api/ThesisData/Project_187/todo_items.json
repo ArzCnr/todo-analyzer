@@ -1,0 +1,2745 @@
+{
+  "Project": "NexusForever/NexusForever",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "FIXME",
+      "File": "Source\\NexusForever.MapGenerator\\GenerationManager.cs",
+      "Line": 97,
+      "Text": "this happens for worlds with no terrain information, this is usually an instance where props are used as terrain",
+      "Context": "                }\r\n            }\r\n\r\n            // FIXME: this happens for worlds with no terrain information, this is usually an instance where props are used as terrain\r\n            if (!mapFile.Any())\r\n            {\r\n                log.Info($\u0022Map {mapFile.Asset} has no grid information, skipping\u0022);",
+      "StartLine": 94,
+      "EndLine": 100
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.API.Character\\Character\\CharacterMappingExtensions.cs",
+      "Line": 30,
+      "Text": "",
+      "Context": "                Class       = (Class)model.Class,\r\n                Path        = (Game.Static.PlayerPath.Path)model.ActivePath,\r\n                Faction     = (Faction)model.FactionId,\r\n                RealmId     = server.Id, // TODO\r\n                WorldId     = model.WorldId,\r\n                WorldZoneId = model.WorldZoneId,\r\n                Position = new Position",
+      "StartLine": 27,
+      "EndLine": 33
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Achievement\\BaseAchievementManager.cs",
+      "Line": 180,
+      "Text": "should the server also check PrerequisiteId?",
+      "Context": "        /// \u003C/summary\u003E\r\n        private bool CanUpdateAchievement(IPlayer player, AchievementEntry entry, uint objectId, uint objectIdAlt)\r\n        {\r\n            // TODO: should the server also check PrerequisiteId?\r\n            if (entry.PrerequisiteIdServer != 0u \u0026\u0026 !PrerequisiteManager.Instance.Meets(player, entry.PrerequisiteIdServer))\r\n                return false;\r\n            ",
+      "StartLine": 177,
+      "EndLine": 183
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Achievement\\BaseAchievementManager.cs",
+      "Line": 187,
+      "Text": "research PrerequisiteIdObjective and PrerequisiteIdObjectiveAlt",
+      "Context": "            if (entry.PrerequisiteId != 0u \u0026\u0026 !PrerequisiteManager.Instance.Meets(player, entry.PrerequisiteId))\r\n                return false;\r\n\r\n            // TODO: research PrerequisiteIdObjective and PrerequisiteIdObjectiveAlt\r\n\r\n            if (entry.ObjectId != 0u \u0026\u0026 entry.ObjectId != objectId)\r\n                return false;",
+      "StartLine": 184,
+      "EndLine": 190
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Achievement\\BaseAchievementManager.cs",
+      "Line": 213,
+      "Text": "Research this case where both values are 0. It\u0027s assumed the checklist is checked by ID by a script.",
+      "Context": "            if (entry.ObjectIdAlt != 0u \u0026\u0026 entry.ObjectIdAlt != objectIdAlt)\r\n                return false;\r\n\r\n            // TODO: Research this case where both values are 0. It\u0027s assumed the checklist is checked by ID by a script.\r\n            if (entry.ObjectId == 0u \u0026\u0026 entry.ObjectIdAlt == 0u)\r\n                return false;\r\n",
+      "StartLine": 210,
+      "EndLine": 216
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Achievement\\CharacterAchievementManager.cs",
+      "Line": 56,
+      "Text": "",
+      "Context": "            if (achievement.Info.Entry.CharacterTitleId != 0u)\r\n                owner.TitleManager.AddTitle((ushort)achievement.Info.Entry.CharacterTitleId);\r\n\r\n            // TODO\r\n            /*if (isRealmFirst)\r\n            {\r\n                MapManager.BroadcastMessage(new ServerRealmFirstAchievement",
+      "StartLine": 53,
+      "EndLine": 59
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Combat\\DamageCalculator.cs",
+      "Line": 35,
+      "Text": "This should probably return an instance of a Class which describes all the damage done to both entities. Attackers can have reflected damage from this, etc.",
+      "Context": "        /// Returns the calculated damage and updates the referenced \u003Csee cref=\u0022SpellTargetInfo.SpellTargetEffectInfo\u0022/\u003E appropriately.\r\n        /// \u003C/summary\u003E\r\n        /// \u003Cremarks\u003E\r\n        /// TODO: This should probably return an instance of a Class which describes all the damage done to both entities. Attackers can have reflected damage from this, etc.\r\n        /// \u003C/remarks\u003E\r\n        public void CalculateDamage(IUnitEntity attacker, IUnitEntity victim, ISpell spell, ISpellTargetEffectInfo info)\r\n        {",
+      "StartLine": 32,
+      "EndLine": 38
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Combat\\DamageCalculator.cs",
+      "Line": 49,
+      "Text": "This was updated in order to use ISpell, check if correct",
+      "Context": "            {\r\n                CasterId     = attacker.Guid,\r\n                TargetId     = victim.Guid,\r\n                SpellId      = spell.Parameters.SpellInfo.Entry.Id, // TODO: This was updated in order to use ISpell, check if correct\r\n                CombatResult = CombatResult.Hit\r\n            };\r\n",
+      "StartLine": 46,
+      "EndLine": 52
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Combat\\DamageCalculator.cs",
+      "Line": 72,
+      "Text": "Add in other attacking modifiers like Armor Pierce, Strikethrough, Multi-Hit, etc.",
+      "Context": "\r\n            damage = GetDamageAfterArmorMitigation(victim, info.Entry.DamageType, damage);\r\n\r\n            // TODO: Add in other attacking modifiers like Armor Pierce, Strikethrough, Multi-Hit, etc.\r\n\r\n            if (CalculateCrit(ref damage, attacker, victim))\r\n                damageDescription.CombatResult = CombatResult.Critical;",
+      "StartLine": 69,
+      "EndLine": 75
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Combat\\DamageCalculator.cs",
+      "Line": 81,
+      "Text": "Add CombatLog",
+      "Context": "            if (CalculateGlance(ref damage, attacker, victim))\r\n            {\r\n                uint glanceDamage = preGlanceDamage - damage;\r\n                // TODO: Add CombatLog\r\n            }\r\n\r\n            uint shieldedAmount = CalculateShieldAmount(damage, victim);",
+      "StartLine": 78,
+      "EndLine": 84
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Combat\\DamageCalculator.cs",
+      "Line": 88,
+      "Text": "Add in other defensive modifiers",
+      "Context": "            damage -= shieldedAmount;\r\n            damageDescription.ShieldAbsorbAmount = shieldedAmount;\r\n\r\n            // TODO: Add in other defensive modifiers\r\n\r\n            damageDescription.AdjustedDamage = damage;\r\n",
+      "StartLine": 85,
+      "EndLine": 91
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Combat\\DamageCalculator.cs",
+      "Line": 94,
+      "Text": "Queue Proc Events",
+      "Context": "\r\n            info.AddDamage(damageDescription);\r\n\r\n            // TODO: Queue Proc Events*/\r\n        }\r\n\r\n        /// \u003Csummary\u003E",
+      "StartLine": 91,
+      "EndLine": 97
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Combat\\DamageCalculator.cs",
+      "Line": 130,
+      "Text": "some client code specific to non player entities",
+      "Context": "\r\n            if (caster.Type is not EntityType.Player and not EntityType.Ghost)\r\n            {\r\n                // TODO: some client code specific to non player entities\r\n            }\r\n\r\n            float baseDamage = basePropertyDamage \u002B ((typeBaseDamage \u002B baseEntityDamage) * typeMultiplier);",
+      "StartLine": 127,
+      "EndLine": 133
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Combat\\DamageCalculator.cs",
+      "Line": 295,
+      "Text": "Add in Strikethrough Calculations (and that increases Armor Pierce)",
+      "Context": "        /// \u003Cremarks\u003ECalculates chance to deflect an attack, avoiding all damage from that attack.\u003C/remarks\u003E\r\n        private bool CalculateDeflect(IUnitEntity attacker, IUnitEntity victim)\r\n        {\r\n            // TODO: Add in Strikethrough Calculations (and that increases Armor Pierce)\r\n\r\n            float deflectChance = GetRatingPercentMod(Property.RatingAvoidIncrease, victim);\r\n            return IsSuccessfulChance(deflectChance);",
+      "StartLine": 292,
+      "EndLine": 298
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Combat\\DamageCalculator.cs",
+      "Line": 306,
+      "Text": "Add in Crit Deflect and Critical Mitigation calculations",
+      "Context": "        /// \u003C/summary\u003E\r\n        private bool CalculateCrit(ref uint damage, IUnitEntity attacker, IUnitEntity victim)\r\n        {\r\n            // TODO: Add in Crit Deflect and Critical Mitigation calculations\r\n\r\n            float critRate = GetRatingPercentMod(Property.RatingCritChanceIncrease, attacker);\r\n            if (critRate \u003C= 0f)",
+      "StartLine": 303,
+      "EndLine": 309
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Combat\\DamageCalculator.cs",
+      "Line": 453,
+      "Text": "Confirm Property below",
+      "Context": "                    baseValue = entity.GetPropertyValue(Property.BaseCritChance);\r\n                    break;\r\n                case Property.RatingCritSeverityIncrease:\r\n                    // TODO: Confirm Property below\r\n                    // baseValue = entity.GetPropertyValue(Property.CriticalHitSeverityMultiplier);\r\n                    break;\r\n                case Property.RatingDamageReflectAmount:",
+      "StartLine": 450,
+      "EndLine": 456
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Combat\\ThreatManager.cs",
+      "Line": 119,
+      "Text": "Handle the case of PvP where the only \u0022end\u0022 would be death. Consider an \u0022in-combat without threat\u0022 timer as a trigger, in PvP situations only.",
+      "Context": "\r\n            owner.OnThreatRemoveTarget(hostileEntity);\r\n\r\n            // TODO: Handle the case of PvP where the only \u0022end\u0022 would be death. Consider an \u0022in-combat without threat\u0022 timer as a trigger, in PvP situations only.\r\n            owner.GetVisible\u003CIUnitEntity\u003E(unitId)?.ThreatManager.RemoveHostile(owner.Guid);\r\n\r\n            log.Trace($\u0022Removed hostile {hostileEntity.HatedUnitId} from {owner.Guid}\u0027s threat list.\u0022);",
+      "StartLine": 116,
+      "EndLine": 122
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Combat\\ThreatManager.cs",
+      "Line": 159,
+      "Text": "should this be target plus top 4?",
+      "Context": "                SrcUnitId = owner.Guid,\r\n            };\r\n\r\n            // TODO: should this be target plus top 4?\r\n            IHostileEntity[] hostileEntities = hostiles.Values\r\n                .OrderByDescending(h =\u003E h.Threat)\r\n                .Take(5)",
+      "StartLine": 156,
+      "EndLine": 162
+    },
+    {
+      "Id": 19,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\CostumeManager.cs",
+      "Line": 118,
+      "Text": "used for housing mannequins",
+      "Context": "        /// \u003C/summary\u003E\r\n        public void SaveCostume(ClientCostumeSave costumeSave)\r\n        {\r\n            // TODO: used for housing mannequins\r\n            if (costumeSave.Type != CostumeType.Personal)\r\n                throw new NotImplementedException();\r\n",
+      "StartLine": 115,
+      "EndLine": 121
+    },
+    {
+      "Id": 20,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\CostumeManager.cs",
+      "Line": 146,
+      "Text": "check item family",
+      "Context": "                    return;\r\n                }\r\n\r\n                // TODO: check item family\r\n                /*if ()\r\n                {\r\n                    SendCostumeSaveResult(CostumeSaveResult.UnusableItem);",
+      "StartLine": 143,
+      "EndLine": 149
+    },
+    {
+      "Id": 21,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\CostumeManager.cs",
+      "Line": 186,
+      "Text": "charge player",
+      "Context": "                }\r\n            }\r\n\r\n            // TODO: charge player\r\n\r\n            if (costumes.TryGetValue((byte)costumeSave.Index, out ICostume costume))\r\n                costume.Update(costumeSave);",
+      "StartLine": 183,
+      "EndLine": 189
+    },
+    {
+      "Id": 22,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\CostumeManager.cs",
+      "Line": 209,
+      "Text": "some packet to respond? client starts timer and sets index before sending packet so maybe not?",
+      "Context": "        /// \u003C/summary\u003E\r\n        public void SetCostume(int index)\r\n        {\r\n            // TODO: some packet to respond? client starts timer and sets index before sending packet so maybe not?\r\n            if (index \u003C -1 || index \u003E= MaxCostumes)\r\n                throw new ArgumentOutOfRangeException();\r\n",
+      "StartLine": 206,
+      "EndLine": 212
+    },
+    {
+      "Id": 23,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\Inventory.cs",
+      "Line": 23,
+      "Text": "research this more, client version of this is more complex",
+      "Context": "\r\n        private static ulong ItemLocationToDragDropData(InventoryLocation location, ushort slot)\r\n        {\r\n            // TODO: research this more, client version of this is more complex\r\n            return (ulong)location \u003C\u003C 8 | slot;\r\n        }\r\n",
+      "StartLine": 20,
+      "EndLine": 26
+    },
+    {
+      "Id": 24,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\Inventory.cs",
+      "Line": 74,
+      "Text": "tick items with limited lifespans",
+      "Context": "\r\n        public void Update(double lastTick)\r\n        {\r\n            // TODO: tick items with limited lifespans\r\n        }\r\n\r\n        public void Save(CharacterContext context)",
+      "StartLine": 71,
+      "EndLine": 77
+    },
+    {
+      "Id": 25,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\Inventory.cs",
+      "Line": 493,
+      "Text": "rollback",
+      "Context": "            }\r\n            catch (Exception exception)\r\n            {\r\n                // TODO: rollback\r\n                log.Fatal(exception);\r\n            }\r\n        }",
+      "StartLine": 490,
+      "EndLine": 496
+    },
+    {
+      "Id": 26,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\Inventory.cs",
+      "Line": 777,
+      "Text": "Set Deletion reason to 1, when consuming a single charge item.",
+      "Context": "            if (item.Info.Entry.MaxStackCount \u003E 1 \u0026\u0026 item.StackCount \u003E 0)\r\n                ItemStackCountUpdate(item, item.StackCount - 1);\r\n\r\n            // TODO: Set Deletion reason to 1, when consuming a single charge item.\r\n            if (item.StackCount == 0 \u0026\u0026 item.Info.Entry.MaxStackCount \u003E 1 || item.Charges == 0 \u0026\u0026 item.Info.Entry.MaxCharges \u003E 0)\r\n            {\r\n                ItemDelete(new ItemLocation",
+      "StartLine": 774,
+      "EndLine": 780
+    },
+    {
+      "Id": 27,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\Inventory.cs",
+      "Line": 818,
+      "Text": "Add properties from item\u0027s runes",
+      "Context": "            foreach (KeyValuePair\u003CProperty, float\u003E property in item.Info.Properties)\r\n                player.AddItemProperty(property.Key, (ItemSlot)item.Info.SlotEntry.Id, property.Value);\r\n\r\n            // TODO: Add properties from item\u0027s runes\r\n        }\r\n\r\n        private void RemoveProperties(IItem item)",
+      "StartLine": 815,
+      "EndLine": 821
+    },
+    {
+      "Id": 28,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\Inventory.cs",
+      "Line": 826,
+      "Text": "Remove properties from item\u0027s runes",
+      "Context": "            foreach (KeyValuePair\u003CProperty, float\u003E property in item.Info.Properties)\r\n                player.RemoveItemProperty(property.Key, (ItemSlot)item.Info.SlotEntry.Id);\r\n\r\n            // TODO: Remove properties from item\u0027s runes\r\n        }\r\n\r\n        public IEnumerator\u003CIBag\u003E GetEnumerator()",
+      "StartLine": 823,
+      "EndLine": 829
+    },
+    {
+      "Id": 29,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\Item.cs",
+      "Line": 335,
+      "Text": "Rawaho was lazy and didn\u0027t finish this",
+      "Context": "        /// \u003C/summary\u003E\r\n        public uint GetVendorSellAmount(byte index)\r\n        {\r\n            // TODO: Rawaho was lazy and didn\u0027t finish this\r\n            // GameFormulaEntry entry = GameTableManager.Instance.GameFormula.GetEntry(559);\r\n            // uint cost = Entry.PowerLevel * entry.Dataint01;\r\n",
+      "StartLine": 332,
+      "EndLine": 338
+    },
+    {
+      "Id": 30,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\Item.cs",
+      "Line": 339,
+      "Text": "Add calculations for Runes or other things that would increase worth amount.",
+      "Context": "            // GameFormulaEntry entry = GameTableManager.Instance.GameFormula.GetEntry(559);\r\n            // uint cost = Entry.PowerLevel * entry.Dataint01;\r\n\r\n            // TODO: Add calculations for Runes or other things that would increase worth amount.\r\n            return Info.GetVendorSellAmount(index);\r\n        }\r\n    }",
+      "StartLine": 336,
+      "EndLine": 342
+    },
+    {
+      "Id": 31,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\ItemInfo.cs",
+      "Line": 138,
+      "Text": "the data value is the RandomStatGroupId, choose a random stat?",
+      "Context": "                    case ItemStatType.Standard:\r\n                        builder.Budgets.Add((Property)StatEntry.ItemStatData[i], budget);\r\n                        break;\r\n                    // TODO: the data value is the RandomStatGroupId, choose a random stat?\r\n                    case ItemStatType.RandomStatGroup:\r\n                        break;\r\n                    case ItemStatType.Unknown4:",
+      "StartLine": 135,
+      "EndLine": 141
+    },
+    {
+      "Id": 32,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\ItemInfo.cs",
+      "Line": 177,
+      "Text": "",
+      "Context": "        {\r\n            if (Entry.ItemImbuementId != 0u)\r\n            {\r\n                // TODO\r\n            }\r\n\r\n            if (SlotEntry != null \u0026\u0026 Entry.PowerLevel != 0u)",
+      "StartLine": 174,
+      "EndLine": 180
+    },
+    {
+      "Id": 33,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\ItemInfo.cs",
+      "Line": 194,
+      "Text": "runes",
+      "Context": "\r\n            if (FamilyEntry.Id == 33u)\r\n            {\r\n                // TODO: runes\r\n            }\r\n        }\r\n",
+      "StartLine": 191,
+      "EndLine": 197
+    },
+    {
+      "Id": 34,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\ItemInfo.cs",
+      "Line": 259,
+      "Text": "research more",
+      "Context": "            float value = CalculatePrimaryBaseValue(formulaEntry);\r\n\r\n            float support = Entry.SupportPowerPercentage;\r\n            // TODO: research more\r\n            /*if (dword60)\r\n                support = MathF.Abs(support) * (((dword60_6 * (1.0f / 255.0f)) * 2.0f) - 1.0f);*/\r\n",
+      "StartLine": 256,
+      "EndLine": 262
+    },
+    {
+      "Id": 35,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\ItemInfo.cs",
+      "Line": 338,
+      "Text": "research this...",
+      "Context": "                    return (ushort)fallbackVisual.ItemDisplayId;\r\n            }\r\n\r\n            // TODO: research this...\r\n            throw new NotImplementedException();\r\n        }\r\n",
+      "StartLine": 335,
+      "EndLine": 341
+    },
+    {
+      "Id": 36,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\ItemInfo.cs",
+      "Line": 449,
+      "Text": "Figure out other non-stackable items, which have MaxStackCount \u003E 1",
+      "Context": "        /// \u003C/summary\u003E\r\n        public bool IsStackable()\r\n        {\r\n            // TODO: Figure out other non-stackable items, which have MaxStackCount \u003E 1\r\n            return !IsEquippableBag() \u0026\u0026 Entry.MaxStackCount \u003E 1u;\r\n        }\r\n",
+      "StartLine": 446,
+      "EndLine": 452
+    },
+    {
+      "Id": 37,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\MailManager.cs",
+      "Line": 65,
+      "Text": "remove expired mail",
+      "Context": "                if (sendAvailableMail)\r\n                    SendAvailableMail();\r\n\r\n                // TODO: remove expired mail\r\n\r\n                mailTimer.Reset();\r\n            }",
+      "StartLine": 62,
+      "EndLine": 68
+    },
+    {
+      "Id": 38,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\MailManager.cs",
+      "Line": 143,
+      "Text": "Check that the player is not blocked",
+      "Context": "                if (targetCharacter.CharacterId == player.CharacterId)\r\n                    return GenericError.MailCannotMailSelf;\r\n\r\n                // TODO: Check that the player is not blocked\r\n\r\n                if (mailSend.CashOnDeliveryAmount \u003E 0ul \u0026\u0026 mailSend.CreditsSent \u003E 0ul)\r\n                    return GenericError.MailCanNotHaveCoDAndGift;",
+      "StartLine": 140,
+      "EndLine": 146
+    },
+    {
+      "Id": 39,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\MailManager.cs",
+      "Line": 165,
+      "Text": "Check the Item can be traded.",
+      "Context": "                        if (item.Location == InventoryLocation.Equipped)\r\n                            return GenericError.MailInvalidInventorySlot;\r\n\r\n                        // TODO: Check the Item can be traded.\r\n                        items.Add(item);\r\n                    }\r\n                }",
+      "StartLine": 162,
+      "EndLine": 168
+    },
+    {
+      "Id": 40,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\MailManager.cs",
+      "Line": 253,
+      "Text": "Handle sending mail from auctions to users upon auction end",
+      "Context": "            SendMail(parameters, items);\r\n        }\r\n\r\n        // TODO: Handle sending mail from auctions to users upon auction end\r\n        // TODO: Handle sending mail from GMs to replace missing items\r\n        private void SendMail(MailParameters parameters, IEnumerable\u003CIItem\u003E items)\r\n        {",
+      "StartLine": 250,
+      "EndLine": 256
+    },
+    {
+      "Id": 41,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\MailManager.cs",
+      "Line": 254,
+      "Text": "Handle sending mail from GMs to replace missing items",
+      "Context": "        }\r\n\r\n        // TODO: Handle sending mail from auctions to users upon auction end\r\n        // TODO: Handle sending mail from GMs to replace missing items\r\n        private void SendMail(MailParameters parameters, IEnumerable\u003CIItem\u003E items)\r\n        {\r\n            var mail = new MailItem(parameters);",
+      "StartLine": 251,
+      "EndLine": 257
+    },
+    {
+      "Id": 42,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\MailManager.cs",
+      "Line": 317,
+      "Text": "Confirm that this user is allowed to delete this mail",
+      "Context": "\r\n            if (result == GenericError.Ok)\r\n            {\r\n                // TODO: Confirm that this user is allowed to delete this mail\r\n                mailItem.EnqueueDelete(true);\r\n\r\n                player.Session.EnqueueMessageEncrypted(new ServerMailUnavailable",
+      "StartLine": 314,
+      "EndLine": 320
+    },
+    {
+      "Id": 43,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\PathManager.cs",
+      "Line": 50,
+      "Text": "Check for missing level up rewards.",
+      "Context": "                        SetPathEntry(path, PathCreate(path));\r\n            }\r\n\r\n            // TODO: Check for missing level up rewards.\r\n        }\r\n\r\n        /// \u003Csummary\u003E",
+      "StartLine": 47,
+      "EndLine": 53
+    },
+    {
+      "Id": 44,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\PathManager.cs",
+      "Line": 152,
+      "Text": "Reward Elder XP after achieving rank 30",
+      "Context": "                SendServerPathUpdateXp(entry.TotalXp);\r\n            }\r\n\r\n            // TODO: Reward Elder XP after achieving rank 30\r\n        }\r\n\r\n        /// \u003Csummary\u003E",
+      "StartLine": 149,
+      "EndLine": 155
+    },
+    {
+      "Id": 45,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\PathManager.cs",
+      "Line": 194,
+      "Text": "look at this in more in depth, might be a better way to handle",
+      "Context": "        /// \u003Cparam name=\u0022level\u0022\u003EThe level to grant the reward for\u003C/param\u003E\r\n        private void GrantLevelUpReward(Path path, uint level)\r\n        {\r\n            // TODO: look at this in more in depth, might be a better way to handle\r\n            uint baseRewardObjectId = (uint)path * MaxPathLevel \u002B 7u; // 7 is the base offset\r\n            uint pathRewardObjectId = baseRewardObjectId \u002B Math.Clamp(level - 2, 0, 29); // level - 2 is used because the objectIDs start at level 2 and a -2 offset was needed\r\n",
+      "StartLine": 191,
+      "EndLine": 197
+    },
+    {
+      "Id": 46,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\PathManager.cs",
+      "Line": 230,
+      "Text": "Check if there\u0027s bag space. Otherwise queue? Or is there an overflow inventory?",
+      "Context": "            if (pathRewardEntry == null)\r\n                throw new ArgumentNullException();\r\n\r\n            // TODO: Check if there\u0027s bag space. Otherwise queue? Or is there an overflow inventory?\r\n            if (pathRewardEntry.Item2Id \u003E 0)\r\n                player.Inventory.ItemCreate(InventoryLocation.Inventory, pathRewardEntry.Item2Id, 1, ItemUpdateReason.PathReward);\r\n",
+      "StartLine": 227,
+      "EndLine": 233
+    },
+    {
+      "Id": 47,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\PathManager.cs",
+      "Line": 278,
+      "Text": "Need to figure out timestamp calculations necessary for this value to update the client appropriately",
+      "Context": "                ActivePath                  = player.Path,\r\n                PathProgress                = paths.Values.Select(p =\u003E p.TotalXp).ToArray(),\r\n                PathUnlockedMask            = GetPathUnlockedMask(),\r\n                TimeSinceLastActivateInDays = GetCooldownTime() // TODO: Need to figure out timestamp calculations necessary for this value to update the client appropriately\r\n            });\r\n        }\r\n",
+      "StartLine": 275,
+      "EndLine": 281
+    },
+    {
+      "Id": 48,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\PetCustomisationManager.cs",
+      "Line": 69,
+      "Text": "check if prerequisites are met",
+      "Context": "            if (petFlairs.ContainsKey(id))\r\n                throw new ArgumentException();\r\n\r\n            // TODO: check if prerequisites are met\r\n            if (entry.PrerequisiteId \u003E 0)\r\n                return;\r\n",
+      "StartLine": 66,
+      "EndLine": 72
+    },
+    {
+      "Id": 49,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\Player.cs",
+      "Line": 84,
+      "Text": "move this to the config file",
+      "Context": "\r\n        private static readonly ILogger log = LogManager.GetCurrentClassLogger();\r\n\r\n        // TODO: move this to the config file\r\n        private const double SaveDuration = 60d;\r\n\r\n        public override EntityType Type =\u003E EntityType.Player;",
+      "StartLine": 81,
+      "EndLine": 87
+    },
+    {
+      "Id": 50,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\Player.cs",
+      "Line": 247,
+      "Text": "unset this when too far away from vendor",
+      "Context": "        public IAppearanceManager AppearanceManager { get; private set; }\r\n        public IResurrectionManager ResurrectionManager { get; private set; }\r\n\r\n        public IVendorInfo SelectedVendorInfo { get; set; } // TODO unset this when too far away from vendor\r\n\r\n        private bool forceSave;\r\n        private UpdateTimer saveTimer = new(SaveDuration);",
+      "StartLine": 244,
+      "EndLine": 250
+    },
+    {
+      "Id": 51,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\Player.cs",
+      "Line": 805,
+      "Text": "Store proficiencies in DB table and load from there. Do they change ever after creation? Perhaps something for use on custom servers?",
+      "Context": "\r\n        public ItemProficiency GetItemProficiencies()\r\n        {\r\n            //TODO: Store proficiencies in DB table and load from there. Do they change ever after creation? Perhaps something for use on custom servers?\r\n            ClassEntry classEntry = GameTableManager.Instance.Class.GetEntry((ulong)Class);\r\n            return (ItemProficiency)classEntry.StartingItemProficiencies;\r\n        }",
+      "StartLine": 802,
+      "EndLine": 808
+    },
+    {
+      "Id": 52,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\Player.cs",
+      "Line": 1135,
+      "Text": "Emit interactive state from the entity instance itself",
+      "Context": "\r\n            currentChairGuid = chair.Guid;\r\n\r\n            // TODO: Emit interactive state from the entity instance itself\r\n            chair.EnqueueToVisible(new ServerUnitInUse\r\n            {\r\n                UnitId = chair.Guid,",
+      "StartLine": 1132,
+      "EndLine": 1138
+    },
+    {
+      "Id": 53,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\Player.cs",
+      "Line": 1161,
+      "Text": "Emit interactive state from the entity instance itself",
+      "Context": "            if (currentChair == null)\r\n                throw new InvalidOperationException();\r\n\r\n            // TODO: Emit interactive state from the entity instance itself\r\n            currentChair.EnqueueToVisible(new ServerUnitInUse\r\n            {\r\n                UnitId = currentChair.Guid,",
+      "StartLine": 1158,
+      "EndLine": 1164
+    },
+    {
+      "Id": 54,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\Player.cs",
+      "Line": 1246,
+      "Text": "Remove pets, scanbots",
+      "Context": "\r\n            RemoveControlUnit();\r\n\r\n            // TODO: Remove pets, scanbots\r\n        }\r\n\r\n        private void RemoveControlUnit()",
+      "StartLine": 1243,
+      "EndLine": 1249
+    },
+    {
+      "Id": 55,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\Player.cs",
+      "Line": 1355,
+      "Text": "note sure if this should be handled better? Should Race and Sex be on the world entity?",
+      "Context": "\r\n        protected override ServerEntityVisualUpdate BuildVisualUpdate()\r\n        {\r\n            // TODO: note sure if this should be handled better? Should Race and Sex be on the world entity?\r\n            // when emitting a visual update, include player specific properties\r\n            ServerEntityVisualUpdate update = base.BuildVisualUpdate();\r\n            update.Race = (byte)Race;",
+      "StartLine": 1352,
+      "EndLine": 1358
+    },
+    {
+      "Id": 56,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\Player.cs",
+      "Line": 1440,
+      "Text": "Disable when PvP is available.",
+      "Context": "        /// \u003C/summary\u003E\r\n        public override bool CanAttack(IUnitEntity target)\r\n        {\r\n            // TODO: Disable when PvP is available.\r\n            if (target is IPlayer)\r\n                return false;\r\n",
+      "StartLine": 1437,
+      "EndLine": 1443
+    },
+    {
+      "Id": 57,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\Player.cs",
+      "Line": 1480,
+      "Text": "Replace with DelayEvent (of 2 seconds) with map updates.",
+      "Context": "            Dismount();\r\n            RemoveControlUnit();\r\n\r\n            // TODO: Replace with DelayEvent (of 2 seconds) with map updates.\r\n\r\n            IGhostEntity ghost = entityFactory.CreateEntity\u003CIGhostEntity\u003E();\r\n            ghost.Initialise(this);",
+      "StartLine": 1477,
+      "EndLine": 1483
+    },
+    {
+      "Id": 58,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\Player.cs",
+      "Line": 1498,
+      "Text": "handle PvP rewards",
+      "Context": "\r\n        protected override void RewardKiller(IPlayer player)\r\n        {\r\n            // TODO: handle PvP rewards\r\n        }\r\n\r\n        protected void OnResurrection(IUnitEntity resurrector)",
+      "StartLine": 1495,
+      "EndLine": 1501
+    },
+    {
+      "Id": 59,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\QuestManager.cs",
+      "Line": 268,
+      "Text": "consume charge",
+      "Context": "                if (info.Entry.Id != item.Info.Entry.Quest2IdActivation)\r\n                    throw new QuestException($\u0022Player {player.CharacterId} tried to start quest {info.Entry.Id} from invalid item {item.Info.Entry.Id}!\u0022);\r\n\r\n                // TODO: consume charge\r\n            }\r\n            else\r\n            {",
+      "StartLine": 265,
+      "EndLine": 271
+    },
+    {
+      "Id": 60,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\QuestManager.cs",
+      "Line": 325,
+      "Text": "contracts use reward property for max slots, RewardProperty.ActiveContractSlots",
+      "Context": "            }\r\n            else\r\n            {\r\n                // TODO: contracts use reward property for max slots, RewardProperty.ActiveContractSlots\r\n            }\r\n\r\n            return true;",
+      "StartLine": 322,
+      "EndLine": 328
+    },
+    {
+      "Id": 61,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\QuestManager.cs",
+      "Line": 351,
+      "Text": "virtual items",
+      "Context": "                    player.Inventory.ItemCreate(InventoryLocation.Inventory, itemId, info.Entry.PushedItemCounts[i]);\r\n            }\r\n\r\n            // TODO: virtual items\r\n\r\n            IQuest quest = GetQuest((ushort)info.Entry.Id);\r\n            if (quest == null)",
+      "StartLine": 348,
+      "EndLine": 354
+    },
+    {
+      "Id": 62,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\QuestManager.cs",
+      "Line": 531,
+      "Text": "check if this is complete, client seems to also refer to contact info",
+      "Context": "\r\n            if (communicator)\r\n            {\r\n                // TODO: check if this is complete, client seems to also refer to contact info\r\n                // for more see QuestTracker:HelperShowQuestCallbackBtn in LUA which contains the logic to show the complete button in the quest tracker\r\n                if (!quest.Info.IsCommunicatorReceived())\r\n                    throw new QuestException($\u0022Player {player.CharacterId} tried to complete quest {questId} without communicator message!\u0022);",
+      "StartLine": 528,
+      "EndLine": 534
+    },
+    {
+      "Id": 63,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\QuestManager.cs",
+      "Line": 582,
+      "Text": "make sure reward is valid for player, some rewards are conditional",
+      "Context": "                if (!info.Rewards.TryGetValue(reward, out Quest2RewardEntry entry))\r\n                    throw new QuestException($\u0022Player {player.CharacterId} tried to complete quest {info.Entry.Id} with invalid reward!\u0022);\r\n\r\n                // TODO: make sure reward is valid for player, some rewards are conditional\r\n\r\n                RewardQuest(entry);\r\n            }",
+      "StartLine": 579,
+      "EndLine": 585
+    },
+    {
+      "Id": 64,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\QuestManager.cs",
+      "Line": 587,
+      "Text": "fixed rewards",
+      "Context": "                RewardQuest(entry);\r\n            }\r\n\r\n            // TODO: fixed rewards\r\n\r\n            uint experience = info.GetRewardExperience();\r\n            if (experience != 0u)",
+      "StartLine": 584,
+      "EndLine": 590
+    },
+    {
+      "Id": 65,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\QuestManager.cs",
+      "Line": 684,
+      "Text": "",
+      "Context": "            if (recipient == null)\r\n                throw new QuestException($\u0022Player {player.CharacterId} tried to share quest {questId} to an invalid player!\u0022);\r\n\r\n            // TODO\r\n\r\n            log.Trace($\u0022Shared quest {questId} with player {recipient.Name}.\u0022);\r\n        }",
+      "StartLine": 681,
+      "EndLine": 687
+    },
+    {
+      "Id": 66,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\QuestManager.cs",
+      "Line": 694,
+      "Text": "",
+      "Context": "        /// \u003C/summary\u003E\r\n        public void QuestShareResult(ushort questId, bool result)\r\n        {\r\n            // TODO\r\n        }\r\n\r\n        /// \u003Csummary\u003E",
+      "StartLine": 691,
+      "EndLine": 697
+    },
+    {
+      "Id": 67,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\ResurrectionManager.cs",
+      "Line": 85,
+      "Text": "timer",
+      "Context": "        /// \u003C/summary\u003E\r\n        public void Update(double lastTick)\r\n        {\r\n            // TODO: timer\r\n            //wakeHereTimer.Update(lastTick);\r\n        }\r\n",
+      "StartLine": 82,
+      "EndLine": 88
+    },
+    {
+      "Id": 68,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\ResurrectionManager.cs",
+      "Line": 176,
+      "Text": "timer",
+      "Context": "\r\n            owner.CurrencyManager.CurrencySubtractAmount(CurrencyType.Credits, cost);\r\n            \r\n            // TODO: timer\r\n            //wakeHereTimer.Reset();\r\n\r\n            return true;",
+      "StartLine": 173,
+      "EndLine": 179
+    },
+    {
+      "Id": 69,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\ResurrectionManager.cs",
+      "Line": 254,
+      "Text": "Calculate credit cost correctly. 0 for now.",
+      "Context": "\r\n        private uint GetCostForResurrection()\r\n        {\r\n            // TODO: Calculate credit cost correctly. 0 for now.\r\n            return 0u;\r\n        }\r\n",
+      "StartLine": 251,
+      "EndLine": 257
+    },
+    {
+      "Id": 70,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\SimpleEntity.cs",
+      "Line": 81,
+      "Text": "cast \u0022116,Generic Quest Spell - Activating - Activate - Tier 1\u0022 by 0x07FD",
+      "Context": "                }\r\n            }\r\n\r\n            //TODO: cast \u0022116,Generic Quest Spell - Activating - Activate - Tier 1\u0022 by 0x07FD\r\n        }\r\n    }\r\n}",
+      "StartLine": 78,
+      "EndLine": 84
+    },
+    {
+      "Id": 71,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\SpellManager.cs",
+      "Line": 93,
+      "Text": "TEMPORARY, this should eventually be used on level up",
+      "Context": "\r\n        public void GrantSpells()\r\n        {\r\n            // TODO: TEMPORARY, this should eventually be used on level up\r\n            foreach (SpellLevelEntry spellLevel in GameTableManager.Instance.SpellLevel.Entries\r\n                .Where(s =\u003E s.ClassId == (byte)player.Class \u0026\u0026 s.CharacterLevel \u003C= player.Level)\r\n                .OrderBy(s =\u003E s.CharacterLevel))",
+      "StartLine": 90,
+      "EndLine": 96
+    },
+    {
+      "Id": 72,
+      "Type": "FIXME",
+      "File": "Source\\NexusForever.Game\\Entity\\SpellManager.cs",
+      "Line": 98,
+      "Text": "",
+      "Context": "                .Where(s =\u003E s.ClassId == (byte)player.Class \u0026\u0026 s.CharacterLevel \u003C= player.Level)\r\n                .OrderBy(s =\u003E s.CharacterLevel))\r\n            {\r\n                //FIXME\r\n                if (spellLevel.PrerequisiteId \u003E 0)\r\n                    continue;\r\n",
+      "StartLine": 95,
+      "EndLine": 101
+    },
+    {
+      "Id": 73,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\SpellManager.cs",
+      "Line": 357,
+      "Text": "handle other errors",
+      "Context": "            if (value == ActiveActionSet)\r\n                return SpecError.NoChange;\r\n\r\n            // TODO: handle other errors\r\n\r\n            ActiveActionSet = value;\r\n            return SpecError.Ok;",
+      "StartLine": 354,
+      "EndLine": 360
+    },
+    {
+      "Id": 74,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\SpellPropertyModifier.cs",
+      "Line": 11,
+      "Text": "Should we have StackCount on this? I presume we just want to have spell effects stack up individually, not tracked in each SpellPropertyModifier",
+      "Context": "        public Property Property { get; }\r\n        public uint Priority { get; }\r\n        public List\u003CIPropertyModifier\u003E Alterations { get; } = new();\r\n        public uint StackCount { get; } // TODO: Should we have StackCount on this? I presume we just want to have spell effects stack up individually, not tracked in each SpellPropertyModifier\r\n\r\n        public SpellPropertyModifier(Property property, uint priority, float value2, float value3, float value4, uint stackCount = 1)\r\n        {",
+      "StartLine": 8,
+      "EndLine": 14
+    },
+    {
+      "Id": 75,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\UnitEntity.cs",
+      "Line": 85,
+      "Text": "Long-term this should be absorbed into individual timers for each Stat regeneration method",
+      "Context": "        /// \u003Csummary\u003E\r\n        /// Initial stab at a timer to regenerate Health \u0026 Shield values.\r\n        /// \u003C/summary\u003E\r\n        private UpdateTimer statUpdateTimer = new UpdateTimer(0.25); // TODO: Long-term this should be absorbed into individual timers for each Stat regeneration method\r\n\r\n        private readonly List\u003CISpell\u003E pendingSpells = new();\r\n",
+      "StartLine": 82,
+      "EndLine": 88
+    },
+    {
+      "Id": 76,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\UnitEntity.cs",
+      "Line": 217,
+      "Text": "Add checks to ensure we\u0027re not modifying FlatValue and Percentage in the same effect?",
+      "Context": "            {\r\n                foreach (IPropertyModifier alteration in spellModifier.Alterations)\r\n                {\r\n                    // TODO: Add checks to ensure we\u0027re not modifying FlatValue and Percentage in the same effect?\r\n                    switch (alteration.ModType)\r\n                    {\r\n                        case ModType.FlatValue:",
+      "StartLine": 214,
+      "EndLine": 220
+    },
+    {
+      "Id": 77,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\UnitEntity.cs",
+      "Line": 240,
+      "Text": "This should probably get moved to a Calculation Library/Manager at some point. There will be different timers on Stat refreshes, but right now the timer is hardcoded to every 0.25s.",
+      "Context": "            if (!IsAlive)\r\n                return;\r\n\r\n            // TODO: This should probably get moved to a Calculation Library/Manager at some point. There will be different timers on Stat refreshes, but right now the timer is hardcoded to every 0.25s.\r\n            // Probably worth considering an Attribute-grouped Class that allows us to run differentt regeneration methods \u0026 calculations for each stat.\r\n\r\n            if (Health \u003C MaxHealth)",
+      "StartLine": 237,
+      "EndLine": 243
+    },
+    {
+      "Id": 78,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\UnitEntity.cs",
+      "Line": 368,
+      "Text": "Expand on this. There\u0027s bound to be flags or states that should prevent an entity from being attacked.",
+      "Context": "        /// \u003C/summary\u003E\r\n        public bool IsValidAttackTarget()\r\n        {\r\n            // TODO: Expand on this. There\u0027s bound to be flags or states that should prevent an entity from being attacked.\r\n            return (this is IPlayer or INonPlayerEntity);\r\n        }\r\n",
+      "StartLine": 365,
+      "EndLine": 371
+    },
+    {
+      "Id": 79,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\UnitEntity.cs",
+      "Line": 380,
+      "Text": "Calculate Threat properly",
+      "Context": "            if (!IsAlive || !attacker.IsAlive)\r\n                return;\r\n\r\n            // TODO: Calculate Threat properly\r\n            ThreatManager.UpdateThreat(attacker, (int)damageDescription.RawDamage);\r\n\r\n            Shield -= damageDescription.ShieldAbsorbAmount;",
+      "StartLine": 377,
+      "EndLine": 383
+    },
+    {
+      "Id": 80,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\UnitEntity.cs",
+      "Line": 418,
+      "Text": "schedule respawn",
+      "Context": "            }\r\n\r\n            GenerateRewards();\r\n            // TODO: schedule respawn\r\n\r\n            ThreatManager.ClearThreatList();\r\n",
+      "StartLine": 415,
+      "EndLine": 421
+    },
+    {
+      "Id": 81,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\UnitEntity.cs",
+      "Line": 446,
+      "Text": "Reward XP",
+      "Context": "                player.QuestManager.ObjectiveUpdate(QuestObjectiveType.KillTargetGroups, targetGroupId, 1u);\r\n            }\r\n\r\n            // TODO: Reward XP\r\n            // TODO: Reward Loot\r\n            // TODO: Handle Achievements\r\n        }",
+      "StartLine": 443,
+      "EndLine": 449
+    },
+    {
+      "Id": 82,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\UnitEntity.cs",
+      "Line": 447,
+      "Text": "Reward Loot",
+      "Context": "            }\r\n\r\n            // TODO: Reward XP\r\n            // TODO: Reward Loot\r\n            // TODO: Handle Achievements\r\n        }\r\n",
+      "StartLine": 444,
+      "EndLine": 450
+    },
+    {
+      "Id": 83,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\UnitEntity.cs",
+      "Line": 448,
+      "Text": "Handle Achievements",
+      "Context": "\r\n            // TODO: Reward XP\r\n            // TODO: Reward Loot\r\n            // TODO: Handle Achievements\r\n        }\r\n\r\n        /// \u003Csummary\u003E",
+      "StartLine": 445,
+      "EndLine": 451
+    },
+    {
+      "Id": 84,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\VehicleEntity.cs",
+      "Line": 156,
+      "Text": "research this...",
+      "Context": "            if (player == null)\r\n                return;\r\n\r\n            // TODO: research this...\r\n            player.Session.EnqueueMessageEncrypted(new ServerPathScientistUnitScanParameters\r\n            {\r\n                UnitId = Guid,",
+      "StartLine": 153,
+      "EndLine": 159
+    },
+    {
+      "Id": 85,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\VehicleEntity.cs",
+      "Line": 164,
+      "Text": "research this, something UI related",
+      "Context": "                IsScannable  = true\r\n            });\r\n\r\n            // TODO: research this, something UI related\r\n            player.Session.EnqueueMessageEncrypted(new ServerInteractionChange\r\n            {\r\n            });",
+      "StartLine": 161,
+      "EndLine": 167
+    },
+    {
+      "Id": 86,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\WorldEntity.cs",
+      "Line": 92,
+      "Text": "Confirm MaxHealth is actually the maximum health would be at.",
+      "Context": "            get =\u003E GetStatInteger(Stat.Health) ?? 0u;\r\n            protected set\r\n            {\r\n                SetStat(Stat.Health, Math.Clamp(value, 0u, MaxHealth)); // TODO: Confirm MaxHealth is actually the maximum health would be at.\r\n                EnqueueToVisible(new ServerEntityHealthUpdate\r\n                {\r\n                    UnitId = Guid,",
+      "StartLine": 89,
+      "EndLine": 95
+    },
+    {
+      "Id": 87,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\WorldEntity.cs",
+      "Line": 110,
+      "Text": "Handle overshield",
+      "Context": "        public uint Shield\r\n        {\r\n            get =\u003E GetStatInteger(Stat.Shield) ?? 0u;\r\n            set =\u003E SetStat(Stat.Shield, Math.Clamp(value, 0u, MaxShieldCapacity)); // TODO: Handle overshield\r\n        }\r\n\r\n        public uint MaxShieldCapacity",
+      "StartLine": 107,
+      "EndLine": 113
+    },
+    {
+      "Id": 88,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\WorldEntity.cs",
+      "Line": 231,
+      "Text": "handle this better",
+      "Context": "\r\n            CalculateDefaultProperties();\r\n\r\n            // TODO: handle this better\r\n            Health = MaxHealth;\r\n            Shield = MaxShieldCapacity;\r\n",
+      "StartLine": 228,
+      "EndLine": 234
+    },
+    {
+      "Id": 89,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\WorldEntity.cs",
+      "Line": 363,
+      "Text": "research the difference between a standard activation and cast activation",
+      "Context": "            return entityCreatePacket;\r\n        }\r\n\r\n        // TODO: research the difference between a standard activation and cast activation\r\n\r\n        /// \u003Csummary\u003E\r\n        /// Invoked when \u003Csee cref=\u0022IWorldEntity\u0022/\u003E is activated.",
+      "StartLine": 360,
+      "EndLine": 366
+    },
+    {
+      "Id": 90,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\WorldEntity.cs",
+      "Line": 504,
+      "Text": "client also includes mentor level",
+      "Context": "            if (Type == EntityType.Pet)\r\n                return value;\r\n\r\n            // TODO: client also includes mentor level\r\n            uint level = Level;\r\n            /*if (MentorLevel.HasValue)\r\n                level = MentorLevel.Value;",
+      "StartLine": 501,
+      "EndLine": 507
+    },
+    {
+      "Id": 91,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\WorldEntity.cs",
+      "Line": 868,
+      "Text": "client does a few more checks, might not be 100% accurate",
+      "Context": "            if (dispositionFromFactionInvoker.HasValue)\r\n                return dispositionFromFactionInvoker.Value;\r\n\r\n            // TODO: client does a few more checks, might not be 100% accurate\r\n\r\n            // default to neutral if we have no disposition from other sources\r\n            return Disposition.Neutral;",
+      "StartLine": 865,
+      "EndLine": 871
+    },
+    {
+      "Id": 92,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\WorldEntity.cs",
+      "Line": 895,
+      "Text": "should this be based on the players session language?",
+      "Context": "                Type     = type,\r\n                Text     = text,\r\n                Guid     = Guid,\r\n                // TODO: should this be based on the players session language?\r\n                FromName = GameTableManager.Instance.TextEnglish.GetEntry(CreatureEntry.LocalizedTextIdName)\r\n            };\r\n        }",
+      "StartLine": 892,
+      "EndLine": 898
+    },
+    {
+      "Id": 93,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\XpManager.cs",
+      "Line": 79,
+      "Text": "Calculate Elder Gem Rest Bonus XP",
+      "Context": "            if (player.Level \u003C 50)\r\n                maximumBonusXp = (uint)((xpForNextLevel - xpForLevel) * 1.5f);\r\n            else\r\n                maximumBonusXp = 0; // TODO: Calculate Elder Gem Rest Bonus XP\r\n\r\n            double xpPercentEarned;\r\n",
+      "StartLine": 76,
+      "EndLine": 82
+    },
+    {
+      "Id": 94,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\XpManager.cs",
+      "Line": 83,
+      "Text": "Calculate Rest Bonus XP earned since last login, properly.",
+      "Context": "\r\n            double xpPercentEarned;\r\n\r\n            // TODO: Calculate Rest Bonus XP earned since last login, properly.\r\n            // Data from this video was used in initial calculations: https://www.youtube.com/watch?v=xEMMd7CGg4s\r\n            // Video is out of date, but the assumption is the formulas are the same just modified more post-F2P.\r\n            double hoursSinceLogin = DateTime.UtcNow.Subtract((DateTime)model.LastOnline).TotalHours;",
+      "StartLine": 80,
+      "EndLine": 86
+    },
+    {
+      "Id": 95,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\XpManager.cs",
+      "Line": 90,
+      "Text": "Apply bonuses from decor or other things that increase rested XP gain.",
+      "Context": "            switch (model.WorldId)\r\n            {\r\n                case 1229:\r\n                    // TODO: Apply bonuses from decor or other things that increase rested XP gain.\r\n                    xpPercentEarned = hoursSinceLogin * 0.0024f;\r\n                    break;\r\n                // TODO: Add support for home cities, towns and sleeping bag (?!) gain rates.",
+      "StartLine": 87,
+      "EndLine": 93
+    },
+    {
+      "Id": 96,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\XpManager.cs",
+      "Line": 93,
+      "Text": "Add support for home cities, towns and sleeping bag (?!) gain rates.",
+      "Context": "                    // TODO: Apply bonuses from decor or other things that increase rested XP gain.\r\n                    xpPercentEarned = hoursSinceLogin * 0.0024f;\r\n                    break;\r\n                // TODO: Add support for home cities, towns and sleeping bag (?!) gain rates.\r\n                default:\r\n                    xpPercentEarned = 0d;\r\n                    break;",
+      "StartLine": 90,
+      "EndLine": 96
+    },
+    {
+      "Id": 97,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\XpManager.cs",
+      "Line": 99,
+      "Text": "Apply bonuses from spells as necessary",
+      "Context": "                    break;\r\n            }\r\n\r\n            // TODO: Apply bonuses from spells as necessary\r\n\r\n            uint bonusXpValue = Math.Clamp((uint)((xpForNextLevel - xpForLevel) * xpPercentEarned), 0, maximumBonusXp);\r\n            uint totalBonusXp = Math.Clamp(model.RestBonusXp \u002B bonusXpValue, 0u, maximumBonusXp);",
+      "StartLine": 96,
+      "EndLine": 102
+    },
+    {
+      "Id": 98,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\XpManager.cs",
+      "Line": 113,
+      "Text": "move to configuration option",
+      "Context": "        /// \u003Cparam name=\u0022reason\u0022\u003E\u003Csee cref=\u0022ExpReason\u0022/\u003E for the experience grant\u003C/param\u003E\r\n        public void GrantXp(uint earnedXp, ExpReason reason = ExpReason.Cheat)\r\n        {\r\n            // TODO: move to configuration option\r\n            const uint maxLevel = 50;\r\n\r\n            if (earnedXp \u003C 1)",
+      "StartLine": 110,
+      "EndLine": 116
+    },
+    {
+      "Id": 99,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\XpManager.cs",
+      "Line": 125,
+      "Text": "Apply XP bonuses from current spells or active events",
+      "Context": "            if (player.Level \u003E= maxLevel)\r\n                return;\r\n\r\n            // TODO: Apply XP bonuses from current spells or active events\r\n\r\n            // Signature XP rate was 25% extra. \r\n            uint signatureXp = 0u;",
+      "StartLine": 122,
+      "EndLine": 128
+    },
+    {
+      "Id": 100,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\XpManager.cs",
+      "Line": 130,
+      "Text": "Make rate configurable.",
+      "Context": "            // Signature XP rate was 25% extra. \r\n            uint signatureXp = 0u;\r\n            if (player.SignatureEnabled)\r\n                signatureXp = (uint)(earnedXp * 0.25f); // TODO: Make rate configurable.\r\n\r\n            // Calculate Rest XP Bonus\r\n            uint restXp = 0u;",
+      "StartLine": 127,
+      "EndLine": 133
+    },
+    {
+      "Id": 101,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Guild\\GlobalGuildManager.cs",
+      "Line": 26,
+      "Text": "move this to the config file",
+      "Context": "    {\r\n        private static readonly ILogger log = LogManager.GetCurrentClassLogger();\r\n\r\n        // TODO: move this to the config file\r\n        private const double SaveDuration = 60d;\r\n\r\n        /// \u003Csummary\u003E",
+      "StartLine": 23,
+      "EndLine": 29
+    },
+    {
+      "Id": 102,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Guild\\GuildBase.cs",
+      "Line": 646,
+      "Text": "replace once GuildServer is implemented",
+      "Context": "            newRank.AddMember(member);\r\n            member.Rank = newRank;\r\n\r\n            // TODO: replace once GuildServer is implemented\r\n            messagePublisher.PublishAsync(new GuildMemberRankUpdatedMessage\r\n            {\r\n                GuildId = Id,",
+      "StartLine": 643,
+      "EndLine": 649
+    },
+    {
+      "Id": 103,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Guild\\GuildBase.cs",
+      "Line": 739,
+      "Text": "replace once GuildServer is implemented",
+      "Context": "            {\r\n                GuildId = Id,\r\n                Type    = Type,\r\n                // TODO: replace once GuildServer is implemented\r\n                Member  = new Network.Internal.Message.Shared.Identity\r\n                {\r\n                    Id      = characterId,",
+      "StartLine": 736,
+      "EndLine": 742
+    },
+    {
+      "Id": 104,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Guild\\GuildBaseOperation.cs",
+      "Line": 220,
+      "Text": "check if mask options are valid for this guild type",
+      "Context": "                    || !TextFilterManager.Instance.IsTextValid(operation.TextValue, UserText.GuildRankName))\r\n                    return new GuildResultInfo(GuildResult.InvalidRankName, referenceString: operation.TextValue);\r\n\r\n                // TODO: check if mask options are valid for this guild type\r\n\r\n                return new GuildResultInfo(GuildResult.Success);\r\n            }",
+      "StartLine": 217,
+      "EndLine": 223
+    },
+    {
+      "Id": 105,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Guild\\GuildBaseOperation.cs",
+      "Line": 322,
+      "Text": "check if mask options are valid for this guild type",
+      "Context": "                if (rank == null)\r\n                    return new GuildResultInfo(GuildResult.InvalidRank, Identity, operation.TextValue, operation.Rank);\r\n                \r\n                // TODO: check if mask options are valid for this guild type\r\n\r\n                if (member.Rank.Index \u003E= operation.Rank)\r\n                    return new GuildResultInfo(GuildResult.CanOnlyModifyLowerRanks);",
+      "StartLine": 319,
+      "EndLine": 325
+    },
+    {
+      "Id": 106,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Guild\\GuildBaseOperation.cs",
+      "Line": 333,
+      "Text": "research why disabled needs to be removed",
+      "Context": "            IGuildResultInfo info = GetResult();\r\n            if (info.Result == GuildResult.Success)\r\n            {\r\n                // TODO: research why disabled needs to be removed\r\n                var permissions = (GuildRankPermission)operation.Data.UInt32Data \u0026 ~GuildRankPermission.Disabled;\r\n                rank.Permissions = permissions;\r\n",
+      "StartLine": 330,
+      "EndLine": 336
+    },
+    {
+      "Id": 107,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Guild\\GuildManager.cs",
+      "Line": 195,
+      "Text": "research this",
+      "Context": "                if (guildAffiliation?.Id == guild.Id)\r\n                {\r\n                    guildInit.ShowNameplateIndex = index;\r\n                    member.RecruitmentAvailability = 1; // TODO: research this\r\n                }\r\n\r\n                guildInit.Self.Add(member);",
+      "StartLine": 192,
+      "EndLine": 198
+    },
+    {
+      "Id": 108,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Guild\\GuildManager.cs",
+      "Line": 350,
+      "Text": "check for expiry",
+      "Context": "            if (pendingInvite == null)\r\n                return new GuildResultInfo(GuildResult.NoPendingInvites);\r\n\r\n            // TODO: check for expiry\r\n\r\n            IGuildBase guild = GlobalGuildManager.Instance.GetGuild(pendingInvite.GuildId);\r\n            if (guild == null)",
+      "StartLine": 347,
+      "EndLine": 353
+    },
+    {
+      "Id": 109,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Housing\\GlobalResidenceManager.cs",
+      "Line": 21,
+      "Text": "move this to the config file",
+      "Context": "{\r\n    public sealed class GlobalResidenceManager : Singleton\u003CGlobalResidenceManager\u003E, IGlobalResidenceManager\r\n    {\r\n        // TODO: move this to the config file\r\n        private const double SaveDuration = 60d;\r\n\r\n        /// \u003Csummary\u003E",
+      "StartLine": 18,
+      "EndLine": 24
+    },
+    {
+      "Id": 110,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Housing\\Plot.cs",
+      "Line": 122,
+      "Text": "",
+      "Context": "\r\n            if (entry.HousingPlugItemIdDefault != 0u)\r\n            {\r\n                // TODO\r\n                // plugItemId = entry.HousingPlugItemIdDefault;\r\n            }\r\n",
+      "StartLine": 119,
+      "EndLine": 125
+    },
+    {
+      "Id": 111,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Housing\\Plot.cs",
+      "Line": 187,
+      "Text": "",
+      "Context": "\r\n        public void SetPlug(ushort plugItemId)\r\n        {\r\n            // TODO\r\n            PlugItemEntry  = GameTableManager.Instance.HousingPlugItem.GetEntry(plugItemId);\r\n            BuildState = BuildState.InProgress;\r\n        }",
+      "StartLine": 184,
+      "EndLine": 190
+    },
+    {
+      "Id": 112,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Housing\\Residence.cs",
+      "Line": 389,
+      "Text": "find a better way to do this, this adds the construction yard plug",
+      "Context": "\r\n            InitialiseDefaultPlots();\r\n\r\n            // TODO: find a better way to do this, this adds the construction yard plug\r\n            plots[0].SetPlug(531);\r\n        }\r\n",
+      "StartLine": 386,
+      "EndLine": 392
+    },
+    {
+      "Id": 113,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Housing\\Residence.cs",
+      "Line": 415,
+      "Text": "find a better way to do this",
+      "Context": "\r\n            InitialiseDefaultPlots();\r\n\r\n            // TODO: find a better way to do this\r\n            plots[0].SetPlug(573);\r\n        }\r\n",
+      "StartLine": 412,
+      "EndLine": 418
+    },
+    {
+      "Id": 114,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Housing\\Residence.cs",
+      "Line": 690,
+      "Text": "roommates can also update decor",
+      "Context": "                }\r\n                case ResidenceType.Residence:\r\n                {\r\n                    // TODO: roommates can also update decor\r\n                    return player.Identity == OwnerIdentity;\r\n                }\r\n                default:",
+      "StartLine": 687,
+      "EndLine": 693
+    },
+    {
+      "Id": 115,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Loot\\LootInstance.cs",
+      "Line": 42,
+      "Text": "might need additional flexibility",
+      "Context": "        {\r\n            LootManager  = lootManager;\r\n            OwnerGuid    = lootOwner.Guid;\r\n            PersonalLoot = lootOwner is IPlayer; // TODO: might need additional flexibility\r\n        }\r\n\r\n        /// \u003Csummary\u003E",
+      "StartLine": 39,
+      "EndLine": 45
+    },
+    {
+      "Id": 116,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Loot\\LootInstance.cs",
+      "Line": 135,
+      "Text": "there might be a better way to handle this...",
+      "Context": "\r\n            foreach (ILootInstanceItem item in lootItems.Values)\r\n            {\r\n                // TODO: there might be a better way to handle this...\r\n                if (item.Type == LootItemType.AccountCurrency \u0026\u0026 item.Delivered)\r\n                {\r\n                    uint remaining = item.Count;",
+      "StartLine": 132,
+      "EndLine": 138
+    },
+    {
+      "Id": 117,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Loot\\LootInstanceItem.cs",
+      "Line": 361,
+      "Text": "Send as Notify",
+      "Context": "            {\r\n                case LootItemType.AccountCurrency:\r\n                    player.Account.CurrencyManager.CurrencyAddAmount((AccountCurrencyType)StaticId, Count);\r\n                    // TODO: Send as Notify\r\n                    break;\r\n                case LootItemType.Cash:\r\n                    player.CurrencyManager.CurrencyAddAmount((CurrencyType)StaticId, Count, isLoot: true);",
+      "StartLine": 358,
+      "EndLine": 364
+    },
+    {
+      "Id": 118,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Loot\\LootInstanceItem.cs",
+      "Line": 392,
+      "Text": "send mail to offline player with loot item attached",
+      "Context": "            if (Winner != identity)\r\n                return;\r\n\r\n            // TODO: send mail to offline player with loot item attached\r\n\r\n            Delivered = true;\r\n        }",
+      "StartLine": 389,
+      "EndLine": 395
+    },
+    {
+      "Id": 119,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Loot\\LootManager.cs",
+      "Line": 196,
+      "Text": "...",
+      "Context": "                        lootInstanceItem.SetLootable();\r\n                        break;\r\n                    case LootRule.RoundRobin:\r\n                        // TODO:...\r\n                        break;\r\n                    case LootRule.NeedBeforeGreed:\r\n                        lootInstanceItem.SetRollTime(TimeSpan.FromMinutes(5));",
+      "StartLine": 193,
+      "EndLine": 199
+    },
+    {
+      "Id": 120,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Loot\\LootManager.cs",
+      "Line": 216,
+      "Text": "might be better use a grid searcher...",
+      "Context": "        /// \u003Cparam name=\u0022player\u0022\u003EThe player to vacuum loot for.\u003C/param\u003E\r\n        public void VacuumLoot(IPlayer player)\r\n        {\r\n            // TODO: might be better use a grid searcher...\r\n            foreach (IGridEntity entity in player.GetVisible())\r\n            {\r\n                if (entity is not IUnitEntity)",
+      "StartLine": 213,
+      "EndLine": 219
+    },
+    {
+      "Id": 121,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Mail\\MailItem.cs",
+      "Line": 82,
+      "Text": "Make this configurable",
+      "Context": "\r\n        public DeliverySpeed DeliverySpeed { get; }\r\n        public DateTime CreateTime { get; }\r\n        public float ExpiryTime =\u003E 30f; // TODO: Make this configurable\r\n\r\n        public bool PendingCreate =\u003E (saveMask \u0026 MailSaveMask.Create) != 0;\r\n",
+      "StartLine": 79,
+      "EndLine": 85
+    },
+    {
+      "Id": 122,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Map\\BaseMap.cs",
+      "Line": 247,
+      "Text": "check if map file has a grid at position?",
+      "Context": "                || position.Z \u003C -radius || position.Z \u003E radius)\r\n                return false;\r\n\r\n            // TODO: check if map file has a grid at position?\r\n\r\n            return true;\r\n        }",
+      "StartLine": 244,
+      "EndLine": 250
+    },
+    {
+      "Id": 123,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Map\\BaseMap.cs",
+      "Line": 520,
+      "Text": "handle cases for water and props",
+      "Context": "        /// \u003C/summary\u003E\r\n        public float? GetTerrainHeight(float x, float z)\r\n        {\r\n            // TODO: handle cases for water and props\r\n            return File.GetTerrainHeight(new Vector3(x, 0, z));\r\n        }\r\n",
+      "StartLine": 517,
+      "EndLine": 523
+    },
+    {
+      "Id": 124,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Map\\BaseMap.cs",
+      "Line": 529,
+      "Text": "add support for Holocrypts and instances",
+      "Context": "        /// \u003C/summary\u003E\r\n        public virtual ResurrectionType GetResurrectionType()\r\n        {\r\n            // TODO: add support for Holocrypts and instances\r\n            return ResurrectionType.None;\r\n        }\r\n",
+      "StartLine": 526,
+      "EndLine": 532
+    },
+    {
+      "Id": 125,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Option\\Keybinding.cs",
+      "Line": 12,
+      "Text": "split this further to seperate character and account keybind specific methods",
+      "Context": "\r\nnamespace NexusForever.Game.Option\r\n{\r\n    // TODO: split this further to seperate character and account keybind specific methods\r\n    public class Keybinding : IKeybinding\r\n    {\r\n        [Flags]",
+      "StartLine": 9,
+      "EndLine": 15
+    },
+    {
+      "Id": 126,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Option\\KeybindingSet.cs",
+      "Line": 13,
+      "Text": "split this further to seperate character and account keybind specific methods",
+      "Context": "\r\nnamespace NexusForever.Game.Option\r\n{\r\n    // TODO: split this further to seperate character and account keybind specific methods\r\n    public class KeybindingSet : IKeybindingSet\r\n    {\r\n        public ulong Owner { get; }",
+      "StartLine": 10,
+      "EndLine": 16
+    },
+    {
+      "Id": 127,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Quest\\CommunicatorMessage.cs",
+      "Line": 36,
+      "Text": "Skip this check until we have better WorldZoneId tracking",
+      "Context": "            if (entry.WorldId != 0u \u0026\u0026 entry.WorldId != player.Map.Entry.Id)\r\n                return false;\r\n\r\n            // TODO: Skip this check until we have better WorldZoneId tracking\r\n            // It also appears as though this is more of a \u0022Trigger when Player gets here\u0022.\r\n            // It\u0027s plausible this check should be \u0022Has this player been to this zone id?\u0022.\r\n            //if (entry.WorldZoneId != 0u \u0026\u0026 entry.WorldZoneId != player.Zone.Id)",
+      "StartLine": 33,
+      "EndLine": 39
+    },
+    {
+      "Id": 128,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Quest\\CommunicatorMessage.cs",
+      "Line": 64,
+      "Text": "reputation",
+      "Context": "            if (entry.ClassId != 0u \u0026\u0026 (Class)entry.ClassId != player.Class)\r\n                return false;\r\n\r\n            // TODO: reputation\r\n\r\n            if (entry.PrerequisiteId != 0u \u0026\u0026 !PrerequisiteManager.Instance.Meets(player, entry.PrerequisiteId))\r\n                return false;",
+      "StartLine": 61,
+      "EndLine": 67
+    },
+    {
+      "Id": 129,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Quest\\Quest.cs",
+      "Line": 163,
+      "Text": "objective timers",
+      "Context": "                Timer = (uint)(questTimer.Time * 1000d);\r\n            }\r\n\r\n            // TODO: objective timers\r\n        }\r\n\r\n        public void Save(CharacterContext context)",
+      "StartLine": 160,
+      "EndLine": 166
+    },
+    {
+      "Id": 130,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Quest\\Quest.cs",
+      "Line": 326,
+      "Text": "Should you be able to complete optional objectives after required are completed?",
+      "Context": "                scriptCollection?.Invoke\u003CIQuestScript\u003E(s =\u003E s.OnObjectiveUpdate(objective));\r\n            }\r\n\r\n            // TODO: Should you be able to complete optional objectives after required are completed?\r\n            if (RequiredObjectivesComplete())\r\n                CompleteOptionalObjectives();\r\n",
+      "StartLine": 323,
+      "EndLine": 329
+    },
+    {
+      "Id": 131,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Quest\\Quest.cs",
+      "Line": 363,
+      "Text": "Should you be able to complete optional objectives after required are completed?",
+      "Context": "\r\n            scriptCollection?.Invoke\u003CIQuestScript\u003E(s =\u003E s.OnObjectiveUpdate(objective));\r\n\r\n            // TODO: Should you be able to complete optional objectives after required are completed?\r\n            if (RequiredObjectivesComplete())\r\n                CompleteOptionalObjectives();\r\n",
+      "StartLine": 360,
+      "EndLine": 366
+    },
+    {
+      "Id": 132,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Quest\\Quest.cs",
+      "Line": 380,
+      "Text": "client also checks objective flags 1 and 8 in the same function",
+      "Context": "                        return false;\r\n            }\r\n\r\n            // TODO: client also checks objective flags 1 and 8 in the same function\r\n            return true;\r\n        }\r\n",
+      "StartLine": 377,
+      "EndLine": 383
+    },
+    {
+      "Id": 133,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Quest\\QuestObjective.cs",
+      "Line": 82,
+      "Text": "",
+      "Context": "\r\n            if (objectiveInfo.Entry.MaxTimeAllowedMS != 0u)\r\n            {\r\n                // TODO\r\n            }\r\n\r\n            saveMask = QuestObjectiveSaveMask.Create;",
+      "StartLine": 79,
+      "EndLine": 85
+    },
+    {
+      "Id": 134,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Quest\\QuestObjective.cs",
+      "Line": 121,
+      "Text": "",
+      "Context": "\r\n                if ((saveMask \u0026 QuestObjectiveSaveMask.Timer) != 0)\r\n                {\r\n                    // TODO\r\n                }\r\n            }\r\n",
+      "StartLine": 118,
+      "EndLine": 124
+    },
+    {
+      "Id": 135,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Quest\\QuestObjective.cs",
+      "Line": 130,
+      "Text": "update timer",
+      "Context": "\r\n        public void Update(double lastTick)\r\n        {\r\n            // TODO: update timer\r\n        }\r\n\r\n        private bool IsDynamic()",
+      "StartLine": 127,
+      "EndLine": 133
+    },
+    {
+      "Id": 136,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Reputation\\FactionNode.cs",
+      "Line": 67,
+      "Text": "investigate why some factions have duplicate friendship factions",
+      "Context": "        {\r\n            Entry = entry;\r\n\r\n            // TODO: investigate why some factions have duplicate friendship factions\r\n            relationships = GameTableManager.Instance.Faction2Relationship.Entries\r\n                .Where(e =\u003E (Faction)e.FactionId0 == FactionId)\r\n                .GroupBy(e =\u003E e.FactionId1)",
+      "StartLine": 64,
+      "EndLine": 70
+    },
+    {
+      "Id": 137,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Spell\\ActionSet.cs",
+      "Line": 356,
+      "Text": "this might not be correct, what about shortcuts that aren\u0027t spells?",
+      "Context": "                    ObjectId     = action?.ObjectId ?? 0,\r\n                    Location     = new ItemLocation\r\n                    {\r\n                        // TODO: this might not be correct, what about shortcuts that aren\u0027t spells?\r\n                        Location = action != null ? InventoryLocation.Ability : (InventoryLocation)300, // no idea why 300, this is what retail did\r\n                        BagIndex = (uint)(action?.Location ?? i)\r\n                    }",
+      "StartLine": 353,
+      "EndLine": 359
+    },
+    {
+      "Id": 138,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Spell\\CharacterSpell.cs",
+      "Line": 151,
+      "Text": "Handle continuous casting of spell for Player if button remains depressed",
+      "Context": "        /// \u003C/summary\u003E\r\n        public void Cast(bool buttonPressed)\r\n        {\r\n            // TODO: Handle continuous casting of spell for Player if button remains depressed\r\n\r\n            // If the player depresses button after the spell had exceeded its threshold, don\u0027t try and recast the spell until button is pressed down again.\r\n            if (!buttonPressed)",
+      "StartLine": 148,
+      "EndLine": 154
+    },
+    {
+      "Id": 139,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Spell\\Spell.cs",
+      "Line": 72,
+      "Text": "add a timer to count down on the Effect before sending the finish - sending the finish will e.g. wear off the buff",
+      "Context": "                status = SpellStatus.Finished;\r\n                log.Trace($\u0022Spell {Parameters.SpellInfo.Entry.Id} has finished.\u0022);\r\n\r\n                // TODO: add a timer to count down on the Effect before sending the finish - sending the finish will e.g. wear off the buff\r\n                //SendSpellFinish();\r\n            }\r\n        }",
+      "StartLine": 69,
+      "EndLine": 75
+    },
+    {
+      "Id": 140,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Spell\\Spell.cs",
+      "Line": 99,
+      "Text": "There are a handful of telegraphs that are attached to moving units (specifically rotating units) which this needs to be updated to account for.",
+      "Context": "                    player.SpellManager.SetGlobalSpellCooldown(Parameters.SpellInfo.GlobalCooldown.CooldownTime / 1000d);\r\n\r\n            // It\u0027s assumed that non-player entities will be stood still to cast (most do). \r\n            // TODO: There are a handful of telegraphs that are attached to moving units (specifically rotating units) which this needs to be updated to account for.\r\n            if (Caster is not IPlayer)\r\n                InitialiseTelegraphs();\r\n",
+      "StartLine": 96,
+      "EndLine": 102
+    },
+    {
+      "Id": 141,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Spell\\Spell.cs",
+      "Line": 141,
+      "Text": "Remove below line and evaluate PreReq\u0027s for Non-Player Entities",
+      "Context": "\r\n        private CastResult CheckPrerequisites()\r\n        {\r\n            // TODO: Remove below line and evaluate PreReq\u0027s for Non-Player Entities\r\n            if (Caster is not IPlayer player)\r\n                return CastResult.Ok;\r\n",
+      "StartLine": 138,
+      "EndLine": 144
+    },
+    {
+      "Id": 142,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Spell\\Spell.cs",
+      "Line": 179,
+      "Text": "this just looks like a mask for CCState enum",
+      "Context": "\r\n        private CastResult CheckCCConditions()\r\n        {\r\n            // TODO: this just looks like a mask for CCState enum\r\n            if (Parameters.SpellInfo.CasterCCConditions != null)\r\n            {\r\n            }",
+      "StartLine": 176,
+      "EndLine": 182
+    },
+    {
+      "Id": 143,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Spell\\Spell.cs",
+      "Line": 286,
+      "Text": "if there is an unhandled exception in the handler, there will be an infinite loop on Execute()",
+      "Context": "                        var info = new SpellTargetInfo.SpellTargetEffectInfo(effectId, spell4EffectsEntry);\r\n                        effectTarget.Effects.Add(info);\r\n\r\n                        // TODO: if there is an unhandled exception in the handler, there will be an infinite loop on Execute()\r\n                        handler.Invoke(this, effectTarget.Entity, info);\r\n                    }\r\n                }",
+      "StartLine": 283,
+      "EndLine": 289
+    },
+    {
+      "Id": 144,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Spell\\Spell.cs",
+      "Line": 295,
+      "Text": "implement correctly",
+      "Context": "\r\n        public bool IsMovingInterrupted()\r\n        {\r\n            // TODO: implement correctly\r\n            return Parameters.SpellInfo.Entry.CastTime \u003E 0;\r\n        }\r\n",
+      "StartLine": 292,
+      "EndLine": 298
+    },
+    {
+      "Id": 145,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Spell\\SpellEffectHandler.cs",
+      "Line": 26,
+      "Text": "once spell effect handlers aren\u0027t static, this should be injected without the factory",
+      "Context": "            if (!target.CanAttack(spell.Caster))\r\n                return;\r\n\r\n            // TODO: once spell effect handlers aren\u0027t static, this should be injected without the factory\r\n            var factory = LegacyServiceProvider.Provider.GetService\u003CIFactory\u003CIDamageCalculator\u003E\u003E();\r\n            var damageCalculator = factory.Resolve();\r\n            damageCalculator.CalculateDamage(spell.Caster, target, spell, info);",
+      "StartLine": 23,
+      "EndLine": 29
+    },
+    {
+      "Id": 146,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Spell\\SpellEffectHandler.cs",
+      "Line": 71,
+      "Text": "handle NPC mounting?",
+      "Context": "        [SpellEffectHandler(SpellEffectType.SummonMount)]\r\n        public static void HandleEffectSummonMount(ISpell spell, IUnitEntity target, ISpellTargetEffectInfo info)\r\n        {\r\n            // TODO: handle NPC mounting?\r\n            if (target is not IPlayer player)\r\n                return;\r\n",
+      "StartLine": 68,
+      "EndLine": 74
+    },
+    {
+      "Id": 147,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Spell\\SpellEffectHandler.cs",
+      "Line": 78,
+      "Text": "needs to be replaced once spell effect handlers aren\u0027t static",
+      "Context": "            if (!player.CanMount())\r\n                return;\r\n\r\n            // TODO: needs to be replaced once spell effect handlers aren\u0027t static\r\n            var factory = LegacyServiceProvider.Provider.GetService\u003CIEntityFactory\u003E();\r\n\r\n            var mount = factory.CreateEntity\u003CIMountEntity\u003E();",
+      "StartLine": 75,
+      "EndLine": 81
+    },
+    {
+      "Id": 148,
+      "Type": "FIXME",
+      "File": "Source\\NexusForever.Game\\Spell\\SpellEffectHandler.cs",
+      "Line": 103,
+      "Text": "also cast 52539,Riding License - Riding Skill 1 - SWC - Tier 1,34464",
+      "Context": "            if (player.Map.CanEnter(mount, position))\r\n                player.Map.EnqueueAdd(mount, position);\r\n\r\n            // FIXME: also cast 52539,Riding License - Riding Skill 1 - SWC - Tier 1,34464\r\n            // FIXME: also cast 80530,Mount Sprint  - Tier 2,36122\r\n\r\n            player.CastSpell(52539, new SpellParameters());",
+      "StartLine": 100,
+      "EndLine": 106
+    },
+    {
+      "Id": 149,
+      "Type": "FIXME",
+      "File": "Source\\NexusForever.Game\\Spell\\SpellEffectHandler.cs",
+      "Line": 104,
+      "Text": "also cast 80530,Mount Sprint  - Tier 2,36122",
+      "Context": "                player.Map.EnqueueAdd(mount, position);\r\n\r\n            // FIXME: also cast 52539,Riding License - Riding Skill 1 - SWC - Tier 1,34464\r\n            // FIXME: also cast 80530,Mount Sprint  - Tier 2,36122\r\n\r\n            player.CastSpell(52539, new SpellParameters());\r\n            player.CastSpell(80530, new SpellParameters());",
+      "StartLine": 101,
+      "EndLine": 107
+    },
+    {
+      "Id": 150,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Spell\\SpellEffectHandler.cs",
+      "Line": 125,
+      "Text": "/FIXME: Add duration into the queue so that the spell will automatically finish at the correct time. This is a workaround for Full Screen Effects.",
+      "Context": "        [SpellEffectHandler(SpellEffectType.FullScreenEffect)]\r\n        public static void HandleFullScreenEffect(ISpell spell, IUnitEntity target, ISpellTargetEffectInfo info)\r\n        {\r\n            // TODO/FIXME: Add duration into the queue so that the spell will automatically finish at the correct time. This is a workaround for Full Screen Effects.\r\n            //events.EnqueueEvent(new Event.SpellEvent(info.Entry.DurationTime / 1000d, () =\u003E { status = SpellStatus.Finished; SendSpellFinish(); }));\r\n        }\r\n",
+      "StartLine": 122,
+      "EndLine": 128
+    },
+    {
+      "Id": 151,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Spell\\SpellEffectHandler.cs",
+      "Line": 213,
+      "Text": "needs to be replaced once spell effect handlers aren\u0027t static",
+      "Context": "                player.VanityPetGuid = 0u;\r\n            }\r\n\r\n            // TODO: needs to be replaced once spell effect handlers aren\u0027t static\r\n            var factory = LegacyServiceProvider.Provider.GetService\u003CIEntityFactory\u003E();\r\n\r\n            var pet = factory.CreateEntity\u003CIPetEntity\u003E();",
+      "StartLine": 210,
+      "EndLine": 216
+    },
+    {
+      "Id": 152,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Spell\\SpellEffectHandler.cs",
+      "Line": 245,
+      "Text": "I suppose these could be cached somewhere instead of generating them every single effect?",
+      "Context": "        [SpellEffectHandler(SpellEffectType.UnitPropertyModifier)]\r\n        public static void HandleEffectPropertyModifier(ISpell spell, IUnitEntity target, ISpellTargetEffectInfo info)\r\n        {\r\n            // TODO: I suppose these could be cached somewhere instead of generating them every single effect?\r\n            SpellPropertyModifier modifier = \r\n                new SpellPropertyModifier((Property)info.Entry.DataBits00, \r\n                    info.Entry.DataBits01, ",
+      "StartLine": 242,
+      "EndLine": 248
+    },
+    {
+      "Id": 153,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Spell\\SpellEffectHandler.cs",
+      "Line": 254,
+      "Text": "Handle removing spell modifiers",
+      "Context": "                    BitConverter.UInt32BitsToSingle(info.Entry.DataBits04));\r\n            target.AddSpellModifierProperty(modifier, spell.Parameters.SpellInfo.Entry.Id);\r\n\r\n            // TODO: Handle removing spell modifiers\r\n\r\n            //if (info.Entry.DurationTime \u003E 0d)\r\n            //    events.EnqueueEvent(new SpellEvent(info.Entry.DurationTime / 1000d, () =\u003E",
+      "StartLine": 251,
+      "EndLine": 257
+    },
+    {
+      "Id": 154,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Spell\\SpellTargetInfo.cs",
+      "Line": 40,
+      "Text": "handle this correctly",
+      "Context": "\r\n            public void AddDamage(DamageType damageType, uint damage)\r\n            {\r\n                // TODO: handle this correctly\r\n                Damage = new DamageDescription\r\n                {\r\n                    DamageType      = damageType,",
+      "StartLine": 37,
+      "EndLine": 43
+    },
+    {
+      "Id": 155,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Spell\\Telegraph.cs",
+      "Line": 103,
+      "Text": "If target is higher or lower than telegraph height, this should not hit. Confirm functionality.",
+      "Context": "                    float telegraphHeight = TelegraphDamage.Param01;\r\n                    float telegraphLength = TelegraphDamage.Param02;\r\n\r\n                    // TODO: If target is higher or lower than telegraph height, this should not hit. Confirm functionality.\r\n                    if (position.Y \u003E= Position.Y \u002B telegraphHeight || position.Y \u003C= Position.Y - telegraphHeight)\r\n                        return false;\r\n",
+      "StartLine": 100,
+      "EndLine": 106
+    },
+    {
+      "Id": 156,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game.Static\\Achievement\\AchievementType.cs",
+      "Line": 3,
+      "Text": "name more",
+      "Context": "namespace NexusForever.Game.Static.Achievement\r\n{\r\n    // TODO: name more\r\n    public enum AchievementType\r\n    {\r\n        KillCreatureEntry = 1,",
+      "StartLine": 1,
+      "EndLine": 6
+    },
+    {
+      "Id": 157,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game.Static\\Entity\\InventoryLocation.cs",
+      "Line": 3,
+      "Text": "research this more",
+      "Context": "namespace NexusForever.Game.Static.Entity\r\n{\r\n    // TODO: research this more\r\n    public enum InventoryLocation\r\n    {\r\n        [InventoryLocation(30u)]",
+      "StartLine": 1,
+      "EndLine": 6
+    },
+    {
+      "Id": 158,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game.Static\\Entity\\ResurrectionType.cs",
+      "Line": 13,
+      "Text": "Add Holocrypt to below masks when we support them",
+      "Context": "        ExitInstance            = 32,\r\n        WakeHereServiceToken    = 64,\r\n\r\n        // TODO: Add Holocrypt to below masks when we support them\r\n        OpenWorld               = WakeHere | WakeHereServiceToken,\r\n        Dungeon                 = ExitInstance\r\n    }",
+      "StartLine": 10,
+      "EndLine": 16
+    },
+    {
+      "Id": 159,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game.Static\\Entity\\StatType.cs",
+      "Line": 7,
+      "Text": "research this more",
+      "Context": "    {\r\n        Integer,\r\n        Float,\r\n        // TODO: research this more\r\n        // 12 and 13 are the only stats to use the value sent with this type\r\n        Data\r\n    }",
+      "StartLine": 4,
+      "EndLine": 10
+    },
+    {
+      "Id": 160,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game.Static\\Guild\\GuildRankPermission.cs",
+      "Line": 39,
+      "Text": "this might need to be moved, different guild types might have different default permissions",
+      "Context": "        DecorateCommunity              = 0x40000000,\r\n        ChangeCommunityRemodelOptions  = 0x80000000,\r\n\r\n        // TODO: this might need to be moved, different guild types might have different default permissions\r\n        Leader                         = 0xFFFFFFFF - Disabled,\r\n        Council                        = OfficerChat | MemberChat | Kick | Invite | ChangeMemberRank | Vote\r\n    }",
+      "StartLine": 36,
+      "EndLine": 42
+    },
+    {
+      "Id": 161,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game.Static\\Quest\\QuestObjectiveType.cs",
+      "Line": 3,
+      "Text": "name more of these",
+      "Context": "namespace NexusForever.Game.Static.Quest\r\n{\r\n    // TODO: name more of these\r\n    public enum QuestObjectiveType\r\n    {\r\n        KillCreature                 = 2,  // data = CreatureId, ObjectiveText describes killing creature (Count: 598) (e.g. http://wildstar.mmorpg-life.com/quests/the-mother-of-all-spiders/)",
+      "StartLine": 1,
+      "EndLine": 6
+    },
+    {
+      "Id": 162,
+      "Type": "FIXME",
+      "File": "Source\\NexusForever.Network\\Session\\GameSession.cs",
+      "Line": 226,
+      "Text": "workaround for now. possible performance impact.",
+      "Context": "                    \u0026\u0026 opcode != GameMessageOpcode.ClientEntityCommand)\r\n                    log.Trace($\u0022Received packet {opcode}(0x{opcode:X}).\u0022);\r\n\r\n                // FIXME workaround for now. possible performance impact. \r\n                // ClientPing does not currently work and the session times out after 300s -\u003E this keeps the session alive if -any- client packet is received\r\n                Heartbeat.OnHeartbeat();\r\n",
+      "StartLine": 223,
+      "EndLine": 229
+    },
+    {
+      "Id": 163,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Network.Sts\\Model\\ServerErrorMessage.cs",
+      "Line": 23,
+      "Text": "",
+      "Context": "            writer.WriteEndAttribute();\r\n\r\n            writer.WriteStartAttribute(\u0022server\u0022);\r\n            writer.WriteValue(0); // TODO\r\n            writer.WriteEndAttribute();\r\n\r\n            writer.WriteStartAttribute(\u0022module\u0022);",
+      "StartLine": 20,
+      "EndLine": 26
+    },
+    {
+      "Id": 164,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Network.Sts\\Model\\ServerErrorMessage.cs",
+      "Line": 27,
+      "Text": "",
+      "Context": "            writer.WriteEndAttribute();\r\n\r\n            writer.WriteStartAttribute(\u0022module\u0022);\r\n            writer.WriteValue(0); // TODO\r\n            writer.WriteEndAttribute();\r\n\r\n            writer.WriteStartAttribute(\u0022line\u0022);",
+      "StartLine": 24,
+      "EndLine": 30
+    },
+    {
+      "Id": 165,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Network.Sts\\Model\\ServerErrorMessage.cs",
+      "Line": 31,
+      "Text": "",
+      "Context": "            writer.WriteEndAttribute();\r\n\r\n            writer.WriteStartAttribute(\u0022line\u0022);\r\n            writer.WriteValue(0); // TODO\r\n            writer.WriteEndAttribute();\r\n\r\n            writer.WriteStartAttribute(\u0022text\u0022);",
+      "StartLine": 28,
+      "EndLine": 34
+    },
+    {
+      "Id": 166,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Network.Sts\\Model\\ServerErrorMessage.cs",
+      "Line": 35,
+      "Text": "",
+      "Context": "            writer.WriteEndAttribute();\r\n\r\n            writer.WriteStartAttribute(\u0022text\u0022);\r\n            writer.WriteValue(0); // TODO\r\n            writer.WriteEndAttribute();\r\n\r\n            writer.WriteEndElement();",
+      "StartLine": 32,
+      "EndLine": 38
+    },
+    {
+      "Id": 167,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Script.Alizar\\NorthernWilds\\NorthernWildsMapScript.cs",
+      "Line": 41,
+      "Text": "OnEnterZone work for empowered tower",
+      "Context": "            }\r\n        }\r\n\r\n        // TODO: OnEnterZone work for empowered tower\r\n    }\r\n}",
+      "StartLine": 38,
+      "EndLine": 43
+    },
+    {
+      "Id": 168,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Script.Main\\AI\\CombatAI.cs",
+      "Line": 23,
+      "Text": "",
+      "Context": "            if (!owner.IsAlive)\r\n                return;\r\n\r\n            // TODO\r\n        }\r\n\r\n        public void OnThreatAddTarget(IHostileEntity hostile)",
+      "StartLine": 20,
+      "EndLine": 26
+    },
+    {
+      "Id": 169,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Script.Main\\AI\\SplineAI.cs",
+      "Line": 30,
+      "Text": "Rawaho, handle negative spline speed and additional modes...",
+      "Context": "            if (owner.Spline == null)\r\n                return;\r\n\r\n            // TODO: Rawaho, handle negative spline speed and additional modes...\r\n            if (owner.Spline.Mode \u003E SplineMode.CyclicReverse || owner.Spline.Speed == -1)\r\n                return;\r\n",
+      "StartLine": 27,
+      "EndLine": 33
+    },
+    {
+      "Id": 170,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Script.Olyssia\\CrimsonIsle\\CrimsonIsleMapScript.cs",
+      "Line": 46,
+      "Text": "OnEnterZone for Crash Site objective",
+      "Context": "            }\r\n        }\r\n\r\n        // TODO: OnEnterZone for Crash Site objective\r\n    }\r\n}",
+      "StartLine": 43,
+      "EndLine": 48
+    },
+    {
+      "Id": 171,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Server.GroupServer\\Character\\Character.cs",
+      "Line": 116,
+      "Text": "",
+      "Context": "            set =\u003E SetProperty(Property.InterruptArmorThreshold, value);\r\n        }\r\n\r\n        // TODO\r\n        public float Absorption { get; set; }\r\n        public float MaxAbsorption { get; set; }\r\n",
+      "StartLine": 113,
+      "EndLine": 119
+    },
+    {
+      "Id": 172,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Server.GroupServer\\Character\\Character.cs",
+      "Line": 132,
+      "Text": "",
+      "Context": "            set =\u003E SetProperty(Property.BaseFocusPool, value);\r\n        }\r\n\r\n        // TODO\r\n        public float HealingAbsorb { get; set; }\r\n        public float MaxHealingAbsorb { get; set; }\r\n",
+      "StartLine": 129,
+      "EndLine": 135
+    },
+    {
+      "Id": 173,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Server.GroupServer\\Character\\Character.cs",
+      "Line": 165,
+      "Text": "",
+      "Context": "            }\r\n        }\r\n\r\n        // TODO\r\n        public uint PhaseFlags1 { get; } = 1;\r\n        public uint PhaseFlags2 { get; } = 1;\r\n",
+      "StartLine": 162,
+      "EndLine": 168
+    },
+    {
+      "Id": 174,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Account\\Costume\\AccountCostumeManager.cs",
+      "Line": 57,
+      "Text": "make item soulbound",
+      "Context": "\r\n            UnlockItem(item.Id);\r\n\r\n            // TODO: make item soulbound\r\n        }\r\n\r\n        /// \u003Csummary\u003E",
+      "StartLine": 54,
+      "EndLine": 60
+    },
+    {
+      "Id": 175,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Account\\Currency\\AccountCurrencyManager.cs",
+      "Line": 27,
+      "Text": "Fix level 50 creation",
+      "Context": "\r\n            foreach (AccountCurrencyModel currencyModel in model.AccountCurrency)\r\n            {\r\n                // Disabled Character Token for now due to causing server errors if the player tries to use it. TODO: Fix level 50 creation\r\n                if ((AccountCurrencyType)currencyModel.CurrencyId == AccountCurrencyType.PromotionToken)\r\n                    continue;\r\n",
+      "StartLine": 24,
+      "EndLine": 30
+    },
+    {
+      "Id": 176,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Account\\Currency\\AccountCurrencyManager.cs",
+      "Line": 96,
+      "Text": "Ensure that we\u0027re not at cap - is there a cap?",
+      "Context": "            if (!accountCurrency.CanAfford(amount))\r\n                throw new ArgumentException($\u0022Trying to remove more currency {accountCurrency.CurrencyId} than the player has!\u0022);\r\n\r\n            // TODO: Ensure that we\u0027re not at cap - is there a cap?\r\n            accountCurrency.SubtractAmount(amount);\r\n            SendAccountCurrencyUpdate(accountCurrency, reason);\r\n        }",
+      "StartLine": 93,
+      "EndLine": 99
+    },
+    {
+      "Id": 177,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Account\\Reward\\RewardPropertyManager.cs",
+      "Line": 55,
+      "Text": "If the RewardProperty value is higher on Load that the Entitlement.",
+      "Context": "                if (entitlementEntry == null)\r\n                    throw new InvalidOperationException();\r\n\r\n                // TODO: If the RewardProperty value is higher on Load that the Entitlement.\r\n                // Should we set the Entitlement to match? This is only necessary for things like Bank Slots (4 for Signature, 2 for Basic), Auction Slots, and Commodity Slots.\r\n                // Do we know if you subscribed, then unsubscribed, that you would keep those Bank Slots? Did they get greyed out and unusable?\r\n                EntitlementFlags entitlementFlags = (EntitlementFlags)entitlementEntry.Flags;",
+      "StartLine": 52,
+      "EndLine": 58
+    },
+    {
+      "Id": 178,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Cinematic\\Cinematics\\CrimsonIsleOnCreate.cs",
+      "Line": 30,
+      "Text": "Need parse of Crimson Isle cinematic to finish",
+      "Context": "\r\n        private void SetupActors()\r\n        {\r\n            // TODO: Need parse of Crimson Isle cinematic to finish\r\n        }\r\n\r\n        private void SetupTexts()",
+      "StartLine": 27,
+      "EndLine": 33
+    },
+    {
+      "Id": 179,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Cinematic\\Cinematics\\NoviceTutorialOnEnter.cs",
+      "Line": 116,
+      "Text": "Find right offset number",
+      "Context": "                case Race.Mechari:\r\n                case Race.Mordesh:\r\n                case Race.Granok:\r\n                case Race.Human: // TODO: Find right offset number\r\n                case Race.Draken: // TODO: Find right offset number\r\n                    slot211 = 69;\r\n                    break;",
+      "StartLine": 113,
+      "EndLine": 119
+    },
+    {
+      "Id": 180,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Cinematic\\Cinematics\\NoviceTutorialOnEnter.cs",
+      "Line": 117,
+      "Text": "Find right offset number",
+      "Context": "                case Race.Mordesh:\r\n                case Race.Granok:\r\n                case Race.Human: // TODO: Find right offset number\r\n                case Race.Draken: // TODO: Find right offset number\r\n                    slot211 = 69;\r\n                    break;\r\n            }",
+      "StartLine": 114,
+      "EndLine": 120
+    },
+    {
+      "Id": 181,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\Movement\\MovementManager.cs",
+      "Line": 725,
+      "Text": "implement spline rotation",
+      "Context": "            SetState(StateFlags.Move);\r\n            SetMoveDefaults(false);\r\n\r\n            // TODO: implement spline rotation\r\n            /*if (rotation)\r\n                SetRotationSpline();\r\n            else*/",
+      "StartLine": 722,
+      "EndLine": 728
+    },
+    {
+      "Id": 182,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\Movement\\MovementManager.cs",
+      "Line": 769,
+      "Text": "calculate speed based on entity being followed.",
+      "Context": "                Map   = entity.Map\r\n            };\r\n\r\n            // TODO: calculate speed based on entity being followed.\r\n            List\u003CVector3\u003E nodes = generator.CalculatePath();\r\n            SetPositionPath(nodes, SplineType.Linear, SplineMode.OneShot, 8f);\r\n        }",
+      "StartLine": 766,
+      "EndLine": 772
+    },
+    {
+      "Id": 183,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Map\\Instance\\ContentInstancedMap.cs",
+      "Line": 39,
+      "Text": "check group lock",
+      "Context": "                return matchMapLock ?? mapLockManager.CreateMatchLock(match);\r\n            }\r\n\r\n            // TODO: check group lock\r\n\r\n            IMapLock soloMapLock = mapLockManager.GetSoloLock(player.Identity, Entry.Id);\r\n            return soloMapLock ?? mapLockManager.CreateSoloLock(player.Identity, Entry.Id);",
+      "StartLine": 36,
+      "EndLine": 42
+    },
+    {
+      "Id": 184,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Map\\Instance\\ContentMapInstance.cs",
+      "Line": 68,
+      "Text": "fallback to default return location",
+      "Context": "                    return mapPosition;\r\n            }\r\n\r\n            // TODO: fallback to default return location\r\n            // maybe recall position?\r\n\r\n            return null;",
+      "StartLine": 65,
+      "EndLine": 71
+    },
+    {
+      "Id": 185,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Map\\Instance\\MapInstance.cs",
+      "Line": 85,
+      "Text": "find where this should come from, this is just an arbitrary value",
+      "Context": "\r\n            base.Initialise(entry);\r\n\r\n            // TODO: find where this should come from, this is just an arbitrary value\r\n            instanceLimit = 100u;\r\n        }\r\n",
+      "StartLine": 82,
+      "EndLine": 88
+    },
+    {
+      "Id": 186,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Map\\Instance\\ResidenceMapInstance.cs",
+      "Line": 314,
+      "Text": "decide how to use the UseServiceToken value in DecorUpdate",
+      "Context": "        {\r\n            foreach (DecorUpdate update in housingDecorUpdate.DecorUpdates)\r\n            {\r\n                // TODO: decide how to use the UseServiceToken value in DecorUpdate\r\n\r\n                if (!residences.TryGetValue(update.DecorInfo.TargetResidence.ToGameIdentity(), out IResidence residence)\r\n                    || !residence.CanModifyResidence(player))",
+      "StartLine": 311,
+      "EndLine": 317
+    },
+    {
+      "Id": 187,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Map\\Instance\\ResidenceMapInstance.cs",
+      "Line": 362,
+      "Text": "show error",
+      "Context": "            {\r\n                /*if (!player.CurrencyManager.CanAfford((byte)entry.CostCurrencyTypeId, entry.Cost))\r\n                {\r\n                    // TODO: show error\r\n                    return;\r\n                }\r\n",
+      "StartLine": 359,
+      "EndLine": 365
+    },
+    {
+      "Id": 188,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Map\\Instance\\ResidenceMapInstance.cs",
+      "Line": 444,
+      "Text": "used for decor that have an associated entity",
+      "Context": "                {\r\n                    if (decor.Entry.Creature2IdActiveProp != 0u)\r\n                    {\r\n                        // TODO: used for decor that have an associated entity\r\n                    }\r\n\r\n                    // crate-\u003Eworld",
+      "StartLine": 441,
+      "EndLine": 447
+    },
+    {
+      "Id": 189,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Map\\Instance\\ResidenceMapInstance.cs",
+      "Line": 542,
+      "Text": "Calculate position based on individual maps on Community \u0026 Warplot residences",
+      "Context": "\r\n            WorldSocketEntry worldSocketEntry = GameTableManager.Instance.WorldSocket.GetEntry(residenceOld.GetPlot((byte)update.PlotIndex).PlotEntry.WorldSocketId);\r\n\r\n            // TODO: Calculate position based on individual maps on Community \u0026 Warplot residences\r\n            var worldPosition = new Vector3(1472f \u002B update.Position.X, update.Position.Y, 1440f \u002B update.Position.Z);\r\n\r\n            (uint gridX, uint gridZ) = MapGrid.GetGridCoord(worldPosition);",
+      "StartLine": 539,
+      "EndLine": 545
+    },
+    {
+      "Id": 190,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Map\\Instance\\ResidenceMapInstance.cs",
+      "Line": 549,
+      "Text": "Investigate need for offset.",
+      "Context": "            (uint localCellX, uint localCellZ) = MapCell.GetCellCoord(worldPosition);\r\n            (uint globalCellX, uint globalCellZ) = (gridX * MapDefines.GridCellCount \u002B localCellX, gridZ * MapDefines.GridCellCount \u002B localCellZ);\r\n\r\n            // TODO: Investigate need for offset.\r\n            // Offset added due to calculation being \u002B/- 1 sometimes when placing very close to plots. They were valid placements in the client, though.\r\n            uint maxBound = worldSocketEntry.BoundIds.Max() \u002B 1;\r\n            uint minBound = worldSocketEntry.BoundIds.Min() - 1;",
+      "StartLine": 546,
+      "EndLine": 552
+    },
+    {
+      "Id": 191,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Map\\Lock\\MapLockManager.cs",
+      "Line": 35,
+      "Text": "load locks from database",
+      "Context": "\r\n        public void Initialise()\r\n        {\r\n            // TODO: load locks from database\r\n        }\r\n\r\n        /// \u003Csummary\u003E",
+      "StartLine": 32,
+      "EndLine": 38
+    },
+    {
+      "Id": 192,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Matching\\Queue\\MatchingQueueGroupMatcher.cs",
+      "Line": 82,
+      "Text": "MMR?",
+      "Context": "            }\r\n\r\n            // additional checks needed for match?\r\n            // TODO: MMR?\r\n            // TODO: Ignore list?\r\n\r\n            return true;",
+      "StartLine": 79,
+      "EndLine": 85
+    },
+    {
+      "Id": 193,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Matching\\Queue\\MatchingQueueGroupMatcher.cs",
+      "Line": 83,
+      "Text": "Ignore list?",
+      "Context": "\r\n            // additional checks needed for match?\r\n            // TODO: MMR?\r\n            // TODO: Ignore list?\r\n\r\n            return true;\r\n        }",
+      "StartLine": 80,
+      "EndLine": 86
+    },
+    {
+      "Id": 194,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Matching\\Queue\\MatchingQueueMatcher.cs",
+      "Line": 33,
+      "Text": "how smart should this be?",
+      "Context": "        {\r\n            log.LogTrace($\u0022Matching queue proposal {matchingQueueProposal.Guid} against {matchingQueueGroups.Count} matching queue groups...\u0022);\r\n\r\n            // TODO: how smart should this be?\r\n            // currently we just match with the first matching queue group with valid criteria\r\n            // might be able to take into account queue times, priorty, etc...\r\n            foreach (IMatchingQueueGroup matchingQueueGroup in matchingQueueGroups)",
+      "StartLine": 30,
+      "EndLine": 36
+    },
+    {
+      "Id": 195,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Prerequisite\\Check\\PrerequisiteCheckHoverboardUsage.cs",
+      "Line": 12,
+      "Text": "Only used in Mount check prerequisites. Its use is unknown.",
+      "Context": "    {\r\n        public bool Meets(IPlayer player, PrerequisiteComparison comparison, uint value, uint objectId, IPrerequisiteParameters parameters)\r\n        {\r\n            // TODO: Only used in Mount check prerequisites. Its use is unknown.\r\n\r\n            return true;\r\n        }",
+      "StartLine": 9,
+      "EndLine": 15
+    },
+    {
+      "Id": 196,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Prerequisite\\Check\\PrerequisiteCheckMountUsage.cs",
+      "Line": 12,
+      "Text": "Only used in Mount check prerequisites. Its use is unknown.",
+      "Context": "    {\r\n        public bool Meets(IPlayer player, PrerequisiteComparison comparison, uint value, uint objectId, IPrerequisiteParameters parameters)\r\n        {\r\n            // TODO: Only used in Mount check prerequisites. Its use is unknown.\r\n\r\n            return true;\r\n        }",
+      "StartLine": 9,
+      "EndLine": 15
+    },
+    {
+      "Id": 197,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Prerequisite\\Check\\PrerequisiteCheckPlane.cs",
+      "Line": 13,
+      "Text": "Investigate further.",
+      "Context": "        public bool Meets(IPlayer player, PrerequisiteComparison comparison, uint value, uint objectId, IPrerequisiteParameters parameters)\r\n        {\r\n            // Unknown how this works at this time, but there is a Spell Effect called \u0022ChangePlane\u0022. Could be related.\r\n            // TODO: Investigate further.\r\n\r\n            // Returning true by default as many mounts used this\r\n            return true;",
+      "StartLine": 10,
+      "EndLine": 16
+    },
+    {
+      "Id": 198,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Prerequisite\\Check\\PrerequisiteCheckSpellObj.cs",
+      "Line": 25,
+      "Text": "Confirm how the objectId is calculated. It seems like this check always checks for a Spell that is determined by an objectId.",
+      "Context": "\r\n        public bool Meets(IPlayer player, PrerequisiteComparison comparison, uint value, uint objectId, IPrerequisiteParameters parameters)\r\n        {\r\n            // TODO: Confirm how the objectId is calculated. It seems like this check always checks for a Spell that is determined by an objectId.\r\n\r\n            // Error message is \u0022Spell requirement not met\u0022\r\n",
+      "StartLine": 22,
+      "EndLine": 28
+    },
+    {
+      "Id": 199,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Prerequisite\\Check\\PrerequisiteCheckVital.cs",
+      "Line": 27,
+      "Text": "Uncomment when Vitals are added ;)",
+      "Context": "        {\r\n            switch (comparison)\r\n            {\r\n                // TODO: Uncomment when Vitals are added ;)\r\n\r\n                // case PrerequisiteComparison.Equal:\r\n                //     return player.GetVitalValue((Vital)objectId) == value;",
+      "StartLine": 24,
+      "EndLine": 30
+    },
+    {
+      "Id": 200,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Network.Internal\\Message\\Guild\\GuildCreatedMessage.cs",
+      "Line": 5,
+      "Text": "should be updated once GuildServer is implemented",
+      "Context": "\r\nnamespace NexusForever.Network.Internal.Message.Guild\r\n{\r\n    // TODO: should be updated once GuildServer is implemented\r\n    public class GuildCreatedMessage\r\n    {\r\n        public ulong GuildId { get; set; }",
+      "StartLine": 2,
+      "EndLine": 8
+    },
+    {
+      "Id": 201,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Network.Internal\\Message\\Guild\\GuildDisbandedMessage.cs",
+      "Line": 3,
+      "Text": "should be updated once GuildServer is implemented",
+      "Context": "namespace NexusForever.Network.Internal.Message.Guild\r\n{\r\n    // TODO: should be updated once GuildServer is implemented\r\n    public class GuildDisbandedMessage\r\n    {\r\n        public ulong GuildId { get; set; }",
+      "StartLine": 1,
+      "EndLine": 6
+    },
+    {
+      "Id": 202,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Network.Internal\\Message\\Guild\\GuildMemberAddedMessage.cs",
+      "Line": 6,
+      "Text": "should be updated once GuildServer is implemented",
+      "Context": "\r\nnamespace NexusForever.Network.Internal.Message.Guild\r\n{\r\n    // TODO: should be updated once GuildServer is implemented\r\n    public class GuildMemberAddedMessage\r\n    {\r\n        public ulong GuildId { get; set; }",
+      "StartLine": 3,
+      "EndLine": 9
+    },
+    {
+      "Id": 203,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Network.Internal\\Message\\Guild\\GuildMemberRankUpdatedMessage.cs",
+      "Line": 6,
+      "Text": "should be updated once GuildServer is implemented",
+      "Context": "\r\nnamespace NexusForever.Network.Internal.Message.Guild\r\n{\r\n    // TODO: should be updated once GuildServer is implemented\r\n    public class GuildMemberRankUpdatedMessage\r\n    {\r\n        public ulong GuildId { get; set; }",
+      "StartLine": 3,
+      "EndLine": 9
+    },
+    {
+      "Id": 204,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Network.Internal\\Message\\Guild\\GuildMemberRemovedMessage.cs",
+      "Line": 6,
+      "Text": "should be updated once GuildServer is implemented",
+      "Context": "\r\nnamespace NexusForever.Network.Internal.Message.Guild\r\n{\r\n    // TODO: should be updated once GuildServer is implemented\r\n    public class GuildMemberRemovedMessage\r\n    {\r\n        public ulong GuildId { get; set; }",
+      "StartLine": 3,
+      "EndLine": 9
+    },
+    {
+      "Id": 205,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Network.Internal\\Message\\Player\\PlayerGuildAssociationUpdatedMessage.cs",
+      "Line": 5,
+      "Text": "update this once Guild server is implemented",
+      "Context": "\r\nnamespace NexusForever.Network.Internal.Message.Player\r\n{\r\n    // TODO: update this once Guild server is implemented\r\n    public class PlayerGuildAssociationUpdatedMessage\r\n    {\r\n        public Identity Identity { get; set; }",
+      "StartLine": 2,
+      "EndLine": 8
+    },
+    {
+      "Id": 206,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Network.World\\Message\\Model\\Bi0635.cs",
+      "Line": 8,
+      "Text": "Figure out what to read now that its bidirectional.",
+      "Context": "    [Message(GameMessageOpcode.Bi0635)]\r\n    public class Bi0635 : IWritable\r\n    {\r\n        // TODO: Figure out what to read now that its bidirectional.\r\n        public uint Unknown0 { get; set; } = 0;\r\n\r\n        public void Write(GamePacketWriter writer)",
+      "StartLine": 5,
+      "EndLine": 11
+    },
+    {
+      "Id": 207,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Network.World\\Message\\Model\\ClientPackedWorld.cs",
+      "Line": 8,
+      "Text": "research this more",
+      "Context": "    [Message(GameMessageOpcode.ClientPackedWorld)]\r\n    public class ClientPackedWorld : IReadable\r\n    {\r\n        // TODO: research this more\r\n        // client hardcoded value of either 11 or 19 depending on what function sends the packet\r\n        public byte Unknown0 { get; private set; }\r\n        public byte[] Data { get; private set; }",
+      "StartLine": 5,
+      "EndLine": 11
+    },
+    {
+      "Id": 208,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Script.Instance\\Arena\\TheSlaughterdome\\TheSlaughterdomeEventScript.cs",
+      "Line": 89,
+      "Text": "resurrection timer and auto release",
+      "Context": "\r\n        public void OnDeath(IUnitEntity entity)\r\n        {\r\n            // TODO: resurrection timer and auto release\r\n            // TODO: spawn flag\r\n        }\r\n",
+      "StartLine": 86,
+      "EndLine": 92
+    },
+    {
+      "Id": 209,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Script.Instance\\Arena\\TheSlaughterdome\\TheSlaughterdomeEventScript.cs",
+      "Line": 90,
+      "Text": "spawn flag",
+      "Context": "        public void OnDeath(IUnitEntity entity)\r\n        {\r\n            // TODO: resurrection timer and auto release\r\n            // TODO: spawn flag\r\n        }\r\n\r\n        public void OnResurrection(IPlayer player)",
+      "StartLine": 87,
+      "EndLine": 93
+    },
+    {
+      "Id": 210,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Script.Instance\\Arena\\TheSlaughterdome\\TheSlaughterdomeEventScript.cs",
+      "Line": 95,
+      "Text": "move to spawn position",
+      "Context": "\r\n        public void OnResurrection(IPlayer player)\r\n        {\r\n            // TODO: move to spawn position\r\n        }\r\n    }\r\n}",
+      "StartLine": 92,
+      "EndLine": 98
+    },
+    {
+      "Id": 211,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Script.Instance\\Arena\\TheSlaughterdome\\TheSlaughterdomeMapScript.cs",
+      "Line": 49,
+      "Text": "this is a hack, really need local teleport implemented",
+      "Context": "        {\r\n            base.OnPvpMatchFinish(matchWinner, matchEndReason);\r\n\r\n            // TODO: this is a hack, really need local teleport implemented\r\n            /*foreach (IMatchTeam matchTeam in map.Match.GetTeams())\r\n            {\r\n                var entrance = matchingDataManager.GetMapEntrance(map.Entry.Id, (byte)matchTeam.Team);",
+      "StartLine": 46,
+      "EndLine": 52
+    },
+    {
+      "Id": 212,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Server.Friendship\\Game\\Account\\AccountManager.cs",
+      "Line": 93,
+      "Text": "should this also fetch from the API?",
+      "Context": "            if (_accountEmailCache.TryGetValue(email, out Account account))\r\n                return account;\r\n\r\n            // TODO: should this also fetch from the API?\r\n            AccountModel databaseAccount = await _repository.GetAccountAsync(email);\r\n            if (databaseAccount == null)\r\n                return null;",
+      "StartLine": 90,
+      "EndLine": 96
+    },
+    {
+      "Id": 213,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Server.Friendship\\Network\\Internal\\OutboxMessagePublisher.cs",
+      "Line": 8,
+      "Text": "Rawaho, standardise this across all servers and move to a shared library.",
+      "Context": "\r\nnamespace NexusForever.Server.Friendship.Network.Internal\r\n{\r\n    // TODO: Rawaho, standardise this across all servers and move to a shared library.\r\n    public class OutboxMessagePublisher : IInternalMessagePublisher\r\n    {\r\n        #region Dependency Injection",
+      "StartLine": 5,
+      "EndLine": 11
+    },
+    {
+      "Id": 214,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.WorldServer\\Command\\Handler\\BroadcastCommandCategory.cs",
+      "Line": 24,
+      "Text": "move commands to dependency injection...",
+      "Context": "            [Parameter(\u0022Message to broadcast.\u0022)]\r\n            string message)\r\n        {\r\n            // TODO: move commands to dependency injection...\r\n            var networkManager = LegacyServiceProvider.Provider.GetService\u003CINetworkManager\u003CIWorldSession\u003E\u003E();\r\n            foreach (IWorldSession session in networkManager)\r\n            {",
+      "StartLine": 21,
+      "EndLine": 27
+    },
+    {
+      "Id": 215,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.WorldServer\\Command\\Handler\\CurrencyCommandCategory.cs",
+      "Line": 28,
+      "Text": "Fix level 50 creation",
+      "Context": "                uint amount)\r\n            {\r\n                AccountCurrencyTypeEntry entry = GameTableManager.Instance.AccountCurrencyType.GetEntry((uint)currencyId);\r\n                if (entry == null || currencyId == AccountCurrencyType.PromotionToken) // Disabled Character Token for now due to causing server errors if the player tries to use it. TODO: Fix level 50 creation\r\n                {\r\n                    context.SendMessage(\u0022Invalid currencyId. Please try again.\u0022);\r\n                    return;",
+      "StartLine": 25,
+      "EndLine": 31
+    },
+    {
+      "Id": 216,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.WorldServer\\Command\\Handler\\RealmCommandCategory.cs",
+      "Line": 54,
+      "Text": "move commands to dependency injection...",
+      "Context": "        {\r\n            RealmContext.Instance.Motd = message;\r\n\r\n            // TODO: move commands to dependency injection...\r\n            var networkManager = LegacyServiceProvider.Provider.GetService\u003CINetworkManager\u003CIWorldSession\u003E\u003E();\r\n            foreach (IWorldSession session in networkManager)\r\n                GlobalChatManager.Instance.SendMessage(session, RealmContext.Instance.Motd, \u0022MOTD\u0022, ChatChannelType.Realm);",
+      "StartLine": 51,
+      "EndLine": 57
+    },
+    {
+      "Id": 217,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.WorldServer\\Command\\Handler\\RealmCommandCategory.cs",
+      "Line": 65,
+      "Text": "move commands to dependency injection...",
+      "Context": "            [Parameter(\u0022Max players allowed.\u0022)]\r\n            uint maxPlayers)\r\n        {\r\n            // TODO: move commands to dependency injection...\r\n            var queueManager = LegacyServiceProvider.Provider.GetService\u003CILoginQueueManager\u003E();\r\n            queueManager.SetMaxPlayers(maxPlayers);\r\n        }",
+      "StartLine": 62,
+      "EndLine": 68
+    },
+    {
+      "Id": 218,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.AuthServer\\Network\\Message\\Handler\\HelloAuthHandler.cs",
+      "Line": 82,
+      "Text": "might want to make this smarter in the future, eg: select a server the user has characters on",
+      "Context": "                    return;\r\n                }\r\n\r\n                // TODO: might want to make this smarter in the future, eg: select a server the user has characters on\r\n                IServerInfo server = serverManager.Servers.FirstOrDefault(s =\u003E s.IsOnline);\r\n                if (server == null)\r\n                {",
+      "StartLine": 79,
+      "EndLine": 85
+    },
+    {
+      "Id": 219,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Chat\\Format\\Formatter\\ItemGuidChatFormatter.cs",
+      "Line": 16,
+      "Text": "Replace with ItemFull format",
+      "Context": "        {\r\n            IItem item = player.Inventory.GetItem(format.ItemGuid);\r\n\r\n            // TODO: Replace with ItemFull format\r\n            return new ChatChannelTextItemIdFormat\r\n            {\r\n                Item2Id = item.Id",
+      "StartLine": 13,
+      "EndLine": 19
+    },
+    {
+      "Id": 220,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Chat\\Format\\Formatter\\ItemGuidChatFormatter.cs",
+      "Line": 27,
+      "Text": "Replace with ItemFull format",
+      "Context": "        {\r\n            IItem item = player.Inventory.GetItem(format.ItemGuid);\r\n\r\n            // TODO: Replace with ItemFull format\r\n            return new ChatFormatItemId\r\n            {\r\n                Item2Id = item.Id",
+      "StartLine": 24,
+      "EndLine": 30
+    },
+    {
+      "Id": 221,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\Movement\\AntiTamper\\ClientMovementCommandValidator.cs",
+      "Line": 12,
+      "Text": "",
+      "Context": "        /// \u003C/summary\u003E\r\n        public void ValidateTime(uint clientTime, uint serverTime)\r\n        {\r\n            // TODO\r\n            int difference = (int)clientTime - (int)serverTime;\r\n        }\r\n",
+      "StartLine": 9,
+      "EndLine": 15
+    },
+    {
+      "Id": 222,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\Movement\\AntiTamper\\ClientMovementCommandValidator.cs",
+      "Line": 21,
+      "Text": "",
+      "Context": "        /// \u003C/summary\u003E\r\n        public void ValidatePosition()\r\n        {\r\n            // TODO\r\n        }\r\n\r\n        /// \u003Csummary\u003E",
+      "StartLine": 18,
+      "EndLine": 24
+    },
+    {
+      "Id": 223,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\Movement\\AntiTamper\\ClientMovementCommandValidator.cs",
+      "Line": 29,
+      "Text": "",
+      "Context": "        /// \u003C/summary\u003E\r\n        public void ValidateMode()\r\n        {\r\n            // TODO\r\n        }\r\n\r\n        /// \u003Csummary\u003E",
+      "StartLine": 26,
+      "EndLine": 32
+    },
+    {
+      "Id": 224,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\Movement\\AntiTamper\\ClientMovementCommandValidator.cs",
+      "Line": 37,
+      "Text": "",
+      "Context": "        /// \u003C/summary\u003E\r\n        public void ValidateState()\r\n        {\r\n            // TODO\r\n        }\r\n    }\r\n}",
+      "StartLine": 34,
+      "EndLine": 40
+    },
+    {
+      "Id": 225,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\Movement\\Spline\\Spline.cs",
+      "Line": 231,
+      "Text": "",
+      "Context": "\r\n        private Vector3 GetFormationPosition(Vector3 position)\r\n        {\r\n            // TODO\r\n            return position;\r\n        }\r\n",
+      "StartLine": 228,
+      "EndLine": 234
+    },
+    {
+      "Id": 226,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game.Static\\Entity\\Movement\\Spline\\SplineMode.cs",
+      "Line": 12,
+      "Text": "implement the rest of the spline modes",
+      "Context": "        BackAndForthReverse,\r\n        CyclicReverse,\r\n\r\n        // TODO: implement the rest of the spline modes\r\n        SplineMode6,\r\n        SplineMode7,\r\n        SplineMode8,",
+      "StartLine": 9,
+      "EndLine": 15
+    },
+    {
+      "Id": 227,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Network.Internal\\Message\\Group\\Shared\\Group.cs",
+      "Line": 13,
+      "Text": "fix me, change to Quality",
+      "Context": "        public GroupFlags Flags { get; set; }\r\n        public LootRule NormalRule { get; set; }\r\n        public LootRule ThresholdRule { get; set; }\r\n        // TODO: fix me, change to Quality \r\n        public LootThreshold ThresholdQuality { get; set; }\r\n        public HarvestLootRule HarvestRule { get; set; }\r\n        public Identity Leader { get; set; }",
+      "StartLine": 10,
+      "EndLine": 16
+    },
+    {
+      "Id": 228,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Network.World\\Message\\Model\\Achievement\\Achievement.cs",
+      "Line": 7,
+      "Text": "Determine the data types for the Data0/Data1 fields for each achievement. This is based on the achievementTypeId",
+      "Context": "{\r\n    public class Achievement : IWritable\r\n    {\r\n        // TODO: Determine the data types for the Data0/Data1 fields for each achievement. This is based on the achievementTypeId\r\n\r\n        public ushort AchievementId { get; set; } \r\n        public uint Data0 { get; set; } // simply counted type: uint number",
+      "StartLine": 4,
+      "EndLine": 10
+    },
+    {
+      "Id": 229,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Network.World\\Message\\Model\\Cinematic\\ServerCinematicAdvanceToEnding.cs",
+      "Line": 5,
+      "Text": ": confirm",
+      "Context": "\r\nnamespace NexusForever.Network.World.Message.Model.Cinematic\r\n{\r\n    // TODO:: confirm\r\n    [Message(GameMessageOpcode.ServerCinematicAdvanceToEnding)] \r\n    public class ServerCinematicAdvanceToEnding : IWritable\r\n    {",
+      "StartLine": 2,
+      "EndLine": 8
+    },
+    {
+      "Id": 230,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Network.World\\Message\\Model\\Mail\\ServerMailResult.cs",
+      "Line": 10,
+      "Text": "Analyze sniffs for possible values",
+      "Context": "    public class ServerMailResult : IWritable\r\n    {\r\n        // actions 2 and 3 invoke RefreshMail LUA event\r\n        public uint Action { get; set; } // TODO: Analyze sniffs for possible values\r\n        public ulong MailId { get; set; }\r\n        public GenericError Result { get; set; }\r\n",
+      "StartLine": 7,
+      "EndLine": 13
+    },
+    {
+      "Id": 231,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Network.World\\Message\\Model\\Shared\\UpdateHealthMask.cs",
+      "Line": 3,
+      "Text": "research this more, from what I can see these are the only 2 flags",
+      "Context": "namespace NexusForever.Network.World.Message.Model.Shared\r\n{\r\n    // TODO: research this more, from what I can see these are the only 2 flags\r\n    [Flags]\r\n    public enum UpdateHealthMask\r\n    {",
+      "StartLine": 1,
+      "EndLine": 6
+    },
+    {
+      "Id": 232,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Network.World\\Message\\Model\\Spell\\ServerSpellVisualGroupAdd.cs",
+      "Line": 10,
+      "Text": "research more",
+      "Context": "    {\r\n        public uint UnitId { get; set; }\r\n        public ushort Spell4VisualGroupId { get; set; }\r\n        public uint Unknown { get; set; } // mostly 0, sometimes 1 TODO: research more\r\n        public List\u003Cuint\u003E SpellVisualEffectUniqueIds { get; set; } = [];\r\n\r\n        public void Write(GamePacketWriter writer)",
+      "StartLine": 7,
+      "EndLine": 13
+    },
+    {
+      "Id": 233,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\Movement\\Command\\Move\\MoveDefaultsCommand.cs",
+      "Line": 56,
+      "Text": "",
+      "Context": "        /// \u003C/summary\u003E\r\n        public Vector3 GetMove()\r\n        {\r\n            // TODO\r\n            return Vector3.Zero;\r\n        }\r\n    }",
+      "StartLine": 53,
+      "EndLine": 59
+    },
+    {
+      "Id": 234,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\Movement\\Command\\Rotation\\RotationCommandGroup.cs",
+      "Line": 145,
+      "Text": "",
+      "Context": "        /// \u003C/summary\u003E\r\n        public void SetRotationSpline()\r\n        {\r\n            // TODO\r\n            throw new NotImplementedException();\r\n        }\r\n",
+      "StartLine": 142,
+      "EndLine": 148
+    },
+    {
+      "Id": 235,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\Movement\\Command\\Rotation\\RotationCommandGroup.cs",
+      "Line": 154,
+      "Text": "",
+      "Context": "        /// \u003C/summary\u003E\r\n        public void SetRotationMultiSpline()\r\n        {\r\n            // TODO\r\n            throw new NotImplementedException();\r\n        }\r\n",
+      "StartLine": 151,
+      "EndLine": 157
+    },
+    {
+      "Id": 236,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\Movement\\Command\\State\\StateDefaultCommand.cs",
+      "Line": 81,
+      "Text": "client does more, research this",
+      "Context": "                    break;\r\n            }\r\n\r\n            // TODO: client does more, research this\r\n\r\n            return flags;\r\n        }",
+      "StartLine": 78,
+      "EndLine": 84
+    },
+    {
+      "Id": 237,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.Game\\Entity\\Movement\\Command\\Velocity\\VelocityDefaultsCommand.cs",
+      "Line": 45,
+      "Text": "",
+      "Context": "        /// \u003C/summary\u003E\r\n        public Vector3 GetVelocity()\r\n        {\r\n            // TODO\r\n            return Vector3.Zero;\r\n        }\r\n    }",
+      "StartLine": 42,
+      "EndLine": 48
+    },
+    {
+      "Id": 238,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.WorldServer\\Network\\Internal\\Handler\\Group\\GroupMemberLeftHandler.cs",
+      "Line": 40,
+      "Text": "Rawaho: this is not thread safe, matches should really be moved to a seperate server...",
+      "Context": "                Reason  = message.Reason\r\n            });\r\n\r\n            // TODO: Rawaho: this is not thread safe, matches should really be moved to a seperate server...\r\n            if (message.Group.Match != null)\r\n            {\r\n                IMatch match = matchManager.GetMatch(message.Group.Match.Value);",
+      "StartLine": 37,
+      "EndLine": 43
+    },
+    {
+      "Id": 239,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.WorldServer\\Network\\Internal\\Handler\\Player\\PlayerInfoResponseHandler.cs",
+      "Line": 35,
+      "Text": "need to expand this to handle additional result codes...",
+      "Context": "\r\n            var baseData = new PlayerInfoBase\r\n            {\r\n                // TODO: need to expand this to handle additional result codes...\r\n                ResultCode = (byte)(message.PlayerInfo != null ? 0 : 1),\r\n                Identity   = message.Target.ToNetworkIdentity()\r\n            };",
+      "StartLine": 32,
+      "EndLine": 38
+    },
+    {
+      "Id": 240,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.WorldServer\\Network\\Message\\Handler\\Character\\CharacterDeleteHandler.cs",
+      "Line": 54,
+      "Text": "Not sure if this is definitely the case, but put it in for good measure",
+      "Context": "                if (characterToDelete == null)\r\n                    return (CharacterModifyResult.DeleteFailed, 0);\r\n\r\n                // TODO: Not sure if this is definitely the case, but put it in for good measure\r\n                if (characterToDelete.Mail.Count \u003E 0)\r\n                {\r\n                    foreach (CharacterMailModel characterMail in characterToDelete.Mail)",
+      "StartLine": 51,
+      "EndLine": 57
+    },
+    {
+      "Id": 241,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.WorldServer\\Network\\Message\\Handler\\Character\\CharacterListHandler.cs",
+      "Line": 26,
+      "Text": "might need to move this as HandleCharacterList is called multiple times",
+      "Context": "        public void HandleMessage(IWorldSession session, ClientCharacterList _)\r\n        {\r\n            // only handle session in queue once\r\n            // TODO: might need to move this as HandleCharacterList is called multiple times\r\n            if (!session.IsQueued.HasValue)\r\n                loginQueueManager.OnNewSession(session);\r\n",
+      "StartLine": 23,
+      "EndLine": 29
+    },
+    {
+      "Id": 242,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.WorldServer\\Network\\Message\\Handler\\Character\\ClientCharacterCreateHandler.cs",
+      "Line": 60,
+      "Text": "validate path",
+      "Context": "\r\n            CharacterModifyResult? GetResult()\r\n            {\r\n                // TODO: validate path\r\n                if (!textFilterManager.IsTextValid(characterCreate.Name)\r\n                    || !textFilterManager.IsTextValid(characterCreate.Name, UserText.CharacterName))\r\n                    return CharacterModifyResult.CreateFailed_InvalidName;",
+      "StartLine": 57,
+      "EndLine": 63
+    },
+    {
+      "Id": 243,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.WorldServer\\Network\\Message\\Handler\\Character\\ClientCharacterCreateHandler.cs",
+      "Line": 110,
+      "Text": "Aurin engineer has this",
+      "Context": "\r\n                if (creationEntry.EntitlementIdRequired != 0u)\r\n                {\r\n                    // TODO: Aurin engineer has this\r\n                }\r\n\r\n                var character = new CharacterModel",
+      "StartLine": 107,
+      "EndLine": 113
+    },
+    {
+      "Id": 244,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.WorldServer\\Network\\Message\\Handler\\Character\\ClientCharacterCreateHandler.cs",
+      "Line": 214,
+      "Text": "handle starting stats per class/race",
+      "Context": "                    .SelectMany(b =\u003E b)\r\n                    .Select(i =\u003E i);\r\n\r\n                //TODO: handle starting stats per class/race\r\n                character.Stat.Add(new CharacterStatModel\r\n                {\r\n                    Id    = character.Id,",
+      "StartLine": 211,
+      "EndLine": 217
+    },
+    {
+      "Id": 245,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.WorldServer\\Network\\Message\\Handler\\Character\\ClientCharacterCreateHandler.cs",
+      "Line": 246,
+      "Text": "actually error check this",
+      "Context": "                    Value = 1\r\n                });\r\n\r\n                // TODO: actually error check this\r\n                session.Events.EnqueueEvent(new TaskEvent(databaseManager.GetDatabase\u003CCharacterDatabase\u003E().Save(c =\u003E\r\n                    {\r\n                        c.Character.Add(character);",
+      "StartLine": 243,
+      "EndLine": 249
+    },
+    {
+      "Id": 246,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.WorldServer\\Network\\Message\\Handler\\Character\\ClientSelectRealmHandler.cs",
+      "Line": 44,
+      "Text": "Return proper error packet if server is not online",
+      "Context": "            if (server.Model.Id == RealmContext.Instance.RealmId)\r\n                return;\r\n\r\n            // TODO: Return proper error packet if server is not online\r\n            if (!server.IsOnline)\r\n            {\r\n                session.EnqueueMessageEncrypted(new ServerForceKick());",
+      "StartLine": 41,
+      "EndLine": 47
+    },
+    {
+      "Id": 247,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.WorldServer\\Network\\Message\\Handler\\Entity\\ClientActivateUnitCastHandler.cs",
+      "Line": 31,
+      "Text": "sanity check for range etc.",
+      "Context": "            if (entity == null)\r\n                throw new InvalidPacketValueException();\r\n\r\n            // TODO: sanity check for range etc.\r\n\r\n            session.Player.QuestManager.ObjectiveUpdate(QuestObjectiveType.ActivateEntity, entity.CreatureId, 1u);\r\n            foreach (uint targetGroupId in assetManager.GetTargetGroupsForCreatureId(entity.CreatureId) ?? Enumerable.Empty\u003Cuint\u003E())",
+      "StartLine": 28,
+      "EndLine": 34
+    },
+    {
+      "Id": 248,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.WorldServer\\Network\\Message\\Handler\\Entity\\ClientActivateUnitCastHandler.cs",
+      "Line": 35,
+      "Text": "Investigate",
+      "Context": "\r\n            session.Player.QuestManager.ObjectiveUpdate(QuestObjectiveType.ActivateEntity, entity.CreatureId, 1u);\r\n            foreach (uint targetGroupId in assetManager.GetTargetGroupsForCreatureId(entity.CreatureId) ?? Enumerable.Empty\u003Cuint\u003E())\r\n                session.Player.QuestManager.ObjectiveUpdate(QuestObjectiveType.ActivateTargetGroup, targetGroupId, 1u); // Updates the objective, but seems to disable all the other targets. TODO: Investigate\r\n\r\n            entity.OnActivateCast(session.Player);\r\n        }",
+      "StartLine": 32,
+      "EndLine": 38
+    },
+    {
+      "Id": 249,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.WorldServer\\Network\\Message\\Handler\\Entity\\ClientActivateUnitHandler.cs",
+      "Line": 16,
+      "Text": "sanity check for range etc.",
+      "Context": "            if (entity == null)\r\n                throw new InvalidPacketValueException();\r\n\r\n            // TODO: sanity check for range etc.\r\n\r\n            entity.OnActivate(session.Player);\r\n        }",
+      "StartLine": 13,
+      "EndLine": 19
+    },
+    {
+      "Id": 250,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.WorldServer\\Network\\Message\\Handler\\Housing\\ClientHousingCommunityRemovalHandler.cs",
+      "Line": 32,
+      "Text": "investigate why this doesn\u0027t get triggered on another housing plot",
+      "Context": "\r\n        #endregion\r\n\r\n        // TODO: investigate why this doesn\u0027t get triggered on another housing plot\r\n        // client has a global variable that is only set when receiving hosuing plots which isn\u0027t set when on another housing plot\r\n        public void HandleMessage(IWorldSession session, ClientHousingCommunityRemoval housingCommunityRemoval)\r\n        {",
+      "StartLine": 29,
+      "EndLine": 35
+    },
+    {
+      "Id": 251,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.WorldServer\\Network\\Message\\Handler\\Housing\\ClientHousingPlugUpdateHander.cs",
+      "Line": 10,
+      "Text": "",
+      "Context": "    {\r\n        public void HandleMessage(IWorldSession session, ClientHousingPlugUpdate housingPlugUpdate)\r\n        {\r\n            // TODO\r\n        }\r\n    }\r\n}",
+      "StartLine": 7,
+      "EndLine": 13
+    },
+    {
+      "Id": 252,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.WorldServer\\Network\\Message\\Handler\\Housing\\ClientHousingVendorListHandler.cs",
+      "Line": 29,
+      "Text": "this isn\u0027t entirely correct",
+      "Context": "                ListType = 0\r\n            };\r\n\r\n            // TODO: this isn\u0027t entirely correct\r\n            foreach (HousingPlugItemEntry entry in gameTableManager.HousingPlugItem.Entries)\r\n            {\r\n                serverHousingVendorList.PlugItems.Add(new ServerHousingVendorList.PlugItem",
+      "StartLine": 26,
+      "EndLine": 32
+    },
+    {
+      "Id": 253,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.WorldServer\\Network\\Message\\Handler\\Housing\\ClientHousingVisitHandler.cs",
+      "Line": 62,
+      "Text": "show error",
+      "Context": "            if (residence == null)\r\n            {\r\n                //session.Player.SendGenericError();\r\n                // TODO: show error\r\n                return;\r\n            }\r\n",
+      "StartLine": 59,
+      "EndLine": 65
+    },
+    {
+      "Id": 254,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.WorldServer\\Network\\Message\\Handler\\Housing\\ClientHousingVisitHandler.cs",
+      "Line": 70,
+      "Text": "show error",
+      "Context": "            {\r\n                case ResidencePrivacyLevel.Private:\r\n                {\r\n                    // TODO: show error\r\n                    return;\r\n                }\r\n                // TODO: check if player is either a neighbour or roommate",
+      "StartLine": 67,
+      "EndLine": 73
+    },
+    {
+      "Id": 255,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.WorldServer\\Network\\Message\\Handler\\Housing\\ClientHousingVisitHandler.cs",
+      "Line": 73,
+      "Text": "check if player is either a neighbour or roommate",
+      "Context": "                    // TODO: show error\r\n                    return;\r\n                }\r\n                // TODO: check if player is either a neighbour or roommate\r\n                case ResidencePrivacyLevel.NeighboursOnly:\r\n                    break;\r\n                case ResidencePrivacyLevel.RoommatesOnly:",
+      "StartLine": 70,
+      "EndLine": 76
+    },
+    {
+      "Id": 256,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.WorldServer\\Network\\Message\\Handler\\Item\\ClientItemGenericUnlockHandler.cs",
+      "Line": 34,
+      "Text": "should some client error be shown for this?",
+      "Context": "            if (entry == null)\r\n                throw new InvalidPacketValueException();\r\n\r\n            // TODO: should some client error be shown for this?\r\n            if (!session.Account.GenericUnlockManager.IsUnlocked(entry.GenericUnlockTypeEnum, entry.UnlockObject))\r\n                return;\r\n",
+      "StartLine": 31,
+      "EndLine": 37
+    },
+    {
+      "Id": 257,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.WorldServer\\Network\\Message\\Handler\\Item\\ClientItemUseHandler.cs",
+      "Line": 44,
+      "Text": "Confirm right error message.",
+      "Context": "            {\r\n                if (itemSpecial.PrerequisiteIdGeneric00 \u003E 0 \u0026\u0026 !prerequisiteManager.Meets(session.Player, itemSpecial.PrerequisiteIdGeneric00))\r\n                {\r\n                    session.Player.SendGenericError(GenericError.UnlockItemFailed); // TODO: Confirm right error message.\r\n                    return;\r\n                }\r\n",
+      "StartLine": 41,
+      "EndLine": 47
+    },
+    {
+      "Id": 258,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.WorldServer\\Network\\Message\\Handler\\Item\\HandleClientItemUseLootBagHandler.cs",
+      "Line": 19,
+      "Text": "understand the logic the client uses to determine what items can be used",
+      "Context": "            if (useLootBag.Guid != item.Guid)\r\n                throw new InvalidOperationException($\u0022Guid {useLootBag.Guid} received does not match the Item found at Inventory Location {useLootBag.ItemLocation.Location} and Index {useLootBag.ItemLocation.BagIndex}.\u0022);\r\n\r\n            // TODO: understand the logic the client uses to determine what items can be used\r\n            /*if (item.Info.Entry.Item2CategoryId != 138)\r\n                throw new NotImplementedException();*/\r\n",
+      "StartLine": 16,
+      "EndLine": 22
+    },
+    {
+      "Id": 259,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.WorldServer\\Network\\Message\\Handler\\Loot\\ClientLootItemHandler.cs",
+      "Line": 18,
+      "Text": "",
+      "Context": "\r\n            if (lootItem.Request)\r\n            {\r\n                // TODO\r\n            }\r\n            else\r\n                lootInstanceItem.TakeLoot(session.Player);",
+      "StartLine": 15,
+      "EndLine": 21
+    },
+    {
+      "Id": 260,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.WorldServer\\Network\\Message\\Handler\\Path\\ClientPathChangeRequestHandler.cs",
+      "Line": 35,
+      "Text": "Check user has enough tokens",
+      "Context": "                if (needToUseTokens \u0026\u0026 !clientPathChangeRequest.OnCooldown)\r\n                    return GenericError.PathChangeOnCooldown;\r\n\r\n                bool hasEnoughTokens = session.Account.CurrencyManager.CanAfford(AccountCurrencyType.ServiceToken, bypassCost); // TODO: Check user has enough tokens\r\n                if (needToUseTokens \u0026\u0026 clientPathChangeRequest.OnCooldown \u0026\u0026 !hasEnoughTokens)\r\n                    return GenericError.PathChangeInsufficientFunds;\r\n",
+      "StartLine": 32,
+      "EndLine": 38
+    },
+    {
+      "Id": 261,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.WorldServer\\Network\\Message\\Handler\\Spell\\ClientCancelEffectHandler.cs",
+      "Line": 10,
+      "Text": "integrate into some Spell System removal queue \u0026 do the checks \u0026 handle stopped effects",
+      "Context": "    {\r\n        public void HandleMessage(IWorldSession session, ClientCancelEffect cancelSpell)\r\n        {\r\n            //TODO: integrate into some Spell System removal queue \u0026 do the checks \u0026 handle stopped effects\r\n            session.Player.EnqueueToVisible(new ServerSpellFinish\r\n            {\r\n                ServerUniqueId = cancelSpell.ServerUniqueId",
+      "StartLine": 7,
+      "EndLine": 13
+    },
+    {
+      "Id": 262,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.WorldServer\\Network\\Message\\Handler\\Spell\\ClientNonSpellActionSetChangesHandler.cs",
+      "Line": 27,
+      "Text": "validate the rest of the shortcut types when known",
+      "Context": "\r\n        public void HandleMessage(IWorldSession session, ClientNonSpellActionSetChanges requestActionSetChanges)\r\n        {\r\n            // TODO: validate the rest of the shortcut types when known\r\n\r\n            switch (requestActionSetChanges.ShortcutType)\r\n            {",
+      "StartLine": 24,
+      "EndLine": 30
+    },
+    {
+      "Id": 263,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.WorldServer\\Network\\Message\\Handler\\Spell\\ClientNonSpellActionSetChangesHandler.cs",
+      "Line": 46,
+      "Text": "Is any validation required here?",
+      "Context": "                    // Allowed. Macros seem to be stored client side only.\r\n                    break;\r\n                case ShortcutType.GameCommand:\r\n                    // TODO: Is any validation required here?\r\n                    break;\r\n                default:\r\n                    throw new NotImplementedException();",
+      "StartLine": 43,
+      "EndLine": 49
+    },
+    {
+      "Id": 264,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.WorldServer\\Network\\Message\\Handler\\Spell\\ClientRequestActionSetChangesHandler.cs",
+      "Line": 14,
+      "Text": "check for client validity, e.g. Level \u0026 Spell4TierRequirements",
+      "Context": "    {\r\n        public void HandleMessage(IWorldSession session, ClientRequestActionSetChanges requestActionSetChanges)\r\n        {\r\n            // TODO: check for client validity, e.g. Level \u0026 Spell4TierRequirements\r\n\r\n            IActionSet actionSet = session.Player.SpellManager.GetActionSet(requestActionSetChanges.ActionSetIndex);\r\n",
+      "StartLine": 11,
+      "EndLine": 17
+    },
+    {
+      "Id": 265,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.WorldServer\\Network\\Message\\Handler\\Spell\\ClientRespecAmpsHandler.cs",
+      "Line": 11,
+      "Text": "check for client validity",
+      "Context": "    {\r\n        public void HandleMessage(IWorldSession session, ClientRespecAmps requestAmpReset)\r\n        {\r\n            // TODO: check for client validity \r\n            // TODO: handle reset cost\r\n\r\n            IActionSet actionSet = session.Player.SpellManager.GetActionSet(requestAmpReset.SpecIndex);",
+      "StartLine": 8,
+      "EndLine": 14
+    },
+    {
+      "Id": 266,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.WorldServer\\Network\\Message\\Handler\\Spell\\ClientRespecAmpsHandler.cs",
+      "Line": 12,
+      "Text": "handle reset cost",
+      "Context": "        public void HandleMessage(IWorldSession session, ClientRespecAmps requestAmpReset)\r\n        {\r\n            // TODO: check for client validity \r\n            // TODO: handle reset cost\r\n\r\n            IActionSet actionSet = session.Player.SpellManager.GetActionSet(requestAmpReset.SpecIndex);\r\n            actionSet.RemoveAmp(requestAmpReset.RespecType, requestAmpReset.Value);",
+      "StartLine": 9,
+      "EndLine": 15
+    },
+    {
+      "Id": 267,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.WorldServer\\Network\\Message\\Handler\\Spell\\ClientSetStanceHandler.cs",
+      "Line": 11,
+      "Text": "Validate that index exists and which ability it is",
+      "Context": "    {\r\n        public void HandleMessage(IWorldSession session, ClientSetStance innateChange)\r\n        {\r\n            // TODO: Validate that index exists and which ability it is\r\n\r\n            session.Player.InnateIndex = innateChange.InnateIndex;\r\n",
+      "StartLine": 8,
+      "EndLine": 14
+    },
+    {
+      "Id": 268,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.WorldServer\\Network\\Message\\Handler\\Spell\\ClientSpellStopCastHandler.cs",
+      "Line": 10,
+      "Text": "handle CastResult, client only sends SpellCancelled and SpellInterrupted",
+      "Context": "    {\r\n        public void HandleMessage(IWorldSession session, ClientSpellStopCast spellStopCast)\r\n        {\r\n            // TODO: handle CastResult, client only sends SpellCancelled and SpellInterrupted\r\n            session.Player.CancelSpellCast(spellStopCast.ServerUniqueId);\r\n        }\r\n    }",
+      "StartLine": 7,
+      "EndLine": 13
+    },
+    {
+      "Id": 269,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.WorldServer\\Network\\Message\\Handler\\Vendor\\ClientBuybackItemFromVendorHandler.cs",
+      "Line": 29,
+      "Text": "Ensure player has room in inventory",
+      "Context": "            if (buybackItem == null)\r\n                return;\r\n\r\n            //TODO Ensure player has room in inventory\r\n            if (session.Player.Inventory.GetInventorySlotsRemaining(InventoryLocation.Inventory) \u003C 1)\r\n            {\r\n                session.Player.SendGenericError(GenericError.ItemInventoryFull);",
+      "StartLine": 26,
+      "EndLine": 32
+    },
+    {
+      "Id": 270,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.WorldServer\\Network\\Message\\Handler\\Vendor\\ClientVendorSellHandler.cs",
+      "Line": 52,
+      "Text": "Insert calculation for cost here",
+      "Context": "                currencyChange.Add((currencyId, currencyAmount));\r\n            }\r\n\r\n            // TODO Insert calculation for cost here\r\n            currencyChange.Add((CurrencyType.Credits, (ulong)(item.GetVendorSellAmount(0) * costMultiplier)));\r\n\r\n            foreach ((CurrencyType currencyTypeId, ulong currencyAmount) in currencyChange)",
+      "StartLine": 49,
+      "EndLine": 55
+    },
+    {
+      "Id": 271,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.WorldServer\\Network\\Message\\Handler\\Vendor\\ClientVendorSellHandler.cs",
+      "Line": 58,
+      "Text": "Figure out why this is showing \u0022You deleted [item]\u0022",
+      "Context": "            foreach ((CurrencyType currencyTypeId, ulong currencyAmount) in currencyChange)\r\n                session.Player.CurrencyManager.CurrencyAddAmount(currencyTypeId, currencyAmount);\r\n\r\n            // TODO Figure out why this is showing \u0022You deleted [item]\u0022\r\n            IItem soldItem = session.Player.Inventory.ItemDelete(vendorSell.ItemLocation, ItemUpdateReason.Vendor);\r\n            buybackManager.AddItem(session.Player, soldItem, vendorSell.Quantity, currencyChange);\r\n        }",
+      "StartLine": 55,
+      "EndLine": 61
+    },
+    {
+      "Id": 272,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.WorldServer\\Network\\Message\\Handler\\Entity\\Player\\ClientRapidTransportHandler.cs",
+      "Line": 26,
+      "Text": "rawaho note, below checks should really happen in the spell effect handler",
+      "Context": "\r\n        public void HandleMessage(IWorldSession session, ClientRapidTransport rapidTransport)\r\n        {\r\n            // TODO: rawaho note, below checks should really happen in the spell effect handler\r\n            //TODO: check for cooldown\r\n            //TODO: handle payment\r\n",
+      "StartLine": 23,
+      "EndLine": 29
+    },
+    {
+      "Id": 273,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.WorldServer\\Network\\Message\\Handler\\Entity\\Player\\ClientRapidTransportHandler.cs",
+      "Line": 27,
+      "Text": "check for cooldown",
+      "Context": "        public void HandleMessage(IWorldSession session, ClientRapidTransport rapidTransport)\r\n        {\r\n            // TODO: rawaho note, below checks should really happen in the spell effect handler\r\n            //TODO: check for cooldown\r\n            //TODO: handle payment\r\n\r\n            TaxiNodeEntry taxiNode = gameTableManager.TaxiNode.GetEntry(rapidTransport.TaxiNode);",
+      "StartLine": 24,
+      "EndLine": 30
+    },
+    {
+      "Id": 274,
+      "Type": "TODO",
+      "File": "Source\\NexusForever.WorldServer\\Network\\Message\\Handler\\Entity\\Player\\ClientRapidTransportHandler.cs",
+      "Line": 28,
+      "Text": "handle payment",
+      "Context": "        {\r\n            // TODO: rawaho note, below checks should really happen in the spell effect handler\r\n            //TODO: check for cooldown\r\n            //TODO: handle payment\r\n\r\n            TaxiNodeEntry taxiNode = gameTableManager.TaxiNode.GetEntry(rapidTransport.TaxiNode);\r\n            if (taxiNode == null)",
+      "StartLine": 25,
+      "EndLine": 31
+    }
+  ]
+}

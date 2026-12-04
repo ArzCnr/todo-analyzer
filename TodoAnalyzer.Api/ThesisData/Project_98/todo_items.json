@@ -1,0 +1,495 @@
+{
+  "Project": "ebekker/ACMESharp",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "ACMESharp\\ACMESharp\\AcmeClient.cs",
+      "Line": 102,
+      "Text": "according to ACME 5.5 we *should* be able to issue a HEAD",
+      "Context": "            if (Directory == null)\r\n                Directory = new AcmeServerDirectory();\r\n\r\n            // TODO:  according to ACME 5.5 we *should* be able to issue a HEAD\r\n            // request to get an initial replay-nonce, but this is not working,\r\n            // so we do a GET against the root URL to get that initial nonce\r\n            //requ.Method = AcmeProtocol.HTTP_METHOD_HEAD;",
+      "StartLine": 99,
+      "EndLine": 105
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "ACMESharp\\ACMESharp-test\\AcmeUnitTests.cs",
+      "Line": 28,
+      "Text": "eval if we still need this test since we\u0027re going",
+      "Context": "    {\r\n        Uri _rootUrl = new Uri(\u0022http://acme2.aws3.ezshield.ws:4000/\u0022);\r\n\r\n        // TODO:  eval if we still need this test since we\u0027re going\r\n        //        against the LE STAGE endpoint on a regular basis\r\n\r\n        [TestMethod]",
+      "StartLine": 25,
+      "EndLine": 31
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "ACMESharp\\ACMESharp-test\\CertificateProviderTests.cs",
+      "Line": 33,
+      "Text": "verify the components of RSA PK?",
+      "Context": "\r\n                var rsaPk = (RsaPrivateKey)pk;\r\n\r\n                // TODO:  verify the components of RSA PK?\r\n                //rsaPk.BigNumber\r\n                //rsaPk.Bits\r\n                //rsaPk.E",
+      "StartLine": 30,
+      "EndLine": 36
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "ACMESharp\\ACMESharp-test\\CertificateProviderTests.cs",
+      "Line": 148,
+      "Text": "DER Import not implemented in default CP",
+      "Context": "            }\r\n        }\r\n\r\n        // TODO: DER Import not implemented in default CP\r\n        //[TestMethod]\r\n        public void TestImportRsaCsrAsDer()\r\n        {",
+      "StartLine": 145,
+      "EndLine": 151
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "ACMESharp\\ACMESharp.PKI.Providers.OpenSslLib32\\OpenSslLibBaseProvider.cs",
+      "Line": 199,
+      "Text": "Managed OpenSSL Library has not implemented",
+      "Context": "            }\r\n            else if (fmt == EncodingFormat.DER)\r\n            {\r\n                // TODO: Managed OpenSSL Library has not implemented\r\n                // d2i_X509_REQ_bio(...) routine yet\r\n                throw new NotImplementedException(\u0022x509 CSR import to DER has not yet been implemented\u0022);\r\n            }",
+      "StartLine": 196,
+      "EndLine": 202
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "ACMESharp\\ACMESharp.POSH\\InstallCertificate.cs",
+      "Line": 181,
+      "Text": "This is UGLY, but it works for now!",
+      "Context": "                using (var pki = PkiHelper.GetPkiTool(v.PkiTool))\r\n                {\r\n                    // Load the Private Key\r\n                    // TODO:  This is UGLY, but it works for now!\r\n                    using (var s = vlt.LoadAsset(keyAsset))\r\n                    {\r\n                        try",
+      "StartLine": 178,
+      "EndLine": 184
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "ACMESharp\\ACMESharp.POSH\\SubmitCertificate.cs",
+      "Line": 124,
+      "Text": "need to surface details of the CSR params up higher",
+      "Context": "                            cp.ExportPrivateKey(genKey, EncodingFormat.PEM, s);\r\n                        }\r\n\r\n                        // TODO: need to surface details of the CSR params up higher\r\n                        var csrParams = new CsrParams\r\n                        {\r\n                            Details = csrDetails",
+      "StartLine": 121,
+      "EndLine": 127
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "ACMESharp\\ACMESharp.Providers.AWS\\AwsElbInstaller.cs",
+      "Line": 92,
+      "Text": "integrate with logging to log some warnings",
+      "Context": "                        }\r\n                        catch (Exception)\r\n                        {\r\n                            // TODO:  integrate with logging to log some warnings\r\n                        }\r\n                        System.Threading.Thread.Sleep(10 * 1000);\r\n                    }",
+      "StartLine": 89,
+      "EndLine": 95
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "ACMESharp\\ACMESharp.Providers.AWS\\AwsElbInstaller.cs",
+      "Line": 150,
+      "Text": "any checks we should do?",
+      "Context": "                        try\r\n                        {\r\n                            var iamResp = client.CreateLoadBalancerListeners(iamRequ);\r\n                            // TODO:  any checks we should do?\r\n\r\n                            // Break out of the outer retry loop\r\n                            lastEx = null;",
+      "StartLine": 147,
+      "EndLine": 153
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "ACMESharp\\ACMESharp.Providers.AWS\\AwsElbInstaller.cs",
+      "Line": 158,
+      "Text": "integrate with logging to log some warnings",
+      "Context": "                        }\r\n                        catch (Exception ex)\r\n                        {\r\n                            // TODO:  integrate with logging to log some warnings\r\n                            lastEx = ex;\r\n                        }\r\n                    }",
+      "StartLine": 155,
+      "EndLine": 161
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "ACMESharp\\ACMESharp.Providers.AWS\\AwsElbInstaller.cs",
+      "Line": 174,
+      "Text": "any checks we should do?",
+      "Context": "                        try\r\n                        {\r\n                            var iamResp = client.SetLoadBalancerListenerSSLCertificate(iamRequ);\r\n                            // TODO:  any checks we should do?\r\n\r\n                            // Break out of the outer retry loop\r\n                            lastEx = null;",
+      "StartLine": 171,
+      "EndLine": 177
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "ACMESharp\\ACMESharp.Providers.AWS\\AwsElbInstaller.cs",
+      "Line": 182,
+      "Text": "integrate with logging to log some warnings",
+      "Context": "                        }\r\n                        catch (Exception ex)\r\n                        {\r\n                            // TODO:  integrate with logging to log some warnings\r\n                            lastEx = ex;\r\n                        }\r\n                    }",
+      "StartLine": 179,
+      "EndLine": 185
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "ACMESharp\\ACMESharp.Providers.AWS\\AwsElbInstaller.cs",
+      "Line": 217,
+      "Text": "dispose managed state (managed objects).",
+      "Context": "            {\r\n                if (disposing)\r\n                {\r\n                    // TODO: dispose managed state (managed objects).\r\n                    if (CertInstaller != null)\r\n                    {\r\n                        CertInstaller.Dispose();",
+      "StartLine": 214,
+      "EndLine": 220
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "ACMESharp\\ACMESharp.Providers.AWS\\AwsElbInstaller.cs",
+      "Line": 225,
+      "Text": "free unmanaged resources (unmanaged objects) and override a finalizer below.",
+      "Context": "                    }\r\n                }\r\n\r\n                // TODO: free unmanaged resources (unmanaged objects) and override a finalizer below.\r\n                // TODO: set large fields to null.\r\n\r\n                IsDisposed = true;",
+      "StartLine": 222,
+      "EndLine": 228
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "ACMESharp\\ACMESharp.Providers.AWS\\AwsElbInstaller.cs",
+      "Line": 226,
+      "Text": "set large fields to null.",
+      "Context": "                }\r\n\r\n                // TODO: free unmanaged resources (unmanaged objects) and override a finalizer below.\r\n                // TODO: set large fields to null.\r\n\r\n                IsDisposed = true;\r\n            }",
+      "StartLine": 223,
+      "EndLine": 229
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "ACMESharp\\ACMESharp.Providers.AWS\\AwsElbInstaller.cs",
+      "Line": 232,
+      "Text": "override a finalizer only if Dispose(bool disposing) above has code to free unmanaged resources.",
+      "Context": "            }\r\n        }\r\n\r\n        // TODO: override a finalizer only if Dispose(bool disposing) above has code to free unmanaged resources.\r\n        // ~AwsElbInstaller() {\r\n        //   // Do not change this code. Put cleanup code in Dispose(bool disposing) above.\r\n        //   Dispose(false);",
+      "StartLine": 229,
+      "EndLine": 235
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "ACMESharp\\ACMESharp.Providers.AWS\\AwsElbInstaller.cs",
+      "Line": 243,
+      "Text": "uncomment the following line if the finalizer is overridden above.",
+      "Context": "        {\r\n            // Do not change this code. Put cleanup code in Dispose(bool disposing) above.\r\n            Dispose(true);\r\n            // TODO: uncomment the following line if the finalizer is overridden above.\r\n            // GC.SuppressFinalize(this);\r\n        }\r\n        #endregion",
+      "StartLine": 240,
+      "EndLine": 246
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "ACMESharp\\ACMESharp.Providers.AWS\\AwsIamCertificateInstaller.cs",
+      "Line": 82,
+      "Text": "any checks we should do?",
+      "Context": "                };\r\n\r\n                var iamResp = client.UploadServerCertificate(iamRequ);\r\n                // TODO:  any checks we should do?\r\n            }\r\n        }\r\n",
+      "StartLine": 79,
+      "EndLine": 85
+    },
+    {
+      "Id": 19,
+      "Type": "TODO",
+      "File": "ACMESharp\\ACMESharp.Providers.AWS\\AwsIamCertificateInstaller.cs",
+      "Line": 101,
+      "Text": "any checks we should do?",
+      "Context": "                };\r\n\r\n                var iamResp = client.DeleteServerCertificate(iamRequ);\r\n                // TODO:  any checks we should do?\r\n            }\r\n        }\r\n",
+      "StartLine": 98,
+      "EndLine": 104
+    },
+    {
+      "Id": 20,
+      "Type": "TODO",
+      "File": "ACMESharp\\ACMESharp.Providers.AWS\\AwsIamCertificateInstaller.cs",
+      "Line": 139,
+      "Text": "dispose managed state (managed objects).",
+      "Context": "            {\r\n                if (disposing)\r\n                {\r\n                    // TODO: dispose managed state (managed objects).\r\n                }\r\n\r\n                // TODO: free unmanaged resources (unmanaged objects) and override a finalizer below.",
+      "StartLine": 136,
+      "EndLine": 142
+    },
+    {
+      "Id": 21,
+      "Type": "TODO",
+      "File": "ACMESharp\\ACMESharp.Providers.AWS\\AwsIamCertificateInstaller.cs",
+      "Line": 142,
+      "Text": "free unmanaged resources (unmanaged objects) and override a finalizer below.",
+      "Context": "                    // TODO: dispose managed state (managed objects).\r\n                }\r\n\r\n                // TODO: free unmanaged resources (unmanaged objects) and override a finalizer below.\r\n                // TODO: set large fields to null.\r\n\r\n                IsDisposed = true;",
+      "StartLine": 139,
+      "EndLine": 145
+    },
+    {
+      "Id": 22,
+      "Type": "TODO",
+      "File": "ACMESharp\\ACMESharp.Providers.AWS\\AwsIamCertificateInstaller.cs",
+      "Line": 143,
+      "Text": "set large fields to null.",
+      "Context": "                }\r\n\r\n                // TODO: free unmanaged resources (unmanaged objects) and override a finalizer below.\r\n                // TODO: set large fields to null.\r\n\r\n                IsDisposed = true;\r\n            }",
+      "StartLine": 140,
+      "EndLine": 146
+    },
+    {
+      "Id": 23,
+      "Type": "TODO",
+      "File": "ACMESharp\\ACMESharp.Providers.AWS\\AwsIamCertificateInstaller.cs",
+      "Line": 149,
+      "Text": "override a finalizer only if Dispose(bool disposing) above has code to free unmanaged resources.",
+      "Context": "            }\r\n        }\r\n\r\n        // TODO: override a finalizer only if Dispose(bool disposing) above has code to free unmanaged resources.\r\n        // ~AwsElbInstaller() {\r\n        //   // Do not change this code. Put cleanup code in Dispose(bool disposing) above.\r\n        //   Dispose(false);",
+      "StartLine": 146,
+      "EndLine": 152
+    },
+    {
+      "Id": 24,
+      "Type": "TODO",
+      "File": "ACMESharp\\ACMESharp.Providers.AWS\\AwsIamCertificateInstaller.cs",
+      "Line": 160,
+      "Text": "uncomment the following line if the finalizer is overridden above.",
+      "Context": "        {\r\n            // Do not change this code. Put cleanup code in Dispose(bool disposing) above.\r\n            Dispose(true);\r\n            // TODO: uncomment the following line if the finalizer is overridden above.\r\n            // GC.SuppressFinalize(this);\r\n        }\r\n        #endregion",
+      "StartLine": 157,
+      "EndLine": 163
+    },
+    {
+      "Id": 25,
+      "Type": "TODO",
+      "File": "ACMESharp\\ACMESharp.Providers.IIS\\IisInstaller.cs",
+      "Line": 72,
+      "Text": "should we expose these as optional params to be overridden by user?",
+      "Context": "                        \u0022found existing conflicting bindings for target site;\u0022\r\n                        \u002B \u0022 use Force parameter to overwrite\u0022);\r\n\r\n            // TODO: should we expose these as optional params to be overridden by user?\r\n            var storeLocation = StoreLocation.LocalMachine;\r\n            var storeName = StoreName.My;\r\n            var cert = ImportCertificate(pk, crt, chain, cp,",
+      "StartLine": 69,
+      "EndLine": 75
+    },
+    {
+      "Id": 26,
+      "Type": "TODO",
+      "File": "ACMESharp\\ACMESharp.Providers.IIS\\IisInstaller.cs",
+      "Line": 161,
+      "Text": "dispose managed state (managed objects).",
+      "Context": "            {\r\n                if (disposing)\r\n                {\r\n                    // TODO: dispose managed state (managed objects).\r\n                }\r\n\r\n                // TODO: free unmanaged resources (unmanaged objects) and override a finalizer below.",
+      "StartLine": 158,
+      "EndLine": 164
+    },
+    {
+      "Id": 27,
+      "Type": "TODO",
+      "File": "ACMESharp\\ACMESharp.Providers.IIS\\IisInstaller.cs",
+      "Line": 164,
+      "Text": "free unmanaged resources (unmanaged objects) and override a finalizer below.",
+      "Context": "                    // TODO: dispose managed state (managed objects).\r\n                }\r\n\r\n                // TODO: free unmanaged resources (unmanaged objects) and override a finalizer below.\r\n                // TODO: set large fields to null.\r\n\r\n                IsDisposed = true;",
+      "StartLine": 161,
+      "EndLine": 167
+    },
+    {
+      "Id": 28,
+      "Type": "TODO",
+      "File": "ACMESharp\\ACMESharp.Providers.IIS\\IisInstaller.cs",
+      "Line": 165,
+      "Text": "set large fields to null.",
+      "Context": "                }\r\n\r\n                // TODO: free unmanaged resources (unmanaged objects) and override a finalizer below.\r\n                // TODO: set large fields to null.\r\n\r\n                IsDisposed = true;\r\n            }",
+      "StartLine": 162,
+      "EndLine": 168
+    },
+    {
+      "Id": 29,
+      "Type": "TODO",
+      "File": "ACMESharp\\ACMESharp.Providers.IIS\\IisInstaller.cs",
+      "Line": 171,
+      "Text": "override a finalizer only if Dispose(bool disposing) above has code to free unmanaged resources.",
+      "Context": "            }\r\n        }\r\n\r\n        // TODO: override a finalizer only if Dispose(bool disposing) above has code to free unmanaged resources.\r\n        // ~IisInstaller() {\r\n        //   // Do not change this code. Put cleanup code in Dispose(bool disposing) above.\r\n        //   Dispose(false);",
+      "StartLine": 168,
+      "EndLine": 174
+    },
+    {
+      "Id": 30,
+      "Type": "TODO",
+      "File": "ACMESharp\\ACMESharp.Providers.IIS\\IisInstaller.cs",
+      "Line": 182,
+      "Text": "uncomment the following line if the finalizer is overridden above.",
+      "Context": "        {\r\n            // Do not change this code. Put cleanup code in Dispose(bool disposing) above.\r\n            Dispose(true);\r\n            // TODO: uncomment the following line if the finalizer is overridden above.\r\n            // GC.SuppressFinalize(this);\r\n        }\r\n        #endregion -- IDisposable Support --",
+      "StartLine": 179,
+      "EndLine": 185
+    },
+    {
+      "Id": 31,
+      "Type": "TODO",
+      "File": "ACMESharp\\ACMESharp.Providers.Windows\\WindowsCertificateStoreInstaller.cs",
+      "Line": 69,
+      "Text": "dispose managed state (managed objects).",
+      "Context": "            {\r\n                if (disposing)\r\n                {\r\n                    // TODO: dispose managed state (managed objects).\r\n                }\r\n\r\n                // TODO: free unmanaged resources (unmanaged objects) and override a finalizer below.",
+      "StartLine": 66,
+      "EndLine": 72
+    },
+    {
+      "Id": 32,
+      "Type": "TODO",
+      "File": "ACMESharp\\ACMESharp.Providers.Windows\\WindowsCertificateStoreInstaller.cs",
+      "Line": 72,
+      "Text": "free unmanaged resources (unmanaged objects) and override a finalizer below.",
+      "Context": "                    // TODO: dispose managed state (managed objects).\r\n                }\r\n\r\n                // TODO: free unmanaged resources (unmanaged objects) and override a finalizer below.\r\n                // TODO: set large fields to null.\r\n\r\n                IsDisposed = true;",
+      "StartLine": 69,
+      "EndLine": 75
+    },
+    {
+      "Id": 33,
+      "Type": "TODO",
+      "File": "ACMESharp\\ACMESharp.Providers.Windows\\WindowsCertificateStoreInstaller.cs",
+      "Line": 73,
+      "Text": "set large fields to null.",
+      "Context": "                }\r\n\r\n                // TODO: free unmanaged resources (unmanaged objects) and override a finalizer below.\r\n                // TODO: set large fields to null.\r\n\r\n                IsDisposed = true;\r\n            }",
+      "StartLine": 70,
+      "EndLine": 76
+    },
+    {
+      "Id": 34,
+      "Type": "TODO",
+      "File": "ACMESharp\\ACMESharp.Providers.Windows\\WindowsCertificateStoreInstaller.cs",
+      "Line": 79,
+      "Text": "override a finalizer only if Dispose(bool disposing) above has code to free unmanaged resources.",
+      "Context": "            }\r\n        }\r\n\r\n        // TODO: override a finalizer only if Dispose(bool disposing) above has code to free unmanaged resources.\r\n        // ~WindowsCertificateStoreInstaller() {\r\n        //   // Do not change this code. Put cleanup code in Dispose(bool disposing) above.\r\n        //   Dispose(false);",
+      "StartLine": 76,
+      "EndLine": 82
+    },
+    {
+      "Id": 35,
+      "Type": "TODO",
+      "File": "ACMESharp\\ACMESharp.Providers.Windows\\WindowsCertificateStoreInstaller.cs",
+      "Line": 90,
+      "Text": "uncomment the following line if the finalizer is overridden above.",
+      "Context": "        {\r\n            // Do not change this code. Put cleanup code in Dispose(bool disposing) above.\r\n            Dispose(true);\r\n            // TODO: uncomment the following line if the finalizer is overridden above.\r\n            // GC.SuppressFinalize(this);\r\n        }\r\n        #endregion -- IDisposable Support --",
+      "StartLine": 87,
+      "EndLine": 93
+    },
+    {
+      "Id": 36,
+      "Type": "TODO",
+      "File": "ACMESharp\\ACMESharp\\ACME\\Challenge.cs",
+      "Line": 106,
+      "Text": "this is incomplete!!!",
+      "Context": "        public int IterationCount\r\n        { get; set; }\r\n\r\n        // TODO:  this is incomplete!!!\r\n    }\r\n}",
+      "StartLine": 103,
+      "EndLine": 108
+    },
+    {
+      "Id": 37,
+      "Type": "TODO",
+      "File": "ACMESharp\\ACMESharp\\ACME\\ChallengeAnswer.cs",
+      "Line": 76,
+      "Text": "WORK IN PROGRESS!!!",
+      "Context": "            set { this[nameof(KeyAuthorization)] = value; }\r\n        }\r\n\r\n        // TODO:  WORK IN PROGRESS!!!\r\n        //    https://tools.ietf.org/html/draft-ietf-acme-acme-01#section-7.4\r\n        public class Authz\r\n        {",
+      "StartLine": 73,
+      "EndLine": 79
+    },
+    {
+      "Id": 38,
+      "Type": "TODO",
+      "File": "ACMESharp\\ACMESharp\\Ext\\ParameterDetail.cs",
+      "Line": 56,
+      "Text": "We were going to support a Secret type",
+      "Context": "        NUMBER = 0x2,\r\n        BOOLEAN = 0x3,\r\n\r\n        // TODO:  We were going to support a Secret type\r\n        // that would be passed around as a SecuritString\r\n        // instance, but looking into the future, it looks\r\n        // like that might be going away because of the",
+      "StartLine": 53,
+      "EndLine": 59
+    },
+    {
+      "Id": 39,
+      "Type": "TODO",
+      "File": "ACMESharp\\ACMESharp\\PKI\\CertificateProvider.cs",
+      "Line": 130,
+      "Text": "dispose managed state (managed objects).",
+      "Context": "            {\r\n                if (disposing)\r\n                {\r\n                    // TODO: dispose managed state (managed objects).\r\n                }\r\n\r\n                // TODO: free unmanaged resources (unmanaged objects) and override a finalizer below.",
+      "StartLine": 127,
+      "EndLine": 133
+    },
+    {
+      "Id": 40,
+      "Type": "TODO",
+      "File": "ACMESharp\\ACMESharp\\PKI\\CertificateProvider.cs",
+      "Line": 133,
+      "Text": "free unmanaged resources (unmanaged objects) and override a finalizer below.",
+      "Context": "                    // TODO: dispose managed state (managed objects).\r\n                }\r\n\r\n                // TODO: free unmanaged resources (unmanaged objects) and override a finalizer below.\r\n                // TODO: set large fields to null.\r\n\r\n                IsDisposed = true;",
+      "StartLine": 130,
+      "EndLine": 136
+    },
+    {
+      "Id": 41,
+      "Type": "TODO",
+      "File": "ACMESharp\\ACMESharp\\PKI\\CertificateProvider.cs",
+      "Line": 134,
+      "Text": "set large fields to null.",
+      "Context": "                }\r\n\r\n                // TODO: free unmanaged resources (unmanaged objects) and override a finalizer below.\r\n                // TODO: set large fields to null.\r\n\r\n                IsDisposed = true;\r\n            }",
+      "StartLine": 131,
+      "EndLine": 137
+    },
+    {
+      "Id": 42,
+      "Type": "TODO",
+      "File": "ACMESharp\\ACMESharp\\PKI\\CertificateProvider.cs",
+      "Line": 140,
+      "Text": "override a finalizer only if Dispose(bool disposing) above has code to free unmanaged resources.",
+      "Context": "            }\r\n        }\r\n\r\n        // TODO: override a finalizer only if Dispose(bool disposing) above has code to free unmanaged resources.\r\n        // ~CertificateProvider() {\r\n        //   // Do not change this code. Put cleanup code in Dispose(bool disposing) above.\r\n        //   Dispose(false);",
+      "StartLine": 137,
+      "EndLine": 143
+    },
+    {
+      "Id": 43,
+      "Type": "TODO",
+      "File": "ACMESharp\\ACMESharp\\PKI\\CertificateProvider.cs",
+      "Line": 151,
+      "Text": "uncomment the following line if the finalizer is overridden above.",
+      "Context": "        {\r\n            // Do not change this code. Put cleanup code in Dispose(bool disposing) above.\r\n            Dispose(true);\r\n            // TODO: uncomment the following line if the finalizer is overridden above.\r\n            // GC.SuppressFinalize(this);\r\n        }\r\n",
+      "StartLine": 148,
+      "EndLine": 154
+    },
+    {
+      "Id": 44,
+      "Type": "TODO",
+      "File": "ACMESharp\\ACMESharp\\Util\\JsonHelper.cs",
+      "Line": 211,
+      "Text": "MAJOR HACK HERE!!!!!",
+      "Context": "                    writer.WriteEndArray();\r\n                }\r\n\r\n                // TODO:  MAJOR HACK HERE!!!!!\r\n                // THIS WHOLE THING NEEDS TO BE EXTINGUISHED!\r\n\r\n                else if (typeof(ACME.Challenge).IsAssignableFrom(objectType))",
+      "StartLine": 208,
+      "EndLine": 214
+    },
+    {
+      "Id": 45,
+      "Type": "TODO",
+      "File": "ACMESharp\\ACMESharp\\Util\\SysHelper.cs",
+      "Line": 29,
+      "Text": "log or notify?",
+      "Context": "            }\r\n            catch (UnauthorizedAccessException)\r\n            {\r\n                // TODO:  log or notify?\r\n            }\r\n            catch (Exception)\r\n            {",
+      "StartLine": 26,
+      "EndLine": 32
+    },
+    {
+      "Id": 46,
+      "Type": "TODO",
+      "File": "ACMESharp\\ACMESharp\\Util\\SysHelper.cs",
+      "Line": 33,
+      "Text": "log or notify?",
+      "Context": "            }\r\n            catch (Exception)\r\n            {\r\n                // TODO:  log or notify?\r\n            }\r\n\r\n            return isElevatedAdmin;",
+      "StartLine": 30,
+      "EndLine": 36
+    },
+    {
+      "Id": 47,
+      "Type": "TODO",
+      "File": "ACMESharp\\ACMESharp\\WebServer\\AwsS3WebServerProvider.cs",
+      "Line": 61,
+      "Text": "do nothing for now",
+      "Context": "            }\r\n            else\r\n            {\r\n                // TODO:  do nothing for now\r\n                // Throw Exception???\r\n            }\r\n        }",
+      "StartLine": 58,
+      "EndLine": 64
+    },
+    {
+      "Id": 48,
+      "Type": "TODO",
+      "File": "ACMESharp\\ACMESharp\\ACME\\Providers\\ManualChallengeHandler.cs",
+      "Line": 100,
+      "Text": "failure to clean up the prior Out",
+      "Context": "                }\r\n                catch (Exception)\r\n                {\r\n                    // TODO: failure to clean up the prior Out\r\n                    // should do what???\r\n                }\r\n            }",
+      "StartLine": 97,
+      "EndLine": 103
+    },
+    {
+      "Id": 49,
+      "Type": "TODO",
+      "File": "ACMESharp\\ACMESharp\\ACME\\Providers\\ManualChallengeHandler.cs",
+      "Line": 384,
+      "Text": "failure to clean up the prior Out",
+      "Context": "                }\r\n                catch (Exception)\r\n                {\r\n                    // TODO: failure to clean up the prior Out\r\n                    // should do what???\r\n                }\r\n            }",
+      "StartLine": 381,
+      "EndLine": 387
+    }
+  ]
+}

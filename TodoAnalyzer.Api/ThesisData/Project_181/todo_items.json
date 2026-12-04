@@ -1,0 +1,135 @@
+{
+  "Project": "modesttree/Projeny",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "UnityPlugin\\Projeny\\Main\\ProjenyConfigValidator.cs",
+      "Line": 61,
+      "Text": "Verify subdirectories here",
+      "Context": "\r\n                if (scriptNameLowered == \u0022editor default resources\u0022 || scriptNameLowered == \u0022gizmos\u0022 || scriptNameLowered == \u0022streamingassets\u0022)\r\n                {\r\n                    // TODO: Verify subdirectories here\r\n                    continue;\r\n                }\r\n",
+      "StartLine": 58,
+      "EndLine": 64
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "UnityPlugin\\YamlDotNet\\Core\\CharacterAnalyzer.cs",
+      "Line": 171,
+      "Text": "using it this way doesn\u0027t break anything, it\u0027s not realy wrong...",
+      "Context": "\r\n\t\tpublic bool Check(string expectedCharacters, int offset = 0)\r\n\t\t{\r\n\t\t\t// Todo: using it this way doesn\u0027t break anything, it\u0027s not realy wrong...\r\n\t\t\tDebug.Assert(expectedCharacters.Length \u003E 1, \u0022Use Check(char, int) instead.\u0022);\r\n\r\n\t\t\tvar character = buffer.Peek(offset);",
+      "StartLine": 168,
+      "EndLine": 174
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "UnityPlugin\\YamlDotNet\\Core\\Emitter.cs",
+      "Line": 178,
+      "Text": "well, move into StateMachine() then",
+      "Context": "\t\t\t\tfinally\r\n\t\t\t\t{\r\n\t\t\t\t\t// Only dequeue after calling state_machine because it checks how many events are in the queue.\r\n\t\t\t\t\t// Todo: well, move into StateMachine() then\r\n\t\t\t\t\tevents.Dequeue();\r\n\t\t\t\t}\r\n\t\t\t}",
+      "StartLine": 175,
+      "EndLine": 181
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "UnityPlugin\\YamlDotNet\\Core\\Emitter.cs",
+      "Line": 1255,
+      "Text": "isn\u0027t this what CharacterAnalyser is for?",
+      "Context": "\t\t\t}\r\n\t\t}\r\n\r\n\t\t// Todo: isn\u0027t this what CharacterAnalyser is for?\r\n\t\tprivate static bool IsSpace(char character)\r\n\t\t{\r\n\t\t\treturn character == \u0027 \u0027;",
+      "StartLine": 1252,
+      "EndLine": 1258
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "UnityPlugin\\YamlDotNet\\Core\\Emitter.cs",
+      "Line": 1678,
+      "Text": "must be something better than this FakeList",
+      "Context": "\t\t\t\treturn false;\r\n\t\t\t}\r\n\r\n\t\t\t// Todo: must be something better than this FakeList\r\n\t\t\tvar eventList = new FakeList\u003CParsingEvent\u003E(events);\r\n\t\t\treturn eventList[0] is SequenceStart \u0026\u0026 eventList[1] is SequenceEnd;\r\n\t\t}",
+      "StartLine": 1675,
+      "EndLine": 1681
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "UnityPlugin\\YamlDotNet\\Core\\Emitter.cs",
+      "Line": 1690,
+      "Text": "must be something better than this FakeList",
+      "Context": "\t\t\t\treturn false;\r\n\t\t\t}\r\n\r\n\t\t\t// Todo: must be something better than this FakeList\r\n\t\t\tvar eventList = new FakeList\u003CParsingEvent\u003E(events);\r\n\t\t\treturn eventList[0] is MappingStart \u0026\u0026 eventList[1] is MappingEnd;\r\n\t\t}",
+      "StartLine": 1687,
+      "EndLine": 1693
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "UnityPlugin\\YamlDotNet\\Core\\EventReader.cs",
+      "Line": 69,
+      "Text": "Throw a better exception",
+      "Context": "\t\t\tvar expectedEvent = Allow\u003CT\u003E();\r\n\t\t\tif (expectedEvent == null)\r\n\t\t\t{\r\n\t\t\t\t// TODO: Throw a better exception\r\n\t\t\t\tvar @event = parser.Current;\r\n\t\t\t\tthrow new YamlException(@event.Start, @event.End, string.Format(CultureInfo.InvariantCulture,\r\n\t\t\t\t        \u0022Expected \u0027{0}\u0027, got \u0027{1}\u0027 (at {2}).\u0022, typeof(T).Name, @event.GetType().Name, @event.Start));",
+      "StartLine": 66,
+      "EndLine": 72
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "UnityPlugin\\YamlDotNet\\Core\\InsertionQueue.cs",
+      "Line": 33,
+      "Text": "Use a more efficient data structure",
+      "Context": "\t[Serializable]\r\n\tpublic class InsertionQueue\u003CT\u003E\r\n\t{\r\n\t\t// TODO: Use a more efficient data structure\r\n\r\n\t\tprivate readonly IList\u003CT\u003E items = new List\u003CT\u003E();\r\n",
+      "StartLine": 30,
+      "EndLine": 36
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "UnityPlugin\\YamlDotNet\\Core\\Scanner.cs",
+      "Line": 1853,
+      "Text": "Fix the test \u0022spec-08-13\u0022.",
+      "Context": "\t\t\t\t// Consume non-blank characters.\r\n\t\t\t\twhile (!analyzer.IsWhiteBreakOrZero())\r\n\t\t\t\t{\r\n\t\t\t\t\t// Check for \u0027x:x\u0027 in the flow context. TODO: Fix the test \u0022spec-08-13\u0022.\r\n\r\n\t\t\t\t\tif (flowLevel \u003E 0 \u0026\u0026 analyzer.Check(\u0027:\u0027) \u0026\u0026 !analyzer.IsWhiteBreakOrZero(1))\r\n\t\t\t\t\t{",
+      "StartLine": 1850,
+      "EndLine": 1856
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "UnityPlugin\\Projeny\\PackageManager\\Controller\\PmDragDropHandler.cs",
+      "Line": 255,
+      "Text": "- how to handle?",
+      "Context": "\r\n            Assert.IsNotNull(packageReleaseInfo);\r\n\r\n            // TODO - how to handle?\r\n            Assert.That(packageReleaseInfo.HasVersionCode);\r\n            Assert.That(releaseInfo.HasVersionCode);\r\n",
+      "StartLine": 252,
+      "EndLine": 258
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "UnityPlugin\\YamlDotNet\\Serialization\\NodeDeserializers\\ScalarNodeDeserializer.cs",
+      "Line": 87,
+      "Text": "This is probably incorrect. Use the correct regular expression.",
+      "Context": "\t\t\t\t\t\tbreak;\r\n\r\n\t\t\t\t\tcase TypeCode.DateTime:\r\n\t\t\t\t\t\t// TODO: This is probably incorrect. Use the correct regular expression.\r\n\t\t\t\t\t\tvalue = DateTime.Parse(scalar.Value, CultureInfo.InvariantCulture);\r\n\t\t\t\t\t\tbreak;\r\n",
+      "StartLine": 84,
+      "EndLine": 90
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "UnityPlugin\\YamlDotNet\\Serialization\\NodeDeserializers\\ScalarNodeDeserializer.cs",
+      "Line": 180,
+      "Text": "how to incorporate the numberFormat?",
+      "Context": "\t\t\t\t{\r\n\t\t\t\t\tcase 2:\r\n\t\t\t\t\tcase 8:\r\n\t\t\t\t\t\t// TODO: how to incorporate the numberFormat?\r\n\t\t\t\t\t\tresult = Convert.ToInt64(numberBuilder.ToString(), numberBase);\r\n\t\t\t\t\t\tbreak;\r\n",
+      "StartLine": 177,
+      "EndLine": 183
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "UnityPlugin\\YamlDotNet\\Serialization\\NodeDeserializers\\ScalarNodeDeserializer.cs",
+      "Line": 204,
+      "Text": "verify that chunks after the first are non-negative and less than 60",
+      "Context": "\t\t\t\t{\r\n\t\t\t\t\tresult *= 60;\r\n\r\n\t\t\t\t\t// TODO: verify that chunks after the first are non-negative and less than 60\r\n\t\t\t\t\tresult \u002B= long.Parse(chunks[chunkIndex].Replace(\u0022_\u0022, \u0022\u0022));\r\n\t\t\t\t}\r\n\t\t\t}",
+      "StartLine": 201,
+      "EndLine": 207
+    }
+  ]
+}

@@ -1,0 +1,495 @@
+{
+  "Project": "Dogwei/Swifter.Json",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "Swifter.Json\\JsonDeserializer.cs",
+      "Line": 608,
+      "Text": "Span",
+      "Context": "                    return numberInfo.ToInt64(radix);\r\n                }\r\n\r\n                // TODO: Span\r\n                return long.Parse(InternalReadText().ToStringEx(), NumberStyle);\r\n            }\r\n",
+      "StartLine": 605,
+      "EndLine": 611
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "Swifter.Json\\JsonDeserializer.cs",
+      "Line": 1144,
+      "Text": "\u7F3A\u5C11\u9996\u6B21\u8D4B\u503C",
+      "Context": "#if !NO_OPTIONS\r\n                if (On(MultiReferencingReference))\r\n                {\r\n                    // TODO: \u7F3A\u5C11\u9996\u6B21\u8D4B\u503C\r\n                    ReferenceModeInstance.CurrentObject.Content = array;\r\n                }\r\n#endif",
+      "StartLine": 1141,
+      "EndLine": 1147
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "Swifter.Json\\JsonDeserializer.cs",
+      "Line": 1167,
+      "Text": "\u7F3A\u5C11\u9996\u6B21\u8D4B\u503C",
+      "Context": "#if !NO_OPTIONS\r\n                        if (On(MultiReferencingReference))\r\n                        {\r\n                            // TODO: \u7F3A\u5C11\u9996\u6B21\u8D4B\u503C\r\n                            ReferenceModeInstance.CurrentObject.Content = array;\r\n                        }\r\n#endif",
+      "StartLine": 1164,
+      "EndLine": 1170
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "Swifter.Json\\JsonSerializer.cs",
+      "Line": 888,
+      "Text": "\u679A\u4E3E\u503C\u4E0D\u5E94\u8BE5\u51FA\u73B0 \u0027\u0022\u0027 \u0027\\n\u0027 \u0027\\r\u0027 \u7B49\u8FDD\u6CD5\u5B57\u7B26\uFF1B\u5982\u679C\u5B58\u5728\u8FDD\u6CD5\u5B57\u7B26\u4E32\uFF0C\u8FD9\u91CC\u5E8F\u5217\u5316\u7684 Json \u5C06\u683C\u5F0F\u9519\u8BEF\u3002",
+      "Context": "\r\n            if (EnumHelper.IsFlagsEnum\u003CT\u003E() \u0026\u0026 EnumHelper.AsUInt64(value) != 0)\r\n            {\r\n                // TODO: \u679A\u4E3E\u503C\u4E0D\u5E94\u8BE5\u51FA\u73B0 \u0027\u0022\u0027 \u0027\\n\u0027 \u0027\\r\u0027 \u7B49\u8FDD\u6CD5\u5B57\u7B26\uFF1B\u5982\u679C\u5B58\u5728\u8FDD\u6CD5\u5B57\u7B26\u4E32\uFF0C\u8FD9\u91CC\u5E8F\u5217\u5316\u7684 Json \u5C06\u683C\u5F0F\u9519\u8BEF\u3002\r\n                // TODO: \u901A\u5E38\u60C5\u51B5\u4E0B\uFF0ChGCache \u5269\u4F59\u7684\u7A7A\u95F4\u5B8C\u5168\u8DB3\u591F\u679A\u4E3E\u7684 Flags \u5B57\u7B26\u4E32\uFF0C\u8FD9\u91CC\u5982\u679C\u8D85\u51FA\u4E86\uFF0C\u5C06\u4F7F\u7528\u6574\u6570\u683C\u5F0F\u3002\r\n\r\n                if (EnumHelper.AsUInt64(",
+      "StartLine": 885,
+      "EndLine": 891
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "Swifter.Json\\JsonSerializer.cs",
+      "Line": 889,
+      "Text": "\u901A\u5E38\u60C5\u51B5\u4E0B\uFF0ChGCache \u5269\u4F59\u7684\u7A7A\u95F4\u5B8C\u5168\u8DB3\u591F\u679A\u4E3E\u7684 Flags \u5B57\u7B26\u4E32\uFF0C\u8FD9\u91CC\u5982\u679C\u8D85\u51FA\u4E86\uFF0C\u5C06\u4F7F\u7528\u6574\u6570\u683C\u5F0F\u3002",
+      "Context": "            if (EnumHelper.IsFlagsEnum\u003CT\u003E() \u0026\u0026 EnumHelper.AsUInt64(value) != 0)\r\n            {\r\n                // TODO: \u679A\u4E3E\u503C\u4E0D\u5E94\u8BE5\u51FA\u73B0 \u0027\u0022\u0027 \u0027\\n\u0027 \u0027\\r\u0027 \u7B49\u8FDD\u6CD5\u5B57\u7B26\uFF1B\u5982\u679C\u5B58\u5728\u8FDD\u6CD5\u5B57\u7B26\u4E32\uFF0C\u8FD9\u91CC\u5E8F\u5217\u5316\u7684 Json \u5C06\u683C\u5F0F\u9519\u8BEF\u3002\r\n                // TODO: \u901A\u5E38\u60C5\u51B5\u4E0B\uFF0ChGCache \u5269\u4F59\u7684\u7A7A\u95F4\u5B8C\u5168\u8DB3\u591F\u679A\u4E3E\u7684 Flags \u5B57\u7B26\u4E32\uFF0C\u8FD9\u91CC\u5982\u679C\u8D85\u51FA\u4E86\uFF0C\u5C06\u4F7F\u7528\u6574\u6570\u683C\u5F0F\u3002\r\n\r\n                if (EnumHelper.AsUInt64(\r\n                    EnumHelper.FormatEnumFlags(value, current \u002B 1, Rest, out var written)",
+      "StartLine": 886,
+      "EndLine": 892
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "Swifter.Json\\JsonSerializer.cs",
+      "Line": 1095,
+      "Text": "Fast",
+      "Context": "        {\r\n            // NaN, PositiveInfinity, NegativeInfinity, Or Other...\r\n\r\n            // TODO: Fast\r\n            InternalWriteString(value.ToString());\r\n        }\r\n",
+      "StartLine": 1092,
+      "EndLine": 1098
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "Swifter.Json\\JsonSerializer.cs",
+      "Line": 2081,
+      "Text": "Json \u5BF9\u8C61\u7684\u952E\u4E0D\u5141\u8BB8\u4E3A Null\u3002",
+      "Context": "            {\r\n                if (key is null)\r\n                {\r\n                    // TODO: Json \u5BF9\u8C61\u7684\u952E\u4E0D\u5141\u8BB8\u4E3A Null\u3002\r\n                    throw new ArgumentNullException(nameof(key));\r\n                }\r\n",
+      "StartLine": 2078,
+      "EndLine": 2084
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "Swifter.Core\\Reflection\\XTypeInfo.cs",
+      "Line": 172,
+      "Text": "\u662F\u5426\u6EE1\u8DB3\u987A\u5E8F\u9700\u6C42",
+      "Context": "                    flags = XObjectRW.GetDefaultBindingFlags(type) | Flags_RW;\r\n                }\r\n\r\n                rwAttributes = Unsafe.As\u003CRWObjectAttribute[]\u003E(type.GetCustomAttributes(typeof(RWObjectAttribute), true)); // TODO: \u662F\u5426\u6EE1\u8DB3\u987A\u5E8F\u9700\u6C42\r\n\r\n                if (rwAttributes.Length != 0)\r\n                {",
+      "StartLine": 169,
+      "EndLine": 175
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "Swifter.Core\\Reflection\\XTypeInfo.cs",
+      "Line": 326,
+      "Text": "Capacity",
+      "Context": "            this.constructors = new();\r\n            this.rwFields = new(rwStringComparer);\r\n\r\n            // TODO: Capacity\r\n\r\n            foreach (var item in fields)\r\n            {",
+      "StartLine": 323,
+      "EndLine": 329
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "Swifter.Core\\RW\\ValueCopyer.cs",
+      "Line": 292,
+      "Text": "\u4F18\u5316\u6027\u80FD",
+      "Context": "\r\n            if (val is Enum enumVal)\r\n            {\r\n                // TODO: \u4F18\u5316\u6027\u80FD\r\n\r\n                code = RWTypeCode.Enum;\r\n",
+      "StartLine": 289,
+      "EndLine": 295
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "Swifter.Core\\RW\\ValueCopyer.cs",
+      "Line": 454,
+      "Text": "\u6B64\u6570\u636E\u5199\u5165\u5668\u4E0D\u652F\u6301\u8BBE\u7F6E\u6570\u636E\u6E90\u3002",
+      "Context": "            }\r\n            else\r\n            {\r\n                throw new NotSupportedException(/* TODO: \u6B64\u6570\u636E\u5199\u5165\u5668\u4E0D\u652F\u6301\u8BBE\u7F6E\u6570\u636E\u6E90\u3002 */);\r\n            }\r\n        }\r\n",
+      "StartLine": 451,
+      "EndLine": 457
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "Swifter.Core\\RW\\ValueCopyer.cs",
+      "Line": 518,
+      "Text": "\u6B64\u6570\u636E\u5199\u5165\u5668\u4E0D\u652F\u6301\u8BBE\u7F6E\u6570\u636E\u6E90\u3002",
+      "Context": "            }\r\n            else\r\n            {\r\n                throw new NotSupportedException(/* TODO: \u6B64\u6570\u636E\u5199\u5165\u5668\u4E0D\u652F\u6301\u8BBE\u7F6E\u6570\u636E\u6E90\u3002 */);\r\n            }\r\n        }\r\n",
+      "StartLine": 515,
+      "EndLine": 521
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "Swifter.Core\\RW\\ValueCopyer.cs",
+      "Line": 1204,
+      "Text": "Enum",
+      "Context": "            if (typeof(T) == typeof(TimeSpan)) return As(ReadTimeSpan());\r\n            if (typeof(T) == typeof(object)) return As(DirectRead());\r\n\r\n            // TODO: Enum\r\n\r\n            return ValueInterface\u003CT\u003E.ReadValue(this);\r\n",
+      "StartLine": 1201,
+      "EndLine": 1207
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "Swifter.Core\\VersionDifferences\\IgnoresAccessChecksToAttribute.cs",
+      "Line": 7,
+      "Text": "\u6539\u7528 internal",
+      "Context": "    /// \u8868\u793A\u5FFD\u7565\u5BF9\u6307\u5B9A\u7A0B\u5E8F\u96C6\u7684\u8BBF\u95EE\u68C0\u67E5\u7684\u7279\u6027\u3002\r\n    /// \u003C/summary\u003E\r\n    [AttributeUsage(AttributeTargets.Assembly, AllowMultiple = true)]\r\n    /* TODO: \u6539\u7528 internal */public class IgnoresAccessChecksToAttribute : Attribute\r\n    {\r\n        /// \u003Csummary\u003E\r\n        /// \u521D\u59CB\u5316\u7279\u6027\u3002",
+      "StartLine": 4,
+      "EndLine": 10
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "Swifter.Core\\Reflection\\SerializationBox\\SerializationHelper.cs",
+      "Line": 38,
+      "Text": "\u4F18\u5316\u6027\u80FD",
+      "Context": "        /// \u003Cparam name=\u0022value\u0022\u003E\u003C/param\u003E\r\n        public static void WriteValue\u003CTValue\u003E(IValueWriter valueWriter, TValue? value)\r\n        {\r\n            // TODO: \u4F18\u5316\u6027\u80FD\r\n            WriteValue(valueWriter, typeof(TValue), value);\r\n        }\r\n",
+      "StartLine": 35,
+      "EndLine": 41
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "Swifter.Core\\Reflection\\SerializationBox\\SerializationHelper.cs",
+      "Line": 50,
+      "Text": "\u4F18\u5316\u6027\u80FD",
+      "Context": "        /// \u003Creturns\u003E\u003C/returns\u003E\r\n        public static TValue? ReadValue\u003CTValue\u003E(IValueReader valueReader)\r\n        {\r\n            // TODO: \u4F18\u5316\u6027\u80FD\r\n            return (TValue?)ReadValue(valueReader, typeof(TValue));\r\n        }\r\n",
+      "StartLine": 47,
+      "EndLine": 53
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "Swifter.Core\\Reflection\\SerializationBox\\SerializationHelper.cs",
+      "Line": 81,
+      "Text": "DateTimeOffset, TimeSpan, Guid",
+      "Context": "\r\n                if (declaringType is not null)\r\n                {\r\n                    // TODO: DateTimeOffset, TimeSpan, Guid\r\n                    switch (Type.GetTypeCode(declaringType))\r\n                    {\r\n                        case TypeCode.Boolean:",
+      "StartLine": 78,
+      "EndLine": 84
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "Swifter.Core\\Reflection\\SerializationBox\\SerializationHelper.cs",
+      "Line": 150,
+      "Text": "DateTimeOffset, TimeSpan, Guid",
+      "Context": "                        return ValueInterface\u003CType\u003E.ReadValue(valueReader);\r\n                    }\r\n\r\n                    // TODO: DateTimeOffset, TimeSpan, Guid\r\n                    switch (Type.GetTypeCode(declaringType))\r\n                    {\r\n                        case TypeCode.Boolean:",
+      "StartLine": 147,
+      "EndLine": 153
+    },
+    {
+      "Id": 19,
+      "Type": "TODO",
+      "File": "Swifter.Core\\Reflection\\SerializationBox\\SerializationHelper.cs",
+      "Line": 227,
+      "Text": "DateTimeOffset, TimeSpan, Guid",
+      "Context": "\r\n            if (value is IConvertible convertible)\r\n            {\r\n                // TODO: DateTimeOffset, TimeSpan, Guid\r\n                switch (convertible.GetTypeCode())\r\n                {\r\n                    case TypeCode.Boolean:",
+      "StartLine": 224,
+      "EndLine": 230
+    },
+    {
+      "Id": 20,
+      "Type": "TODO",
+      "File": "Swifter.Core\\RW\\Collection\\CollectionRW.cs",
+      "Line": 42,
+      "Text": "Capacity",
+      "Context": "            }\r\n            else\r\n            {\r\n                // TODO: Capacity\r\n                content = Activator.CreateInstance\u003CT\u003E();\r\n            }\r\n        }",
+      "StartLine": 39,
+      "EndLine": 45
+    },
+    {
+      "Id": 21,
+      "Type": "TODO",
+      "File": "Swifter.Core\\RW\\Collection\\DictionaryRW.cs",
+      "Line": 41,
+      "Text": "Capacity",
+      "Context": "            }\r\n            else\r\n            {\r\n                // TODO: Capacity\r\n                content = Activator.CreateInstance\u003CT\u003E();\r\n            }\r\n        }",
+      "StartLine": 38,
+      "EndLine": 44
+    },
+    {
+      "Id": 22,
+      "Type": "TODO",
+      "File": "Swifter.Core\\RW\\Collection\\ListRW.cs",
+      "Line": 76,
+      "Text": "Capacity",
+      "Context": "            }\r\n            else\r\n            {\r\n                // TODO: Capacity\r\n                content = Activator.CreateInstance\u003CT\u003E();\r\n            }\r\n        }",
+      "StartLine": 73,
+      "EndLine": 79
+    },
+    {
+      "Id": 23,
+      "Type": "TODO",
+      "File": "Swifter.Core\\RW\\FastObjectRW\\StaticFastObjectRW.cs",
+      "Line": 556,
+      "Text": "\u662F\u5426\u6EE1\u8DB3\u987A\u5E8F\u9700\u6C42",
+      "Context": "        {\r\n            var type = typeof(T);\r\n\r\n            var attributes = Unsafe.As\u003CRWObjectAttribute[]\u003E(type.GetCustomAttributes(typeof(RWObjectAttribute), true)); // TODO: \u662F\u5426\u6EE1\u8DB3\u987A\u5E8F\u9700\u6C42\r\n\r\n#region -- Attribute Options --\r\n",
+      "StartLine": 553,
+      "EndLine": 559
+    },
+    {
+      "Id": 24,
+      "Type": "TODO",
+      "File": "Swifter.Core\\Tools\\Convert\\BasicExplicitConvert.cs",
+      "Line": 14,
+      "Text": "\u5E94\u5904\u7406\u679A\u4E3E\u7C7B\u578B\u3002",
+      "Context": "                BooleanCode = 1,\r\n                NumberCode = 2;\r\n\r\n            // TODO: \u5E94\u5904\u7406\u679A\u4E3E\u7C7B\u578B\u3002\r\n\r\n            return Type.GetTypeCode(type) switch\r\n            {",
+      "StartLine": 11,
+      "EndLine": 17
+    },
+    {
+      "Id": 25,
+      "Type": "TODO",
+      "File": "Swifter.Core\\Tools\\Convert\\BasicImplicitFactory.cs",
+      "Line": 24,
+      "Text": "\u5E94\u5904\u7406\u679A\u4E3E\u7C7B\u578B\u3002",
+      "Context": "                SingleCode = 0x400 | Int64Code | UInt64Code,\r\n                DoubleCode = 0x800 | SingleCode;\r\n\r\n            // TODO: \u5E94\u5904\u7406\u679A\u4E3E\u7C7B\u578B\u3002\r\n\r\n            return Type.GetTypeCode(type) switch\r\n            {",
+      "StartLine": 21,
+      "EndLine": 27
+    },
+    {
+      "Id": 26,
+      "Type": "TODO",
+      "File": "Swifter.Core\\Tools\\Convert\\InternalNonGenericXConvert.cs",
+      "Line": 23,
+      "Text": "",
+      "Context": "        [MethodImpl(VersionDifferences.AggressiveInlining)]\r\n        static unsafe ulong AsLow(IntPtr value) =\u003E ((ulong)value) \u0026 0xffffffff;\r\n\r\n        static object NotSupportedConvert(object source) =\u003E throw new NotSupportedException(/*TODO*/);\r\n\r\n        public static InternalXConverter GetConverter(Type sourceType, Type destinationType)\r\n        {",
+      "StartLine": 20,
+      "EndLine": 26
+    },
+    {
+      "Id": 27,
+      "Type": "TODO",
+      "File": "Swifter.Core\\Tools\\Convert\\InternalNonGenericXConvert.cs",
+      "Line": 64,
+      "Text": "MONO \u4E0B\u68C0\u67E5\u59D4\u6258\u6267\u884C\u6210\u529F\u4E0E\u5426\u3002",
+      "Context": "\r\n        public static object? Convert(object value, Type destinationType)\r\n        {\r\n            // TODO: MONO \u4E0B\u68C0\u67E5\u59D4\u6258\u6267\u884C\u6210\u529F\u4E0E\u5426\u3002\r\n            return GetConverter(value.GetType(), destinationType).Convert(value);\r\n        }\r\n    }",
+      "StartLine": 61,
+      "EndLine": 67
+    },
+    {
+      "Id": 28,
+      "Type": "TODO",
+      "File": "Swifter.Core\\Tools\\Emit\\EmitHelper.cs",
+      "Line": 780,
+      "Text": "Use Br_S",
+      "Context": "        /// \u003Cparam name=\u0022label\u0022\u003E\u4EE3\u7801\u5757\u003C/param\u003E\r\n        public static ILGenerator Branch(this ILGenerator ilGen, Label label)\r\n        {\r\n            // TODO: Use Br_S\r\n\r\n            ilGen.Emit(OpCodes.Br, label);\r\n",
+      "StartLine": 777,
+      "EndLine": 783
+    },
+    {
+      "Id": 29,
+      "Type": "TODO",
+      "File": "Swifter.Core\\Tools\\Emit\\EmitHelper.cs",
+      "Line": 794,
+      "Text": "Use Blt_S",
+      "Context": "        /// \u003Cparam name=\u0022label\u0022\u003E\u4EE3\u7801\u5757\u003C/param\u003E\r\n        public static ILGenerator BranchIfLess(this ILGenerator ilGen, Label label)\r\n        {\r\n            // TODO: Use Blt_S\r\n\r\n            ilGen.Emit(OpCodes.Blt, label);\r\n",
+      "StartLine": 791,
+      "EndLine": 797
+    },
+    {
+      "Id": 30,
+      "Type": "TODO",
+      "File": "Swifter.Core\\Tools\\Emit\\EmitHelper.cs",
+      "Line": 808,
+      "Text": "Use Ble_S",
+      "Context": "        /// \u003Cparam name=\u0022label\u0022\u003E\u4EE3\u7801\u5757\u003C/param\u003E\r\n        public static ILGenerator BranchIfLessOrEqual(this ILGenerator ilGen, Label label)\r\n        {\r\n            // TODO: Use Ble_S\r\n\r\n            ilGen.Emit(OpCodes.Ble, label);\r\n",
+      "StartLine": 805,
+      "EndLine": 811
+    },
+    {
+      "Id": 31,
+      "Type": "TODO",
+      "File": "Swifter.Core\\Tools\\Emit\\EmitHelper.cs",
+      "Line": 822,
+      "Text": "Use Blt_Un_S",
+      "Context": "        /// \u003Cparam name=\u0022label\u0022\u003E\u4EE3\u7801\u5757\u003C/param\u003E\r\n        public static ILGenerator BranchIfLessUnsigned(this ILGenerator ilGen, Label label)\r\n        {\r\n            // TODO: Use Blt_Un_S\r\n\r\n            ilGen.Emit(OpCodes.Blt_Un, label);\r\n",
+      "StartLine": 819,
+      "EndLine": 825
+    },
+    {
+      "Id": 32,
+      "Type": "TODO",
+      "File": "Swifter.Core\\Tools\\Emit\\EmitHelper.cs",
+      "Line": 836,
+      "Text": "Use Ble_Un_S",
+      "Context": "        /// \u003Cparam name=\u0022label\u0022\u003E\u4EE3\u7801\u5757\u003C/param\u003E\r\n        public static ILGenerator BranchIfLessOrEqualUnsigned(this ILGenerator ilGen, Label label)\r\n        {\r\n            // TODO: Use Ble_Un_S\r\n\r\n            ilGen.Emit(OpCodes.Ble_Un, label);\r\n",
+      "StartLine": 833,
+      "EndLine": 839
+    },
+    {
+      "Id": 33,
+      "Type": "TODO",
+      "File": "Swifter.Core\\Tools\\Emit\\EmitHelper.cs",
+      "Line": 850,
+      "Text": "Use Beq_S",
+      "Context": "        /// \u003Cparam name=\u0022label\u0022\u003E\u4EE3\u7801\u5757\u003C/param\u003E\r\n        public static ILGenerator BranchIfEqual(this ILGenerator ilGen, Label label)\r\n        {\r\n            // TODO: Use Beq_S\r\n\r\n            ilGen.Emit(OpCodes.Beq, label);\r\n",
+      "StartLine": 847,
+      "EndLine": 853
+    },
+    {
+      "Id": 34,
+      "Type": "TODO",
+      "File": "Swifter.Core\\Tools\\Emit\\EmitHelper.cs",
+      "Line": 864,
+      "Text": "Use Bne_Un_S",
+      "Context": "        /// \u003Cparam name=\u0022label\u0022\u003E\u4EE3\u7801\u5757\u003C/param\u003E\r\n        public static ILGenerator BranchIfNotEqualUnsigned(this ILGenerator ilGen, Label label)\r\n        {\r\n            // TODO: Use Bne_Un_S\r\n\r\n            ilGen.Emit(OpCodes.Bne_Un, label);\r\n",
+      "StartLine": 861,
+      "EndLine": 867
+    },
+    {
+      "Id": 35,
+      "Type": "TODO",
+      "File": "Swifter.Core\\Tools\\Emit\\EmitHelper.cs",
+      "Line": 878,
+      "Text": "Use Bgt_S",
+      "Context": "        /// \u003Cparam name=\u0022label\u0022\u003E\u4EE3\u7801\u5757\u003C/param\u003E\r\n        public static ILGenerator BranchIfGreater(this ILGenerator ilGen, Label label)\r\n        {\r\n            // TODO: Use Bgt_S\r\n\r\n            ilGen.Emit(OpCodes.Bgt, label);\r\n",
+      "StartLine": 875,
+      "EndLine": 881
+    },
+    {
+      "Id": 36,
+      "Type": "TODO",
+      "File": "Swifter.Core\\Tools\\Emit\\EmitHelper.cs",
+      "Line": 892,
+      "Text": "Use Bge_S",
+      "Context": "        /// \u003Cparam name=\u0022label\u0022\u003E\u4EE3\u7801\u5757\u003C/param\u003E\r\n        public static ILGenerator BranchIfGreaterOrEqual(this ILGenerator ilGen, Label label)\r\n        {\r\n            // TODO: Use Bge_S\r\n\r\n            ilGen.Emit(OpCodes.Bge, label);\r\n",
+      "StartLine": 889,
+      "EndLine": 895
+    },
+    {
+      "Id": 37,
+      "Type": "TODO",
+      "File": "Swifter.Core\\Tools\\Emit\\EmitHelper.cs",
+      "Line": 906,
+      "Text": "Use Bgt_Un_S",
+      "Context": "        /// \u003Cparam name=\u0022label\u0022\u003E\u4EE3\u7801\u5757\u003C/param\u003E\r\n        public static ILGenerator BranchIfGreaterUnsigned(this ILGenerator ilGen, Label label)\r\n        {\r\n            // TODO: Use Bgt_Un_S\r\n\r\n            ilGen.Emit(OpCodes.Bgt_Un, label);\r\n",
+      "StartLine": 903,
+      "EndLine": 909
+    },
+    {
+      "Id": 38,
+      "Type": "TODO",
+      "File": "Swifter.Core\\Tools\\Emit\\EmitHelper.cs",
+      "Line": 920,
+      "Text": "Use Bge_Un_S",
+      "Context": "        /// \u003Cparam name=\u0022label\u0022\u003E\u4EE3\u7801\u5757\u003C/param\u003E\r\n        public static ILGenerator BranchIfGreaterOrEqualUnsigned(this ILGenerator ilGen, Label label)\r\n        {\r\n            // TODO: Use Bge_Un_S\r\n\r\n            ilGen.Emit(OpCodes.Bge_Un, label);\r\n",
+      "StartLine": 917,
+      "EndLine": 923
+    },
+    {
+      "Id": 39,
+      "Type": "TODO",
+      "File": "Swifter.Core\\Tools\\Emit\\EmitHelper.cs",
+      "Line": 1134,
+      "Text": "\u68C0\u67E5\u53CD\u5C04\u7C7B\u662F\u5426\u4E3A\u6700\u7EC8\u7C7B\u3002",
+      "Context": "            }\r\n            else if (methodBase.IsVirtual \u0026\u0026 !methodBase.IsFinal)\r\n            {\r\n                // TODO: \u68C0\u67E5\u53CD\u5C04\u7C7B\u662F\u5426\u4E3A\u6700\u7EC8\u7C7B\u3002\r\n\r\n                ilGen.Emit(OpCodes.Callvirt, (MethodInfo)methodBase);\r\n            }",
+      "StartLine": 1131,
+      "EndLine": 1137
+    },
+    {
+      "Id": 40,
+      "Type": "TODO",
+      "File": "Swifter.Core\\Tools\\Method\\InternalMethodHelper.cs",
+      "Line": 33,
+      "Text": "Sleep",
+      "Context": "                    value = init() \u002B ValueAdd;\r\n                }\r\n\r\n                while (Thread.VolatileRead(ref value) is Initing) /* TODO: Sleep */;\r\n            }\r\n\r\n            return value - ValueAdd;",
+      "StartLine": 30,
+      "EndLine": 36
+    },
+    {
+      "Id": 41,
+      "Type": "TODO",
+      "File": "Swifter.Core\\Tools\\Number\\NumberHelperFloat.cs",
+      "Line": 274,
+      "Text": "\u6539\u53D8\u79FB\u52A8\u65B9\u5411",
+      "Context": "            }\r\n            else\r\n            {\r\n                // TODO: \u6539\u53D8\u79FB\u52A8\u65B9\u5411\r\n                ToString(mantissa, (byte)(lengthOfInteger \u002B lengthOfFractional), offset);\r\n                \r\n                offset \u002B= lengthOfInteger;",
+      "StartLine": 271,
+      "EndLine": 277
+    },
+    {
+      "Id": 42,
+      "Type": "TODO",
+      "File": "Swifter.Core\\Tools\\Storage\\HGlobalCache.cs",
+      "Line": 187,
+      "Text": "Count",
+      "Context": "            {\r\n                var newArray = AllocatePinnedArray(size);\r\n\r\n                Array.Copy(array, newArray, array.Length/* TODO: Count */);\r\n\r\n                array = newArray;\r\n            }",
+      "StartLine": 184,
+      "EndLine": 190
+    },
+    {
+      "Id": 43,
+      "Type": "TODO",
+      "File": "Swifter.Core\\Tools\\Type\\DynamicAssembly.cs",
+      "Line": 699,
+      "Text": "\u5BF9\u539F\u5BF9\u8C61\u7684\u8BE5\u5C5E\u6027\u8FDB\u884C\u8D4B\u503C\u3002",
+      "Context": "\r\n                                if (x != null \u0026\u0026 !x.Equals(y))\r\n                                {\r\n                                    // TODO: \u5BF9\u539F\u5BF9\u8C61\u7684\u8BE5\u5C5E\u6027\u8FDB\u884C\u8D4B\u503C\u3002\r\n\r\n                                    properties.Add(property, x);\r\n                                }",
+      "StartLine": 696,
+      "EndLine": 702
+    },
+    {
+      "Id": 44,
+      "Type": "TODO",
+      "File": "Swifter.Core\\Tools\\Type\\DynamicAssembly.cs",
+      "Line": 715,
+      "Text": "\u5BF9\u539F\u5BF9\u8C61\u7684\u8BE5\u5B57\u6BB5\u8FDB\u884C\u8D4B\u503C\u3002",
+      "Context": "\r\n                            if (x != null \u0026\u0026 !x.Equals(y))\r\n                            {\r\n                                // TODO: \u5BF9\u539F\u5BF9\u8C61\u7684\u8BE5\u5B57\u6BB5\u8FDB\u884C\u8D4B\u503C\u3002\r\n\r\n                                fields.Add(field, x);\r\n                            }",
+      "StartLine": 712,
+      "EndLine": 718
+    },
+    {
+      "Id": 45,
+      "Type": "TODO",
+      "File": "Swifter.Core\\Tools\\Type\\DynamicAssembly.cs",
+      "Line": 721,
+      "Text": "\u68C0\u67E5\u65B0\u5BF9\u8C61\u662F\u5426\u53EF\u539F\u5BF9\u8C61\u4E00\u81F4",
+      "Context": "                            }\r\n                        }\r\n\r\n                        // TODO: \u68C0\u67E5\u65B0\u5BF9\u8C61\u662F\u5426\u53EF\u539F\u5BF9\u8C61\u4E00\u81F4\r\n\r\n                        return new CustomAttributeBuilder(\r\n                            constructor, constructorArgs,",
+      "StartLine": 718,
+      "EndLine": 724
+    },
+    {
+      "Id": 46,
+      "Type": "TODO",
+      "File": "Swifter.Core\\Tools\\Type\\TypeHelper.cs",
+      "Line": 795,
+      "Text": "\u5176\u4ED6\u6210\u5458\u7C7B\u578B",
+      "Context": "                MemberTypes.Property =\u003E ((PropertyInfo)memberInfo).IsPublic(),\r\n                MemberTypes.TypeInfo =\u003E ((Type)memberInfo).IsPublic,\r\n                MemberTypes.NestedType =\u003E ((Type)memberInfo).IsNestedPublic,\r\n                _ =\u003E /* TODO: \u5176\u4ED6\u6210\u5458\u7C7B\u578B */false,\r\n            };\r\n        }\r\n",
+      "StartLine": 792,
+      "EndLine": 798
+    },
+    {
+      "Id": 47,
+      "Type": "TODO",
+      "File": "Swifter.Core\\RW\\Collection\\Generic\\CollectionRW.cs",
+      "Line": 53,
+      "Text": "Capacity",
+      "Context": "#endif\r\n            else\r\n            {\r\n                // TODO: Capacity\r\n                content = Activator.CreateInstance\u003CT\u003E();\r\n\r\n#if NET48_OR_GREATER || NET5_0_OR_GREATER || NETCOREAPP2_0_OR_GREATER || NETSTANDARD2_1_OR_GREATER",
+      "StartLine": 50,
+      "EndLine": 56
+    },
+    {
+      "Id": 48,
+      "Type": "TODO",
+      "File": "Swifter.Core\\RW\\Collection\\Generic\\DictionaryRW.cs",
+      "Line": 65,
+      "Text": "Other Capacity",
+      "Context": "                    dictionary.EnsureCapacity(capacity);\r\n                }\r\n#endif\r\n                // TODO: Other Capacity\r\n            }\r\n        }\r\n",
+      "StartLine": 62,
+      "EndLine": 68
+    },
+    {
+      "Id": 49,
+      "Type": "TODO",
+      "File": "Swifter.Core\\RW\\Collection\\Generic\\ListRW.cs",
+      "Line": 100,
+      "Text": "Other Capacity",
+      "Context": "                    list.Capacity = capacity;\r\n                }\r\n\r\n                // TODO: Other Capacity\r\n            }\r\n        }\r\n",
+      "StartLine": 97,
+      "EndLine": 103
+    }
+  ]
+}

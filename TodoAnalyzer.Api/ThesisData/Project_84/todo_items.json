@@ -1,0 +1,555 @@
+{
+  "Project": "nager/Nager.Date",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "src\\Nager.Date\\WeekendSystem.cs",
+      "Line": 20,
+      "Text": "handle launch dates in weekends",
+      "Context": "            new Dictionary\u003CCountryCode, Lazy\u003CIWeekendProvider\u003E\u003E\r\n            {\r\n                // https://en.wikipedia.org/wiki/Workweek_and_weekend\r\n                { CountryCode.AE, new Lazy\u003CIWeekendProvider\u003E(() =\u003E WeekendProvider.SemiUniversal) }, // since 2006 // TODO handle launch dates in weekends\r\n                { CountryCode.AF, new Lazy\u003CIWeekendProvider\u003E(() =\u003E WeekendProvider.SemiUniversal) },\r\n                { CountryCode.BD, new Lazy\u003CIWeekendProvider\u003E(() =\u003E WeekendProvider.SemiUniversal) },\r\n                { CountryCode.BH, new Lazy\u003CIWeekendProvider\u003E(() =\u003E WeekendProvider.SemiUniversal) },",
+      "StartLine": 17,
+      "EndLine": 23
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "src\\Nager.Date\\WeekendSystem.cs",
+      "Line": 40,
+      "Text": "Add county in weekend handling",
+      "Context": "                { CountryCode.LY, new Lazy\u003CIWeekendProvider\u003E(() =\u003E WeekendProvider.SemiUniversal) },\r\n                { CountryCode.MV, new Lazy\u003CIWeekendProvider\u003E(() =\u003E WeekendProvider.SemiUniversal) },\r\n                { CountryCode.MX, new Lazy\u003CIWeekendProvider\u003E(() =\u003E WeekendProvider.SundayOnly) },\r\n                // { CountryCode.MY, new Lazy\u003CIWeekendProvider\u003E(() =\u003E WeekendProvider.SemiUniversal) }, // except in some counties // TODO Add county in weekend handling\r\n                { CountryCode.NP, new Lazy\u003CIWeekendProvider\u003E(() =\u003E WeekendProvider.SaturdayOnly) },\r\n                { CountryCode.OM, new Lazy\u003CIWeekendProvider\u003E(() =\u003E WeekendProvider.SemiUniversal) },\r\n                { CountryCode.PH, new Lazy\u003CIWeekendProvider\u003E(() =\u003E WeekendProvider.SundayOnly) },",
+      "StartLine": 37,
+      "EndLine": 43
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "src\\Nager.Date\\HolidayProviders\\AlbaniaHolidayProvider.cs",
+      "Line": 33,
+      "Text": "Eid ul-Fitr is not implemented",
+      "Context": "        /// \u003Cinheritdoc/\u003E\r\n        protected override IEnumerable\u003CHolidaySpecification\u003E GetHolidaySpecifications(int year)\r\n        {\r\n            //TODO: Eid ul-Fitr is not implemented\r\n            //TODO: Eid ul-Adha is not implemented\r\n\r\n            var observedRuleSet = new ObservedRuleSet",
+      "StartLine": 30,
+      "EndLine": 36
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "src\\Nager.Date\\HolidayProviders\\AlbaniaHolidayProvider.cs",
+      "Line": 34,
+      "Text": "Eid ul-Adha is not implemented",
+      "Context": "        protected override IEnumerable\u003CHolidaySpecification\u003E GetHolidaySpecifications(int year)\r\n        {\r\n            //TODO: Eid ul-Fitr is not implemented\r\n            //TODO: Eid ul-Adha is not implemented\r\n\r\n            var observedRuleSet = new ObservedRuleSet\r\n            {",
+      "StartLine": 31,
+      "EndLine": 37
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "src\\Nager.Date\\HolidayProviders\\AlgeriaHolidayProvider.cs",
+      "Line": 66,
+      "Text": "",
+      "Context": "                },\r\n            };\r\n\r\n            // TODO:\r\n            // - Islamic New Year - The 1st day of the month of Muharram\r\n            // - Ashura - The 10th day of the month of Muharram\r\n            // - Mawlid - The Birth of Muhammad",
+      "StartLine": 63,
+      "EndLine": 69
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "src\\Nager.Date\\HolidayProviders\\BahrainHolidayProvider.cs",
+      "Line": 66,
+      "Text": "Islamic Holidays",
+      "Context": "                },\r\n            };\r\n\r\n            //TODO: Islamic Holidays\r\n            //CalendarType: Lunar\r\n            //DeterminationType: MoonSighting (By the Supreme Council for Islamic Affairs)\r\n            //Astronomical calculation: No (Used only as a guide; official announcement depends on actual sighting)",
+      "StartLine": 63,
+      "EndLine": 69
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "src\\Nager.Date\\HolidayProviders\\BangladeshHolidayProvider.cs",
+      "Line": 79,
+      "Text": "Add when Nager.Date supports Hijri/Bengali calendar calculations",
+      "Context": "\r\n            // Lunar/religious holidays (Eid-ul-Fitr, Eid-ul-Adha, Buddha Purnima, Janmashtami,\r\n            // Durga Puja, Miladunnabi, etc.) depend on moon sighting and are NOT fixed.\r\n            // TODO: Add when Nager.Date supports Hijri/Bengali calendar calculations\r\n            // (see IndonesiaHolidayProvider and EgyptHolidayProvider for the pattern).\r\n\r\n            return holidaySpecifications;",
+      "StartLine": 76,
+      "EndLine": 82
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "src\\Nager.Date\\HolidayProviders\\BeninHolidayProvider.cs",
+      "Line": 111,
+      "Text": "Islamic Holidays (Law 90-019)",
+      "Context": "\r\n            holidaySpecifications.AddRangeIfNotNull(this.VodounFestival(year));\r\n\r\n            //TODO: Islamic Holidays (Law 90-019)\r\n            //CalendarType: Lunar\r\n            //DeterminationType: MoonSighting\r\n            //Astronomical calculation: No",
+      "StartLine": 108,
+      "EndLine": 114
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "src\\Nager.Date\\HolidayProviders\\BurkinaFasoHolidayProvider.cs",
+      "Line": 122,
+      "Text": "Add Islamic holidays",
+      "Context": "                this._catholicProvider.AscensionDay(\u0022Ascension Day\u0022, year),\r\n            };\r\n\r\n            //TODO: Add Islamic holidays\r\n\r\n            return holidaySpecifications;\r\n        }",
+      "StartLine": 119,
+      "EndLine": 125
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "src\\Nager.Date\\HolidayProviders\\BurundiHolidayProvider.cs",
+      "Line": 121,
+      "Text": "Islamic Holidays",
+      "Context": "                this._catholicProvider.AscensionDay(\u0022Ascension Day\u0022, year),\r\n            };\r\n\r\n            // TODO: Islamic Holidays\r\n            // CalendarType: Lunar\r\n            // DeterminationType: MoonSighting (By COMIBU - Communaut\u00E9 Islamique du Burundi)\r\n            // Astronomical calculation: No (Used only as a guide; official announcement depends on actual sighting)",
+      "StartLine": 118,
+      "EndLine": 124
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "src\\Nager.Date\\HolidayProviders\\CameroonHolidayProvider.cs",
+      "Line": 82,
+      "Text": "",
+      "Context": "                this._catholicProvider.AscensionDay(\u0022Ascension Day\u0022, year),\r\n            };\r\n\r\n            // TODO:\r\n            // - 1 Shawwal - Korit\u00E9\r\n            // - 10 Dhu al-Hijjah - Tabaski\r\n",
+      "StartLine": 79,
+      "EndLine": 85
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "src\\Nager.Date\\HolidayProviders\\ChinaHolidayProvider.cs",
+      "Line": 24,
+      "Text": "Provider incomplete",
+      "Context": "        /// \u003Cinheritdoc/\u003E\r\n        protected override IEnumerable\u003CHolidaySpecification\u003E GetHolidaySpecifications(int year)\r\n        {\r\n            //TODO: Provider incomplete\r\n            //Tomb-Sweeping-Day is invalid (5th solar term)\r\n            //new HolidaySpecification\r\n            //{",
+      "StartLine": 21,
+      "EndLine": 27
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "src\\Nager.Date\\HolidayProviders\\ChristmasIslandHolidayProvider.cs",
+      "Line": 93,
+      "Text": "Islamic Holidays",
+      "Context": "                this._catholicProvider.GoodFriday(\u0022Good Friday\u0022, year),\r\n            };\r\n\r\n            //TODO: Islamic Holidays\r\n            //CalendarType: Lunar\r\n            //DeterminationType: MoonSighting (Determined by local community leaders \u0026 Australian Territories administration)\r\n            //Astronomical calculation: No (Used only as a guide; official announcement depends on actual sighting)",
+      "StartLine": 90,
+      "EndLine": 96
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "src\\Nager.Date\\HolidayProviders\\ChristmasIslandHolidayProvider.cs",
+      "Line": 100,
+      "Text": "ChineseLunisolarCalendar (Singapore Provider logic?)",
+      "Context": "            //Varies\tEid al-Fitr\r\n            //Varies\tEid al-Adha\r\n\r\n            //TODO: ChineseLunisolarCalendar (Singapore Provider logic?)\r\n            //Chinese New Year (2days)\r\n\r\n            return holidaySpecifications;",
+      "StartLine": 97,
+      "EndLine": 103
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "src\\Nager.Date\\HolidayProviders\\CocosIslandsHolidayProvider.cs",
+      "Line": 116,
+      "Text": "Islamic Holidays",
+      "Context": "\r\n            holidaySpecifications.AddIfNotNull(this.MonarchBirthday(year, weekendObservedRuleSet));\r\n\r\n            // TODO: Islamic Holidays\r\n            // CalendarType: Lunar\r\n            // DeterminationType: MoonSighting (By the Islamic Council of Cocos Keeling Islands)\r\n            // Astronomical calculation: No (Used only as a guide; official announcement depends on actual sighting)",
+      "StartLine": 113,
+      "EndLine": 119
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "src\\Nager.Date\\HolidayProviders\\ComorosHolidayProvider.cs",
+      "Line": 61,
+      "Text": "Islamic Holidays",
+      "Context": "\r\n            holidaySpecifications.AddIfNotNull(this.MaoreDay(year));\r\n\r\n            //TODO: Islamic Holidays\r\n            //CalendarType: Lunar\r\n            //DeterminationType: MoonSighting (By the Grand Mufti of the Comoros / Dar al-Ifta)\r\n            //Astronomical calculation: No",
+      "StartLine": 58,
+      "EndLine": 64
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "src\\Nager.Date\\HolidayProviders\\DjiboutiHolidayProvider.cs",
+      "Line": 50,
+      "Text": "Islamic Holidays - Djibouti",
+      "Context": "                },\r\n            };\r\n\r\n            //TODO: Islamic Holidays - Djibouti\r\n            // CalendarType: Lunar (Hijri)\r\n            // DeterminationType: MoonSighting (By the Ministry of Islamic Affairs, Culture and Charitable Assets / Supreme Islamic Council)\r\n            // Astronomical calculation: No (Used strictly as a guide; the official decree is announced after local/regional crescent observation)",
+      "StartLine": 47,
+      "EndLine": 53
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "src\\Nager.Date\\HolidayProviders\\EswatiniHolidayProvider.cs",
+      "Line": 109,
+      "Text": "Lutsango Day",
+      "Context": "                this._catholicProvider.AscensionDay(\u0022Ascension Day\u0022, year),\r\n            };\r\n\r\n            //TODO: Lutsango Day\r\n            //TODO: Umhlanga (Reed Dance) Day\r\n            //TODO: Incwala Day\r\n",
+      "StartLine": 106,
+      "EndLine": 112
+    },
+    {
+      "Id": 19,
+      "Type": "TODO",
+      "File": "src\\Nager.Date\\HolidayProviders\\EswatiniHolidayProvider.cs",
+      "Line": 110,
+      "Text": "Umhlanga (Reed Dance) Day",
+      "Context": "            };\r\n\r\n            //TODO: Lutsango Day\r\n            //TODO: Umhlanga (Reed Dance) Day\r\n            //TODO: Incwala Day\r\n\r\n            return holidaySpecifications;",
+      "StartLine": 107,
+      "EndLine": 113
+    },
+    {
+      "Id": 20,
+      "Type": "TODO",
+      "File": "src\\Nager.Date\\HolidayProviders\\EswatiniHolidayProvider.cs",
+      "Line": 111,
+      "Text": "Incwala Day",
+      "Context": "\r\n            //TODO: Lutsango Day\r\n            //TODO: Umhlanga (Reed Dance) Day\r\n            //TODO: Incwala Day\r\n\r\n            return holidaySpecifications;\r\n        }",
+      "StartLine": 108,
+      "EndLine": 114
+    },
+    {
+      "Id": 21,
+      "Type": "TODO",
+      "File": "src\\Nager.Date\\HolidayProviders\\EthiopiaHolidayProvider.cs",
+      "Line": 83,
+      "Text": "Islamic Holidays",
+      "Context": "            holidaySpecifications.AddIfNotNull(this.DefenseDay(year));\r\n            holidaySpecifications.AddIfNotNull(this.OctoberRevolutionDay(year));\r\n\r\n            //TODO: Islamic Holidays\r\n            //CalendarType: Lunar\r\n            //DeterminationType: MoonSighting (Ethiopian Islamic Affairs Supreme Council (EIASC))\r\n            //Astronomical calculation: No (Used only as a guide; official announcement depends on actual sighting)",
+      "StartLine": 80,
+      "EndLine": 86
+    },
+    {
+      "Id": 22,
+      "Type": "TODO",
+      "File": "src\\Nager.Date\\HolidayProviders\\GambiaHolidayProvider.cs",
+      "Line": 28,
+      "Text": "Add islamic public holidays",
+      "Context": "        /// \u003Cinheritdoc/\u003E\r\n        protected override IEnumerable\u003CHolidaySpecification\u003E GetHolidaySpecifications(int year)\r\n        {\r\n            //TODO: Add islamic public holidays\r\n\r\n            var holidaySpecifications = new List\u003CHolidaySpecification\u003E\r\n            {",
+      "StartLine": 25,
+      "EndLine": 31
+    },
+    {
+      "Id": 23,
+      "Type": "TODO",
+      "File": "src\\Nager.Date\\HolidayProviders\\GuineaBissauHolidayProvider.cs",
+      "Line": 106,
+      "Text": "Islamic Holidays",
+      "Context": "                this._catholicProvider.EasterSunday(\u0022Easter Sunday\u0022, year),\r\n            };\r\n\r\n            //TODO: Islamic Holidays\r\n            //CalendarType: Lunar\r\n            //DeterminationType: MoonSighting (By the National Union of Imams / Supreme Council for Islamic Affairs)\r\n            //Astronomical calculation: No (Used only as a guide; official announcement depends on actual sighting)",
+      "StartLine": 103,
+      "EndLine": 109
+    },
+    {
+      "Id": 24,
+      "Type": "TODO",
+      "File": "src\\Nager.Date\\HolidayProviders\\GuineaHolidayProvider.cs",
+      "Line": 81,
+      "Text": "Islamic Holidays",
+      "Context": "                this._catholicProvider.EasterMonday(\u0022Easter Monday\u0022, year),\r\n            };\r\n\r\n            //TODO: Islamic Holidays\r\n            //CalendarType: Lunar\r\n            //DeterminationType: MoonSighting\r\n            //Astronomical calculation: No",
+      "StartLine": 78,
+      "EndLine": 84
+    },
+    {
+      "Id": 25,
+      "Type": "TODO",
+      "File": "src\\Nager.Date\\HolidayProviders\\IndonesiaHolidayProvider.cs",
+      "Line": 28,
+      "Text": "Add chinise calendar",
+      "Context": "        /// \u003Cinheritdoc/\u003E\r\n        protected override IEnumerable\u003CHolidaySpecification\u003E GetHolidaySpecifications(int year)\r\n        {\r\n            //TODO: Add chinise calendar\r\n            //TODO: Add Balinese Saka calendar support\r\n            //TODO: Add islamic calendar support\r\n            //TODO: Add Buddhist calendar",
+      "StartLine": 25,
+      "EndLine": 31
+    },
+    {
+      "Id": 26,
+      "Type": "TODO",
+      "File": "src\\Nager.Date\\HolidayProviders\\IndonesiaHolidayProvider.cs",
+      "Line": 29,
+      "Text": "Add Balinese Saka calendar support",
+      "Context": "        protected override IEnumerable\u003CHolidaySpecification\u003E GetHolidaySpecifications(int year)\r\n        {\r\n            //TODO: Add chinise calendar\r\n            //TODO: Add Balinese Saka calendar support\r\n            //TODO: Add islamic calendar support\r\n            //TODO: Add Buddhist calendar\r\n",
+      "StartLine": 26,
+      "EndLine": 32
+    },
+    {
+      "Id": 27,
+      "Type": "TODO",
+      "File": "src\\Nager.Date\\HolidayProviders\\IndonesiaHolidayProvider.cs",
+      "Line": 30,
+      "Text": "Add islamic calendar support",
+      "Context": "        {\r\n            //TODO: Add chinise calendar\r\n            //TODO: Add Balinese Saka calendar support\r\n            //TODO: Add islamic calendar support\r\n            //TODO: Add Buddhist calendar\r\n\r\n            //Add Chinese New Year (Tahun Baru Imlek)",
+      "StartLine": 27,
+      "EndLine": 33
+    },
+    {
+      "Id": 28,
+      "Type": "TODO",
+      "File": "src\\Nager.Date\\HolidayProviders\\IndonesiaHolidayProvider.cs",
+      "Line": 31,
+      "Text": "Add Buddhist calendar",
+      "Context": "            //TODO: Add chinise calendar\r\n            //TODO: Add Balinese Saka calendar support\r\n            //TODO: Add islamic calendar support\r\n            //TODO: Add Buddhist calendar\r\n\r\n            //Add Chinese New Year (Tahun Baru Imlek)\r\n            //Add Day of Silence (Hari Raya Nyepi-Tahun Baru Saka)",
+      "StartLine": 28,
+      "EndLine": 34
+    },
+    {
+      "Id": 29,
+      "Type": "TODO",
+      "File": "src\\Nager.Date\\HolidayProviders\\IraqHolidayProvider.cs",
+      "Line": 82,
+      "Text": "Islamic Holidays",
+      "Context": "                },\r\n            };\r\n\r\n            // TODO: Islamic Holidays\r\n            // CalendarType: Lunar\r\n            // DeterminationType: MoonSighting (By the Sunni Endowment Diwan \u0026 Shia religious authorities / Najaf Hawza)\r\n            // Astronomical calculation: No (Used only as a guide; official announcement depends on actual sighting)",
+      "StartLine": 79,
+      "EndLine": 85
+    },
+    {
+      "Id": 30,
+      "Type": "TODO",
+      "File": "src\\Nager.Date\\HolidayProviders\\IvoryCoastHolidayProvider.cs",
+      "Line": 91,
+      "Text": "Islamic Holidays",
+      "Context": "                this._catholicProvider.WhitMonday(\u0022Whit Monday\u0022, year),\r\n            };\r\n\r\n            //TODO: Islamic Holidays\r\n            //CalendarType: Lunar\r\n            //DeterminationType: MoonSighting\r\n            //Astronomical calculation: No",
+      "StartLine": 88,
+      "EndLine": 94
+    },
+    {
+      "Id": 31,
+      "Type": "TODO",
+      "File": "src\\Nager.Date\\HolidayProviders\\JapanHolidayProvider.cs",
+      "Line": 178,
+      "Text": "Period 1868 - 1872 based on Lunisolar calendar",
+      "Context": "\r\n            if (year \u003C 1873)\r\n            {\r\n                //TODO: Period 1868 - 1872 based on Lunisolar calendar\r\n                return null;\r\n            }\r\n            else if (year \u003C 1912)",
+      "StartLine": 175,
+      "EndLine": 181
+    },
+    {
+      "Id": 32,
+      "Type": "TODO",
+      "File": "src\\Nager.Date\\HolidayProviders\\KazakhstanHolidayProvider.cs",
+      "Line": 28,
+      "Text": "Last day of Hajj -\u003E Islamic calendar",
+      "Context": "        /// \u003Cinheritdoc/\u003E\r\n        protected override IEnumerable\u003CHolidaySpecification\u003E GetHolidaySpecifications(int year)\r\n        {\r\n            //TODO: Last day of Hajj -\u003E Islamic calendar\r\n\r\n            var holidaySpecifications = new List\u003CHolidaySpecification\u003E\r\n            {",
+      "StartLine": 25,
+      "EndLine": 31
+    },
+    {
+      "Id": 33,
+      "Type": "TODO",
+      "File": "src\\Nager.Date\\HolidayProviders\\MalawiHolidayProvider.cs",
+      "Line": 119,
+      "Text": "Add Eid al-Fitr",
+      "Context": "                this._catholicProvider.EasterMonday(\u0022Easter Monday\u0022, year),\r\n            };\r\n\r\n            //TODO: Add Eid al-Fitr\r\n\r\n            return holidaySpecifications;\r\n        }",
+      "StartLine": 116,
+      "EndLine": 122
+    },
+    {
+      "Id": 34,
+      "Type": "TODO",
+      "File": "src\\Nager.Date\\HolidayProviders\\MaliHolidayProvider.cs",
+      "Line": 98,
+      "Text": "Implement Hijri adjustment mechanism (similar to T\u00FCrkiyeHolidayProvider, but with specific Mali offset values).",
+      "Context": "\r\n        private HolidaySpecification[] GetIslamicCalendarHolidays(int year)\r\n        {\r\n            // TODO: Implement Hijri adjustment mechanism (similar to T\u00FCrkiyeHolidayProvider, but with specific Mali offset values).\r\n\r\n            var items = new List\u003CHolidaySpecification\u003E();\r\n",
+      "StartLine": 95,
+      "EndLine": 101
+    },
+    {
+      "Id": 35,
+      "Type": "TODO",
+      "File": "src\\Nager.Date\\HolidayProviders\\MauritaniaHolidayProvider.cs",
+      "Line": 58,
+      "Text": "Islamic Holidays",
+      "Context": "                },\r\n            };\r\n\r\n            //TODO: Islamic Holidays\r\n            //CalendarType: Lunar\r\n            //DeterminationType: MoonSighting\r\n            //Astronomical calculation: No",
+      "StartLine": 55,
+      "EndLine": 61
+    },
+    {
+      "Id": 36,
+      "Type": "TODO",
+      "File": "src\\Nager.Date\\HolidayProviders\\MongoliaHolidayProvider.cs",
+      "Line": 23,
+      "Text": "Add Mongolian lunar calendar support (Tsagaan Sar, Buddha Day, Chinggis Khaan\u0027s Birthday are maintained manually)",
+      "Context": "        /// \u003Cinheritdoc/\u003E\r\n        protected override IEnumerable\u003CHolidaySpecification\u003E GetHolidaySpecifications(int year)\r\n        {\r\n            //TODO:Add Mongolian lunar calendar support (Tsagaan Sar, Buddha Day, Chinggis Khaan\u0027s Birthday are maintained manually)\r\n\r\n            var holidaySpecifications = new List\u003CHolidaySpecification\u003E\r\n            {",
+      "StartLine": 20,
+      "EndLine": 26
+    },
+    {
+      "Id": 37,
+      "Type": "TODO",
+      "File": "src\\Nager.Date\\HolidayProviders\\MontenegroHolidayProvider.cs",
+      "Line": 32,
+      "Text": "",
+      "Context": "        /// \u003Cinheritdoc/\u003E\r\n        protected override IEnumerable\u003CHolidaySpecification\u003E GetHolidaySpecifications(int year)\r\n        {\r\n            //TODO\r\n            //Muslim holidays\r\n            //Jewish holidays\r\n",
+      "StartLine": 29,
+      "EndLine": 35
+    },
+    {
+      "Id": 38,
+      "Type": "TODO",
+      "File": "src\\Nager.Date\\HolidayProviders\\MoroccoHolidayProvider.cs",
+      "Line": 23,
+      "Text": "Islamic calendar",
+      "Context": "        /// \u003Cinheritdoc/\u003E\r\n        protected override IEnumerable\u003CHolidaySpecification\u003E GetHolidaySpecifications(int year)\r\n        {\r\n            //TODO:Islamic calendar\r\n            //Muslim New Year (Fatih Muharram)\r\n            //Birth of the Prophet Muhammad (Eid Al Mawled)\r\n            //Eid ul-Fitr (Eid Sghir)",
+      "StartLine": 20,
+      "EndLine": 26
+    },
+    {
+      "Id": 39,
+      "Type": "TODO",
+      "File": "src\\Nager.Date\\HolidayProviders\\NigerHolidayProvider.cs",
+      "Line": 28,
+      "Text": "Add islamic public holidays",
+      "Context": "        /// \u003Cinheritdoc/\u003E\r\n        protected override IEnumerable\u003CHolidaySpecification\u003E GetHolidaySpecifications(int year)\r\n        {\r\n            //TODO: Add islamic public holidays\r\n\r\n            var holidaySpecifications = new List\u003CHolidaySpecification\u003E\r\n            {",
+      "StartLine": 25,
+      "EndLine": 31
+    },
+    {
+      "Id": 40,
+      "Type": "TODO",
+      "File": "src\\Nager.Date\\HolidayProviders\\NigeriaHolidayProvider.cs",
+      "Line": 29,
+      "Text": "Add islamic public holidays",
+      "Context": "        /// \u003Cinheritdoc/\u003E\r\n        protected override IEnumerable\u003CHolidaySpecification\u003E GetHolidaySpecifications(int year)\r\n        {\r\n            //TODO: Add islamic public holidays\r\n\r\n            var observedRuleSet = new ObservedRuleSet\r\n            {",
+      "StartLine": 26,
+      "EndLine": 32
+    },
+    {
+      "Id": 41,
+      "Type": "TODO",
+      "File": "src\\Nager.Date\\HolidayProviders\\RwandaHolidayProvider.cs",
+      "Line": 125,
+      "Text": "Islamic Holidays",
+      "Context": "                this._catholicProvider.EasterMonday(\u0022Easter Monday\u0022, year),\r\n            };\r\n\r\n            //TODO: Islamic Holidays\r\n            //CalendarType: Lunar\r\n            //DeterminationType: MoonSighting (By the Rwanda Muslim Community - RMC / Office of the Mufti)\r\n            //Astronomical calculation: No (Used only as a guide; official announcement depends on actual sighting)",
+      "StartLine": 122,
+      "EndLine": 128
+    },
+    {
+      "Id": 42,
+      "Type": "TODO",
+      "File": "src\\Nager.Date\\HolidayProviders\\SenegalHolidayProvider.cs",
+      "Line": 83,
+      "Text": "Islamic Holidays",
+      "Context": "                this._catholicProvider.AscensionDay(\u0022Ascension Day\u0022, year),\r\n            };\r\n\r\n            //TODO: Islamic Holidays\r\n            //CalendarType: Lunar\r\n            //DeterminationType: MoonSighting\r\n            //Astronomical calculation: No",
+      "StartLine": 80,
+      "EndLine": 86
+    },
+    {
+      "Id": 43,
+      "Type": "TODO",
+      "File": "src\\Nager.Date\\HolidayProviders\\SierraLeoneHolidayProvider.cs",
+      "Line": 90,
+      "Text": "Islamic Holidays",
+      "Context": "                this._catholicProvider.EasterMonday(\u0022Easter Monday\u0022, year),\r\n            };\r\n\r\n            //TODO: Islamic Holidays\r\n            //CalendarType: Lunar\r\n            //DeterminationType: MoonSighting\r\n            //Astronomical calculation: No",
+      "StartLine": 87,
+      "EndLine": 93
+    },
+    {
+      "Id": 44,
+      "Type": "TODO",
+      "File": "src\\Nager.Date\\HolidayProviders\\SudanHolidayProvider.cs",
+      "Line": 57,
+      "Text": "Islamic Holidays",
+      "Context": "                this._orthodoxProvider.EasterSunday(\u0022Coptic Easter Sunday\u0022, year),\r\n            };\r\n\r\n            // TODO: Islamic Holidays\r\n            // CalendarType: Lunar\r\n            // DeterminationType: MoonSighting (By the Islamic Fiqh Academy of Sudan / Majma\u0027 al-Fiqh al-Islami)\r\n            // Astronomical calculation: No (Used only as a guide; official announcement depends on actual sighting)",
+      "StartLine": 54,
+      "EndLine": 60
+    },
+    {
+      "Id": 45,
+      "Type": "TODO",
+      "File": "src\\Nager.Date\\HolidayProviders\\SurinameHolidayProvider.cs",
+      "Line": 31,
+      "Text": "Largest festival of Hindus",
+      "Context": "        /// \u003Cinheritdoc/\u003E\r\n        protected override IEnumerable\u003CHolidaySpecification\u003E GetHolidaySpecifications(int year)\r\n        {\r\n            //TODO:Largest festival of Hindus\r\n            //TODO:Holi\r\n\r\n            var thirdSundayInJanuary = DateHelper.FindDay(year, Month.January, DayOfWeek.Sunday, Occurrence.Third);",
+      "StartLine": 28,
+      "EndLine": 34
+    },
+    {
+      "Id": 46,
+      "Type": "TODO",
+      "File": "src\\Nager.Date\\HolidayProviders\\SurinameHolidayProvider.cs",
+      "Line": 32,
+      "Text": "Holi",
+      "Context": "        protected override IEnumerable\u003CHolidaySpecification\u003E GetHolidaySpecifications(int year)\r\n        {\r\n            //TODO:Largest festival of Hindus\r\n            //TODO:Holi\r\n\r\n            var thirdSundayInJanuary = DateHelper.FindDay(year, Month.January, DayOfWeek.Sunday, Occurrence.Third);\r\n",
+      "StartLine": 29,
+      "EndLine": 35
+    },
+    {
+      "Id": 47,
+      "Type": "TODO",
+      "File": "src\\Nager.Date\\HolidayProviders\\SyriaHolidayProvider.cs",
+      "Line": 144,
+      "Text": "Islamic Holidays",
+      "Context": "                    }),\r\n            };\r\n\r\n            // TODO: Islamic Holidays\r\n            // CalendarType: Lunar\r\n            // DeterminationType: MoonSighting (By the Jurisprudential Scientific Council of the Ministry of Awqaf)\r\n            // Astronomical calculation: No (Used only as a guide; official announcement depends on actual local sighting)",
+      "StartLine": 141,
+      "EndLine": 147
+    },
+    {
+      "Id": 48,
+      "Type": "TODO",
+      "File": "src\\Nager.Date\\HolidayProviders\\TogoHolidayProvider.cs",
+      "Line": 99,
+      "Text": "Add Islamic holidays",
+      "Context": "                this._catholicProvider.WhitMonday(\u0022Whit Monday\u0022, year),\r\n            };\r\n\r\n            //TODO: Add Islamic holidays\r\n\r\n            return holidaySpecifications;\r\n        }",
+      "StartLine": 96,
+      "EndLine": 102
+    },
+    {
+      "Id": 49,
+      "Type": "TODO",
+      "File": "src\\Nager.Date\\HolidayProviders\\TrinidadAndTobagoHolidayProvider.cs",
+      "Line": 107,
+      "Text": "",
+      "Context": "                this._catholicProvider.CorpusChristi(\u0022Corpus Christi\u0022, year),\r\n            };\r\n\r\n            //TODO:\r\n            // - Eid al-Fitr\r\n            // - Divali\r\n",
+      "StartLine": 104,
+      "EndLine": 110
+    },
+    {
+      "Id": 50,
+      "Type": "TODO",
+      "File": "src\\Nager.Date\\HolidayProviders\\TunisiaHolidayProvider.cs",
+      "Line": 23,
+      "Text": "Add moon calendar logic",
+      "Context": "        /// \u003Cinheritdoc/\u003E\r\n        protected override IEnumerable\u003CHolidaySpecification\u003E GetHolidaySpecifications(int year)\r\n        {\r\n            //TODO: Add moon calendar logic\r\n\r\n            var holidaySpecifications = new List\u003CHolidaySpecification\u003E\r\n            {",
+      "StartLine": 20,
+      "EndLine": 26
+    },
+    {
+      "Id": 51,
+      "Type": "TODO",
+      "File": "src\\Nager.Date\\HolidayProviders\\UgandaHolidayProvider.cs",
+      "Line": 28,
+      "Text": "Add Islamic calendar logic",
+      "Context": "        /// \u003Cinheritdoc/\u003E\r\n        protected override IEnumerable\u003CHolidaySpecification\u003E GetHolidaySpecifications(int year)\r\n        {\r\n            //TODO: Add Islamic calendar logic\r\n            //Eid al-Fitr\r\n            //Eid al-Adha\r\n",
+      "StartLine": 25,
+      "EndLine": 31
+    },
+    {
+      "Id": 52,
+      "Type": "TODO",
+      "File": "src\\Nager.Date\\HolidayProviders\\VenezuelaHolidayProvider.cs",
+      "Line": 29,
+      "Text": "Add countie support, Feria de la Chinita is only in Zulia...",
+      "Context": "        /// \u003Cinheritdoc/\u003E\r\n        protected override IEnumerable\u003CHolidaySpecification\u003E GetHolidaySpecifications(int year)\r\n        {\r\n            //TODO: Add countie support, Feria de la Chinita is only in Zulia...\r\n            //TODO:Semana Santa\r\n\r\n            var easterSunday = this._catholicProvider.EasterSunday(year);",
+      "StartLine": 26,
+      "EndLine": 32
+    },
+    {
+      "Id": 53,
+      "Type": "TODO",
+      "File": "src\\Nager.Date\\HolidayProviders\\VenezuelaHolidayProvider.cs",
+      "Line": 30,
+      "Text": "Semana Santa",
+      "Context": "        protected override IEnumerable\u003CHolidaySpecification\u003E GetHolidaySpecifications(int year)\r\n        {\r\n            //TODO: Add countie support, Feria de la Chinita is only in Zulia...\r\n            //TODO:Semana Santa\r\n\r\n            var easterSunday = this._catholicProvider.EasterSunday(year);\r\n",
+      "StartLine": 27,
+      "EndLine": 33
+    },
+    {
+      "Id": 54,
+      "Type": "TODO",
+      "File": "src\\Nager.Date\\HolidayProviders\\VietnamHolidayProvider.cs",
+      "Line": 22,
+      "Text": "Add Lunar Calendar support",
+      "Context": "        /// \u003Cinheritdoc/\u003E\r\n        protected override IEnumerable\u003CHolidaySpecification\u003E GetHolidaySpecifications(int year)\r\n        {\r\n            //TODO: Add Lunar Calendar support\r\n            //Add T\u1EBFt (T\u1EBFt Nguy\u00EAn \u0110\u00E1n)\r\n            //Add Hung Kings Commemorations (Gi\u1ED7 t\u1ED5 H\u00F9ng V\u01B0\u01A1ng)\r\n",
+      "StartLine": 19,
+      "EndLine": 25
+    },
+    {
+      "Id": 55,
+      "Type": "TODO",
+      "File": "src\\Nager.Date\\HolidayProviders\\YemenHolidayProvider.cs",
+      "Line": 66,
+      "Text": "Islamic Holidays",
+      "Context": "                },\r\n            };\r\n\r\n            // TODO: Islamic Holidays\r\n            // CalendarType: Lunar\r\n            // DeterminationType: MoonSighting (By Ministry of Endowments and Guidance, Yemen)\r\n            // Astronomical calculation: No (Used only as a guide; official announcement depends on actual sighting)",
+      "StartLine": 63,
+      "EndLine": 69
+    }
+  ]
+}

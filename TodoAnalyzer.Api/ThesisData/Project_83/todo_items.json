@@ -1,0 +1,215 @@
+{
+  "Project": "Unity-Technologies/Unity.Mathematics",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "src\\Unity.Mathematics.CodeGen~\\VectorGenerator.cs",
+      "Line": 55,
+      "Text": "fix",
+      "Context": "        private uint m_NextPrime = 0;\r\n        private uint NextPrime()\r\n        {\r\n            return m_primes[m_NextPrime\u002B\u002B \u0026 255]; //TODO: fix\r\n        }\r\n\r\n        [Flags]",
+      "StartLine": 52,
+      "EndLine": 58
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "src\\Unity.Mathematics.CodeGen~\\VectorGenerator.cs",
+      "Line": 2795,
+      "Text": "fails with burst",
+      "Context": "\r\n            GenerateComponentWiseTestFloatAndDouble(str, \u0022atan2\u0022, new double[,] { { 3.1, 2.4 }, { 3.1, -2.4 }, { -3.1, 2.4 }, { -3.1, -2.4 }, { 0.0, 0.0 },\r\n                                                                { 1.0, double.NegativeInfinity },   { 1.0, double.PositiveInfinity }, { double.NegativeInfinity, 1.0 },   { double.PositiveInfinity, 1.0 },\r\n                                                                // { double.NegativeInfinity, double.PositiveInfinity }, // TODO: fails with burst\r\n                                                                { 1.0, double.NaN }, { double.NaN, 1.0 }, { double.NaN, double.NaN },\r\n                                                                },\r\n                                                                new double[] { 0.91199029067742038, 2.2296023629123729, -0.91199029067742038, -2.2296023629123729, 0.0f,",
+      "StartLine": 2792,
+      "EndLine": 2798
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "src\\Unity.Mathematics.CodeGen~\\VectorGenerator.cs",
+      "Line": 2800,
+      "Text": "fails with burst",
+      "Context": "                                                                },\r\n                                                                new double[] { 0.91199029067742038, 2.2296023629123729, -0.91199029067742038, -2.2296023629123729, 0.0f,\r\n                                                                Math.PI, 0.0, -Math.PI*0.5, Math.PI*0.5,\r\n                                                                // double.NaN, // TODO: fails with burst\r\n                                                                double.NaN, double.NaN, double.NaN,\r\n                                                                }, 1, 32);\r\n",
+      "StartLine": 2797,
+      "EndLine": 2803
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "src\\Unity.Mathematics.CodeGen~\\VectorGenerator.cs",
+      "Line": 3068,
+      "Text": "fails with burst",
+      "Context": "\r\n                                                                                    /*{ double.NegativeInfinity, -2.6} DOTS-1833 */ { -3.4, -2.6}, { -0.0, -2.6}, { 0.0, -2.6}, { 3.4, -2.6}, { double.PositiveInfinity, -2.6}, { double.NaN, -2.6},\r\n\r\n                                                                                    { double.NegativeInfinity, -0.0}, { -3.4, -0.0}, { -0.0, -0.0}, { 0.0, -0.0}, { 3.4, -0.0}, { double.PositiveInfinity, -0.0}, // { double.NaN, -0.0}, // TODO: fails with burst\r\n                                                                                    { double.NegativeInfinity, 0.0}, { -3.4, 0.0}, { -0.0, 0.0}, { 0.0, 0.0}, { 3.4, 0.0}, { double.PositiveInfinity, 0.0}, // { double.NaN, 0.0}, // TODO: fails with burst\r\n\r\n                                                                                    /*{ double.NegativeInfinity, 2.6}, DOTS-1833 */ { -3.4, 2.6}, { -0.0, 2.6}, { 0.0, 2.6}, { 3.4, 2.6}, { double.PositiveInfinity, 2.6}, { double.NaN, 2.6},",
+      "StartLine": 3065,
+      "EndLine": 3071
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "src\\Unity.Mathematics.CodeGen~\\VectorGenerator.cs",
+      "Line": 3069,
+      "Text": "fails with burst",
+      "Context": "                                                                                    /*{ double.NegativeInfinity, -2.6} DOTS-1833 */ { -3.4, -2.6}, { -0.0, -2.6}, { 0.0, -2.6}, { 3.4, -2.6}, { double.PositiveInfinity, -2.6}, { double.NaN, -2.6},\r\n\r\n                                                                                    { double.NegativeInfinity, -0.0}, { -3.4, -0.0}, { -0.0, -0.0}, { 0.0, -0.0}, { 3.4, -0.0}, { double.PositiveInfinity, -0.0}, // { double.NaN, -0.0}, // TODO: fails with burst\r\n                                                                                    { double.NegativeInfinity, 0.0}, { -3.4, 0.0}, { -0.0, 0.0}, { 0.0, 0.0}, { 3.4, 0.0}, { double.PositiveInfinity, 0.0}, // { double.NaN, 0.0}, // TODO: fails with burst\r\n\r\n                                                                                    /*{ double.NegativeInfinity, 2.6}, DOTS-1833 */ { -3.4, 2.6}, { -0.0, 2.6}, { 0.0, 2.6}, { 3.4, 2.6}, { double.PositiveInfinity, 2.6}, { double.NaN, 2.6},\r\n                                                                                    { double.NegativeInfinity, double.PositiveInfinity}, { -3.4, double.PositiveInfinity}, { -0.0, double.PositiveInfinity}, { 0.0, double.PositiveInfinity}, { 3.4, double.PositiveInfinity}, { double.PositiveInfinity, double.PositiveInfinity}, { double.NaN, double.PositiveInfinity},",
+      "StartLine": 3066,
+      "EndLine": 3072
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "src\\Unity.Mathematics.CodeGen~\\VectorGenerator.cs",
+      "Line": 3079,
+      "Text": "fails with burst",
+      "Context": "                                                                 new double[]       {\r\n                                                                                      0.0, 0.0, double.PositiveInfinity, double.PositiveInfinity, 0.0, 0.0, double.NaN,\r\n                                                                                      /*0.0, DOTS-1833 */ double.NaN, double.PositiveInfinity, double.PositiveInfinity, 0.041510199028461224, 0.0, double.NaN,\r\n                                                                                      1.0, 1.0, 1.0, 1.0, 1.0, 1.0, // double.NaN, // TODO: fails with burst\r\n                                                                                      1.0, 1.0, 1.0, 1.0, 1.0, 1.0, // double.NaN, // TODO: fails with burst\r\n\r\n                                                                                      /*double.PositiveInfinity, DOTS-1833 */ double.NaN, 0.0, 0.0, 24.090465076169736, double.PositiveInfinity, double.NaN,",
+      "StartLine": 3076,
+      "EndLine": 3082
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "src\\Unity.Mathematics.CodeGen~\\VectorGenerator.cs",
+      "Line": 3080,
+      "Text": "fails with burst",
+      "Context": "                                                                                      0.0, 0.0, double.PositiveInfinity, double.PositiveInfinity, 0.0, 0.0, double.NaN,\r\n                                                                                      /*0.0, DOTS-1833 */ double.NaN, double.PositiveInfinity, double.PositiveInfinity, 0.041510199028461224, 0.0, double.NaN,\r\n                                                                                      1.0, 1.0, 1.0, 1.0, 1.0, 1.0, // double.NaN, // TODO: fails with burst\r\n                                                                                      1.0, 1.0, 1.0, 1.0, 1.0, 1.0, // double.NaN, // TODO: fails with burst\r\n\r\n                                                                                      /*double.PositiveInfinity, DOTS-1833 */ double.NaN, 0.0, 0.0, 24.090465076169736, double.PositiveInfinity, double.NaN,\r\n",
+      "StartLine": 3077,
+      "EndLine": 3083
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "src\\Unity.Mathematics.Editor\\PrimitiveVectorDrawer.cs",
+      "Line": 202,
+      "Text": "find out why checking for GUIContent.none doesn\u0027t work",
+      "Context": "            {\r\n                return true;\r\n            }\r\n            // @TODO: find out why checking for GUIContent.none doesn\u0027t work\r\n            return label.text != string.Empty || label.image != null;\r\n        }\r\n",
+      "StartLine": 199,
+      "EndLine": 205
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "src\\Unity.Mathematics\\Noise\\psrdnoise2D.cs",
+      "Line": 60,
+      "Text": "One-pixel wide artefacts used to occur due to precision issues with",
+      "Context": "//\r\n\r\n//\r\n// TODO: One-pixel wide artefacts used to occur due to precision issues with\r\n// the gradient indexing. This is specific to this variant of noise, because\r\n// one axis of the simplex grid is perfectly aligned with the input x axis.\r\n// The errors were rare, and they are now very unlikely to ever be visible",
+      "StartLine": 57,
+      "EndLine": 63
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "src\\Tests\\Tests\\Shared\\TestMath.cs",
+      "Line": 2378,
+      "Text": "doesn\u0027t work with burst",
+      "Context": "        [TestCompiler]\r\n        public static void any_float2()\r\n        {\r\n            //TestUtils.AreEqual(true, any(float2(0, float.NaN)));    // TODO: doesn\u0027t work with burst\r\n\r\n            TestUtils.AreEqual(false, any(float2(0, -0)));\r\n            //TestUtils.AreEqual(true, any(float2(0, float.NaN)));    // TODO: doesn\u0027t work with burst",
+      "StartLine": 2375,
+      "EndLine": 2381
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "src\\Tests\\Tests\\Shared\\TestMath.cs",
+      "Line": 2381,
+      "Text": "doesn\u0027t work with burst",
+      "Context": "            //TestUtils.AreEqual(true, any(float2(0, float.NaN)));    // TODO: doesn\u0027t work with burst\r\n\r\n            TestUtils.AreEqual(false, any(float2(0, -0)));\r\n            //TestUtils.AreEqual(true, any(float2(0, float.NaN)));    // TODO: doesn\u0027t work with burst\r\n            TestUtils.AreEqual(true, any(float2(-2.0f, 0)));\r\n            TestUtils.AreEqual(true, any(float2(float.PositiveInfinity, float.NegativeInfinity)));\r\n        }",
+      "StartLine": 2378,
+      "EndLine": 2384
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "src\\Tests\\Tests\\Shared\\TestMath.cs",
+      "Line": 2390,
+      "Text": "doesn\u0027t work with burst",
+      "Context": "        [TestCompiler]\r\n        public static void any_float3()\r\n        {\r\n            //TestUtils.AreEqual(true, any(float3(0.0f, float.NaN, 0.0f)));    // TODO: doesn\u0027t work with burst\r\n\r\n            TestUtils.AreEqual(false, any(float3(0.0f, 0.0f, 0.0f)));\r\n            //TestUtils.AreEqual(true, any(float3(0.0f, 0.0f, float.NaN)));    // TODO: doesn\u0027t work with burst",
+      "StartLine": 2387,
+      "EndLine": 2393
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "src\\Tests\\Tests\\Shared\\TestMath.cs",
+      "Line": 2393,
+      "Text": "doesn\u0027t work with burst",
+      "Context": "            //TestUtils.AreEqual(true, any(float3(0.0f, float.NaN, 0.0f)));    // TODO: doesn\u0027t work with burst\r\n\r\n            TestUtils.AreEqual(false, any(float3(0.0f, 0.0f, 0.0f)));\r\n            //TestUtils.AreEqual(true, any(float3(0.0f, 0.0f, float.NaN)));    // TODO: doesn\u0027t work with burst\r\n            TestUtils.AreEqual(true, any(float3(0.0f, -1.0f, 0.0f)));\r\n            TestUtils.AreEqual(true, any(float3(0.0f, float.NegativeInfinity, float.PositiveInfinity)));\r\n",
+      "StartLine": 2390,
+      "EndLine": 2396
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "src\\Tests\\Tests\\Shared\\TestMath.cs",
+      "Line": 2407,
+      "Text": "doesn\u0027t work with burst",
+      "Context": "        public static void any_float4()\r\n        {\r\n            TestUtils.AreEqual(false, any(float4(0.0f, 0.0f, 0.0f, 0.0f)));\r\n            //TestUtils.AreEqual(true, any(float4(0.0f, 0.0f, 0.0f, float.NaN)));    // TODO: doesn\u0027t work with burst\r\n            TestUtils.AreEqual(true, any(float4(0.0f, 0.0f, 1.0f, 0.0f)));\r\n            TestUtils.AreEqual(true, any(float4(0.0f, 0.0f, float.NegativeInfinity, float.PositiveInfinity)));\r\n",
+      "StartLine": 2404,
+      "EndLine": 2410
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "src\\Tests\\Tests\\Shared\\TestMath.cs",
+      "Line": 2421,
+      "Text": "doesn\u0027t work with burst",
+      "Context": "            TestUtils.AreEqual(true, any(float4(-23.0f, 0.0f, 0.2f, 0.0f)));\r\n            TestUtils.AreEqual(true, any(float4(102.0f, 0.0f, 5.5f, -22.0f)));\r\n\r\n            //TestUtils.AreEqual(true, any(float4(float.NaN, -99.0f, 0.0f, 0.0f)));    // TODO: doesn\u0027t work with burst\r\n            TestUtils.AreEqual(true, any(float4(33.0f, 88.0f, 0.0f, 100.0f)));\r\n            TestUtils.AreEqual(true, any(float4(44.0f, 77.0f, -2000.0f, 0.0f)));\r\n            TestUtils.AreEqual(true, any(float4(55.0f, 66.0f, 5000.0f, 10000.2f)));",
+      "StartLine": 2418,
+      "EndLine": 2424
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "src\\Tests\\Tests\\Shared\\TestMath.cs",
+      "Line": 2430,
+      "Text": "doesn\u0027t work with burst.",
+      "Context": "        [TestCompiler]\r\n        public static void any_double2()\r\n        {\r\n            //TestUtils.AreEqual(true, any(double2(0, double.NaN)));    // TODO: doesn\u0027t work with burst.\r\n\r\n            TestUtils.AreEqual(false, any(double2(0, -0)));\r\n            //TestUtils.AreEqual(true, any(double2(0, double.NaN)));    // TODO: doesn\u0027t work with burst",
+      "StartLine": 2427,
+      "EndLine": 2433
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "src\\Tests\\Tests\\Shared\\TestMath.cs",
+      "Line": 2433,
+      "Text": "doesn\u0027t work with burst",
+      "Context": "            //TestUtils.AreEqual(true, any(double2(0, double.NaN)));    // TODO: doesn\u0027t work with burst.\r\n\r\n            TestUtils.AreEqual(false, any(double2(0, -0)));\r\n            //TestUtils.AreEqual(true, any(double2(0, double.NaN)));    // TODO: doesn\u0027t work with burst\r\n            TestUtils.AreEqual(true, any(double2(-2.0, 0)));\r\n            TestUtils.AreEqual(true, any(double2(double.PositiveInfinity, double.NegativeInfinity)));\r\n        }",
+      "StartLine": 2430,
+      "EndLine": 2436
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "src\\Tests\\Tests\\Shared\\TestMath.cs",
+      "Line": 2442,
+      "Text": "doesn\u0027t work with burst",
+      "Context": "        [TestCompiler]\r\n        public static void any_double3()\r\n        {\r\n            //TestUtils.AreEqual(true, any(double3(0.0, double.NaN, 0.0)));    // TODO: doesn\u0027t work with burst\r\n\r\n            TestUtils.AreEqual(false, any(double3(0.0, 0.0, 0.0)));\r\n            //TestUtils.AreEqual(true, any(double3(0.0, 0.0, double.NaN)));    // TODO: doesn\u0027t work with burst",
+      "StartLine": 2439,
+      "EndLine": 2445
+    },
+    {
+      "Id": 19,
+      "Type": "TODO",
+      "File": "src\\Tests\\Tests\\Shared\\TestMath.cs",
+      "Line": 2445,
+      "Text": "doesn\u0027t work with burst",
+      "Context": "            //TestUtils.AreEqual(true, any(double3(0.0, double.NaN, 0.0)));    // TODO: doesn\u0027t work with burst\r\n\r\n            TestUtils.AreEqual(false, any(double3(0.0, 0.0, 0.0)));\r\n            //TestUtils.AreEqual(true, any(double3(0.0, 0.0, double.NaN)));    // TODO: doesn\u0027t work with burst\r\n            TestUtils.AreEqual(true, any(double3(0.0, -1.0, 0.0)));\r\n            TestUtils.AreEqual(true, any(double3(0.0, double.NegativeInfinity, double.PositiveInfinity)));\r\n",
+      "StartLine": 2442,
+      "EndLine": 2448
+    },
+    {
+      "Id": 20,
+      "Type": "TODO",
+      "File": "src\\Tests\\Tests\\Shared\\TestMath.cs",
+      "Line": 2459,
+      "Text": "doesn\u0027t work with burst",
+      "Context": "        public static void any_double4()\r\n        {\r\n            TestUtils.AreEqual(false, any(double4(0.0, 0.0, 0.0, 0.0)));\r\n            //TestUtils.AreEqual(true, any(double4(0.0, 0.0, 0.0, double.NaN)));    // TODO: doesn\u0027t work with burst\r\n            TestUtils.AreEqual(true, any(double4(0.0, 0.0, 1.0, 0.0)));\r\n            TestUtils.AreEqual(true, any(double4(0.0, 0.0, double.NegativeInfinity, double.PositiveInfinity)));\r\n",
+      "StartLine": 2456,
+      "EndLine": 2462
+    },
+    {
+      "Id": 21,
+      "Type": "TODO",
+      "File": "src\\Tests\\Tests\\Shared\\TestMath.cs",
+      "Line": 2473,
+      "Text": "doesn\u0027t work with burst",
+      "Context": "            TestUtils.AreEqual(true, any(double4(-23.0, 0.0, 0.2, 0.0)));\r\n            TestUtils.AreEqual(true, any(double4(102.0, 0.0, 5.5, -22.0)));\r\n\r\n            //TestUtils.AreEqual(true, any(double4(double.NaN, -99.0, 0.0, 0.0)));    // TODO: doesn\u0027t work with burst\r\n            TestUtils.AreEqual(true, any(double4(33.0, 88.0, 0.0, 100.0)));\r\n            TestUtils.AreEqual(true, any(double4(44.0, 77.0, -2000.0, 0.0)));\r\n            TestUtils.AreEqual(true, any(double4(55.0, 66.0, 5000.0, 10000.2)));",
+      "StartLine": 2470,
+      "EndLine": 2476
+    }
+  ]
+}

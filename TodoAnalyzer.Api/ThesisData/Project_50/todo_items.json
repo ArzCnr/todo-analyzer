@@ -1,0 +1,155 @@
+{
+  "Project": "eventflow/EventFlow",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "Source\\EventFlow.TestHelpers\\ProcessHelper.cs",
+      "Line": 94,
+      "Text": "Kill process and its children",
+      "Context": "                        process.OutputDataReceived -= OutHandler;\r\n                        process.ErrorDataReceived -= ErrHandler;\r\n\r\n                        // TODO: Kill process and its children\r\n                    }\r\n                    catch (Exception e)\r\n                    {",
+      "StartLine": 91,
+      "EndLine": 97
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "Source\\EventFlow\\EventStores\\EventJsonSerializer.cs",
+      "Line": 58,
+      "Text": "Fix this",
+      "Context": "            var eventDefinition = _eventDefinitionService.GetDefinition(aggregateEvent.GetType());\r\n\r\n            var metadata = new Metadata(metadatas\r\n                .Where(kv =\u003E kv.Key != MetadataKeys.EventName \u0026\u0026 kv.Key != MetadataKeys.EventVersion) // TODO: Fix this\r\n                .Concat(new[]\r\n                    {\r\n                        new KeyValuePair\u003Cstring, string\u003E(MetadataKeys.EventName, eventDefinition.Name),",
+      "StartLine": 55,
+      "EndLine": 61
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "Source\\EventFlow\\EventStores\\EventStoreBase.cs",
+      "Line": 135,
+      "Text": "Pass a real IAsyncEnumerable instead",
+      "Context": "                .Select(e =\u003E _eventJsonSerializer.Deserialize(e))\r\n                .ToList();\r\n\r\n            // TODO: Pass a real IAsyncEnumerable instead\r\n            domainEvents = await _eventUpgradeManager.UpgradeAsync(\r\n                domainEvents.ToAsyncEnumerable(),\r\n                eventUpgradeContext,",
+      "StartLine": 132,
+      "EndLine": 138
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "Source\\EventFlow\\EventStores\\EventStoreBase.cs",
+      "Line": 205,
+      "Text": "Pass a real IAsyncEnumerable instead",
+      "Context": "                return domainEvents;\r\n            }\r\n\r\n            // TODO: Pass a real IAsyncEnumerable instead\r\n            domainEvents = await _eventUpgradeManager.UpgradeAsync(\r\n                domainEvents.ToAsyncEnumerable(),\r\n                cancellationToken).ToArrayAsync(cancellationToken);",
+      "StartLine": 202,
+      "EndLine": 208
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "Source\\EventFlow.EventStores.EventStore\\Extensions\\EventFlowOptionsExtensions.cs",
+      "Line": 86,
+      "Text": "Figure out bootstrapping alternative for 1.0",
+      "Context": "                $\u0022{sanitizedConnectionNamePrefix}EventFlow v{typeof(EventFlowOptionsExtensions).Assembly.GetName().Version}\u0022);\r\n\r\n#pragma warning disable 618\r\n            // TODO: Figure out bootstrapping alternative for 1.0\r\n            using (var a = AsyncHelper.Wait)\r\n            {\r\n                a.Run(eventStoreConnection.ConnectAsync());",
+      "StartLine": 83,
+      "EndLine": 89
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "Source\\EventFlow.MsSql\\Integrations\\TableParameter.cs",
+      "Line": 70,
+      "Text": "remove",
+      "Context": "            var rowType = typeof(TRow);\r\n            PropertyInfos = rowType\r\n                .GetProperties(BindingFlags.Instance | BindingFlags.Public)\r\n                .Where(pi =\u003E pi.Name != \u0022GlobalSequenceNumber\u0022) // TODO: remove\r\n                .ToDictionary(pi =\u003E pi.Name);\r\n            SqlMetaDatas = PropertyInfos\r\n                .Select(pi =\u003E new SqlMetaData(pi.Key, SqlDbTypes[pi.Value.PropertyType]))",
+      "StartLine": 67,
+      "EndLine": 73
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "Source\\EventFlow.RabbitMQ\\Integrations\\RabbitMqConnectionFactory.cs",
+      "Line": 71,
+      "Text": "As soon as RabbitMQ supports async/await, set to false",
+      "Context": "                connectionFactory = new ConnectionFactory\r\n                    {\r\n                        Uri = uri,\r\n                        UseBackgroundThreadsForIO = true, // TODO: As soon as RabbitMQ supports async/await, set to false\r\n                        TopologyRecoveryEnabled = true,\r\n                        AutomaticRecoveryEnabled = true,\r\n                        ClientProperties = new Dictionary\u003Cstring, object\u003E",
+      "StartLine": 68,
+      "EndLine": 74
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "Source\\EventFlow.RabbitMQ\\Integrations\\RabbitMqPublisher.cs",
+      "Line": 141,
+      "Text": "Evil or not evil? Do a Task.Run here?",
+      "Context": "\r\n        protected virtual void PublishSingleMessage(IModel model, RabbitMqMessage message, byte[] bytes, IBasicProperties basicProperties)\r\n        {\r\n            // TODO: Evil or not evil? Do a Task.Run here?\r\n            model.BasicPublish(message.Exchange.Value, message.RoutingKey.Value, false, basicProperties, bytes);\r\n        }\r\n",
+      "StartLine": 138,
+      "EndLine": 144
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "Source\\EventFlow.MsSql.Tests\\IntegrationTests\\EventStores\\MsSqlEventStoreTests.cs",
+      "Line": 54,
+      "Text": "",
+      "Context": "            EventFlowEventStoresMsSql.MigrateDatabaseAsync(databaseMigrator, CancellationToken.None).Wait();\r\n            databaseMigrator.MigrateDatabaseUsingEmbeddedScriptsAsync(\r\n                GetType().Assembly,\r\n                null, /* TODO */\r\n                CancellationToken.None).Wait();\r\n\r\n            return serviceProvider;",
+      "StartLine": 51,
+      "EndLine": 57
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "Source\\EventFlow.MsSql.Tests\\IntegrationTests\\ReadStores\\MsSqlReadModelStoreTests.cs",
+      "Line": 66,
+      "Text": "",
+      "Context": "            EventFlowEventStoresMsSql.MigrateDatabaseAsync(databaseMigrator, CancellationToken.None).Wait();\r\n            databaseMigrator.MigrateDatabaseUsingEmbeddedScriptsAsync(\r\n                GetType().Assembly,\r\n                null /* TODO */,\r\n                CancellationToken.None).Wait();\r\n\r\n            return serviceProvider;",
+      "StartLine": 63,
+      "EndLine": 69
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "Source\\EventFlow.Examples.Shipping.Tests\\UnitTests\\ExternalServices\\Routing\\RoutingServiceTests.cs",
+      "Line": 52,
+      "Text": "Assert list of legs",
+      "Context": "                new[] { hongkongToNewYork, newYorkToDallas });\r\n\r\n            // Assert\r\n            // TODO: Assert list of legs\r\n            itineraries.Count.ShouldBe(1);\r\n        }\r\n    }",
+      "StartLine": 49,
+      "EndLine": 55
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "Source\\EventFlow.Tests\\UnitTests\\Core\\VersionedTypes\\VersionedTypeDefinitionServiceTestSuite.cs",
+      "Line": 49,
+      "Text": "Redesign this, NUnit 3 enforces TestCaseSource(...) to reference static",
+      "Context": "        [Test]\r\n        public void GetDefinition_WithValidNameAndVersion_ReturnsCorrectAnswer_Cases()\r\n        {\r\n            // TODO: Redesign this, NUnit 3 enforces TestCaseSource(...) to reference static\r\n            foreach (var versionTypeTestCase in GetTestCases())\r\n            {\r\n                GetDefinition_WithValidNameAndVersion_ReturnsCorrectAnswer(versionTypeTestCase);",
+      "StartLine": 46,
+      "EndLine": 52
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "Source\\EventFlow.Tests\\UnitTests\\Core\\VersionedTypes\\VersionedTypeDefinitionServiceTestSuite.cs",
+      "Line": 73,
+      "Text": "Redesign this, NUnit 3 enforces TestCaseSource(...) to reference static",
+      "Context": "        [Test]\r\n        public void GetDefinition_WithValidType_ReturnsCorrectAnswer_Cases()\r\n        {\r\n            // TODO: Redesign this, NUnit 3 enforces TestCaseSource(...) to reference static\r\n            foreach (var versionTypeTestCase in GetTestCases())\r\n            {\r\n                GetDefinition_WithValidType_ReturnsCorrectAnswer(versionTypeTestCase);",
+      "StartLine": 70,
+      "EndLine": 76
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "Source\\EventFlow.Examples.Shipping\\Domain\\Model\\CargoModel\\Entities\\TransportLeg.cs",
+      "Line": 63,
+      "Text": "Do we really want this?",
+      "Context": "        public DateTimeOffset LoadTime { get; }\r\n        public DateTimeOffset UnloadTime { get; }\r\n        public VoyageId VoyageId { get; }\r\n        public CarrierMovementId CarrierMovementId { get; } // TODO: Do we really want this?\r\n    }\r\n}",
+      "StartLine": 60,
+      "EndLine": 65
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "Source\\EventFlow.Examples.Shipping\\Domain\\Model\\CargoModel\\Jobs\\VerifyCargoItineraryJob.cs",
+      "Line": 69,
+      "Text": "Tell domain that a new itinerary could not be found",
+      "Context": "            var newItinerary = newItineraries.FirstOrDefault();\r\n            if (newItinerary == null)\r\n            {\r\n                // TODO: Tell domain that a new itinerary could not be found\r\n                throw DomainError.With(\u0022Could not find itinerary\u0022);\r\n            }\r\n",
+      "StartLine": 66,
+      "EndLine": 72
+    }
+  ]
+}

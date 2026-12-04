@@ -1,0 +1,655 @@
+{
+  "Project": "SuRGeoNix/Flyleaf",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "FlyleafLib.Controls.WPF\\FlyleafME.cs",
+      "Line": 22,
+      "Text": "",
+      "Context": "\r\nnamespace FlyleafLib.Controls.WPF;\r\n\r\n/* TODO\r\n *\r\n * Parse user\u0027s content into a new PART_grid within the main Grid\r\n */",
+      "StartLine": 19,
+      "EndLine": 25
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "FlyleafLib.Controls.WPF\\FlyleafME.cs",
+      "Line": 251,
+      "Text": "Allow template without pop-ups",
+      "Context": "\r\n    private void Initialize()\r\n    {\r\n        // TODO: Allow template without pop-ups\r\n\r\n        // Allow UI Refresh for Activity Mode, Buffered Duration on Pause \u0026 Stats\r\n        if (Engine.IsLoaded)",
+      "StartLine": 248,
+      "EndLine": 254
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "FlyleafLib\\MediaPlayer\\Audio.cs",
+      "Line": 409,
+      "Text": "",
+      "Context": "    internal long GetBufferedDuration() { lock (locker) { return (long) ((submittedSamples - sourceVoice.State.SamplesPlayed) * sourceSampleRateTb); } }\r\n    internal long GetDeviceDelay()\r\n    {\r\n        /* TODO\r\n         * Get rid of lockers during playback\r\n         * VBlack delay (8ms correction for now)\r\n         * TBR: (Very rare) Possible invalid response after quick Clear Buffers?* can return huge number ~60sec and can\u0027t even restore on next clear buffer",
+      "StartLine": 406,
+      "EndLine": 412
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "FlyleafLib\\MediaPlayer\\Player.cs",
+      "Line": 601,
+      "Text": "Consider partial reset on opening and full reset in case of open failed (otherwise let it overwrite)",
+      "Context": "    }\r\n    private void Reset()\r\n    {\r\n        // TODO: Consider partial reset on opening and full reset in case of open failed (otherwise let it overwrite)\r\n\r\n        ResetMe();\r\n        Video.Reset();",
+      "StartLine": 598,
+      "EndLine": 604
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "FlyleafLib\\MediaPlayer\\Player.Extra.cs",
+      "Line": 54,
+      "Text": "",
+      "Context": "    public void SeekToEnd()     =\u003E Seek((int)((Duration / 10_000) - TimeSpan.FromSeconds(5).TotalMilliseconds));\r\n\r\n    public void SeekToChapter(Demuxer.Chapter chapter) =\u003E\r\n        /* TODO\r\n* Accurate pts required (backward/forward check)\r\n* Get current chapter implementation \u002B next/prev\r\n*/",
+      "StartLine": 51,
+      "EndLine": 57
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "FlyleafLib\\MediaPlayer\\Player.Keys.cs",
+      "Line": 425,
+      "Text": "Should Fire once one KeyDown and not again until KeyUp is fired (in case of Tasks keep track of already running actions?)",
+      "Context": "    }\r\n\r\n    static HashSet\u003CKeyBindingAction\u003E isKeyUpBinding = new()\r\n    {   // TODO: Should Fire once one KeyDown and not again until KeyUp is fired (in case of Tasks keep track of already running actions?)\r\n        // Having issues with alt/ctrl/shift (should save state of alt/ctrl/shift on keydown and not checked on keyup)\r\n\r\n        { KeyBindingAction.OpenFromClipboard },",
+      "StartLine": 422,
+      "EndLine": 428
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "FlyleafLib\\MediaPlayer\\Player.Open.cs",
+      "Line": 414,
+      "Text": "Config.Playback.Reopen? to reopen session if (item.OpenedCounter \u003E 0)",
+      "Context": "\r\n            Initialize(Status.Opening, true, true);\r\n\r\n            // TODO: Config.Playback.Reopen? to reopen session if (item.OpenedCounter \u003E 0)\r\n            args = decoder.Open(item, defaultVideo, defaultAudio, defaultSubtitles);\r\n\r\n            if (!args.Success)",
+      "StartLine": 411,
+      "EndLine": 417
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "FlyleafLib\\MediaPlayer\\Player.Open.cs",
+      "Line": 429,
+      "Text": "else Show on frame?",
+      "Context": "\r\n                if (Config.Playback.AutoPlay)\r\n                    Play();\r\n                // TODO: else Show on frame?\r\n            }\r\n            else if (!defaultVideo \u0026\u0026 !defaultAudio)\r\n            {",
+      "StartLine": 426,
+      "EndLine": 432
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "FlyleafLib\\MediaPlayer\\Player.Open.cs",
+      "Line": 485,
+      "Text": "",
+      "Context": "    /// \u003Creturns\u003E\u003C/returns\u003E\r\n    public ExternalStreamOpenedArgs Open(ExternalStream extStream, bool resync = true, bool defaultAudio = true, int streamIndex = -1)\r\n    {\r\n        /* TODO\r\n         *\r\n         * Decoder.Stop() should not be called on video input switch as it will close the other inputs as well (audio/subs)\r\n         * If the input is from different plugin we don\u0027t dispose the current plugin (eg.  switching between recent/history plugin with torrents) (?)",
+      "StartLine": 482,
+      "EndLine": 488
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "FlyleafLib\\MediaPlayer\\Player.Open.cs",
+      "Line": 779,
+      "Text": "",
+      "Context": "\r\n    internal void ReSync(StreamBase stream, int syncMs = -1, bool accurate = false)\r\n    {\r\n        /* TODO\r\n         * TBR: Audio only might have issues\r\n         * HLS live resync on stream switch should be from the end not from the start (could have different cache/duration)\r\n         */",
+      "StartLine": 776,
+      "EndLine": 782
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "FlyleafLib\\MediaPlayer\\Player.Screamers.cs",
+      "Line": 107,
+      "Text": "Needs Recoding (old code)",
+      "Context": "            Thread.Sleep(20);\r\n    }\r\n    private void ScreamerAudioOnly()\r\n    {   // TODO: Needs Recoding (old code)\r\n        long bufferedDuration = 0;\r\n\r\n        while (IsPlaying)",
+      "StartLine": 104,
+      "EndLine": 110
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "FlyleafLib\\MediaPlayer\\Player.Screamers.VASD.cs",
+      "Line": 105,
+      "Text": "Peek last frame and even packets (during Ads we might get a lot of early/late invalida packets)",
+      "Context": "                    decoder.Resync(vFrame.Timestamp);\r\n\r\n                if (!gotAudio \u0026\u0026 aFrame != null \u0026\u0026 Audio.isOpened) // Could be closed from invalid sample rate\r\n                {   // TODO: Peek last frame and even packets (during Ads we might get a lot of early/late invalida packets)\r\n                    long aDeviceDelay = Audio.GetDeviceDelay();\r\n\r\n                    for (int i = 0; i \u003C Math.Min(20, AudioDecoder.Frames.Count); i\u002B\u002B)",
+      "StartLine": 102,
+      "EndLine": 108
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "FlyleafLib\\MediaPlayer\\Player.Screamers.VASD.cs",
+      "Line": 194,
+      "Text": "]",
+      "Context": "    }\r\n    void ScreamerVASD()\r\n    {\r\n        /* [TODO]\r\n         * SecondField goes to Renderer\r\n         * isVideoSwitch should be removed as we use requiresBuffering all time for that?*\r\n         * Warm up to avoid initial drop frames and get accurate FrameStatistics / refresh rate sync with monitor (cpu-gpu sync, possible with Dwm?)",
+      "StartLine": 191,
+      "EndLine": 197
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "FlyleafLib\\MediaPlayer\\Player.Screamers.VASD.cs",
+      "Line": 652,
+      "Text": "crash on AllocateCircularBuffer",
+      "Context": "\r\n                delayTicks  = Audio.GetDeviceDelay();\r\n                elapsedTicks= (long)(sw.ElapsedTicks * SWFREQ_TO_TICKS);\r\n                waitTicks   = (long)((aFrame.Timestamp - startTicks) / speed) - (elapsedTicks \u002B delayTicks); // TODO: crash on AllocateCircularBuffer\r\n\r\n                // TBR: Large Gap should be handled different (e.g. disable audio or try to re-seek) to avoid Infinite loops\r\n                if (waitTicks \u003E LARGE_GAP_LATE) // Too Late",
+      "StartLine": 649,
+      "EndLine": 655
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "FlyleafLib\\MediaPlayer\\Video.cs",
+      "Line": 21,
+      "Text": "]",
+      "Context": "    internal void SetEnabled(bool enabled) =\u003E Set(ref decoder.videoEnabled, enabled, true, nameof(Enabled));\r\n    public void Toggle() =\u003E Enabled = !Enabled;\r\n\r\n    /* [TODO]\r\n     * \r\n     * Consider replacing with VideoStream and everyone (player/renderer) will update values there* (Update UI or event by groups -fill demux, fill codec/frame-)\r\n     *  We consider this as read only? (we have also read/write Video properties on Player that point to renderer)",
+      "StartLine": 18,
+      "EndLine": 24
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "FlyleafLib\\Plugins\\OpenDefault.cs",
+      "Line": 7,
+      "Text": "",
+      "Context": "\r\npublic class OpenDefault : PluginBase, IOpen, IScrapeItem\r\n{\r\n    /* TODO\r\n     *\r\n     * 1) Current Url Syntax issues\r\n     *  ..\\..\\..\\..\\folder\\file.mp3 | Cannot handle this",
+      "StartLine": 4,
+      "EndLine": 10
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "FlyleafLib\\Plugins\\OpenDefault.cs",
+      "Line": 53,
+      "Text": "WPL, XSPF)",
+      "Context": "            } catch { }\r\n\r\n\r\n            // Playlists (M3U, M3U8, PLS | TODO: WPL, XSPF)\r\n            if (ext == \u0022m3u\u0022)\r\n            {\r\n                var text = isWeb ? DownloadToString(Playlist.Url, 30000) : File.ReadAllText(Playlist.Url);",
+      "StartLine": 50,
+      "EndLine": 56
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "FlyleafLib\\Utils\\Utils.cs",
+      "Line": 650,
+      "Text": "in case of single season should check only for e|episode|part 01",
+      "Context": "    [GeneratedRegex(@\u0022(^|[^a-z0-9])(?\u003Cseason\u003E[0-9]{1,2})x(?\u003Cepisode\u003E[0-9]{1,2})($|[^a-z0-9])\u0022, RegexOptions.IgnoreCase)]\r\n    // 01x01\r\n    private static partial Regex RxSeasonEpisode2();\r\n    // TODO: in case of single season should check only for e|episode|part 01\r\n    [GeneratedRegex(@\u0022(^|[^a-z0-9])(episode|part)[^a-z0-9]*(?\u003Cepisode\u003E[0-9]{1,2})($|[^a-z0-9])\u0022, RegexOptions.IgnoreCase)]\r\n    private static partial Regex RxEpisodePart();\r\n    [GeneratedRegex(\u0022[^a-z0-9]brrip\u0022, RegexOptions.IgnoreCase)]",
+      "StartLine": 647,
+      "EndLine": 653
+    },
+    {
+      "Id": 19,
+      "Type": "TODO",
+      "File": "Plugins\\OpenSubtitlesOrg\\OpenSubtitlesOrg.cs",
+      "Line": 13,
+      "Text": "Config \u002B Interrupt for WebClient / HttpClient",
+      "Context": "\r\nnamespace FlyleafLib.Plugins;\r\n\r\n// TODO: Config \u002B Interrupt for WebClient / HttpClient\r\npublic class OpenSubtitlesOrg : PluginBase, ISearchOnlineSubtitles, IDownloadSubtitles\r\n{\r\n    public new int  Priority            { get; set; } = 2000;",
+      "StartLine": 10,
+      "EndLine": 16
+    },
+    {
+      "Id": 20,
+      "Type": "TODO",
+      "File": "Samples\\FlyleafExtractor (WinForms)\\Form1.cs",
+      "Line": 120,
+      "Text": "",
+      "Context": "\r\n        public void ExtractFrames(int start, int end, int step)\r\n        {\r\n            /* TODO\r\n             * \r\n             * 1) When we have large step (greater than Keyframes distance) it is faster to seek everytime to previous keyframe\r\n             * 2) SaveFrame (Bitmap.Save) is too heavy we should use multithreading and SaveTextureToFile from DirectX (TBR)",
+      "StartLine": 117,
+      "EndLine": 123
+    },
+    {
+      "Id": 21,
+      "Type": "TODO",
+      "File": "Samples\\FlyleafPlayer (WPF Control) (WPF)\\MainWindow.xaml.cs",
+      "Line": 377,
+      "Text": "",
+      "Context": "    }\r\n\r\n    #region Photo Viewer / Slide Show\r\n    /* TODO\r\n        * Sorting (\u002Bbased on explorer folder settings / numerical*)\r\n        * Shuffle\r\n        * Include / Exclude  (SubFolder/Image/Animation/Video *Regex)",
+      "StartLine": 374,
+      "EndLine": 380
+    },
+    {
+      "Id": 22,
+      "Type": "TODO",
+      "File": "FlyleafLib\\Controls\\WinForms\\FlyleafHost.cs",
+      "Line": 14,
+      "Text": "",
+      "Context": "\r\npublic partial class FlyleafHost : UserControl, IHostPlayer, INotifyPropertyChanged\r\n{\r\n    /* TODO\r\n     *\r\n     * Attached: (UserControl) Host = Surface\r\n     * Detached: (Form) Surface",
+      "StartLine": 11,
+      "EndLine": 17
+    },
+    {
+      "Id": 23,
+      "Type": "TODO",
+      "File": "FlyleafLib\\Controls\\WPF\\FlyleafHost.cs",
+      "Line": 83,
+      "Text": "",
+      "Context": "        IsStandAlone\t\t\t\t\t[ReadOnly]\r\n     */\r\n\r\n    /* TODO\r\n     * 1) The surface / overlay events code is repeated\r\n     * 2) PassWheelToOwner (Related with LayoutUpdate performance / ScrollViewer) / ActivityRefresh\r\n     * 3) Attach to different Owner (Load/Unload) and change Overlay?",
+      "StartLine": 80,
+      "EndLine": 86
+    },
+    {
+      "Id": 24,
+      "Type": "TODO",
+      "File": "FlyleafLib\\Controls\\WPF\\FlyleafHost.cs",
+      "Line": 2259,
+      "Text": "Fix prev -\u003E new ratio change for wished size",
+      "Context": "        =\u003E _KeepRatioOnResize \u0026\u0026 !_IsFullScreen \u0026\u0026 wantedWidth == width \u0026\u0026 wantedHeight == height;\r\n\r\n    private void ResizeRatio()\r\n    {   // NOTE: Here we work on DPIs -not physical- pixels | TODO: Fix prev -\u003E new ratio change for wished size\r\n        if (!_KeepRatioOnResize || _IsFullScreen)\r\n            return;\r\n",
+      "StartLine": 2256,
+      "EndLine": 2262
+    },
+    {
+      "Id": 25,
+      "Type": "TODO",
+      "File": "FlyleafLib\\Controls\\WPF\\FlyleafHost.cs",
+      "Line": 2379,
+      "Text": "Corners using always width/dx *? | Consider min/max size to set on failure? | Consider even sizes?",
+      "Context": "        }\r\n    }\r\n    private void Resize(POINT p)\r\n    {   // TODO: Corners using always width/dx *? | Consider min/max size to set on failure? | Consider even sizes?\r\n        var cx  = rectSizeMLD.Right   - rectSizeMLD.Left;\r\n        var cy  = rectSizeMLD.Bottom  - rectSizeMLD.Top;\r\n        var dx  = p.X - pMLD.X;",
+      "StartLine": 2376,
+      "EndLine": 2382
+    },
+    {
+      "Id": 26,
+      "Type": "TODO",
+      "File": "FlyleafLib\\Controls\\WPF\\FlyleafSharedOverlay.cs",
+      "Line": 18,
+      "Text": "",
+      "Context": "/// \u003C/summary\u003E\r\npublic class FlyleafSharedOverlay : ContentControl\r\n{\r\n    /* TODO\r\n     * Sub-classing or find all FlyleafHosts and/or add static event for fullscreens to force back on-top (Instead of current Host_LayoutUpdated constantly measuring/updating rect on-top)\r\n     * Review Active/Keyboard Focus?\r\n     */",
+      "StartLine": 15,
+      "EndLine": 21
+    },
+    {
+      "Id": 27,
+      "Type": "TODO",
+      "File": "FlyleafLib\\MediaFramework\\MediaContext\\DecoderContext.cs",
+      "Line": 13,
+      "Text": "",
+      "Context": "\r\npublic unsafe partial class DecoderContext : PluginHandler\r\n{\r\n    /* TODO\r\n     *\r\n     * 1) Lock delay on demuxers\u0027 Format Context (for network streams)\r\n     *      Ensure we interrupt if we are planning to seek",
+      "StartLine": 10,
+      "EndLine": 16
+    },
+    {
+      "Id": 28,
+      "Type": "TODO",
+      "File": "FlyleafLib\\MediaFramework\\MediaContext\\Downloader.cs",
+      "Line": 6,
+      "Text": "",
+      "Context": "using FlyleafLib.MediaFramework.MediaDemuxer;\r\nusing FlyleafLib.MediaFramework.MediaRemuxer;\r\n\r\n/* TODO\r\n * Don\u0027t let audio go further than video (because of large duration without video)?\r\n *\r\n */",
+      "StartLine": 3,
+      "EndLine": 9
+    },
+    {
+      "Id": 29,
+      "Type": "TODO",
+      "File": "FlyleafLib\\MediaFramework\\MediaDecoder\\AudioDecoder.cs",
+      "Line": 7,
+      "Text": "",
+      "Context": "\r\nnamespace FlyleafLib.MediaFramework.MediaDecoder;\r\n\r\n/* TODO\r\n *\r\n * Sample Rate Pre-Convert (Output)\r\n * Change to fixed 48KHz and let ffmpeg filters do the convert if required (xaudio2 might cause latency while doing it)",
+      "StartLine": 4,
+      "EndLine": 10
+    },
+    {
+      "Id": 30,
+      "Type": "TODO",
+      "File": "FlyleafLib\\MediaFramework\\MediaDecoder\\AudioDecoder.cs",
+      "Line": 189,
+      "Text": "let the demuxer push the draining packet",
+      "Context": "                    {\r\n                        lock (lockStatus)\r\n                        {\r\n                            // TODO: let the demuxer push the draining packet\r\n                            Log.Debug(\u0022Draining\u0022);\r\n                            Status = Status.Draining;\r\n                            var drainPacket = av_packet_alloc();",
+      "StartLine": 186,
+      "EndLine": 192
+    },
+    {
+      "Id": 31,
+      "Type": "TODO",
+      "File": "FlyleafLib\\MediaFramework\\MediaDecoder\\AudioDecoder.cs",
+      "Line": 348,
+      "Text": "in case of long distance will spin (CPU issue), possible reseek?",
+      "Context": "                    if (resyncWithVideoRequired)\r\n                    {\r\n                        Monitor.Exit(lockCodecCtx);\r\n                        // TODO: in case of long distance will spin (CPU issue), possible reseek?\r\n                        while (VideoDecoder.StartTime == AV_NOPTS_VALUE \u0026\u0026 VideoDecoder.IsRunning \u0026\u0026 resyncWithVideoRequired)\r\n                            Thread.Sleep(10);\r\n                        Monitor.Enter(lockCodecCtx);",
+      "StartLine": 345,
+      "EndLine": 351
+    },
+    {
+      "Id": 32,
+      "Type": "TODO",
+      "File": "FlyleafLib\\MediaFramework\\MediaDecoder\\AudioDecoder.Filters.cs",
+      "Line": 10,
+      "Text": "Check locks (lockSpeed) - during seek and speed change (also in xaudio submit samples - we change the data len and we lose sync with submited samples vs played)",
+      "Context": "namespace FlyleafLib.MediaFramework.MediaDecoder;\r\n\r\npublic unsafe partial class AudioDecoder\r\n{   // TODO: Check locks (lockSpeed) - during seek and speed change (also in xaudio submit samples - we change the data len and we lose sync with submited samples vs played)\r\n\r\n    static AVFilter* ATEMPO     = avfilter_get_by_name(\u0022atempo\u0022);\r\n    static AVFilter* ABUFFER    = avfilter_get_by_name(\u0022abuffer\u0022);",
+      "StartLine": 7,
+      "EndLine": 13
+    },
+    {
+      "Id": 33,
+      "Type": "TODO",
+      "File": "FlyleafLib\\MediaFramework\\MediaDecoder\\VideoDecoder.cs",
+      "Line": 279,
+      "Text": "Frame threading [codecCtx-\u003Ethread_type = ThreadTypeFlags.Frame]",
+      "Context": "\r\n        if (HWAccelerated)\r\n        {\r\n            /* TODO: Frame threading [codecCtx-\u003Ethread_type = ThreadTypeFlags.Frame]\r\n             * Possible requires patching FFmpeg to pass BindFlags.ShaderResource to new allocated textures (get_buffer maybe?)\r\n             * Seems to work fine with D3D11VP (if we pass the right texture from frame-\u003Edata[0])\r\n             */",
+      "StartLine": 276,
+      "EndLine": 282
+    },
+    {
+      "Id": 34,
+      "Type": "TODO",
+      "File": "FlyleafLib\\MediaFramework\\MediaDecoder\\VideoDecoder.cs",
+      "Line": 887,
+      "Text": "",
+      "Context": "\r\n                while (demuxer.VideoPacketsReverse.IsEmpty \u0026\u0026 Status == Status.QueueEmpty)\r\n                {\r\n                    if (demuxer.Status == Status.Ended) // TODO\r\n                    {\r\n                        lock (lockStatus) Status = Status.Ended;\r\n",
+      "StartLine": 884,
+      "EndLine": 890
+    },
+    {
+      "Id": 35,
+      "Type": "TODO",
+      "File": "FlyleafLib\\MediaFramework\\MediaDecoder\\VideoDecoder.cs",
+      "Line": 1060,
+      "Text": "Transfer (all from Player?*) to renderer remove locks/check",
+      "Context": "            curReversePacketPos = 0;\r\n    }\r\n\r\n    public void RefreshMaxVideoFrames() // TODO: Transfer (all from Player?*) to renderer remove locks/check\r\n    {\r\n        lock (lockActions)\r\n        {",
+      "StartLine": 1057,
+      "EndLine": 1063
+    },
+    {
+      "Id": 36,
+      "Type": "TODO",
+      "File": "FlyleafLib\\MediaFramework\\MediaDecoder\\VideoDecoder.cs",
+      "Line": 1456,
+      "Text": "try to handle all from renderer* (requires reverse to embed in Frames)",
+      "Context": "    }\r\n\r\n    #region Dispose\r\n    // TODO: try to handle all from renderer* (requires reverse to embed in Frames)\r\n    public void DisposeFrames()\r\n    {\r\n        Frames?.Reset();",
+      "StartLine": 1453,
+      "EndLine": 1459
+    },
+    {
+      "Id": 37,
+      "Type": "TODO",
+      "File": "FlyleafLib\\MediaFramework\\MediaDecoder\\VideoDecoder.cs",
+      "Line": 1522,
+      "Text": "Error handling and fallback to BL only | Don\u0027t fill invalid pictures to the EL decoder after seek",
+      "Context": "    FELContext felCtx;\r\n\r\n    class FELContext\r\n    {   // TODO: Error handling and fallback to BL only | Don\u0027t fill invalid pictures to the EL decoder after seek\r\n        VideoDecoder    decoder;\r\n        AVBSFContext*   bsfCtx;\r\n        AVCodecContext* codecCtx;",
+      "StartLine": 1519,
+      "EndLine": 1525
+    },
+    {
+      "Id": 38,
+      "Type": "TODO",
+      "File": "FlyleafLib\\MediaFramework\\MediaDemuxer\\Demuxer.cs",
+      "Line": 13,
+      "Text": "",
+      "Context": "\r\npublic unsafe partial class Demuxer : RunThreadBase\r\n{\r\n    /* TODO\r\n     * 1) Review lockFmtCtx on Enable/Disable Streams causes delay and is not fully required\r\n     * 2) Include AV_DISPOSITION_ATTACHED_PIC images in streams as VideoStream with flag\r\n     *      Possible introduce ImageStream and include also video streams with \u003C 1 sec duration (eg. mjpeg etc)",
+      "StartLine": 10,
+      "EndLine": 16
+    },
+    {
+      "Id": 39,
+      "Type": "TODO",
+      "File": "FlyleafLib\\MediaFramework\\MediaDemuxer\\Demuxer.cs",
+      "Line": 810,
+      "Text": "No true for single video stream / image (fix also total frames to 1 if not animated?*) | consider updating it on proper ended? (can we trust ended?)",
+      "Context": "\r\n        InitializeHLSLive();\r\n\r\n        IsLive = Duration == 0; // TODO: No true for single video stream / image (fix also total frames to 1 if not animated?*) | consider updating it on proper ended? (can we trust ended?)\r\n\r\n        for (int i = 0; i \u003C fmtCtx-\u003Enb_streams; i\u002B\u002B)\r\n            AVStreamToStream[i].UpdateDuration();",
+      "StartLine": 807,
+      "EndLine": 813
+    },
+    {
+      "Id": 40,
+      "Type": "TODO",
+      "File": "FlyleafLib\\MediaFramework\\MediaDemuxer\\Demuxer.cs",
+      "Line": 1185,
+      "Text": "It\u0027s possible that the streams will changed (add/remove or even update/change of codecs)",
+      "Context": "\r\n                Volatile.Write(ref bytesRead, bytesRead \u002B packet-\u003Esize);\r\n\r\n                // Skip Disabled Streams | TODO: It\u0027s possible that the streams will changed (add/remove or even update/change of codecs)\r\n                if (!EnabledStreams.Contains(packet-\u003Estream_index)) { av_packet_unref(packet); continue; }\r\n\r\n                if (IsHLSLive)",
+      "StartLine": 1182,
+      "EndLine": 1188
+    },
+    {
+      "Id": 41,
+      "Type": "TODO",
+      "File": "FlyleafLib\\MediaFramework\\MediaDemuxer\\Demuxer.cs",
+      "Line": 1685,
+      "Text": "",
+      "Context": "    #region Misc\r\n    private string GetValidExtension()\r\n    {\r\n        // TODO\r\n        // Should check for all supported output formats (there is no list in ffmpeg.autogen ?)\r\n        // Should check for inner input format (not outer protocol eg. hls/rtsp)\r\n        // Should check for raw codecs it can be mp4/mov but it will not work in mp4 only in mov (or avi for raw)",
+      "StartLine": 1682,
+      "EndLine": 1688
+    },
+    {
+      "Id": 42,
+      "Type": "TODO",
+      "File": "FlyleafLib\\MediaFramework\\MediaDemuxer\\Demuxer.cs",
+      "Line": 1711,
+      "Text": "",
+      "Context": "        // MP4 container doesn\u0027t support PCM\r\n        if (hasPcm) defaultExtenstion = \u0022mkv\u0022;\r\n\r\n        // TODO\r\n        // Check also shortnames\r\n        //if (Name == \u0022mpegts\u0022) return \u0022ts\u0022;\r\n        //if ((fmtCtx-\u003Eiformat-\u003Eflags \u0026 AVFMT_TS_DISCONT) != 0) should be mp4 or container that supports segments",
+      "StartLine": 1708,
+      "EndLine": 1714
+    },
+    {
+      "Id": 43,
+      "Type": "TODO",
+      "File": "FlyleafLib\\MediaFramework\\MediaDemuxer\\Demuxer.cs",
+      "Line": 1790,
+      "Text": "DTS might not be available without avformat_find_stream_info (should changed based on packet-\u003Eduration and fallback should be removed)",
+      "Context": "\r\npublic unsafe class PacketQueue : Queue\u003Cnint\u003E\r\n{\r\n    // TODO: DTS might not be available without avformat_find_stream_info (should changed based on packet-\u003Eduration and fallback should be removed)\r\n    readonly Demuxer demuxer;\r\n    public long frameDuration = 30 * 1000 * 10000; // in case of negative buffer duration calculate it based on packets count / FPS\r\n",
+      "StartLine": 1787,
+      "EndLine": 1793
+    },
+    {
+      "Id": 44,
+      "Type": "TODO",
+      "File": "FlyleafLib\\MediaFramework\\MediaDevice\\VideoDeviceStream.cs",
+      "Line": 93,
+      "Text": "check support for video formats",
+      "Context": "                        {\r\n                            var videoFormat = GetVideoFormatFromMediaType(friendlyName, workingMediaType);\r\n\r\n                            if (videoFormat.SubType != \u0022NV12\u0022) // NV12 is not playable TODO check support for video formats\r\n                                formatList.Add(videoFormat);\r\n                        }\r\n                }",
+      "StartLine": 90,
+      "EndLine": 96
+    },
+    {
+      "Id": 45,
+      "Type": "TODO",
+      "File": "FlyleafLib\\MediaFramework\\MediaPlaylist\\M3UPlaylist.cs",
+      "Line": 102,
+      "Text": "for m3u8 saved from windows media player",
+      "Context": "                items.Add(item);\r\n            }\r\n\r\n            // TODO: for m3u8 saved from windows media player\r\n            //else if (!line.StartsWith(\u0022#\u0022))\r\n            //{\r\n            //    M3UPlaylistItem item = new();",
+      "StartLine": 99,
+      "EndLine": 105
+    },
+    {
+      "Id": 46,
+      "Type": "TODO",
+      "File": "FlyleafLib\\MediaFramework\\MediaPlaylist\\Playlist.cs",
+      "Line": 73,
+      "Text": "MediaType (Music/MusicClip/Movie/TVShow/etc.) probably should go per Playlist Item",
+      "Context": "    /// \u003C/summary\u003E\r\n    public InputType    InputType       { get; set; }\r\n\r\n    // TODO: MediaType (Music/MusicClip/Movie/TVShow/etc.) probably should go per Playlist Item\r\n\r\n    public ObservableCollection\u003CPlaylistItem\u003E\r\n                        Items           { get; set; } = [];",
+      "StartLine": 70,
+      "EndLine": 76
+    },
+    {
+      "Id": 47,
+      "Type": "TODO",
+      "File": "FlyleafLib\\MediaFramework\\MediaRemuxer\\Remuxer.cs",
+      "Line": 72,
+      "Text": "",
+      "Context": "\r\n        out_stream-\u003Ecodecpar-\u003Ecodec_tag = 0;\r\n\r\n        // TODO:\r\n        // validate that the output format container supports the codecs (if not change the container?)\r\n        // check whether we remux from mp4 to mpegts (requires bitstream filter h264_mp4toannexb)\r\n",
+      "StartLine": 69,
+      "EndLine": 75
+    },
+    {
+      "Id": 48,
+      "Type": "TODO",
+      "File": "FlyleafLib\\MediaFramework\\MediaRemuxer\\Remuxer.cs",
+      "Line": 134,
+      "Text": "In case of AudioDemuxer calculate the diff with the VideoDemuxer and add it in one of them - all stream - (in a way to have positive)",
+      "Context": "\r\n                if (!mapInStreamToDts.ContainsKey(in_stream-\u003Eindex))\r\n                {\r\n                    // TODO: In case of AudioDemuxer calculate the diff with the VideoDemuxer and add it in one of them - all stream - (in a way to have positive)\r\n                    mapInStreamToDts.Add(in_stream-\u003Eindex, packet-\u003Edts);\r\n                }\r\n",
+      "StartLine": 131,
+      "EndLine": 137
+    },
+    {
+      "Id": 49,
+      "Type": "TODO",
+      "File": "FlyleafLib\\MediaFramework\\MediaRenderer\\Renderer.Adjustments.cs",
+      "Line": 93,
+      "Text": "if we clamp to -0.5 / \u002B0.5 for example it will not work properly with zoom point",
+      "Context": "    internal CropRect userCrop = CropRect.Empty;\r\n    internal bool HasUserCrop = false;\r\n\r\n    // TODO: if we clamp to -0.5 / \u002B0.5 for example it will not work properly with zoom point\r\n\r\n    /// \u003Csummary\u003E\r\n    /// Pan X Offset to change the X location",
+      "StartLine": 90,
+      "EndLine": 96
+    },
+    {
+      "Id": 50,
+      "Type": "TODO",
+      "File": "FlyleafLib\\MediaFramework\\MediaRenderer\\Renderer.Present.cs",
+      "Line": 152,
+      "Text": "secondfield embedded*",
+      "Context": "        }\r\n    }\r\n\r\n    internal bool RefreshPlay(bool secondField) // TODO secondfield embedded*\r\n    {   // Tries to keep ~60fps refreshes within/during playback\r\n        if (lastRenderAt \u003E= renderRequestAt)\r\n            return false;",
+      "StartLine": 149,
+      "EndLine": 155
+    },
+    {
+      "Id": 51,
+      "Type": "TODO",
+      "File": "FlyleafLib\\MediaFramework\\MediaRenderer\\Renderer.Present.cs",
+      "Line": 231,
+      "Text": "dont present if we didnt render (or d3d11 check can present too)",
+      "Context": "    {\r\n        try\r\n        {\r\n            if (SwapChain.CanPresent) // TODO: dont present if we didnt render (or d3d11 check can present too)\r\n                SwapChain.Present().CheckError();\r\n\r\n            return true;",
+      "StartLine": 228,
+      "EndLine": 234
+    },
+    {
+      "Id": 52,
+      "Type": "TODO",
+      "File": "FlyleafLib\\MediaFramework\\MediaRenderer\\Renderer.VP.cs",
+      "Line": 187,
+      "Text": "",
+      "Context": "        Interlocked.And(ref pendingVPRequests, ~(int)VPRequestType.ReConfigVP);\r\n        VPConfigHelper(true, frame);\r\n\r\n        return true; // todo\r\n    }\r\n    internal void VPSwitchCheck()\r\n    {   // User\u0027s VP Switch",
+      "StartLine": 184,
+      "EndLine": 190
+    },
+    {
+      "Id": 53,
+      "Type": "TODO",
+      "File": "FlyleafLib\\MediaFramework\\MediaRenderer\\Renderer.VP.D3.cs",
+      "Line": 262,
+      "Text": "Convert to NV12 as well in Pixel Shader to support better quality on D3 | https://github.com/SuRGeoNix/Flyleaf/issues/658",
+      "Context": "\r\n        if (txtDesc[0].Format == Format.YUY2 || txtDesc[0].Format == Format.R8G8B8A8_UNorm) // TBR: Direct YUY2 | RGBA\r\n        {\r\n            // TODO: Convert to NV12 as well in Pixel Shader to support better quality on D3 | https://github.com/SuRGeoNix/Flyleaf/issues/658\r\n            mFrame.VPIV = vd.CreateVideoProcessorInputView(mFrame.Texture[0], ve, vpivd);\r\n            return mFrame;\r\n        }",
+      "StartLine": 259,
+      "EndLine": 265
+    },
+    {
+      "Id": 54,
+      "Type": "TODO",
+      "File": "FlyleafLib\\MediaFramework\\MediaRenderer\\Renderer.VP.D3.cs",
+      "Line": 595,
+      "Text": "when we dispose on switch",
+      "Context": "    void D3Render(VideoFrame frame, bool secondField)\r\n    {\r\n        if (frame.VPIV == null)\r\n            return; // TODO: when we dispose on switch\r\n\r\n        /* [Undocumented Deinterlace]\r\n         * Currently we don\u0027t use Past/Future frames so we consider only Bob/Weave methods (we also consider that are supported by D3D11VP)",
+      "StartLine": 592,
+      "EndLine": 598
+    },
+    {
+      "Id": 55,
+      "Type": "TODO",
+      "File": "FlyleafLib\\MediaFramework\\MediaRenderer\\Renderer.VP.D3.cs",
+      "Line": 600,
+      "Text": "Bring secondField to renderer so Render refreshes can work also with it (maybe ShowFrameX too)",
+      "Context": "        /* [Undocumented Deinterlace]\r\n         * Currently we don\u0027t use Past/Future frames so we consider only Bob/Weave methods (we also consider that are supported by D3D11VP)\r\n         * For Bob -double rate- we set the second field (InputFrameOrField/OutputIndex)\r\n         * TODO: Bring secondField to renderer so Render refreshes can work also with it (maybe ShowFrameX too)\r\n         * TBR: Vortice bug with Past / Future surfaces (no support for now - only useful for deinterlace?*)\r\n         */\r\n        vpsa[0].InputSurface= frame.VPIV;",
+      "StartLine": 597,
+      "EndLine": 603
+    },
+    {
+      "Id": 56,
+      "Type": "TODO",
+      "File": "FlyleafLib\\MediaFramework\\MediaRenderer\\Renderer.VP.FL.PS.cs",
+      "Line": 45,
+      "Text": "Array)",
+      "Context": "    Texture2.Sample(Sampler, input.Texture).rg,\r\n    1.0f);\r\n\u0022;\r\n    Texture2DDescription[]          txtDesc     = new Texture2DDescription[4];              // SW Textures (TODO: Array)\r\n    ShaderResourceViewDescription[] srvDesc     = new ShaderResourceViewDescription[4];     // SW / HW SRV Desc\r\n    SubresourceData[]               subData     = new SubresourceData[1];                   // SW -\u003E HW DataPointer / RowPitch\r\n",
+      "StartLine": 42,
+      "EndLine": 48
+    },
+    {
+      "Id": 57,
+      "Type": "TODO",
+      "File": "FlyleafLib\\MediaFramework\\MediaRenderer\\Renderer.VP.FL.PS.cs",
+      "Line": 85,
+      "Text": "fix vp switch when set filters or unset*",
+      "Context": "            }\r\n        }\r\n\r\n        if (hasFLFilters) // TODO: fix vp switch when set filters or unset*\r\n        {\r\n            psId \u002B= \u0022-\u0022;\r\n            defines.Add(dFilters);",
+      "StartLine": 82,
+      "EndLine": 88
+    },
+    {
+      "Id": 58,
+      "Type": "TODO",
+      "File": "FlyleafLib\\MediaFramework\\MediaRenderer\\Renderer.VP.FL.PS.cs",
+      "Line": 480,
+      "Text": "eg. Gamma28 =\u003E color.r = pow(color.r, 2.8); and then it needs back after yuv-\u003Ergb with c = pow(c, 1.0 / 2.8);",
+      "Context": "color.g = Texture2.Sample(Sampler, input.Texture).r;\r\ncolor.b = Texture3.Sample(Sampler, input.Texture).r;\r\n\u0022;\r\n            // TODO: eg. Gamma28 =\u003E color.r = pow(color.r, 2.8); and then it needs back after yuv-\u003Ergb with c = pow(c, 1.0 / 2.8);\r\n\r\n            if (scfg.PixelPlanes == 4)\r\n            {",
+      "StartLine": 477,
+      "EndLine": 483
+    },
+    {
+      "Id": 59,
+      "Type": "TODO",
+      "File": "FlyleafLib\\MediaFramework\\MediaRenderer\\Renderer.VP.FL.PS.cs",
+      "Line": 620,
+      "Text": "Should transfer it to pixel shader",
+      "Context": "                shader = @$\u0022\r\ncolor = float4(Texture1.Sample(Sampler, input.Texture).{offsets}, 1.0f);\r\n\u0022;\r\n            // TODO: Should transfer it to pixel shader\r\n            if (scfg.ColorRange == ColorRange.Limited)\r\n            {   // RGBLimitedToFull\r\n                psId \u002B= \u0022k\u0022;",
+      "StartLine": 617,
+      "EndLine": 623
+    },
+    {
+      "Id": 60,
+      "Type": "TODO",
+      "File": "FlyleafLib\\MediaFramework\\MediaRenderer\\Renderer.VP.FL.PS.cs",
+      "Line": 656,
+      "Text": "Should transfer it to pixel shader",
+      "Context": "                shader = @\u0022\r\ncolor = float4(Texture1.Sample(Sampler, input.Texture).bgr, 1.0f);\r\n\u0022;\r\n            // TODO: Should transfer it to pixel shader\r\n            if (scfg.ColorRange == ColorRange.Limited)\r\n            {   // RGBLimitedToFull\r\n                psId \u002B= \u0022k\u0022;",
+      "StartLine": 653,
+      "EndLine": 659
+    },
+    {
+      "Id": 61,
+      "Type": "TODO",
+      "File": "FlyleafLib\\MediaFramework\\MediaRenderer\\Renderer.VP.FL.PS.cs",
+      "Line": 694,
+      "Text": "",
+      "Context": "\u0022;\r\n            }\r\n\r\n            /* TODO:\r\n                * Using pow for scale/normalize is not accurate (when maxBits != scfg.PixelComp0Depth)\r\n                * Mainly affects gbrp10 (should prefer Texture2D\u003Cfloat\u003E for more accurate and better performance)\r\n                */",
+      "StartLine": 691,
+      "EndLine": 697
+    },
+    {
+      "Id": 62,
+      "Type": "TODO",
+      "File": "FlyleafLib\\MediaFramework\\MediaRenderer\\Renderer.VP.FL.PS.cs",
+      "Line": 725,
+      "Text": "Should transfer it to pixel shader",
+      "Context": "\u0022;\r\n            }\r\n\r\n            // TODO: Should transfer it to pixel shader\r\n            if (scfg.ColorRange == ColorRange.Limited)\r\n            {   // RGBLimitedToFull\r\n                psId \u002B= \u0022k\u0022;",
+      "StartLine": 722,
+      "EndLine": 728
+    },
+    {
+      "Id": 63,
+      "Type": "TODO",
+      "File": "FlyleafLib\\MediaFramework\\MediaRenderer\\Renderer.VP.FL.PS.cs",
+      "Line": 773,
+      "Text": "Should transfer it to pixel shader",
+      "Context": "\u0022;\r\n        }\r\n\r\n        // TODO: Should transfer it to pixel shader\r\n        if (scfg.ColorRange == ColorRange.Limited)\r\n        {   // RGBLimitedToFull\r\n            psId \u002B= \u0022k\u0022;",
+      "StartLine": 770,
+      "EndLine": 776
+    },
+    {
+      "Id": 64,
+      "Type": "TODO",
+      "File": "FlyleafLib\\MediaFramework\\MediaStream\\ExternalSubtitlesStream.cs",
+      "Line": 9,
+      "Text": "Add confidence rating (maybe result is for other movie/episode) | Add Weight calculated based on rating/downloaded/confidence (and lang?) which can be used from suggesters",
+      "Context": "    public bool     Downloaded      { get; set; }\r\n    public Language Language        { get; set; } = Language.Unknown;\r\n    public float    Rating          { get; set; } // 1.0-10.0 (0: not set)\r\n    // TODO: Add confidence rating (maybe result is for other movie/episode) | Add Weight calculated based on rating/downloaded/confidence (and lang?) which can be used from suggesters\r\n    public string   Title           { get; set; }\r\n}",
+      "StartLine": 6,
+      "EndLine": 11
+    },
+    {
+      "Id": 65,
+      "Type": "TODO",
+      "File": "FlyleafLib\\MediaFramework\\MediaStream\\VideoStream.cs",
+      "Line": 11,
+      "Text": "",
+      "Context": "\r\npublic unsafe class VideoStream : StreamBase\r\n{\r\n    /* TODO\r\n     * Color Primaries (not really required?)\r\n     * Chroma Location (when we add support in renderer)\r\n     */",
+      "StartLine": 8,
+      "EndLine": 14
+    }
+  ]
+}

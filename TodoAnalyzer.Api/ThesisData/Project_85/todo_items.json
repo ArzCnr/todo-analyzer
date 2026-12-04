@@ -1,0 +1,175 @@
+{
+  "Project": "Flangvik/TeamFiltration",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "TeamFiltration\\TeamFiltration\\Handlers\\GraphHandler.cs",
+      "Line": 60,
+      "Text": "Implement paging for the grap ms API",
+      "Context": "\t\tpublic async Task\u003CGetMembers\u003E GetGroupMembersMsGraph(string groupId)\r\n\t\t{\r\n\r\n\t\t\t//TODO: Implement paging for the grap ms API\r\n\t\t\tvar getGroupMemReq = await _graphClient.PollyGetAsync($\u0022https://graph.microsoft.com/v1.0/groups/{groupId}/members\u0022);\r\n\t\t\tvar getGroupMemResp = await getGroupMemReq.Content.ReadAsStringAsync();\r\n\t\t\tvar getGroupMemDataResp = JsonConvert.DeserializeObject\u003CGetMembers\u003E(getGroupMemResp);",
+      "StartLine": 57,
+      "EndLine": 63
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "TeamFiltration\\TeamFiltration\\Handlers\\GraphHandler.cs",
+      "Line": 69,
+      "Text": "Implement paging for the grap ms API",
+      "Context": "\t\t}\r\n\t\tpublic async Task\u003CDomainIdResp\u003E GetDomainMsGraph(string domainId)\r\n\t\t{\r\n\t\t\t//TODO: Implement paging for the grap ms API\r\n\t\t\tvar GetDomainsMsGraphReq = await _graphClient.PollyGetAsync(\u0022https://graph.microsoft.com/v1.0/domains/\u0022 \u002B domainId);\r\n\t\t\tvar GetDomainsMsGraphResp = await GetDomainsMsGraphReq.Content.ReadAsStringAsync();\r\n\t\t\tvar GetDomainsMsGraphDataResp = JsonConvert.DeserializeObject\u003CDomainIdResp\u003E(GetDomainsMsGraphResp);",
+      "StartLine": 66,
+      "EndLine": 72
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "TeamFiltration\\TeamFiltration\\Handlers\\MSOLHandler.cs",
+      "Line": 540,
+      "Text": "We need to find a way way way better way of doing this",
+      "Context": "        public async Task\u003C(BearerTokenResp bearerToken, BearerTokenErrorResp bearerTokenError)\u003E CookieGetAccessToken(string tenantId, string username,\r\n            string cookieData, string baseUrl = \u0022https://login.microsoftonline.com\u0022, string targetResource = \u0022https://legitcorpnet-my.sharepoint.com\u0022, string clientId = \u00225e3ce6c0-2b1f-4285-8d4b-75ee78787346\u0022, bool checkCache = true)\r\n        {\r\n            //TODO: We need to find a way way way better way of doing this\r\n            var proxy = new WebProxy\r\n            {\r\n                Address = new Uri(_globalProperties.TeamFiltrationConfig.proxyEndpoint),",
+      "StartLine": 537,
+      "EndLine": 543
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "TeamFiltration\\TeamFiltration\\Handlers\\MSOLHandler.cs",
+      "Line": 801,
+      "Text": "Instead of removing, maybe mark as revoked? We might wanna keep for later",
+      "Context": "                    //Check if the token has been revoked / invalid grant\r\n                    if (attempDecode.error.Equals(\u0022invalid_grant\u0022))\r\n                        //If revoked, we have no need for it, remove it\r\n                        //TODO: Instead of removing, maybe mark as revoked? We might wanna keep for later\r\n                        if (_databaseHandler.DeleteToken(foundRefreshCache))\r\n                        {\r\n                            _databaseHandler.WriteLog(new Log(\u0022EXFIL\u0022, $\u0022Removing revoked token for resource {foundRefreshCache.ResourceUri}\u0022, \u0022\u0022) { }, true);",
+      "StartLine": 798,
+      "EndLine": 804
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "TeamFiltration\\TeamFiltration\\Handlers\\OneDriveHandler.cs",
+      "Line": 65,
+      "Text": "Add a WAY less shitty way of doing this",
+      "Context": "                _oneDrive.AuthenticateUsingRefreshToken(getBearToken.refresh_token).GetAwaiter().GetResult();\r\n            }\r\n\r\n            //TODO: Add a WAY less shitty way of doing this\r\n\r\n\r\n            _oneDriveClient = new HttpClient();",
+      "StartLine": 62,
+      "EndLine": 68
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "TeamFiltration\\TeamFiltration\\Helpers\\Generic.cs",
+      "Line": 620,
+      "Text": "Compare with a proper reponse and make sure it looks OK",
+      "Context": "\r\n            return new PulledTokens()\r\n            {\r\n                //TODO: Compare with a proper reponse and make sure it looks OK\r\n                //Also error handle please\r\n                DateTime = jwtToken.ValidFrom,\r\n",
+      "StartLine": 617,
+      "EndLine": 623
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "TeamFiltration\\TeamFiltration\\Modules\\Enumerate.cs",
+      "Line": 70,
+      "Text": "Should probably make it so that it does not re-enum invalid accounts",
+      "Context": "\t\t\ttry\r\n\t\t\t{\r\n\r\n\t\t\t\t//TODO: Should probably make it so that it does not re-enum invalid accounts\r\n\t\t\t\tvar validUser = await teamsHandler.EnumUser(username, enumUserUrl);\r\n\r\n",
+      "StartLine": 67,
+      "EndLine": 73
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "TeamFiltration\\TeamFiltration\\Modules\\Exfiltrate.cs",
+      "Line": 149,
+      "Text": "Make an actual check for the access we need to better identify a access token that makes sense for us",
+      "Context": "\t\t\t\t\t\tif (validAccessTokenTokens.Count() \u003E 0)\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t//get the token with the most permissions\r\n\t\t\t\t\t\t\t//TODO: Make an actual check for the access we need to better identify a access token that makes sense for us\r\n\t\t\t\t\t\t\tvar mostPermissionsAccessToken = validAccessTokenTokens.OrderByDescending(x =\u003E ((BearerTokenResp)x).scope.Length).FirstOrDefault();\r\n\r\n\t\t\t\t\t\t\t//Pick the first one",
+      "StartLine": 146,
+      "EndLine": 152
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "TeamFiltration\\TeamFiltration\\Modules\\Exfiltrate.cs",
+      "Line": 220,
+      "Text": "Instead of removing, maybe mark as revoked? We might wanna keep for later",
+      "Context": "\t\t\t\t\t\t\tif (crossRefresh.bearerTokenError.error.Equals(\u0022invalid_grant\u0022))\r\n\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\t//If revoked, we have no need for it, remove it\r\n\t\t\t\t\t\t\t\t//TODO: Instead of removing, maybe mark as revoked? We might wanna keep for later\r\n\t\t\t\t\t\t\t\taccObject.ResponseData = \u0022\u0022;\r\n\t\t\t\t\t\t\t\tif (_databaseHandler.UpdateAccount(accObject))\r\n\t\t\t\t\t\t\t\t\t_databaseHandler.WriteLog(new Log(\u0022EXFIL\u0022, $\u0022Updated user account token for resource {accObject.Username}\u0022, \u0022\u0022) { }, true);",
+      "StartLine": 217,
+      "EndLine": 223
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "TeamFiltration\\TeamFiltration\\Modules\\Exfiltrate.cs",
+      "Line": 264,
+      "Text": "Do we need to check if this has been ran before?",
+      "Context": "\t\t\t\t//If we get to this point we need to enum CDA\r\n\t\t\t\tif (accObject.ConditionalAccess || forceCDAEnum)\r\n\t\t\t\t{\r\n\t\t\t\t\t//TODO:Do we need to check if this has been ran before?\r\n\r\n\t\t\t\t\t//Conditonal Access, let\u0027s enum\r\n\t\t\t\t\t_databaseHandler.WriteLog(new Log(\u0022EXFIL\u0022, $\u0022Attemping to enumerate potential conditional access policy \u0022, \u0022\u0022) { }, true);",
+      "StartLine": 261,
+      "EndLine": 267
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "TeamFiltration\\TeamFiltration\\Modules\\Exfiltrate.cs",
+      "Line": 501,
+      "Text": "Create dummy user to be added into the validUsers database so we can pick up these at an later stage",
+      "Context": "\r\n\r\n\r\n\t\t\t\t//TODO: Create dummy user to be added into the validUsers database so we can pick up these at an later stage\r\n\t\t\t\t//Tokens are now in Database, let\u0027s pick each for each username\r\n\t\t\t\tforeach (var foundToken in tokenDict.Distinct())\r\n\t\t\t\t{",
+      "StartLine": 498,
+      "EndLine": 504
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "TeamFiltration\\TeamFiltration\\Modules\\Exfiltrate.cs",
+      "Line": 710,
+      "Text": "UNLESS we want to increase our permission for the resource??",
+      "Context": "\t\t\tforeach (var clientId in clientIdList)\r\n\t\t\t{\r\n\t\t\t\t//If we already have a token for this resource, there is no need to request another one\r\n\t\t\t\t//TODO: UNLESS we want to increase our permission for the resource??\r\n\r\n\t\t\t\t//Let it be known that we have access!\r\n\t\t\t\t//_databaseHandler.WriteLog(new Log(\u0022EXFIL\u0022, $\u0022 URI: { officeResourceList[i] } APP: {clientId.application} PLATFORM: {userAgent.platform} =\u003E CAN ACCESS\u0022, \u0022[US]\u0022) { }, true);",
+      "StartLine": 707,
+      "EndLine": 713
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "TeamFiltration\\TeamFiltration\\Modules\\Exfiltrate.cs",
+      "Line": 781,
+      "Text": "UNLESS we want to increase our permission for the resource??",
+      "Context": "\t\t\t\t\t{\r\n\r\n\t\t\t\t\t\t//If we already have a token for this resource, there is no need to request another one\r\n\t\t\t\t\t\t//TODO: UNLESS we want to increase our permission for the resource??\r\n\t\t\t\t\t\tif (_databaseHandler.QueryToken(username, officeResourceList[i]).Count() \u003E 0)\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t//Skip unless we are at last resource",
+      "StartLine": 778,
+      "EndLine": 784
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "TeamFiltration\\TeamFiltration\\Modules\\Exfiltrate.cs",
+      "Line": 1110,
+      "Text": "Make sure we do not add tokens that are already in the database, and that the tokens we add are infact valid!",
+      "Context": "\t\t\tJwtSecurityTokenHandler jwsSecurityHandler = new JwtSecurityTokenHandler();\r\n\r\n\t\t\t//Look for accessTokens inside cookie objects and add them to the database!\r\n\t\t\t//TODO: Make sure we do not add tokens that are already in the database, and that the tokens we add are infact valid!\r\n\r\n\t\t\tforeach (var possibleToken in cookieObjects)\r\n\t\t\t{",
+      "StartLine": 1107,
+      "EndLine": 1113
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "TeamFiltration\\TeamFiltration\\Modules\\Exfiltrate.cs",
+      "Line": 1173,
+      "Text": "Create dummy user to be added into the validUsers database so we can pick these at an later stage",
+      "Context": "\t\t\t\tEnvironment.Exit(0);\r\n\t\t\t}\r\n\r\n\t\t\t//TODO: Create dummy user to be added into the validUsers database so we can pick these at an later stage\r\n\t\t\t//Get the team\u0027s access token\r\n\t\t\tBearerTokenResp teamsToken = new BearerTokenResp() { };\r\n\t\t\ttry",
+      "StartLine": 1170,
+      "EndLine": 1176
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "TeamFiltration\\TeamFiltration\\Modules\\Exfiltrate.cs",
+      "Line": 1184,
+      "Text": "That failed, check if we have it cached",
+      "Context": "\t\t\t}\r\n\t\t\tcatch (Exception ex)\r\n\t\t\t{\r\n\t\t\t\t//TODO: That failed, check if we have it cached\r\n\t\t\t}\r\n\t\t\tTeamsHandler teamsHandler = new TeamsHandler(teamsToken, _globalProperties);\r\n",
+      "StartLine": 1181,
+      "EndLine": 1187
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "TeamFiltration\\TeamFiltration\\Modules\\Exfiltrate.cs",
+      "Line": 1439,
+      "Text": "Add error handling for this",
+      "Context": "\t\t\t\t\t\t\t\t\t\t\t\tvar httpReq = new HttpRequestMessage(HttpMethod.Get, url);\r\n\t\t\t\t\t\t\t\t\t\t\t\thttpReq.Headers.Add(\u0022User-Agent\u0022, _globalProperties.TeamFiltrationConfig.UserAgent);\r\n\r\n\t\t\t\t\t\t\t\t\t\t\t\t//TODO: Add error handling for this\r\n\t\t\t\t\t\t\t\t\t\t\t\tif (Helpers.Generic.getTokenResource(sharePointToken.access_token).Host == new Uri(fileObject.baseUrl).Host)\r\n\t\t\t\t\t\t\t\t\t\t\t\t\thttpReq.Headers.Add(\u0022Authorization\u0022, $\u0022Bearer {sharePointToken.access_token}\u0022);\r\n\t\t\t\t\t\t\t\t\t\t\t\telse",
+      "StartLine": 1436,
+      "EndLine": 1442
+    }
+  ]
+}

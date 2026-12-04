@@ -1,0 +1,135 @@
+{
+  "Project": "firebase/quickstart-unity",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "firestore\\testapp\\Assets\\Tests\\FirestoreInstanceTests.cs",
+      "Line": 72,
+      "Text": "(b/183603381): Add a test to verify WaitForPendingWritesAsync task fails in user change.",
+      "Context": "      yield return AwaitSuccess(pendingWrites2);\r\n    }\r\n\r\n    // TODO(b/183603381): Add a test to verify WaitForPendingWritesAsync task fails in user change.\r\n    // It requires to create underlying firestore instance with\r\n    // a MockCredentialProvider first.\r\n",
+      "StartLine": 69,
+      "EndLine": 75
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "firestore\\testapp\\Assets\\Tests\\FirestoreInstanceTests.cs",
+      "Line": 94,
+      "Text": "(b/149105903) Uncomment this line when a C# exception can be thrown here.",
+      "Context": "      registration.Stop();\r\n      registration.Stop();\r\n\r\n      // TODO(b/149105903) Uncomment this line when a C# exception can be thrown here.\r\n      // Assert.Throws\u003CNullReferenceException\u003E(() =\u003E db1.DisableNetworkAsync());\r\n\r\n      // Create a new functional instance.",
+      "StartLine": 91,
+      "EndLine": 97
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "firestore\\testapp\\Assets\\Tests\\FirestoreInstanceTests.cs",
+      "Line": 104,
+      "Text": "(b/183604785): App.Dispose really should leads to Firestore terminated, a NRE here is",
+      "Context": "      yield return AwaitSuccess(db2.EnableNetworkAsync());\r\n\r\n      app.Dispose();\r\n      // TODO(b/183604785): App.Dispose really should leads to Firestore terminated, a NRE here is\r\n      // not ideal, but serves the purpose for now. Ideally, it should throw an exception\r\n      // telling user it is terminated.\r\n      Assert.Throws\u003CNullReferenceException\u003E(() =\u003E db2.DisableNetworkAsync());",
+      "StartLine": 101,
+      "EndLine": 107
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "firestore\\testapp\\Assets\\Tests\\FirestoreIntegrationTests.cs",
+      "Line": 64,
+      "Text": "(b/181775697): Add other types here too.",
+      "Context": "                                                           { \u0022nested-list\u0022,\r\n                                                             new List\u003Cobject\u003E { \u0022a\u0022, \u0022b\u0022, \u0022c\u0022 } },\r\n                                                         } } } }\r\n        // TODO(b/181775697): Add other types here too.\r\n      };\r\n    }\r\n  }",
+      "StartLine": 61,
+      "EndLine": 67
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "firestore\\testapp\\Assets\\Tests\\QueryAndListenerTests.cs",
+      "Line": 743,
+      "Text": "(b/149105903): Uncomment this line when exception can be raised from SWIG and below.",
+      "Context": "    [UnityTest]\r\n    public IEnumerator LimitToLastWithMirrorQuery_ShouldWork() {\r\n      var collection = TestCollection();\r\n      // TODO(b/149105903): Uncomment this line when exception can be raised from SWIG and below.\r\n      // Assert.Throws(typeof(InvalidOperationException), () =\u003E\r\n      // Await(c.LimitToLast(2).GetSnapshotAsync())\r\n",
+      "StartLine": 740,
+      "EndLine": 746
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "firestore\\testapp\\Assets\\Tests\\SerializationTestData.cs",
+      "Line": 240,
+      "Text": "(b/173894435): there should be a way to specify if it is serialization or",
+      "Context": "    public static IEnumerable\u003CTestCase\u003E UnsupportedReadToInputTypesTestData() {\r\n      return new List\u003CTestCase\u003E {\r\n        // IEnumerable values cannot be assigned from a List.\r\n        // TODO(b/173894435): there should be a way to specify if it is serialization or\r\n        // deserialization failure.\r\n        { new TestCase(Enumerable.Range(3, 2).Select(i =\u003E (long)i),\r\n                       Enumerable.Range(3, 2).Select(i =\u003E (long)i)) },",
+      "StartLine": 237,
+      "EndLine": 243
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "firestore\\testapp\\Assets\\Tests\\TransactionAndBatchTests.cs",
+      "Line": 156,
+      "Text": "(183714287): Why below makes txnTask succeed?",
+      "Context": "        TaskCompletionSource\u003Cobject\u003E tcs = new TaskCompletionSource\u003Cobject\u003E();\r\n        tcs.SetException(new InvalidOperationException(\u0022Failed Task\u0022));\r\n        return tcs.Task;\r\n        // TODO(183714287): Why below makes txnTask succeed?\r\n        // return Task.FromException(new InvalidOperationException(\u0022Failed Task\u0022));\r\n      });\r\n      yield return AwaitCompletion(txnTask);",
+      "StartLine": 153,
+      "EndLine": 159
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "firestore\\testapp\\Assets\\Firebase\\Sample\\Firestore\\SerializationTestData.cs",
+      "Line": 266,
+      "Text": "(b/173894435): there should be a way to specify if it is serialization or",
+      "Context": "                       TestCase.TestOutcome.Unsupported) },\r\n\r\n        // IEnumerable values cannot be assigned from a List.\r\n        // TODO(b/173894435): there should be a way to specify if it is serialization or\r\n        // deserialization failure.\r\n        { new TestCase(Enumerable.Range(3, 2).Select(i =\u003E (long)i),\r\n                       Enumerable.Range(3, 2).Select(i =\u003E (long)i),",
+      "StartLine": 263,
+      "EndLine": 269
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "firestore\\testapp\\Assets\\Firebase\\Sample\\Firestore\\UIHandler.cs",
+      "Line": 163,
+      "Text": "(rgowman): Enable logging here... once the plumbing is setup to",
+      "Context": "    }\r\n\r\n    protected virtual void InitializeFirebase() {\r\n      // TODO(rgowman): Enable logging here... once the plumbing is setup to\r\n      // make this possible.\r\n      UIEnabled = true;\r\n      isFirebaseInitialized = true;",
+      "StartLine": 160,
+      "EndLine": 166
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "firestore\\testapp\\Assets\\Firebase\\Sample\\Firestore\\UIHandler.cs",
+      "Line": 623,
+      "Text": "(rgowman): allow these values to be set by the user via the UI.",
+      "Context": "        GUILayout.BeginVertical();\r\n\r\n        if (Button(\u0022WriteDoc\u0022, !operationInProgress)) {\r\n          // TODO(rgowman): allow these values to be set by the user via the UI.\r\n          var data = new Dictionary\u003Cstring, object\u003E{\r\n            {\u0022f1\u0022, \u0022v1\u0022},\r\n            {\u0022f2\u0022, 2},",
+      "StartLine": 620,
+      "EndLine": 626
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "firestore\\testapp\\Assets\\Firebase\\Sample\\Firestore\\UIHandler.cs",
+      "Line": 628,
+      "Text": "(rgowman): Add other types here too.",
+      "Context": "            {\u0022f1\u0022, \u0022v1\u0022},\r\n            {\u0022f2\u0022, 2},\r\n            {\u0022f3\u0022, true},\r\n            // TODO(rgowman): Add other types here too.\r\n          };\r\n          StartCoroutine(WriteDoc(GetDocumentReference(), data));\r\n        }",
+      "StartLine": 625,
+      "EndLine": 631
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "firestore\\testapp\\Assets\\Firebase\\Sample\\Firestore\\UIHandler.cs",
+      "Line": 634,
+      "Text": "(rgowman): allow these values to be set by the user via the UI.",
+      "Context": "        }\r\n\r\n        if (Button(\u0022UpdateDoc\u0022, !operationInProgress)) {\r\n          // TODO(rgowman): allow these values to be set by the user via the UI.\r\n          var data = new Dictionary\u003Cstring, object\u003E{\r\n            {\u0022f1\u0022, \u0022v1b\u0022},\r\n            {\u0022f4\u0022, \u0022v4\u0022},",
+      "StartLine": 631,
+      "EndLine": 637
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "firestore\\testapp\\Assets\\Firebase\\Sample\\Firestore\\UIHandler.cs",
+      "Line": 638,
+      "Text": "(rgowman): Add other types here too.",
+      "Context": "          var data = new Dictionary\u003Cstring, object\u003E{\r\n            {\u0022f1\u0022, \u0022v1b\u0022},\r\n            {\u0022f4\u0022, \u0022v4\u0022},\r\n            // TODO(rgowman): Add other types here too.\r\n          };\r\n          StartCoroutine(UpdateDoc(GetDocumentReference(), data));\r\n        }",
+      "StartLine": 635,
+      "EndLine": 641
+    }
+  ]
+}

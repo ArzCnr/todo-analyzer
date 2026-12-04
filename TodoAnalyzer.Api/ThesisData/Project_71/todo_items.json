@@ -1,0 +1,105 @@
+{
+  "Project": "KirillOsenkov/MSBuildStructuredLog",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "src\\StructuredLogger\\AssemblyLoadBuildEventArgs2.cs",
+      "Line": 8,
+      "Text": "remove whole file once AssemblyLoadBuildEventArgs are imported via Microsoft.Build.Framework package",
+      "Context": "using Microsoft.Build.Framework;\r\nusing Microsoft.Build.Shared;\r\n\r\n// TODO: remove whole file once AssemblyLoadBuildEventArgs are imported via Microsoft.Build.Framework package\r\n\r\nnamespace Microsoft.Build.Framework\r\n{",
+      "StartLine": 5,
+      "EndLine": 11
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "src\\StructuredLogger\\ConditionNode.cs",
+      "Line": 315,
+      "Text": "handle mixing AND and OR.",
+      "Context": "                                // Create a new sister node\r\n                                if (currentGroup.Operator != ConditionOperator.None \u0026\u0026 currentGroup.Operator != op)\r\n                                {\r\n                                    // TODO: handle mixing AND and OR.\r\n                                }\r\n\r\n                                currentGroup.Operator = op;",
+      "StartLine": 312,
+      "EndLine": 318
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "src\\StructuredLogger.Utils\\BinlogRedactor.cs",
+      "Line": 132,
+      "Text": "error handling",
+      "Context": "            originalEventsSource.Replay(inputStream, CancellationToken.None);\r\n            outputBinlog.Shutdown();\r\n\r\n            // TODO: error handling\r\n\r\n            if (Progress != null)\r\n            {",
+      "StartLine": 129,
+      "EndLine": 135
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "src\\StructuredLogViewer.Core\\SettingsService.cs",
+      "Line": 20,
+      "Text": "protect access to these with a Mutex",
+      "Context": "    {\r\n        private const int maxCount = 10;\r\n\r\n        // TODO: protect access to these with a Mutex\r\n        private static readonly string recentLogsFilePath = Path.Combine(GetRootPath(), \u0022RecentLogs.txt\u0022);\r\n        private static readonly string recentProjectsFilePath = Path.Combine(GetRootPath(), \u0022RecentProjects.txt\u0022);\r\n        private static readonly string recentMSBuildLocationsFilePath = Path.Combine(GetRootPath(), \u0022RecentMSBuildLocations.txt\u0022);",
+      "StartLine": 17,
+      "EndLine": 23
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "src\\StructuredLogger\\BinaryLogger\\BinaryLogger.cs",
+      "Line": 350,
+      "Text": "think about queuing to avoid contention",
+      "Context": "        {\r\n            if (stream != null)\r\n            {\r\n                // TODO: think about queuing to avoid contention\r\n                lock (eventArgsWriter)\r\n                {\r\n                    eventArgsWriter.Write(e);",
+      "StartLine": 347,
+      "EndLine": 353
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "src\\StructuredLogger\\SourceFiles\\PreprocessedFileManager.cs",
+      "Line": 134,
+      "Text": "improve this when https://github.com/dotnet/msbuild/issues/4926 is fixed.",
+      "Context": "                // we want to have a \u0022default\u0022 import map for each project, without specifying an evaluation id\r\n                // this is when we click on a project and want to preprocess (we currently don\u0027t know which\r\n                // evaluation id is associated with this project).\r\n                // TODO: improve this when https://github.com/dotnet/msbuild/issues/4926 is fixed.\r\n                importMapsPerEvaluation[projectFilePath] = importMap;\r\n            }\r\n",
+      "StartLine": 131,
+      "EndLine": 137
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "src\\StructuredLogViewer\\Controls\\BuildControl.xaml.cs",
+      "Line": 3074,
+      "Text": "https://github.com/KirillOsenkov/MSBuildStructuredLog/issues/392",
+      "Context": "                        ProjectEvaluation evaluation = null;\r\n                        if (hasSourceFile is TreeNode node)\r\n                        {\r\n                            // TODO: https://github.com/KirillOsenkov/MSBuildStructuredLog/issues/392\r\n                            evaluation = node.GetNearestParentOrSelf\u003CProjectEvaluation\u003E();\r\n\r\n                            if (evaluation == null \u0026\u0026 node is Project project)",
+      "StartLine": 3071,
+      "EndLine": 3077
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "src\\StructuredLogViewer\\Controls\\TracingControl.xaml.cs",
+      "Line": 91,
+      "Text": "Optimize later to avoid a linear search.",
+      "Context": "\r\n            public bool TryGetTextBlockAtPosition(Point mousePos, out TextField resultText, out Point resultPoint)\r\n            {\r\n                // TODO: Optimize later to avoid a linear search.\r\n                resultPoint = PointZero;\r\n                resultText = null;\r\n",
+      "StartLine": 88,
+      "EndLine": 94
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "src\\StructuredLogViewer.Avalonia\\Controls\\BuildControl.xaml.cs",
+      "Line": 2912,
+      "Text": "https://github.com/KirillOsenkov/MSBuildStructuredLog/issues/392",
+      "Context": "                        ProjectEvaluation evaluation = null;\r\n                        if (hasSourceFile is TreeNode node)\r\n                        {\r\n                            // TODO: https://github.com/KirillOsenkov/MSBuildStructuredLog/issues/392\r\n                            evaluation = node.GetNearestParentOrSelf\u003CProjectEvaluation\u003E();\r\n\r\n                            if (evaluation == null \u0026\u0026 node is Project project)",
+      "StartLine": 2909,
+      "EndLine": 2915
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "src\\StructuredLogViewer.Avalonia\\Controls\\ImportLinkHighlighter.cs",
+      "Line": 141,
+      "Text": "Do this properly when the following issue is fixed: https://github.com/AvaloniaUI/AvaloniaEdit/issues/133",
+      "Context": "            {\r\n                base.OnQueryCursor(e);\r\n\r\n                // TODO Do this properly when the following issue is fixed: https://github.com/AvaloniaUI/AvaloniaEdit/issues/133\r\n\r\n                if (!e.Handled \u0026\u0026 (e.KeyModifiers \u0026 KeyModifiers.Control) != 0 \u0026\u0026 ReferenceEquals(e.Source, generator.TextView))\r\n                {",
+      "StartLine": 138,
+      "EndLine": 144
+    }
+  ]
+}

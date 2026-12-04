@@ -1,0 +1,3345 @@
+{
+  "Project": "empira/PDFsharp",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\shared\\src\\PdfSharp.OpenType\\OpenTypeFontFace-Helper.cs",
+      "Line": 45,
+      "Text": "NYI",
+      "Context": "            otgm.BottomSideBearing = bottomSideBearing = 0; //os2.sTypoDescender;\r\n            otgm.DistancesFromHorizontalBaselineToBlackBoxBottom = 0;  //os2.sTypoDescender;\r\n\r\n            // TODO NYI\r\n            otgm.VerticalOrigin = 0;\r\n\r\n            otgm.DrawBounds = new(header.xMin, header.yMin,",
+      "StartLine": 42,
+      "EndLine": 48
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\shared\\src\\PdfSharp.OpenType\\OpenTypeFontFace.cs",
+      "Line": 11,
+      "Text": "review",
+      "Context": "using PdfSharp.Logging;\r\nusing Fixed = System.Int32;\r\n\r\n// v7.0 TODO review\r\n\r\n#pragma warning disable 0649\r\n",
+      "StartLine": 8,
+      "EndLine": 14
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\shared\\src\\PdfSharp.OpenType\\OpenTypeFontFaceCache.cs",
+      "Line": 133,
+      "Text": "Replace by FontFaceCache.",
+      "Context": "\r\n            /// \u003Csummary\u003E\r\n            /// Maps font descriptor key to OpenTypeFontDescriptor.\r\n            /// TODO: Replace by FontFaceCache.\r\n            /// \u003C/summary\u003E\r\n            public readonly ConcurrentDictionary\u003Cstring, OpenTypeFontDescriptor\u003E FontDescriptorCache = [];\r\n        }",
+      "StartLine": 130,
+      "EndLine": 136
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\shared\\src\\PdfSharp.OpenType\\OpenTypeFontFamily.cs",
+      "Line": 9,
+      "Text": "review",
+      "Context": "using System.Collections.Concurrent;\r\nusing System.Collections.ObjectModel;\r\n\r\n// v7.0 TODO review\r\n\r\nnamespace PdfSharp.Internal.OpenType\r\n{",
+      "StartLine": 6,
+      "EndLine": 12
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\shared\\src\\PdfSharp.OpenType\\OpenTypeFontRegistry.cs",
+      "Line": 106,
+      "Text": "",
+      "Context": "            //}\r\n        }\r\n\r\n        // TODO\r\n        public OpenTypeGlyphTypeface RegisterGlyphTypeface(OpenTypeGlyphTypeface otGlyphTypeface,\r\n            bool isBoldSimulated, bool isItalicSimulated)\r\n        {",
+      "StartLine": 103,
+      "EndLine": 109
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\shared\\src\\PdfSharp.OpenType\\OpenTypeFontSource.cs",
+      "Line": 8,
+      "Text": "review",
+      "Context": "\r\nusing System.Globalization;\r\n\r\n// v7.0 TODO review\r\n\r\nnamespace PdfSharp.Internal.OpenType\r\n{",
+      "StartLine": 5,
+      "EndLine": 11
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\shared\\src\\PdfSharp.OpenType\\OpenTypeFontSource.cs",
+      "Line": 103,
+      "Text": "EXTENSIONS",
+      "Context": "\r\n        public OpenTypeFontFace GetOTFontFace(int index)\r\n        {\r\n#if NET8_0_OR_GREATER // TODO EXTENSIONS    \r\n            ArgumentOutOfRangeException.ThrowIfGreaterThanOrEqual(index, NumberOfFontFaces, nameof(index));\r\n#endif\r\n",
+      "StartLine": 100,
+      "EndLine": 106
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\shared\\src\\PdfSharp.OpenType\\OpenTypeFontSourceCache.cs",
+      "Line": 11,
+      "Text": "review",
+      "Context": "\r\n// Re-Sharper disable RedundantNameQualifier\r\n\r\n// v7.0 TODO review\r\n\r\nnamespace PdfSharp.Internal.OpenType\r\n{",
+      "StartLine": 8,
+      "EndLine": 14
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\MigraDoc\\src\\MigraDoc.DocumentObjectModel\\DocumentObjectModel\\Unit.cs",
+      "Line": 447,
+      "Text": "Remove, but this is a breaking change.",
+      "Context": "            value = value.Trim();\r\n\r\n            // For Germans\u2026\r\n            value = value.Replace(\u0027,\u0027, \u0027.\u0027);  // TODO: Remove, but this is a breaking change.\r\n\r\n            int count = value.Length;\r\n            int valLen = 0;",
+      "StartLine": 444,
+      "EndLine": 450
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\MigraDoc\\src\\MigraDoc.Rendering\\Rendering\\DocumentRenderer.cs",
+      "Line": 307,
+      "Text": "Breaking change, is now \u0027DateTimeOffset?\u0027.",
+      "Context": "        /// \u003Csummary\u003E\r\n        /// Gets or sets the print date, i.e. the rendering date.\r\n        /// \u003C/summary\u003E\r\n        public DateTimeOffset? PrintDate { get; set; } = null;  // TODO: Breaking change, is now \u0027DateTimeOffset?\u0027.\r\n\r\n        internal PredefinedFontsAndChars FontsAndChars =\u003E _fontsAndChars ??= new ();\r\n        PredefinedFontsAndChars? _fontsAndChars;",
+      "StartLine": 304,
+      "EndLine": 310
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\MigraDoc\\src\\MigraDoc.Rendering\\Rendering\\PdfDocumentRenderer.cs",
+      "Line": 153,
+      "Text": "Do not use this function anymore.",
+      "Context": "            {\r\n                if (item as DocumentObjectModel.EmbeddedFile is { } embeddedFile)\r\n#pragma warning disable CS0618 // Type or member is obsolete\r\n                    pdfDocument.AddEmbeddedFile(embeddedFile.Name, embeddedFile.Path);  // TODO: Do not use this function anymore.\r\n#pragma warning restore CS0618 // Type or member is obsolete\r\n                else\r\n                    NRT.ThrowOnNull\u003CDocumentObjectModel.EmbeddedFile\u003E();",
+      "StartLine": 150,
+      "EndLine": 156
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Drawing\\XGlyphTypeface.cs",
+      "Line": 30,
+      "Text": "-7.0: Use OpenTypeGlyphTypeface as implementation of XGlyphTypeface.",
+      "Context": "\r\nnamespace PdfSharp.Drawing\r\n{\r\n    // TODO-7.0: Use OpenTypeGlyphTypeface as implementation of XGlyphTypeface.\r\n\r\n    /// \u003Csummary\u003E\r\n    /// Specifies a physical font face that corresponds to a font file on the disk or in memory.",
+      "StartLine": 27,
+      "EndLine": 33
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Events\\DocumentEvents.cs",
+      "Line": 8,
+      "Text": "REMOVE",
+      "Context": "using PdfSharp.Pdf;\r\nusing PdfSharp.Pdf.Metadata;\r\n\r\n// TODO REMOVE\r\n#pragma warning disable CS1591 // TODO_DOC: Missing XML comment for publicly visible type or member\r\n\r\nnamespace PdfSharp.Events",
+      "StartLine": 5,
+      "EndLine": 11
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Events\\DocumentEvents.cs",
+      "Line": 13,
+      "Text": "",
+      "Context": "\r\nnamespace PdfSharp.Events\r\n{\r\n    /// \u003Csummary\u003E  // TODO\r\n    /// EventArgs for changes in the PdfPages of a document.\r\n    /// \u003C/summary\u003E\r\n    public class DocumentMetadataEventArgs(PdfDocument source) : PdfSharpEventArgs(source)",
+      "StartLine": 10,
+      "EndLine": 16
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Events\\DocumentEvents.cs",
+      "Line": 23,
+      "Text": "",
+      "Context": "        public required DocumentMetadataInfo Info { get; init; }\r\n    }\r\n\r\n    /// \u003Csummary\u003E  // TODO\r\n    /// \r\n    /// \u003C/summary\u003E\r\n    /// \u003Cparam name=\u0022sender\u0022\u003EThe sender of the event.\u003C/param\u003E",
+      "StartLine": 20,
+      "EndLine": 26
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Events\\DocumentEvents.cs",
+      "Line": 124,
+      "Text": "",
+      "Context": "        /// \u003C/summary\u003E\r\n        public event PageGraphicsEventHandler? PageGraphicsAction;\r\n        /// \u003Csummary\u003E\r\n        /// An event raised if something is drawn on a page\u2019s XGraphics object. TODO\r\n        /// \u003C/summary\u003E\r\n        /// \u003Cparam name=\u0022sender\u0022\u003EThe sender of the event.\u003C/param\u003E\r\n        /// \u003Cparam name=\u0022args\u0022\u003EThe PageGraphicsEventArgs of the event.\u003C/param\u003E",
+      "StartLine": 121,
+      "EndLine": 127
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Fonts\\CMapInfo.cs",
+      "Line": 102,
+      "Text": "#PSGFX Use a BitArray for collection the glyphs.",
+      "Context": "        /// \u003C/summary\u003E\r\n        public readonly Dictionary\u003Cushort, object?\u003E GlyphIndices = [];\r\n        \r\n        // TODO #PSGFX Use a BitArray for collection the glyphs.\r\n        public readonly BitArray GlyphIndicesNew;\r\n    }\r\n}",
+      "StartLine": 99,
+      "EndLine": 105
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Fonts\\FontDescriptorCache.cs",
+      "Line": 35,
+      "Text": "HACK",
+      "Context": "            string fontDescriptorKey = font.GlyphTypeface.Key;\r\n            try\r\n            {\r\n                var cache = OtGlobals.Global.OTFonts.FontDescriptorCache;  // TODO HACK\r\n                Locks.EnterFontManagement();\r\n                if (cache.TryGetValue(fontDescriptorKey, out var descriptor))\r\n                    return descriptor;",
+      "StartLine": 32,
+      "EndLine": 38
+    },
+    {
+      "Id": 19,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Forms\\PagePreview.cs",
+      "Line": 122,
+      "Text": "...\u0022), Category(\u0022Preview Properties\u0022)]",
+      "Context": "        }\r\n        BorderStyle _borderStyle = BorderStyle.Fixed3D;\r\n\r\n        //    [DefaultValue(2), Description(\u0022TODO...\u0022), Category(\u0022Preview Properties\u0022)]\r\n        //    public PageSize PageSize\r\n        //    {\r\n        //      get { return pageSize2; }",
+      "StartLine": 119,
+      "EndLine": 125
+    },
+    {
+      "Id": 20,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Forms\\PagePreview.cs",
+      "Line": 527,
+      "Text": "\u0027public Rectangle TextBox\u0027 property",
+      "Context": "                    break;\r\n\r\n                case Zoom.TextFit:\r\n                    // TODO: \u0027public Rectangle TextBox\u0027 property\r\n                    goto BestFit;\r\n                //zoomPercent = LongFromReal (25400.0 / (_cxUsedPage \u002B 0) * \r\n                //                            (rcWnd.CX () - 2 * cxScrollbar) / xdpiScreen) - 3;",
+      "StartLine": 524,
+      "EndLine": 530
+    },
+    {
+      "Id": 21,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\ArrayOrSingleItemHelper.cs",
+      "Line": 86,
+      "Text": "Breaking change. Empty enumeration instead of null item.",
+      "Context": "                    yield return value;\r\n                else\r\n                {\r\n                    // TODO: Breaking change. Empty enumeration instead of null item.\r\n                    yield break;\r\n                }\r\n            }",
+      "StartLine": 83,
+      "EndLine": 89
+    },
+    {
+      "Id": 22,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\EntryInfoAttribute.cs",
+      "Line": 42,
+      "Text": "Check String, ByteString, TextString - check if we have duplicates.",
+      "Context": "        FunctionOrName = 0x0000_0800,\r\n        Various = 0x00000_0900,\r\n        ArrayOfDictionaries = 0x00000_0A00,\r\n        NameOrByteStringOrArray = 0x0000_0B00, // #US373: TODO Check String, ByteString, TextString - check if we have duplicates.\r\n        StringOrDictionary = 0x0000_0C00,\r\n        TextStringOrStream = 0x0000_0D00,\r\n        TextStringOrTextStream = 0x0000_0E00,",
+      "StartLine": 39,
+      "EndLine": 45
+    },
+    {
+      "Id": 23,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfArray.cs",
+      "Line": 723,
+      "Text": "",
+      "Context": "\r\n            // ===== GetValue =====\r\n\r\n            /// \u003Csummary\u003E  // TODO\r\n            /// Gets the value for the specified key.\r\n            /// Unsinn: If the value does not exist, it is optionally created.\r\n            /// \u003C/summary\u003E",
+      "StartLine": 720,
+      "EndLine": 726
+    },
+    {
+      "Id": 24,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfArray.cs",
+      "Line": 879,
+      "Text": "Never throw?",
+      "Context": "                EnsureIndex(index, false);\r\n                EnsureNoCreationFlags(options);\r\n\r\n                // TODO: Never throw?\r\n                bool throwOnTypeMismatch = typeof(PdfContainer).IsAssignableFrom(typeof(T));\r\n                return GetValueInternal(index, options, typeof(T), throwOnTypeMismatch) as T;\r\n            }",
+      "StartLine": 876,
+      "EndLine": 882
+    },
+    {
+      "Id": 25,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfArray.cs",
+      "Line": 1132,
+      "Text": "",
+      "Context": "                                            DynamicallyAccessedMemberTypes.NonPublicConstructors)]\r\n                Type? valueType, bool throwOnTypeMismatch)\r\n            {\r\n#if DEBUG_ // KEEP Test in more detail and report a bug.  TODO\r\n                // TODO: Why leads \u0027var valueTest\u0027 to type \u0027PdfItem?\u0027?\r\n                var valueTest2 = this[index]; // Is of type \u0027PdfItem\u0027 not of type \u0027PdfItem?\u0027.\r\n                valueTest2 = null;  // No Warning hint.",
+      "StartLine": 1129,
+      "EndLine": 1135
+    },
+    {
+      "Id": 26,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfArray.cs",
+      "Line": 1147,
+      "Text": "Why?",
+      "Context": "#endif\r\n                Debug.Assert(options is VCF.Create or VCF.CreateIndirect is false);\r\n\r\n                // ReSharper suggested to use var, but this would make the type nullable. ???TODO: Why?\r\n                var valueTest = _elements[index]; // Is always of type PdfItem\r\n                // ReSharper disable once SuggestVarOrType_SimpleTypes because value is of type PdfItem? if I use var.\r\n                PdfItem value = _elements[index]; // Is always of type PdfItem.",
+      "StartLine": 1144,
+      "EndLine": 1150
+    },
+    {
+      "Id": 27,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfArray.cs",
+      "Line": 1169,
+      "Text": "Create US for this case and DELETE the code.",
+      "Context": "#endif\r\n                    // Case: value is an indirect object. It can only be a container.\r\n\r\n#if true_  // TODO Create US for this case and DELETE the code.\r\n                        // Check a very particular case first that can happen during\r\n                        // the timespan when the IrefTable is not completely read.\r\n                        var irefTable = OwningArray.Document?.IrefTable ?? null;",
+      "StartLine": 1166,
+      "EndLine": 1172
+    },
+    {
+      "Id": 28,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfArray.cs",
+      "Line": 1212,
+      "Text": "What if we have a reference to a non-existing object?",
+      "Context": "                    if (value == null)\r\n                    {\r\n                        // If we come here PDF file is corrupted.\r\n                        // TODO: What if we have a reference to a non-existing object?\r\n                        throw new InvalidOperationException(\u0022Indirect reference without value.\u0022);\r\n                    }\r\n",
+      "StartLine": 1209,
+      "EndLine": 1215
+    },
+    {
+      "Id": 29,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfArray.cs",
+      "Line": 1245,
+      "Text": "Test to transform twice.",
+      "Context": "                                {\r\n                                    // Case: Transform array or dictionary.\r\n\r\n                                    // TODO: Test to transform twice.\r\n\r\n                                    //Debug.Assert(cont.IsIndirect is false);\r\n                                    //Debug.Assert(cont.IsTransformed is false);",
+      "StartLine": 1242,
+      "EndLine": 1248
+    },
+    {
+      "Id": 30,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfArray.cs",
+      "Line": 1274,
+      "Text": "Should fail because it is a Reference - test this.",
+      "Context": "                                        $\u0022Indirect object of type \u0027{value.GetType().FullName}\u0027 cannot be transformed to type \u0027{type.FullName}\u0027.\u0022);\r\n                                }\r\n\r\n                                // TODO: Should fail because it is a Reference - test this.\r\n                                // TODO: Do not call if value is same.\r\n                                SetValueInternal(index, value);\r\n                            }",
+      "StartLine": 1271,
+      "EndLine": 1277
+    },
+    {
+      "Id": 31,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfArray.cs",
+      "Line": 1275,
+      "Text": "Do not call if value is same.",
+      "Context": "                                }\r\n\r\n                                // TODO: Should fail because it is a Reference - test this.\r\n                                // TODO: Do not call if value is same.\r\n                                SetValueInternal(index, value);\r\n                            }\r\n                            else",
+      "StartLine": 1272,
+      "EndLine": 1278
+    },
+    {
+      "Id": 32,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfArray.cs",
+      "Line": 1280,
+      "Text": "Should be possible to transform later.",
+      "Context": "                            }\r\n                            else\r\n                            {\r\n                                // TODO: Should be possible to transform later.\r\n                                value.SetTransformationTried();\r\n                            }\r\n                        }",
+      "StartLine": 1277,
+      "EndLine": 1283
+    },
+    {
+      "Id": 33,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfArray.cs",
+      "Line": 1337,
+      "Text": "Can transform twice?",
+      "Context": "\r\n                                    Debug.Assert(cont.IsTransformed);\r\n                                    Debug.Assert(cont.IsDead);\r\n                                    Debug.Assert(value.IsTransformed); // TODO: Can transform twice?\r\n                                    Debug.Assert(cont.ParentInfo is null);\r\n                                    Debug.Assert(((PdfDictionary)value).ParentInfo is not null);\r\n                                }",
+      "StartLine": 1334,
+      "EndLine": 1340
+    },
+    {
+      "Id": 34,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfArray.cs",
+      "Line": 1351,
+      "Text": "Should be possible to transform later.",
+      "Context": "                            }\r\n                            else\r\n                            {\r\n                                // TODO: Should be possible to transform later.\r\n                                value.SetTransformationTried();\r\n                            }\r\n                        }",
+      "StartLine": 1348,
+      "EndLine": 1354
+    },
+    {
+      "Id": 35,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfArray.cs",
+      "Line": 1368,
+      "Text": "Ensure.",
+      "Context": "                        return null;\r\n                    }\r\n                }\r\n                Debug.Assert(value != null); // TODO: Ensure.\r\n                return value;\r\n            }\r\n",
+      "StartLine": 1365,
+      "EndLine": 1371
+    },
+    {
+      "Id": 36,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfArray.cs",
+      "Line": 1387,
+      "Text": "REMOVE or throw exception in DEBUG",
+      "Context": "                    _ = typeof(int);\r\n\r\n#endif\r\n#if true_  // TODO REMOVE or throw exception in DEBUG\r\n#if DEBUG\r\n                // Are we reading a PDF document?\r\n                if ((OwningArray.Document?.IrefTable ?? null) is { IsUnderConstruction: true })",
+      "StartLine": 1384,
+      "EndLine": 1390
+    },
+    {
+      "Id": 37,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfArray.cs",
+      "Line": 1552,
+      "Text": "Check reuse, check moved objects.",
+      "Context": "            /// \u003C/summary\u003E\r\n            public void Insert(int index, PdfItem value)\r\n            {\r\n                // TODO: Check reuse, check moved objects.\r\n                //_elements.Insert(index, value);\r\n                // TODO: Let the element know its index.\r\n",
+      "StartLine": 1549,
+      "EndLine": 1555
+    },
+    {
+      "Id": 38,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfArray.cs",
+      "Line": 1554,
+      "Text": "Let the element know its index.",
+      "Context": "            {\r\n                // TODO: Check reuse, check moved objects.\r\n                //_elements.Insert(index, value);\r\n                // TODO: Let the element know its index.\r\n\r\n                // Make space by inserting a dummy value.\r\n                _elements.Insert(index, PdfNull.Value);",
+      "StartLine": 1551,
+      "EndLine": 1557
+    },
+    {
+      "Id": 39,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfArray.cs",
+      "Line": 1670,
+      "Text": "IL code shows that the function is not inlined.",
+      "Context": "            [MethodImpl(MethodImplOptions.AggressiveInlining)]\r\n            void EnsureIndex(int index, bool writeValue)\r\n            {\r\n                // TODO: IL code shows that the function is not inlined.\r\n                // Even in release build. Analyse why.\r\n\r\n                var count = _elements.Count;",
+      "StartLine": 1667,
+      "EndLine": 1673
+    },
+    {
+      "Id": 40,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfDictionary.cs",
+      "Line": 16,
+      "Text": "REMOVE",
+      "Context": "using PdfSharp.Pdf.Internal;\r\nusing PdfSharp.Pdf.IO;\r\n\r\n// TODO REMOVE\r\n#pragma warning disable CS1591 // TODO_DOC: Missing XML comment for publicly visible type or member\r\n\r\nnamespace PdfSharp.Pdf",
+      "StartLine": 13,
+      "EndLine": 19
+    },
+    {
+      "Id": 41,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfDictionary.cs",
+      "Line": 25,
+      "Text": "explain why not PdfItem? anymore",
+      "Context": "    /// Represents a PDF dictionary object.\r\n    /// \u003C/summary\u003E\r\n    [DebuggerDisplay(\u0022{\u0022 \u002B nameof(DebuggerDisplay) \u002B \u0022}\u0022)]\r\n    public class PdfDictionary : PdfContainer, IEnumerable\u003CKeyValuePair\u003Cstring, PdfItem\u003E\u003E  // TODO: explain why not PdfItem? anymore\r\n    {\r\n        // Reference 1.7: 3.2.6  Dictionary Objects / Page 59\r\n        // Reference 2.0: 7.3.7  Dictionary objects / Page 30",
+      "StartLine": 22,
+      "EndLine": 28
+    },
+    {
+      "Id": 42,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfDictionary.cs",
+      "Line": 90,
+      "Text": "check",
+      "Context": "        public new PdfDictionary Clone()\r\n            =\u003E (PdfDictionary)Copy();\r\n\r\n        /// \u003Csummary\u003E  // TODO check\r\n        /// This function is useful for importing objects from external documents. The returned object is not\r\n        /// yet complete. irefs refer to external objects and directed objects are cloned but their document\r\n        /// property is null. A cloned dictionary or array needs a \u0027fix-up\u0027 to be a valid object.",
+      "StartLine": 87,
+      "EndLine": 93
+    },
+    {
+      "Id": 43,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfDictionary.cs",
+      "Line": 373,
+      "Text": "Check why it fails.",
+      "Context": "                if (OwningDictionary != null!)\r\n                {\r\n                    // Can this assertion really fail?\r\n                    Debug.Assert(ReferenceEquals(this, OwningDictionary._elements)); //TODO: Check why it fails.\r\n\r\n                    // Disconnect old owner from this DictionaryElements.\r\n                    OwningDictionary._elements = null;",
+      "StartLine": 370,
+      "EndLine": 376
+    },
+    {
+      "Id": 44,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfDictionary.cs",
+      "Line": 1049,
+      "Text": "test",
+      "Context": "                        throw new InvalidOperationException(message);\r\n                    }\r\n                    success = false;\r\n                    return defaultValue; //?? new PdfRectangle(); TODO test\r\n                }\r\n            }\r\n",
+      "StartLine": 1046,
+      "EndLine": 1052
+    },
+    {
+      "Id": 45,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfDictionary.cs",
+      "Line": 1109,
+      "Text": "?",
+      "Context": "\r\n            //public bool TryGetMatrix(string key, out XMatrix result)\r\n            //{\r\n            //    //TODO?\r\n            //    throw new NotImplementedException();\r\n            //}\r\n",
+      "StartLine": 1106,
+      "EndLine": 1112
+    },
+    {
+      "Id": 46,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfDictionary.cs",
+      "Line": 1115,
+      "Text": "?",
+      "Context": "\r\n            //public bool TryGetMatrixInternal(string key, out XMatrix result)\r\n            //{\r\n            //    //TODO?\r\n            //    throw new NotImplementedException();\r\n            //}\r\n",
+      "StartLine": 1112,
+      "EndLine": 1118
+    },
+    {
+      "Id": 47,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfDictionary.cs",
+      "Line": 1199,
+      "Text": "Throw exception here, indicating malformed date string?",
+      "Context": "                {\r\n                    if (Parser.TryParseDate(pdfDate, out var dateTime))\r\n                        return dateTime;\r\n                    // TODO Throw exception here, indicating malformed date string?\r\n                    return Fail();\r\n                }\r\n",
+      "StartLine": 1196,
+      "EndLine": 1202
+    },
+    {
+      "Id": 48,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfDictionary.cs",
+      "Line": 1339,
+      "Text": "Check for indirect objects.",
+      "Context": "            {\r\n                Name.EnsureName(key);\r\n\r\n                SetValueInternal(key, value); // TODO: Check for indirect objects.\r\n            }\r\n\r\n            // ===== GetObject =====",
+      "StartLine": 1336,
+      "EndLine": 1342
+    },
+    {
+      "Id": 49,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfDictionary.cs",
+      "Line": 1380,
+      "Text": "Never throw?",
+      "Context": "            {\r\n                Name.EnsureName(key);\r\n\r\n                // TODO: Never throw?\r\n                bool throwOnTypeMismatch = typeof(PdfContainer).IsAssignableFrom(typeof(T));\r\n                return GetValueInternal(key, options, typeof(T), throwOnTypeMismatch) as T;\r\n            }",
+      "StartLine": 1377,
+      "EndLine": 1383
+    },
+    {
+      "Id": 50,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfDictionary.cs",
+      "Line": 1675,
+      "Text": "review, object =\u003E Enum?",
+      "Context": "\r\n            // ===== Enum =====\r\n\r\n            public int GetEnumFromName(string key, object defaultValue, bool create = false) // TODO: review, object =\u003E Enum?\r\n            {\r\n                Name.EnsureName(key);\r\n",
+      "StartLine": 1672,
+      "EndLine": 1678
+    },
+    {
+      "Id": 51,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfDictionary.cs",
+      "Line": 1736,
+      "Text": "more docs",
+      "Context": "\r\n            // ===== Internal =====\r\n\r\n            /// \u003Csummary\u003E  // TODO more docs\r\n            /// Gets the value for the specified key.\r\n            /// If the value does not exist, it is optionally created.\r\n            /// If the value exists, it can be optionally transformed to a derived type.",
+      "StartLine": 1733,
+      "EndLine": 1739
+    },
+    {
+      "Id": 52,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfDictionary.cs",
+      "Line": 1786,
+      "Text": "Check this everywhere",
+      "Context": "                                {\r\n                                    // There are dictionaries (e.g. PdfNameDictionary) that are always created as indirect\r\n                                    // in their constructor.\r\n                                    if (obj.IsIndirect is false) // TODO Check this everywhere\r\n                                        OwningDictionary.Owner.IrefTable.Add(obj);\r\n                                    Debug.Assert(obj.Reference is not null);\r\n                                }",
+      "StartLine": 1783,
+      "EndLine": 1789
+    },
+    {
+      "Id": 53,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfDictionary.cs",
+      "Line": 1886,
+      "Text": "Create US for this case and DELETE the code.",
+      "Context": "#endif\r\n                        // Case: value is an indirect object. It can only be a container.\r\n\r\n#if true_  // TODO Create US for this case and DELETE the code.\r\n                        // Check a very particular case first that can happen during\r\n                        // the timespan when the IrefTable is not completely read.\r\n                        var irefTable = OwningDictionary.Document?.IrefTable ?? null;",
+      "StartLine": 1883,
+      "EndLine": 1889
+    },
+    {
+      "Id": 54,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfDictionary.cs",
+      "Line": 1947,
+      "Text": "What if we have a reference to a non-existing object?",
+      "Context": "                        if (value == null)\r\n                        {\r\n                            // If we come here PDF file is corrupted.\r\n                            // TODO: What if we have a reference to a non-existing object?\r\n                            // A reference without a value can only happen during loading an existing PDF file.\r\n                            throw new InvalidOperationException(\u0022Indirect reference without value.\u0022);\r\n                        }",
+      "StartLine": 1944,
+      "EndLine": 1950
+    },
+    {
+      "Id": 55,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfDictionary.cs",
+      "Line": 1961,
+      "Text": "What if valueType more derived than metadata type? Transform again?",
+      "Context": "                            // Try transformation only once. If it fails, don\u2019t try again.\r\n                            // Should we try transformation?\r\n\r\n                            // TODO: What if valueType more derived than metadata type? Transform again?\r\n                            if (value.ShouldTryTransformation\r\n                                || type != null\r\n                                || value.GetType().IsAssignableFrom(type))",
+      "StartLine": 1958,
+      "EndLine": 1964
+    },
+    {
+      "Id": 56,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfDictionary.cs",
+      "Line": 1983,
+      "Text": "Test to transform twice.",
+      "Context": "                                    {\r\n                                        // Case: Transform array or dictionary.\r\n\r\n                                        // TODO: Test to transform twice.\r\n\r\n                                        //Debug.Assert(cont.IsTransformed is false or true);\r\n                                        Debug.Assert(cont.ParentInfo is null);",
+      "StartLine": 1980,
+      "EndLine": 1986
+    },
+    {
+      "Id": 57,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfDictionary.cs",
+      "Line": 2006,
+      "Text": "Should fail because it is a Reference - test this.",
+      "Context": "                                        throw new InvalidOperationException(\r\n                                            $\u0022Indirect object of type \u0027{value.GetType().FullName}\u0027 cannot be transformed to type \u0027{type.FullName}\u0027.\u0022);\r\n                                    }\r\n                                    // TODO: Should fail because it is a Reference - test this.\r\n                                    SetValueInternal(key, value);\r\n                                }\r\n                                else",
+      "StartLine": 2003,
+      "EndLine": 2009
+    },
+    {
+      "Id": 58,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfDictionary.cs",
+      "Line": 2011,
+      "Text": "Should be possible to transform later.",
+      "Context": "                                }\r\n                                else\r\n                                {\r\n                                    // TODO: Should be possible to transform later.\r\n                                    value.SetTransformationTried();\r\n                                }\r\n                            }",
+      "StartLine": 2008,
+      "EndLine": 2014
+    },
+    {
+      "Id": 59,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfDictionary.cs",
+      "Line": 2040,
+      "Text": "in Array and in non-else case above.",
+      "Context": "                                    // Case: We have a type and an existing primitive or direct object.\r\n\r\n                                    // Handle special case PdfRectangle first.\r\n                                    if (type == typeof(PdfRectangle)) // TODO in Array and in non-else case above.\r\n                                    {\r\n                                        if (value is PdfArray { Elements.Count: 4 } array)\r\n                                        {",
+      "StartLine": 2037,
+      "EndLine": 2043
+    },
+    {
+      "Id": 60,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfDictionary.cs",
+      "Line": 2073,
+      "Text": "Can transform twice?",
+      "Context": "                                        SetValueInternal(key, value);\r\n\r\n                                        Debug.Assert(cont.IsDead);\r\n                                        Debug.Assert(value.IsTransformed); // TODO: Can transform twice?\r\n                                        Debug.Assert(cont.ParentInfo is null);\r\n                                        Debug.Assert(((PdfContainer)value).ParentInfo is not null);\r\n                                    }",
+      "StartLine": 2070,
+      "EndLine": 2076
+    },
+    {
+      "Id": 61,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfDictionary.cs",
+      "Line": 2079,
+      "Text": "Add in Array",
+      "Context": "                                    }\r\n                                    else if (value is PdfNull nullObject)\r\n                                    {\r\n                                        // TODO Add in Array\r\n                                        _ = typeof(int);\r\n                                    }\r\n                                    // #US373 begin",
+      "StartLine": 2076,
+      "EndLine": 2082
+    },
+    {
+      "Id": 62,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfDictionary.cs",
+      "Line": 2100,
+      "Text": "Should be possible to transform later.",
+      "Context": "                                }\r\n                                else\r\n                                {\r\n                                    // TODO: Should be possible to transform later.\r\n                                    value.SetTransformationTried();\r\n                                }\r\n                            }",
+      "StartLine": 2097,
+      "EndLine": 2103
+    },
+    {
+      "Id": 63,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfDictionary.cs",
+      "Line": 2193,
+      "Text": "Error code",
+      "Context": "                        Debug.Assert(obj is PdfContainer);\r\n\r\n                        if (obj.ParentInfo != null)\r\n                            throw new InvalidOperationException(\u0022A direct object can only be added once to a container.\u0022); // TODO Error code\r\n\r\n                        obj.SetStructureParent(this, key);\r\n                    }",
+      "StartLine": 2190,
+      "EndLine": 2196
+    },
+    {
+      "Id": 64,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfDictionary.cs",
+      "Line": 2262,
+      "Text": "?? Key not found exception? BREAKING?",
+      "Context": "            PdfItem IDictionary\u003CString, PdfItem\u003E.this[string key]\r\n            {\r\n                [Obsolete(\u0022Make sure references are handled correctly.\u0022)]\r\n                get =\u003E this[key]!; // TODO?? Key not found exception? BREAKING?\r\n                set =\u003E this[key] = value;\r\n            }\r\n",
+      "StartLine": 2259,
+      "EndLine": 2265
+    },
+    {
+      "Id": 65,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfDictionary.cs",
+      "Line": 2270,
+      "Text": "review:",
+      "Context": "            /// Gets or sets an entry in the dictionary. The specified key must be a valid PDF name\r\n            /// starting with a slash \u0027/\u0027. This property provides full access to the elements of the\r\n            /// PDF dictionary. Wrong use can lead to errors or corrupt PDF files.\r\n            /// TODO: review:\r\n            /// New in 6.3:\r\n            /// Gets or sets an entry in the dictionary.\r\n            /// The getter returns null if no value with the specified key exists.",
+      "StartLine": 2267,
+      "EndLine": 2273
+    },
+    {
+      "Id": 66,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfDictionary.cs",
+      "Line": 2551,
+      "Text": "EnsureIndirect()",
+      "Context": "            {\r\n                _ownerDictionary = ownerDictionary ?? throw new ArgumentNullException(nameof(ownerDictionary));\r\n\r\n                // TODO EnsureIndirect()\r\n                if (ownerDictionary.IsIndirect is false)\r\n                {\r\n                    //TODO: Does not work on all tests.",
+      "StartLine": 2548,
+      "EndLine": 2554
+    },
+    {
+      "Id": 67,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfDictionary.cs",
+      "Line": 2554,
+      "Text": "Does not work on all tests.",
+      "Context": "                // TODO EnsureIndirect()\r\n                if (ownerDictionary.IsIndirect is false)\r\n                {\r\n                    //TODO: Does not work on all tests.\r\n                    // throw new InvalidOperationException(\u0022Cannot create a stream for a direct object.\u0022);\r\n\r\n                    // This happened when we create a stream for a PdfDictionary during its creation.",
+      "StartLine": 2551,
+      "EndLine": 2557
+    },
+    {
+      "Id": 68,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfDictionary.cs",
+      "Line": 2569,
+      "Text": "EnsureIndirect()",
+      "Context": "            internal PdfStream(byte[] value, PdfDictionary owner)\r\n                : this(owner)\r\n            {\r\n                // TODO EnsureIndirect()\r\n                _value = value;\r\n            }\r\n",
+      "StartLine": 2566,
+      "EndLine": 2572
+    },
+    {
+      "Id": 69,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfDictionary.cs",
+      "Line": 2752,
+      "Text": "#US373: Check documentation. Returns false if Filter is set, but stream is not.",
+      "Context": "            {\r\n                if (_value != null)\r\n                {\r\n                    // TODO #US373: Check documentation. Returns false if Filter is set, but stream is not.\r\n                    return _ownerDictionary.Elements.HasValue(Keys.Filter); // #US373\r\n                }\r\n                return false;",
+      "StartLine": 2749,
+      "EndLine": 2755
+    },
+    {
+      "Id": 70,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfDocument.cs",
+      "Line": 420,
+      "Text": "StL: better call the async version?",
+      "Context": "            }\r\n            finally\r\n            {\r\n                //await writer.Stream.FlushAsync().ConfigureAwait(false);  // TODO StL: better call the async version?\r\n                writer.Stream.Flush();\r\n                // Do not close the stream writer here.\r\n                State |= DocumentState.Saved;",
+      "StartLine": 417,
+      "EndLine": 423
+    },
+    {
+      "Id": 71,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfDocument.cs",
+      "Line": 488,
+      "Text": "#US373 Just a null check.",
+      "Context": "            // The Producer is called \u201CCreated by\u201D in Acrobat.\r\n\r\n            // Set Creator if value is undefined. This is the \u0027application\u0027 in Adobe Reader.\r\n            //if (Info.Elements[PdfDocumentInformation.Keys.Creator] is null) // TODO #US373 Just a null check.\r\n            if (!Info.Elements.HasValue(PdfDocumentInformation.Keys.Creator)) // #US373\r\n                Info.Creator = PdfSharpProductVersionInformation.Producer;\r\n",
+      "StartLine": 485,
+      "EndLine": 491
+    },
+    {
+      "Id": 72,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfDocument.cs",
+      "Line": 493,
+      "Text": "clean up",
+      "Context": "                Info.Creator = PdfSharpProductVersionInformation.Producer;\r\n\r\n            // We set Producer if it is not yet set.\r\n#if true // TODO clean up\r\n            var pdfProducer = DefaultProducer.Trim();\r\n#else\r\n            var pdfProducer = PdfSharpProductVersionInformation.Creator;",
+      "StartLine": 490,
+      "EndLine": 496
+    },
+    {
+      "Id": 73,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfDocument.cs",
+      "Line": 568,
+      "Text": "rewrite",
+      "Context": "            // Let catalog do the rest.\r\n            Catalog.PrepareForSave();\r\n\r\n            // #PDF-UA  // TODO rewrite\r\n            // Create PdfMetadata now to include the final document information in XMP generation.\r\n            //Catalog.Elements.SetReference(PdfCatalog.Keys.Metadata, new PdfMetadata(this));\r\n#if true",
+      "StartLine": 565,
+      "EndLine": 571
+    },
+    {
+      "Id": 74,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfDocument.cs",
+      "Line": 1066,
+      "Text": "",
+      "Context": "        }\r\n\r\n        /// \u003Csummary\u003E\r\n        /// This function is deprecated. TODO\r\n        /// Adds an embedded file to the document.\r\n        /// \u003C/summary\u003E\r\n        /// \u003Cparam name=\u0022name\u0022\u003EThe name used to refer and to entitle the embedded file.\u003C/param\u003E",
+      "StartLine": 1063,
+      "EndLine": 1069
+    },
+    {
+      "Id": 75,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfDocument.cs",
+      "Line": 1102,
+      "Text": ". Experimental, do no use.",
+      "Context": "            =\u003E throw new InvalidOperationException(\u0022This function does nothing useful and was removed.\u0022);\r\n\r\n        /// \u003Csummary\u003E\r\n        /// TODO. Experimental, do no use.\r\n        /// \u003C/summary\u003E\r\n        /// \u003Cparam name=\u0022plugIn\u0022\u003E\u003C/param\u003E\r\n        /// \u003Cexception cref=\u0022InvalidOperationException\u0022\u003E\u003C/exception\u003E",
+      "StartLine": 1099,
+      "EndLine": 1105
+    },
+    {
+      "Id": 76,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfDocument.cs",
+      "Line": 1237,
+      "Text": "",
+      "Context": "\r\n        internal void EnsureNotDisposed()\r\n        {\r\n            // TODO\r\n        }\r\n\r\n        //  TODO: No internal fields anymore!",
+      "StartLine": 1234,
+      "EndLine": 1240
+    },
+    {
+      "Id": 77,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfDocument.cs",
+      "Line": 1240,
+      "Text": "No internal fields anymore!",
+      "Context": "            // TODO\r\n        }\r\n\r\n        //  TODO: No internal fields anymore!\r\n        // /*internal*/\r\n        // DocumentState _state;\r\n        // /*internal*/",
+      "StartLine": 1237,
+      "EndLine": 1243
+    },
+    {
+      "Id": 78,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfDocumentInformation.cs",
+      "Line": 4,
+      "Text": "review and sync with metadata, DateTimeOffset review",
+      "Context": "// PDFsharp - A .NET library for processing PDF\r\n// See the LICENSE file in the solution root for more information.\r\n\r\n// v7.0.0 TODO review and sync with metadata, DateTimeOffset review\r\n\r\nnamespace PdfSharp.Pdf\r\n{",
+      "StartLine": 1,
+      "EndLine": 7
+    },
+    {
+      "Id": 79,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfDocumentInformation.cs",
+      "Line": 119,
+      "Text": "CustomProperties and metadata",
+      "Context": "            }\r\n        }\r\n\r\n        // TODO CustomProperties and metadata\r\n\r\n        /// \u003Csummary\u003E\r\n        /// Predefined keys of this dictionary.",
+      "StartLine": 116,
+      "EndLine": 122
+    },
+    {
+      "Id": 80,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfMetadata.cs",
+      "Line": 10,
+      "Text": "review and sync with document information, DateTimeOffset review",
+      "Context": "using PdfSharp.Logging;\r\nusing PdfSharp.Pdf.Metadata;\r\n\r\n// v7.0.0 TODO review and sync with document information, DateTimeOffset review\r\n// TODO DocumentID, InstanceID\r\n\r\n/// \u003Csummary\u003E",
+      "StartLine": 7,
+      "EndLine": 13
+    },
+    {
+      "Id": 81,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfMetadata.cs",
+      "Line": 11,
+      "Text": "DocumentID, InstanceID",
+      "Context": "using PdfSharp.Pdf.Metadata;\r\n\r\n// v7.0.0 TODO review and sync with document information, DateTimeOffset review\r\n// TODO DocumentID, InstanceID\r\n\r\n/// \u003Csummary\u003E\r\n/// Superfluous implementation. XMP in PDF files must use only UTF-8 encoding.",
+      "StartLine": 8,
+      "EndLine": 14
+    },
+    {
+      "Id": 82,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfMetadata.cs",
+      "Line": 239,
+      "Text": "Table 348 \u2014 Additional entry for components having metadata",
+      "Context": "            ?? throw new InvalidOperationException(\u0022PdfMetadata must belong to a document to create metadata.\u0022));\r\n        MetadataManager? _metadataManager;\r\n\r\n        // TODO: Table 348 \u2014 Additional entry for components having metadata\r\n\r\n        /// \u003Csummary\u003E\r\n        /// Predefined keys of this dictionary.",
+      "StartLine": 236,
+      "EndLine": 242
+    },
+    {
+      "Id": 83,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfMetadata.cs",
+      "Line": 262,
+      "Text": "StL Eliminate this class.",
+      "Context": "            public const string Subtype = \u0022/Subtype\u0022;\r\n        }\r\n\r\n        internal static class MetadataPreparer  // TODO StL Eliminate this class.\r\n        {\r\n            public static void PrepareDocument(PdfDocument doc)\r\n            {",
+      "StartLine": 259,
+      "EndLine": 265
+    },
+    {
+      "Id": 84,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfNameTreeNode.cs",
+      "Line": 11,
+      "Text": "",
+      "Context": "using System;\r\nusing System.Reflection;\r\n\r\n// ReSharper disable UnusedMember.Global  // TODO\r\n#pragma warning disable CS1591 // TODO_DOC: Missing XML comment for publicly visible type or member\r\n\r\nnamespace PdfSharp.Pdf",
+      "StartLine": 8,
+      "EndLine": 14
+    },
+    {
+      "Id": 85,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfNameTreeNode.cs",
+      "Line": 209,
+      "Text": "",
+      "Context": "                    foreach (var kid in kids)\r\n                    {\r\n                        // result.AddRange(kid.GetNames(true));\r\n                        //TODO\r\n                    }\r\n                }\r\n            }",
+      "StartLine": 206,
+      "EndLine": 212
+    },
+    {
+      "Id": 86,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfNameTreeNode.cs",
+      "Line": 312,
+      "Text": "",
+      "Context": "            }\r\n            names.Elements.Insert(i, new PdfString(key));\r\n            names.Elements.Insert(i \u002B 1, value);\r\n            _updateRequired = true;  // TODO\r\n        }\r\n\r\n        /// \u003Csummary\u003E",
+      "StartLine": 309,
+      "EndLine": 315
+    },
+    {
+      "Id": 87,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfNameTreeNode.cs",
+      "Line": 436,
+      "Text": "",
+      "Context": "            =\u003E $\u0022root:{IsRoot}\u0022;\r\n    }\r\n\r\n    // TODO\r\n    static class PdfNameTreeNodeHelper\r\n    {\r\n        public static void BuildNameTree(PdfNameTreeNode node)",
+      "StartLine": 433,
+      "EndLine": 439
+    },
+    {
+      "Id": 88,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfNameTreeNode.cs",
+      "Line": 460,
+      "Text": "",
+      "Context": "\r\n        public void Insert(PdfNameTreeNode node)\r\n        {\r\n            // TODO\r\n        }\r\n    }\r\n",
+      "StartLine": 457,
+      "EndLine": 463
+    },
+    {
+      "Id": 89,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfNameTreeNode.cs",
+      "Line": 623,
+      "Text": "",
+      "Context": "\r\n    public class PdfNumberTreeKids : PdfArray\r\n    {\r\n        // TODO\r\n    }\r\n\r\n    public class PdfNumberTreeNames : PdfArray",
+      "StartLine": 620,
+      "EndLine": 626
+    },
+    {
+      "Id": 90,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfNameTreeNode.cs",
+      "Line": 628,
+      "Text": "",
+      "Context": "\r\n    public class PdfNumberTreeNames : PdfArray\r\n    {\r\n        // TODO\r\n    }\r\n\r\n    public class PdfNumberTreeLimits : PdfArray",
+      "StartLine": 625,
+      "EndLine": 631
+    },
+    {
+      "Id": 91,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfNameTreeNode.cs",
+      "Line": 633,
+      "Text": "",
+      "Context": "\r\n    public class PdfNumberTreeLimits : PdfArray\r\n    {\r\n        // TODO\r\n    }\r\n\r\n    #endregion",
+      "StartLine": 630,
+      "EndLine": 636
+    },
+    {
+      "Id": 92,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfObject.cs",
+      "Line": 54,
+      "Text": "obj._iref = null; ???? Write tests for this case.",
+      "Context": "                Debug.Assert(obj.ParentInfo == null);\r\n                // Case: Indirect object is transformed.\r\n                obj._iref.Value = this;\r\n                //TODO: obj._iref = null; ???? Write tests for this case.\r\n            }\r\n#if DEBUG  // TODO: Really debug? A transformed direct object must conserve the structure parent - test this.\r\n            else",
+      "StartLine": 51,
+      "EndLine": 57
+    },
+    {
+      "Id": 93,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfObject.cs",
+      "Line": 56,
+      "Text": "Really debug? A transformed direct object must conserve the structure parent - test this.",
+      "Context": "                obj._iref.Value = this;\r\n                //TODO: obj._iref = null; ???? Write tests for this case.\r\n            }\r\n#if DEBUG  // TODO: Really debug? A transformed direct object must conserve the structure parent - test this.\r\n            else\r\n            {\r\n                // Case: A direct object like a PdfDictionary is transformed to a derived type.",
+      "StartLine": 53,
+      "EndLine": 59
+    },
+    {
+      "Id": 94,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfObject.cs",
+      "Line": 190,
+      "Text": "Remove after testing",
+      "Context": "            }\r\n        }\r\n        PdfDocument _document = null!;\r\n        internal PdfDocument _document2 = null!;  // TODO: Remove after testing\r\n\r\n        /// \u003Csummary\u003E\r\n        /// Gets the ParentInfo if this object is a direct PDF object.",
+      "StartLine": 187,
+      "EndLine": 193
+    },
+    {
+      "Id": 95,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfObject.cs",
+      "Line": 513,
+      "Text": "#US373",
+      "Context": "                var names = dict.Elements.KeyNames;\r\n                foreach (var name in names)\r\n                {\r\n                    var item = dict.Elements[name]; // Special treatment for References below. // TODO #US373\r\n                    Debug.Assert(item != null, \u0022A dictionary element cannot be null.\u0022);\r\n\r\n                    // Is item an iref?",
+      "StartLine": 510,
+      "EndLine": 516
+    },
+    {
+      "Id": 96,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfOutline.cs",
+      "Line": 137,
+      "Text": "No more caching fields.",
+      "Context": "            get =\u003E _parent!; // ?? NRT.ThrowOnNull\u003CPdfOutline\u003E(); Can be null.\r\n            internal set =\u003E _parent = value;\r\n        }\r\n        PdfOutline? _parent;  // TODO: No more caching fields.\r\n\r\n        /// \u003Csummary\u003E\r\n        /// Gets or sets the title.",
+      "StartLine": 134,
+      "EndLine": 140
+    },
+    {
+      "Id": 97,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfOutline.cs",
+      "Line": 399,
+      "Text": "Crashes with entries like \u0022/Dest [ 5 0 R /XYZ ]\u0022.",
+      "Context": "                switch (PageDestinationType)\r\n                {\r\n                    // [page /XYZ left top zoom] -- left, top, and zoom can be null.\r\n                    // TODO Crashes with entries like \u0022/Dest [ 5 0 R /XYZ ]\u0022.\r\n                    case PdfPageDestinationType.Xyz:\r\n                        Left = destination.Elements.GetNullableReal(2);\r\n                        Top = destination.Elements.GetNullableReal(3);",
+      "StartLine": 396,
+      "EndLine": 402
+    },
+    {
+      "Id": 98,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfOutline.cs",
+      "Line": 555,
+      "Text": "Do not use PdfLiteral here.  // #US309",
+      "Context": "                throw new InvalidOperationException(\u0022Cannot create PdfArray because this Outline has no destination page.\u0022);\r\n\r\n            // Only called if DestinationPage is not null.\r\n            PdfArray? dest = PageDestinationType switch  // TODO: Do not use PdfLiteral here.  // #US309\r\n            {\r\n                // [page /XYZ left top zoom]\r\n                PdfPageDestinationType.Xyz =\u003E new(Owner, pageRef,",
+      "StartLine": 552,
+      "EndLine": 558
+    },
+    {
+      "Id": 99,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfOutlineCollection.cs",
+      "Line": 17,
+      "Text": "Derive from PdfArray?",
+      "Context": "    /// \u003C/summary\u003E\r\n    public class PdfOutlineCollection : PdfObject, ICollection\u003CPdfOutline\u003E, IList\u003CPdfOutline\u003E\r\n    {\r\n        // TODO: Derive from PdfArray?\r\n        /// \u003Csummary\u003E\r\n        /// Can only be created as part of PdfOutline.\r\n        /// \u003C/summary\u003E",
+      "StartLine": 14,
+      "EndLine": 20
+    },
+    {
+      "Id": 100,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfPage.cs",
+      "Line": 15,
+      "Text": "review, TODO Keys 2.0",
+      "Context": "using PdfSharp.Pdf.IO;\r\nusing System.ComponentModel;\r\n\r\n// v7.0.0 TODO review, TODO Keys 2.0\r\n\r\nnamespace PdfSharp.Pdf\r\n{",
+      "StartLine": 12,
+      "EndLine": 18
+    },
+    {
+      "Id": 101,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfPage.cs",
+      "Line": 537,
+      "Text": "#US373",
+      "Context": "                        }\r\n                        else\r\n                        {\r\n                            //if (item is PdfReference reference) // TODO #US373\r\n                            //    item = reference.Value;\r\n\r\n                            if (item is PdfArray array)",
+      "StartLine": 534,
+      "EndLine": 540
+    },
+    {
+      "Id": 102,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfPage.cs",
+      "Line": 877,
+      "Text": "review",
+      "Context": "        /// \u003Csummary\u003E\r\n        /// Applies inherited values from the parent nodes to this page.\r\n        /// \u003C/summary\u003E\r\n        internal void ApplyInheritedValues(ref readonly PdfPageTreeNode.InheritedValues inheritedValues)  // TODO review\r\n        {\r\n#if true\r\n            if (inheritedValues.Resources != null)",
+      "StartLine": 874,
+      "EndLine": 880
+    },
+    {
+      "Id": 103,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfPage.cs",
+      "Line": 1223,
+      "Text": "Reference 2.0: Table 31",
+      "Context": "        /// \u003C/summary\u003E\r\n        public class InheritablePageKeys : KeysBase\r\n        {\r\n            // TODO Reference 2.0: Table 31\r\n            // These 4 entries are the inheritable page keys.\r\n\r\n            /// \u003Csummary\u003E",
+      "StartLine": 1220,
+      "EndLine": 1226
+    },
+    {
+      "Id": 104,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfPages.cs",
+      "Line": 12,
+      "Text": "review, delete test code.",
+      "Context": "using PdfSharp.Pdf.Annotations;\r\nusing PdfSharp.Pdf.IO;\r\n\r\n// v7.0.0 TODO review, delete test code.\r\n\r\nnamespace PdfSharp.Pdf\r\n{",
+      "StartLine": 9,
+      "EndLine": 15
+    },
+    {
+      "Id": 105,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfPages.cs",
+      "Line": 42,
+      "Text": "Remove and use Count from base class.",
+      "Context": "        /// \u003C/summary\u003E\r\n        //public int Count =\u003E PagesArray.Elements.Count; // This can be wrong in Import mode.\r\n        //public int Count =\u003E Document.PageCount; // Slower, but also works in Import mode.\r\n        public new int Count // TODO Remove and use Count from base class.\r\n        {\r\n            get\r\n            {",
+      "StartLine": 39,
+      "EndLine": 45
+    },
+    {
+      "Id": 106,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfPages.cs",
+      "Line": 46,
+      "Text": "Delete test code.",
+      "Context": "        {\r\n            get\r\n            {\r\n                // TODO Delete test code.\r\n                //var count1 = Document.CanModify\r\n                //    ? PagesArray.Elements.Count // Only valid in Modify mode.\r\n                //    : Document.PageCount; // Valid in Import mode.",
+      "StartLine": 43,
+      "EndLine": 49
+    },
+    {
+      "Id": 107,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfPages.cs",
+      "Line": 508,
+      "Text": "#US373 begin",
+      "Context": "                if (!deepCopy)\r\n                    importedObjectTable = Owner.FormTable.GetImportedObjectTable(importPage);\r\n\r\n                // TODO #US373 begin\r\n                //// The item can be indirect. If so, replace it by its value.\r\n                ////if (item is PdfReference reference)\r\n                ////    item = reference.Value;",
+      "StartLine": 505,
+      "EndLine": 511
+    },
+    {
+      "Id": 108,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfPages.cs",
+      "Line": 513,
+      "Text": "#US373 end",
+      "Context": "                ////if (item is PdfReference reference)\r\n                ////    item = reference.Value;\r\n                //PdfReference.Dereference(ref item);\r\n                // TODO #US373 end\r\n\r\n                if (item is PdfObject root)\r\n                {",
+      "StartLine": 510,
+      "EndLine": 516
+    },
+    {
+      "Id": 109,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfPages.cs",
+      "Line": 543,
+      "Text": "review",
+      "Context": "            }\r\n        }\r\n\r\n        static PdfReference? RemapReference(PdfPage[] newPages, PdfPage[] impPages, PdfReference iref)  // TODO review\r\n        {\r\n            // Directs the iref to a one of the imported pages?\r\n            for (int idx = 0; idx \u003C newPages.Length; idx\u002B\u002B)",
+      "StartLine": 540,
+      "EndLine": 546
+    },
+    {
+      "Id": 110,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfPages.cs",
+      "Line": 601,
+      "Text": "DELETE",
+      "Context": "            }\r\n\r\n            Debug.Assert(Elements.GetName(Keys.Type) == \u0022/Pages\u0022);\r\n            Elements.SetName(Keys.Type, \u0022/Pages\u0022);  // TODO DELETE\r\n\r\n            // Direct array.\r\n            Debug.Assert(ReferenceEquals(Elements.GetRequiredObject(Keys.Kids).Reference, array.Reference));",
+      "StartLine": 598,
+      "EndLine": 604
+    },
+    {
+      "Id": 111,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfPages.cs",
+      "Line": 605,
+      "Text": "DELETE",
+      "Context": "\r\n            // Direct array.\r\n            Debug.Assert(ReferenceEquals(Elements.GetRequiredObject(Keys.Kids).Reference, array.Reference));\r\n            Elements.SetValue(Keys.Kids, array);  // TODO DELETE\r\n\r\n            var count = Elements.GetInteger(Keys.Count);\r\n            Debug.Assert(count == array.Elements.Count);",
+      "StartLine": 602,
+      "EndLine": 608
+    },
+    {
+      "Id": 112,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfPages.cs",
+      "Line": 743,
+      "Text": "",
+      "Context": "        }\r\n\r\n        /// \u003Csummary\u003E\r\n        /// TODO\r\n        /// Traverses the page tree in pre-order.\r\n        /// Recursively converts the page tree into a flat array.\r\n        /// \u003C/summary\u003E",
+      "StartLine": 740,
+      "EndLine": 746
+    },
+    {
+      "Id": 113,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfPages.cs",
+      "Line": 752,
+      "Text": "inherit inheritable keys...",
+      "Context": "        /// \u003Cparam name=\u0022inheritedValues\u0022\u003EThe values.\u003C/param\u003E\r\n        void TraversePageTree(List\u003CPdfPage\u003E pages, PdfPageTreeNode treeNode, PdfPageTreeNode.InheritedValues inheritedValues)\r\n        {\r\n            // TODO inherit inheritable keys...\r\n            _ = typeof(int);\r\n            var kids = treeNode.Elements.GetArray\u003CPdfPageTreeNodes\u003E(Keys.Kids);\r\n            if (kids != null)",
+      "StartLine": 749,
+      "EndLine": 755
+    },
+    {
+      "Id": 114,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfPages.cs",
+      "Line": 891,
+      "Text": "",
+      "Context": "\r\n        void EnsureNotFrozen()\r\n        {\r\n            // TODO\r\n        }\r\n\r\n        /// \u003Csummary\u003E",
+      "StartLine": 888,
+      "EndLine": 894
+    },
+    {
+      "Id": 115,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfPageTreeNode.cs",
+      "Line": 6,
+      "Text": "review",
+      "Context": "\r\n#pragma warning disable CS1591 // TODO_DOC: Missing XML comment for publicly visible type or member\r\n\r\n// v7.0.0 TODO review\r\n\r\nnamespace PdfSharp.Pdf\r\n{",
+      "StartLine": 3,
+      "EndLine": 9
+    },
+    {
+      "Id": 116,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfPageTreeNode.cs",
+      "Line": 13,
+      "Text": "#US279",
+      "Context": "    /// \u003Csummary\u003E\r\n    /// Represents an entry in the documents page tree that is not a leaf.\r\n    /// \u003C/summary\u003E\r\n    //[DebuggerDisplay(\u0022(PageCount={\u0022 \u002B nameof(Count) \u002B \u0022})\u0022)]  // TODO #US279\r\n    public class PdfPageTreeNode : PdfDictionary\r\n    {\r\n        // Reference 2.0: 7.7.3.2  Page tree nodes / Page 102",
+      "StartLine": 10,
+      "EndLine": 16
+    },
+    {
+      "Id": 117,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfPageTreeNode.cs",
+      "Line": 39,
+      "Text": "=\u003E",
+      "Context": "        /// \u003C/summary\u003E\r\n        public PdfPageTreeNode? Parent\r\n        {\r\n            get  // TODO =\u003E\r\n            {\r\n                var result = Elements.GetDictionary\u003CPdfPageTreeNode\u003E(Keys.Parent);\r\n                return result;",
+      "StartLine": 36,
+      "EndLine": 42
+    },
+    {
+      "Id": 118,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfPageTreeNode.cs",
+      "Line": 51,
+      "Text": "=\u003E",
+      "Context": "        /// \u003C/summary\u003E\r\n        public PdfPageTreeNodes Kids\r\n        {\r\n            get  // TODO =\u003E\r\n            {\r\n                var result = Elements.GetRequiredArray\u003CPdfPageTreeNodes\u003E(Keys.Kids);\r\n                return result;",
+      "StartLine": 48,
+      "EndLine": 54
+    },
+    {
+      "Id": 119,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfPageTreeNode.cs",
+      "Line": 60,
+      "Text": "=\u003E",
+      "Context": "\r\n        public int Count\r\n        {\r\n            get  // TODO =\u003E\r\n            {\r\n                var result = Elements.GetInteger(Keys.Count);\r\n                return result;",
+      "StartLine": 57,
+      "EndLine": 63
+    },
+    {
+      "Id": 120,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfPageTreeNode.cs",
+      "Line": 81,
+      "Text": "Should be written simpler.",
+      "Context": "            inheritedValues.MediaBox = Elements.GetRectangle(PdfPage.InheritablePageKeys.MediaBox);\r\n            inheritedValues.CropBox = Elements.GetRectangle(PdfPage.InheritablePageKeys.CropBox);\r\n\r\n            // TODO Should be written simpler.\r\n            var rotate = Elements.GetValue(PdfPage.InheritablePageKeys.Rotate);\r\n            if (rotate is PdfInteger integer)\r\n                inheritedValues.Rotate = integer;",
+      "StartLine": 78,
+      "EndLine": 84
+    },
+    {
+      "Id": 121,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfPageTreeNodes.cs",
+      "Line": 4,
+      "Text": "review",
+      "Context": "// PDFsharp - A .NET library for processing PDF\r\n// See the LICENSE file in the solution root for more information.\r\n\r\n// v7.0.0 TODO review\r\n\r\nnamespace PdfSharp.Pdf\r\n{",
+      "StartLine": 1,
+      "EndLine": 7
+    },
+    {
+      "Id": 122,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf\\PdfRectangle.cs",
+      "Line": 143,
+      "Text": "Better message",
+      "Context": "            {\r\n                // Handle special case PDF rectangle.\r\n                if (item is not PdfRectangle rect)\r\n                    throw new InvalidOperationException(PsMsgs.UnexpectedTokenInPdfFile); // TODO Better message\r\n                X1 = rect.X1;\r\n                Y1 = rect.Y1;\r\n                X2 = rect.X2;",
+      "StartLine": 140,
+      "EndLine": 146
+    },
+    {
+      "Id": 123,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Actions\\PdfEmbeddedGoToAction.cs",
+      "Line": 6,
+      "Text": "",
+      "Context": "\r\nusing PdfSharp.Pdf.IO;\r\n\r\n// v7.0.0 TODO\r\n\r\n#pragma warning disable CS1591 // TODO_DOC: Missing XML comment for publicly visible type or member\r\n",
+      "StartLine": 3,
+      "EndLine": 9
+    },
+    {
+      "Id": 124,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Actions\\PdfRemoteGoToAction.cs",
+      "Line": 6,
+      "Text": "",
+      "Context": "\r\nusing PdfSharp.Pdf.IO;\r\n\r\n// v7.0.0 TODO\r\n\r\nnamespace PdfSharp.Pdf.Actions\r\n{",
+      "StartLine": 3,
+      "EndLine": 9
+    },
+    {
+      "Id": 125,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Advanced\\PdfCatalog.cs",
+      "Line": 9,
+      "Text": "review and cleanup",
+      "Context": "using PdfSharp.Pdf.Metadata;\r\nusing PdfSharp.Pdf.Structure;\r\n\r\n// v7.0.0 TODO review and cleanup\r\n\r\nnamespace PdfSharp.Pdf.Advanced\r\n{",
+      "StartLine": 6,
+      "EndLine": 12
+    },
+    {
+      "Id": 126,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Advanced\\PdfCatalog.cs",
+      "Line": 45,
+      "Text": "Create: public enum PdfVersion { Pdf10, Pdf11, ..., Pdf20}",
+      "Context": "            get =\u003E _version;\r\n            set\r\n            {\r\n                // TODO Create: public enum PdfVersion { Pdf10, Pdf11, ..., Pdf20}\r\n                switch (value)\r\n                {\r\n                    case \u00221.0\u0022:",
+      "StartLine": 42,
+      "EndLine": 48
+    },
+    {
+      "Id": 127,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Advanced\\PdfCatalog.cs",
+      "Line": 75,
+      "Text": "flat or not",
+      "Context": "        string _version = \u00221.7\u0022;\r\n\r\n        /// \u003Csummary\u003E\r\n        /// Gets the page tree root of this document.  // TODO flat or not\r\n        /// \u003C/summary\u003E\r\n        public PdfPages Pages\r\n            =\u003E _pages ??= Elements.GetRequiredDictionary\u003CPdfPages\u003E(Keys.Pages, VCF.CreateIndirect);",
+      "StartLine": 72,
+      "EndLine": 78
+    },
+    {
+      "Id": 128,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Advanced\\PdfCrossReferenceTable.cs",
+      "Line": 83,
+      "Text": "Set old object to dead.",
+      "Context": "                                                          $\u0022This should not occur. If you think this is a bug in PDFsharp, please visit {UrlLiterals.LinkToCannotOpenPdfFile} for further information.\u0022, oldIref.ObjectID, oldIref.Position, iref.Position);\r\n\r\n                _objectTable.Remove(iref.ObjectID);\r\n                // TODO Set old object to dead.\r\n            }\r\n            _objectTable.Add(iref.ObjectID, iref);\r\n",
+      "StartLine": 80,
+      "EndLine": 86
+    },
+    {
+      "Id": 129,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Advanced\\PdfCrossReferenceTable.cs",
+      "Line": 126,
+      "Text": "Check when this happens.",
+      "Context": "\r\n            if (obj.ObjectID.IsEmpty)\r\n            {\r\n                // TODO: Check when this happens.\r\n                // Create new object number and create reference.\r\n                obj.SetObjectID(GetNewObjectNumber(), 0);\r\n#if DEBUG_",
+      "StartLine": 123,
+      "EndLine": 129
+    },
+    {
+      "Id": 130,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Advanced\\PdfCrossReferenceTable.cs",
+      "Line": 707,
+      "Text": "Fields with type (/FT) can also be widgets.",
+      "Context": "                        // PdfReference, but only the reference of the PdfArcoFieldWidget is in the\r\n                        // IRefTable, while PdfWidgetAnnotation has a reference not owned by its document.\r\n\r\n                        // TODO: Fields with type (/FT) can also be widgets.\r\n\r\n                        // It works, because the object IDs are the same for both references.\r\n                        // So one PDF dictionary has two different .NET type. If you came from /Kits in",
+      "StartLine": 704,
+      "EndLine": 710
+    },
+    {
+      "Id": 131,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Advanced\\PdfCrossReferenceTable.cs",
+      "Line": 715,
+      "Text": "newObject can be null here.",
+      "Context": "                        // PdfPage, it is of type PdfWidgetAnnotation.\r\n                        // The following code ensures that always the PdfReference of the PdfArcoFieldWidget\r\n                        // is taken. This is the only use of the new internal virtual function ActualReference.\r\n                        var newIref = newObject?.ActualReference ?? null;  // TODO newObject can be null here.\r\n                        if (newIref != null \u0026\u0026 !ReferenceEquals(iref, newIref))\r\n                        {\r\n                            if (references.ContainsKey(newIref))",
+      "StartLine": 712,
+      "EndLine": 718
+    },
+    {
+      "Id": 132,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Advanced\\PdfCrossReferenceTable.cs",
+      "Line": 746,
+      "Text": "PdfContainer",
+      "Context": "                                _ = typeof(int);\r\n#endif\r\n\r\n                            if (newObject is PdfDictionary or PdfArray) // TODO PdfContainer\r\n                            {\r\n                                stack.Push(newObject);\r\n#if TEST_CODE",
+      "StartLine": 743,
+      "EndLine": 749
+    },
+    {
+      "Id": 133,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Advanced\\PdfDocumentInternals.cs",
+      "Line": 182,
+      "Text": "DELETE, moved to IrefTable",
+      "Context": "        /// \u003C/summary\u003E\r\n        public void AddObject(PdfObject obj)\r\n        {\r\n            // TODO: DELETE, moved to IrefTable\r\n            //if (obj == null)\r\n            //    throw new ArgumentNullException(nameof(obj));\r\n",
+      "StartLine": 179,
+      "EndLine": 185
+    },
+    {
+      "Id": 134,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Advanced\\PdfDocumentInternals.cs",
+      "Line": 186,
+      "Text": "",
+      "Context": "            //if (obj == null)\r\n            //    throw new ArgumentNullException(nameof(obj));\r\n\r\n            //// TODO\r\n            //if (obj.ParentInfo != null)\r\n            //    throw new InvalidOperationException(\r\n            //        \u0022You cannot convert a PDF object to an indirect object when it was already used as a direct one.\u0022);",
+      "StartLine": 183,
+      "EndLine": 189
+    },
+    {
+      "Id": 135,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Advanced\\PdfDocumentInternals.cs",
+      "Line": 200,
+      "Text": "remove",
+      "Context": "            _document.IrefTable.Add(obj);\r\n        }\r\n\r\n        internal void TryAddObject(PdfObject obj)  // TODO: remove\r\n        {\r\n            _document.IrefTable.Add(obj);\r\n        }",
+      "StartLine": 197,
+      "EndLine": 203
+    },
+    {
+      "Id": 136,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Advanced\\PdfEmbeddedFileStream.cs",
+      "Line": 22,
+      "Text": "Use TryGetBuffer if stream is MemoryStream.",
+      "Context": "        public PdfEmbeddedFileStream(PdfDocument document, Stream stream, string? subType = null, DateTimeOffset? modDate = null)\r\n            : base(document)\r\n        {\r\n            // TODO: Use TryGetBuffer if stream is MemoryStream.\r\n            // use the byte array from stream function here.\r\n\r\n            var length = stream.Length;",
+      "StartLine": 19,
+      "EndLine": 25
+    },
+    {
+      "Id": 137,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Advanced\\PdfEmbeddedFileStream.cs",
+      "Line": 30,
+      "Text": "bytesRead may be smaller than length.",
+      "Context": "            using (stream)\r\n            {\r\n                var bytesRead = stream.Read(bytes, 0, (int)length);\r\n                // TODO: bytesRead may be smaller than length.\r\n                //Debug.Assert(bytesRead != length);\r\n            }\r\n            InitializeNew(bytes, subType, modDate);",
+      "StartLine": 27,
+      "EndLine": 33
+    },
+    {
+      "Id": 138,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Advanced\\PdfEmbeddedFileStream.cs",
+      "Line": 58,
+      "Text": "remove",
+      "Context": "            Elements.SetName(Keys.Type, TypeValue);\r\n            Elements.SetInteger(\u0022/Length\u0022, bytes.Length);\r\n\r\n            // HACK TODO remove\r\n            Elements.SetName(Keys.Subtype, \u0022text/xml\u0022);\r\n            if (subType != null)\r\n                Elements.SetName(Keys.Subtype, subType);",
+      "StartLine": 55,
+      "EndLine": 61
+    },
+    {
+      "Id": 139,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Advanced\\PdfImportedObjectTable.cs",
+      "Line": 10,
+      "Text": "review",
+      "Context": "    /// Represents the imported objects of an external document. Used to cache objects that are\r\n    /// already imported when a PdfFormXObject is added to a page.\r\n    /// \u003C/summary\u003E\r\n    sealed class PdfImportedObjectTable  // TODO review\r\n    {\r\n        /// \u003Csummary\u003E\r\n        /// Initializes a new instance of this class with the document the objects are imported from.",
+      "StartLine": 7,
+      "EndLine": 13
+    },
+    {
+      "Id": 140,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Advanced\\PdfNameDictionary.cs",
+      "Line": 76,
+      "Text": "Remove",
+      "Context": "        }\r\n        PdfNameTreeNode? _dests;\r\n\r\n        //// TODO: Remove\r\n        //internal void AddEmbeddedFile(string name, Stream stream, out PdfFileSpecification fileSpecification, string? subType = null)\r\n        //{\r\n        //    var embeddedFiles = GetEmbeddedFiles();",
+      "StartLine": 73,
+      "EndLine": 79
+    },
+    {
+      "Id": 141,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Advanced\\PdfNameDictionary.cs",
+      "Line": 98,
+      "Text": "",
+      "Context": "            =\u003E Elements.TryGetValue(Keys.EmbeddedFiles, out _);\r\n\r\n        /// \u003Csummary\u003E\r\n        /// Get or created... TODO\r\n        /// \u003C/summary\u003E\r\n        [return: NotNullIfNotNull(nameof(create))]\r\n        internal PdfEmbeddedFiles? GetEmbeddedFiles(bool create = false)  // TODO: null or not null? =\u003E Use NotNullIfNotNullAttribute",
+      "StartLine": 95,
+      "EndLine": 101
+    },
+    {
+      "Id": 142,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Advanced\\PdfNameDictionary.cs",
+      "Line": 101,
+      "Text": "null or not null? =\u003E Use NotNullIfNotNullAttribute",
+      "Context": "        /// Get or created... TODO\r\n        /// \u003C/summary\u003E\r\n        [return: NotNullIfNotNull(nameof(create))]\r\n        internal PdfEmbeddedFiles? GetEmbeddedFiles(bool create = false)  // TODO: null or not null? =\u003E Use NotNullIfNotNullAttribute\r\n        {\r\n            var ef = Elements.GetRequiredDictionary\u003CPdfEmbeddedFiles\u003E(Keys.EmbeddedFiles,\r\n                create ? VCF.Create : VCF.None);",
+      "StartLine": 98,
+      "EndLine": 104
+    },
+    {
+      "Id": 143,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Advanced\\PdfPlaceholder.cs",
+      "Line": 7,
+      "Text": "review",
+      "Context": "using PdfSharp.Pdf.Internal;\r\nusing PdfSharp.Pdf.IO;\r\n\r\n// v7.0.0 TODO review\r\n\r\nnamespace PdfSharp.Pdf.Advanced\r\n{",
+      "StartLine": 4,
+      "EndLine": 10
+    },
+    {
+      "Id": 144,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Advanced\\PdfReference.cs",
+      "Line": 5,
+      "Text": "Move to Directory.Build.targets",
+      "Context": "// See the LICENSE file in the solution root for more information.\r\n\r\n// With this define each iref object gets a unique number (uid) to make them distinguishable in the debugger.\r\n#define UNIQUE_IREF_xxx  // TODO Move to Directory.Build.targets\r\n\r\nusing Microsoft.Extensions.Logging;\r\nusing PdfSharp.Logging;",
+      "StartLine": 2,
+      "EndLine": 8
+    },
+    {
+      "Id": 145,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Advanced\\PdfReference.cs",
+      "Line": 11,
+      "Text": "review MakeDocument and proxy objects",
+      "Context": "using PdfSharp.Logging;\r\nusing PdfSharp.Pdf.IO;\r\n\r\n// v7.0.0 TODO review MakeDocument and proxy objects\r\n\r\n\r\nnamespace PdfSharp.Pdf.Advanced",
+      "StartLine": 8,
+      "EndLine": 14
+    },
+    {
+      "Id": 146,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Advanced\\PdfReference.cs",
+      "Line": 308,
+      "Text": "Use it for all indirect objects.",
+      "Context": "        /// \u003Csummary\u003E\r\n        /// Not yet used.\r\n        /// \u003C/summary\u003E\r\n        internal int AddRef()  // TODO: Use it for all indirect objects.\r\n        {\r\n            return Interlocked.Increment(ref _refCount);\r\n        }",
+      "StartLine": 305,
+      "EndLine": 311
+    },
+    {
+      "Id": 147,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Advanced\\PdfResources.cs",
+      "Line": 307,
+      "Text": "#US373 Just a null check.",
+      "Context": "            {\r\n                _importedResourceNames = new();\r\n\r\n                //if (Elements[Keys.Font] != null) // TODO #US373 Just a null check.\r\n                //    Fonts.CollectResourceNames(_importedResourceNames);\r\n\r\n                //if (Elements[Keys.XObject] != null) // TODO #US373 Just a null check.",
+      "StartLine": 304,
+      "EndLine": 310
+    },
+    {
+      "Id": 148,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Advanced\\PdfResources.cs",
+      "Line": 310,
+      "Text": "#US373 Just a null check.",
+      "Context": "                //if (Elements[Keys.Font] != null) // TODO #US373 Just a null check.\r\n                //    Fonts.CollectResourceNames(_importedResourceNames);\r\n\r\n                //if (Elements[Keys.XObject] != null) // TODO #US373 Just a null check.\r\n                //    XObjects.CollectResourceNames(_importedResourceNames);\r\n\r\n                //if (Elements[Keys.ExtGState] != null) // TODO #US373 Just a null check.",
+      "StartLine": 307,
+      "EndLine": 313
+    },
+    {
+      "Id": 149,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Advanced\\PdfResources.cs",
+      "Line": 313,
+      "Text": "#US373 Just a null check.",
+      "Context": "                //if (Elements[Keys.XObject] != null) // TODO #US373 Just a null check.\r\n                //    XObjects.CollectResourceNames(_importedResourceNames);\r\n\r\n                //if (Elements[Keys.ExtGState] != null) // TODO #US373 Just a null check.\r\n                //    ExtGStates.CollectResourceNames(_importedResourceNames);\r\n\r\n                //if (Elements[Keys.ColorSpace] != null) // TODO #US373 Just a null check.",
+      "StartLine": 310,
+      "EndLine": 316
+    },
+    {
+      "Id": 150,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Advanced\\PdfResources.cs",
+      "Line": 316,
+      "Text": "#US373 Just a null check.",
+      "Context": "                //if (Elements[Keys.ExtGState] != null) // TODO #US373 Just a null check.\r\n                //    ExtGStates.CollectResourceNames(_importedResourceNames);\r\n\r\n                //if (Elements[Keys.ColorSpace] != null) // TODO #US373 Just a null check.\r\n                //    ColorSpaces.CollectResourceNames(_importedResourceNames);\r\n\r\n                //if (Elements[Keys.Pattern] != null) // TODO #US373 Just a null check.",
+      "StartLine": 313,
+      "EndLine": 319
+    },
+    {
+      "Id": 151,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Advanced\\PdfResources.cs",
+      "Line": 319,
+      "Text": "#US373 Just a null check.",
+      "Context": "                //if (Elements[Keys.ColorSpace] != null) // TODO #US373 Just a null check.\r\n                //    ColorSpaces.CollectResourceNames(_importedResourceNames);\r\n\r\n                //if (Elements[Keys.Pattern] != null) // TODO #US373 Just a null check.\r\n                //    Patterns.CollectResourceNames(_importedResourceNames);\r\n\r\n                //if (Elements[Keys.Shading] != null) // TODO #US373 Just a null check.",
+      "StartLine": 316,
+      "EndLine": 322
+    },
+    {
+      "Id": 152,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Advanced\\PdfResources.cs",
+      "Line": 322,
+      "Text": "#US373 Just a null check.",
+      "Context": "                //if (Elements[Keys.Pattern] != null) // TODO #US373 Just a null check.\r\n                //    Patterns.CollectResourceNames(_importedResourceNames);\r\n\r\n                //if (Elements[Keys.Shading] != null) // TODO #US373 Just a null check.\r\n                //    Shadings.CollectResourceNames(_importedResourceNames);\r\n\r\n                //if (Elements[Keys.Properties] != null) // TODO #US373 Just a null check.",
+      "StartLine": 319,
+      "EndLine": 325
+    },
+    {
+      "Id": 153,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Advanced\\PdfResources.cs",
+      "Line": 325,
+      "Text": "#US373 Just a null check.",
+      "Context": "                //if (Elements[Keys.Shading] != null) // TODO #US373 Just a null check.\r\n                //    Shadings.CollectResourceNames(_importedResourceNames);\r\n\r\n                //if (Elements[Keys.Properties] != null) // TODO #US373 Just a null check.\r\n                //    Properties.CollectResourceNames(_importedResourceNames);\r\n\r\n                if (Elements.HasValue(Keys.Font)) // #US373",
+      "StartLine": 322,
+      "EndLine": 328
+    },
+    {
+      "Id": 154,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Advanced\\PdfTrailer.cs",
+      "Line": 70,
+      "Text": "Check what happened here: Why found we this bug so late?",
+      "Context": "            var id = trailer.Elements.GetArray(Keys.ID);\r\n            if (id != null)\r\n            {\r\n                // TODO: Check what happened here: Why found we this bug so late?\r\n                id = id.Clone();\r\n                Elements.SetValue(Keys.ID, id);\r\n            }",
+      "StartLine": 67,
+      "EndLine": 73
+    },
+    {
+      "Id": 155,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Advanced\\PdfTrailer.cs",
+      "Line": 179,
+      "Text": "When can this happen??",
+      "Context": "        internal override void WriteObject(PdfWriter writer)\r\n        {\r\n            // Delete /XRefStm entry, if any.\r\n            // HACK_OLD: TODO When can this happen??\r\n            Elements.Remove(Keys.XRefStm);\r\n\r\n            // Don\u2019t encrypt myself.",
+      "StartLine": 176,
+      "EndLine": 182
+    },
+    {
+      "Id": 156,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Advanced\\PdfTrailer.cs",
+      "Line": 203,
+      "Text": "#US373",
+      "Context": "            do\r\n            {\r\n                //iref = currentTrailer.Elements[Keys.Root] as PdfReference;\r\n                iref = currentTrailer.Elements.GetReference(Keys.Root); // TODO #US373\r\n                //if (iref != null \u0026\u0026 iref.Value == null)\r\n                if (iref is { Value: null })\r\n                {",
+      "StartLine": 200,
+      "EndLine": 206
+    },
+    {
+      "Id": 157,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Advanced\\PdfTrailer.cs",
+      "Line": 217,
+      "Text": "#US373",
+      "Context": "\r\n            // /Info\r\n            //iref = Document.Trailer.Elements[Keys.Info] as PdfReference;\r\n            iref = Document.Trailer.Elements.GetReference(Keys.Info); // TODO #US373\r\n            if (iref is { Value: null })\r\n            {\r\n                iref = Document.IrefTable[iref.ObjectID];",
+      "StartLine": 214,
+      "EndLine": 220
+    },
+    {
+      "Id": 158,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Advanced\\PdfTrailer.cs",
+      "Line": 227,
+      "Text": "#US373",
+      "Context": "\r\n            // /Encrypt\r\n            //iref = Document.Trailer.Elements[Keys.Encrypt] as PdfReference;\r\n            iref = Document.Trailer.Elements.GetReference(Keys.Encrypt); // TODO #US373\r\n            if (iref != null)\r\n            {\r\n                if (iref.Value == null!)",
+      "StartLine": 224,
+      "EndLine": 230
+    },
+    {
+      "Id": 159,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Annotations\\IAnnotationAppearanceHandler.cs",
+      "Line": 13,
+      "Text": "This is BS",
+      "Context": "    /// \u003Csummary\u003E\r\n    /// Draws the visual representation of a form element.\r\n    /// \u003C/summary\u003E\r\n    public interface IAnnotationAppearanceHandler  // TODO This is BS\r\n    // TODO THHO4STLA Make it better.\r\n    {\r\n        /// \u003Csummary\u003E",
+      "StartLine": 10,
+      "EndLine": 16
+    },
+    {
+      "Id": 160,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Annotations\\IAnnotationAppearanceHandler.cs",
+      "Line": 14,
+      "Text": "THHO4STLA Make it better.",
+      "Context": "    /// Draws the visual representation of a form element.\r\n    /// \u003C/summary\u003E\r\n    public interface IAnnotationAppearanceHandler  // TODO This is BS\r\n    // TODO THHO4STLA Make it better.\r\n    {\r\n        /// \u003Csummary\u003E\r\n        /// Draws the visual representation of a form element.",
+      "StartLine": 11,
+      "EndLine": 17
+    },
+    {
+      "Id": 161,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Annotations\\Pdf3DAnnotation.cs",
+      "Line": 92,
+      "Text": "Check type.",
+      "Context": "            /// and height, respectively, of Rect.\r\n            /// \u003C/summary\u003E\r\n            [KeyInfo(KeyType.Rectangle | KeyType.Optional)]\r\n            public const string _3DB = \u0022/3DB\u0022; // TODO Check type.\r\n\r\n            /// \u003Csummary\u003E\r\n            /// (Optional; PDF 2.0) A 3D units dictionary that specifies the units definitions for",
+      "StartLine": 89,
+      "EndLine": 95
+    },
+    {
+      "Id": 162,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Annotations\\PdfAnnotation.cs",
+      "Line": 8,
+      "Text": "review",
+      "Context": "using PdfSharp.Pdf.Advanced;\r\nusing PdfSharp.Pdf.PdfDictionaryExtensions;\r\n\r\n// v7.0.0 TODO review\r\n\r\n#pragma warning disable CS1591 // TODO_DOC: Missing XML comment for publicly visible type or member\r\n",
+      "StartLine": 5,
+      "EndLine": 11
+    },
+    {
+      "Id": 163,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Annotations\\PdfAnnotation.cs",
+      "Line": 128,
+      "Text": "Check if update /M is correct.",
+      "Context": "            set\r\n            {\r\n                Elements.SetRectangle(Keys.Rect, value);\r\n                // TODO: Check if update /M is correct.\r\n                //Elements.SetDateTime(Keys.M, DateTimeOffset.Now);\r\n            }\r\n        }",
+      "StartLine": 125,
+      "EndLine": 131
+    },
+    {
+      "Id": 164,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Annotations\\PdfAnnotation.cs",
+      "Line": 133,
+      "Text": "Define the space names",
+      "Context": "            }\r\n        }\r\n\r\n        // TODO Define the space names\r\n        public XRect PageRectangle\r\n        {\r\n            get",
+      "StartLine": 130,
+      "EndLine": 136
+    },
+    {
+      "Id": 165,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Annotations\\PdfAnnotation.cs",
+      "Line": 143,
+      "Text": "Mist!",
+      "Context": "\r\n                var pdfRect = Elements.GetRectangle(Keys.Rect);\r\n                if (pdfRect == null)\r\n                    return XRect.Empty; // TODO Mist!\r\n\r\n                return new(pdfRect.X1, Page.Height.Point - pdfRect.Y1 - pdfRect.Height, pdfRect.Width, pdfRect.Height);\r\n            }",
+      "StartLine": 140,
+      "EndLine": 146
+    },
+    {
+      "Id": 166,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Annotations\\PdfAnnotation.cs",
+      "Line": 727,
+      "Text": "Remove this. See PdfMarkupAnnotation.",
+      "Context": "\r\n            // ----- Excerpt of entries specific to markup annotations ----------------------------------\r\n\r\n#if true_ // TODO Remove this. See PdfMarkupAnnotation.\r\n            /// \u003Csummary\u003E\r\n            /// (Optional; PDF 1.1) The text label to be displayed in the title bar of the annotation\u2019s\r\n            /// pop-up window when open and active. By convention, this entry identifies",
+      "StartLine": 724,
+      "EndLine": 730
+    },
+    {
+      "Id": 167,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Annotations\\PdfAnnotations.cs",
+      "Line": 8,
+      "Text": "review",
+      "Context": "using PdfSharp.Pdf.Forms;\r\nusing PdfSharp.Pdf.Advanced;\r\n\r\n// v7.0.0 TODO review \r\n\r\nnamespace PdfSharp.Pdf.Annotations\r\n{",
+      "StartLine": 5,
+      "EndLine": 11
+    },
+    {
+      "Id": 168,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Annotations\\PdfBorderEffect.cs",
+      "Line": 38,
+      "Text": "",
+      "Context": "\r\n        void Initialize()\r\n        {\r\n            // TODO\r\n            //Elements.SetName(Keys.Type, \u0022/Annot\u0022);\r\n            //Elements.SetDateTime(Keys.M, DateTimeOffset.Now);\r\n        }",
+      "StartLine": 35,
+      "EndLine": 41
+    },
+    {
+      "Id": 169,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Annotations\\PdfLinkAnnotation.cs",
+      "Line": 9,
+      "Text": "review creator functions",
+      "Context": "using PdfSharp.Pdf.IO;\r\nusing PdfSharp.Pdf.Internal;\r\n\r\n// v7.0.0 TODO review creator functions\r\n\r\n#pragma warning disable CS1591 // TODO_DOC: Missing XML comment for publicly visible type or member\r\n",
+      "StartLine": 6,
+      "EndLine": 12
+    },
+    {
+      "Id": 170,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Annotations\\PdfLinkAnnotation.cs",
+      "Line": 22,
+      "Text": "un-nest",
+      "Context": "        Document,\r\n        NamedDestination,\r\n        Web,\r\n        File // TODO: un-nest\r\n    }\r\n}\r\n",
+      "StartLine": 19,
+      "EndLine": 25
+    },
+    {
+      "Id": 171,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Annotations\\PdfLinkAnnotation.cs",
+      "Line": 172,
+      "Text": "Dangerous bug. Page binds to PdfDictionary and creates a type transformation.",
+      "Context": "        {\r\n            EnsurePageHasDocument(page);\r\n\r\n            //PdfLinkAnnotation link = new PdfLinkAnnotation(page);  // TODO: Dangerous bug. Page binds to PdfDictionary and creates a type transformation. \r\n            PdfLinkAnnotation link = new PdfLinkAnnotation(page.Document);\r\n            link._linkType = PdfLinkAnnotationTypes.NamedDestination;\r\n            link.Rectangle = rect;",
+      "StartLine": 169,
+      "EndLine": 175
+    },
+    {
+      "Id": 172,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Annotations\\PdfLinkAnnotation.cs",
+      "Line": 271,
+      "Text": "#US373 Just a null check.",
+      "Context": "            // \u201CIf neither the Border nor the BS entry is present, the border is drawn as a solid line with a width of 1 point.\u201D\r\n            // After this issue was fixed in newer Reader versions older PDFsharp created documents show an ugly solid border.\r\n            // The following hack fixes this by specifying a 0 width border.\r\n            //if (Elements[Keys.BS] == null) // TODO #US373 Just a null check.\r\n            if (!Elements.HasValue(Keys.BS)) // #US373\r\n                Elements[Keys.BS] = new PdfLiteral(\u0022\u003C\u003C/Type/Border/W 0\u003E\u003E\u0022);\r\n",
+      "StartLine": 268,
+      "EndLine": 274
+    },
+    {
+      "Id": 173,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Annotations\\PdfLinkAnnotation.cs",
+      "Line": 276,
+      "Text": "#US373 Just a null check.",
+      "Context": "                Elements[Keys.BS] = new PdfLiteral(\u0022\u003C\u003C/Type/Border/W 0\u003E\u003E\u0022);\r\n\r\n            // May be superfluous. See comment above.\r\n            //if (Elements[PdfAnnotation.Keys.Border] == null) // TODO #US373 Just a null check.\r\n            if (!Elements.HasValue(PdfAnnotation.Keys.Border)) // #US373\r\n                Elements[PdfAnnotation.Keys.Border] = new PdfLiteral(\u0022[0 0 0]\u0022);\r\n",
+      "StartLine": 273,
+      "EndLine": 279
+    },
+    {
+      "Id": 174,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Annotations\\PdfLinkAnnotation.cs",
+      "Line": 292,
+      "Text": "Use format strings for double.",
+      "Context": "                        destIndex = Owner.PageCount;\r\n                    destIndex--;\r\n                    dest = Owner.Pages[destIndex];\r\n                    // TODO: Use format strings for double.\r\n                    if (_point.HasValue)\r\n                    {\r\n                        Elements[Keys.Dest] = new PdfLiteral(Invariant($\u0022[{dest.ObjectNumber} 0 R /XYZ {_point.Value.X} {_point.Value.Y} 0]\u0022));",
+      "StartLine": 289,
+      "EndLine": 295
+    },
+    {
+      "Id": 175,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Annotations\\PdfStampAnnotation.cs",
+      "Line": 6,
+      "Text": "review creator functions",
+      "Context": "\r\nusing PdfSharp.Drawing;\r\n\r\n// v7.0.0 TODO review creator functions\r\n\r\n#pragma warning disable CS1591 // TODO_DOC: Missing XML comment for publicly visible type or member\r\n",
+      "StartLine": 3,
+      "EndLine": 9
+    },
+    {
+      "Id": 176,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Annotations\\PdfTextAnnotation.cs",
+      "Line": 4,
+      "Text": "review",
+      "Context": "// PDFsharp - A .NET library for processing PDF\r\n// See the LICENSE file in the solution root for more information.\r\n\r\n// v7.0.0 TODO review\r\n\r\n#pragma warning disable CS1591 // TODO_DOC: Missing XML comment for publicly visible type or member\r\n",
+      "StartLine": 1,
+      "EndLine": 7
+    },
+    {
+      "Id": 177,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Annotations\\PdfWidgetAnnotation.cs",
+      "Line": 9,
+      "Text": "review",
+      "Context": "using PdfSharp.Pdf.Forms;\r\nusing PdfSharp.Pdf.Advanced;\r\n\r\n// v7.0.0 TODO review\r\n\r\n#pragma warning disable CS1591 // TODO_DOC: Missing XML comment for publicly visible type or member\r\n",
+      "StartLine": 6,
+      "EndLine": 12
+    },
+    {
+      "Id": 178,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Attachments\\EmbeddedFilesManager.cs",
+      "Line": 67,
+      "Text": "Should return non-nullable object.",
+      "Context": "        /// \u003Cparam name=\u0022compressStream\u0022\u003E\u003C/param\u003E\r\n        public void AddFile(EmbeddedFileInfo fileInfo, bool compressStream = true)\r\n        {\r\n            //// TODO: Should return non-nullable object.\r\n            //var embeddedFiles = _document.Catalog.Names.GetEmbeddedFiles(true)\r\n            //    ?? throw new InvalidOperationException(SyMsgs.UnexpectedNullValueRetrieved(\r\n            //        $\u0022Function: {nameof(EmbeddedFilesManager)}.{nameof(AddFile)}.\u0022).Message);",
+      "StartLine": 64,
+      "EndLine": 70
+    },
+    {
+      "Id": 179,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Attachments\\EmbeddedFilesManager.cs",
+      "Line": 75,
+      "Text": "compress",
+      "Context": "            var embeddedFiles = _document.Catalog.Names.GetEmbeddedFiles(true);\r\n\r\n            //var embeddedFileStream = new PdfEmbeddedFileStream(_document, fileInfo.Data, fileInfo.FileType,\r\n            //      fileInfo.ModificationTime);  // TODO compress\r\n            //var fileSpecification = new PdfFileSpecification(_document, embeddedFileStream, fileInfo.FileName);\r\n\r\n            var fileSpecification = new PdfFileSpecification(_document, fileInfo);",
+      "StartLine": 72,
+      "EndLine": 78
+    },
+    {
+      "Id": 180,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Attachments\\PdfAFRelationship.cs",
+      "Line": 13,
+      "Text": "clean up   #US322",
+      "Context": "    /// These values represent the following relationships:\r\n    /// \u003C/summary\u003E\r\n    // ReSharper disable once InconsistentNaming\r\n    public static class PdfAFRelationship // TODO: clean up   #US322\r\n    {\r\n        /// \u003Csummary\u003E\r\n        /// shall be used when the relationship is not known or cannot be described using one of the other values.",
+      "StartLine": 10,
+      "EndLine": 16
+    },
+    {
+      "Id": 181,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Attachments\\PdfEmbeddedFiles.cs",
+      "Line": 47,
+      "Text": "Check transformation in ArrayElements.GetItemInternal(...)",
+      "Context": "                    //var fc = PdfObjectsHelper.TransformItem\u003CPdfFileSpecification\u003E(item);\r\n                    //var fc = PdfObjectsHelper.TransformArrayItem\u003CPdfFileSpecification\u003E(names, idx * 2 \u002B 1);\r\n#if true\r\n                    // #warning TODO Check transformation in ArrayElements.GetItemInternal(...)\r\n                    var fc = names.Elements.GetValue\u003CPdfFileSpecification\u003E(idx * 2 \u002B 1);\r\n#else\r\n                    var fc = PdfObjectsHelper.TransformArrayItem\u003CPdfFileSpecification\u003E(names, idx * 2 \u002B 1);",
+      "StartLine": 44,
+      "EndLine": 50
+    },
+    {
+      "Id": 182,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Attachments\\PdfEmbeddedFiles.cs",
+      "Line": 84,
+      "Text": "Should not come here.",
+      "Context": "                return fs;\r\n            }\r\n\r\n            // TODO Should not come here.\r\n            return (PdfFileSpecification)item;\r\n        }\r\n",
+      "StartLine": 81,
+      "EndLine": 87
+    },
+    {
+      "Id": 183,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Attachments\\PdfEmbeddedFiles.cs",
+      "Line": 102,
+      "Text": "",
+      "Context": "            if (item is PdfFileSpecification fs)\r\n                return fs;\r\n\r\n            Debugger.Break(); // TODO\r\n            return null;\r\n        }\r\n",
+      "StartLine": 99,
+      "EndLine": 105
+    },
+    {
+      "Id": 184,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Attachments\\PdfFileSpecification.cs",
+      "Line": 15,
+      "Text": "move file from PdfSharp.Pdf.Advanced to PdfSharp.Pdf.Attachments.",
+      "Context": "    /// \u003C/summary\u003E\r\n    public class PdfFileSpecification : PdfDictionary\r\n    {\r\n        // TODO: move file from PdfSharp.Pdf.Advanced to PdfSharp.Pdf.Attachments.\r\n\r\n        // Reference 2.0: 7.11.3  File specification dictionaries / Page 134\r\n",
+      "StartLine": 12,
+      "EndLine": 18
+    },
+    {
+      "Id": 185,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Attachments\\PdfFileSpecification.cs",
+      "Line": 38,
+      "Text": "compress",
+      "Context": "\r\n            var embeddedFileStream = new PdfEmbeddedFileStream(document, embeddedFileInfo.Data,\r\n                embeddedFileInfo.FileType,\r\n                embeddedFileInfo.ModificationTime); // TODO compress\r\n            document.Internals.AddObject(embeddedFileStream);\r\n\r\n            var embeddedFileDictionary = new PdfDictionary(document);",
+      "StartLine": 35,
+      "EndLine": 41
+    },
+    {
+      "Id": 186,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Attachments\\PdfFileSpecification.cs",
+      "Line": 79,
+      "Text": "Nothing???",
+      "Context": "        internal PdfFileSpecification(PdfDictionary dict)\r\n            : base(dict)\r\n        {\r\n            // TODO: Nothing???\r\n        }\r\n\r\n        /// \u003Csummary\u003E",
+      "StartLine": 76,
+      "EndLine": 82
+    },
+    {
+      "Id": 187,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Attachments\\PdfFileSpecification.cs",
+      "Line": 155,
+      "Text": "#US373",
+      "Context": "                info.Description = desc;\r\n\r\n            //var @params = efs.Elements[PdfEmbeddedFileStream.Keys.Params].AsDictionary();\r\n            var @params = efs.Elements.GetDictionary(PdfEmbeddedFileStream.Keys.Params); // TODO #US373\r\n            if (@params != null)  // TODO: StL: params is never null.\r\n            {\r\n                if (@params.Elements.TryGetDateTime(PdfEmbeddedFileParameters.Keys.CreationDate, out var creationDate))",
+      "StartLine": 152,
+      "EndLine": 158
+    },
+    {
+      "Id": 188,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Attachments\\PdfFileSpecification.cs",
+      "Line": 156,
+      "Text": "StL: params is never null.",
+      "Context": "\r\n            //var @params = efs.Elements[PdfEmbeddedFileStream.Keys.Params].AsDictionary();\r\n            var @params = efs.Elements.GetDictionary(PdfEmbeddedFileStream.Keys.Params); // TODO #US373\r\n            if (@params != null)  // TODO: StL: params is never null.\r\n            {\r\n                if (@params.Elements.TryGetDateTime(PdfEmbeddedFileParameters.Keys.CreationDate, out var creationDate))\r\n                    info.CreationTime = creationDate;",
+      "StartLine": 153,
+      "EndLine": 159
+    },
+    {
+      "Id": 189,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Content\\ContentReader.cs",
+      "Line": 6,
+      "Text": "",
+      "Context": "\r\nusing PdfSharp.Pdf.Content.Objects;\r\n\r\n// v7.0.0 TODO\r\n\r\nnamespace PdfSharp.Pdf.Content\r\n{",
+      "StartLine": 3,
+      "EndLine": 9
+    },
+    {
+      "Id": 190,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Content\\ContentReader.cs",
+      "Line": 10,
+      "Text": "FormsCleanUp: Remove Content and Content.Objects and replace with Content2 and Content2.Objects:",
+      "Context": "\r\nnamespace PdfSharp.Pdf.Content\r\n{\r\n    // TODO: FormsCleanUp: Remove Content and Content.Objects and replace with Content2 and Content2.Objects:\r\n    // Attention: Content(.Objects) classes ContentReader, ContentReaderException, ContentWriter, OpCodeName, CSequence, CName, CArray, COperator, OpCodes are still in use.\r\n    // Change the namespace in the using classes and test it before removal.\r\n",
+      "StartLine": 7,
+      "EndLine": 13
+    },
+    {
+      "Id": 191,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Content\\ContentReaderException.cs",
+      "Line": 4,
+      "Text": "",
+      "Context": "// PDFsharp - A .NET library for processing PDF\r\n// See the LICENSE file in the solution root for more information.\r\n\r\n// v7.0.0 TODO\r\n\r\nnamespace PdfSharp.Pdf.Content\r\n{",
+      "StartLine": 1,
+      "EndLine": 7
+    },
+    {
+      "Id": 192,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Content\\ContentWriter.cs",
+      "Line": 247,
+      "Text": "",
+      "Context": "    /// \u003C/summary\u003E\r\n    public enum ContentWriterLayout\r\n    {\r\n        // TODO\r\n\r\n        /// \u003Csummary\u003E\r\n        /// The content stream is written in one single line.",
+      "StartLine": 244,
+      "EndLine": 250
+    },
+    {
+      "Id": 193,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Content.Objects\\CObjects.cs",
+      "Line": 8,
+      "Text": "",
+      "Context": "using System.Text;\r\nusing PdfSharp.Internal;\r\n\r\n// v7.0.0 TODO\r\n\r\n#pragma warning disable CS1591 // TODO_DOC: Missing XML comment for publicly visible type or member\r\n",
+      "StartLine": 5,
+      "EndLine": 11
+    },
+    {
+      "Id": 194,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Content.Objects\\CObjects.cs",
+      "Line": 12,
+      "Text": "split into single files",
+      "Context": "\r\n#pragma warning disable CS1591 // TODO_DOC: Missing XML comment for publicly visible type or member\r\n\r\nnamespace PdfSharp.Pdf.Content.Objects // TODO: split into single files\r\n{\r\n    /// \u003Csummary\u003E\r\n    /// Base class for all PDF content stream objects.",
+      "StartLine": 9,
+      "EndLine": 15
+    },
+    {
+      "Id": 195,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Content.Objects\\CObjects.cs",
+      "Line": 47,
+      "Text": "split into single files",
+      "Context": "    }\r\n}\r\n\r\nnamespace PdfSharp.Pdf.Content.Objects  // TODO: split into single files\r\n{\r\n    /// \u003Csummary\u003E\r\n    /// Represents a comment in a PDF content stream.",
+      "StartLine": 44,
+      "EndLine": 50
+    },
+    {
+      "Id": 196,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Content.Objects\\Operators.cs",
+      "Line": 4,
+      "Text": "",
+      "Context": "// PDFsharp - A .NET library for processing PDF\r\n// See the LICENSE file in the solution root for more information.\r\n\r\n// v7.0.0 TODO\r\n\r\nnamespace PdfSharp.Pdf.Content.Objects\r\n{",
+      "StartLine": 1,
+      "EndLine": 7
+    },
+    {
+      "Id": 197,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Content.Objects\\Operators.cs",
+      "Line": 113,
+      "Text": "Make all these OpCodes internal/public? Or don\u2019t use them in UpdateTextFieldAppearanceStream().",
+      "Context": "        // ReSharper disable InconsistentNaming\r\n        // ReSharper disable StringLiteralTypo\r\n\r\n        // TODO: Make all these OpCodes internal/public? Or don\u2019t use them in UpdateTextFieldAppearanceStream().\r\n\r\n        static readonly OpCode Dictionary = new(\u0022Dictionary\u0022, OpCodeName.Dictionary, -1, \u0022name, dictionary\u0022, OpCodeFlags.None,\r\n            \u0022E.g.: /Name \u003C\u003C ... \u003E\u003E\u0022);",
+      "StartLine": 110,
+      "EndLine": 116
+    },
+    {
+      "Id": 198,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Filters\\Filtering.cs",
+      "Line": 272,
+      "Text": "Make sure Decode is never called with a reference.",
+      "Context": "            byte[]? result = null;\r\n\r\n            // #US373.\r\n//            // TODO Make sure Decode is never called with a reference.\r\n//#if true\r\n//            PdfReference.Dereference(ref filterItem);\r\n//#else",
+      "StartLine": 269,
+      "EndLine": 275
+    },
+    {
+      "Id": 199,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Filters\\Filtering.cs",
+      "Line": 283,
+      "Text": "Make sure Decode is never called with a reference.",
+      "Context": "//            }\r\n//#endif\r\n\r\n//            // TODO Make sure Decode is never called with a reference.\r\n//            if (decodeParms is not null)\r\n//                PdfReference.Dereference(ref decodeParms);\r\n",
+      "StartLine": 280,
+      "EndLine": 286
+    },
+    {
+      "Id": 200,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Forms\\Design.cs",
+      "Line": 10,
+      "Text": "review, Fields OTT",
+      "Context": "\r\n#pragma warning disable CS1591 // TODO_DOC: Missing XML comment for publicly visible type or member\r\n\r\n// v7.0.0 TODO review, Fields OTT\r\n\r\nnamespace PdfSharp.Pdf.Forms\r\n{",
+      "StartLine": 7,
+      "EndLine": 13
+    },
+    {
+      "Id": 201,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Forms\\Design.cs",
+      "Line": 18,
+      "Text": "FormsCleanUp: Move to own file.",
+      "Context": "    /// Base class for all interactive form (AcroForm) fields.\r\n    /// Fields are always created as indirect objects.\r\n    /// \u003C/summary\u003E\r\n    public abstract class PdfFormField : PdfDictionary // TODO: FormsCleanUp: Move to own file.\r\n    {\r\n        // Reference 2.0: 12.7.4  Field dictionaries / Page 530\r\n",
+      "StartLine": 15,
+      "EndLine": 21
+    },
+    {
+      "Id": 202,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Forms\\Design.cs",
+      "Line": 343,
+      "Text": "FormsCleanUp: Remove. Use GetAsWidgetAnnotation() or TryGetAsWidgetAnnotation() instead.",
+      "Context": "        /// \u003Csummary\u003E\r\n        /// Gets a value indicating whether Acro field contains keys of a PdfWidgetAnnotation.\r\n        /// \u003C/summary\u003E\r\n        public bool ContainsWidgetPart // TODO: FormsCleanUp: Remove. Use GetAsWidgetAnnotation() or TryGetAsWidgetAnnotation() instead.\r\n        {\r\n            get\r\n            {",
+      "StartLine": 340,
+      "EndLine": 346
+    },
+    {
+      "Id": 203,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Forms\\Design.cs",
+      "Line": 347,
+      "Text": "Test may be too simple.",
+      "Context": "        {\r\n            get\r\n            {\r\n                // TODO: Test may be too simple.\r\n                if (Elements.TryGetName(\u0022/Subtype\u0022, out var value))\r\n                {\r\n                    return value == \u0022/Widget\u0022;",
+      "StartLine": 344,
+      "EndLine": 350
+    },
+    {
+      "Id": 204,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Forms\\Design.cs",
+      "Line": 563,
+      "Text": "MaOs4StLa What does that mean: Node interactive form (AcroForm) fields.",
+      "Context": "namespace PdfSharp.Pdf.Forms\r\n{\r\n    /// \u003Csummary\u003E\r\n    /// TODO MaOs4StLa What does that mean: Node interactive form (AcroForm) fields.\r\n    /// \u003C/summary\u003E\r\n    public class PdfFormFieldWidget : PdfFormField // TODO: FormsCleanUp: Move to own file.\r\n    {",
+      "StartLine": 560,
+      "EndLine": 566
+    },
+    {
+      "Id": 205,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Forms\\Design.cs",
+      "Line": 565,
+      "Text": "FormsCleanUp: Move to own file.",
+      "Context": "    /// \u003Csummary\u003E\r\n    /// TODO MaOs4StLa What does that mean: Node interactive form (AcroForm) fields.\r\n    /// \u003C/summary\u003E\r\n    public class PdfFormFieldWidget : PdfFormField // TODO: FormsCleanUp: Move to own file.\r\n    {\r\n        //   // Reference 2.0: 12.7.4  Field dictionaries / Page 530\r\n",
+      "StartLine": 562,
+      "EndLine": 568
+    },
+    {
+      "Id": 206,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Forms\\Design.cs",
+      "Line": 599,
+      "Text": "FormsCleanUp: Move to own file.",
+      "Context": "\r\nnamespace PdfSharp.Pdf.Forms\r\n{\r\n    public abstract class PdfFormTextFieldBase : PdfFormField // TODO: FormsCleanUp: Move to own file.\r\n    {\r\n        // Reference 2.0: 12.7.4.3  Variable text / Page 533\r\n",
+      "StartLine": 596,
+      "EndLine": 602
+    },
+    {
+      "Id": 207,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Forms\\Design.cs",
+      "Line": 688,
+      "Text": "FormsCleanUp: Move to own file.",
+      "Context": "\r\nnamespace PdfSharp.Pdf.Forms\r\n{\r\n    internal static class PdfFormFieldType // TODO: FormsCleanUp: Move to own file.\r\n    {\r\n        // Reference 2.0: 12.7.5  Field types / Page 535\r\n        public const string ButtonLiteral = \u0022/Btn\u0022;",
+      "StartLine": 685,
+      "EndLine": 691
+    },
+    {
+      "Id": 208,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Forms\\Design.cs",
+      "Line": 705,
+      "Text": "FormsCleanUp: Move to own file.",
+      "Context": "\r\nnamespace PdfSharp.Pdf.Forms\r\n{\r\n    public abstract class PdfFormButtonField : PdfFormField // TODO: FormsCleanUp: Move to own file.\r\n    {\r\n        // Reference 2.0: 12.7.5.2  Button fields / Page 535\r\n",
+      "StartLine": 702,
+      "EndLine": 708
+    },
+    {
+      "Id": 209,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Forms\\Design.cs",
+      "Line": 743,
+      "Text": "FormsCleanUp: Move to own file.",
+      "Context": "\r\nnamespace PdfSharp.Pdf.Forms\r\n{\r\n    public class PdfFormPushButtonField : PdfFormButtonField // TODO: FormsCleanUp: Move to own file.\r\n    {\r\n        // Reference 2.0: 12.7.5.2.2  Push-buttons / Page 536\r\n",
+      "StartLine": 740,
+      "EndLine": 746
+    },
+    {
+      "Id": 210,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Forms\\Design.cs",
+      "Line": 781,
+      "Text": "FormsCleanUp: Move to own file.",
+      "Context": "\r\nnamespace PdfSharp.Pdf.Forms\r\n{\r\n    public abstract class PdfFormCheckBoxOrRadioButtonField : PdfFormButtonField // TODO: FormsCleanUp: Move to own file.\r\n    {\r\n        // Reference 2.0: 12.7.5.2.3 Check boxes / Page 536\r\n",
+      "StartLine": 778,
+      "EndLine": 784
+    },
+    {
+      "Id": 211,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Forms\\Design.cs",
+      "Line": 835,
+      "Text": "FormsCleanUp: Move to own file.",
+      "Context": "\r\nnamespace PdfSharp.Pdf.Forms\r\n{\r\n    public class PdfFormCheckBoxField : PdfFormCheckBoxOrRadioButtonField // TODO: FormsCleanUp: Move to own file.\r\n    {\r\n        // Reference 2.0: 12.7.5.2.3 Check boxes / Page 536\r\n",
+      "StartLine": 832,
+      "EndLine": 838
+    },
+    {
+      "Id": 212,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Forms\\Design.cs",
+      "Line": 866,
+      "Text": "FormsCleanUp: Move to own file.",
+      "Context": "\r\nnamespace PdfSharp.Pdf.Forms\r\n{\r\n    public class PdfFormRadioButtonField : PdfFormCheckBoxOrRadioButtonField // TODO: FormsCleanUp: Move to own file.\r\n    {\r\n        // Reference 2.0: 12.7.5.2.4 Radio buttons / Page 538\r\n",
+      "StartLine": 863,
+      "EndLine": 869
+    },
+    {
+      "Id": 213,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Forms\\Design.cs",
+      "Line": 899,
+      "Text": "FormsCleanUp: Move to own file.",
+      "Context": "\r\nnamespace PdfSharp.Pdf.Forms\r\n{\r\n    public class PdfFormTextField : PdfFormTextFieldBase // TODO: FormsCleanUp: Move to own file.\r\n    {\r\n        // Reference 2.0: 12.7.5.3  Text fields / Page 539\r\n",
+      "StartLine": 896,
+      "EndLine": 902
+    },
+    {
+      "Id": 214,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Forms\\Design.cs",
+      "Line": 957,
+      "Text": "FormsCleanUp: Move to own file.",
+      "Context": "\r\nnamespace PdfSharp.Pdf.Forms\r\n{\r\n    public abstract class PdfFormChoiceField : PdfFormTextFieldBase // TODO: FormsCleanUp: Move to own file.\r\n    {\r\n        // Reference 2.0: 12.7.5.4  Choice fields / Page 541\r\n",
+      "StartLine": 954,
+      "EndLine": 960
+    },
+    {
+      "Id": 215,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Forms\\Design.cs",
+      "Line": 1040,
+      "Text": "FormsCleanUp: Move to own file.",
+      "Context": "\r\nnamespace PdfSharp.Pdf.Forms\r\n{\r\n    public class PdfFormListBoxField : PdfFormChoiceField // TODO: FormsCleanUp: Move to own file.\r\n    {\r\n        // Reference 2.0: 12.7.5.4  Choice fields / Page 541\r\n",
+      "StartLine": 1037,
+      "EndLine": 1043
+    },
+    {
+      "Id": 216,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Forms\\Design.cs",
+      "Line": 1073,
+      "Text": "FormsCleanUp: Move to own file.",
+      "Context": "\r\nnamespace PdfSharp.Pdf.Forms\r\n{\r\n    public class PdfFormComboBoxField : PdfFormChoiceField // TODO: FormsCleanUp: Move to own file.\r\n    {\r\n        // Reference 2.0: 12.7.5.4  Choice fields / Page 541\r\n",
+      "StartLine": 1070,
+      "EndLine": 1076
+    },
+    {
+      "Id": 217,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Forms\\Design.cs",
+      "Line": 1107,
+      "Text": "FormsCleanUp: Move to own file.",
+      "Context": "\r\nnamespace PdfSharp.Pdf.Forms\r\n{\r\n    public class PdfFormSignatureField : PdfFormTextFieldBase // TODO: FormsCleanUp: Move to own file.\r\n    {\r\n        // Reference 2.0: 12.7.5.5  Signature fields / Page 543\r\n",
+      "StartLine": 1104,
+      "EndLine": 1110
+    },
+    {
+      "Id": 218,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Forms\\Design.cs",
+      "Line": 1215,
+      "Text": "FormsCleanUp: NOT USED BY NOW! Move to own file.",
+      "Context": "\r\nnamespace PdfSharp.Pdf.Forms\r\n{\r\n    public class PdfFormSignatureFieldLock : PdfDictionary // TODO: FormsCleanUp: NOT USED BY NOW! Move to own file.\r\n    {\r\n        // Reference 2.0: TODO\r\n",
+      "StartLine": 1212,
+      "EndLine": 1218
+    },
+    {
+      "Id": 219,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Forms\\Design.cs",
+      "Line": 1217,
+      "Text": "",
+      "Context": "{\r\n    public class PdfFormSignatureFieldLock : PdfDictionary // TODO: FormsCleanUp: NOT USED BY NOW! Move to own file.\r\n    {\r\n        // Reference 2.0: TODO\r\n\r\n        /// \u003Csummary\u003E\r\n        /// Initializes a new instance of the \u003Csee cref=\u0022PdfFormSignatureFieldLock\u0022 /\u003E class.",
+      "StartLine": 1214,
+      "EndLine": 1220
+    },
+    {
+      "Id": 220,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Forms\\Design.cs",
+      "Line": 1237,
+      "Text": "",
+      "Context": "        /// \u003Csummary\u003E\r\n        /// Predefined keys of this dictionary.\r\n        /// \u003C/summary\u003E\r\n        public class Keys : KeysBase  // TODO\r\n        {\r\n            // TODO Reference 2.0: Table 237 \u2014 Entries in a signature field seed value dictionary / Page 545\r\n",
+      "StartLine": 1234,
+      "EndLine": 1240
+    },
+    {
+      "Id": 221,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Forms\\Design.cs",
+      "Line": 1239,
+      "Text": "Reference 2.0: Table 237 \u2014 Entries in a signature field seed value dictionary / Page 545",
+      "Context": "        /// \u003C/summary\u003E\r\n        public class Keys : KeysBase  // TODO\r\n        {\r\n            // TODO Reference 2.0: Table 237 \u2014 Entries in a signature field seed value dictionary / Page 545\r\n\r\n            /// \u003Csummary\u003E\r\n            /// \u003C/summary\u003E",
+      "StartLine": 1236,
+      "EndLine": 1242
+    },
+    {
+      "Id": 222,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Forms\\Design.cs",
+      "Line": 1262,
+      "Text": "FormsCleanUp: NOT USED BY NOW! Move to own file.",
+      "Context": "\r\nnamespace PdfSharp.Pdf.Forms\r\n{\r\n    public class PdfFormSignatureFieldSeedValue : PdfDictionary // TODO: FormsCleanUp: NOT USED BY NOW! Move to own file.\r\n    {\r\n        // Reference 2.0: TODO\r\n",
+      "StartLine": 1259,
+      "EndLine": 1265
+    },
+    {
+      "Id": 223,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Forms\\Design.cs",
+      "Line": 1264,
+      "Text": "",
+      "Context": "{\r\n    public class PdfFormSignatureFieldSeedValue : PdfDictionary // TODO: FormsCleanUp: NOT USED BY NOW! Move to own file.\r\n    {\r\n        // Reference 2.0: TODO\r\n\r\n        /// \u003Csummary\u003E\r\n        /// Initializes a new instance of the \u003Csee cref=\u0022PdfFormSignatureFieldSeedValue\u0022 /\u003E class.",
+      "StartLine": 1261,
+      "EndLine": 1267
+    },
+    {
+      "Id": 224,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Forms\\Design.cs",
+      "Line": 1284,
+      "Text": "",
+      "Context": "        /// \u003Csummary\u003E\r\n        /// Predefined keys of this dictionary.\r\n        /// \u003C/summary\u003E\r\n        public class Keys : KeysBase  // TODO\r\n        {\r\n            // TODO Reference 2.0: Table 236 \u2014 Entries in a signature field lock dictionary / Page 544\r\n",
+      "StartLine": 1281,
+      "EndLine": 1287
+    },
+    {
+      "Id": 225,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Forms\\Design.cs",
+      "Line": 1286,
+      "Text": "Reference 2.0: Table 236 \u2014 Entries in a signature field lock dictionary / Page 544",
+      "Context": "        /// \u003C/summary\u003E\r\n        public class Keys : KeysBase  // TODO\r\n        {\r\n            // TODO Reference 2.0: Table 236 \u2014 Entries in a signature field lock dictionary / Page 544\r\n\r\n            /// \u003Csummary\u003E\r\n            /// \u003C/summary\u003E",
+      "StartLine": 1283,
+      "EndLine": 1289
+    },
+    {
+      "Id": 226,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Forms\\Design.cs",
+      "Line": 1309,
+      "Text": "FormsCleanUp: NOT USED BY NOW! Move to own file.",
+      "Context": "\r\nnamespace PdfSharp.Pdf.Forms\r\n{\r\n    public class PdfFormCertificateSeedValue : PdfDictionary // TODO: FormsCleanUp: NOT USED BY NOW! Move to own file.\r\n    {\r\n        // Reference 2.0: TODO\r\n",
+      "StartLine": 1306,
+      "EndLine": 1312
+    },
+    {
+      "Id": 227,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Forms\\Design.cs",
+      "Line": 1311,
+      "Text": "",
+      "Context": "{\r\n    public class PdfFormCertificateSeedValue : PdfDictionary // TODO: FormsCleanUp: NOT USED BY NOW! Move to own file.\r\n    {\r\n        // Reference 2.0: TODO\r\n\r\n        /// \u003Csummary\u003E\r\n        /// Initializes a new instance of the \u003Csee cref=\u0022PdfFormSignatureFieldSeedValue\u0022 /\u003E class.",
+      "StartLine": 1308,
+      "EndLine": 1314
+    },
+    {
+      "Id": 228,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Forms\\Design.cs",
+      "Line": 1331,
+      "Text": "",
+      "Context": "        /// \u003Csummary\u003E\r\n        /// Predefined keys of this dictionary.\r\n        /// \u003C/summary\u003E\r\n        public class Keys : KeysBase  // TODO\r\n        {\r\n            // TODO Reference 2.0: Table 236 \u2014 Entries in a signature field lock dictionary / Page 544\r\n",
+      "StartLine": 1328,
+      "EndLine": 1334
+    },
+    {
+      "Id": 229,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Forms\\Design.cs",
+      "Line": 1333,
+      "Text": "Reference 2.0: Table 236 \u2014 Entries in a signature field lock dictionary / Page 544",
+      "Context": "        /// \u003C/summary\u003E\r\n        public class Keys : KeysBase  // TODO\r\n        {\r\n            // TODO Reference 2.0: Table 236 \u2014 Entries in a signature field lock dictionary / Page 544\r\n\r\n            /// \u003Csummary\u003E\r\n            /// \u003C/summary\u003E",
+      "StartLine": 1330,
+      "EndLine": 1336
+    },
+    {
+      "Id": 230,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Forms\\FieldName.cs",
+      "Line": 4,
+      "Text": "review",
+      "Context": "//// PDFsharp - A .NET library for processing PDF\r\n//// See the LICENSE file in the solution root for more information.\r\n\r\n//// v7.0.0 TODO review\r\n\r\n// #pragma warning disable CS1591 // TODO_DOC: Missing XML comment for publicly visible type or member\r\n//namespace PdfSharp.Pdf.Forms",
+      "StartLine": 1,
+      "EndLine": 7
+    },
+    {
+      "Id": 231,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Forms\\FieldName.cs",
+      "Line": 9,
+      "Text": "FormsCleanUp: Remove.",
+      "Context": "// #pragma warning disable CS1591 // TODO_DOC: Missing XML comment for publicly visible type or member\r\n//namespace PdfSharp.Pdf.Forms\r\n//{\r\n//    public struct FieldName // TODO: FormsCleanUp: Remove.\r\n//    {\r\n//        // Reference 2.0: 12.7.4.2  Field names / Page 532\r\n",
+      "StartLine": 6,
+      "EndLine": 12
+    },
+    {
+      "Id": 232,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Forms\\FieldName.cs",
+      "Line": 33,
+      "Text": "Split etc.",
+      "Context": "\r\n//        public string Value =\u003E Name.Value;\r\n\r\n//        // TODO: Split etc.\r\n\r\n//        public FieldName Append(FieldName name)\r\n//        {",
+      "StartLine": 30,
+      "EndLine": 36
+    },
+    {
+      "Id": 233,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Forms\\PdfForm.cs",
+      "Line": 4,
+      "Text": "review, Fields OTT",
+      "Context": "// PDFsharp - A .NET library for processing PDF\r\n// See the LICENSE file in the solution root for more information.\r\n\r\n// v7.0.0 TODO review, Fields OTT\r\n\r\n#pragma warning disable CS1591 // TODO_DOC: Missing XML comment for publicly visible type or member\r\n",
+      "StartLine": 1,
+      "EndLine": 7
+    },
+    {
+      "Id": 234,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Forms\\PdfFormButtonField.cs",
+      "Line": 8,
+      "Text": "review",
+      "Context": "using PdfSharp.Pdf.Annotations;\r\nusing PdfSharp.Pdf.Internal;\r\n\r\n// v7.0.0 TODO review\r\n\r\nnamespace PdfSharp.Pdf.Forms\r\n{",
+      "StartLine": 5,
+      "EndLine": 11
+    },
+    {
+      "Id": 235,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Forms\\PdfFormCertificateSeedValue.cs",
+      "Line": 8,
+      "Text": "review",
+      "Context": "using PdfSharp.Pdf.Annotations;\r\nusing PdfSharp.Pdf.Internal;\r\n\r\n// v7.0.0 TODO review\r\n\r\nnamespace PdfSharp.Pdf.Forms\r\n{",
+      "StartLine": 5,
+      "EndLine": 11
+    },
+    {
+      "Id": 236,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Forms\\PdfFormCheckBoxField.cs",
+      "Line": 8,
+      "Text": "review",
+      "Context": "using PdfSharp.Pdf.Annotations;\r\nusing PdfSharp.Pdf.Internal;\r\n\r\n// v7.0.0 TODO review\r\n\r\nnamespace PdfSharp.Pdf.Forms\r\n{",
+      "StartLine": 5,
+      "EndLine": 11
+    },
+    {
+      "Id": 237,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Forms\\PdfFormCheckBoxOrRadioButtonField.cs",
+      "Line": 8,
+      "Text": "review",
+      "Context": "using PdfSharp.Pdf.Annotations;\r\nusing PdfSharp.Pdf.Internal;\r\n\r\n// v7.0.0 TODO review\r\n\r\nnamespace PdfSharp.Pdf.Forms\r\n{",
+      "StartLine": 5,
+      "EndLine": 11
+    },
+    {
+      "Id": 238,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Forms\\PdfFormChoiceField.cs",
+      "Line": 8,
+      "Text": "review",
+      "Context": "using PdfSharp.Pdf.Annotations;\r\nusing PdfSharp.Pdf.Internal;\r\n\r\n// v7.0.0 TODO review\r\n\r\nnamespace PdfSharp.Pdf.Forms\r\n{",
+      "StartLine": 5,
+      "EndLine": 11
+    },
+    {
+      "Id": 239,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Forms\\PdfFormComboBoxField.cs",
+      "Line": 8,
+      "Text": "review",
+      "Context": "using PdfSharp.Pdf.Annotations;\r\nusing PdfSharp.Pdf.Internal;\r\n\r\n// v7.0.0 TODO review\r\n\r\nnamespace PdfSharp.Pdf.Forms\r\n{",
+      "StartLine": 5,
+      "EndLine": 11
+    },
+    {
+      "Id": 240,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Forms\\PdfFormField.cs",
+      "Line": 8,
+      "Text": "review",
+      "Context": "using PdfSharp.Pdf.Annotations;\r\nusing PdfSharp.Pdf.Internal;\r\n\r\n// v7.0.0 TODO review\r\n\r\nnamespace PdfSharp.Pdf.Forms\r\n{",
+      "StartLine": 5,
+      "EndLine": 11
+    },
+    {
+      "Id": 241,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Forms\\PdfFormFieldNode.cs",
+      "Line": 8,
+      "Text": "review",
+      "Context": "using PdfSharp.Pdf.Annotations;\r\nusing PdfSharp.Pdf.Internal;\r\n\r\n// v7.0.0 TODO review\r\n\r\nnamespace PdfSharp.Pdf.Forms\r\n{",
+      "StartLine": 5,
+      "EndLine": 11
+    },
+    {
+      "Id": 242,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Forms\\PdfFormFieldNode.cs",
+      "Line": 13,
+      "Text": "Needed?",
+      "Context": "namespace PdfSharp.Pdf.Forms\r\n{\r\n    /// \u003Csummary\u003E\r\n    /// TODO: Needed?\r\n    /// Represents an Acro field that has no type entry (/FT) nor has a widget annotation part.\r\n    /// \u003C/summary\u003E\r\n    public class PdfFormFieldNode : PdfFormField",
+      "StartLine": 10,
+      "EndLine": 16
+    },
+    {
+      "Id": 243,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Forms\\PdfFormFields.cs",
+      "Line": 9,
+      "Text": "review",
+      "Context": "using PdfSharp.Pdf.Advanced;\r\nusing PdfSharp.Pdf.Annotations;\r\n\r\n// v7.0.0 TODO review\r\n\r\nnamespace PdfSharp.Pdf.Forms\r\n{",
+      "StartLine": 6,
+      "EndLine": 12
+    },
+    {
+      "Id": 244,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Forms\\PdfFormFields.cs",
+      "Line": 26,
+      "Text": "FormsCleanUp: Remove. Use FullName for each field instead.",
+      "Context": "            : base(array)\r\n        { }\r\n        \r\n        //internal void GetDescendantNames(ref List\u003Cstring\u003E names, string? partialName) // TODO: FormsCleanUp: Remove. Use FullName for each field instead.\r\n        //{\r\n        //    int count = Elements.Count;\r\n        //    for (int idx = 0; idx \u003C count; idx\u002B\u002B)",
+      "StartLine": 23,
+      "EndLine": 29
+    },
+    {
+      "Id": 245,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Forms\\PdfFormFieldType.cs",
+      "Line": 8,
+      "Text": "review",
+      "Context": "using PdfSharp.Pdf.Annotations;\r\nusing PdfSharp.Pdf.Internal;\r\n\r\n// v7.0.0 TODO review\r\n\r\nnamespace PdfSharp.Pdf.Forms\r\n{",
+      "StartLine": 5,
+      "EndLine": 11
+    },
+    {
+      "Id": 246,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Forms\\PdfFormListBoxField.cs",
+      "Line": 8,
+      "Text": "review",
+      "Context": "using PdfSharp.Pdf.Annotations;\r\nusing PdfSharp.Pdf.Internal;\r\n\r\n// v7.0.0 TODO review\r\n\r\nnamespace PdfSharp.Pdf.Forms\r\n{",
+      "StartLine": 5,
+      "EndLine": 11
+    },
+    {
+      "Id": 247,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Forms\\PdfFormPushButtonField.cs",
+      "Line": 8,
+      "Text": "review",
+      "Context": "using PdfSharp.Pdf.Annotations;\r\nusing PdfSharp.Pdf.Internal;\r\n\r\n// v7.0.0 TODO review\r\n\r\nnamespace PdfSharp.Pdf.Forms\r\n{",
+      "StartLine": 5,
+      "EndLine": 11
+    },
+    {
+      "Id": 248,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Forms\\PdfFormRadioButtonField.cs",
+      "Line": 8,
+      "Text": "review",
+      "Context": "using PdfSharp.Pdf.Annotations;\r\nusing PdfSharp.Pdf.Internal;\r\n\r\n// v7.0.0 TODO review\r\n\r\nnamespace PdfSharp.Pdf.Forms\r\n{",
+      "StartLine": 5,
+      "EndLine": 11
+    },
+    {
+      "Id": 249,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Forms\\PdfFormSignatureField.cs",
+      "Line": 8,
+      "Text": "review",
+      "Context": "using PdfSharp.Pdf.Annotations;\r\nusing PdfSharp.Pdf.Internal;\r\n\r\n// v7.0.0 TODO review\r\n\r\nnamespace PdfSharp.Pdf.Forms\r\n{",
+      "StartLine": 5,
+      "EndLine": 11
+    },
+    {
+      "Id": 250,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Forms\\PdfFormSignatureFieldLock.cs",
+      "Line": 8,
+      "Text": "review",
+      "Context": "using PdfSharp.Pdf.Annotations;\r\nusing PdfSharp.Pdf.Internal;\r\n\r\n// v7.0.0 TODO review\r\n\r\nnamespace PdfSharp.Pdf.Forms\r\n{",
+      "StartLine": 5,
+      "EndLine": 11
+    },
+    {
+      "Id": 251,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Forms\\PdfFormSignatureFieldSeedValue.cs",
+      "Line": 8,
+      "Text": "review",
+      "Context": "using PdfSharp.Pdf.Annotations;\r\nusing PdfSharp.Pdf.Internal;\r\n\r\n// v7.0.0 TODO review\r\n\r\nnamespace PdfSharp.Pdf.Forms\r\n{",
+      "StartLine": 5,
+      "EndLine": 11
+    },
+    {
+      "Id": 252,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Forms\\PdfFormTextField.cs",
+      "Line": 8,
+      "Text": "review",
+      "Context": "using PdfSharp.Pdf.Annotations;\r\nusing PdfSharp.Pdf.Internal;\r\n\r\n// v7.0.0 TODO review\r\n\r\nnamespace PdfSharp.Pdf.Forms\r\n{",
+      "StartLine": 5,
+      "EndLine": 11
+    },
+    {
+      "Id": 253,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Forms\\PdfFormTextFieldBase.cs",
+      "Line": 8,
+      "Text": "review",
+      "Context": "using PdfSharp.Pdf.Annotations;\r\nusing PdfSharp.Pdf.Internal;\r\n\r\n// v7.0.0 TODO review\r\n\r\nnamespace PdfSharp.Pdf.Forms\r\n{",
+      "StartLine": 5,
+      "EndLine": 11
+    },
+    {
+      "Id": 254,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Internal\\PdfDebugItem.cs",
+      "Line": 8,
+      "Text": "Move to new file.",
+      "Context": "\r\nnamespace PdfSharp.Pdf.Internal\r\n{\r\n    // TODO Move to new file.\r\n    /// \u003Csummary\u003E\r\n    /// Represents a PDF item literally as a string.\r\n    /// This class exists for debugging and testing purposes only,",
+      "StartLine": 5,
+      "EndLine": 11
+    },
+    {
+      "Id": 255,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Internal\\PdfDebugObject.cs",
+      "Line": 8,
+      "Text": "Move to new file.",
+      "Context": "\r\nnamespace PdfSharp.Pdf.Internal  // #FOLDER Pdf.Internal\r\n{\r\n    // TODO Move to new file.\r\n    /// \u003Csummary\u003E\r\n    /// Represents a PDF item literally as a string.\r\n    /// This class exists for debugging and testing purposes only,",
+      "StartLine": 5,
+      "EndLine": 11
+    },
+    {
+      "Id": 256,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Internal\\PdfRawDictionary.cs",
+      "Line": 10,
+      "Text": "implementation",
+      "Context": "\r\nnamespace PdfSharp.Pdf.Internal\r\n{\r\n    // TODO implementation\r\n    /// \u003Csummary\u003E\r\n    /// Represents a PDF dictionary object xxxxxxxxxxXXXXXXXXXXXXXXXX TODO make ready\r\n    /// \u003C/summary\u003E",
+      "StartLine": 7,
+      "EndLine": 13
+    },
+    {
+      "Id": 257,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Internal\\PdfRawDictionary.cs",
+      "Line": 12,
+      "Text": "make ready",
+      "Context": "{\r\n    // TODO implementation\r\n    /// \u003Csummary\u003E\r\n    /// Represents a PDF dictionary object xxxxxxxxxxXXXXXXXXXXXXXXXX TODO make ready\r\n    /// \u003C/summary\u003E\r\n    [DebuggerDisplay(\u0022{\u0022 \u002B nameof(DebuggerDisplay) \u002B \u0022}\u0022)]\r\n    public sealed class PdfDebugDictionary : PdfDictionary",
+      "StartLine": 9,
+      "EndLine": 15
+    },
+    {
+      "Id": 258,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Internal\\PdfRawDictionary.cs",
+      "Line": 48,
+      "Text": "Enforce setting",
+      "Context": "        /// Gets or sets the StreamLength of the stream.\r\n        /// Value is not checked and can be different from the actual length of the stream.\r\n        /// \u003C/summary\u003E\r\n        public int StreamLength { get; set; }  // TODO Enforce setting\r\n\r\n        /// \u003Csummary\u003E\r\n        /// Writes the integer literal.",
+      "StartLine": 45,
+      "EndLine": 51
+    },
+    {
+      "Id": 259,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Internal\\PdfRawDictionary.cs",
+      "Line": 96,
+      "Text": "implementation",
+      "Context": "\r\nnamespace PdfSharp.Pdf.Internal\r\n{\r\n    // TODO implementation\r\n\r\n    [DebuggerDisplay(\u0022{\u0022 \u002B nameof(DebuggerDisplay) \u002B \u0022}\u0022)]\r\n    public sealed class PdfDebugArray : PdfArray",
+      "StartLine": 93,
+      "EndLine": 99
+    },
+    {
+      "Id": 260,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Internal\\RawEncoding.cs",
+      "Line": 10,
+      "Text": "Merge documentation of RawEncoding and mention that C# raw strings is something completely different.",
+      "Context": "\r\nnamespace PdfSharp.Pdf.Internal\r\n{\r\n    // TODO Merge documentation of RawEncoding and mention that C# raw strings is something completely different.\r\n    /// \u003Csummary\u003E\r\n    /// An encoder for raw strings. The raw encoding is simply the identity relation between\r\n    /// characters and bytes. PDFsharp internally often works with raw encoded strings instead of",
+      "StartLine": 7,
+      "EndLine": 13
+    },
+    {
+      "Id": 261,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.IO\\Parser.cs",
+      "Line": 424,
+      "Text": "#US373 Just a null check.",
+      "Context": "        /// \u003C/summary\u003E\r\n        int GetStreamLength(PdfDictionary dict, SuppressExceptions? suppressObjectOrderExceptions)\r\n        {\r\n            //if (dict.Elements[\u0022/F\u0022] != null) // TODO #US373 Just a null check.\r\n            if (dict.Elements.HasValue(\u0022/F\u0022)) // #US373\r\n                throw new NotImplementedException(\u0022File streams are not yet implemented.\u0022);\r\n#if TEST_CODE_",
+      "StartLine": 421,
+      "EndLine": 427
+    },
+    {
+      "Id": 262,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.IO\\Parser.cs",
+      "Line": 1748,
+      "Text": "Sometimes fails.",
+      "Context": "                            if (objectID.ObjectNumber == 1074)\r\n                                _ = typeof(int);\r\n#endif\r\n                            // TODO Sometimes fails.\r\n                            //Debug.Assert(objectID.GenerationNumber == item.Field3);\r\n\r\n#if DEBUG",
+      "StartLine": 1745,
+      "EndLine": 1751
+    },
+    {
+      "Id": 263,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.IO\\PdfReader.cs",
+      "Line": 507,
+      "Text": "Can a direct container in a top-level object also contain references to be updated?",
+      "Context": "        {\r\n            Debug.Assert(_document.IrefTable.IsUnderConstruction);\r\n\r\n            // TODO: Can a direct container in a top-level object also contain references to be updated?\r\n\r\n            foreach (var iref in _document.IrefTable.AllReferences)\r\n            {",
+      "StartLine": 504,
+      "EndLine": 510
+    },
+    {
+      "Id": 264,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.IO\\PdfReader.cs",
+      "Line": 517,
+      "Text": "",
+      "Context": "                    \u0022All references saved in IrefTable should have been created when their referred PdfObject has been accessible.\u0022);\r\n\r\n                if (pdfObject.IsDead)\r\n                    throw new InvalidOperationException(\u0022TODO: REPORT A BUG\u0022); // TODO\r\n\r\n                // Update all references to PdfDictionary\u2019s and PdfArray\u2019s child objects.\r\n                switch (pdfObject)",
+      "StartLine": 514,
+      "EndLine": 520
+    },
+    {
+      "Id": 265,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.IO\\PdfWriter.cs",
+      "Line": 421,
+      "Text": "",
+      "Context": "                }\r\n                else\r\n                {\r\n                    // DELETE TODO\r\n                    if (IsCompactLayout)\r\n                    {\r\n                        WriteRaw(\u0022]\u0022);",
+      "StartLine": 418,
+      "EndLine": 424
+    },
+    {
+      "Id": 266,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Metadata\\MetadataManager.cs",
+      "Line": 122,
+      "Text": "PdfDictionary.StreamLength would be helpful.",
+      "Context": "            if (_strategy == DocumentMetadataStrategy.AutoGenerate)\r\n            {\r\n                // Create default Metadata if it is currently empty.\r\n                if (!(catalog.GetMetadata()?.Stream?.Value.Length \u003E 0))  // TODO PdfDictionary.StreamLength would be helpful.\r\n                {\r\n                    var xml = metadata.CreateDefaultMetadata();\r\n                    metadata.SetMetadata(xml);",
+      "StartLine": 119,
+      "EndLine": 125
+    },
+    {
+      "Id": 267,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.OldAcroForms\\PdfAcroField.cs",
+      "Line": 11,
+      "Text": "FormsCleanUp: Remove namespace and classes.",
+      "Context": "    /// \u003Csummary\u003E\r\n    /// Represents the base class for all interactive field dictionaries.\r\n    /// \u003C/summary\u003E\r\n    public abstract class PdfFormField : PdfDictionary // TODO: FormsCleanUp: Remove namespace and classes.\r\n    {\r\n        /// \u003Csummary\u003E\r\n        /// Initializes a new instance of PdfFormField.",
+      "StartLine": 8,
+      "EndLine": 14
+    },
+    {
+      "Id": 268,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.OldAcroForms\\PdfCheckBoxField.cs",
+      "Line": 20,
+      "Text": "Correct?",
+      "Context": "        internal PdfCheckBoxField(PdfDocument document)\r\n            : base(document)\r\n        {\r\n            //_document = document; TODO: Correct?\r\n        }\r\n\r\n        /// \u003Csummary\u003E",
+      "StartLine": 17,
+      "EndLine": 23
+    },
+    {
+      "Id": 269,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.OldAcroForms\\PdfPushButtonField.cs",
+      "Line": 17,
+      "Text": "Correct?",
+      "Context": "        internal PdfPushButtonField(PdfDocument document)\r\n            : base(document)\r\n        {\r\n            //_document = document; TODO: Correct?\r\n        }\r\n\r\n        /// \u003Csummary\u003E",
+      "StartLine": 14,
+      "EndLine": 20
+    },
+    {
+      "Id": 270,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.OldAcroForms\\PdfRadioButtonField.cs",
+      "Line": 17,
+      "Text": "Correct?",
+      "Context": "        internal PdfRadioButtonField(PdfDocument document)\r\n            : base(document)\r\n        {\r\n            //_document = document; TODO: Correct?\r\n        }\r\n\r\n        /// \u003Csummary\u003E",
+      "StartLine": 14,
+      "EndLine": 20
+    },
+    {
+      "Id": 271,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.OldAcroForms\\PdfTextField.cs",
+      "Line": 9,
+      "Text": "remove _",
+      "Context": "using PdfSharp.Pdf.Annotations;\r\nusing PdfSharp.Pdf.Internal;\r\n\r\nnamespace PdfSharp.Pdf.OldAcroForms // TODO: remove _\r\n{\r\n    /// \u003Csummary\u003E\r\n    /// Represents the text field.",
+      "StartLine": 6,
+      "EndLine": 12
+    },
+    {
+      "Id": 272,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.PdfA\\PdfAManager.cs",
+      "Line": 96,
+      "Text": "Get PDF/A conformance",
+      "Context": "                Document.EnsureNotYetSaved();\r\n                if (Document.IsImported)\r\n                {\r\n                    // TODO: Get PDF/A conformance\r\n                }\r\n            }\r\n        }",
+      "StartLine": 93,
+      "EndLine": 99
+    },
+    {
+      "Id": 273,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Security\\PdfStandardSecurityHandler.cs",
+      "Line": 238,
+      "Text": "clean up",
+      "Context": "\r\n            // Correct permission bits.\r\n            permissionsValue \u0026= 0xfffffffc; // 1... 1111 1111 1100 - Bit 1 \u0026 2 must be 0.\r\n#if true  // TODO clean up\r\n            //permissionsValue |= 0x000002c0; // 0... 0010 1100 0000 - Bit 7 \u0026 8 must be 1. Also, Bit 10 is no longer used and shall be always set to 1.\r\n            // Top-most bit not correct, but can also be read with PDFsharp up to 6.1.0.\r\n            permissionsValue |= 0x7ffff2c0; // 01.. 1110 1100 0000 - Bit 7 \u0026 8 \u0026 13 through 32 must be 1. Also, Bit 10 is no longer used and shall be always set to 1.",
+      "StartLine": 235,
+      "EndLine": 241
+    },
+    {
+      "Id": 274,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Security\\SecurityManager.cs",
+      "Line": 20,
+      "Text": "",
+      "Context": "        public PdfSecuritySettings SecuritySettings\r\n            =\u003E Document.SecuritySettings;\r\n\r\n        public string EncryptionType { get; } = \u0022(TODO)\u0022;  // TODO\r\n\r\n        public string? UserPassword  // TODO\r\n        {",
+      "StartLine": 17,
+      "EndLine": 23
+    },
+    {
+      "Id": 275,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Security\\SecurityManager.cs",
+      "Line": 22,
+      "Text": "",
+      "Context": "\r\n        public string EncryptionType { get; } = \u0022(TODO)\u0022;  // TODO\r\n\r\n        public string? UserPassword  // TODO\r\n        {\r\n            get =\u003E _userPassword;\r\n            set",
+      "StartLine": 19,
+      "EndLine": 25
+    },
+    {
+      "Id": 276,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Security\\SecurityManager.cs",
+      "Line": 39,
+      "Text": "",
+      "Context": "                    throw new InvalidOperationException(\u0022Cannot change user password if once set.\u0022);\r\n            }\r\n        }\r\n        string? _userPassword = \u0022(TODO)\u0022;  // TODO\r\n\r\n        public string? OwnerPassword  // TODO\r\n        {",
+      "StartLine": 36,
+      "EndLine": 42
+    },
+    {
+      "Id": 277,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Security\\SecurityManager.cs",
+      "Line": 41,
+      "Text": "",
+      "Context": "        }\r\n        string? _userPassword = \u0022(TODO)\u0022;  // TODO\r\n\r\n        public string? OwnerPassword  // TODO\r\n        {\r\n            get =\u003E _ownerPassword;\r\n            set",
+      "StartLine": 38,
+      "EndLine": 44
+    },
+    {
+      "Id": 278,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Security\\SecurityManager.cs",
+      "Line": 59,
+      "Text": "",
+      "Context": "                    throw new InvalidOperationException(\u0022Cannot change owner password if once set.\u0022);\r\n            }\r\n        }\r\n        string? _ownerPassword = \u0022(TODO)\u0022;  // TODO\r\n\r\n        /// \u003Csummary\u003E\r\n        /// Gets or creates the SecurityManager singleton for the specified document.",
+      "StartLine": 56,
+      "EndLine": 62
+    },
+    {
+      "Id": 279,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Security\\SecurityManager.cs",
+      "Line": 76,
+      "Text": "Get PDF/A conformance",
+      "Context": "                Document.EnsureNotYetSaved();\r\n                if (Document.IsImported)\r\n                {\r\n                    // TODO: Get PDF/A conformance\r\n                }\r\n            }\r\n        }",
+      "StartLine": 73,
+      "EndLine": 79
+    },
+    {
+      "Id": 280,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Security.Encryption\\PdfEncryptionV1To4.cs",
+      "Line": 75,
+      "Text": "GetBoolean(PdfStandardSecurityHandler.Keys.EncryptMetadata, true)",
+      "Context": "            RevisionValue = SecurityHandler.Elements.GetInteger(PdfStandardSecurityHandler.Keys.R);\r\n            LengthValue = SecurityHandler.Elements.ContainsKey(PdfSecurityHandler.Keys.Length) ? SecurityHandler.Elements.GetInteger(PdfSecurityHandler.Keys.Length) : GetDefaultLength();\r\n\r\n            // TODO GetBoolean(PdfStandardSecurityHandler.Keys.EncryptMetadata, true)\r\n            EncryptMetadata = (SecurityHandler.Elements[PdfStandardSecurityHandler.Keys.EncryptMetadata] as PdfBoolean)?.Value ?? true; // GetBoolean() returns false if not existing, but default is true. // #US373\r\n\r\n            CheckVersionAndLength(VersionValue, LengthValue);",
+      "StartLine": 72,
+      "EndLine": 78
+    },
+    {
+      "Id": 281,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Signatures\\DefaultSignatureAppearanceHandler.cs",
+      "Line": 8,
+      "Text": "review",
+      "Context": "using PdfSharp.Drawing.Layout;\r\nusing PdfSharp.Pdf.Annotations;\r\n\r\n// v7.0.0 TODO review\r\n\r\nnamespace PdfSharp.Pdf.Signatures\r\n{",
+      "StartLine": 5,
+      "EndLine": 11
+    },
+    {
+      "Id": 282,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Signatures\\DigitalSignatureHandler.cs",
+      "Line": 13,
+      "Text": "review",
+      "Context": "using PdfSharp.Pdf.IO;\r\nusing System.Text;\r\n\r\n// v7.0.0 TODO review\r\n\r\nnamespace PdfSharp.Pdf.Signatures\r\n{",
+      "StartLine": 10,
+      "EndLine": 16
+    },
+    {
+      "Id": 283,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Signatures\\DigitalSignatureHandler.cs",
+      "Line": 42,
+      "Text": "what?",
+      "Context": "                    \u0022Signature page index cannot be negative.\u0022);\r\n            }\r\n\r\n            // TODO_OLD in document: Set document version depending on digest type from options.  // TODO: what?\r\n        }\r\n\r\n        /// \u003Csummary\u003E",
+      "StartLine": 39,
+      "EndLine": 45
+    },
+    {
+      "Id": 284,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Signatures\\DigitalSignatureHandler.cs",
+      "Line": 169,
+      "Text": "Use appropriate classes.",
+      "Context": "        /// Adds the PDF objects required for a digital signature as placeholders.\r\n        /// \u003C/summary\u003E\r\n        /// \u003Cexception cref=\u0022ArgumentOutOfRangeException\u0022\u003E\u003C/exception\u003E\r\n        internal async Task AddSignatureComponentsAsync() // #US321 TODO Use appropriate classes.\r\n        {\r\n            if (Options.PageIndex \u003E= Document.PageCount)\r\n                throw new ArgumentOutOfRangeException($\u0022Signature page doesn\u0027t exist, specified page was {Options.PageIndex \u002B 1} but document has only {Document.PageCount} page(s).\u0022);",
+      "StartLine": 166,
+      "EndLine": 172
+    },
+    {
+      "Id": 285,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Signatures\\DigitalSignatureHandler.cs",
+      "Line": 203,
+      "Text": "Use appropriate classes.",
+      "Context": "            acroForm.Fields.Elements.Add(signatureField);\r\n        }\r\n\r\n        PdfFormSignatureField GetSignatureField(PdfSignature signatureDic) // #US321 TODO Use appropriate classes.\r\n        {\r\n            var signatureField = new PdfFormSignatureField(Document);\r\n",
+      "StartLine": 200,
+      "EndLine": 206
+    },
+    {
+      "Id": 286,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Signatures\\DigitalSignatureHandler.cs",
+      "Line": 212,
+      "Text": "If already exists, will it cause error? implement a name chooser if yes.",
+      "Context": "            // #AcroForms\r\n            // Annotation keys.\r\n            signatureField.Elements.Add(PdfFormField.Keys.FT, new PdfName(PdfFormFieldType.Signature));\r\n            signatureField.Elements.Add(PdfFormField.Keys.T, new PdfString(\u0022Signature1\u0022)); // TODO If already exists, will it cause error? implement a name chooser if yes.\r\n            signatureField.Elements.Add(PdfFormField.Keys.Ff, new PdfInteger(132));\r\n            // signatureField.Elements.Add(PdfFormField.Keys.DR, new PdfDictionary());  TODO COMPILE\r\n            signatureField.Elements.Add(PdfAnnotation.Keys.Type, new PdfName(\u0022/Annot\u0022));",
+      "StartLine": 209,
+      "EndLine": 215
+    },
+    {
+      "Id": 287,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Signatures\\DigitalSignatureHandler.cs",
+      "Line": 214,
+      "Text": "COMPILE",
+      "Context": "            signatureField.Elements.Add(PdfFormField.Keys.FT, new PdfName(PdfFormFieldType.Signature));\r\n            signatureField.Elements.Add(PdfFormField.Keys.T, new PdfString(\u0022Signature1\u0022)); // TODO If already exists, will it cause error? implement a name chooser if yes.\r\n            signatureField.Elements.Add(PdfFormField.Keys.Ff, new PdfInteger(132));\r\n            // signatureField.Elements.Add(PdfFormField.Keys.DR, new PdfDictionary());  TODO COMPILE\r\n            signatureField.Elements.Add(PdfAnnotation.Keys.Type, new PdfName(\u0022/Annot\u0022));\r\n            signatureField.Elements.Add(PdfAnnotation.Keys.Subtype, new PdfName(\u0022/Widget\u0022));\r\n            signatureField.Elements.Add(PdfAnnotation.Keys.P, Document.Pages[Options.PageIndex]);",
+      "StartLine": 211,
+      "EndLine": 217
+    },
+    {
+      "Id": 288,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Signatures\\DigitalSignatureHandler.cs",
+      "Line": 221,
+      "Text": "COMPILE",
+      "Context": "\r\n            signatureField.Elements.Add(PdfAnnotation.Keys.Rect, new PdfRectangle(Options.Rectangle));\r\n\r\n            // TODO COMPILE\r\n            signatureField.CustomAppearanceHandler = Options.AppearanceHandler ?? new DefaultSignatureAppearanceHandler()\r\n            {\r\n                Location = Options.Location,",
+      "StartLine": 218,
+      "EndLine": 224
+    },
+    {
+      "Id": 289,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Signatures\\DigitalSignatureHandler.cs",
+      "Line": 238,
+      "Text": "Use appropriate classes.",
+      "Context": "            return signatureField;\r\n        }\r\n\r\n        PdfSignature GetSignatureDictionary(PdfPlaceholder contents, PdfPlaceholder byteRange) // #US321 TODO Use appropriate classes.\r\n        {\r\n            PdfSignature signatureDic = new(Document);\r\n",
+      "StartLine": 235,
+      "EndLine": 241
+    },
+    {
+      "Id": 290,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Signatures\\PdfPlaceholderObject.cs",
+      "Line": 13,
+      "Text": "use PdfPlaceholder DELETE",
+      "Context": "    /// It is used e.g. for digital signatures to reserve space for the ByteRange Array.\r\n    /// \u003C/summary\u003E\r\n    /// \u003Cparam name=\u0022length\u0022\u003EThe length of the reserved space.\u003C/param\u003E\r\n    sealed class PdfPlaceholderObject_(int length) : PdfObject  // TODO: use PdfPlaceholder DELETE\r\n    {\r\n        public int Length { get; init; } = length;\r\n",
+      "StartLine": 10,
+      "EndLine": 16
+    },
+    {
+      "Id": 291,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Signatures\\PdfSignature.cs",
+      "Line": 4,
+      "Text": "review",
+      "Context": "// PDFsharp - A .NET library for processing PDF\r\n// See the LICENSE file in the solution root for more information.\r\n\r\n// v7.0.0 TODO review\r\n\r\nnamespace PdfSharp.Pdf.Signatures\r\n{",
+      "StartLine": 1,
+      "EndLine": 7
+    },
+    {
+      "Id": 292,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Signatures\\RangedStream.cs",
+      "Line": 4,
+      "Text": "review",
+      "Context": "// PDFsharp - A .NET library for processing PDF\r\n// See the LICENSE file in the solution root for more information.\r\n\r\n// v7.0.0 TODO review\r\n\r\n#pragma warning disable CS1591 // TODO_DOC: Missing XML comment for publicly visible type or member\r\n",
+      "StartLine": 1,
+      "EndLine": 7
+    },
+    {
+      "Id": 293,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Signatures\\RangedStream.cs",
+      "Line": 15,
+      "Text": "SlicesdStream",
+      "Context": "    /// It is based on a stream plus a collection of ranges that define the significant content of this stream.\r\n    /// The ranges are used to exclude one or more areas of the original stream.\r\n    /// \u003C/summary\u003E\r\n    class RangedStream : Stream  // StL: Can I say \u0027RangedStream\u0027 in English? SlicedStream? TODO SlicesdStream\r\n    {\r\n        public RangedStream(Stream originalStream, List\u003CRange\u003E ranges)\r\n        {",
+      "StartLine": 12,
+      "EndLine": 18
+    },
+    {
+      "Id": 294,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Signatures\\RangedStream.cs",
+      "Line": 190,
+      "Text": "",
+      "Context": "            Initialize();\r\n        }\r\n\r\n        public string SignatureType { get; } = \u0022(TODO)\u0022;  // TODO\r\n\r\n        /// \u003Csummary\u003E\r\n        /// Gets or creates the PdfAManager for the specified document.",
+      "StartLine": 187,
+      "EndLine": 193
+    },
+    {
+      "Id": 295,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Signatures\\RangedStream.cs",
+      "Line": 207,
+      "Text": "Get PDF/A conformance",
+      "Context": "                Document.EnsureNotYetSaved();\r\n                if (Document.IsImported)\r\n                {\r\n                    // TODO: Get PDF/A conformance\r\n                }\r\n            }\r\n        }",
+      "StartLine": 204,
+      "EndLine": 210
+    },
+    {
+      "Id": 296,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Structure\\PdfStructureElement.cs",
+      "Line": 57,
+      "Text": "#warning What is the expectation GetObject should return?",
+      "Context": "        {\r\n            if (elements != null)\r\n            {\r\n                //TODO: #warning What is the expectation GetObject should return?\r\n                var k = elements.GetObject(Keys.K);\r\n\r\n                // If k is holding an array, return all elements.",
+      "StartLine": 54,
+      "EndLine": 60
+    },
+    {
+      "Id": 297,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\root\\PageSizeConverter.cs",
+      "Line": 18,
+      "Text": "See class Calc.",
+      "Context": "    /// \u003Csummary\u003E\r\n    /// Converter from \u003Csee cref=\u0022PageSize\u0022/\u003E to \u003Csee cref=\u0022XSize\u0022/\u003E.\r\n    /// \u003C/summary\u003E\r\n    public static class PageSizeConverter  // TODO: See class Calc.\r\n    {\r\n        /// \u003Csummary\u003E\r\n        /// Converts the specified page size enumeration to a pair of values in point.",
+      "StartLine": 15,
+      "EndLine": 21
+    },
+    {
+      "Id": 298,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp-gdi\\Forms\\PagePreview.cs",
+      "Line": 114,
+      "Text": "...\u0022), Category(\u0022Preview Properties\u0022)]",
+      "Context": "        }\r\n        BorderStyle _borderStyle = BorderStyle.Fixed3D;\r\n\r\n        //    [DefaultValue(2), Description(\u0022TODO...\u0022), Category(\u0022Preview Properties\u0022)]\r\n        //    public PageSize PageSize\r\n        //    {\r\n        //      get { return pageSize2; }",
+      "StartLine": 111,
+      "EndLine": 117
+    },
+    {
+      "Id": 299,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp.Charting\\Charting.Renderers\\LineChartRenderer.cs",
+      "Line": 164,
+      "Text": "Why not XUnitPt???",
+      "Context": "\r\n                mri.MarkerSize = sri.Series.MarkerSize;\r\n                if (mri.MarkerSize.Point == 0)\r\n                    mri.MarkerSize = XUnit.FromPoint(7);  // TODO Why not XUnitPt???\r\n\r\n                if (!sri.Series._markerStyleInitialized)\r\n                    //mri.MarkerStyle = (MarkerStyle)(seriesIndex % (Enum.GetNames(typeof(MarkerStyle)).Length - 1) \u002B 1);",
+      "StartLine": 161,
+      "EndLine": 167
+    },
+    {
+      "Id": 300,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\tests\\PdfSharp.Tests\\Build\\ReleaseBuildTests.cs",
+      "Line": 268,
+      "Text": "Check for classes or functions ending with underscore.",
+      "Context": "\r\n        // ----------\r\n\r\n        // TODO: Check for classes or functions ending with underscore.\r\n\r\n        //[Fact]\r\n        static void Check_renamed_classes_or_functions()",
+      "StartLine": 265,
+      "EndLine": 271
+    },
+    {
+      "Id": 301,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\tests\\PdfSharp.Tests\\Build\\ReleaseBuildTests.cs",
+      "Line": 293,
+      "Text": "TestResults etc.",
+      "Context": "        public static void Ensure_developer_tags_are_removed()\r\n        {\r\n            string[] filesToExclude = [\u0022blah.md\u0022, \u0022blub.md\u0022];\r\n            string[] dirsToExclude = [\u0022bin\u0022, \u0022obj\u0022, \u0022publish\u0022];  // TODO: TestResults etc.\r\n\r\n            var root = Directory.GetCurrentDirectory();\r\n#if DEBUG_",
+      "StartLine": 290,
+      "EndLine": 296
+    },
+    {
+      "Id": 302,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\tests\\PdfSharp.Tests\\IO\\CLexerTests.cs",
+      "Line": 10,
+      "Text": "REMOVED",
+      "Context": "using PdfSharp.Pdf.Content.Objects;\r\nusing Xunit;\r\n\r\n// TODO REMOVED\r\n#if false\r\nnamespace PdfSharp.Tests.IO\r\n{",
+      "StartLine": 7,
+      "EndLine": 13
+    },
+    {
+      "Id": 303,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\tests\\PdfSharp.Tests\\Pdf.Content\\ContentWriterTests.cs",
+      "Line": 237,
+      "Text": "Dies ist kein sinnvoller Befehl, sondern nur ein Writer-Test.",
+      "Context": "            };\r\n            newContent.Add(comment);\r\n\r\n            // TODO Dies ist kein sinnvoller Befehl, sondern nur ein Writer-Test.\r\n            var @operator = OpCodes.OperatorFromName(\u0022Tj\u0022);\r\n            var array = new CArray();\r\n            var cint = new CInteger(1);",
+      "StartLine": 234,
+      "EndLine": 240
+    },
+    {
+      "Id": 304,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\tests\\PdfSharp.Tests\\Pdf.ObjectModel\\DictionaryItemTests.cs",
+      "Line": 155,
+      "Text": "fail bool1 = dict1.Elements.GetValue(ApiTestDict1.Keys.SomeBoolean, VCF.CreateIndirect);",
+      "Context": "            bool1.Should().NotBeNull();\r\n\r\n            dict1.Elements.Remove(ApiTestDict1.Keys.SomeBoolean);\r\n            // TODO fail bool1 = dict1.Elements.GetValue(ApiTestDict1.Keys.SomeBoolean, VCF.CreateIndirect);\r\n\r\n\r\n            dict1.Elements[ApiTestDict1.Keys.SomeInteger] = new PdfInteger(7);",
+      "StartLine": 152,
+      "EndLine": 158
+    },
+    {
+      "Id": 305,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\tests\\PdfSharp.Tests\\Pdf.ObjectModel\\DictionaryPrimitivesTest.cs",
+      "Line": 152,
+      "Text": "Should be IOE.",
+      "Context": "            // Test cases that throw.\r\n\r\n            Action getValueFromIncompatibleItem = () =\u003E dict1.Elements.GetReal(\u0022/name\u0022);\r\n            // TODO Should be IOE.\r\n            getValueFromIncompatibleItem.Should().Throw\u003CInvalidOperationException\u003E();\r\n        }\r\n",
+      "StartLine": 149,
+      "EndLine": 155
+    },
+    {
+      "Id": 306,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\tests\\PdfSharp.Tests\\Pdf.ObjectModel\\DictionaryPrimitivesTest.cs",
+      "Line": 333,
+      "Text": "Tests, where the type PdfRectangle comes from Key\u2019s metadata",
+      "Context": "            }\r\n\r\n\r\n            // TODO Tests, where the type PdfRectangle comes from Key\u2019s metadata\r\n\r\n            //// Test cases that succeed for existing values.\r\n",
+      "StartLine": 330,
+      "EndLine": 336
+    },
+    {
+      "Id": 307,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\tests\\PdfSharp.Tests\\Pdf.ObjectModel\\LayoutTests.cs",
+      "Line": 81,
+      "Text": "US265",
+      "Context": "        [Fact]\r\n        public void Test_Standard_layout()\r\n        {\r\n            // TODO: US265\r\n            var rwh = new ReadWriteHelper();\r\n            rwh.CreateDocument(typeof(LayoutTests), nameof(Test_Standard_layout));\r\n",
+      "StartLine": 78,
+      "EndLine": 84
+    },
+    {
+      "Id": 308,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\tests\\PdfSharp.Tests\\Pdf.ObjectModel\\LayoutTests.cs",
+      "Line": 96,
+      "Text": "US265",
+      "Context": "        {\r\n            var rwh = new ReadWriteHelper();\r\n            rwh.CreateDocument(typeof(LayoutTests), nameof(Test_Indented_layout));\r\n            // TODO: US265\r\n        }\r\n\r\n        [Fact]",
+      "StartLine": 93,
+      "EndLine": 99
+    },
+    {
+      "Id": 309,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\tests\\PdfSharp.Tests\\Pdf.Objects\\PdfPageTests.cs",
+      "Line": 15,
+      "Text": "Replace obsolete properties with new properties.",
+      "Context": "\r\nnamespace PdfSharp.Tests.Pdf.Objects\r\n{\r\n    // TODO: Replace obsolete properties with new properties.\r\n\r\n    [Collection(\u0022PDFsharp\u0022)]\r\n    public class PdfPageTests : PdfSharpTestBase",
+      "StartLine": 12,
+      "EndLine": 18
+    },
+    {
+      "Id": 310,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\tests\\PdfSharp.Tests\\PdfObjectModel\\ObjectModel.cs",
+      "Line": 15,
+      "Text": "DELETE",
+      "Context": "using PdfSharp.Quality;\r\nusing System.Reflection;\r\n\r\n// TODO: DELETE\r\n\r\nnamespace PdfSharp.Tests.PdfObjectModel\r\n{",
+      "StartLine": 12,
+      "EndLine": 18
+    },
+    {
+      "Id": 311,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\tests\\PdfSharp.Tests\\PdfObjectModel\\ObjectModelMetaTests.cs",
+      "Line": 15,
+      "Text": "DELETE",
+      "Context": "using PdfSharp.Quality;\r\nusing System.Reflection;\r\n\r\n// TODO: DELETE\r\n\r\nnamespace PdfSharp.Tests.PdfObjectModel\r\n{",
+      "StartLine": 12,
+      "EndLine": 18
+    },
+    {
+      "Id": 312,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\tests\\PdfSharp.Tests\\PdfObjectModel\\ObjectModelMetaTests.cs",
+      "Line": 27,
+      "Text": "Check ctor of all classes derived from PdfDictionary",
+      "Context": "        {\r\n            // Not yet a real test. \r\n\r\n            // TODO: Check ctor of all classes derived from PdfDictionary\r\n            // to have the right constructors.\r\n            var assemblies =\r\n                AppDomain.CurrentDomain.GetAssemblies()",
+      "StartLine": 24,
+      "EndLine": 30
+    },
+    {
+      "Id": 313,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\tests\\PdfSharp.Tests\\PdfObjectModel\\ObjectModelMetaTests.cs",
+      "Line": 75,
+      "Text": "",
+      "Context": "                        }\r\n                        else if (type.IsSubclassOf(typeof(PdfArray)))\r\n                        {\r\n                            // TODO\r\n                            _ = typeof(int);\r\n\r\n                        }",
+      "StartLine": 72,
+      "EndLine": 78
+    },
+    {
+      "Id": 314,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\tests\\PdfSharp.Tests\\PdfObjectModel\\ObjectModelTests-Arrays.cs",
+      "Line": 20,
+      "Text": "DELETE",
+      "Context": "\r\n#pragma warning disable CS8321 // Local function is declared but never used\r\n\r\n// TODO: DELETE\r\n\r\nnamespace PdfSharp.Tests.PdfObjectModel\r\n{",
+      "StartLine": 17,
+      "EndLine": 23
+    },
+    {
+      "Id": 315,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\tests\\PdfSharp.Tests\\PdfObjectModel\\ObjectModelTests-Dictionaries.cs",
+      "Line": 21,
+      "Text": "DELETE",
+      "Context": "\r\n#pragma warning disable CS8321 // Local function is declared but never used\r\n\r\n// TODO: DELETE\r\n\r\nnamespace PdfSharp.Tests.PdfObjectModel\r\n{",
+      "StartLine": 18,
+      "EndLine": 24
+    },
+    {
+      "Id": 316,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\tests\\PdfSharp.Tests\\PdfObjectModel\\ObjectModelTests-Helper.cs",
+      "Line": 19,
+      "Text": "DELETE",
+      "Context": "//using static PdfSharp.Diagnostics.DebugBreakHelper;\r\nusing System.Linq;\r\n\r\n// TODO: DELETE\r\n\r\n#pragma warning disable CS8321 // Local function is declared but never used\r\n",
+      "StartLine": 16,
+      "EndLine": 22
+    },
+    {
+      "Id": 317,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\tests\\PdfSharp.Tests\\PdfObjectModel\\ObjectModelTests-Helper.cs",
+      "Line": 48,
+      "Text": "",
+      "Context": "            return doc;\r\n        }\r\n\r\n        // TODO\r\n        static void CheckParentInfoConsistency(PdfObject root)\r\n        {\r\n            Debug.Assert(root.IsIndirect);",
+      "StartLine": 45,
+      "EndLine": 51
+    },
+    {
+      "Id": 318,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\tests\\PdfSharp.Tests\\PdfObjectModel\\ObjectModelTests.cs",
+      "Line": 16,
+      "Text": "DELETE",
+      "Context": "\r\n#pragma warning disable CS8321 // Local function is declared but never used\r\n\r\n// TODO: DELETE\r\n\r\nnamespace PdfSharp.Tests.PdfObjectModel\r\n{",
+      "StartLine": 13,
+      "EndLine": 19
+    },
+    {
+      "Id": 319,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\shared\\src\\PdfSharp.Quality\\Testing\\ReadWriteHelper.cs",
+      "Line": 112,
+      "Text": "",
+      "Context": "        string _fullFilename2;\r\n        PdfPage _page;\r\n\r\n        // TODO\r\n        static void CheckParentInfoConsistency(PdfObject root)\r\n        {\r\n            Debug.Assert(root.IsIndirect);",
+      "StartLine": 109,
+      "EndLine": 115
+    },
+    {
+      "Id": 320,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\shared\\src\\PdfSharp.Quality\\Testing\\ReadWriteHelper.cs",
+      "Line": 126,
+      "Text": "",
+      "Context": "            }\r\n            return;\r\n\r\n            // TODO\r\n            static void CheckArray(PdfArray array)\r\n            {\r\n                foreach (var item in array.Elements)",
+      "StartLine": 123,
+      "EndLine": 129
+    },
+    {
+      "Id": 321,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\shared\\src\\PdfSharp.Quality\\Testing\\ReadWriteHelper.cs",
+      "Line": 151,
+      "Text": "",
+      "Context": "                }\r\n            }\r\n\r\n            // TODO\r\n            static void CheckDictionary(PdfDictionary dict)\r\n            {\r\n                foreach (var item in dict.Elements.Values)",
+      "StartLine": 148,
+      "EndLine": 154
+    },
+    {
+      "Id": 322,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\shared\\src\\PdfSharp.Quality\\Testing.TestModel\\ObjectModel.cs",
+      "Line": 248,
+      "Text": "double, long int, unsigned int?,",
+      "Context": "            [KeyInfo(KeyType.Integer | KeyType.Optional)]\r\n            public const string SomeInteger = \u0022/SomeInteger\u0022;\r\n\r\n            // TODO: double, long int, unsigned int?, \r\n\r\n            [KeyInfo(KeyType.String | KeyType.Optional)]\r\n            public const string SomeString = \u0022/SomeString\u0022;",
+      "StartLine": 245,
+      "EndLine": 251
+    },
+    {
+      "Id": 323,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\shared\\src\\PdfSharp.Quality\\Testing.TestModel\\ObjectModel.cs",
+      "Line": 253,
+      "Text": "PdfRectangle, etc.",
+      "Context": "            [KeyInfo(KeyType.String | KeyType.Optional)]\r\n            public const string SomeString = \u0022/SomeString\u0022;\r\n\r\n            // TODO: PdfRectangle, etc.\r\n\r\n            [KeyInfo(KeyType.Name | KeyType.Optional)]\r\n            public const string SomeName = \u0022/SomeName\u0022;",
+      "StartLine": 250,
+      "EndLine": 256
+    },
+    {
+      "Id": 324,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\shared\\src\\PdfSharp.Quality\\Testing.TestModel\\ObjectModelTestHelper.cs",
+      "Line": 49,
+      "Text": "PdfSignaturePlaceHolder",
+      "Context": "            dict.Elements.Add(\u0022/date2\u0022, new PdfDate(new DateTimeOffset(1999, 12, 31, 23, 59, 59, new TimeSpan(4, 0, 0))));\r\n            dict.Elements.Add(\u0022/date3\u0022, new PdfDate(new DateTimeOffset(1999, 12, 31, 23, 59, 59, -new TimeSpan(3, 34, 0))));\r\n\r\n            // TODO PdfSignaturePlaceHolder\r\n\r\n            // Primitive objects\r\n            dict.Elements.Add(\u0022/null-obj\u0022, new PdfNullObject(Document, true));",
+      "StartLine": 46,
+      "EndLine": 52
+    },
+    {
+      "Id": 325,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Annotations\\enums\\PdfAnnotationStates.cs",
+      "Line": 4,
+      "Text": "",
+      "Context": "// PDFsharp - A .NET library for processing PDF\r\n// See the LICENSE file in the solution root for more information.\r\n\r\n// v7.0.0 TODO\r\n\r\nnamespace PdfSharp.Pdf.Annotations\r\n{",
+      "StartLine": 1,
+      "EndLine": 7
+    },
+    {
+      "Id": 326,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Content\\enums\\Symbol.cs",
+      "Line": 4,
+      "Text": "",
+      "Context": "// PDFsharp - A .NET library for processing PDF\r\n// See the LICENSE file in the solution root for more information.\r\n\r\n// v7.0.0 TODO\r\n\r\nnamespace PdfSharp.Pdf.Content\r\n{",
+      "StartLine": 1,
+      "EndLine": 7
+    },
+    {
+      "Id": 327,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Content.Objects\\enum\\OpCodeFlags.cs",
+      "Line": 4,
+      "Text": "",
+      "Context": "// PDFsharp - A .NET library for processing PDF\r\n// See the LICENSE file in the solution root for more information.\r\n\r\n// v7.0.0 TODO\r\n\r\nnamespace PdfSharp.Pdf.Content.Objects\r\n{",
+      "StartLine": 1,
+      "EndLine": 7
+    },
+    {
+      "Id": 328,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Content.Objects\\enum\\OpCodeName.cs",
+      "Line": 4,
+      "Text": "",
+      "Context": "// PDFsharp - A .NET library for processing PDF\r\n// See the LICENSE file in the solution root for more information.\r\n\r\n// v7.0.0 TODO\r\n\r\nnamespace PdfSharp.Pdf.Content.Objects\r\n{",
+      "StartLine": 1,
+      "EndLine": 7
+    },
+    {
+      "Id": 329,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\src\\PdfSharp\\Pdf.Content.Objects\\enum\\OpCodeName.cs",
+      "Line": 22,
+      "Text": "sync names with PDFsharp PDF Graphics.",
+      "Context": "    /// \u003Csummary\u003E\r\n    /// The names of the op-codes. \r\n    /// \u003C/summary\u003E\r\n    public enum OpCodeName  // TODO sync names with PDFsharp PDF Graphics.\r\n    {\r\n        // ReSharper disable InconsistentNaming\r\n",
+      "StartLine": 19,
+      "EndLine": 25
+    },
+    {
+      "Id": 330,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\tests\\PdfSharp.Tests\\Pdf.ObjectModel\\model\\ObjectModel.cs",
+      "Line": 246,
+      "Text": "double, long int, unsigned int?,",
+      "Context": "//            [KeyInfo(KeyType.Integer | KeyType.Optional)]\r\n//            public const string SomeInteger = \u0022/SomeInteger\u0022;\r\n\r\n//            // TODO: double, long int, unsigned int?, \r\n\r\n//            [KeyInfo(KeyType.String | KeyType.Optional)]\r\n//            public const string SomeString = \u0022/SomeString\u0022;",
+      "StartLine": 243,
+      "EndLine": 249
+    },
+    {
+      "Id": 331,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\tests\\PdfSharp.Tests\\Pdf.ObjectModel\\model\\ObjectModel.cs",
+      "Line": 251,
+      "Text": "XMatrix, etc.",
+      "Context": "//            [KeyInfo(KeyType.String | KeyType.Optional)]\r\n//            public const string SomeString = \u0022/SomeString\u0022;\r\n\r\n//            // TODO: XMatrix, etc.\r\n\r\n//            [KeyInfo(KeyType.Name | KeyType.Optional)]\r\n//            public const string SomeName = \u0022/SomeName\u0022;",
+      "StartLine": 248,
+      "EndLine": 254
+    },
+    {
+      "Id": 332,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\tests\\PdfSharp.Tests\\Pdf.ObjectModel\\model\\ObjectModelTests-Helper.cs",
+      "Line": 38,
+      "Text": "",
+      "Context": "            return doc;\r\n        }\r\n\r\n        // TODO\r\n        static void CheckParentInfoConsistency(PdfObject root)\r\n        {\r\n            Debug.Assert(root.IsIndirect);",
+      "StartLine": 35,
+      "EndLine": 41
+    },
+    {
+      "Id": 333,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\tests\\PdfSharp.Tests\\Pdf.ObjectModel\\model\\ObjectModelTests-Helper.cs",
+      "Line": 51,
+      "Text": "",
+      "Context": "            }\r\n            return;\r\n\r\n            // TODO\r\n            static void CheckArray(PdfArray array)\r\n            {\r\n                foreach (var item in array.Elements)",
+      "StartLine": 48,
+      "EndLine": 54
+    },
+    {
+      "Id": 334,
+      "Type": "TODO",
+      "File": "src\\foundation\\src\\PDFsharp\\tests\\PdfSharp.Tests\\Pdf.ObjectModel\\model\\ObjectModelTests-Helper.cs",
+      "Line": 76,
+      "Text": "",
+      "Context": "                }\r\n            }\r\n\r\n            // TODO\r\n            static void CheckDictionary(PdfDictionary dict)\r\n            {\r\n                foreach (var item in dict.Elements.Values)",
+      "StartLine": 73,
+      "EndLine": 79
+    }
+  ]
+}

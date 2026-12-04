@@ -1,0 +1,155 @@
+{
+  "Project": "dapr/dotnet-sdk",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "src\\Dapr.Actors\\DaprHttpInteractor.cs",
+      "Line": 436,
+      "Text": "Log Unsuccessful Response.",
+      "Context": "            return response;\r\n        }\r\n\r\n        // TODO Log Unsuccessful Response.\r\n\r\n        // Try to get Error Information if present in response body.\r\n        if (response.Content != null)",
+      "StartLine": 433,
+      "EndLine": 439
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "src\\Dapr.Actors\\DaprHttpInteractor.cs",
+      "Line": 501,
+      "Text": "Log",
+      "Context": "            if (response.StatusCode == HttpStatusCode.Forbidden ||\r\n                response.StatusCode == HttpStatusCode.Unauthorized)\r\n            {\r\n                // TODO Log\r\n                throw new AuthenticationException(\u0022Invalid client credentials\u0022);\r\n            }\r\n            else",
+      "StartLine": 498,
+      "EndLine": 504
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "src\\Dapr.Common\\ArgumentVerifier.cs",
+      "Line": 14,
+      "Text": "Remove this when every project that uses this file has nullable enabled.",
+      "Context": "// limitations under the License.\r\n// ------------------------------------------------------------------------\r\n\r\n// TODO: Remove this when every project that uses this file has nullable enabled.\r\n#nullable enable\r\n\r\nnamespace Dapr;",
+      "StartLine": 11,
+      "EndLine": 17
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "test\\Dapr.IntegrationTest.Workflow\\ExternalEventCancellationTests.cs",
+      "Line": 22,
+      "Text": "- Fix test (timing out)",
+      "Context": "\r\nnamespace Dapr.IntegrationTest.Workflow;\r\n\r\n// TODO - Fix test (timing out)\r\n// public sealed class ExternalEventCancellationSequentialTests\r\n// {\r\n//     [Fact]",
+      "StartLine": 19,
+      "EndLine": 25
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "test\\Dapr.IntegrationTest.Workflow\\ExternalEventCancellationTests.cs",
+      "Line": 36,
+      "Text": "- Fix test (timing out)",
+      "Context": "//     }\r\n// }\r\n\r\n// TODO - Fix test (timing out)\r\n// public sealed class ExternalEventCancellationParallelTests\r\n// {\r\n//     [Fact]",
+      "StartLine": 33,
+      "EndLine": 39
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "src\\Dapr.Actors\\Builder\\ActorProxyGeneratorBuilder.cs",
+      "Line": 42,
+      "Text": "Should this search change to BindingFlags.NonPublic",
+      "Context": "    {\r\n        this.proxyBaseType = typeof(ActorProxy);\r\n\r\n        // TODO Should this search change to BindingFlags.NonPublic\r\n        this.invokeAsyncMethodInfo = this.proxyBaseType.GetMethod(\r\n            \u0022InvokeMethodAsync\u0022,\r\n            BindingFlags.Instance | BindingFlags.NonPublic,",
+      "StartLine": 39,
+      "EndLine": 45
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "src\\Dapr.Actors\\Builder\\InterfaceDetailsStore.cs",
+      "Line": 40,
+      "Text": "Add EventSource diagnostics",
+      "Context": "    {\r\n        if (!this.interfaceIdMapping.TryGetValue(interfaceName, out var interfaceId))\r\n        {\r\n            // TODO : Add EventSource diagnostics\r\n            interfaceDetails = null;\r\n            return false;\r\n        }",
+      "StartLine": 37,
+      "EndLine": 43
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "src\\Dapr.Actors\\Builder\\InterfaceDetailsStore.cs",
+      "Line": 89,
+      "Text": "Add EventSource diagnostics",
+      "Context": "    {\r\n        if (this.knownTypesMap.ContainsKey(interfaceId))\r\n        {\r\n            // TODO : Add EventSource diagnostics\r\n            return;\r\n        }\r\n",
+      "StartLine": 86,
+      "EndLine": 92
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "src\\Dapr.Actors\\Client\\ActorProxyOptions.cs",
+      "Line": 24,
+      "Text": "Add actor retry settings",
+      "Context": "/// \u003C/summary\u003E\r\npublic class ActorProxyOptions\r\n{\r\n    // TODO: Add actor retry settings\r\n\r\n    private JsonSerializerOptions jsonSerializerOptions = new JsonSerializerOptions(JsonSerializerDefaults.Web);\r\n",
+      "StartLine": 21,
+      "EndLine": 27
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "src\\Dapr.Actors\\Communication\\ActorMessageBodyDataContractSerializationProvider.cs",
+      "Line": 228,
+      "Text": "check performance",
+      "Context": "                return default;\r\n            }\r\n\r\n            // TODO check performance\r\n            using var stream = new MemoryStream();\r\n            messageBody.CopyTo(stream);\r\n            stream.Position = 0;",
+      "StartLine": 225,
+      "EndLine": 231
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "src\\Dapr.Actors\\Communication\\ActorRequestMessageHeader.cs",
+      "Line": 81,
+      "Text": "throw specific translated exception type",
+      "Context": "    {\r\n        if (this.headers.ContainsKey(headerName))\r\n        {\r\n            // TODO throw specific translated exception type\r\n            throw new System.Exception(\r\n                string.Format(\r\n                    CultureInfo.CurrentCulture,",
+      "StartLine": 78,
+      "EndLine": 84
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "src\\Dapr.Actors\\Communication\\ActorResponseMessageHeader.cs",
+      "Line": 40,
+      "Text": "throw Dapr specific translated exception type",
+      "Context": "    {\r\n        if (this.headers.ContainsKey(headerName))\r\n        {\r\n            // TODO throw Dapr specific translated exception type\r\n            throw new System.Exception(\r\n                string.Format(\r\n                    CultureInfo.CurrentCulture,",
+      "StartLine": 37,
+      "EndLine": 43
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "src\\Dapr.Actors\\Runtime\\ActorManager.cs",
+      "Line": 736,
+      "Text": "serializer settings",
+      "Context": "    private static ActorMessageSerializersManager IntializeSerializationManager(\r\n        IActorMessageBodySerializationProvider serializationProvider)\r\n    {\r\n        // TODO serializer settings\r\n        return new ActorMessageSerializersManager(\r\n            serializationProvider,\r\n            new ActorMessageHeaderSerializer());",
+      "StartLine": 733,
+      "EndLine": 739
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "test\\Dapr.Common.Test\\Extensions\\DaprClientBuilderExtensionsTests.cs",
+      "Line": 178,
+      "Text": "release managed resources here",
+      "Context": "\r\n        public void Dispose()\r\n        {\r\n            // TODO release managed resources here\r\n        }\r\n    }\r\n",
+      "StartLine": 175,
+      "EndLine": 181
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "src\\Dapr.Actors\\Communication\\Client\\ActorRemotingClient.cs",
+      "Line": 53,
+      "Text": "serializer settings",
+      "Context": "    private static ActorMessageSerializersManager IntializeSerializationManager(\r\n        IActorMessageBodySerializationProvider serializationProvider)\r\n    {\r\n        // TODO serializer settings\r\n        return new ActorMessageSerializersManager(\r\n            serializationProvider,\r\n            new ActorMessageHeaderSerializer());",
+      "StartLine": 50,
+      "EndLine": 56
+    }
+  ]
+}

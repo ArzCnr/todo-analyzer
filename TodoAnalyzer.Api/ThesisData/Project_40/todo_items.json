@@ -1,0 +1,165 @@
+{
+  "Project": "Kevin-Robertson/Inveigh",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "Inveigh\\Program.cs",
+      "Line": 163,
+      "Text": "check",
+      "Context": "        public static int console;\r\n        public static int consoleQueueLimit = -1;\r\n        public static int consoleStatus = 0;\r\n        public static int runCount = 0; // todo check\r\n        public static int runTime = 0;\r\n        public static int ntlmv1Count = 0;\r\n        public static int ntlmv2Count = 0;",
+      "StartLine": 160,
+      "EndLine": 166
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "Inveigh\\Program.cs",
+      "Line": 176,
+      "Text": "check",
+      "Context": "        public static string computerName = Environment.MachineName;\r\n        public static string netbiosDomain = Environment.UserDomainName;\r\n        public static string dnsDomain = \u0022\u0022;    \r\n        public static ulong smb2Session = 5548434740922023936; // todo check\r\n        public static string version = \u00222.0.12\u0022;\r\n\r\n        static void Main(string[] arguments)",
+      "StartLine": 173,
+      "EndLine": 179
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "Inveigh\\Support\\Control.cs",
+      "Line": 589,
+      "Text": "check linux",
+      "Context": "\r\n                    }\r\n\r\n                    if (Program.enabledICMPv6) // todo check linux\r\n                    {\r\n                        ICMPv6Socket icmpV6Socket = new ICMPv6Socket();\r\n                        Thread icmpv6Thread = new Thread(() =\u003E icmpV6Socket.Start());",
+      "StartLine": 586,
+      "EndLine": 592
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "Inveigh\\Support\\Output.cs",
+      "Line": 334,
+      "Text": "check",
+      "Context": "                }\r\n                else\r\n                {\r\n                    Queue(string.Format(\u0022[\u002B] ICMPv6 Router Advertisement [Option DNS | Interval {0} Seconds]\u0022, Program.argICMPv6Interval)); // todo check\r\n                }\r\n\r\n            }",
+      "StartLine": 331,
+      "EndLine": 337
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "Inveigh\\Protocols\\Quiddity\\Quiddity\\Listeners\\HTTPListener.cs",
+      "Line": 210,
+      "Text": "check",
+      "Context": "\r\n                        do\r\n                        {\r\n                            Thread.Sleep(100); // todo check\r\n                        }\r\n                        while (!httpStream.DataAvailable \u0026\u0026 tcpClient.Connected);\r\n",
+      "StartLine": 207,
+      "EndLine": 213
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "Inveigh\\Protocols\\Quiddity\\Quiddity\\Listeners\\HTTPListener.cs",
+      "Line": 236,
+      "Text": "check",
+      "Context": "                        catch (Exception ex)\r\n                        {\r\n\r\n                            if (!ex.Message.Contains(\u0022A call to SSPI failed, see inner exception.\u0022)) // todo check\r\n                            {\r\n                                Console.WriteLine(ex.Message);\r\n                            }",
+      "StartLine": 233,
+      "EndLine": 239
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "Inveigh\\Protocols\\Quiddity\\Quiddity\\Listeners\\HTTPListener.cs",
+      "Line": 306,
+      "Text": "make better",
+      "Context": "\r\n                            if (wpadAuthIgnoreMatch)\r\n                            {\r\n                                OutputIgnore(type, listenerPort, sourceIP, sourcePort, \u0022switching wpad.dat auth to anonymous due to user agent match\u0022); // todo make better\r\n                            }\r\n\r\n                        }",
+      "StartLine": 303,
+      "EndLine": 309
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "Inveigh\\Protocols\\Quiddity\\Quiddity\\Listeners\\SMBListener.cs",
+      "Line": 146,
+      "Text": "check",
+      "Context": "                    }\r\n\r\n                    NetBIOSSessionService requestNetBIOSSessionService = new NetBIOSSessionService(requestData);\r\n                    SMBHelper smbHelper = new SMBHelper(); // todo check\r\n\r\n                    if (requestNetBIOSSessionService.Type == 0 || smbHelper.Protocol[0] == 0xfe || smbHelper.Protocol[0] == 0xff)\r\n                    {",
+      "StartLine": 143,
+      "EndLine": 149
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "Inveigh\\Protocols\\Quiddity\\Quiddity\\Listeners\\SMBListener.cs",
+      "Line": 205,
+      "Text": "fix",
+      "Context": "                                    OutputNegotiation(\u0022SMB2\u0022, listenerPort, clientIP, clientPort);\r\n                                }\r\n\r\n                                responseSMB2Header.Reserved2 = requestSMB2Header.Reserved2; // todo fix\r\n                            }\r\n\r\n                            smb2NegotiateResponse.EncodeBuffer();",
+      "StartLine": 202,
+      "EndLine": 208
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "Inveigh\\Protocols\\Quiddity\\Quiddity\\Protocols\\PacketWriter.cs",
+      "Line": 38,
+      "Text": "optimize",
+      "Context": "\r\nnamespace Quiddity\r\n{\r\n    class PacketWriter : BinaryWriter // todo optimize\r\n    {\r\n        public PacketWriter(Stream stream) : base(stream) { }\r\n",
+      "StartLine": 35,
+      "EndLine": 41
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "Inveigh\\Protocols\\Quiddity\\Quiddity\\Protocols\\SPNEGO\\SPNEGONegTokenResp.cs",
+      "Line": 48,
+      "Text": "check",
+      "Context": "        public SPNEGONegTokenResp()\r\n        {\r\n            this.NegState = 0;\r\n            this.SupportedMech = new byte[10]; // todo check\r\n            this.ResponseToken = new byte[0];\r\n            this.MechListMIC = new byte[0];\r\n        }",
+      "StartLine": 45,
+      "EndLine": 51
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "Inveigh\\Protocols\\Quiddity\\Quiddity\\Protocols\\SMB2\\Commands\\SMB2NegotiateRequest.cs",
+      "Line": 54,
+      "Text": "check",
+      "Context": "        public byte[] Reserved2 { get; set; }\r\n        public byte[] ClientStartTime { get; set; }\r\n        public byte[] Dialects { get; set; }\r\n        public byte[] Padding { get; set; } // todo check\r\n        public byte[] NegotiateContextList { get; set; }\r\n\r\n        public SMB2NegotiatelRequest()",
+      "StartLine": 51,
+      "EndLine": 57
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "Inveigh\\Protocols\\Quiddity\\Quiddity\\Protocols\\SMB2\\Commands\\SMB2NegotiateRequest.cs",
+      "Line": 71,
+      "Text": "check",
+      "Context": "            this.Capabilities = new byte[4];\r\n            this.Dialects = new byte[4];\r\n            this.NegotiateContextOffset = 0;\r\n            this.Padding = new byte[2]; // todo check\r\n            this.NegotiateContextList = new byte[0];\r\n        }\r\n",
+      "StartLine": 68,
+      "EndLine": 74
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "Inveigh\\Protocols\\Quiddity\\Quiddity\\Protocols\\SMB2\\Commands\\SMB2NegotiateResponse.cs",
+      "Line": 52,
+      "Text": "create type",
+      "Context": "        public uint MaxTransactSize { get; set; }\r\n        public uint MaxReadSize { get; set; }\r\n        public uint MaxWriteSize { get; set; }\r\n        public byte[] SystemTime { get; set; } // todo create type\r\n        public byte[] ServerStartTime { get; set; }\r\n        public ushort SecurityBufferOffset { get; set; }\r\n        public ushort SecurityBufferLength { get; set; }",
+      "StartLine": 49,
+      "EndLine": 55
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "Inveigh\\Protocols\\Quiddity\\Quiddity\\Protocols\\SMB2\\Commands\\SMB2NegotiateResponse.cs",
+      "Line": 58,
+      "Text": "check",
+      "Context": "        public ushort SecurityBufferLength { get; set; }\r\n        public uint NegotiateContextOffset { get; set; }\r\n        public byte[] Buffer { get; set; }\r\n        public byte[] Padding { get; set; } // todo check\r\n        public byte[] NegotiateContextList { get; set; }\r\n\r\n        public SMB2NegotiateResponse()",
+      "StartLine": 55,
+      "EndLine": 61
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "Inveigh\\Protocols\\Quiddity\\Quiddity\\Protocols\\SMB2\\Commands\\SMB2NegotiateResponse.cs",
+      "Line": 78,
+      "Text": "check",
+      "Context": "            this.SecurityBufferLength = 320;\r\n            this.NegotiateContextOffset = 0;\r\n            this.Buffer = new byte[0];\r\n            this.Padding = new byte[0]; // todo check\r\n            this.NegotiateContextList = new byte[0];\r\n        }\r\n",
+      "StartLine": 75,
+      "EndLine": 81
+    }
+  ]
+}

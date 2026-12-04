@@ -1,0 +1,145 @@
+{
+  "Project": "microsoft/XamlBehaviorsWpf",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Xaml.Behaviors\\AssemblyInfo.cs",
+      "Line": 24,
+      "Text": "JKuhne- the following seem to be quirks with the current build of VS",
+      "Context": "[module: SuppressMessage(\u0022Microsoft.Design\u0022, \u0022CA1020:AvoidNamespacesWithFewTypes\u0022,\r\n    Scope = \u0022namespace\u0022, Target = \u0022Microsoft.Xaml.Media.Effects\u0022)]\r\n\r\n// TODO: JKuhne- the following seem to be quirks with the current build of VS\r\n[module: SuppressMessage(\u0022Microsoft.MSInternal\u0022, \u0022CA904:DeclareTypesInMicrosoftOrSystemNamespace\u0022,\r\n    Scope = \u0022namespace\u0022, Target = \u0022XamlGeneratedNamespace\u0022)]\r\n[module: SuppressMessage(\u0022Microsoft.Design\u0022, \u0022CA1020:AvoidNamespacesWithFewTypes\u0022,",
+      "StartLine": 21,
+      "EndLine": 27
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Xaml.Behaviors\\Behavior.cs",
+      "Line": 140,
+      "Text": "jekelly: what do we do if dependencyObject is null?",
+      "Context": "                    throw new InvalidOperationException(ExceptionStringTable.CannotHostBehaviorMultipleTimesExceptionMessage);\r\n                }\r\n\r\n                // todo jekelly: what do we do if dependencyObject is null?\r\n\r\n                // Ensure the type constraint is met\r\n                if (dependencyObject != null \u0026\u0026 !this.AssociatedType.IsAssignableFrom(dependencyObject.GetType()))",
+      "StartLine": 137,
+      "EndLine": 143
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Xaml.Behaviors\\DefaultTriggerAttribute.cs",
+      "Line": 81,
+      "Text": "jekelly: validate that targetType is a valid target for the trigger specified by triggerType",
+      "Context": "                                                            triggerType.Name));\r\n            }\r\n\r\n            // todo jekelly: validate that targetType is a valid target for the trigger specified by triggerType\r\n\r\n            this.targetType = targetType;\r\n            this.triggerType = triggerType;",
+      "StartLine": 78,
+      "EndLine": 84
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Xaml.Behaviors\\EventTriggerBase.cs",
+      "Line": 268,
+      "Text": "jekelly 6/20/08: Ideally we could do a namespace walk, but SL doesn\u0027t expose",
+      "Context": "            // We can\u0027t resolve element names using a Behavior, as it isn\u0027t a FrameworkElement.\r\n            // Hence, if we are Hosted on a Behavior, we need to resolve against the Behavior\u0027s\r\n            // Host rather than our own. See comment in TargetedTriggerAction.\r\n            // TODO jekelly 6/20/08: Ideally we could do a namespace walk, but SL doesn\u0027t expose\r\n            //\t\t\t\t\t\t a way to do this. This solution only looks one level deep. \r\n            //\t\t\t\t\t\t A Behavior with a Behavior attached won\u0027t work. This is OK\r\n            //\t\t\t\t\t\t for now, but should consider a more general solution if needed.",
+      "StartLine": 265,
+      "EndLine": 271
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Xaml.Behaviors\\InvokeCommandAction.cs",
+      "Line": 173,
+      "Text": "jekelly 06/09/08: we could potentially cache some or all of this information if needed, updating when AssociatedObject changes",
+      "Context": "                command = this.Command;\r\n            } else if (this.AssociatedObject != null)\r\n            {\r\n                // todo jekelly 06/09/08: we could potentially cache some or all of this information if needed, updating when AssociatedObject changes\r\n                Type associatedObjectType = this.AssociatedObject.GetType();\r\n                PropertyInfo[] typeProperties = associatedObjectType.GetProperties(BindingFlags.Public | BindingFlags.Instance);\r\n",
+      "StartLine": 170,
+      "EndLine": 176
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Xaml.Behaviors\\TargetedTriggerAction.cs",
+      "Line": 216,
+      "Text": "jekelly 6/20/08: Ideally we could do a namespace walk, but SL doesn\u0027t expose",
+      "Context": "            // We can\u0027t resolve element names using a Behavior, as it isn\u0027t a FrameworkElement.\r\n            // Hence, if we are Hosted on a Behavior, we need to resolve against the Behavior\u0027s\r\n            // Host rather than our own. See comment in EventTriggerBase.\r\n            // TODO jekelly 6/20/08: Ideally we could do a namespace walk, but SL doesn\u0027t expose\r\n            //\t\t\t\t\t\t a way to do this. This solution only looks one level deep. \r\n            //\t\t\t\t\t\t A Behavior with a Behavior attached won\u0027t work. This is OK\r\n            //\t\t\t\t\t\t for now, but should consider a more general solution if needed.",
+      "StartLine": 213,
+      "EndLine": 219
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Xaml.Behaviors\\VisualStateUtilities.cs",
+      "Line": 103,
+      "Text": "should we throw an exception here? Tracked as spec issue 82282.",
+      "Context": "\r\n            if (frameworkElement == null)\r\n            {\r\n                // TODO: should we throw an exception here? Tracked as spec issue 82282.\r\n                resolvedControl = null;\r\n                return false;\r\n            }",
+      "StartLine": 100,
+      "EndLine": 106
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "Test\\UnitTests\\ChangePropertyActionTests.cs",
+      "Line": 490,
+      "Text": "might already have this one",
+      "Context": "        }\r\n\r\n        [TestMethod]\r\n        // todo: might already have this one\r\n        public void Invoke_PropertyIsChanged_NewPropertyIsSet()\r\n        {\r\n            Button host = CreateButton();",
+      "StartLine": 487,
+      "EndLine": 493
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "Test\\UnitTests\\ChangePropertyActionTests.cs",
+      "Line": 507,
+      "Text": "might already have this one",
+      "Context": "        }\r\n\r\n        [TestMethod]\r\n        // todo: might already have this one\r\n        public void Invoke_PropertyIsChanged_OldPropertyIsNotSet()\r\n        {\r\n            Button host = CreateButton();",
+      "StartLine": 504,
+      "EndLine": 510
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "Test\\UnitTests\\ChangePropertyActionTests.cs",
+      "Line": 524,
+      "Text": "might already have this one",
+      "Context": "        }\r\n\r\n        [TestMethod]\r\n        // todo: might already have this one\r\n        public void Invoke_ValueIsChanged_NewValueIsSet()\r\n        {\r\n            Button host = CreateButton();",
+      "StartLine": 521,
+      "EndLine": 527
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Xaml.Behaviors\\Core\\CallMethodAction.cs",
+      "Line": 68,
+      "Text": "jekelly: reconcile these restrictions with spec questions (see below)",
+      "Context": "                {\r\n                    ParameterInfo[] parameters = methodDescriptor.Parameters;\r\n\r\n                    // todo jekelly: reconcile these restrictions with spec questions (see below)\r\n                    if (parameters.Length == 0)\r\n                    {\r\n                        methodDescriptor.MethodInfo.Invoke(this.Target, null);",
+      "StartLine": 65,
+      "EndLine": 71
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Xaml.Behaviors\\Core\\CallMethodAction.cs",
+      "Line": 119,
+      "Text": "jekelly: Need spec clarification on if we want to call an (object, EventArgs) overload if there is no parameter or void() sig. Currently, no. (see above)",
+      "Context": "\r\n            return this.methodDescriptors.FirstOrDefault((methodDescriptor) =\u003E\r\n                {\r\n                    // todo jekelly: Need spec clarification on if we want to call an (object, EventArgs) overload if there is no parameter or void() sig. Currently, no. (see above)\r\n                    return !methodDescriptor.HasParameters ||\r\n                        (parameter != null \u0026\u0026\r\n                        methodDescriptor.SecondParameterType.IsAssignableFrom(parameter.GetType()));",
+      "StartLine": 116,
+      "EndLine": 122
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Xaml.Behaviors\\Core\\DataStateBehavior.cs",
+      "Line": 95,
+      "Text": "jekelly: this is duplicated from Interaction.IsElementLoaded, find some way to share them",
+      "Context": "            }\r\n        }\r\n\r\n        // todo jekelly: this is duplicated from Interaction.IsElementLoaded, find some way to share them\r\n        /// \u003Csummary\u003E\r\n        /// A helper function to take the place of FrameworkElement.IsLoaded, as this property isn\u0027t available in Silverlight.\r\n        /// \u003C/summary\u003E",
+      "StartLine": 92,
+      "EndLine": 98
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Xaml.Behaviors\\Layout\\MouseDragElementBehavior.cs",
+      "Line": 293,
+      "Text": "jekelly: what if its frozen?",
+      "Context": "        internal void ApplyTranslationTransform(double x, double y)\r\n        {\r\n            Transform renderTransform = this.RenderTransform;\r\n            // todo jekelly: what if its frozen?\r\n            TranslateTransform translateTransform = renderTransform as TranslateTransform;\r\n\r\n            if (translateTransform == null)",
+      "StartLine": 290,
+      "EndLine": 296
+    }
+  ]
+}

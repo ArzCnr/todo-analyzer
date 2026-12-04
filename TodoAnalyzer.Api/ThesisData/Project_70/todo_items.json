@@ -1,0 +1,155 @@
+{
+  "Project": "Ash793318/windows-hardware-monitor",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "Aga.Controls\\Tree\\TreeViewAdv.Input.cs",
+      "Line": 182,
+      "Text": "Disable when click on plusminus icon",
+      "Context": "\r\n\t\tprotected override void OnMouseClick(MouseEventArgs e)\r\n\t\t{\r\n\t\t\t//TODO: Disable when click on plusminus icon\r\n\t\t\tTreeNodeAdvMouseEventArgs args = CreateMouseArgs(e);\r\n\t\t\tif (args.Node != null)\r\n\t\t\t\tOnNodeMouseClick(args);",
+      "StartLine": 179,
+      "EndLine": 185
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "windows-hardware-monitorLib\\Hardware\\RyzenSMU.cs",
+      "Line": 75,
+      "Text": "requires some post-processing",
+      "Context": "            0x00380805, new Dictionary\u003Cuint, SmuSensorType\u003E\r\n            {\r\n                { 3, new SmuSensorType { Name = \u0022TDC\u0022, Type = SensorType.Current, Scale = 1 } },\r\n                // TODO: requires some post-processing\r\n                // see: https://gitlab.com/leogx9r/ryzen_smu/-/blob/master/userspace/monitor_cpu.c#L577\r\n                // { 9, new SmuSensorType { Name = \u0022EDC\u0022, Type = SensorType.Current, Scale = 1 } },\r\n                { 48, new SmuSensorType { Name = \u0022Fabric\u0022, Type = SensorType.Clock, Scale = 1 } },",
+      "StartLine": 72,
+      "EndLine": 78
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "windows-hardware-monitorLib\\Hardware\\Cpu\\Amd17Cpu.cs",
+      "Line": 204,
+      "Text": "find a better way because these will probably keep changing in the future.",
+      "Context": "\r\n                bool supportsPerCcdTemperatures = false;\r\n\r\n                // TODO: find a better way because these will probably keep changing in the future.\r\n\r\n                uint sviPlane0Offset;\r\n                uint sviPlane1Offset;",
+      "StartLine": 201,
+      "EndLine": 207
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "windows-hardware-monitorLib\\Hardware\\Cpu\\CpuGroup.cs",
+      "Line": 50,
+      "Text": "https://github.com/namazso/PawnIO.Modules/issues/32",
+      "Context": "                        case 0x14:\r\n                        case 0x15:\r\n                        case 0x16:\r\n                            // TODO: https://github.com/namazso/PawnIO.Modules/issues/32\r\n                            //_hardware.Add(new Amd10Cpu(index, coreThreads, settings));\r\n                            break;\r\n                        case 0x17:",
+      "StartLine": 47,
+      "EndLine": 53
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "windows-hardware-monitorLib\\Hardware\\Controller\\AquaComputer\\AquastreamXT.cs",
+      "Line": 12,
+      "Text": "",
+      "Context": "using HidSharp;\r\n\r\nnamespace windows-hardware-monitor.Hardware.Controller.AquaComputer;\r\n//TODO:\r\n//Check tested and fix unknown variables in Update()\r\n//Check if property \u0022Variant\u0022 is valid interpreted\r\n//Implement Fan Control in SetControl()",
+      "StartLine": 9,
+      "EndLine": 15
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "windows-hardware-monitorLib\\Hardware\\Controller\\AquaComputer\\AquastreamXT.cs",
+      "Line": 93,
+      "Text": "Check if valid",
+      "Context": "        }\r\n    }\r\n\r\n    //TODO: Check if valid\r\n    public string Variant\r\n    {\r\n        get",
+      "StartLine": 90,
+      "EndLine": 96
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "windows-hardware-monitorLib\\Hardware\\Controller\\AquaComputer\\AquastreamXT.cs",
+      "Line": 120,
+      "Text": "Check tested and fix unknown variables",
+      "Context": "        base.Close();\r\n    }\r\n\r\n    //TODO: Check tested and fix unknown variables\r\n    public override void Update()\r\n    {\r\n        try",
+      "StartLine": 117,
+      "EndLine": 123
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "windows-hardware-monitorLib\\Hardware\\Controller\\AquaComputer\\Farbwerk.cs",
+      "Line": 10,
+      "Text": "",
+      "Context": "using HidSharp;\r\n\r\nnamespace windows-hardware-monitor.Hardware.Controller.AquaComputer;\r\n//TODO:\r\n//Implement set RGB Controls\r\n\r\ninternal sealed class Farbwerk : Hardware",
+      "StartLine": 7,
+      "EndLine": 13
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "windows-hardware-monitorLib\\Hardware\\Controller\\AquaComputer\\Farbwerk360.cs",
+      "Line": 10,
+      "Text": "",
+      "Context": "using HidSharp;\r\n\r\nnamespace windows-hardware-monitor.Hardware.Controller.AquaComputer;\r\n//TODO:\r\n//Implement set RGB Controls\r\n\r\ninternal sealed class Farbwerk360 : Hardware",
+      "StartLine": 7,
+      "EndLine": 13
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "windows-hardware-monitorLib\\Hardware\\Controller\\Razer\\RazerFanController.cs",
+      "Line": 22,
+      "Text": "Add timer",
+      "Context": "    private const int DEVICE_READ_DELAY_MS = 5;\r\n    private const int DEVICE_READ_TIMEOUT_MS = 500;\r\n    private const int CHANNEL_COUNT = 8;\r\n    //private const int FORCE_WRITE_SPEEDS_INTERVAL_MS = 2500; // TODO: Add timer\r\n\r\n    private HidStream _stream;\r\n    private readonly HidDevice _device;",
+      "StartLine": 19,
+      "EndLine": 25
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "windows-hardware-monitorLib\\Hardware\\Controller\\Razer\\RazerFanController.cs",
+      "Line": 92,
+      "Text": "Add timer here",
+      "Context": "\r\n    public string Status =\u003E FirmwareVersion != \u00221.01.00\u0022 ? $\u0022Status: Untested Firmware Version {FirmwareVersion}! Please consider Updating to Version 1.01.00\u0022 : \u0022Status: OK\u0022;\r\n\r\n    private void FanSoftwareControlValueChanged(Control control) // TODO: Add timer here\r\n    {\r\n        if (control.ControlMode == ControlMode.Undefined || !Mutexes.WaitRazer(250))\r\n            return;",
+      "StartLine": 89,
+      "EndLine": 95
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "windows-hardware-monitorLib\\Hardware\\Controller\\Razer\\RazerFanController.cs",
+      "Line": 122,
+      "Text": "switch to auto mode here if it enabled before",
+      "Context": "        }\r\n        else if (control.ControlMode == ControlMode.Default)\r\n        {\r\n            SetChannelModeToManual(control.Sensor.Index); // TODO: switch to auto mode here if it enabled before\r\n\r\n            var packet = new Packet\r\n            {",
+      "StartLine": 119,
+      "EndLine": 125
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "windows-hardware-monitorLib\\Hardware\\Motherboard\\Lpc\\EC\\EmbeddedController.cs",
+      "Line": 485,
+      "Text": "\u0022why 42?\u0022 is a silly question, I know, but still, why? On the serious side, it might be 41.6(6)",
+      "Context": "                { ECSensor.FanCPUOpt, new EmbeddedControllerSource(\u0022CPU Optional Fan\u0022, SensorType.Fan, 0x00b0, 2) },\r\n                { ECSensor.FanVrmHS, new EmbeddedControllerSource(\u0022VRM Heat Sink Fan\u0022, SensorType.Fan, 0x00b2, 2) },\r\n                { ECSensor.FanChipset, new EmbeddedControllerSource(\u0022Chipset Fan\u0022, SensorType.Fan, 0x00b4, 2) },\r\n                // TODO: \u0022why 42?\u0022 is a silly question, I know, but still, why? On the serious side, it might be 41.6(6)\r\n                { ECSensor.FanWaterFlow, new EmbeddedControllerSource(\u0022Water flow\u0022, SensorType.Flow, 0x00bc, 2, factor: 1.0f / 42f * 60f) },\r\n                { ECSensor.CurrCPU, new EmbeddedControllerSource(\u0022CPU\u0022, SensorType.Current, 0x00f4) },\r\n                { ECSensor.TempWaterIn, new EmbeddedControllerSource(\u0022Water In\u0022, SensorType.Temperature, 0x0100, blank: -40) },",
+      "StartLine": 482,
+      "EndLine": 488
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "windows-hardware-monitorLib\\Hardware\\Motherboard\\Lpc\\EC\\EmbeddedController.cs",
+      "Line": 557,
+      "Text": "need validation for this calculation",
+      "Context": "                { ECSensor.TempTSensor, new EmbeddedControllerSource(\u0022T Sensor\u0022, SensorType.Temperature, 0x003d, blank: -40) },\r\n                { ECSensor.TempVrm, new EmbeddedControllerSource(\u0022VRM\u0022, SensorType.Temperature, 0x003e) },\r\n                { ECSensor.FanCPUOpt, new EmbeddedControllerSource(\u0022CPU Optional Fan\u0022, SensorType.Fan, 0x00b0, 2) },\r\n                { ECSensor.FanWaterFlow, new EmbeddedControllerSource(\u0022Water Flow\u0022, SensorType.Flow, 0x00be, 2, factor: 1.0f / 42f * 60f) }, // todo: need validation for this calculation\r\n                { ECSensor.CurrCPU, new EmbeddedControllerSource(\u0022CPU\u0022, SensorType.Current, 0x00f4) },\r\n                { ECSensor.TempWaterIn, new EmbeddedControllerSource(\u0022Water In\u0022, SensorType.Temperature, 0x0100, blank: -40) },\r\n                { ECSensor.TempWaterOut, new EmbeddedControllerSource(\u0022Water Out\u0022, SensorType.Temperature, 0x0101, blank: -40) },",
+      "StartLine": 554,
+      "EndLine": 560
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "windows-hardware-monitorLib\\Hardware\\Motherboard\\Lpc\\EC\\EmbeddedController.cs",
+      "Line": 571,
+      "Text": "need validation for this calculation",
+      "Context": "                { ECSensor.TempWaterIn, new EmbeddedControllerSource(\u0022Water In\u0022, SensorType.Temperature, 0x0100, blank: -40) },\r\n                { ECSensor.TempWaterOut, new EmbeddedControllerSource(\u0022Water Out\u0022, SensorType.Temperature, 0x0101, blank: -40) },\r\n                { ECSensor.TempWaterBlockIn, new EmbeddedControllerSource(\u0022Water Block In\u0022, SensorType.Temperature, 0x0102, blank: -40) },\r\n                { ECSensor.FanWaterFlow, new EmbeddedControllerSource(\u0022Water Flow\u0022, SensorType.Flow, 0x00be, 2, factor: 1.0f / 42f * 60f) } // todo: need validation for this calculation\r\n            }\r\n        },\r\n        {",
+      "StartLine": 568,
+      "EndLine": 574
+    }
+  ]
+}

@@ -1,0 +1,335 @@
+{
+  "Project": "sebas77/Svelto.ECS",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "com.sebaslab.svelto.ecs\\Core\\EnginesRoot.DoubleBufferedEntitiesToAdd.cs",
+      "Line": 38,
+      "Text": "rewrite the caching logic with the new RecycleOrAdd dictionary functionality",
+      "Context": "                var numberOfGroupsAddedSoFar     = lastComponentsToAddPerGroup.count;\r\n                var componentDictionariesPerType = lastComponentsToAddPerGroup.unsafeValues;\r\n                \r\n                //TODO: rewrite the caching logic with the new RecycleOrAdd dictionary functionality\r\n                //I still do not want to cache too many groups\r\n                \r\n                //If we didn\u0027t create too many groups, we keep them alive, so we avoid the cost of creating new dictionaries",
+      "StartLine": 35,
+      "EndLine": 41
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "com.sebaslab.svelto.ecs\\Core\\EntitiesOperations.cs",
+      "Line": 11,
+      "Text": "need to go back here and add a ton of comments",
+      "Context": "    class EntitiesOperations\r\n    {\r\n        /// \u003Csummary\u003E\r\n        /// Todo: need to go back here and add a ton of comments\r\n        /// \u003C/summary\u003E\r\n        public EntitiesOperations()\r\n        {",
+      "StartLine": 8,
+      "EndLine": 14
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "com.sebaslab.svelto.ecs\\Core\\EntitiesOperations.cs",
+      "Line": 46,
+      "Text": "limit the number of dictionaries that can be cached",
+      "Context": "            _thisSubmissionInfo._entitiesRemoved.Add(fromEgid);\r\n            RevertSwapOperationIfPreviouslyQueued(fromEgid);\r\n\r\n            //todo: limit the number of dictionaries that can be cached \r\n            //recycle or create dictionaries of components per group\r\n            var removedComponentsPerType = _thisSubmissionInfo._currentRemoveEntitiesOperations.RecycleOrAdd(\r\n                fromEgid.groupID, _newGroupsDictionary, _recycleDictionary);",
+      "StartLine": 43,
+      "EndLine": 49
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "com.sebaslab.svelto.ecs\\Core\\EntitiesOperations.cs",
+      "Line": 71,
+      "Text": "maybe the order of swappedComponentsPerType should be fromID, toGroupID, componentID",
+      "Context": "                    {\r\n                        var operation = componentBuilders[index];\r\n\r\n                        //todo: maybe the order of swappedComponentsPerType should be fromID, toGroupID, componentID \r\n                        swappedComponentsPerType[operation.getComponentID][val.toEgid.groupID].Remove(fromEgid.entityID);\r\n                    }\r\n                }",
+      "StartLine": 68,
+      "EndLine": 74
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "com.sebaslab.svelto.ecs\\Core\\EntitiesOperations.cs",
+      "Line": 87,
+      "Text": "limit the number of dictionaries that can be cached",
+      "Context": "        {\r\n            _thisSubmissionInfo._entitiesSwapped.Add(fromEGID, (fromEGID, toEGID));\r\n\r\n            //todo: limit the number of dictionaries that can be cached \r\n\r\n            //Get (or create) the dictionary that holds the entities that are swapping from fromEGID group\r\n            var swappedComponentsPerType = _thisSubmissionInfo._currentSwapEntitiesOperations.RecycleOrAdd(",
+      "StartLine": 84,
+      "EndLine": 90
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "com.sebaslab.svelto.ecs\\Core\\EntitiesOperations.cs",
+      "Line": 123,
+      "Text": "entity references should be updated before calling all the methods to avoid callbacks handling",
+      "Context": "        {\r\n            (_thisSubmissionInfo, _lastSubmittedInfo) = (_lastSubmittedInfo, _thisSubmissionInfo);\r\n\r\n            /// todo: entity references should be updated before calling all the methods to avoid callbacks handling\r\n            /// references that should be marked as invalid.\r\n            foreach (var (group, caller) in _lastSubmittedInfo._groupsToRemove)\r\n                try",
+      "StartLine": 120,
+      "EndLine": 126
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "com.sebaslab.svelto.ecs\\DataStructures\\ManagedTypeSafeDictionary.cs",
+      "Line": 12,
+      "Text": "would this be better to not be static to avoid overhead?",
+      "Context": "    sealed class ManagedTypeSafeDictionary\u003CTValue\u003E : ITypeSafeDictionary\u003CTValue\u003E\r\n        where TValue : struct, _IInternalEntityComponent\r\n    {\r\n        //todo: would this be better to not be static to avoid overhead?\r\n        static readonly ThreadLocal\u003CIEntityIDs\u003E cachedEntityIDM =\r\n            new ThreadLocal\u003CIEntityIDs\u003E(() =\u003E new ManagedEntityIDs());\r\n",
+      "StartLine": 9,
+      "EndLine": 15
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "com.sebaslab.svelto.ecs\\DataStructures\\UnmanagedTypeSafeDictionary.cs",
+      "Line": 25,
+      "Text": "would this be better to not be static to avoid overhead?",
+      "Context": "    sealed class UnmanagedTypeSafeDictionary\u003CTValue\u003E : ITypeSafeDictionary\u003CTValue\u003E\r\n        where TValue : struct, _IInternalEntityComponent\r\n    {\r\n        //todo: would this be better to not be static to avoid overhead?\r\n        static readonly ThreadLocal\u003CIEntityIDs\u003E cachedEntityIDN =\r\n            new ThreadLocal\u003CIEntityIDs\u003E(() =\u003E new NativeEntityIDs());\r\n",
+      "StartLine": 22,
+      "EndLine": 28
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "com.sebaslab.svelto.ecs\\ECSResources\\ECSString.cs",
+      "Line": 7,
+      "Text": "the entityDB should be aware of the ECSString and recycle it on entity removal",
+      "Context": "namespace Svelto.ECS.ResourceManager\r\n{\r\n    /// \u003Csummary\u003E\r\n    /// Todo: the entityDB should be aware of the ECSString and recycle it on entity removal\r\n    /// \u003C/summary\u003E\r\n    [Serialization.DoNotSerialize]\r\n    [StructLayout(LayoutKind.Explicit)]",
+      "StartLine": 4,
+      "EndLine": 10
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "com.sebaslab.svelto.ecs\\Serialization\\DefaultVersioningFactory.cs",
+      "Line": 5,
+      "Text": "Unit test. Delete this comment once Unit test is written",
+      "Context": "\r\nnamespace Svelto.ECS.Serialization\r\n{\r\n    //TODO: Unit test. Delete this comment once Unit test is written\r\n#if ENABLE_IL2CPP\r\n    [UnityEngine.Scripting.Preserve]\r\n#endif    ",
+      "StartLine": 2,
+      "EndLine": 8
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "com.sebaslab.svelto.ecs\\Serialization\\EnginesRoot.GenericEntitySerialization.cs",
+      "Line": 41,
+      "Text": "SerializableEntityHeader may be needed to be customizable",
+      "Context": "            public EntityInitializer DeserializeNewEntity(EGID egid, ISerializationData serializationData,\r\n                int serializationType)\r\n            {\r\n                //todo: SerializableEntityHeader may be needed to be customizable\r\n                var serializableEntityHeader = new SerializableEntityHeader(serializationData);\r\n\r\n                uint descriptorHash = serializableEntityHeader.descriptorHash;",
+      "StartLine": 38,
+      "EndLine": 44
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "com.sebaslab.svelto.ecs\\Serialization\\IComponentSerializer.cs",
+      "Line": 11,
+      "Text": "We currently use the value 0 (which I am not even sure if it\u0027s not ambiguous) to mark an entity as dynamic size. If zero the systems assumes that the first word to deserialize",
+      "Context": "        bool Serialize(in T value, ISerializationData serializationData);\r\n        bool Deserialize(ref T value, ISerializationData serializationData);\r\n\r\n        //Todo: We currently use the value 0 (which I am not even sure if it\u0027s not ambiguous) to mark an entity as dynamic size. If zero the systems assumes that the first word to deserialize\r\n        //is the size of the entity. However this means that this field cannot reliably be used to know the size of the entity before hand, we need to either remove all the ambiguities in \r\n        //this sense or find another way to serialise dynamic size entities.\r\n        //note must stay uint because it\u0027s too late to convert it for old projects",
+      "StartLine": 8,
+      "EndLine": 14
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "com.sebaslab.svelto.ecs\\Serialization\\PartialSerializer.cs",
+      "Line": 67,
+      "Text": "move to Unsafe Copy when available as it is faster",
+      "Context": "                    foreach ((uint offset, uint size) offset in offsets)\r\n                    {\r\n                        byte* srcPtr = (byte*) \u0026entityComponent \u002B offset.offset;\r\n                        //todo move to Unsafe Copy when available as it is faster\r\n                        Buffer.MemoryCopy(srcPtr, dataptr \u002B serializationData.dataPos,\r\n                            serializationData.data.count - serializationData.dataPos, offset.size);\r\n                        serializationData.dataPos \u002B= offset.size;",
+      "StartLine": 64,
+      "EndLine": 70
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "com.sebaslab.svelto.ecs\\Serialization\\PartialSerializer.cs",
+      "Line": 82,
+      "Text": "temporary solution I want to get rid of this copy",
+      "Context": "        {\r\n            unsafe\r\n            {\r\n                T tempValue = value; //todo: temporary solution I want to get rid of this copy\r\n                fixed (byte* dataptr = serializationData.data.ToArrayFast(out _))\r\n                    foreach ((uint offset, uint size) offset in offsets)\r\n                    {",
+      "StartLine": 79,
+      "EndLine": 85
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "com.sebaslab.svelto.ecs\\Serialization\\PartialSerializer.cs",
+      "Line": 87,
+      "Text": "move to Unsafe Copy when available as it is faster",
+      "Context": "                    foreach ((uint offset, uint size) offset in offsets)\r\n                    {\r\n                        byte* dstPtr = (byte*) \u0026tempValue \u002B offset.offset;\r\n                        //todo move to Unsafe Copy when available as it is faster\r\n                        Buffer.MemoryCopy(dataptr \u002B serializationData.dataPos, dstPtr, offset.size, offset.size);\r\n                        serializationData.dataPos \u002B= offset.size;\r\n                    }",
+      "StartLine": 84,
+      "EndLine": 90
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "com.sebaslab.svelto.ecs\\Serialization\\PartialSerializer.cs",
+      "Line": 92,
+      "Text": "temporary solution I want to get rid of this copy",
+      "Context": "                        serializationData.dataPos \u002B= offset.size;\r\n                    }\r\n\r\n                value = tempValue; //todo: temporary solution I want to get rid of this copy\r\n            }\r\n\r\n            return true;",
+      "StartLine": 89,
+      "EndLine": 95
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "com.sebaslab.svelto.ecs\\Core\\EntityDescriptor\\DynamicEntityDescriptor.cs",
+      "Line": 11,
+      "Text": "Unit test cases where there could be duplicates of components, especially EntityInfoComponent.",
+      "Context": "    /// DynamicEntityDescriptor can be used to add entity components to an existing EntityDescriptor that act as flags,\r\n    /// at building time.\r\n    /// This method allocates, so it shouldn\u0027t be abused\r\n    /// TODO:Unit test cases where there could be duplicates of components, especially EntityInfoComponent.\r\n    /// Test DynamicED of DynamicED\r\n    /// \u003C/summary\u003E\r\n    /// \u003Ctypeparam name=\u0022TType\u0022\u003E\u003C/typeparam\u003E",
+      "StartLine": 8,
+      "EndLine": 14
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "com.sebaslab.svelto.ecs\\Core\\EntityReference\\EnginesRoot.EntityReferenceMap.cs",
+      "Line": 55,
+      "Text": "what did this comment mean?",
+      "Context": "            internal void SetReference(EntityReference reference, EGID egid)\r\n            {\r\n                // Since references can be claimed in parallel now, it might happen that they are set out of order,\r\n                // so we need to resize instead of add. TODO: what did this comment mean?\r\n                \r\n                if (reference.index \u003E= _entityReferenceMap.count)\r\n                {",
+      "StartLine": 52,
+      "EndLine": 58
+    },
+    {
+      "Id": 19,
+      "Type": "TODO",
+      "File": "com.sebaslab.svelto.ecs\\Core\\EntityReference\\EnginesRoot.EntityReferenceMap.cs",
+      "Line": 116,
+      "Text": "double searching fro entityID",
+      "Context": "            EntityReference FetchAndRemoveReference(EGID @from)\r\n            {\r\n                SharedSveltoDictionaryNative\u003Cuint, EntityReference\u003E egidToReference = _egidToReferenceMap[@from.groupID];\r\n                EntityReference reference = egidToReference[@from.entityID]; //todo: double searching fro entityID\r\n                egidToReference.Remove(@from.entityID);\r\n\r\n                return reference;",
+      "StartLine": 113,
+      "EndLine": 119
+    },
+    {
+      "Id": 20,
+      "Type": "TODO",
+      "File": "com.sebaslab.svelto.ecs\\Core\\EntityReference\\EnginesRoot.EntityReferenceMap.cs",
+      "Line": 245,
+      "Text": "this should be just one dictionary \u003CEGID, REference\u003E it\u0027s a double one to be",
+      "Context": "            SharedNativeInt _nextFreeIndex;\r\n            NativeDynamicArrayCast\u003CEntityReferenceMapElement\u003E _entityReferenceMap;\r\n            \r\n            //todo: this should be just one dictionary \u003CEGID, REference\u003E it\u0027s a double one to be \r\n            //able to remove entire groups at once. IT\u0027s wasteful since the operation is very rare\r\n            //we should find an alternative solution\r\n            //alternatively since the groups are guaranteed to be sequential an array should be used instead",
+      "StartLine": 242,
+      "EndLine": 248
+    },
+    {
+      "Id": 21,
+      "Type": "TODO",
+      "File": "com.sebaslab.svelto.ecs\\Core\\EntityReference\\EntityReference.cs",
+      "Line": 10,
+      "Text": "EntityReference shouldn\u0027t map EGIDs as dictionaries keys but directly the indices in the EntityDB arrays",
+      "Context": "namespace Svelto.ECS\r\n{\r\n    /// \u003Csummary\u003E\r\n    /// Todo: EntityReference shouldn\u0027t map EGIDs as dictionaries keys but directly the indices in the EntityDB arrays\r\n    /// \u003C/summary\u003E\r\n    [Serialization.DoNotSerialize] //it\u0027s not a serializable field for svelto serializable system\r\n    [Serializable] ",
+      "StartLine": 7,
+      "EndLine": 13
+    },
+    {
+      "Id": 22,
+      "Type": "TODO",
+      "File": "com.sebaslab.svelto.ecs\\Core\\Filters\\EntitiesDB.Filters.cs",
+      "Line": 385,
+      "Text": "ABSOLUTELY UNIT TEST THIS AS THE CODE WAS WRONG!!!",
+      "Context": "            }\r\n\r\n            /// \u003Csummary\u003E\r\n            /// TODO: ABSOLUTELY UNIT TEST THIS AS THE CODE WAS WRONG!!!\r\n            /// \u003C/summary\u003E\r\n            public struct EntityFilterCollectionsWithContextEnumerator\r\n            {",
+      "StartLine": 382,
+      "EndLine": 388
+    },
+    {
+      "Id": 23,
+      "Type": "TODO",
+      "File": "com.sebaslab.svelto.ecs\\Core\\Filters\\EntityFilterCollection.cs",
+      "Line": 223,
+      "Text": "when sentinels are finished, we need to add AsWriter here",
+      "Context": "            public bool Add(uint entityId, uint indexInComponentArray)\r\n            {\r\n                //it\u0027s a TryAdd because there is no reason to not replace the index if the entity is already there\r\n                //TODO: when sentinels are finished, we need to add AsWriter here\r\n                //cannot write in parallel\r\n                return _entityIDToDenseIndex.TryAdd(entityId, indexInComponentArray, out _);\r\n            }",
+      "StartLine": 220,
+      "EndLine": 226
+    },
+    {
+      "Id": 24,
+      "Type": "TODO",
+      "File": "com.sebaslab.svelto.ecs\\Core\\Groups\\EntitiesDB.FindGroups.cs",
+      "Line": 78,
+      "Text": "I have to find once for ever a solution to be sure that the entities in the groups match",
+      "Context": "        /// \u003Csummary\u003E\r\n        /// Remember that this operation os O(N*M*P) where N,M,P are the number of groups where each component\r\n        /// is found.\r\n        /// TODO: I have to find once for ever a solution to be sure that the entities in the groups match\r\n        /// Currently this returns group where the entities are found, but the entities may not match in these\r\n        /// groups.\r\n        /// Checking the size of the entities is an early check, needed, but not sufficient, as entities components may",
+      "StartLine": 75,
+      "EndLine": 81
+    },
+    {
+      "Id": 25,
+      "Type": "TODO",
+      "File": "com.sebaslab.svelto.ecs\\Core\\Groups\\ExclusiveGroup.cs",
+      "Line": 75,
+      "Text": "document the use case for this method. I may honestly set this as a deprecated as it\u0027s original scenario is probably not valid anymore",
+      "Context": "        \r\n        public uint id =\u003E _group.id;\r\n\r\n        //todo document the use case for this method. I may honestly set this as a deprecated as it\u0027s original scenario is probably not valid anymore\r\n        public static ExclusiveGroupStruct Search(string holderGroupName)\r\n        {\r\n            if (_knownGroups.ContainsKey(holderGroupName) == false)",
+      "StartLine": 72,
+      "EndLine": 78
+    },
+    {
+      "Id": 26,
+      "Type": "TODO",
+      "File": "com.sebaslab.svelto.ecs\\Core\\Groups\\GroupCompound.cs",
+      "Line": 355,
+      "Text": "there is an overlap between this method and ExclusiveGroupExtensions FoundIn",
+      "Context": "            get =\u003E new(_Groups[0], range);\r\n        }\r\n\r\n        //TODO there is an overlap between this method and ExclusiveGroupExtensions FoundIn\r\n        [MethodImpl(MethodImplOptions.AggressiveInlining)]\r\n        public static bool Includes(ExclusiveGroupStruct group)\r\n        {",
+      "StartLine": 352,
+      "EndLine": 358
+    },
+    {
+      "Id": 27,
+      "Type": "TODO",
+      "File": "com.sebaslab.svelto.ecs\\Core\\Streams\\EntitiesDB.Streams.cs",
+      "Line": 8,
+      "Text": "I should rename this method to reflect its original intention",
+      "Context": "    public partial class EntitiesDB\r\n    {\r\n        [MethodImpl(MethodImplOptions.AggressiveInlining)]\r\n        //Todo I should rename this method to reflect its original intention\r\n        public void PublishEntityChange\u003CT\u003E(EGID egid) where T : unmanaged, IEntityComponent\r\n        {\r\n            //Note: it is correct to publish the EGID at the moment of the publishing, as the responsibility of ",
+      "StartLine": 5,
+      "EndLine": 11
+    },
+    {
+      "Id": 28,
+      "Type": "TODO",
+      "File": "com.sebaslab.svelto.ecs\\Extensions\\Native\\EntityNativeDBExtensions.cs",
+      "Line": 5,
+      "Text": "once using native memory for unmanaged struct will be optional, this will need to be moved under the Native namespace",
+      "Context": "using Svelto.DataStructures;\r\nusing Svelto.ECS.Internal;\r\n\r\n//todo: once using native memory for unmanaged struct will be optional, this will need to be moved under the Native namespace\r\nnamespace Svelto.ECS\r\n{\r\n    public static class EntityNativeDBExtensions",
+      "StartLine": 2,
+      "EndLine": 8
+    },
+    {
+      "Id": 29,
+      "Type": "TODO",
+      "File": "com.sebaslab.svelto.ecs\\Extensions\\Native\\NativeEGIDMultiMapper.cs",
+      "Line": 18,
+      "Text": "this could be extended to support all the query interfaces so that NB can become ref and this used to query entities inside jobs",
+      "Context": "    ///\r\n    /// to retrieve a NativeEGIDMultiMapper use entitiesDB.QueryNativeMappedEntities\u003CT\u003E(groups, Svelto.Common.Allocator.TempJob);\r\n    ///\r\n    /// TODO: this could be extended to support all the query interfaces so that NB can become ref and this used to query entities inside jobs\r\n    /// \r\n    /// \u003C/summary\u003E\r\n    public struct NativeEGIDMultiMapper\u003CT\u003E : IEGIDMultiMapper, IDisposable where T : unmanaged, _IInternalEntityComponent",
+      "StartLine": 15,
+      "EndLine": 21
+    },
+    {
+      "Id": 30,
+      "Type": "TODO",
+      "File": "com.sebaslab.svelto.ecs\\Extensions\\Native\\UnityNativeEntityDBExtensions.cs",
+      "Line": 47,
+      "Text": "the ability to retain a NativeEGIDMultiMapper thanks to the use of shareable arrays",
+      "Context": "        [MethodImpl(MethodImplOptions.AggressiveInlining)]\r\n        ///Note: if I use a SharedNativeSveltoDictionary for implUnmg, I may be able to cache NativeEGIDMultiMapper\r\n        /// and reuse it\r\n        /// TODO: the ability to retain a NativeEGIDMultiMapper thanks to the use of shareable arrays\r\n        /// must be unit tested!\r\n        public static NativeEGIDMultiMapper\u003CT\u003E QueryNativeMappedEntities\u003CT\u003E(this EntitiesDB entitiesDb,\r\n                    LocalFasterReadOnlyList\u003CExclusiveGroupStruct\u003E groups, Allocator allocator)",
+      "StartLine": 44,
+      "EndLine": 50
+    },
+    {
+      "Id": 31,
+      "Type": "TODO",
+      "File": "com.sebaslab.svelto.ecs\\Extensions\\Svelto\\AllGroupsEnumerable.cs",
+      "Line": 8,
+      "Text": "it would be interesting to have a version of this dedicated to unmanaged, IEntityComponent",
+      "Context": "namespace Svelto.ECS\r\n{\r\n    /// \u003Csummary\u003E\r\n    /// ToDo it would be interesting to have a version of this dedicated to unmanaged, IEntityComponent\r\n    /// that can be burstifiable\r\n    /// \u003C/summary\u003E\r\n    /// \u003Ctypeparam name=\u0022T1\u0022\u003E\u003C/typeparam\u003E",
+      "StartLine": 5,
+      "EndLine": 11
+    },
+    {
+      "Id": 32,
+      "Type": "TODO",
+      "File": "com.sebaslab.svelto.ecs\\Extensions\\Svelto\\ExclusiveGroupExtensions.cs",
+      "Line": 6,
+      "Text": "there is an overlap between these methods and Group Compound Includes",
+      "Context": "\r\nnamespace Svelto.ECS\r\n{\r\n    //TODO there is an overlap between these methods and Group Compound Includes\r\n    public static class ExclusiveGroupExtensions\r\n    {\r\n        [MethodImpl(MethodImplOptions.AggressiveInlining)]",
+      "StartLine": 3,
+      "EndLine": 9
+    },
+    {
+      "Id": 33,
+      "Type": "TODO",
+      "File": "com.sebaslab.svelto.ecs\\Extensions\\Svelto\\GroupsEnumerable.cs",
+      "Line": 151,
+      "Text": "there is a steep cost to pay to copy these structs, one day I may need to investigate this more.",
+      "Context": "            readonly EntitiesDB          _entitiesDB;\r\n        }\r\n\r\n        //todo: there is a steep cost to pay to copy these structs, one day I may need to investigate this more.\r\n        //the structs are quite big, in the order of 100\u002B bytes.\r\n        public GroupsIterator GetEnumerator() { return new GroupsIterator(_db, _groups); }\r\n",
+      "StartLine": 148,
+      "EndLine": 154
+    }
+  ]
+}

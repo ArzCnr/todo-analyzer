@@ -1,0 +1,605 @@
+{
+  "Project": "OneGet/oneget",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "src\\Microsoft.PackageManagement\\Constants.cs",
+      "Line": 30,
+      "Text": "Setting responsiveness to 15 minutes until we know that",
+      "Context": "        internal const int TimeoutAfterCancel = 60;\r\n        internal const int ResponsivenessAfterCancel = 1;\r\n        internal static TimeSpan DefaultCallTimeout = TimeSpan.FromMinutes(60);\r\n        // TODO: Setting responsiveness to 15 minutes until we know that\r\n        // we\u0027re handling it all right.\r\n        internal static TimeSpan DefaultResponsiveness = TimeSpan.FromSeconds(15 * 60);\r\n",
+      "StartLine": 27,
+      "EndLine": 33
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "src\\Microsoft.PackageManagement\\PackageManager.cs",
+      "Line": 28,
+      "Text": "insert reflection-based loading code.",
+      "Context": "    ///     \u003Cexample\u003E\u003C![CDATA[\r\n    ///    // Manually load the assembly\r\n    ///    var asm = Assembly.Load(\u0022Microsoft.PackageManagement.Core.dll\u0022 )\r\n    ///     // todo: insert reflection-based loading code.\r\n    /// ]]\u003E\r\n    ///     \u003C/example\u003E\r\n    /// \u003C/summary\u003E",
+      "StartLine": 25,
+      "EndLine": 31
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "src\\Microsoft.PackageManagement.ArchiverProviders\\ZipArchiver.cs",
+      "Line": 108,
+      "Text": "add cancellation support to DTF compression classes.",
+      "Context": "                            }\r\n                            /*\r\n                         * Does not currently support cancellation .\r\n                         * Todo: add cancellation support to DTF compression classes.\r\n                         * */\r\n                            if (request.IsCanceled) {\r\n                                throw new OperationCanceledException(\u0022cancelling\u0022);",
+      "StartLine": 105,
+      "EndLine": 111
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "src\\Microsoft.PackageManagement.CoreProviders\\WebDownloader.cs",
+      "Line": 100,
+      "Text": "in the future, we could check the md5 of the file and if the remote server supports it",
+      "Context": "            }\r\n\r\n            // clobber an existing file if it\u0027s already there.\r\n            // todo: in the future, we could check the md5 of the file and if the remote server supports it\r\n            // todo: we could skip the download.\r\n            if (File.Exists(localFilename)) {\r\n                localFilename.TryHardToDelete();",
+      "StartLine": 97,
+      "EndLine": 103
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "src\\Microsoft.PackageManagement.CoreProviders\\WebDownloader.cs",
+      "Line": 101,
+      "Text": "we could skip the download.",
+      "Context": "\r\n            // clobber an existing file if it\u0027s already there.\r\n            // todo: in the future, we could check the md5 of the file and if the remote server supports it\r\n            // todo: we could skip the download.\r\n            if (File.Exists(localFilename)) {\r\n                localFilename.TryHardToDelete();\r\n            }",
+      "StartLine": 98,
+      "EndLine": 104
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "src\\Microsoft.PackageManagement.MsiProvider\\MsiProvider.cs",
+      "Line": 236,
+      "Text": "1501: support additional parameters!",
+      "Context": "\r\n                Installer.SetInternalUI(InstallUIOptions.UacOnly | InstallUIOptions.Silent);\r\n\r\n                // todo 1501: support additional parameters!\r\n\r\n                if (request.Sources != null \u0026\u0026 request.Sources.Any()) {\r\n                    // The \u0027file\u0027 can be from a temp location downloaded by a chained provider. In that case, we can show ",
+      "StartLine": 233,
+      "EndLine": 239
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "src\\Microsoft.PowerShell.PackageManagement\\Constants.cs",
+      "Line": 21,
+      "Text": "setting responsiveness to 15 minutes until we\u0027re sure",
+      "Context": "\r\n    internal static class Constants {\r\n        internal const int DefaultTimeout = 60*60; // 60 minutes\r\n        // todo: setting responsiveness to 15 minutes until we\u0027re sure\r\n        // that it works right\r\n        internal const int DefaultResponsiveness = 15 * 60 ; // 30 seconds\r\n        // internal const int DefaultResponsiveness = 30; // 30 seconds",
+      "StartLine": 18,
+      "EndLine": 24
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "Test\\OneGetTestProvider\\packageprovider.cs",
+      "Line": 32,
+      "Text": "Give this class a proper name",
+      "Context": "    ///         - use the c# \u0027dynamic\u0027 keyword, and call functions on the object directly.\r\n    ///         - use the \u003Ccode\u003E\u003C![CDATA[ .As\u003CRequest\u003E() ]]\u003E\u003C/code\u003E extension method to strongly-type it to the Request type (which calls upon the duck-typer to generate a strongly-typed wrapper).  The strongly-typed wrapper also implements several helper functions to make using the request object easier.\r\n    ///\r\n    /// todo: Give this class a proper name\r\n    /// \u003C/summary\u003E\r\n    public class PackageProvider {\r\n        /// \u003Csummary\u003E",
+      "StartLine": 29,
+      "EndLine": 35
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "Test\\OneGetTestProvider\\packageprovider.cs",
+      "Line": 37,
+      "Text": "fill in the feature strings for this provider",
+      "Context": "    public class PackageProvider {\r\n        /// \u003Csummary\u003E\r\n        /// The features that this package supports.\r\n        /// todo: fill in the feature strings for this provider\r\n        /// \u003C/summary\u003E\r\n        protected static Dictionary\u003Cstring, string[]\u003E Features = new Dictionary\u003Cstring, string[]\u003E {\r\n",
+      "StartLine": 34,
+      "EndLine": 40
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "Test\\OneGetTestProvider\\packageprovider.cs",
+      "Line": 60,
+      "Text": "Change this to the common name for your package provider.",
+      "Context": "\r\n        /// \u003Csummary\u003E\r\n        /// Returns the name of the Provider.\r\n        /// todo: Change this to the common name for your package provider.\r\n        /// \u003C/summary\u003E\r\n        /// \u003Creturns\u003EThe name of this provider \u003C/returns\u003E\r\n        public string PackageProviderName {",
+      "StartLine": 57,
+      "EndLine": 63
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "Test\\OneGetTestProvider\\packageprovider.cs",
+      "Line": 69,
+      "Text": "Change this to the version for your package provider.",
+      "Context": "\r\n        /// \u003Csummary\u003E\r\n        /// Returns the version of the Provider.\r\n        /// todo: Change this to the version for your package provider.\r\n        /// \u003C/summary\u003E\r\n        /// \u003Creturns\u003EThe version of this provider \u003C/returns\u003E\r\n        public string ProviderVersion {",
+      "StartLine": 66,
+      "EndLine": 72
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "Test\\OneGetTestProvider\\packageprovider.cs",
+      "Line": 97,
+      "Text": "put any one-time initialization code here.",
+      "Context": "            }\r\n            request.Debug(\u0022Calling \u0027{0}::InitializeProvider\u0027\u0022, PackageProviderName);\r\n\r\n            // todo: put any one-time initialization code here.\r\n        }\r\n\r\n        /// \u003Csummary\u003E",
+      "StartLine": 94,
+      "EndLine": 100
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "Test\\OneGetTestProvider\\packageprovider.cs",
+      "Line": 134,
+      "Text": "put any options required for install/uninstall/getinstalledpackages",
+      "Context": "\r\n            switch ((category ?? string.Empty).ToLowerInvariant()) {\r\n                case \u0022install\u0022:\r\n                    // todo: put any options required for install/uninstall/getinstalledpackages\r\n\r\n                    break;\r\n",
+      "StartLine": 131,
+      "EndLine": 137
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "Test\\OneGetTestProvider\\packageprovider.cs",
+      "Line": 139,
+      "Text": "put any options used with this provider. Not currently used.",
+      "Context": "                    break;\r\n\r\n                case \u0022provider\u0022:\r\n                    // todo: put any options used with this provider. Not currently used.\r\n\r\n                    break;\r\n",
+      "StartLine": 136,
+      "EndLine": 142
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "Test\\OneGetTestProvider\\packageprovider.cs",
+      "Line": 144,
+      "Text": "put any options for package sources",
+      "Context": "                    break;\r\n\r\n                case \u0022source\u0022:\r\n                    // todo: put any options for package sources\r\n\r\n                    break;\r\n",
+      "StartLine": 141,
+      "EndLine": 147
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "Test\\OneGetTestProvider\\packageprovider.cs",
+      "Line": 149,
+      "Text": "put any options used when searching for packages",
+      "Context": "                    break;\r\n\r\n                case \u0022package\u0022:\r\n                    // todo: put any options used when searching for packages\r\n\r\n                    break;\r\n            }",
+      "StartLine": 146,
+      "EndLine": 152
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "Test\\OneGetTestProvider\\packageprovider.cs",
+      "Line": 170,
+      "Text": "resolve package sources",
+      "Context": "            // Nice-to-have put a debug message in that tells what\u0027s going on.\r\n            request.Debug(\u0022Calling \u0027{0}::ResolvePackageSources\u0027\u0022, PackageProviderName);\r\n\r\n            // todo: resolve package sources\r\n            if (request.Sources.Any()) {\r\n                // the system is requesting sources that match the values passed.\r\n                // if the value passed can be a legitimate source, but is not registered, return a package source marked unregistered.",
+      "StartLine": 167,
+      "EndLine": 173
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "Test\\OneGetTestProvider\\packageprovider.cs",
+      "Line": 199,
+      "Text": "add a package source",
+      "Context": "            }\r\n            request.Debug(\u0022Calling \u0027{0}::AddPackageSource\u0027 \u0027{1}\u0027,\u0027{2}\u0027,\u0027{3}\u0027\u0022, PackageProviderName, name, location, trusted);\r\n\r\n            // todo: add a package source\r\n        }\r\n\r\n        /// \u003Csummary\u003E",
+      "StartLine": 196,
+      "EndLine": 202
+    },
+    {
+      "Id": 19,
+      "Type": "TODO",
+      "File": "Test\\OneGetTestProvider\\packageprovider.cs",
+      "Line": 214,
+      "Text": "Remove a package source",
+      "Context": "            }\r\n            request.Debug(\u0022Calling \u0027{0}::RemovePackageSource\u0027 \u0027{1}\u0027\u0022, PackageProviderName, name);\r\n\r\n            // todo: Remove a package source\r\n        }\r\n\r\n",
+      "StartLine": 211,
+      "EndLine": 217
+    },
+    {
+      "Id": 20,
+      "Type": "TODO",
+      "File": "Test\\OneGetTestProvider\\packageprovider.cs",
+      "Line": 236,
+      "Text": "find package by name",
+      "Context": "            }\r\n            request.Debug(\u0022Calling \u0027{0}::FindPackage\u0027 \u0027{1}\u0027,\u0027{2}\u0027,\u0027{3}\u0027,\u0027{4}\u0027\u0022, PackageProviderName, requiredVersion, minimumVersion, maximumVersion, id);\r\n\r\n            // todo: find package by name\r\n        }\r\n\r\n        /// \u003Csummary\u003E",
+      "StartLine": 233,
+      "EndLine": 239
+    },
+    {
+      "Id": 21,
+      "Type": "TODO",
+      "File": "Test\\OneGetTestProvider\\packageprovider.cs",
+      "Line": 254,
+      "Text": "find a package by file",
+      "Context": "            }\r\n            request.Debug(\u0022Calling \u0027{0}::FindPackageByFile\u0027 \u0027{1}\u0027,\u0027{2}\u0027\u0022, PackageProviderName, file, id);\r\n\r\n            // todo: find a package by file\r\n        }\r\n\r\n        /// \u003Csummary\u003E",
+      "StartLine": 251,
+      "EndLine": 257
+    },
+    {
+      "Id": 22,
+      "Type": "TODO",
+      "File": "Test\\OneGetTestProvider\\packageprovider.cs",
+      "Line": 274,
+      "Text": "find a package by uri",
+      "Context": "            }\r\n            request.Debug(\u0022Calling \u0027{0}::FindPackageByUri\u0027 \u0027{1}\u0027,\u0027{2}\u0027\u0022, PackageProviderName, uri, id);\r\n\r\n            // todo: find a package by uri\r\n        }\r\n\r\n        /// \u003Csummary\u003E",
+      "StartLine": 271,
+      "EndLine": 277
+    },
+    {
+      "Id": 23,
+      "Type": "TODO",
+      "File": "Test\\OneGetTestProvider\\packageprovider.cs",
+      "Line": 304,
+      "Text": "Install a package",
+      "Context": "            }\r\n            request.Debug(\u0022Calling \u0027{0}::InstallPackage\u0027 \u0027{1}\u0027\u0022, PackageProviderName, fastPackageReference);\r\n\r\n            // todo: Install a package\r\n        }\r\n\r\n        /// \u003Csummary\u003E",
+      "StartLine": 301,
+      "EndLine": 307
+    },
+    {
+      "Id": 24,
+      "Type": "TODO",
+      "File": "Test\\OneGetTestProvider\\packageprovider.cs",
+      "Line": 319,
+      "Text": "Uninstall a package",
+      "Context": "            }\r\n            request.Debug(\u0022Calling \u0027{0}::UninstallPackage\u0027 \u0027{1}\u0027\u0022, PackageProviderName, fastPackageReference);\r\n\r\n            // todo: Uninstall a package\r\n        }\r\n\r\n        /// \u003Csummary\u003E",
+      "StartLine": 316,
+      "EndLine": 322
+    },
+    {
+      "Id": 25,
+      "Type": "TODO",
+      "File": "Test\\OneGetTestProvider\\packageprovider.cs",
+      "Line": 340,
+      "Text": "get installed packages",
+      "Context": "            }\r\n            request.Debug(\u0022Calling \u0027{0}::GetInstalledPackages\u0027 \u0027{1}\u0027,\u0027{2}\u0027,\u0027{3}\u0027,\u0027{4}\u0027\u0022, PackageProviderName, name, requiredVersion, minimumVersion, maximumVersion);\r\n\r\n            // todo: get installed packages\r\n        }\r\n\r\n        /// \u003Csummary\u003E",
+      "StartLine": 337,
+      "EndLine": 343
+    },
+    {
+      "Id": 26,
+      "Type": "TODO",
+      "File": "Test\\OneGetTestProvider\\packageprovider.cs",
+      "Line": 355,
+      "Text": "GetPackageDetails that are more expensive than FindPackage* can deliver",
+      "Context": "            }\r\n            request.Debug(\u0022Calling \u0027{0}::GetPackageDetails\u0027 \u0027{1}\u0027\u0022, PackageProviderName, fastPackageReference);\r\n\r\n            // todo: GetPackageDetails that are more expensive than FindPackage* can deliver\r\n        }\r\n\r\n        /// \u003Csummary\u003E",
+      "StartLine": 352,
+      "EndLine": 358
+    },
+    {
+      "Id": 27,
+      "Type": "TODO",
+      "File": "src\\Microsoft.PackageManagement\\Implementation\\PackageManagementService.cs",
+      "Line": 393,
+      "Text": "what should we say here?",
+      "Context": "                }\r\n\r\n                // what can\u0027t find an installationmedia link?\r\n                // todo: what should we say here?\r\n                if (hostApi.ShouldBootstrapProvider(requestor, package.Name, package.Version, providerType, location, destination)) {\r\n                    var newRequest = hostApi.Extend\u003CIHostApi\u003E(new {\r\n                        GetOptionValues = new Func\u003Cstring, IEnumerable\u003Cstring\u003E\u003E(key =\u003E {",
+      "StartLine": 390,
+      "EndLine": 396
+    },
+    {
+      "Id": 28,
+      "Type": "TODO",
+      "File": "src\\Microsoft.PackageManagement\\Implementation\\PackageManagementService.cs",
+      "Line": 1279,
+      "Text": "search the GAC too?",
+      "Context": "                }\r\n                // must be just just a plain name.\r\n\r\n                // todo: search the GAC too?\r\n\r\n                // search the local folder.\r\n                fullPath = Path.GetFullPath(assemblyName \u002B \u0022.dll\u0022);",
+      "StartLine": 1276,
+      "EndLine": 1282
+    },
+    {
+      "Id": 29,
+      "Type": "TODO",
+      "File": "src\\Microsoft.PackageManagement\\Implementation\\PackageManagementService.cs",
+      "Line": 1490,
+      "Text": "this won\u0027t remove the plugin domain and unload the code yet",
+      "Context": "                    if (Archivers.ContainsKey(name)) {\r\n                        if (version \u003E Archivers[name].Version) {\r\n                            // remove the old provider first.\r\n                            // todo: this won\u0027t remove the plugin domain and unload the code yet\r\n                            // we\u0027ll have to do that later.\r\n\r\n                            Archivers.Remove(name);",
+      "StartLine": 1487,
+      "EndLine": 1493
+    },
+    {
+      "Id": 30,
+      "Type": "TODO",
+      "File": "src\\Microsoft.PackageManagement\\Implementation\\PackageManagementService.cs",
+      "Line": 1537,
+      "Text": "this won\u0027t remove the plugin domain and unload the code yet",
+      "Context": "                    if (Downloaders.ContainsKey(name)) {\r\n                        if (version \u003E Downloaders[name].Version) {\r\n                            // remove the old provider first.\r\n                            // todo: this won\u0027t remove the plugin domain and unload the code yet\r\n                            // we\u0027ll have to do that later.\r\n\r\n                            Downloaders.Remove(name);",
+      "StartLine": 1534,
+      "EndLine": 1540
+    },
+    {
+      "Id": 31,
+      "Type": "TODO",
+      "File": "src\\Microsoft.PackageManagement\\Implementation\\ProviderBase.cs",
+      "Line": 57,
+      "Text": "this dictionary should be read only (.net 4.0 doesn\u0027t have that!)",
+      "Context": "        [SuppressMessage(\u0022Microsoft.Naming\u0022, \u0022CA1721:PropertyNamesShouldNotMatchGetMethods\u0022, Justification = \u0022This is required for the PowerShell Providers.\u0022)]\r\n        public IDictionary\u003Cstring, List\u003Cstring\u003E\u003E Features {\r\n            get {\r\n                // todo: this dictionary should be read only (.net 4.0 doesn\u0027t have that!)\r\n                return _features;\r\n            }\r\n        }",
+      "StartLine": 54,
+      "EndLine": 60
+    },
+    {
+      "Id": 32,
+      "Type": "TODO",
+      "File": "src\\Microsoft.PackageManagement\\Implementation\\ProviderServicesImpl.cs",
+      "Line": 147,
+      "Text": "@FutureGarrett -- we need to be able to handle priorities and who wins...",
+      "Context": "                    if (packages.Length \u003E 0) {\r\n                        // found a provider that can handle this package.\r\n                        // install with this provider\r\n                        // ToDo: @FutureGarrett -- we need to be able to handle priorities and who wins...\r\n                        foreach (var package in packages) {\r\n                            foreach (var installedPackage in provider.InstallPackage(package, request.Extend\u003CIRequest\u003E(new {\r\n                                GetOptionValues = new Func\u003Cstring, IEnumerable\u003Cstring\u003E\u003E(key =\u003E {",
+      "StartLine": 144,
+      "EndLine": 150
+    },
+    {
+      "Id": 33,
+      "Type": "TODO",
+      "File": "src\\Microsoft.PackageManagement\\Implementation\\RequestObject.cs",
+      "Line": 402,
+      "Text": "give an actual error here",
+      "Context": "\r\n        public virtual bool YieldPackageSource(string name, string location, bool isTrusted, bool isRegistered, bool isValidated) {\r\n            Console.WriteLine(\u0022SHOULD NOT GET HERE [YieldSoftwareIdentity] ================================================\u0022);\r\n            // todo: give an actual error here\r\n            return true; // cancel\r\n        }\r\n",
+      "StartLine": 399,
+      "EndLine": 405
+    },
+    {
+      "Id": 34,
+      "Type": "TODO",
+      "File": "src\\Microsoft.PackageManagement\\Implementation\\RequestObject.cs",
+      "Line": 408,
+      "Text": "give an actual error here",
+      "Context": "\r\n        public virtual bool YieldDynamicOption(string name, string expectedType, bool isRequired) {\r\n            Console.WriteLine(\u0022SHOULD NOT GET HERE [YieldSoftwareIdentity] ================================================\u0022);\r\n            // todo: give an actual error here\r\n            return true; // cancel\r\n        }\r\n",
+      "StartLine": 405,
+      "EndLine": 411
+    },
+    {
+      "Id": 35,
+      "Type": "TODO",
+      "File": "src\\Microsoft.PackageManagement\\Implementation\\RequestObject.cs",
+      "Line": 414,
+      "Text": "give an actual error here",
+      "Context": "\r\n        public virtual bool YieldKeyValuePair(string key, string value) {\r\n            Console.WriteLine(\u0022SHOULD NOT GET HERE [YieldSoftwareIdentity] ================================================\u0022);\r\n            // todo: give an actual error here\r\n            return true; // cancel\r\n        }\r\n",
+      "StartLine": 411,
+      "EndLine": 417
+    },
+    {
+      "Id": 36,
+      "Type": "TODO",
+      "File": "src\\Microsoft.PackageManagement\\Implementation\\RequestObject.cs",
+      "Line": 420,
+      "Text": "give an actual error here",
+      "Context": "\r\n        public virtual bool YieldValue(string value) {\r\n            Console.WriteLine(\u0022SHOULD NOT GET HERE [YieldSoftwareIdentity] ================================================\u0022);\r\n            // todo: give an actual error here\r\n            return true; // cancel\r\n        }\r\n",
+      "StartLine": 417,
+      "EndLine": 423
+    },
+    {
+      "Id": 37,
+      "Type": "TODO",
+      "File": "src\\Microsoft.PackageManagement\\Packaging\\PackageSource.cs",
+      "Line": 34,
+      "Text": "make this dictionary read only! (.net 4.0 doesn\u0027t have that!)",
+      "Context": "            }\r\n        }\r\n\r\n        // todo: make this dictionary read only! (.net 4.0 doesn\u0027t have that!)\r\n\r\n        public string ProviderName {\r\n            get {",
+      "StartLine": 31,
+      "EndLine": 37
+    },
+    {
+      "Id": 38,
+      "Type": "TODO",
+      "File": "src\\Microsoft.PackageManagement\\Packaging\\SoftwareIdentity.cs",
+      "Line": 73,
+      "Text": "in the not-too-distant future, the SoftwareIdentity will support a collection of swidtags in addition to \u0027itself\u0027",
+      "Context": "\r\n        public IEnumerable\u003CSwidtag\u003E SwidTags {\r\n            get {\r\n                // todo: in the not-too-distant future, the SoftwareIdentity will support a collection of swidtags in addition to \u0027itself\u0027\r\n                // todo: at that time, we\u0027ll add the remaining logic to support collections of swidtags for a given SoftwareIdentity.\r\n                yield return this;\r\n            }",
+      "StartLine": 70,
+      "EndLine": 76
+    },
+    {
+      "Id": 39,
+      "Type": "TODO",
+      "File": "src\\Microsoft.PackageManagement\\Packaging\\SoftwareIdentity.cs",
+      "Line": 74,
+      "Text": "at that time, we\u0027ll add the remaining logic to support collections of swidtags for a given SoftwareIdentity.",
+      "Context": "        public IEnumerable\u003CSwidtag\u003E SwidTags {\r\n            get {\r\n                // todo: in the not-too-distant future, the SoftwareIdentity will support a collection of swidtags in addition to \u0027itself\u0027\r\n                // todo: at that time, we\u0027ll add the remaining logic to support collections of swidtags for a given SoftwareIdentity.\r\n                yield return this;\r\n            }\r\n        }",
+      "StartLine": 71,
+      "EndLine": 77
+    },
+    {
+      "Id": 40,
+      "Type": "TODO",
+      "File": "src\\Microsoft.PackageManagement.CoreProviders\\Bootstrap\\BootstrapProvider.cs",
+      "Line": 158,
+      "Text": "let PackageManagement update itself.",
+      "Context": "\r\n            if (name != null \u0026\u0026 name.EqualsIgnoreCase(\u0022PackageManagement\u0022)) {\r\n                // they are looking for PackageManagement itself.\r\n                // future todo: let PackageManagement update itself.\r\n                return;\r\n            }\r\n",
+      "StartLine": 155,
+      "EndLine": 161
+    },
+    {
+      "Id": 41,
+      "Type": "TODO",
+      "File": "src\\Microsoft.PowerShell.PackageManagement\\Cmdlets\\AsyncCmdlet.cs",
+      "Line": 1262,
+      "Text": "Uh, this is gonna be tricky!?",
+      "Context": "                return false.AsResultTask();\r\n            }\r\n\r\n            // todo: Uh, this is gonna be tricky!?\r\n            shouldProcessReason = ShouldProcessReason.None;\r\n            return QueueMessage(() =\u003E base.ShouldProcess(verboseDescription, verboseWarning, caption));\r\n        }",
+      "StartLine": 1259,
+      "EndLine": 1265
+    },
+    {
+      "Id": 42,
+      "Type": "TODO",
+      "File": "src\\Microsoft.PowerShell.PackageManagement\\Cmdlets\\CmdletWithProvider.cs",
+      "Line": 153,
+      "Text": "return error messages when dynamic parameters filter everything out. Either here or in the FPUDP fn.",
+      "Context": "                // filter on: dynamic options - if they specify any dynamic options, limit the provider set to providers with those options.\r\n                var result = FilterProvidersUsingDynamicParameters(providers, registeredSources, didUserSpecifyProviders, didUserSpecifySources).ToArray();\r\n\r\n                /* todo : return error messages when dynamic parameters filter everything out. Either here or in the FPUDP fn.\r\n\r\n                if (!result.Any()) {\r\n                    // they specified dynamic parameters that implicitly select providers",
+      "StartLine": 150,
+      "EndLine": 156
+    },
+    {
+      "Id": 43,
+      "Type": "TODO",
+      "File": "src\\Microsoft.PowerShell.PackageManagement\\Cmdlets\\CmdletWithProvider.cs",
+      "Line": 233,
+      "Text": "provide errors in the case where everything got filtered out. Or maybe warnings?",
+      "Context": "                }\r\n            }\r\n\r\n            /* TODO: provide errors in the case where everything got filtered out. Or maybe warnings?\r\n             *\r\n            var mismatchedProviders = (setparameters.Any() ? providers.Where(each =\u003E !matchedProviders.Contains(each)).Where(p =\u003E setparameters.Any(each =\u003E each.Options.Any(opt =\u003E opt.ProviderName == p.ProviderName))) : Enumerable.Empty\u003CPackageProvider\u003E()).ReEnumerable();\r\n",
+      "StartLine": 230,
+      "EndLine": 236
+    },
+    {
+      "Id": 44,
+      "Type": "TODO",
+      "File": "src\\Microsoft.PowerShell.PackageManagement\\Cmdlets\\CmdletWithProvider.cs",
+      "Line": 368,
+      "Text": "if the dynamic parameters from two providers aren\u0027t compatible, then what?",
+      "Context": "                    }\r\n\r\n                    if (DynamicParameterDictionary.ContainsKey(md.Name)) {\r\n                        // todo: if the dynamic parameters from two providers aren\u0027t compatible, then what?\r\n\r\n                        // for now, we\u0027re just going to mark the existing parameter as also used by the second provider to specify it.\r\n                        var crdp = DynamicParameterDictionary[md.Name] as CustomRuntimeDefinedParameter;",
+      "StartLine": 365,
+      "EndLine": 371
+    },
+    {
+      "Id": 45,
+      "Type": "TODO",
+      "File": "src\\Microsoft.PowerShell.PackageManagement\\Cmdlets\\CmdletWithSearchAndSource.cs",
+      "Line": 668,
+      "Text": "this is a terribly simplistic way to do this, we\u0027d better rethink this soon",
+      "Context": "                    return false;\r\n                }\r\n\r\n                // todo: this is a terribly simplistic way to do this, we\u0027d better rethink this soon\r\n                if (!Force) {\r\n                    if (installedPkgs.Any(each =\u003E each.Name.EqualsIgnoreCase(pkg.Name) \u0026\u0026 each.Version.EqualsIgnoreCase(pkg.Version))) {\r\n                        // it looks like it\u0027s already installed.",
+      "StartLine": 665,
+      "EndLine": 671
+    },
+    {
+      "Id": 46,
+      "Type": "TODO",
+      "File": "src\\Microsoft.PowerShell.PackageManagement\\Cmdlets\\GetPackage.cs",
+      "Line": 68,
+      "Text": "add duplicate checking (need canonical ids)",
+      "Context": "        }\r\n\r\n        protected bool IsDuplicate(SoftwareIdentity package) {\r\n            // todo: add duplicate checking (need canonical ids)\r\n            return false;\r\n        }\r\n",
+      "StartLine": 65,
+      "EndLine": 71
+    },
+    {
+      "Id": 47,
+      "Type": "TODO",
+      "File": "src\\Microsoft.PackageManagement\\Utility\\Platform\\AsyncProcess.cs",
+      "Line": 29,
+      "Text": "add support for a cancellation token to kill the process when cancelled.",
+      "Context": "    /// \u003Csummary\u003E\r\n    ///     This is a wrapper around the Process class to provide easy access to asynchronous\r\n    ///     stdout/stderr streams.\r\n    ///     TODO: add support for a cancellation token to kill the process when cancelled.\r\n    /// \u003C/summary\u003E\r\n    internal class AsyncProcess : IDisposable {\r\n        protected Process _process;",
+      "StartLine": 26,
+      "EndLine": 32
+    },
+    {
+      "Id": 48,
+      "Type": "TODO",
+      "File": "src\\Microsoft.PackageManagement.ArchiverProviders\\Compression\\Zip\\ZipEngine.cs",
+      "Line": 447,
+      "Text": "handle EOCD64 spanning archives!",
+      "Context": "                }\r\n                else\r\n                {\r\n                    // TODO: handle EOCD64 spanning archives!\r\n                    throw new NotImplementedException(\u0022Zip implementation does not \u0022 \u002B\r\n                        \u0022handle end of central directory record that spans archives.\u0022);\r\n                }",
+      "StartLine": 444,
+      "EndLine": 450
+    },
+    {
+      "Id": 49,
+      "Type": "TODO",
+      "File": "src\\Microsoft.PackageManagement.ArchiverProviders\\Compression\\Zip\\ZipFormat.cs",
+      "Line": 374,
+      "Text": "look for attrs or times in extra fields",
+      "Context": "                this.lastModTime,\r\n                out dateTime);\r\n            FileAttributes attrs = FileAttributes.Normal;\r\n            // TODO: look for attrs or times in extra fields\r\n\r\n            return new ZipFileInfo(name, archiveNumberL, attrs, dateTime,\r\n                uncompressedSizeL, compressedSizeL, this.compressionMethod);",
+      "StartLine": 371,
+      "EndLine": 377
+    },
+    {
+      "Id": 50,
+      "Type": "TODO",
+      "File": "src\\Microsoft.PackageManagement.ArchiverProviders\\Compression\\Zip\\ZipPacker.cs",
+      "Line": 287,
+      "Text": "call GetOption to get compression method for the specific file",
+      "Context": "            int headerArchiveNumber = 0;\r\n            try\r\n            {\r\n                // TODO: call GetOption to get compression method for the specific file\r\n                ZipCompressionMethod compressionMethod = ZipCompressionMethod.Deflate;\r\n                if (this.CompressionLevel == CompressionLevel.None)\r\n                {",
+      "StartLine": 284,
+      "EndLine": 290
+    },
+    {
+      "Id": 51,
+      "Type": "TODO",
+      "File": "src\\Microsoft.PackageManagement.MsiProvider\\Deployment\\WindowsInstaller\\ComponentInstallation.cs",
+      "Line": 92,
+      "Text": "We really need what would be MsiGetProductCodeEx, or at least a reasonable facsimile thereof (something that restricts the search to the context defined by szUserSid \u0026 dwContext)",
+      "Context": "\r\n        private static string GetProductCode(string component, string szUserSid, UserContexts dwContext)\r\n        {\r\n            // TODO: We really need what would be MsiGetProductCodeEx, or at least a reasonable facsimile thereof (something that restricts the search to the context defined by szUserSid \u0026 dwContext)\r\n            return GetProductCode(component);\r\n        }\r\n",
+      "StartLine": 89,
+      "EndLine": 95
+    },
+    {
+      "Id": 52,
+      "Type": "TODO",
+      "File": "src\\Microsoft.PackageManagement.MsiProvider\\Deployment\\WindowsInstaller\\Exceptions.cs",
+      "Line": 272,
+      "Text": "pass an affinity handle here?",
+      "Context": "\r\n        internal void SaveErrorRecord()\r\n        {\r\n            // TODO: pass an affinity handle here?\r\n            int recordHandle = RemotableNativeMethods.MsiGetLastErrorRecord(0);\r\n            if (recordHandle != 0)\r\n            {",
+      "StartLine": 269,
+      "EndLine": 275
+    },
+    {
+      "Id": 53,
+      "Type": "TODO",
+      "File": "src\\Microsoft.PackageManagement.MsiProvider\\Deployment\\WindowsInstaller\\InstallerUtils.cs",
+      "Line": 30,
+      "Text": "Use the extended form of version info to get the 4th component of the verison.",
+      "Context": "        {\r\n            get\r\n            {\r\n                // TODO: Use the extended form of version info to get the 4th component of the verison.\r\n                uint[] dllVersionInfo = new uint[5];\r\n                dllVersionInfo[0] = 20;\r\n                int hr = NativeMethods.DllGetVersion(dllVersionInfo);",
+      "StartLine": 27,
+      "EndLine": 33
+    },
+    {
+      "Id": 54,
+      "Type": "TODO",
+      "File": "src\\Microsoft.PackageManagement.MsiProvider\\Deployment\\WindowsInstaller\\PatchInstallation.cs",
+      "Line": 281,
+      "Text": "convert to IList\u003Cstring\u003E?",
+      "Context": "        {\r\n            get\r\n            {\r\n                // TODO: convert to IList\u003Cstring\u003E?\r\n                return this[\u0022Transforms\u0022];\r\n            }\r\n        }",
+      "StartLine": 278,
+      "EndLine": 284
+    },
+    {
+      "Id": 55,
+      "Type": "TODO",
+      "File": "src\\Microsoft.PackageManagement.MsiProvider\\Deployment\\WindowsInstaller\\Record.cs",
+      "Line": 919,
+      "Text": "return all values by default?",
+      "Context": "        {\r\n            if (this.IsFormatStringInvalid) // Format string is invalid\r\n            {\r\n                // TODO: return all values by default?\r\n                return String.Empty;\r\n            }\r\n",
+      "StartLine": 916,
+      "EndLine": 922
+    },
+    {
+      "Id": 56,
+      "Type": "TODO",
+      "File": "src\\Microsoft.PackageManagement.MsiProvider\\Deployment\\WindowsInstaller\\SourceList.cs",
+      "Line": 257,
+      "Text": "Figure out when to return false.",
+      "Context": "                item);\r\n            if (ret != 0)\r\n            {\r\n                // TODO: Figure out when to return false.\r\n                throw InstallerException.ExceptionFromReturnCode(ret);\r\n            }\r\n            return true;",
+      "StartLine": 254,
+      "EndLine": 260
+    },
+    {
+      "Id": 57,
+      "Type": "TODO",
+      "File": "src\\Microsoft.PackageManagement.MsiProvider\\Deployment\\WindowsInstaller\\SourceMediaList.cs",
+      "Line": 162,
+      "Text": "Figure out when to return false.",
+      "Context": "\r\n            if (ret != 0)\r\n            {\r\n                // TODO: Figure out when to return false.\r\n                throw InstallerException.ExceptionFromReturnCode(ret);\r\n            }\r\n            return true;",
+      "StartLine": 159,
+      "EndLine": 165
+    },
+    {
+      "Id": 58,
+      "Type": "TODO",
+      "File": "src\\Microsoft.PackageManagement.MsiProvider\\Deployment\\WindowsInstaller.Linq\\QRecord.cs",
+      "Line": 339,
+      "Text": "",
+      "Context": "                {\r\n                    throw new NotImplementedException(\r\n                        \u0022Update() cannot handle changed primary keys yet.\u0022);\r\n                    // TODO:\r\n                    //   query using old values\r\n                    //   update values\r\n                    //   View.Replace",
+      "StartLine": 336,
+      "EndLine": 342
+    },
+    {
+      "Id": 59,
+      "Type": "TODO",
+      "File": "src\\Microsoft.PackageManagement.MsiProvider\\Deployment\\WindowsInstaller.Package\\PatchPackage.cs",
+      "Line": 29,
+      "Text": "figure out what to do about DatabaseOpenMode.Patch",
+      "Context": "        /// transforms (sub-storages) cannot be read if the database is open in read-write mode.\u003C/remarks\u003E\r\n        public PatchPackage(string packagePath)\r\n            : base(packagePath, (DatabaseOpenMode) ((int) DatabaseOpenMode.ReadOnly | 32))\r\n            // TODO: figure out what to do about DatabaseOpenMode.Patch\r\n        {\r\n        }\r\n",
+      "StartLine": 26,
+      "EndLine": 32
+    },
+    {
+      "Id": 60,
+      "Type": "TODO",
+      "File": "src\\Microsoft.PackageManagement\\providers\\inbox\\Common\\Extensions\\FilesystemExtensions.cs",
+      "Line": 195,
+      "Text": "",
+      "Context": "                    var sb = new StringBuilder(512);\r\n                    var size = sb.Capacity;\r\n\r\n                    //TODO\r\n                   // var error = NativeMethods.WNetGetConnection(drive, sb, ref size);\r\n                    //if (error == 0) {\r\n                    //    if (pathUri.Segments.Length \u003E 2) {",
+      "StartLine": 192,
+      "EndLine": 198
+    }
+  ]
+}

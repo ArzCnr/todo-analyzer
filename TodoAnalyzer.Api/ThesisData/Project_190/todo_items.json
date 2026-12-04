@@ -1,0 +1,255 @@
+{
+  "Project": "dotnet/Microsoft.Maui.Graphics",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "samples\\GraphicsTester.WindowsUniversal\\App.xaml.cs",
+      "Line": 52,
+      "Text": "Load state from previously suspended application",
+      "Context": "\r\n\t\t\t\tif (e.PreviousExecutionState == ApplicationExecutionState.Terminated)\r\n\t\t\t\t{\r\n\t\t\t\t\t//TODO: Load state from previously suspended application\r\n\t\t\t\t}\r\n\r\n\t\t\t\t// Place the frame in the current Window",
+      "StartLine": 49,
+      "EndLine": 55
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "samples\\GraphicsTester.WindowsUniversal\\App.xaml.cs",
+      "Line": 90,
+      "Text": "Save application state and stop any background activity",
+      "Context": "\t\tprivate void OnSuspending(object sender, SuspendingEventArgs e)\r\n\t\t{\r\n\t\t\tvar deferral = e.SuspendingOperation.GetDeferral();\r\n\t\t\t//TODO: Save application state and stop any background activity\r\n\t\t\tdeferral.Complete();\r\n\t\t}\r\n\t}",
+      "StartLine": 87,
+      "EndLine": 93
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Maui.Graphics.SharpDX.Shared\\DXCanvas.cs",
+      "Line": 220,
+      "Text": "implement me",
+      "Context": "\t\t{\r\n\t\t\tset\r\n\t\t\t{\r\n\t\t\t\t/* todo: implement me */\r\n\t\t\t\t// This will require the use of the bitmap compositing like with shadows.\r\n\t\t\t}\r\n\t\t}",
+      "StartLine": 217,
+      "EndLine": 223
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Maui.Graphics.SharpDX.Shared\\DXCanvas.cs",
+      "Line": 727,
+      "Text": "add support for subscript",
+      "Context": "\t\t\t\t\t\t\t\ttextLayout.SetStrikethrough(new RawBool(true), range);\r\n\t\t\t\t\t\t\tbreak;\r\n\t\t\t\t\t\tcase TextAttribute.Subscript:\r\n\t\t\t\t\t\t\t/* todo: add support for subscript */\r\n\t\t\t\t\t\t\tbreak;\r\n\t\t\t\t\t\tcase TextAttribute.Superscript:\r\n\t\t\t\t\t\t\t/* todo: add support for superscripts */",
+      "StartLine": 724,
+      "EndLine": 730
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Maui.Graphics.SharpDX.Shared\\DXCanvas.cs",
+      "Line": 730,
+      "Text": "add support for superscripts",
+      "Context": "\t\t\t\t\t\t\t/* todo: add support for subscript */\r\n\t\t\t\t\t\t\tbreak;\r\n\t\t\t\t\t\tcase TextAttribute.Superscript:\r\n\t\t\t\t\t\t\t/* todo: add support for superscripts */\r\n\t\t\t\t\t\t\tbreak;\r\n\t\t\t\t\t\tcase TextAttribute.Underline:\r\n\t\t\t\t\t\t\tif (\u0022True\u0022.Equals(attrValue))",
+      "StartLine": 727,
+      "EndLine": 733
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Maui.Graphics.SharpDX.Shared\\RenderTargetExtensions.cs",
+      "Line": 23,
+      "Text": "check to see if I need to register to dispose of this later...  Can\u0027t comment this out because server side rendering will crash",
+      "Context": "\t\t\td2.Bitmap bitmap = d2.Bitmap.FromWicBitmap(renderTarget, formatConverter);\r\n\r\n\t\t\tformatConverter.Dispose();\r\n\t\t\t/* todo: check to see if I need to register to dispose of this later...  Can\u0027t comment this out because server side rendering will crash */\r\n\t\t\t//bitmapSource.Dispose();\r\n\t\t\tbitmapFrameDecode.Dispose();\r\n\t\t\tbitmapDecoder.Dispose();",
+      "StartLine": 20,
+      "EndLine": 26
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Maui.Graphics.SharpDX.UWP\\SurfaceImageSourceTarget.cs",
+      "Line": 142,
+      "Text": "Recreate a DepthStencilBuffer is inefficient. We should only have one depth buffer. Shared depth buffer?",
+      "Context": "\t\t\t\t\t// Create a descriptor for the depth/stencil buffer.\r\n\t\t\t\t\t// Allocate a 2-D surface as the depth/stencil buffer.\r\n\t\t\t\t\t// Create a DepthStencil view on this surface to use on bind.\r\n\t\t\t\t\t// TODO: Recreate a DepthStencilBuffer is inefficient. We should only have one depth buffer. Shared depth buffer?\r\n\t\t\t\t\tusing (var depthBuffer = new Texture2D(DeviceManager.DeviceDirect3D, new Texture2DDescription\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\tFormat = Format.D24_UNorm_S8_UInt,",
+      "StartLine": 139,
+      "EndLine": 145
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Maui.Graphics.SharpDX.UWP\\SwapPanelDeviceManager.cs",
+      "Line": 65,
+      "Text": "... May need to change",
+      "Context": "\t\t\t\tswapChainDesc.BufferCount = 2;\r\n\t\t\t\tswapChainDesc.SwapEffect = SwapEffect.FlipSequential;\r\n\t\t\t\tswapChainDesc.Flags = SwapChainFlags.None;\r\n\t\t\t\tswapChainDesc.AlphaMode = AlphaMode.Unspecified;  // Todo... May need to change\r\n\t\t\t\t//swapChainDesc.Scaling = Scaling.None;\r\n\r\n\t\t\t\tusing (var dxgiDevice = d3dDevice.QueryInterface\u003Cglobal::SharpDX.DXGI.Device1\u003E())",
+      "StartLine": 62,
+      "EndLine": 68
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Maui.Graphics.Skia\\SkiaCanvas.cs",
+      "Line": 115,
+      "Text": "implement this",
+      "Context": "\t\t{\r\n\t\t\tset\r\n\t\t\t{\r\n\t\t\t\t/* todo: implement this\r\n\t\t\t\tCGBlendMode blendMode = CGBlendMode.Normal;\r\n\r\n\t\t\t\tswitch (value)",
+      "StartLine": 112,
+      "EndLine": 118
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Maui.Graphics.Skia\\SkiaCanvas.cs",
+      "Line": 435,
+      "Text": "delete this after the api is bound",
+      "Context": "\t\t\t}\r\n\t\t\telse\r\n\t\t\t{\r\n\t\t\t\t// todo: delete this after the api is bound\r\n\t\t\t\tvar platformPath = new SKPath();\r\n\t\t\t\tplatformPath.AddArc(rect, startAngle, sweep);\r\n\t\t\t\t_canvas.DrawPath(platformPath, CurrentState.StrokePaintWithAlpha);",
+      "StartLine": 432,
+      "EndLine": 438
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Maui.Graphics.Skia\\SkiaCanvas.cs",
+      "Line": 441,
+      "Text": "restore this when the api is bound.",
+      "Context": "\t\t\t\t_canvas.DrawPath(platformPath, CurrentState.StrokePaintWithAlpha);\r\n\t\t\t\tplatformPath.Dispose();\r\n\r\n\t\t\t\t// todo: restore this when the api is bound.\r\n\t\t\t\t//_canvas.DrawArc (rect, startAngle, sweep, false, CurrentState.StrokePaintWithAlpha);\r\n\t\t\t}\r\n\t\t}",
+      "StartLine": 438,
+      "EndLine": 444
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Maui.Graphics.Skia\\SkiaCanvas.cs",
+      "Line": 468,
+      "Text": "delete this after the api is bound",
+      "Context": "\t\t\tif (!clockwise)\r\n\t\t\t\tsweep *= -1;\r\n\r\n\t\t\t// todo: delete this after the api is bound\r\n\t\t\tvar platformPath = new SKPath();\r\n\t\t\tplatformPath.AddArc(rect, startAngle, sweep);\r\n\t\t\t_canvas.DrawPath(platformPath, CurrentState.FillPaintWithAlpha);",
+      "StartLine": 465,
+      "EndLine": 471
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Maui.Graphics.Skia\\SkiaCanvas.cs",
+      "Line": 474,
+      "Text": "restore this when the api is bound.",
+      "Context": "\t\t\t_canvas.DrawPath(platformPath, CurrentState.FillPaintWithAlpha);\r\n\t\t\tplatformPath.Dispose();\r\n\r\n\t\t\t// todo: restore this when the api is bound.\r\n\t\t\t//_canvas.DrawArc (rect, startAngle, sweep, false, CurrentState.FillPaintWithAlpha);\r\n\t\t}\r\n",
+      "StartLine": 471,
+      "EndLine": 477
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Maui.Graphics.Skia\\SkiaCanvas.cs",
+      "Line": 787,
+      "Text": "implement me",
+      "Context": "\t\t\t_canvas.TotalMatrix.GetValues(values);\r\n\t\t\tmatrix.Values = values;\r\n\r\n\t\t\t// todo: implement me\r\n\t\t\t//matrix.PostConcat (transform.AsMatrix ());\r\n\t\t\t//canvas.Matrix = matrix;\r\n\t\t}",
+      "StartLine": 784,
+      "EndLine": 790
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Maui.Graphics.Skia\\SkiaCanvasState.cs",
+      "Line": 322,
+      "Text": "restore this",
+      "Context": "\r\n\t\tpublic void SetFillPaintFilterBitmap(bool value)\r\n\t\t{\r\n\t\t\t// todo: restore this\r\n\t\t\t//FillPaint.FilterBitmap = value;\r\n\t\t}\r\n",
+      "StartLine": 319,
+      "EndLine": 325
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Maui.Graphics.Skia\\SkiaCanvasState.cs",
+      "Line": 383,
+      "Text": "implement me",
+      "Context": "\t\t\t\t\tIsAntialias = true\r\n\t\t\t\t};\r\n\r\n\t\t\t\t// todo: implement me\r\n\t\t\t\tshadowPaint.ImageFilter = _shadowFilter;\r\n\t\t\t\t//shadowPaint.SetShadowLayer(shadowBlur, shadowX * sx, shadowY * sy, shadowColor);\r\n\t\t\t\t//shadowPaint.Alpha = (int) (Alpha*255f);",
+      "StartLine": 380,
+      "EndLine": 386
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Maui.Graphics.Skia\\SkiaImage.cs",
+      "Line": 26,
+      "Text": "implement",
+      "Context": "\r\n\t\tpublic IImage Downsize(float maxWidthOrHeight, bool disposeOriginal = false)\r\n\t\t{\r\n\t\t\t// todo: implement\r\n\t\t\t/*\r\n\t\t var downsizedImage = image.Downsize ((int)maxWidthOrHeight, disposeOriginal);\r\n\t\t return new MDImage (downsizedImage);",
+      "StartLine": 23,
+      "EndLine": 29
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Maui.Graphics.Skia\\SkiaImage.cs",
+      "Line": 104,
+      "Text": "implement me",
+      "Context": "\t\tpublic void Save(Stream stream, ImageFormat format = ImageFormat.Png, float quality = 1)\r\n\t\t{\r\n\t\t\tthrow new NotImplementedException();\r\n\t\t\t// todo: implement me\r\n\r\n\t\t\t/*\r\n\t\t switch (format)",
+      "StartLine": 101,
+      "EndLine": 107
+    },
+    {
+      "Id": 19,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Maui.Graphics.Skia\\SkiaImage.cs",
+      "Line": 122,
+      "Text": "implement me",
+      "Context": "\t\tpublic Task SaveAsync(Stream stream, ImageFormat format = ImageFormat.Png, float quality = 1)\r\n\t\t{\r\n\t\t\tthrow new NotImplementedException();\r\n\t\t\t// todo: implement me\r\n\r\n\t\t\t/*\r\n\t\t switch (format)",
+      "StartLine": 119,
+      "EndLine": 125
+    },
+    {
+      "Id": 20,
+      "Type": "TODO",
+      "File": "src\\external\\SharpDX.Desktop\\RenderLoop.cs",
+      "Line": 112,
+      "Text": "this is not completely thread-safe. We should use a lock to handle this correctly",
+      "Context": "\t\tpublic bool NextFrame()\r\n\t\t{\r\n\t\t\t// Setup new control\r\n\t\t\t// TODO this is not completely thread-safe. We should use a lock to handle this correctly\r\n\t\t\tif (switchControl \u0026\u0026 control != null)\r\n\t\t\t{\r\n\t\t\t\tcontrolHandle = control.Handle;",
+      "StartLine": 109,
+      "EndLine": 115
+    },
+    {
+      "Id": 21,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Maui.Graphics\\Android\\PlatformCanvas.cs",
+      "Line": 105,
+      "Text": "implement this",
+      "Context": "\t\t{\r\n\t\t\tset\r\n\t\t\t{\r\n\t\t\t\t/* todo: implement this\r\n\t\t\t\tCGBlendMode vBlendMode = CGBlendMode.Normal;\r\n\r\n\t\t\t\tswitch (value)",
+      "StartLine": 102,
+      "EndLine": 108
+    },
+    {
+      "Id": 22,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Maui.Graphics\\Android\\PlatformCanvas.cs",
+      "Line": 527,
+      "Text": "support gradients here",
+      "Context": "\r\n\t\tpublic override void FillEllipse(float x, float y, float width, float height)\r\n\t\t{\r\n\t\t\t/* todo: support gradients here */\r\n\r\n\t\t\t// These values work for a stroke location of center.\r\n\t\t\tvar rectX = x;",
+      "StartLine": 524,
+      "EndLine": 530
+    },
+    {
+      "Id": 23,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Maui.Graphics.Blazor\\WebGL\\WebGLObjects.cs",
+      "Line": 28,
+      "Text": "make readonly",
+      "Context": "\r\n\tpublic class WebGLActiveInfo\r\n\t{\r\n\t\tpublic string Name { get; set; } //todo: make readonly\r\n\t\tpublic int Size { get; set; }\r\n\t\tpublic UniformType Type { get; set; }\r\n\t}",
+      "StartLine": 25,
+      "EndLine": 31
+    },
+    {
+      "Id": 24,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Maui.Graphics.Gtk\\Gtk\\HardwareInformations.cs",
+      "Line": 39,
+      "Text": "find out aktual mouse position",
+      "Context": "\t\t/// \u003C/summary\u003E\r\n\t\tpublic static Gdk.Display DefaultDisplay =\u003E Gdk.Display.Default;\r\n\r\n\t\tpublic static Gdk.Monitor CurrentMonitor =\u003E DefaultDisplay.GetMonitorAtPoint(0, 0); // TODO: find out aktual mouse position\r\n\r\n\t\tpublic static Gdk.Monitor PrimaryMonitor =\u003E GetMonitors().Single(m =\u003E m.IsPrimary);\r\n",
+      "StartLine": 36,
+      "EndLine": 42
+    },
+    {
+      "Id": 25,
+      "Type": "TODO",
+      "File": "src\\Microsoft.Maui.Graphics.Text.Markdig\\Renderer\\SimpleCssParser.cs",
+      "Line": 30,
+      "Text": "this should be replaced with a logger.",
+      "Context": "\t\t\t\t}\r\n\t\t\t\tcatch (Exception exc)\r\n\t\t\t\t{\r\n\t\t\t\t\t// todo: this should be replaced with a logger.\r\n\t\t\t\t\tSystem.Diagnostics.Debug.WriteLine(exc.Message);\r\n\t\t\t\t}\r\n\t\t\t}",
+      "StartLine": 27,
+      "EndLine": 33
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "Project": "NickCraver/StackExchange.Exceptional",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "src\\StackExchange.Exceptional.Shared\\Error.cs",
+      "Line": 82,
+      "Text": "Move this to generate Detail once instead of using .ToString()",
+      "Context": "            CustomData = initialCustomData;\r\n\r\n            // Calculate the StackTrace if needed\r\n            // TODO: Move this to generate Detail once instead of using .ToString()\r\n            // Mirror CoreFX code for now, and then move to SourceLink supporting code after\r\n            if (Settings.AppendFullStackTraces)\r\n            {",
+      "StartLine": 79,
+      "EndLine": 85
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "src\\StackExchange.Exceptional.Shared\\Error.cs",
+      "Line": 138,
+      "Text": "Potentially loop through all base types as well when seeking handlers",
+      "Context": "\r\n        private void ProcessHandlers(Exception exception)\r\n        {\r\n            // TODO: Potentially loop through all base types as well when seeking handlers\r\n            // For example, should a handler of \u0022System.Exception\u0022 always run?\r\n            // If so, the bottom special case could be moved to a default handler on \u0022System.Exception\u0022\r\n            var handlers = Settings.ExceptionActions;",
+      "StartLine": 135,
+      "EndLine": 141
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "src\\StackExchange.Exceptional.Shared\\ExceptionalUtils.StackTrace.cs",
+      "Line": 44,
+      "Text": "Patterns, or a bunch of these...",
+      "Context": "\r\n            private const string EndStack = \u0022--- End of stack trace from previous location where exception was thrown ---\u0022;\r\n\r\n            // TODO: Patterns, or a bunch of these...\r\n            private static readonly HashSet\u003Cstring\u003E _asyncFrames = new()\r\n            {\r\n                // 3.1 Stacks",
+      "StartLine": 41,
+      "EndLine": 47
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "src\\StackExchange.Exceptional.Shared\\ExceptionalUtils.StackTrace.cs",
+      "Line": 88,
+      "Text": "Adjust for URLs instead of files",
+      "Context": "                EndStack\r\n            };\r\n\r\n            // TODO: Adjust for URLs instead of files\r\n            private static readonly Regex _regex = new($@\u0022\r\n            ^(?\u003C{Groups.LeadIn}\u003E{Space}*\\w\u002B{Space}\u002B)\r\n             (?\u003C{Groups.Frame}\u003E",
+      "StartLine": 85,
+      "EndLine": 91
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "src\\StackExchange.Exceptional.Shared\\StackTraceSettings.cs",
+      "Line": 65,
+      "Text": "Other major SourceLink providers",
+      "Context": "        /// \u003C/summary\u003E\r\n        public StackTraceSettings()\r\n        {\r\n            // TODO: Other major SourceLink providers\r\n            AddReplacement(\u0022https?://raw\\\\.githubusercontent\\\\.com/([^/]\u002B/)([^/]\u002B/)([^/]\u002B/)(.*?):line (\\\\d\u002B)\u0022, \u0022\u003Ca href=\\\u0022https://github.com/$1$2blob/$3$4#L$5\\\u0022\u003E$4:line $5\u003C/a\u003E\u0022);\r\n        }\r\n    }",
+      "StartLine": 62,
+      "EndLine": 68
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "samples\\Samples.MVC5\\Controllers\\TestController.cs",
+      "Line": 75,
+      "Text": "Make these switchable in the UI somewhere",
+      "Context": "            {\r\n                await TestLogAsync(e);\r\n            }\r\n            // TODO: Make these switchable in the UI somewhere\r\n            //Exceptional.Settings.StackTrace.IncludeGenericTypeNames = false;\r\n            //Exceptional.Settings.StackTrace.Language = ExceptionalSettings.StackTraceSettings.CodeLanguage.FSharp;\r\n            (new MyGenericClass\u003Cstring, bool, int, long, string, bool?, int?, long?\u003E()).Throw\u003Cstring, int\u003E();",
+      "StartLine": 72,
+      "EndLine": 78
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "src\\StackExchange.Exceptional.Shared\\Internal\\ErrorEmail.cs",
+      "Line": 93,
+      "Text": "Commands",
+      "Context": "                  .AppendHtmlEncode(error.MachineName)\r\n                  .AppendLine(\u0022\u003C/p\u003E\u0022);\r\n\r\n                // TODO: Commands\r\n                //if (!string.IsNullOrEmpty(error.SQL))\r\n                //{\r\n                //    sb.Append(\u0022  \u003Ch3 style=\\\u0022color: #224C00; font-family: Verdana, Tahoma, Arial, \\\u0027Helvetica Neue\\\u0027, Helvetica, sans-serif; font-size: 14px; margin: 10px 0 5px 0;\\\u0022\u003ESQL\u003C/h3\u003E\u0022)",
+      "StartLine": 90,
+      "EndLine": 96
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "src\\StackExchange.Exceptional.Shared\\Internal\\InternalExtensions.cs",
+      "Line": 304,
+      "Text": "Move this to StackExchange.Exceptional settings conversion.",
+      "Context": "        /// \u003Cparam name=\u0022path\u0022\u003EThe path to resolve.\u003C/param\u003E\r\n        public static string ResolvePath(this string path)\r\n        {\r\n            // TODO: Move this to StackExchange.Exceptional settings conversion.\r\n            if (path.IsNullOrEmpty()) return \u0022\u0022;\r\n            if (path.StartsWith(@\u0022~\\\u0022))\r\n                return AppDomain.CurrentDomain.GetData(\u0022APPBASE\u0022) \u002B path.Substring(2);",
+      "StartLine": 301,
+      "EndLine": 307
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "src\\StackExchange.Exceptional.Shared\\Pages\\ErrorDetailPage.cs",
+      "Line": 137,
+      "Text": "Controls for show/hide of async .stack.row.async in the block above",
+      "Context": "                }\r\n                sb.AppendLine(\u0022\u003C/div\u003E\u0022)\r\n                  .Append(\u0022  \u003Cpre class=\\\u0022stack dark\\\u0022\u003E\u003Ccode class=\\\u0022nohighlight\\\u0022\u003E\u0022).AppendLine(ExceptionalUtils.StackTrace.HtmlPrettify(Error.Detail, Settings.StackTrace)).AppendLine(\u0022\u003C/code\u003E\u003C/pre\u003E\u0022)\r\n                  // TODO: Controls for show/hide of async .stack.row.async in the block above\r\n                  // TODO: Remove - temporarily showing the raw while the user-friendlier display above gets tuned\r\n                  //.Append(\u0022  \u003Cpre class=\\\u0022stack\\\u0022\u003E\u003Ccode\u003E\u0022).AppendHtmlEncode(Error.Detail).AppendLine().AppendLine(\u0022\u003C/code\u003E\u003C/pre\u003E\u0022)\r\n                  .Append(\u0022  \u003Cp class=\\\u0022sub-info\\\u0022\u003Eoccurred \u003Cb title=\\\u0022\u0022)",
+      "StartLine": 134,
+      "EndLine": 140
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "src\\StackExchange.Exceptional.Shared\\Pages\\ErrorDetailPage.cs",
+      "Line": 138,
+      "Text": "Remove - temporarily showing the raw while the user-friendlier display above gets tuned",
+      "Context": "                sb.AppendLine(\u0022\u003C/div\u003E\u0022)\r\n                  .Append(\u0022  \u003Cpre class=\\\u0022stack dark\\\u0022\u003E\u003Ccode class=\\\u0022nohighlight\\\u0022\u003E\u0022).AppendLine(ExceptionalUtils.StackTrace.HtmlPrettify(Error.Detail, Settings.StackTrace)).AppendLine(\u0022\u003C/code\u003E\u003C/pre\u003E\u0022)\r\n                  // TODO: Controls for show/hide of async .stack.row.async in the block above\r\n                  // TODO: Remove - temporarily showing the raw while the user-friendlier display above gets tuned\r\n                  //.Append(\u0022  \u003Cpre class=\\\u0022stack\\\u0022\u003E\u003Ccode\u003E\u0022).AppendHtmlEncode(Error.Detail).AppendLine().AppendLine(\u0022\u003C/code\u003E\u003C/pre\u003E\u0022)\r\n                  .Append(\u0022  \u003Cp class=\\\u0022sub-info\\\u0022\u003Eoccurred \u003Cb title=\\\u0022\u0022)\r\n                  .AppendHtmlEncode(Error.CreationDate.ToLongDateString()).Append(\u0022 at \u0022).AppendHtmlEncode(Error.CreationDate.ToLongTimeString())",
+      "StartLine": 135,
+      "EndLine": 141
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "src\\StackExchange.Exceptional.Shared\\Stores\\JSONErrorStore.cs",
+      "Line": 186,
+      "Text": "consider making this async",
+      "Context": "        private static void LogError(Error error, StreamWriter outstream)\r\n        {\r\n            var json = error.ToJson();\r\n            outstream.Write(json); //TODO: consider making this async\r\n            outstream.Flush();\r\n        }\r\n",
+      "StartLine": 183,
+      "EndLine": 189
+    }
+  ]
+}

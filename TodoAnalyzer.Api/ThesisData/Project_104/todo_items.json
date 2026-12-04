@@ -1,0 +1,115 @@
+{
+  "Project": "AvaloniaCommunity/Material.Avalonia",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "Material.Avalonia.Dialogs\\DateTimePickerDialogBuilderParams.cs",
+      "Line": 6,
+      "Text": "Fix DatePicker TimePicker dialogs https://github.com/AvaloniaCommunity/Material.Avalonia/issues/470",
+      "Context": "\r\nnamespace Material.Dialog\r\n{\r\n    // TODO Fix DatePicker TimePicker dialogs https://github.com/AvaloniaCommunity/Material.Avalonia/issues/470\r\n    [Obsolete(\u0022Currently unsupported - https://github.com/AvaloniaCommunity/Material.Avalonia/issues/470\u0022)]\r\n    public class DatePickerDialogBuilderParams : TwoFeedbackDialogBuilderParamsBase\r\n    {",
+      "StartLine": 3,
+      "EndLine": 9
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "Material.Avalonia.Dialogs\\DialogHelper.cs",
+      "Line": 121,
+      "Text": "Remove compatibility API with PositiveButton and NegativeButton on future update.",
+      "Context": "\r\n            context.DialogButtons = new ObservableCollection\u003CDialogButtonViewModel\u003E(buttons);\r\n\r\n            // TODO: Remove compatibility API with PositiveButton and NegativeButton on future update.\r\n            if (!positiveButtonApplied)\r\n            {\r\n                var positiveButton = @params.PositiveButton;",
+      "StartLine": 118,
+      "EndLine": 124
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "Material.Avalonia.Dialogs\\DialogHelper.cs",
+      "Line": 146,
+      "Text": "Fix DatePicker TimePicker dialogs https://github.com/AvaloniaCommunity/Material.Avalonia/issues/470",
+      "Context": "        /// \u003C/summary\u003E\r\n        /// \u003Cparam name=\u0022params\u0022\u003EParameters of building dialog\u003C/param\u003E\r\n        /// \u003Creturns\u003EInstance of picker.\u003C/returns\u003E\r\n        // TODO Fix DatePicker TimePicker dialogs https://github.com/AvaloniaCommunity/Material.Avalonia/issues/470\r\n        [Obsolete(\u0022Currently unsupported - https://github.com/AvaloniaCommunity/Material.Avalonia/issues/470\u0022)]\r\n        public static IDialogWindow\u003CDateTimePickerDialogResult\u003E CreateTimePicker(TimePickerDialogBuilderParams @params)\r\n        {",
+      "StartLine": 143,
+      "EndLine": 149
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "Material.Avalonia.Demo\\ViewModels\\DialogDemoViewModel.cs",
+      "Line": 36,
+      "Text": "Fix DatePicker TimePicker dialogs https://github.com/AvaloniaCommunity/Material.Avalonia/issues/470",
+      "Context": "            new DialogDemoItemViewModel(\u0022Dialog with bitmap icon\u0022, Dialog4),\r\n            new DialogDemoItemViewModel(\u0022Login dialog\u0022, LoginDialog),\r\n            new DialogDemoItemViewModel(\u0022Folder rename dialog\u0022, FolderNameDialog),\r\n            // TODO Fix DatePicker TimePicker dialogs https://github.com/AvaloniaCommunity/Material.Avalonia/issues/470\r\n            // new DialogDemoItemViewModel(\u0022Time picker\u0022, TimePickerDialog),\r\n            // new DialogDemoItemViewModel(\u0022Date picker\u0022, DatePickerDialog),\r\n            new DialogDemoItemViewModel(\u0022Custom dialog\u0022, CustomDialog)",
+      "StartLine": 33,
+      "EndLine": 39
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "Material.Avalonia.Dialogs\\Bases\\DialogWindowBuilderParamsBase.cs",
+      "Line": 24,
+      "Text": "Support custom control",
+      "Context": "        /// \u003C/summary\u003E\r\n        public DialogIconKind? DialogHeaderIcon = null;\r\n\r\n        // TODO: Support custom control\r\n        /// \u003Csummary\u003E\r\n        /// Specify \u003Csee cref=\u0022Bitmap\u0022/\u003E, \u003Csee cref=\u0022Control\u0022/\u003E or \u003Csee cref=\u0022DialogIconKind\u0022/\u003E for dialog header icon.\r\n        /// \u003C/summary\u003E",
+      "StartLine": 21,
+      "EndLine": 27
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "Material.Avalonia.Dialogs\\ViewModels\\DatePickerDialogViewModel.cs",
+      "Line": 8,
+      "Text": "Fix DatePicker TimePicker dialogs https://github.com/AvaloniaCommunity/Material.Avalonia/issues/470",
+      "Context": "\r\nnamespace Material.Dialog.ViewModels\r\n{\r\n    // TODO Fix DatePicker TimePicker dialogs https://github.com/AvaloniaCommunity/Material.Avalonia/issues/470\r\n    [Obsolete(\u0022Currently unsupported - https://github.com/AvaloniaCommunity/Material.Avalonia/issues/470\u0022)]\r\n    public class DatePickerDialogViewModel : DialogWindowViewModel\r\n    {",
+      "StartLine": 5,
+      "EndLine": 11
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "Material.Avalonia.Dialogs\\ViewModels\\TimePickerDialogViewModel.cs",
+      "Line": 8,
+      "Text": "Fix DatePicker TimePicker dialogs https://github.com/AvaloniaCommunity/Material.Avalonia/issues/470",
+      "Context": "\r\nnamespace Material.Dialog.ViewModels\r\n{\r\n    // TODO Fix DatePicker TimePicker dialogs https://github.com/AvaloniaCommunity/Material.Avalonia/issues/470\r\n    [Obsolete(\u0022Currently unsupported - https://github.com/AvaloniaCommunity/Material.Avalonia/issues/470\u0022)]\r\n    public class TimePickerDialogViewModel : DialogWindowViewModel\r\n    {",
+      "StartLine": 5,
+      "EndLine": 11
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "Material.Avalonia.Dialogs\\Views\\DatePickerDialog.axaml.cs",
+      "Line": 7,
+      "Text": "Fix DatePicker TimePicker dialogs https://github.com/AvaloniaCommunity/Material.Avalonia/issues/470",
+      "Context": "using Material.Dialog.ViewModels;\r\n\r\nnamespace Material.Dialog.Views {\r\n    // TODO Fix DatePicker TimePicker dialogs https://github.com/AvaloniaCommunity/Material.Avalonia/issues/470\r\n    [Obsolete(\u0022Currently unsupported - https://github.com/AvaloniaCommunity/Material.Avalonia/issues/470\u0022)]\r\n    public partial class DatePickerDialog : Window, IDialogWindowResult\u003CDateTimePickerDialogResult\u003E, IHasNegativeResult {\r\n        private DatePickerDialogViewModel viewModel;",
+      "StartLine": 4,
+      "EndLine": 10
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "Material.Avalonia.Dialogs\\Views\\TextFieldDialog.axaml.cs",
+      "Line": 56,
+      "Text": "Check if this works fine due to container generator changes",
+      "Context": "                foreach (var item in fields.GetRealizedContainers()) {\r\n                    var fieldViewModel = vm.TextFields[index];\r\n\r\n                    // TODO: Check if this works fine due to container generator changes\r\n                    if (item is ContentPresenter presenter) {\r\n                        if (presenter.Child is TextBox field) {\r\n                            var classes = fieldViewModel.Classes;",
+      "StartLine": 53,
+      "EndLine": 59
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "Material.Styles\\Controls\\SideSheet.axaml.cs",
+      "Line": 13,
+      "Text": "mobile variant",
+      "Context": "\r\nnamespace Material.Styles.Controls\r\n{\r\n    // TODO: mobile variant\r\n    [PseudoClasses(\u0022:open\u0022, \u0022:closed\u0022, \u0022:left\u0022, \u0022:right\u0022, \u0022:mobile\u0022)]\r\n    public class SideSheet : ContentControl\r\n    {",
+      "StartLine": 10,
+      "EndLine": 16
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "Material.Styles\\Themes\\MaterialThemeBase.cs",
+      "Line": 122,
+      "Text": "4.0 Make ValidationError a ColorPair",
+      "Context": "            { \u0022MaterialSecondaryMidBrush\u0022, theme =\u003E theme.SecondaryMid.Color },\r\n            { \u0022MaterialSecondaryDarkBrush\u0022, theme =\u003E theme.SecondaryDark.Color },\r\n            { \u0022MaterialValidationErrorBrush\u0022, theme =\u003E theme.ValidationError },\r\n            // TODO 4.0 Make ValidationError a ColorPair\r\n            // { \u0022MaterialValidationErrorForegroundBrush\u0022, theme =\u003E theme.ValidationError.ForegroundColor },\r\n            { \u0022MaterialBackgroundBrush\u0022, theme =\u003E theme.Background },\r\n            { \u0022MaterialPaperBrush\u0022, theme =\u003E theme.Paper },",
+      "StartLine": 119,
+      "EndLine": 125
+    }
+  ]
+}

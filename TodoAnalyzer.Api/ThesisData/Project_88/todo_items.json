@@ -1,0 +1,315 @@
+{
+  "Project": "gluck/il-repack",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "ILRepack\\ILRepack.cs",
+      "Line": 109,
+      "Text": "this could be parallelized to gain speed",
+      "Context": "        private void ReadInputAssemblies()\r\n        {\r\n            OtherAssemblies = new List\u003CAssemblyDefinition\u003E();\r\n            // TODO: this could be parallelized to gain speed\r\n            var primary = MergedAssemblyFiles.FirstOrDefault();\r\n            var debugSymbolsRead = false;\r\n            foreach (string assembly in MergedAssemblyFiles)",
+      "StartLine": 106,
+      "EndLine": 112
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "ILRepack\\ILRepack.cs",
+      "Line": 380,
+      "Text": "does this work or is there more to do?",
+      "Context": "            }\r\n            else\r\n            {\r\n                // TODO: does this work or is there more to do?\r\n                TargetAssemblyMainModule.Kind = kind;\r\n                TargetAssemblyMainModule.Runtime = runtime;\r\n",
+      "StartLine": 377,
+      "EndLine": 383
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "ILRepack\\ILRepack.cs",
+      "Line": 712,
+      "Text": "fix \u0022TYPE, ASSEMBLYNAME, CULTURE\u0022 pattern",
+      "Context": "        {\r\n            if (String.IsNullOrEmpty(content) || content.Length \u003E 512 || content.IndexOf(\u0022, \u0022) == -1 || content.StartsWith(\u0022System.\u0022))\r\n                return content;\r\n            // TODO fix \u0022TYPE, ASSEMBLYNAME, CULTURE\u0022 pattern\r\n            // TODO fix \u0022TYPE, ASSEMBLYNAME, VERSION, CULTURE, TOKEN\u0022 pattern\r\n            var match = TypeRegex.Match(content);\r\n            if (match.Success)",
+      "StartLine": 709,
+      "EndLine": 715
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "ILRepack\\ILRepack.cs",
+      "Line": 713,
+      "Text": "fix \u0022TYPE, ASSEMBLYNAME, VERSION, CULTURE, TOKEN\u0022 pattern",
+      "Context": "            if (String.IsNullOrEmpty(content) || content.Length \u003E 512 || content.IndexOf(\u0022, \u0022) == -1 || content.StartsWith(\u0022System.\u0022))\r\n                return content;\r\n            // TODO fix \u0022TYPE, ASSEMBLYNAME, CULTURE\u0022 pattern\r\n            // TODO fix \u0022TYPE, ASSEMBLYNAME, VERSION, CULTURE, TOKEN\u0022 pattern\r\n            var match = TypeRegex.Match(content);\r\n            if (match.Success)\r\n            {",
+      "StartLine": 710,
+      "EndLine": 716
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "ILRepack\\ILRepack.cs",
+      "Line": 732,
+      "Text": "handle renames",
+      "Context": "\r\n        string IRepackContext.FixTypeName(string assemblyName, string typeName)\r\n        {\r\n            // TODO handle renames\r\n            return typeName;\r\n        }\r\n",
+      "StartLine": 729,
+      "EndLine": 735
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "ILRepack\\ILRepack.cs",
+      "Line": 740,
+      "Text": "no public key token !",
+      "Context": "        {\r\n            if (MergedAssemblies.Any(x =\u003E x.FullName == assemblyName))\r\n            {\r\n                // TODO no public key token !\r\n                return TargetAssemblyDefinition.FullName;\r\n            }\r\n            return assemblyName;",
+      "StartLine": 737,
+      "EndLine": 743
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "ILRepack\\PlatformFixer.cs",
+      "Line": 90,
+      "Text": "is this OK?",
+      "Context": "                {\r\n                    if (File.Exists(platformFile))\r\n                    {\r\n                        // file exists, must be a platform file so exchange it // TODO: is this OK?\r\n                        platformAsm = AssemblyDefinition.ReadAssembly(platformFile);\r\n                        platformAssemblies[platformFile] = platformAsm;\r\n                    }",
+      "StartLine": 87,
+      "EndLine": 93
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "ILRepack\\ReflectionHelper.cs",
+      "Line": 82,
+      "Text": "dimensions",
+      "Context": "            if (a.Rank != b.Rank)\r\n                return false;\r\n\r\n            // TODO: dimensions\r\n\r\n            return true;\r\n        }",
+      "StartLine": 79,
+      "EndLine": 85
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "ILRepack\\RepackImporter.cs",
+      "Line": 71,
+      "Text": "fix scope (should probably be added to target ModuleReferences, otherwise metadatatoken will be wrong)",
+      "Context": "                    return;\r\n                }\r\n\r\n                // TODO fix scope (should probably be added to target ModuleReferences, otherwise metadatatoken will be wrong)\r\n                // I\u0027ve never seen an exported type redirected to a module, doing so would be blind guessing\r\n                scope = type.Scope;\r\n            }",
+      "StartLine": 68,
+      "EndLine": 74
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "ILRepack\\RepackImporter.cs",
+      "Line": 89,
+      "Text": "CHECK THIS when merging multiple assemblies when exported types ?",
+      "Context": "            var newExportedType = new ExportedType(type.Namespace, type.Name, targetAssemblyMainModule, scope)\r\n            {\r\n                Attributes = type.Attributes,\r\n                Identifier = type.Identifier, // TODO: CHECK THIS when merging multiple assemblies when exported types ?\r\n                DeclaringType = type.DeclaringType\r\n            };\r\n",
+      "StartLine": 86,
+      "EndLine": 92
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "ILRepack\\RepackImporter.cs",
+      "Line": 444,
+      "Text": "better/faster comparation of parameter types?",
+      "Context": "                type.Methods.Any(x =\u003E\r\n                  (x.Name == meth.Name) \u0026\u0026\r\n                  (x.Parameters.Count == meth.Parameters.Count) \u0026\u0026\r\n                  (x.ToString() == meth.ToString()))) // TODO: better/faster comparation of parameter types?\r\n            {\r\n                return;\r\n            }",
+      "StartLine": 441,
+      "EndLine": 447
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "ILRepack\\RepackImporter.cs",
+      "Line": 737,
+      "Text": "we can move this down if we chek for duplicates when adding",
+      "Context": "                nt.PackingSize = type.PackingSize;\r\n            }\r\n            // don\u0027t copy these twice if UnionMerge==true\r\n            // TODO: we can move this down if we chek for duplicates when adding\r\n            CopySecurityDeclarations(type.SecurityDeclarations, nt.SecurityDeclarations, nt);\r\n            CopyInterfaces(type.Interfaces, nt.Interfaces, nt);\r\n            CopyCustomAttributes(type.CustomAttributes, nt.CustomAttributes, nt);",
+      "StartLine": 734,
+      "EndLine": 740
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "ILRepack\\Steps\\AttributesRepackStep.cs",
+      "Line": 70,
+      "Text": "should copy Win32 resources, too",
+      "Context": "                AssemblyDefinition attributeAsm = AssemblyDefinition.ReadAssembly(_options.AttributeFile, new ReaderParameters(ReadingMode.Immediate) { AssemblyResolver = _repackContext.GlobalAssemblyResolver });\r\n                _repackCopier.CopyCustomAttributes(attributeAsm.CustomAttributes, targetAssemblyDefinition.CustomAttributes, null);\r\n                _repackCopier.CopyCustomAttributes(attributeAsm.CustomAttributes, targetAssemblyMainModule.CustomAttributes, null);\r\n                // TODO: should copy Win32 resources, too\r\n            }\r\n            else\r\n            {",
+      "StartLine": 67,
+      "EndLine": 73
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "ILRepack\\Steps\\AttributesRepackStep.cs",
+      "Line": 76,
+      "Text": "should copy Win32 resources, too",
+      "Context": "            {\r\n                _repackCopier.CopyCustomAttributes(_repackContext.PrimaryAssemblyDefinition.CustomAttributes, targetAssemblyDefinition.CustomAttributes, null);\r\n                _repackCopier.CopyCustomAttributes(_repackContext.PrimaryAssemblyMainModule.CustomAttributes, targetAssemblyMainModule.CustomAttributes, null);\r\n                // TODO: should copy Win32 resources, too\r\n                RemoveAttributes();\r\n            }\r\n            _repackCopier.CopySecurityDeclarations(_repackContext.PrimaryAssemblyDefinition.SecurityDeclarations, targetAssemblyDefinition.SecurityDeclarations, null);",
+      "StartLine": 73,
+      "EndLine": 79
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "ILRepack\\Steps\\AttributesRepackStep.cs",
+      "Line": 84,
+      "Text": "\u0026\u0026 x.ConstructorArguments[0].Value.Equals(1)",
+      "Context": "\r\n        private void CleanupAttributes()\r\n        {\r\n            CleanupAttributes(typeof(CompilationRelaxationsAttribute).FullName, x =\u003E x.ConstructorArguments.Count == 1 /* TODO \u0026\u0026 x.ConstructorArguments[0].Value.Equals(1) */);\r\n            CleanupAttributes(typeof(SecurityTransparentAttribute).FullName, _ =\u003E true);\r\n            CleanupAttributes(typeof(SecurityCriticalAttribute).FullName, x =\u003E x.ConstructorArguments.Count == 0);\r\n            CleanupAttributes(typeof(AllowPartiallyTrustedCallersAttribute).FullName, x =\u003E x.ConstructorArguments.Count == 0);",
+      "StartLine": 81,
+      "EndLine": 87
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "ILRepack\\Steps\\ILLinkFileMergeStep.cs",
+      "Line": 134,
+      "Text": "for masks like fullname=\u0022AssemblyName.*\u0022",
+      "Context": "\r\n            void UpdateAssembly(XElement assemblyElement)\r\n            {\r\n                // TODO for masks like fullname=\u0022AssemblyName.*\u0022\r\n                // When previous original assembly name matching mask and repacked *new* one is not\r\n                // then duplicate \u003Cassembly\u003E and leaving original \u003Cassembly\u003E with mask as is\r\n                // and modifying copy to have \u0027fullname=repackTargetAssemblyName\u0027",
+      "StartLine": 131,
+      "EndLine": 137
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "ILRepack\\Steps\\ILLinkFileMergeStep.cs",
+      "Line": 165,
+      "Text": "detect type renames and update ILLink files accordingly",
+      "Context": "                    attributeElement.SetAttributeValue(\u0022assembly\u0022, repackTargetAssemblyName);\r\n                }\r\n\r\n                // TODO detect type renames and update ILLink files accordingly\r\n                /*\r\n                var fullName = attributeElement.Attribute(\u0022fullname\u0022)?.Value;\r\n                if (repack.RenamedTypes.TryGetValue(fullName, out var newName))",
+      "StartLine": 162,
+      "EndLine": 168
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "ILRepack\\Steps\\ILLinkFileMergeStep.cs",
+      "Line": 180,
+      "Text": "detect type renames and update ILLink files accordingly",
+      "Context": "            void UpdateType(XElement typeElement)\r\n            {\r\n                /*\r\n                // TODO detect type renames and update ILLink files accordingly\r\n                var fullName = typeElement.Attribute(\u0022fullname\u0022)?.Value;\r\n                if (repack.RenamedTypes.TryGetValue(fullName, out var newName))\r\n                {",
+      "StartLine": 177,
+      "EndLine": 183
+    },
+    {
+      "Id": 19,
+      "Type": "TODO",
+      "File": "ILRepack\\Steps\\ILLinkFileMergeStep.cs",
+      "Line": 212,
+      "Text": "update method signature according to renames(?)",
+      "Context": "\r\n            void UpdateMethod(XElement methodElement)\r\n            {\r\n                // TODO update method signature according to renames(?)\r\n\r\n                foreach (var attribute in methodElement.Elements(\u0022attribute\u0022))\r\n                {",
+      "StartLine": 209,
+      "EndLine": 215
+    },
+    {
+      "Id": 20,
+      "Type": "TODO",
+      "File": "ILRepack\\Steps\\ILLinkFileMergeStep.cs",
+      "Line": 289,
+      "Text": "detect type renames and update ILLink files accordingly",
+      "Context": "                    attributeElement.SetAttributeValue(\u0022assembly\u0022, repackTargetAssemblyName);\r\n                }\r\n\r\n                // TODO detect type renames and update ILLink files accordingly\r\n                /*\r\n                var fullName = attributeElement.Attribute(\u0022fullname\u0022)?.Value;\r\n                if (repack.RenamedTypes.TryGetValue(fullName, out var newName))",
+      "StartLine": 286,
+      "EndLine": 292
+    },
+    {
+      "Id": 21,
+      "Type": "TODO",
+      "File": "ILRepack\\Steps\\ILLinkFileMergeStep.cs",
+      "Line": 304,
+      "Text": "detect type renames and update ILLink files accordingly",
+      "Context": "            void UpdateType(XElement typeElement)\r\n            {\r\n                /*\r\n                // TODO detect type renames and update ILLink files accordingly\r\n                var fullName = typeElement.Attribute(\u0022fullname\u0022)?.Value;\r\n                if (repack.RenamedTypes.TryGetValue(fullName, out var newName))\r\n                {",
+      "StartLine": 301,
+      "EndLine": 307
+    },
+    {
+      "Id": 22,
+      "Type": "TODO",
+      "File": "ILRepack\\Steps\\ILLinkFileMergeStep.cs",
+      "Line": 336,
+      "Text": "update method signature according to renames(?)",
+      "Context": "\r\n            void UpdateMethod(XElement methodElement)\r\n            {\r\n                // TODO update method signature according to renames(?)\r\n\r\n                foreach (var attribute in methodElement.Elements(\u0022attribute\u0022))\r\n                {",
+      "StartLine": 333,
+      "EndLine": 339
+    },
+    {
+      "Id": 23,
+      "Type": "TODO",
+      "File": "ILRepack\\Steps\\ILLinkFileMergeStep.cs",
+      "Line": 397,
+      "Text": "detect type renames and update ILLink files accordingly",
+      "Context": "            void UpdateType(XElement typeElement)\r\n            {\r\n                /*\r\n                // TODO detect type renames and update ILLink files accordingly\r\n                var fullName = typeElement.Attribute(\u0022fullname\u0022)?.Value;\r\n                if (repack.RenamedTypes.TryGetValue(fullName, out var newName))\r\n                {",
+      "StartLine": 394,
+      "EndLine": 400
+    },
+    {
+      "Id": 24,
+      "Type": "TODO",
+      "File": "ILRepack\\Steps\\ILLinkFileMergeStep.cs",
+      "Line": 431,
+      "Text": "detect type renames and update ILLink files accordingly",
+      "Context": "            void UpdateType(XElement typeElement)\r\n            {\r\n                /*\r\n                // TODO detect type renames and update ILLink files accordingly\r\n                var fullName = typeElement.Attribute(\u0022fullname\u0022)?.Value;\r\n                if (repack.RenamedTypes.TryGetValue(fullName, out var newName))\r\n                {",
+      "StartLine": 428,
+      "EndLine": 434
+    },
+    {
+      "Id": 25,
+      "Type": "TODO",
+      "File": "ILRepack\\Steps\\ResourcesRepackStep.cs",
+      "Line": 108,
+      "Text": "",
+      "Context": "                        switch (resource.ResourceType)\r\n                        {\r\n                            case ResourceType.AssemblyLinked:\r\n                                // TODO\r\n                                _logger.Warn(\u0022AssemblyLinkedResource reference may need to be fixed (to link to newly created assembly)\u0022 \u002B resource.Name);\r\n                                break;\r\n",
+      "StartLine": 105,
+      "EndLine": 111
+    },
+    {
+      "Id": 26,
+      "Type": "TODO",
+      "File": "ILRepack\\Steps\\ResourcesRepackStep.cs",
+      "Line": 113,
+      "Text": "? (or not)",
+      "Context": "                                break;\r\n\r\n                            case ResourceType.Linked:\r\n                                // TODO ? (or not)\r\n                                break;\r\n\r\n                            case ResourceType.Embedded:",
+      "StartLine": 110,
+      "EndLine": 116
+    },
+    {
+      "Id": 27,
+      "Type": "TODO",
+      "File": "ILRepack\\Steps\\XamlResourcePathPatcherStep.cs",
+      "Line": 24,
+      "Text": "Maybe we should fix this in *all* (xaml) files?",
+      "Context": "\r\nnamespace ILRepacking.Steps\r\n{\r\n    //TODO: Maybe we should fix this in *all* (xaml) files?\r\n    internal class XamlResourcePathPatcherStep : IRepackStep\r\n    {\r\n        private readonly ILogger _logger;",
+      "StartLine": 21,
+      "EndLine": 27
+    },
+    {
+      "Id": 28,
+      "Type": "TODO",
+      "File": "ILRepack.IntegrationTests\\Peverify\\PeverifyHelper.cs",
+      "Line": 65,
+      "Text": "use pedump --verify code,metadata on Mono ?",
+      "Context": "\r\n        public static IObservable\u003Cstring\u003E Peverify(string workingDirectory, params string[] args)\r\n        {\r\n            // TODO use pedump --verify code,metadata on Mono ?\r\n            var verifierPath = FindVerifier();\r\n            var arg = $\u0022\\\u0022{verifierPath}\\\u0022 /NOLOGO /hresult /md /il {String.Join(\u0022 \u0022, args)}\u0022;\r\n            var info = new ProcessStartInfo",
+      "StartLine": 62,
+      "EndLine": 68
+    },
+    {
+      "Id": 29,
+      "Type": "TODO",
+      "File": "ILRepack.Tests\\Utils\\BamlDocumentMatcher.cs",
+      "Line": 34,
+      "Text": "Too lazy to do reference-only check for this.",
+      "Context": "            { typeof(PropertyRecord), new List\u003Cstring\u003E { \u0022AttributeId\u0022, \u0022Value\u0022 } },\r\n            { typeof(PropertyCustomRecord), new List\u003Cstring\u003E { \u0022AttributeId\u0022, \u0022SerializerTypeId\u0022, \u0022Data\u0022 } },\r\n            { typeof(PropertyWithConverterRecord), new List\u003Cstring\u003E { \u0022AttributeId\u0022, \u0022ConverterTypeId\u0022, \u0022Value\u0022 } },\r\n            //TODO: Too lazy to do reference-only check for this.\r\n            //   { typeof(DeferableContentStartRecord), new List\u003Cstring\u003E { \u0022Record\u0022 } }\r\n        };\r\n",
+      "StartLine": 31,
+      "EndLine": 37
+    },
+    {
+      "Id": 30,
+      "Type": "TODO",
+      "File": "ILRepack\\Steps\\ResourceProcessing\\BamlGenerator.cs",
+      "Line": 100,
+      "Text": "throw? (Let\u0027s hope people read the logs ^_^)",
+      "Context": "            {\r\n                if (document.FindIndex(IsResourceDictionaryElementStart) == -1)\r\n                {\r\n                    //TODO: throw? (Let\u0027s hope people read the logs ^_^)\r\n                    _logger.Error(string.Format(\r\n                        \u0022Existing \u0027Themes/generic.xaml\u0027 in {0} is *not* a ResourceDictionary. \u0022 \u002B\r\n                        \u0022This will prevent proper WPF application merging.\u0022, _mainAssemblyName));",
+      "StartLine": 97,
+      "EndLine": 103
+    },
+    {
+      "Id": 31,
+      "Type": "TODO",
+      "File": "ILRepack\\Steps\\ResourceProcessing\\BamlResourcePatcher.cs",
+      "Line": 55,
+      "Text": "diminishing return optimisation: remove duplications \u002B update assembly ids",
+      "Context": "                ProcessRecord(node, containingAssembly);\r\n            }\r\n\r\n            //TODO: diminishing return optimisation: remove duplications \u002B update assembly ids\r\n\r\n            return BamlUtils.ToResourceBytes(bamlDocument);\r\n        }",
+      "StartLine": 52,
+      "EndLine": 58
+    }
+  ]
+}

@@ -1,0 +1,405 @@
+{
+  "Project": "JiepengTan/Lockstep-Tutorial",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "Unity\\Assets\\LockstepEngine\\Collision2D\\ColliderPrefab.cs",
+      "Line": 13,
+      "Text": "",
+      "Context": "        public CTransform2D transform =\u003E parts[0].transform;\r\n\r\n        public LRect GetBounds(){\r\n            //TODO\r\n            var col = collider;\r\n            var tran = transform;\r\n            var type = (EShape2D) col.TypeId;",
+      "StartLine": 10,
+      "EndLine": 16
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "Unity\\Assets\\LockstepEngine\\Collision2D\\CollisionSystem.cs",
+      "Line": 42,
+      "Text": "read from file",
+      "Context": "            LayerCount = allTypes.Length;\r\n            this.InterestingMasks = interestingMasks;\r\n            this.AllTypes = allTypes;\r\n            //init _collisionMask//TODO read from file\r\n            for (int i = 0; i \u003C _collisionMask.Length; i\u002B\u002B) {\r\n                _collisionMask[i] = (uint) (~(1 \u003C\u003C i));\r\n            }",
+      "StartLine": 39,
+      "EndLine": 45
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "Unity\\Assets\\LockstepEngine\\Collision2D\\CRigidbody.cs",
+      "Line": 101,
+      "Text": "check with scene",
+      "Context": "        }\r\n\r\n        private bool TestOnFloor(LVector3 pos, ref LFloat y){\r\n            var onFloor = pos.y \u003C= 0; //TODO check with scene\r\n            if (onFloor) {\r\n                y = LFloat.zero;\r\n            }",
+      "StartLine": 98,
+      "EndLine": 104
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "Unity\\Assets\\LockstepEngine\\Collision2D\\CRigidbody.cs",
+      "Line": 110,
+      "Text": "check with scene",
+      "Context": "        }\r\n\r\n        private bool TestOnFloor(LVector3 pos){\r\n            var onFloor = pos.y \u003C= 0; //TODO check with scene\r\n            return onFloor;\r\n        }\r\n",
+      "StartLine": 107,
+      "EndLine": 113
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "Unity\\Assets\\LockstepEngine\\Collision2D\\CRigidbody.cs",
+      "Line": 115,
+      "Text": "check with scene",
+      "Context": "        }\r\n\r\n        private bool TestOnWall(ref LVector3 pos){\r\n            return false; //TODO check with scene\r\n        }\r\n    }\r\n}",
+      "StartLine": 112,
+      "EndLine": 118
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "Unity\\Assets\\LockstepEngine\\Collision2D\\Utils.cs",
+      "Line": 34,
+      "Text": "",
+      "Context": "\r\n    public  static unsafe partial class Utils {\r\n      \r\n        //TODO\r\n        public static bool TestPolygonPolygon(LVector2* _points, int vertexCount, LVector2* _points2, int vertexCount2){\r\n            return false;\r\n        }",
+      "StartLine": 31,
+      "EndLine": 37
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "Server\\Src\\SimpleServer\\Src\\Server\\Game.cs",
+      "Line": 163,
+      "Text": "",
+      "Context": "\r\n            var playerCount = MaxPlayerCount;\r\n            if (hasRecvAll) {\r\n                //TODO \r\n                for (int i = 0; i \u003C playerCount; i\u002B\u002B) {\r\n                    var helloMsg = new Msg_G2C_Hello() {\r\n                        LocalId = (byte) i",
+      "StartLine": 160,
+      "EndLine": 166
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "Server\\Src\\SimpleServer\\Src\\Server\\Server.cs",
+      "Line": 87,
+      "Text": "load from db",
+      "Context": "\r\n\r\n        void OnPlayerConnect(Session session, BaseMsg message){\r\n            //TODO load from db\r\n            var info = new Player();\r\n            info.UserId = _idCounter\u002B\u002B;\r\n            info.PeerTcp = session;",
+      "StartLine": 84,
+      "EndLine": 90
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "Server\\Src\\SimpleServer\\Src\\Server\\Server.cs",
+      "Line": 96,
+      "Text": "temp code",
+      "Context": "            session.BindInfo = info;\r\n            _curCount\u002B\u002B;\r\n            if (_curCount \u003E= Game.MaxPlayerCount) {\r\n                //TODO temp code\r\n                _game = new Game();\r\n                var players = new Player[_curCount];\r\n                int i = 0;",
+      "StartLine": 93,
+      "EndLine": 99
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "Unity\\Assets\\LockstepEngine\\ECS.Common\\PureServices\\PureMap2DService.cs",
+      "Line": 6,
+      "Text": "",
+      "Context": "namespace Lockstep.Game {\r\n    public class PureMap2DService :PureBaseService, IService{\r\n        public ushort Pos2TileId(LVector2Int pos, bool isCollider){\r\n            //TODO\r\n            return 1;\r\n        }\r\n",
+      "StartLine": 3,
+      "EndLine": 9
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "Unity\\Assets\\LockstepEngine\\ECS.Common\\Services\\ResService.cs",
+      "Line": 12,
+      "Text": "",
+      "Context": "            base.DoStart();\r\n            var path = _constStateService.ClientConfigPath \u002B \u0022AssetPath.json\u0022;\r\n            var text = File.ReadAllText(path);\r\n            //TODO \r\n            var content = JsonUtil.ToObject\u003CDictionary\u003Cstring, string\u003E\u003E(text);\r\n            foreach (var pair in content) {\r\n                _id2Path[ushort.Parse(pair.Key)] = pair.Value;",
+      "StartLine": 9,
+      "EndLine": 15
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "Unity\\Assets\\Scripts\\Logic\\Framework\\SimulatorService.cs",
+      "Line": 45,
+      "Text": "should change according current network\u0027s delay)",
+      "Context": "        private PlayerInput[] _playerInputs =\u003E _world.PlayerInputs;\r\n        public bool IsRunning { get; set; }\r\n\r\n        /// frame count that need predict(TODO should change according current network\u0027s delay)\r\n        public int FramePredictCount = 0; //~~~\r\n\r\n        /// game init timestamp",
+      "StartLine": 42,
+      "EndLine": 48
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "Unity\\Assets\\Scripts\\Logic\\Framework\\SimulatorService.cs",
+      "Line": 380,
+      "Text": "combine all history inputs into one Msg",
+      "Context": "            //    Debug.Log($\u0022SendInput curTick{curTick} maxSvrTick{_cmdBuffer.MaxServerTickInBuffer} _tickSinceGameStart {_tickSinceGameStart} uv {playerInput.inputUV}\u0022);\r\n            //}\r\n            if (curTick \u003E _cmdBuffer.MaxServerTickInBuffer) {\r\n                //TODO combine all history inputs into one Msg \r\n                //Debug.Log(\u0022SendInput \u0022 \u002B curTick \u002B\u0022 _tickSinceGameStart \u0022 \u002B _tickSinceGameStart);\r\n                _cmdBuffer.SendInput(input);\r\n            }",
+      "StartLine": 377,
+      "EndLine": 383
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "Unity\\Assets\\Scripts\\Logic\\Framework\\SimulatorService.cs",
+      "Line": 431,
+      "Text": "",
+      "Context": "        }\r\n\r\n        private void CleanUselessSnapshot(int tick){\r\n            //TODO\r\n        }\r\n\r\n        private void DumpFrame(int hash){",
+      "StartLine": 428,
+      "EndLine": 434
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "Server\\Src\\LockstepEngine\\Src\\LockstepEngine\\Collision2D\\ColliderPrefab.cs",
+      "Line": 13,
+      "Text": "",
+      "Context": "        public CTransform2D transform =\u003E parts[0].transform;\r\n\r\n        public LRect GetBounds(){\r\n            //TODO\r\n            var col = collider;\r\n            var tran = transform;\r\n            var type = (EShape2D) col.TypeId;",
+      "StartLine": 10,
+      "EndLine": 16
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "Server\\Src\\LockstepEngine\\Src\\LockstepEngine\\Collision2D\\CollisionSystem.cs",
+      "Line": 42,
+      "Text": "read from file",
+      "Context": "            LayerCount = allTypes.Length;\r\n            this.InterestingMasks = interestingMasks;\r\n            this.AllTypes = allTypes;\r\n            //init _collisionMask//TODO read from file\r\n            for (int i = 0; i \u003C _collisionMask.Length; i\u002B\u002B) {\r\n                _collisionMask[i] = (uint) (~(1 \u003C\u003C i));\r\n            }",
+      "StartLine": 39,
+      "EndLine": 45
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "Server\\Src\\LockstepEngine\\Src\\LockstepEngine\\Collision2D\\CRigidbody.cs",
+      "Line": 101,
+      "Text": "check with scene",
+      "Context": "        }\r\n\r\n        private bool TestOnFloor(LVector3 pos, ref LFloat y){\r\n            var onFloor = pos.y \u003C= 0; //TODO check with scene\r\n            if (onFloor) {\r\n                y = LFloat.zero;\r\n            }",
+      "StartLine": 98,
+      "EndLine": 104
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "Server\\Src\\LockstepEngine\\Src\\LockstepEngine\\Collision2D\\CRigidbody.cs",
+      "Line": 110,
+      "Text": "check with scene",
+      "Context": "        }\r\n\r\n        private bool TestOnFloor(LVector3 pos){\r\n            var onFloor = pos.y \u003C= 0; //TODO check with scene\r\n            return onFloor;\r\n        }\r\n",
+      "StartLine": 107,
+      "EndLine": 113
+    },
+    {
+      "Id": 19,
+      "Type": "TODO",
+      "File": "Server\\Src\\LockstepEngine\\Src\\LockstepEngine\\Collision2D\\CRigidbody.cs",
+      "Line": 115,
+      "Text": "check with scene",
+      "Context": "        }\r\n\r\n        private bool TestOnWall(ref LVector3 pos){\r\n            return false; //TODO check with scene\r\n        }\r\n    }\r\n}",
+      "StartLine": 112,
+      "EndLine": 118
+    },
+    {
+      "Id": 20,
+      "Type": "TODO",
+      "File": "Server\\Src\\LockstepEngine\\Src\\LockstepEngine\\Collision2D\\Utils.cs",
+      "Line": 34,
+      "Text": "",
+      "Context": "\r\n    public  static unsafe partial class Utils {\r\n      \r\n        //TODO\r\n        public static bool TestPolygonPolygon(LVector2* _points, int vertexCount, LVector2* _points2, int vertexCount2){\r\n            return false;\r\n        }",
+      "StartLine": 31,
+      "EndLine": 37
+    },
+    {
+      "Id": 21,
+      "Type": "TODO",
+      "File": "Unity\\Assets\\LockstepEngine\\NetMsg.Common\\Src\\Udp\\Msg_PlayerInput.cs",
+      "Line": 51,
+      "Text": "\u5408\u5E76 \u8F93\u5165",
+      "Context": "        }\r\n\r\n        /// \u003Csummary\u003E\r\n        /// TODO     \u5408\u5E76 \u8F93\u5165\r\n        /// \u003C/summary\u003E\r\n        /// \u003Cparam name=\u0022inputb\u0022\u003E\u003C/param\u003E\r\n        public void Combine(Msg_PlayerInput inputb){ }",
+      "StartLine": 48,
+      "EndLine": 54
+    },
+    {
+      "Id": 22,
+      "Type": "TODO",
+      "File": "Unity\\Assets\\LockstepEngine\\PathFinding\\NavMesh\\NavMesh\\TriangleGraph.cs",
+      "Line": 256,
+      "Text": "space partition bsp",
+      "Context": "        }\r\n\r\n        public Triangle GetTriangle(LVector3 point){\r\n            //TODO space partition bsp\r\n            Profiler.BeginSample(\u0022_GetTriangle\u0022);\r\n            var ret = _GetTriangle(point);\r\n            Profiler.EndSample();",
+      "StartLine": 253,
+      "EndLine": 259
+    },
+    {
+      "Id": 23,
+      "Type": "TODO",
+      "File": "Unity\\Assets\\LockstepEngine\\PathFinding\\NavMesh\\PathFinder\\NavMeshData.cs",
+      "Line": 35,
+      "Text": "\u5C0F\u4E09\u89D2\u5F62\u5408\u5E76\u6210\u5927\u4E09\u89D2\u5F62\u6216\u591A\u8FB9\u5F62\uFF1B\u5224\u65AD\u9876\u70B9\u662F\u5426\u5728\u5BFB\u8DEF\u5C42\u4E2D\uFF0C\u5BFB\u8DEF\u5C42\u4E2D\u7684\u9876\u70B9\u4E0D\u80FD\u4F5C\u4E3A\u8DEF\u5F84\u70B9\uFF1B\u4E24\u70B9\u6240\u8FDE\u7EBF\u6BB5\u662F\u5426\u7A7F\u8FC7\u963B\u6321\u533A\uFF0C\u4E0D\u7A7F\u8FC7\uFF0C\u76F4\u63A5\u83B7\u53D6\u5750\u6807\u70B9",
+      "Context": "\r\n        /**\r\n         * \u6570\u636E\u68C0\u6D4B\uFF0C\u5BA2\u6237\u7AEF\u7684\u9876\u70B9\u5750\u6807\u548C\u4E09\u89D2\u5F62\u6570\u636E\u6709\u53EF\u80FD\u662F\u91CD\u590D\u7684\u00E7\u2202\r\n         * TODO \u5C0F\u4E09\u89D2\u5F62\u5408\u5E76\u6210\u5927\u4E09\u89D2\u5F62\u6216\u591A\u8FB9\u5F62\uFF1B\u5224\u65AD\u9876\u70B9\u662F\u5426\u5728\u5BFB\u8DEF\u5C42\u4E2D\uFF0C\u5BFB\u8DEF\u5C42\u4E2D\u7684\u9876\u70B9\u4E0D\u80FD\u4F5C\u4E3A\u8DEF\u5F84\u70B9\uFF1B\u4E24\u70B9\u6240\u8FDE\u7EBF\u6BB5\u662F\u5426\u7A7F\u8FC7\u963B\u6321\u533A\uFF0C\u4E0D\u7A7F\u8FC7\uFF0C\u76F4\u63A5\u83B7\u53D6\u5750\u6807\u70B9\r\n         */\r\n        public void check(int scale){\r\n            amendmentSameVector(pathTriangles, pathVertices);",
+      "StartLine": 32,
+      "EndLine": 38
+    },
+    {
+      "Id": 24,
+      "Type": "TODO",
+      "File": "Unity\\Assets\\LockstepEngine\\PathFinding\\NavMesh\\PathFinder\\NodeBinaryHeap.cs",
+      "Line": 84,
+      "Text": "\u53EF\u4EE5\u4E0D\u7528\u5BF9nodes \u8FDB\u884C\u6E05\u96F6",
+      "Context": "            return (T) removed;\r\n        }\r\n\r\n        //TODO \u53EF\u4EE5\u4E0D\u7528\u5BF9nodes \u8FDB\u884C\u6E05\u96F6\r\n        public void Clear(){\r\n            Node[] nodes = this._nodes;\r\n            for (int i = 0, n = size; i \u003C n; i\u002B\u002B)",
+      "StartLine": 81,
+      "EndLine": 87
+    },
+    {
+      "Id": 25,
+      "Type": "TODO",
+      "File": "Unity\\Assets\\Scripts\\Logic\\EntityComponent\\Component\\CAnimator.cs",
+      "Line": 79,
+      "Text": "",
+      "Context": "        }\r\n\r\n        public void SetTrigger(string name, bool isCrossfade = false){\r\n            Play(name, isCrossfade); //TODO\r\n        }\r\n\r\n        public void Play(string name, bool isCrossfade = false){",
+      "StartLine": 76,
+      "EndLine": 82
+    },
+    {
+      "Id": 26,
+      "Type": "TODO",
+      "File": "Unity\\Assets\\Scripts\\Logic\\Framework\\Event\\EventHelper.cs",
+      "Line": 77,
+      "Text": "\u66FF\u6362\u6210\u5176\u4ED6\u66F4\u597D\u7684\u65B9\u5F0F \u907F\u514Dgc",
+      "Context": "            var itype = (int) type;\r\n            if (allListeners.TryGetValue(itype, out var tmplst)) {\r\n                IsTriggingEvent = true;\r\n                foreach (var listener in tmplst.ToArray()) { //TODO \u66FF\u6362\u6210\u5176\u4ED6\u66F4\u597D\u7684\u65B9\u5F0F \u907F\u514Dgc\r\n                    listener?.Invoke(param);\r\n                }\r\n            }",
+      "StartLine": 74,
+      "EndLine": 80
+    },
+    {
+      "Id": 27,
+      "Type": "TODO",
+      "File": "Unity\\Assets\\Scripts\\Logic\\Framework\\Networking\\RoomMsgManager.cs",
+      "Line": 76,
+      "Text": "Login",
+      "Context": "            _allMsgParsers = new ParseNetMsg[_maxMsgId];\r\n            RegisterMsgHandlers();\r\n            _handler = msgHandler;\r\n            _netUdp = _netTcp = new NetClient();//TODO Login\r\n            _netTcp.DoStart();\r\n            _netTcp.NetMsgHandler = OnNetMsg;\r\n        }",
+      "StartLine": 73,
+      "EndLine": 79
+    },
+    {
+      "Id": 28,
+      "Type": "TODO",
+      "File": "Unity\\Assets\\Scripts\\Logic\\Framework\\Networking\\RoomMsgManager.cs",
+      "Line": 163,
+      "Text": "temp code",
+      "Context": "            ResetStatus();\r\n            this.helloBody = helloBody.Hello;\r\n            ConnectUdp();\r\n            //TODO temp code\r\n            SendTcp(EMsgSC.C2L_JoinRoom,new Msg_C2L_JoinRoom() {\r\n                RoomId = 0\r\n            });",
+      "StartLine": 160,
+      "EndLine": 166
+    },
+    {
+      "Id": 29,
+      "Type": "TODO",
+      "File": "Unity\\Assets\\Scripts\\Logic\\Framework\\Networking\\RoomMsgManager.cs",
+      "Line": 195,
+      "Text": "temp code",
+      "Context": "            HasRecvGameDta = true;\r\n            GameStartInfo = msg;\r\n            _handler.OnGameStartInfo(msg);\r\n            //TODO temp code \r\n            HasConnGameTcp = true;\r\n            HasConnGameUdp = true;\r\n            CurGameState = EGameState.Loading;",
+      "StartLine": 192,
+      "EndLine": 198
+    },
+    {
+      "Id": 30,
+      "Type": "TODO",
+      "File": "Unity\\Assets\\Scripts\\Logic\\Framework\\Simulator\\World.cs",
+      "Line": 77,
+      "Text": "",
+      "Context": "            _debugService.Trace(\u0022CreatePlayer \u0022 \u002B playerCount);\r\n            //create Players \r\n            for (int i = 0; i \u003C playerCount; i\u002B\u002B) {\r\n                var PrefabId = 0; //TODO\r\n                var initPos = LVector2.zero; //TODO\r\n                var player = _gameStateService.CreateEntity\u003CPlayer\u003E(PrefabId, initPos);\r\n                player.localId = i;",
+      "StartLine": 74,
+      "EndLine": 80
+    },
+    {
+      "Id": 31,
+      "Type": "TODO",
+      "File": "Unity\\Assets\\Scripts\\Logic\\Framework\\Simulator\\World.cs",
+      "Line": 78,
+      "Text": "",
+      "Context": "            //create Players \r\n            for (int i = 0; i \u003C playerCount; i\u002B\u002B) {\r\n                var PrefabId = 0; //TODO\r\n                var initPos = LVector2.zero; //TODO\r\n                var player = _gameStateService.CreateEntity\u003CPlayer\u003E(PrefabId, initPos);\r\n                player.localId = i;\r\n            }",
+      "StartLine": 75,
+      "EndLine": 81
+    },
+    {
+      "Id": 32,
+      "Type": "TODO",
+      "File": "Unity\\Assets\\Scripts\\Logic\\Service\\Services\\GameStateService.cs",
+      "Line": 72,
+      "Text": "Cache",
+      "Context": "        }\r\n\r\n        public Spawner[] GetSpawners(){\r\n            return GetEntities\u003CSpawner\u003E().ToArray(); //TODO Cache\r\n        }\r\n\r\n        public object GetEntity(int id){",
+      "StartLine": 69,
+      "EndLine": 75
+    },
+    {
+      "Id": 33,
+      "Type": "TODO",
+      "File": "Unity\\Assets\\Scripts\\Logic\\Service\\Services\\GameStateService.cs",
+      "Line": 125,
+      "Text": "reduce the unnecessary create and destroy",
+      "Context": "            base.RollbackTo(tick);\r\n            _curGameState = _tick2State[tick];\r\n            if (_tick2Backup.TryGetValue(tick, out var backupData)) {\r\n                //.TODO reduce the unnecessary create and destroy \r\n                var reader = new Deserializer(backupData.Data);\r\n                var hash = reader.ReadInt32();\r\n                _commonStateService.Hash = hash;",
+      "StartLine": 122,
+      "EndLine": 128
+    },
+    {
+      "Id": 34,
+      "Type": "TODO",
+      "File": "Server\\Src\\LockstepEngine\\Src\\LockstepEngine\\ECS.Common\\PureServices\\PureMap2DService.cs",
+      "Line": 6,
+      "Text": "",
+      "Context": "namespace Lockstep.Game {\r\n    public class PureMap2DService :PureBaseService, IService{\r\n        public ushort Pos2TileId(LVector2Int pos, bool isCollider){\r\n            //TODO\r\n            return 1;\r\n        }\r\n",
+      "StartLine": 3,
+      "EndLine": 9
+    },
+    {
+      "Id": 35,
+      "Type": "TODO",
+      "File": "Server\\Src\\LockstepEngine\\Src\\LockstepEngine\\ECS.Common\\Services\\ResService.cs",
+      "Line": 12,
+      "Text": "",
+      "Context": "            base.DoStart();\r\n            var path = _constStateService.ClientConfigPath \u002B \u0022AssetPath.json\u0022;\r\n            var text = File.ReadAllText(path);\r\n            //TODO \r\n            var content = JsonUtil.ToObject\u003CDictionary\u003Cstring, string\u003E\u003E(text);\r\n            foreach (var pair in content) {\r\n                _id2Path[ushort.Parse(pair.Key)] = pair.Value;",
+      "StartLine": 9,
+      "EndLine": 15
+    },
+    {
+      "Id": 36,
+      "Type": "TODO",
+      "File": "Unity\\Assets\\Scripts\\Logic\\EntityComponent\\Component\\Skill\\Skill.cs",
+      "Line": 152,
+      "Text": "Ignore CollisionSystem",
+      "Context": "            }\r\n\r\n#else\r\n            //TODO Ignore CollisionSystem\r\n            if (col.radius \u003E 0) {\r\n                var colPos = entity.transform.TransformPoint(col.pos);\r\n                foreach (var e in entity.GameStateService.GetEnemies()) {",
+      "StartLine": 149,
+      "EndLine": 155
+    },
+    {
+      "Id": 37,
+      "Type": "TODO",
+      "File": "Server\\Src\\LockstepEngine\\Src\\LockstepEngine\\NetMsg.Common\\Src\\Udp\\Msg_PlayerInput.cs",
+      "Line": 51,
+      "Text": "\u5408\u5E76 \u8F93\u5165",
+      "Context": "        }\r\n\r\n        /// \u003Csummary\u003E\r\n        /// TODO     \u5408\u5E76 \u8F93\u5165\r\n        /// \u003C/summary\u003E\r\n        /// \u003Cparam name=\u0022inputb\u0022\u003E\u003C/param\u003E\r\n        public void Combine(Msg_PlayerInput inputb){ }",
+      "StartLine": 48,
+      "EndLine": 54
+    },
+    {
+      "Id": 38,
+      "Type": "TODO",
+      "File": "Server\\Src\\LockstepEngine\\Src\\LockstepEngine\\PathFinding\\NavMesh\\NavMesh\\TriangleGraph.cs",
+      "Line": 256,
+      "Text": "space partition bsp",
+      "Context": "        }\r\n\r\n        public Triangle GetTriangle(LVector3 point){\r\n            //TODO space partition bsp\r\n            Profiler.BeginSample(\u0022_GetTriangle\u0022);\r\n            var ret = _GetTriangle(point);\r\n            Profiler.EndSample();",
+      "StartLine": 253,
+      "EndLine": 259
+    },
+    {
+      "Id": 39,
+      "Type": "TODO",
+      "File": "Server\\Src\\LockstepEngine\\Src\\LockstepEngine\\PathFinding\\NavMesh\\PathFinder\\NavMeshData.cs",
+      "Line": 35,
+      "Text": "\u5C0F\u4E09\u89D2\u5F62\u5408\u5E76\u6210\u5927\u4E09\u89D2\u5F62\u6216\u591A\u8FB9\u5F62\uFF1B\u5224\u65AD\u9876\u70B9\u662F\u5426\u5728\u5BFB\u8DEF\u5C42\u4E2D\uFF0C\u5BFB\u8DEF\u5C42\u4E2D\u7684\u9876\u70B9\u4E0D\u80FD\u4F5C\u4E3A\u8DEF\u5F84\u70B9\uFF1B\u4E24\u70B9\u6240\u8FDE\u7EBF\u6BB5\u662F\u5426\u7A7F\u8FC7\u963B\u6321\u533A\uFF0C\u4E0D\u7A7F\u8FC7\uFF0C\u76F4\u63A5\u83B7\u53D6\u5750\u6807\u70B9",
+      "Context": "\r\n        /**\r\n         * \u6570\u636E\u68C0\u6D4B\uFF0C\u5BA2\u6237\u7AEF\u7684\u9876\u70B9\u5750\u6807\u548C\u4E09\u89D2\u5F62\u6570\u636E\u6709\u53EF\u80FD\u662F\u91CD\u590D\u7684\u00E7\u2202\r\n         * TODO \u5C0F\u4E09\u89D2\u5F62\u5408\u5E76\u6210\u5927\u4E09\u89D2\u5F62\u6216\u591A\u8FB9\u5F62\uFF1B\u5224\u65AD\u9876\u70B9\u662F\u5426\u5728\u5BFB\u8DEF\u5C42\u4E2D\uFF0C\u5BFB\u8DEF\u5C42\u4E2D\u7684\u9876\u70B9\u4E0D\u80FD\u4F5C\u4E3A\u8DEF\u5F84\u70B9\uFF1B\u4E24\u70B9\u6240\u8FDE\u7EBF\u6BB5\u662F\u5426\u7A7F\u8FC7\u963B\u6321\u533A\uFF0C\u4E0D\u7A7F\u8FC7\uFF0C\u76F4\u63A5\u83B7\u53D6\u5750\u6807\u70B9\r\n         */\r\n        public void check(int scale){\r\n            amendmentSameVector(pathTriangles, pathVertices);",
+      "StartLine": 32,
+      "EndLine": 38
+    },
+    {
+      "Id": 40,
+      "Type": "TODO",
+      "File": "Server\\Src\\LockstepEngine\\Src\\LockstepEngine\\PathFinding\\NavMesh\\PathFinder\\NodeBinaryHeap.cs",
+      "Line": 84,
+      "Text": "\u53EF\u4EE5\u4E0D\u7528\u5BF9nodes \u8FDB\u884C\u6E05\u96F6",
+      "Context": "            return (T) removed;\r\n        }\r\n\r\n        //TODO \u53EF\u4EE5\u4E0D\u7528\u5BF9nodes \u8FDB\u884C\u6E05\u96F6\r\n        public void Clear(){\r\n            Node[] nodes = this._nodes;\r\n            for (int i = 0, n = size; i \u003C n; i\u002B\u002B)",
+      "StartLine": 81,
+      "EndLine": 87
+    }
+  ]
+}

@@ -1,0 +1,575 @@
+{
+  "Project": "LogicalError/realtime-CSG-for-unity",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "Plugins\\Editor\\Thirdparty\\UnityFBXExporter\\FBXMeshToString.cs",
+      "Line": 182,
+      "Text": "figure out if this count matters",
+      "Context": "\r\n\r\n\t\t\tsb.AppendLine(\u0022\\tObjectType: \\\u0022Model\\\u0022 {\u0022);\r\n\t\t\tsb.AppendLine(\u0022\\t\\tCount: 1\u0022); // TODO figure out if this count matters\r\n\t\t\tsb.AppendLine(\u0022\\t\\tPropertyTemplate: \\\u0022FbxNode\\\u0022 {\u0022);\r\n\t\t\tsb.AppendLine(\u0022\\t\\t\\tProperties70:  {\u0022);\r\n\t\t\tsb.AppendLine(\u0022\\t\\t\\t\\tP: \\\u0022QuaternionInterpolate\\\u0022, \\\u0022enum\\\u0022, \\\u0022\\\u0022, \\\u0022\\\u0022,0\u0022);",
+      "StartLine": 179,
+      "EndLine": 185
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "Plugins\\Editor\\Thirdparty\\UnityFBXExporter\\FBXMeshToString.cs",
+      "Line": 262,
+      "Text": "- this must be set by the number of items being placed.",
+      "Context": "\t\t\t\r\n\t\t\t// The geometry, this is IMPORTANT\r\n\t\t\tsb.AppendLine(\u0022\\tObjectType: \\\u0022Geometry\\\u0022 {\u0022);\r\n\t\t\tsb.AppendLine(\u0022\\t\\tCount: 1\u0022); // TODO - this must be set by the number of items being placed.\r\n\t\t\tsb.AppendLine(\u0022\\t\\tPropertyTemplate: \\\u0022FbxMesh\\\u0022 {\u0022);\r\n\t\t\tsb.AppendLine(\u0022\\t\\t\\tProperties70:  {\u0022);\r\n\t\t\tsb.AppendLine(\u0022\\t\\t\\t\\tP: \\\u0022Color\\\u0022, \\\u0022ColorRGB\\\u0022, \\\u0022Color\\\u0022, \\\u0022\\\u0022,0.8,0.8,0.8\u0022);",
+      "StartLine": 259,
+      "EndLine": 265
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "Plugins\\Editor\\Thirdparty\\UnityFBXExporter\\FBXMeshToString.cs",
+      "Line": 308,
+      "Text": "- figure out if this texture number is important",
+      "Context": "\r\n\t\t\t// Explanation of how textures work\r\n\t\t\tsb.AppendLine(\u0022\\tObjectType: \\\u0022Texture\\\u0022 {\u0022);\r\n\t\t\tsb.AppendLine(\u0022\\t\\tCount: 2\u0022); // TODO - figure out if this texture number is important\r\n\t\t\tsb.AppendLine(\u0022\\t\\tPropertyTemplate: \\\u0022FbxFileTexture\\\u0022 {\u0022);\r\n\t\t\tsb.AppendLine(\u0022\\t\\t\\tProperties70:  {\u0022);\r\n\t\t\tsb.AppendLine(\u0022\\t\\t\\t\\tP: \\\u0022TextureTypeUse\\\u0022, \\\u0022enum\\\u0022, \\\u0022\\\u0022, \\\u0022\\\u0022,0\u0022);",
+      "StartLine": 305,
+      "EndLine": 311
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "Plugins\\Editor\\Thirdparty\\UnityFBXExporter\\FBXUnityMaterialGetter.cs",
+      "Line": 119,
+      "Text": "Figure out if this property can be written to the FBX file",
+      "Context": "\t\t\t\ttempObjectSb.AppendFormat(CultureInfo.InvariantCulture,\u0022\\t\\t\\tP: \\\u0022DiffuseColor\\\u0022, \\\u0022Color\\\u0022, \\\u0022\\\u0022, \\\u0022A\\\u0022,{0},{1},{2}\u0022, color.r, color.g, color.b);\r\n\t\t\t\ttempObjectSb.AppendLine();\r\n\r\n\t\t\t\t// TODO: Figure out if this property can be written to the FBX file\r\n\t//\t\t\tif(mat.HasProperty(\u0022_MetallicGlossMap\u0022))\r\n\t//\t\t\t{\r\n\t//\t\t\t\tDebug.Log(\u0022has metallic gloss map\u0022);",
+      "StartLine": 116,
+      "EndLine": 122
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "Plugins\\Editor\\Thirdparty\\UnityFBXExporter\\FBXUnityMaterialGetter.cs",
+      "Line": 148,
+      "Text": "Add option if it is a cutout",
+      "Context": "\t\t\t\t\t\tbreak;\r\n\r\n\t\t\t\t\tcase 1: // Map is a cutout\r\n\t\t\t\t\t\t//  TODO: Add option if it is a cutout\r\n\t\t\t\t\t\tbreak;\r\n\r\n\t\t\t\t\tcase 2: // Map is a fade",
+      "StartLine": 145,
+      "EndLine": 151
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "Plugins\\Editor\\Thirdparty\\UnityFBXExporter\\FBXUnityMaterialGetter.cs",
+      "Line": 181,
+      "Text": "Add these to the file based on their relation to the PBR files",
+      "Context": "\t\t\t\t\ttempObjectSb.AppendLine();\r\n\t\t\t\t}\r\n\r\n\t\t\t\t// TODO: Add these to the file based on their relation to the PBR files\r\n//\t\t\t\ttempObjectSb.AppendLine(\u0022\\t\\t\\tP: \\\u0022AmbientColor\\\u0022, \\\u0022Color\\\u0022, \\\u0022\\\u0022, \\\u0022A\\\u0022,0,0,0\u0022);\r\n//\t\t\t\ttempObjectSb.AppendLine(\u0022\\t\\t\\tP: \\\u0022ShininessExponent\\\u0022, \\\u0022Number\\\u0022, \\\u0022\\\u0022, \\\u0022A\\\u0022,6.31179285049438\u0022);\r\n//\t\t\t\ttempObjectSb.AppendLine(\u0022\\t\\t\\tP: \\\u0022Ambient\\\u0022, \\\u0022Vector3D\\\u0022, \\\u0022Vector\\\u0022, \\\u0022\\\u0022,0,0,0\u0022);",
+      "StartLine": 178,
+      "EndLine": 184
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "Plugins\\Editor\\Thirdparty\\UnityFBXExporter\\FBXUnityMaterialGetter.cs",
+      "Line": 216,
+      "Text": "FBX import currently only supports Diffuse Color and Normal Map",
+      "Context": "\t\t/// \u003Cparam name=\u0022connections\u0022\u003EThe string to connect this to the  material.\u003C/param\u003E\r\n\t\tprivate static void SerializedTextures(GameObject gameObj, string newPath, Material material, string materialName, bool copyTextures, out string objects, out string connections)\r\n\t\t{\r\n\t\t\t// TODO: FBX import currently only supports Diffuse Color and Normal Map\r\n\t\t\t// Because it is undocumented, there is no way to easily find out what other textures\r\n\t\t\t// can be attached to an FBX file so it is imported into the PBR shaders at the same time.\r\n\t\t\t// Also NOTE, Unity 5.1.2 will import FBX files with legacy shaders. This is fix done",
+      "StartLine": 213,
+      "EndLine": 219
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "Plugins\\Editor\\Thirdparty\\UnityFBXExporter\\FBXUnityMaterialGetter.cs",
+      "Line": 309,
+      "Text": "- test out different reference names to get one that doesn\u0027t load a _MainTex when importing.",
+      "Context": "\r\n\t\t\tlong textureReference = FBXExporter.GetRandomFBXId();\r\n\r\n\t\t\t// TODO - test out different reference names to get one that doesn\u0027t load a _MainTex when importing.\r\n\r\n\t\t\tobjectsSb.AppendLine(\u0022\\tTexture: \u0022 \u002B textureReference \u002B \u0022, \\\u0022Texture::\u0022 \u002B materialName \u002B \u0022\\\u0022, \\\u0022\\\u0022 {\u0022);\r\n\t\t\tobjectsSb.AppendLine(\u0022\\t\\tType: \\\u0022TextureVideoClip\\\u0022\u0022);",
+      "StartLine": 306,
+      "EndLine": 312
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "Plugins\\Editor\\Thirdparty\\UnityFBXExporter\\FBXUnityMaterialGetter.cs",
+      "Line": 328,
+      "Text": "If we don\u0027t copy the textures to a relative path, we must find a relative path to write down here",
+      "Context": "\t\t\tobjectsSb.AppendLine(\u0022\\\u0022\u0022);\r\n\t\t\t\r\n\t\t\t// Sets the relative path for the copied texture\r\n\t\t\t// TODO: If we don\u0027t copy the textures to a relative path, we must find a relative path to write down here\r\n\t\t\tif(copyTextures)\r\n\t\t\t\tobjectsSb.AppendLine(\u0022\\t\\tRelativeFilename: \\\u0022/Textures/\u0022 \u002B textureName \u002B textureExtension \u002B \u0022\\\u0022\u0022);\r\n",
+      "StartLine": 325,
+      "EndLine": 331
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "Plugins\\Editor\\Thirdparty\\UnityFBXExporter\\FBXUnityMaterialGetter.cs",
+      "Line": 332,
+      "Text": "Figure out how to get the UV translation into here",
+      "Context": "\t\t\tif(copyTextures)\r\n\t\t\t\tobjectsSb.AppendLine(\u0022\\t\\tRelativeFilename: \\\u0022/Textures/\u0022 \u002B textureName \u002B textureExtension \u002B \u0022\\\u0022\u0022);\r\n\r\n\t\t\tobjectsSb.AppendLine(\u0022\\t\\tModelUVTranslation: 0,0\u0022); // TODO: Figure out how to get the UV translation into here\r\n\t\t\tobjectsSb.AppendLine(\u0022\\t\\tModelUVScaling: 1,1\u0022); // TODO: Figure out how to get the UV scaling into here\r\n\t\t\tobjectsSb.AppendLine(\u0022\\t\\tTexture_Alpha_Source: \\\u0022None\\\u0022\u0022); // TODO: Add alpha source here if the file is a cutout.\r\n\t\t\tobjectsSb.AppendLine(\u0022\\t\\tCropping: 0,0,0,0\u0022);",
+      "StartLine": 329,
+      "EndLine": 335
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "Plugins\\Editor\\Thirdparty\\UnityFBXExporter\\FBXUnityMaterialGetter.cs",
+      "Line": 333,
+      "Text": "Figure out how to get the UV scaling into here",
+      "Context": "\t\t\t\tobjectsSb.AppendLine(\u0022\\t\\tRelativeFilename: \\\u0022/Textures/\u0022 \u002B textureName \u002B textureExtension \u002B \u0022\\\u0022\u0022);\r\n\r\n\t\t\tobjectsSb.AppendLine(\u0022\\t\\tModelUVTranslation: 0,0\u0022); // TODO: Figure out how to get the UV translation into here\r\n\t\t\tobjectsSb.AppendLine(\u0022\\t\\tModelUVScaling: 1,1\u0022); // TODO: Figure out how to get the UV scaling into here\r\n\t\t\tobjectsSb.AppendLine(\u0022\\t\\tTexture_Alpha_Source: \\\u0022None\\\u0022\u0022); // TODO: Add alpha source here if the file is a cutout.\r\n\t\t\tobjectsSb.AppendLine(\u0022\\t\\tCropping: 0,0,0,0\u0022);\r\n\t\t\tobjectsSb.AppendLine(\u0022\\t}\u0022);",
+      "StartLine": 330,
+      "EndLine": 336
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "Plugins\\Editor\\Thirdparty\\UnityFBXExporter\\FBXUnityMaterialGetter.cs",
+      "Line": 334,
+      "Text": "Add alpha source here if the file is a cutout.",
+      "Context": "\r\n\t\t\tobjectsSb.AppendLine(\u0022\\t\\tModelUVTranslation: 0,0\u0022); // TODO: Figure out how to get the UV translation into here\r\n\t\t\tobjectsSb.AppendLine(\u0022\\t\\tModelUVScaling: 1,1\u0022); // TODO: Figure out how to get the UV scaling into here\r\n\t\t\tobjectsSb.AppendLine(\u0022\\t\\tTexture_Alpha_Source: \\\u0022None\\\u0022\u0022); // TODO: Add alpha source here if the file is a cutout.\r\n\t\t\tobjectsSb.AppendLine(\u0022\\t\\tCropping: 0,0,0,0\u0022);\r\n\t\t\tobjectsSb.AppendLine(\u0022\\t}\u0022);\r\n\t\t\t",
+      "StartLine": 331,
+      "EndLine": 337
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "Plugins\\Editor\\Thirdparty\\UnityFBXExporter\\FBXUnityMeshGetter.cs",
+      "Line": 399,
+      "Text": "Add UV2 Creation here",
+      "Context": "\t\t\t\t}\r\n\r\n\t\t\t\t// -- UV 2 Creation\r\n\t\t\t\t// TODO: Add UV2 Creation here\r\n\r\n\t\t\t\t// -- Smoothing\r\n\t\t\t\t// TODO: Smoothing doesn\u0027t seem to do anything when importing. This maybe should be added. -KBH",
+      "StartLine": 396,
+      "EndLine": 402
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "Plugins\\Editor\\Thirdparty\\UnityFBXExporter\\FBXUnityMeshGetter.cs",
+      "Line": 402,
+      "Text": "Smoothing doesn\u0027t seem to do anything when importing. This maybe should be added. -KBH",
+      "Context": "\t\t\t\t// TODO: Add UV2 Creation here\r\n\r\n\t\t\t\t// -- Smoothing\r\n\t\t\t\t// TODO: Smoothing doesn\u0027t seem to do anything when importing. This maybe should be added. -KBH\r\n\r\n\t\t\t\t// ============ MATERIALS =============\r\n",
+      "StartLine": 399,
+      "EndLine": 405
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "Plugins\\Editor\\Thirdparty\\UnityFBXExporter\\FBXUnityMeshGetter.cs",
+      "Line": 438,
+      "Text": "Optimize this search pattern",
+      "Context": "\t\t\t\t\tfor(int i = 0; i \u003C numberOfSubmeshes; i\u002B\u002B)\r\n\t\t\t\t\t\tallSubmeshes.Add(mesh.GetIndices(i));\r\n\r\n\t\t\t\t\t// TODO: Optimize this search pattern\r\n\t\t\t\t\tfor(int i = 0; i \u003C triangles.Length; i \u002B= 3)\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\tfor(int subMeshIndex = 0; subMeshIndex \u003C allSubmeshes.Count; subMeshIndex\u002B\u002B)",
+      "StartLine": 435,
+      "EndLine": 441
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "Plugins\\Editor\\Thirdparty\\UnityFBXExporter\\FBXUnityMeshGetter.cs",
+      "Line": 497,
+      "Text": "Here we would add UV layer 1 for ambient occlusion UV file",
+      "Context": "\t\t\t\ttempObjectSb.AppendLine(\u0022\\t\\t\\t\\tType: \\\u0022LayerElementUV\\\u0022\u0022);\r\n\t\t\t\ttempObjectSb.AppendLine(\u0022\\t\\t\\t\\tTypedIndex: 0\u0022);\r\n\t\t\t\ttempObjectSb.AppendLine(\u0022\\t\\t\\t}\u0022);\r\n\t\t\t\t// TODO: Here we would add UV layer 1 for ambient occlusion UV file\r\n\t//\t\t\ttempObjectSb.AppendLine(\u0022\\t\\t\\tLayerElement:  {\u0022);\r\n\t//\t\t\ttempObjectSb.AppendLine(\u0022\\t\\t\\t\\tType: \\\u0022LayerElementUV\\\u0022\u0022);\r\n\t//\t\t\ttempObjectSb.AppendLine(\u0022\\t\\t\\t\\tTypedIndex: 1\u0022);",
+      "StartLine": 494,
+      "EndLine": 500
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "Plugins\\Editor\\Scripts\\Control\\Helpers\\ControlMeshUtility.cs",
+      "Line": 309,
+      "Text": "put somewhere else",
+      "Context": "            }\t\t\t\r\n        }\r\n\r\n        // TODO: put somewhere else\r\n        public static Vector3 ProjectPointLine (Vector3 point, Vector3 lineStart, Vector3 lineEnd)\r\n        {\r\n            var relativePoint\t= point - lineStart;",
+      "StartLine": 306,
+      "EndLine": 312
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "Plugins\\Editor\\Scripts\\Control\\Helpers\\ControlMeshUtility.cs",
+      "Line": 1243,
+      "Text": "there\u0027s probably a better way of doing this ..",
+      "Context": "                ArrayUtility.RemoveAt(ref shape.TexGens, t);\r\n                ArrayUtility.RemoveAt(ref shape.TexGenFlags, t);\r\n\r\n                // TODO: there\u0027s probably a better way of doing this ..\r\n                for (var p = 0; p \u003C controlMesh.Polygons.Length; p\u002B\u002B)\r\n                {\r\n                    if (controlMesh.Polygons[p].TexGenIndex \u003E t)",
+      "StartLine": 1240,
+      "EndLine": 1246
+    },
+    {
+      "Id": 19,
+      "Type": "TODO",
+      "File": "Plugins\\Editor\\Scripts\\Control\\Helpers\\ControlMeshUtility.cs",
+      "Line": 1342,
+      "Text": "make sure we don\u0027t cut the mesh on a single polygon",
+      "Context": "            }\r\n\r\n\r\n            // TODO: make sure we don\u0027t cut the mesh on a single polygon\r\n\r\n            // TODO: do not store controlMesh anymore and calculate it in the loop instead\r\n",
+      "StartLine": 1339,
+      "EndLine": 1345
+    },
+    {
+      "Id": 20,
+      "Type": "TODO",
+      "File": "Plugins\\Editor\\Scripts\\Control\\Helpers\\ControlMeshUtility.cs",
+      "Line": 1344,
+      "Text": "do not store controlMesh anymore and calculate it in the loop instead",
+      "Context": "\r\n            // TODO: make sure we don\u0027t cut the mesh on a single polygon\r\n\r\n            // TODO: do not store controlMesh anymore and calculate it in the loop instead\r\n\r\n            //float time1 = Time.realtimeSinceStartup;\r\n            var vertexDistances = new VertexSide[controlMesh.Vertices.Length];",
+      "StartLine": 1341,
+      "EndLine": 1347
+    },
+    {
+      "Id": 21,
+      "Type": "TODO",
+      "File": "Plugins\\Editor\\Scripts\\Control\\Helpers\\ControlMeshUtility.cs",
+      "Line": 1364,
+      "Text": "use polygon AABB tests",
+      "Context": "            var intersections\t\t= new PlaneTraversals[8];\r\n            for (var p = controlMesh.Polygons.Length - 1; p \u003E= 0; p--)\r\n            {\r\n                // TODO: use polygon AABB tests\r\n\r\n                var edgeIndices\t= controlMesh.Polygons[p].EdgeIndices;\r\n",
+      "StartLine": 1361,
+      "EndLine": 1367
+    },
+    {
+      "Id": 22,
+      "Type": "TODO",
+      "File": "Plugins\\Editor\\Scripts\\Control\\Helpers\\ControlMeshUtility.cs",
+      "Line": 1383,
+      "Text": "this could be optimized if this.polygons and this.edges are combined",
+      "Context": "                {\r\n                    intersection.Traversal0 = intersection.Traversal1;\r\n\r\n                    // TODO: this could be optimized if this.polygons and this.edges are combined \r\n                    //\t\t (index/edge_index would be equivalent, edge w/ vertexIndex in \u0027polygon\u0027, fewer cache misses)\r\n                    var edgeIndex1\t\t= edgeIndices[index1];\r\n                    var vertexIndex1\t= controlMesh.Edges[edgeIndex1].VertexIndex;",
+      "StartLine": 1380,
+      "EndLine": 1386
+    },
+    {
+      "Id": 23,
+      "Type": "TODO",
+      "File": "Plugins\\Editor\\Scripts\\Control\\Helpers\\ControlMeshUtility.cs",
+      "Line": 1620,
+      "Text": "find all traversal pairs and create edges between them",
+      "Context": "                    Array.Copy(intersections, 1, intersections, 0, intersectionCount);\r\n                }\r\n\r\n                // TODO: find all traversal pairs and create edges between them\r\n                int indexOut, indexIn;\r\n                if (intersections[0].Traversal0.Side.Halfspace \u003C 0)\r\n                {",
+      "StartLine": 1617,
+      "EndLine": 1623
+    },
+    {
+      "Id": 24,
+      "Type": "TODO",
+      "File": "Plugins\\Editor\\Scripts\\Control\\Helpers\\ControlMeshUtility.cs",
+      "Line": 2174,
+      "Text": "make this non-recursive",
+      "Context": "            }\r\n        }\r\n\r\n        // TODO: make this non-recursive\r\n        private static float SplitAtEdge(ControlMesh controlMesh, Shape shape, out short[] triangles, DataCache cache, short[] vertexIndices, int vertexIndicesLength)\r\n        {\r\n            if (vertexIndicesLength == 3)",
+      "StartLine": 2171,
+      "EndLine": 2177
+    },
+    {
+      "Id": 25,
+      "Type": "TODO",
+      "File": "Plugins\\Editor\\Scripts\\Control\\Helpers\\ControlMeshUtility.cs",
+      "Line": 2475,
+      "Text": "only update the \u0027polygons\u0027 that have been modified",
+      "Context": "                if (isPlanar)\r\n                    continue;\r\n\r\n                // TODO: only update the \u0027polygons\u0027 that have been modified\r\n\r\n                __dataCache.Clear();\r\n                for (var e = 0; e \u003C edgeIndices.Length; e\u002B\u002B)",
+      "StartLine": 2472,
+      "EndLine": 2478
+    },
+    {
+      "Id": 26,
+      "Type": "TODO",
+      "File": "Plugins\\Editor\\Scripts\\Control\\Helpers\\GeometryUtility.cs",
+      "Line": 704,
+      "Text": "see if we can re-use calculations across list of points",
+      "Context": "        {\r\n            Vector2 ret;\r\n\r\n            // TODO: see if we can re-use calculations across list of points\r\n\r\n            var t0 = t; // TODO: turn this into t * 0.5f?\r\n            var t1 = t0 * t;",
+      "StartLine": 701,
+      "EndLine": 707
+    },
+    {
+      "Id": 27,
+      "Type": "TODO",
+      "File": "Plugins\\Editor\\Scripts\\Control\\Helpers\\GeometryUtility.cs",
+      "Line": 706,
+      "Text": "turn this into t * 0.5f?",
+      "Context": "\r\n            // TODO: see if we can re-use calculations across list of points\r\n\r\n            var t0 = t; // TODO: turn this into t * 0.5f?\r\n            var t1 = t0 * t;\r\n            var t2 = t1 * t;\r\n",
+      "StartLine": 703,
+      "EndLine": 709
+    },
+    {
+      "Id": 28,
+      "Type": "TODO",
+      "File": "Plugins\\Editor\\Scripts\\Control\\Helpers\\GeometryUtility.cs",
+      "Line": 711,
+      "Text": "remove this?",
+      "Context": "            var t2 = t1 * t;\r\n\r\n\r\n            ret.x = 0.5f * // TODO: remove this?\r\n                    (\r\n                        (p1.x * 2.0f) \u002B // TODO: change to 1.0f?\r\n                        (-p0.x \u002B p2.x) * t0 \u002B",
+      "StartLine": 708,
+      "EndLine": 714
+    },
+    {
+      "Id": 29,
+      "Type": "TODO",
+      "File": "Plugins\\Editor\\Scripts\\Control\\Helpers\\GeometryUtility.cs",
+      "Line": 713,
+      "Text": "change to 1.0f?",
+      "Context": "\r\n            ret.x = 0.5f * // TODO: remove this?\r\n                    (\r\n                        (p1.x * 2.0f) \u002B // TODO: change to 1.0f?\r\n                        (-p0.x \u002B p2.x) * t0 \u002B\r\n                        (2.0f * p0.x - 5.0f * p1.x \u002B 4.0f * p2.x - p3.x) * t1 \u002B\r\n                        (      -p0.x \u002B 3.0f * p1.x - 3.0f * p2.x \u002B p3.x) * t2",
+      "StartLine": 710,
+      "EndLine": 716
+    },
+    {
+      "Id": 30,
+      "Type": "TODO",
+      "File": "Plugins\\Editor\\Scripts\\Control\\Helpers\\GeometryUtility.cs",
+      "Line": 719,
+      "Text": "remove this?",
+      "Context": "                        (      -p0.x \u002B 3.0f * p1.x - 3.0f * p2.x \u002B p3.x) * t2\r\n                    );\r\n\r\n            ret.y = 0.5f * // TODO: remove this?\r\n                    (\r\n                        (p1.y * 2.0f) \u002B // TODO: change to 1.0f?\r\n                        (-p0.y \u002B p2.y) * t0 \u002B",
+      "StartLine": 716,
+      "EndLine": 722
+    },
+    {
+      "Id": 31,
+      "Type": "TODO",
+      "File": "Plugins\\Editor\\Scripts\\Control\\Helpers\\GeometryUtility.cs",
+      "Line": 721,
+      "Text": "change to 1.0f?",
+      "Context": "\r\n            ret.y = 0.5f * // TODO: remove this?\r\n                    (\r\n                        (p1.y * 2.0f) \u002B // TODO: change to 1.0f?\r\n                        (-p0.y \u002B p2.y) * t0 \u002B\r\n                        (2.0f * p0.y - 5.0f * p1.y \u002B 4.0f * p2.y - p3.y) * t1 \u002B\r\n                        (      -p0.y \u002B 3.0f * p1.y - 3.0f * p2.y \u002B p3.y) * t2",
+      "StartLine": 718,
+      "EndLine": 724
+    },
+    {
+      "Id": 32,
+      "Type": "TODO",
+      "File": "Plugins\\Editor\\Scripts\\Control\\Helpers\\SurfaceUtility.cs",
+      "Line": 1018,
+      "Text": "optimize this",
+      "Context": "\r\n\r\n        #region FindUnusedSmoothingGroupIndex\r\n        // TODO: optimize this\r\n        internal static HashSet\u003Cuint\u003E GetUsedSmoothingGroupIndices()\r\n        {\r\n            var foundGroupIndices = new HashSet\u003Cuint\u003E();",
+      "StartLine": 1015,
+      "EndLine": 1021
+    },
+    {
+      "Id": 33,
+      "Type": "TODO",
+      "File": "Plugins\\Editor\\Scripts\\Control\\Helpers\\SurfaceUtility.cs",
+      "Line": 1038,
+      "Text": "optimize this",
+      "Context": "            return foundGroupIndices;\r\n        }\r\n\r\n        // TODO: optimize this\r\n        internal static uint FindUnusedSmoothingGroupIndex(HashSet\u003Cuint\u003E foundGroupIndices)\r\n        {\r\n            if (foundGroupIndices.Count == 0)",
+      "StartLine": 1035,
+      "EndLine": 1041
+    },
+    {
+      "Id": 34,
+      "Type": "TODO",
+      "File": "Plugins\\Editor\\Scripts\\Control\\Managers\\InternalCSGModelManager.Registration.cs",
+      "Line": 1328,
+      "Text": "register all brushes in list at the same time, optimize for lots of brushes at same time",
+      "Context": "\t\t\t\t\t\tcontinue;\r\n\t\t\t\t\tInternalCSGModelManager.RegisterOperation(component);\r\n\t\t\t\t}\r\n\t\t\t\t// TODO: register all brushes in list at the same time, optimize for lots of brushes at same time\r\n\t\t\t\tfor (var i = 0; i \u003C registerBrushesList.Length; i\u002B\u002B)\r\n\t\t\t\t{\r\n\t\t\t\t\tvar component = registerBrushesList[i];",
+      "StartLine": 1325,
+      "EndLine": 1331
+    },
+    {
+      "Id": 35,
+      "Type": "TODO",
+      "File": "Plugins\\Editor\\Scripts\\Control\\Managers\\MeshInstanceManager.Build.cs",
+      "Line": 54,
+      "Text": "make sure meshes are no longer marked as dynamic!",
+      "Context": "                    UpdateName(instance);\r\n#endif\r\n\r\n                    // TODO: make sure meshes are no longer marked as dynamic!\r\n\r\n                    if (!HasRuntimeMesh(instance))\r\n                    {",
+      "StartLine": 51,
+      "EndLine": 57
+    },
+    {
+      "Id": 36,
+      "Type": "TODO",
+      "File": "Plugins\\Editor\\Scripts\\Control\\Managers\\MeshInstanceManager.cs",
+      "Line": 239,
+      "Text": "should just swap with last element \u002B keep track of our own count in array and use that below",
+      "Context": "                var parentModel = models.Length == 0 ? null : models[0];\r\n\t\t\t\tif (parentModel != model)\r\n\t\t\t\t{\r\n\t\t\t\t\t// TODO: should just swap with last element \u002B keep track of our own count in array and use that below\r\n\t\t\t\t\tArrayUtility.RemoveAt(ref foundGeneratedMeshes, i);\r\n\t\t\t\t}\r\n\t\t\t}",
+      "StartLine": 236,
+      "EndLine": 242
+    },
+    {
+      "Id": 37,
+      "Type": "TODO",
+      "File": "Plugins\\Editor\\Scripts\\Control\\Managers\\MeshInstanceManager.cs",
+      "Line": 357,
+      "Text": "this causes issues where models are constantly force updated",
+      "Context": "\r\n\t\t\tEnsureOneValidGeneratedMeshesComponent(model);\r\n\r\n            //model.forceUpdate = true; // TODO: this causes issues where models are constantly force updated\r\n            return true;\r\n\t\t}\r\n",
+      "StartLine": 354,
+      "EndLine": 360
+    },
+    {
+      "Id": 38,
+      "Type": "TODO",
+      "File": "Plugins\\Editor\\Scripts\\Control\\Managers\\MeshInstanceManager.cs",
+      "Line": 1356,
+      "Text": "navmesh specific mesh",
+      "Context": "\t\t\tinstance.CachedMeshFilter   = meshFilterComponent;\r\n\t\t\tinstance.CachedMeshRenderer = meshRendererComponent;\r\n\r\n\t\t\t// TODO:\tnavmesh specific mesh\r\n\t\t\t// TODO:\toccludee/reflection probe static\r\n\t\t\t\r\n\t\t\tvar meshColliderComponent\t= instance.CachedMeshCollider;",
+      "StartLine": 1353,
+      "EndLine": 1359
+    },
+    {
+      "Id": 39,
+      "Type": "TODO",
+      "File": "Plugins\\Editor\\Scripts\\Control\\Managers\\MeshInstanceManager.cs",
+      "Line": 1357,
+      "Text": "occludee/reflection probe static",
+      "Context": "\t\t\tinstance.CachedMeshRenderer = meshRendererComponent;\r\n\r\n\t\t\t// TODO:\tnavmesh specific mesh\r\n\t\t\t// TODO:\toccludee/reflection probe static\r\n\t\t\t\r\n\t\t\tvar meshColliderComponent\t= instance.CachedMeshCollider;\r\n\t\t\tvar needMeshCollider\t\t= !AreBoundsEmpty(instance) \u0026\u0026 NeedCollider(instance.RenderSurfaceType);",
+      "StartLine": 1354,
+      "EndLine": 1360
+    },
+    {
+      "Id": 40,
+      "Type": "TODO",
+      "File": "Plugins\\Editor\\Scripts\\Control\\Managers\\MeshInstanceManager.cs",
+      "Line": 1832,
+      "Text": "make sure outlines are updated when models move",
+      "Context": "\t\t\tif (RealtimeCSG.CSGModelManager.IsInPlayMode)\r\n\t\t\t\treturn;\r\n\r\n\t\t\t// TODO: make sure outlines are updated when models move\r\n\t\t\t\r\n\t\t\tvar containerTransform = container.transform;\r\n\t\t\tif (containerTransform.localPosition\t!= MathConstants.zeroVector3 ||",
+      "StartLine": 1829,
+      "EndLine": 1835
+    },
+    {
+      "Id": 41,
+      "Type": "TODO",
+      "File": "Plugins\\Editor\\Scripts\\Data\\Hierarchy\\ParentNodeDataExtension.cs",
+      "Line": 204,
+      "Text": "figure out how to check this, yet still support prefab isolation mode",
+      "Context": "                return false;\r\n\t\t\t}\r\n#if !UNITY_2018_3_OR_NEWER\r\n\t\t\t// TODO: figure out how to check this, yet still support prefab isolation mode\r\n\t\t\tif (iterator != top.Transform)\r\n\t\t\t{\r\n\t\t\t\treturn false;",
+      "StartLine": 201,
+      "EndLine": 207
+    },
+    {
+      "Id": 42,
+      "Type": "TODO",
+      "File": "Plugins\\Editor\\Scripts\\Data\\SceneQuery\\BoundsUtilities.cs",
+      "Line": 46,
+      "Text": "how to get bounds of random selected objects??",
+      "Context": "\t\t\t\t\t\tbounds.Encapsulate(transform.TransformPoint(controlMesh.Vertices[i]));\r\n\t\t\t\t}\r\n\t\t\t}\r\n\t\t\t// TODO: how to get bounds of random selected objects??\r\n\t\t\t//foreach (var other in filteredSelection.targetOthers)\r\n\t\t\t//{\r\n\t\t\t//\tbounds.Encapsulate(...);",
+      "StartLine": 43,
+      "EndLine": 49
+    },
+    {
+      "Id": 43,
+      "Type": "TODO",
+      "File": "Plugins\\Editor\\Scripts\\Data\\Selection\\ControlMeshState.cs",
+      "Line": 28,
+      "Text": "simplify this",
+      "Context": "\t\tpublic Color[]\t\tWorldPointColors;               // render\r\n\t}\r\n\t\r\n\t// TODO: simplify this\r\n\r\n\t[Serializable]\r\n\tinternal partial class ControlMeshState",
+      "StartLine": 25,
+      "EndLine": 31
+    },
+    {
+      "Id": 44,
+      "Type": "TODO",
+      "File": "Plugins\\Editor\\Scripts\\Data\\Settings\\KeyEvent.cs",
+      "Line": 38,
+      "Text": "ability to connect \u0022keyEvent\u0022 with delegate",
+      "Context": "\t\t}\r\n\t}\r\n\r\n\t// TODO: ability to connect \u0022keyEvent\u0022 with delegate\r\n\t// TODO: ability to connect list of \u0022keyevent\u0022/\u0022delegate\u0022 combo with controlid \r\n\r\n\tinternal class KeyEvent",
+      "StartLine": 35,
+      "EndLine": 41
+    },
+    {
+      "Id": 45,
+      "Type": "TODO",
+      "File": "Plugins\\Editor\\Scripts\\Data\\Settings\\KeyEvent.cs",
+      "Line": 39,
+      "Text": "ability to connect list of \u0022keyevent\u0022/\u0022delegate\u0022 combo with controlid",
+      "Context": "\t}\r\n\r\n\t// TODO: ability to connect \u0022keyEvent\u0022 with delegate\r\n\t// TODO: ability to connect list of \u0022keyevent\u0022/\u0022delegate\u0022 combo with controlid \r\n\r\n\tinternal class KeyEvent\r\n    {",
+      "StartLine": 36,
+      "EndLine": 42
+    },
+    {
+      "Id": 46,
+      "Type": "TODO",
+      "File": "Plugins\\Editor\\Scripts\\View\\DragAndDrop\\SceneDragToolManager.cs",
+      "Line": 29,
+      "Text": "never use drag \u0026 drop code when dropping into inspector",
+      "Context": "\t\tinternal static void UpdateDragAndDrop()\r\n\t\t{\r\n\r\n\t\t\t// TODO: never use drag \u0026 drop code when dropping into inspector\r\n\t\t\t//\t\t\tinstead:\r\n\t\t\t//\t\t\tfind \u0027new\u0027 components, check if they\u0027re part of a prefab, \r\n\t\t\t//\t\t\tcheck if that prefab has a copy flag, and replace it with a copy",
+      "StartLine": 26,
+      "EndLine": 32
+    },
+    {
+      "Id": 47,
+      "Type": "TODO",
+      "File": "Plugins\\Editor\\Scripts\\View\\GUI\\EditModeGUI\\EditModeManager.cs",
+      "Line": 332,
+      "Text": "fixme",
+      "Context": "\t\t\tvar snappedPoint = point;\r\n            switch(activeSnappingMode)\r\n            {\r\n                case SnapMode.RelativeSnapping: // TODO: fixme\r\n                case SnapMode.GridSnapping:\r\n\t\t\t    {\r\n\t\t\t\t    snappedPoint = snappedPoint \u002B RealtimeCSG.CSGGrid.ForceSnapDeltaToGrid(camera, MathConstants.zeroVector3, snappedPoint);",
+      "StartLine": 329,
+      "EndLine": 335
+    },
+    {
+      "Id": 48,
+      "Type": "TODO",
+      "File": "Plugins\\Editor\\Scripts\\View\\GUI\\EditModeGUI\\EditModes\\EditMode.Common.GUI.cs",
+      "Line": 149,
+      "Text": "implement support",
+      "Context": "\r\n\t\t\t\tEditorGUI.BeginChangeCheck();\r\n\t\t\t\t{\r\n\t\t\t\t\t// TODO: implement support\r\n\t\t\t\t\tEditorGUI.showMixedValue = !state.noReceiveShadows.HasValue;\r\n\t\t\t\t\tstate.noReceiveShadows = !GUILayout.Toggle(!(state.noReceiveShadows ?? (state.noRender ?? true)), ContentReceiveShadowsSurfaces, leftStyle);\r\n\t\t\t\t\tTooltipUtility.SetToolTip(ToolTipReceiveShadowsSurfaces);",
+      "StartLine": 146,
+      "EndLine": 152
+    },
+    {
+      "Id": 49,
+      "Type": "TODO",
+      "File": "Plugins\\Editor\\Scripts\\View\\GUI\\EditModeGUI\\EditModes\\EditMode.Common.GUI.cs",
+      "Line": 158,
+      "Text": "implement support",
+      "Context": "\t\t\t\t\tSurfaceUtility.SetSurfaceTexGenFlags(selectedBrushSurfaces, TexGenFlags.NoReceiveShadows, state.noReceiveShadows.Value);\r\n\t\t\t\tEditorGUI.BeginChangeCheck();\r\n\t\t\t\t{\r\n\t\t\t\t\t// TODO: implement support\r\n\t\t\t\t\tEditorGUI.showMixedValue = !state.noCastShadows.HasValue;\r\n\t\t\t\t\tstate.noCastShadows = !GUILayout.Toggle(!(state.noCastShadows ?? true), ContentCastShadowsSurfaces, rightStyle);\r\n\t\t\t\t\tTooltipUtility.SetToolTip(ToolTipCastShadowsSurfaces);",
+      "StartLine": 155,
+      "EndLine": 161
+    },
+    {
+      "Id": 50,
+      "Type": "TODO",
+      "File": "Plugins\\Editor\\Scripts\\View\\GUI\\EditModeGUI\\EditModes\\EditMode.Common.GUI.cs",
+      "Line": 271,
+      "Text": "implement support",
+      "Context": "\t\t\t\t\tGUILayout.Label(ContentShadows, EditorStyles.miniLabel, EditModeSurfaceGUI.smallLabelWidth);\r\n\t\t\t\t\tEditorGUI.BeginChangeCheck();\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t// TODO: implement support\r\n\t\t\t\t\t\tnoReceiveShadows = !GUILayout.Toggle(!noReceiveShadows, ContentReceiveShadowsSurfaces, leftStyle);\r\n\t\t\t\t\t\tTooltipUtility.SetToolTip(ToolTipReceiveShadowsSurfaces);\r\n\t\t\t\t\t}",
+      "StartLine": 268,
+      "EndLine": 274
+    },
+    {
+      "Id": 51,
+      "Type": "TODO",
+      "File": "Plugins\\Editor\\Scripts\\View\\GUI\\EditModeGUI\\EditModes\\EditMode.Common.GUI.cs",
+      "Line": 283,
+      "Text": "implement support",
+      "Context": "\t\t\t\t\t}\r\n\t\t\t\t\tEditorGUI.BeginChangeCheck();\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t// TODO: implement support\r\n\t\t\t\t\t\tnoCastShadows = !GUILayout.Toggle(!noCastShadows, ContentCastShadowsSurfaces, rightStyle);\r\n\t\t\t\t\t\tTooltipUtility.SetToolTip(ToolTipCastShadowsSurfaces);\r\n\t\t\t\t\t}",
+      "StartLine": 280,
+      "EndLine": 286
+    },
+    {
+      "Id": 52,
+      "Type": "TODO",
+      "File": "Plugins\\Editor\\Scripts\\View\\GUI\\EditModeGUI\\EditModes\\EditMode.Place.cs",
+      "Line": 1995,
+      "Text": "",
+      "Context": "\r\n\r\n\t\t\t\t\t\t\t\t\t\t\t\t/*\r\n\t\t\t\t\t\t\t\t\t\t\t\t * TODO:\r\n\t\t\t\t\t\t\t\t\t\t\t\t * 1. determine on which polygon we\u0027re on\r\n\t\t\t\t\t\t\t\t\t\t\t\t * 2. determine which edge we\u0027re close too\r\n\t\t\t\t\t\t\t\t\t\t\t\t * 3. determine the opposite direction on the polygon",
+      "StartLine": 1992,
+      "EndLine": 1998
+    },
+    {
+      "Id": 53,
+      "Type": "TODO",
+      "File": "Plugins\\Editor\\Scripts\\View\\GUI\\EditModeGUI\\EditModes\\EditMode.Place.cs",
+      "Line": 2641,
+      "Text": "show actual current length of this axis",
+      "Context": "\t\t\t\t\t\t\t\tvar length = delta.magnitude;\r\n\t\t\t\t\t\t\t\tPaintUtility.DrawScreenText(textCenter2D,\r\n\t\t\t\t\t\t\t\t\t\u0022\u0394\u0022 \u002B Units.ToRoundedDistanceString(length));\r\n\t\t\t\t\t\t\t\t// TODO: show actual current length of this axis\r\n\t\t\t\t\t\t\t\tbreak;\r\n\t\t\t\t\t\t\t}\r\n\t\t\t\t\t\t}",
+      "StartLine": 2638,
+      "EndLine": 2644
+    },
+    {
+      "Id": 54,
+      "Type": "TODO",
+      "File": "Plugins\\Editor\\Scripts\\View\\GUI\\EditModeGUI\\EditModes\\Generators\\Generator.Box.cs",
+      "Line": 11,
+      "Text": "",
+      "Context": "\r\nnamespace RealtimeCSG\r\n{\r\n\t// TODO:\r\n\t//\tuse CSGBounds handle to resize box in edit mode (can move all sides, not just 3 points)\r\n    internal sealed class GeneratorBox : GeneratorExtrudedBase, IGenerator\r\n\t{",
+      "StartLine": 8,
+      "EndLine": 14
+    },
+    {
+      "Id": 55,
+      "Type": "TODO",
+      "File": "Plugins\\Editor\\Scripts\\View\\GUI\\EditModeGUI\\EditModes\\Generators\\Generator.Cylinder.cs",
+      "Line": 11,
+      "Text": "",
+      "Context": "\r\nnamespace RealtimeCSG\r\n{\r\n\t// TODO:\r\n\t//\tadd ability to make elliptical \u0027cylinder\u0027\r\n\tinternal sealed class GeneratorCylinder : GeneratorExtrudedBase, IGenerator\r\n\t{",
+      "StartLine": 8,
+      "EndLine": 14
+    },
+    {
+      "Id": 56,
+      "Type": "TODO",
+      "File": "Plugins\\Editor\\Scripts\\View\\GUI\\EditModeGUI\\EditModes\\Generators\\Generator.LinearStairs.cs",
+      "Line": 9,
+      "Text": "",
+      "Context": "using RealtimeCSG.Legacy;\r\nusing RealtimeCSG.Components;\r\n\r\n// TODO: \r\n//\ttest on non straight walls/floors\r\n//  optional one step less in height (so that the last step is on the wall it\u0027s put against\r\n//\tmake it possible to move steps in slope direction",
+      "StartLine": 6,
+      "EndLine": 12
+    },
+    {
+      "Id": 57,
+      "Type": "TODO",
+      "File": "Plugins\\Editor\\Scripts\\View\\GUI\\EditModeGUI\\EditModes\\Generators\\Generator.SpiralStairs.cs",
+      "Line": 25,
+      "Text": "",
+      "Context": "\r\n\r\n\r\n// TODO: \r\n//\ttest on non straight walls/floors\r\n//  optional one step less in height (so that the last step is on the wall it\u0027s put against\r\n//\tmake it possible to move steps in slope direction",
+      "StartLine": 22,
+      "EndLine": 28
+    }
+  ]
+}

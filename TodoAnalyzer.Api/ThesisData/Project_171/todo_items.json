@@ -1,0 +1,135 @@
+{
+  "Project": "fernandreu/office-ribbonx-editor",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "src\\OfficeRibbonXEditor.Common\\OfficePart.cs",
+      "Line": 173,
+      "Text": "PNG assumed)",
+      "Context": "\r\n        var imageRel = Part.GetRelationship(source);\r\n\r\n        // Find the new Uri for the icon (TODO: PNG assumed)\r\n        var originalUri = PackUriHelper.ResolvePartUri(imageRel.SourceUri, imageRel.TargetUri);\r\n        var newRelativeUri = FindFirstAvailableImageUri(Part, target, \u0022.png\u0022);\r\n        var newUri = PackUriHelper.ResolvePartUri(imageRel.SourceUri, newRelativeUri);",
+      "StartLine": 170,
+      "EndLine": 176
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "tests\\UITests\\Helpers\\AppManager.cs",
+      "Line": 74,
+      "Text": "Capture all modal windows and top-level windows",
+      "Context": "        {\r\n            Window?.TestCapture(\u0022MainWindow.png\u0022, \u0022Main Window status when the test failed\u0022);\r\n\r\n            // TODO: Capture all modal windows and top-level windows\r\n        }\r\n\r\n        while ((Window?.ModalWindows.Length ?? 0) \u003E 0)",
+      "StartLine": 71,
+      "EndLine": 77
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "tests\\UITests\\Helpers\\AppManager.cs",
+      "Line": 87,
+      "Text": "Loop might not be needed if WaitWhileBusy() is really working",
+      "Context": "\r\n        try\r\n        {\r\n            // TODO: Loop might not be needed if WaitWhileBusy() is really working\r\n            for (var attempts = 0; attempts \u003C 10 \u0026\u0026 !App.HasExited; \u002B\u002Battempts)\r\n            {\r\n                App.WaitWhileBusy();",
+      "StartLine": 84,
+      "EndLine": 90
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "tests\\UITests\\Main\\EditorTabTests.cs",
+      "Line": 151,
+      "Text": "Find a proper way of checking whether the folding / unfolding actions really did anything",
+      "Context": "            Task.Delay(50).Wait();\r\n\r\n            // Assert\r\n            // TODO: Find a proper way of checking whether the folding / unfolding actions really did anything\r\n            Assert.That(_editor.Text, Is.EqualTo(_originalCode));\r\n        }\r\n    }",
+      "StartLine": 148,
+      "EndLine": 154
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "tests\\UITests\\Main\\EditorTabTests.cs",
+      "Line": 167,
+      "Text": "Find a proper way of checking whether the folding / unfolding actions really did anything",
+      "Context": "        Task.Delay(50).Wait();\r\n\r\n        // Assert\r\n        // TODO: Find a proper way of checking whether the folding / unfolding actions really did anything\r\n        Assert.That(_editor.Text, Is.EqualTo(_originalCode));\r\n    }\r\n",
+      "StartLine": 164,
+      "EndLine": 170
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "tests\\UITests\\Main\\MainWindowTests.cs",
+      "Line": 21,
+      "Text": "Test save as command, then check if file was created as destFile",
+      "Context": "{\r\n    private readonly string _sourceFile = Path.Combine(TestContext.CurrentContext.TestDirectory, \u0022Resources/Blank.xlsx\u0022);\r\n\r\n    // TODO: Test save as command, then check if file was created as destFile\r\n    //private readonly string destFile = Path.Combine(TestContext.CurrentContext.TestDirectory, \u0022Output/BlankSaved.xlsx\u0022);\r\n\r\n    // The initialization is actually not needed because it is again done in SetUp, but it is a clean way of",
+      "StartLine": 18,
+      "EndLine": 24
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "src\\OfficeRibbonXEditor\\Helpers\\Xml\\XmlErrorResults.cs",
+      "Line": 35,
+      "Text": "Find a more robust way to achieve the same effect",
+      "Context": "            // - The line gets selected before the panel is shown\r\n            // - When shown, the panel hides the line\r\n            // To prevent this from happening, we introduce a small delay to give the editor time to show the panel\r\n            // TODO: Find a more robust way to achieve the same effect\r\n\r\n            Task.Delay(100).ContinueWith(t =\u003E Application.Current.Dispatcher?.Invoke(() =\u003E GoToPosition(1, editor, resultsPanel)), TaskScheduler.Current);\r\n        }",
+      "StartLine": 32,
+      "EndLine": 38
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "src\\OfficeRibbonXEditor\\ViewModels\\Documents\\OfficePartViewModel.cs",
+      "Line": 29,
+      "Text": "That\u0027s probably not the only one possible",
+      "Context": "    public override string Name =\u003E Part?.Name ?? string.Empty;\r\n\r\n#pragma warning disable CA1822 // ImageSource does not access instance data and can be made static (but is needed for WPF, in case there are different images one day)\r\n    public string ImageSource =\u003E \u0022/Resources/Images/xml.png\u0022;  // TODO: That\u0027s probably not the only one possible\r\n#pragma warning restore CA1822\r\n\r\n    public void InsertIcon(string filePath, string? id = null, Func\u003Cstring?, string?, bool\u003E? alreadyExistingAction = null)",
+      "StartLine": 26,
+      "EndLine": 32
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "src\\OfficeRibbonXEditor\\ViewModels\\Documents\\OfficePartViewModel.cs",
+      "Line": 107,
+      "Text": "This might not coincide with the original file format",
+      "Context": "        foreach (var icon in children.OfType\u003CIconViewModel\u003E())\r\n        {\r\n            // Save it to a temporary path file\r\n            // TODO: This might not coincide with the original file format\r\n            // The other, most common alternative is using .ico files; however, there is no\r\n            // standard IconBitmapEncoder available\r\n            var encoder = new PngBitmapEncoder();",
+      "StartLine": 104,
+      "EndLine": 110
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "src\\OfficeRibbonXEditor\\ViewModels\\Documents\\OfficePartViewModel.cs",
+      "Line": 146,
+      "Text": "Should this throw?",
+      "Context": "        var docModel = Parent as OfficeDocumentViewModel;\r\n        if (docModel?.Document == null)\r\n        {\r\n            // TODO: Should this throw?\r\n            return;\r\n        }\r\n",
+      "StartLine": 143,
+      "EndLine": 149
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "src\\OfficeRibbonXEditor\\ViewModels\\Windows\\MainWindowViewModel.cs",
+      "Line": 979,
+      "Text": "This command should be clearer with its target",
+      "Context": "    private void InsertXmlSample(XmlSampleViewModel sample)\r\n    {\r\n\r\n        // TODO: This command should be clearer with its target\r\n        // Right now, it is the selected item, but users might find it more intuitive to insert the sample in\r\n        // the already opened tab. To fix this, the easiest thing to do would be to have a separate command for\r\n        // each (i.e. a context menu action for the tree view and a menu action for the editor)",
+      "StartLine": 976,
+      "EndLine": 982
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "src\\OfficeRibbonXEditor\\ViewModels\\Windows\\MainWindowViewModel.cs",
+      "Line": 1098,
+      "Text": "Check whether any text is selected, and generate callbacks only for that text",
+      "Context": "    [RelayCommand]\r\n    public void GenerateCallbacks()\r\n    {\r\n        // TODO: Check whether any text is selected, and generate callbacks only for that text\r\n        if (SelectedTab == null)\r\n        {\r\n            return;",
+      "StartLine": 1095,
+      "EndLine": 1101
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "src\\OfficeRibbonXEditor\\ViewModels\\Windows\\MainWindowViewModel.cs",
+      "Line": 1185,
+      "Text": "Use a StringBuilder",
+      "Context": "            return;\r\n        }\r\n\r\n        // TODO: Use a StringBuilder\r\n        var lines = data.Text[start..end].Split(new[] { newLine }, StringSplitOptions.None);\r\n        for (var i = 0; i \u003C lines.Length; \u002B\u002Bi)\r\n        {",
+      "StartLine": 1182,
+      "EndLine": 1188
+    }
+  ]
+}

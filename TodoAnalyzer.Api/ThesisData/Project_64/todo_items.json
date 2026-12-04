@@ -1,0 +1,105 @@
+{
+  "Project": "flibitijibibo/RogueLegacy1",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "RogueCastle\\src\\Game.cs",
+      "Line": 167,
+      "Text": "Add your initialization logic here.",
+      "Context": "        /// \u003C/summary\u003E\r\n        protected override void Initialize()\r\n        {\r\n            // TODO: Add your initialization logic here.\r\n            Tween.Initialize(7000);\r\n            InputManager.Initialize();\r\n            InputManager.InitializeDXManager(this.Services, this.Window);",
+      "StartLine": 164,
+      "EndLine": 170
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "RogueCastle\\src\\Game.cs",
+      "Line": 624,
+      "Text": "Unload any non ContentManager content here",
+      "Context": "        /// \u003C/summary\u003E\r\n        protected override void UnloadContent()\r\n        {\r\n            // TODO: Unload any non ContentManager content here\r\n        }\r\n\r\n        WeakReference gcTracker = new WeakReference(new object());",
+      "StartLine": 621,
+      "EndLine": 627
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "RogueCastle\\src\\LevelBuilder2.cs",
+      "Line": 2454,
+      "Text": ", empty for now",
+      "Context": "\r\n        public static void RefreshTextObjs()\r\n        {\r\n            // TODO, empty for now\r\n            //if (m_tutorialRoom != null) m_tutorialRoom.RefrestTextObjs();\r\n        }\r\n    }",
+      "StartLine": 2451,
+      "EndLine": 2457
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "DS2DEngine\\src\\GameObjs\\GameObj.cs",
+      "Line": 14,
+      "Text": "Separate IDrawableObj from GameObj.",
+      "Context": "\r\nnamespace DS2DEngine\r\n{\r\n    //TODO: Separate IDrawableObj from GameObj.\r\n    public abstract class GameObj : ITriggerableObj, IDrawableObj, IDisposableObj, ICloneable, IClickableObj\r\n    {\r\n        private Vector2 _position  = Vector2.Zero;",
+      "StartLine": 11,
+      "EndLine": 17
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "RogueCastle\\src\\Game Objects\\CharacterObj.cs",
+      "Line": 13,
+      "Text": "Clone().",
+      "Context": "{\r\n    public abstract class CharacterObj : PhysicsObjContainer, IStateObj, IKillableObj\r\n    {\r\n        //TODO: Clone().\r\n\r\n        public string LocStringID { get; set; }\r\n",
+      "StartLine": 10,
+      "EndLine": 16
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "RogueCastle\\src\\Game Objects\\EnemyHUDObj.cs",
+      "Line": 57,
+      "Text": ", adjust limit for different languages and fonts?",
+      "Context": "            else\r\n            {\r\n                m_enemyNameText.Text = LocaleBuilder.getString(enemyNameID, m_enemyNameText);\r\n                // TODO, adjust limit for different languages and fonts?\r\n                if (m_enemyNameText.Text.Length \u003E 17)\r\n                    m_enemyNameText.Text = m_enemyNameText.Text.Substring(0, 14) \u002B \u0022...\u0022;\r\n            }",
+      "StartLine": 54,
+      "EndLine": 60
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "RogueCastle\\src\\Game Objects\\EnemyHUDObj.cs",
+      "Line": 131,
+      "Text": ", adjust limit for different languages and fonts?",
+      "Context": "\r\n        public void RefreshTextObjs()\r\n        {\r\n            // TODO, adjust limit for different languages and fonts?\r\n            if (m_enemyNameText.Text.Length \u003E 17)\r\n                m_enemyNameText.Text = m_enemyNameText.Text.Substring(0, 14) \u002B \u0022..\u0022;\r\n        }",
+      "StartLine": 128,
+      "EndLine": 134
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "RogueCastle\\src\\Game Objects\\FairyChestObj.cs",
+      "Line": 174,
+      "Text": "does this need to be refreshed on language change?",
+      "Context": "                    m_timerText.Text = ((int)Timer \u002B 1).ToString();\r\n                    m_timerText.Draw(camera);\r\n\r\n                    // TODO: does this need to be refreshed on language change?\r\n                    m_player.AttachedLevel.UpdateObjectiveProgress(\r\n                        (LocaleBuilder.getResourceString(DialogueManager.GetText(\u0022Chest_Locked \u0022 \u002B this.ConditionType).Dialogue[0]) \u002B (int)(Timer \u002B 1)).ToString()\r\n                        );",
+      "StartLine": 171,
+      "EndLine": 177
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "DS2DEngine\\src\\Triggers\\Actions\\MoveObjTriggerAction.cs",
+      "Line": 10,
+      "Text": "Change to TweenTriggerAction",
+      "Context": "\r\nnamespace DS2DEngine\r\n{\r\n    //TODO:  Change to TweenTriggerAction\r\n    public class MoveObjTriggerAction : TriggerAction\r\n    {\r\n        private GameObj m_objToMove;",
+      "StartLine": 7,
+      "EndLine": 13
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "RogueCastle\\src\\Game Objects\\RoomObjs\\Challenge Boss Rooms\\ChallengeBossRoomObj.cs",
+      "Line": 216,
+      "Text": "localize bossTitle1 (player\u0027s name)",
+      "Context": "            base.OnExit();\r\n        }\r\n\r\n        // TODO: localize bossTitle1 (player\u0027s name)\r\n        public void DisplayBossTitle(string bossTitle1, string bossTitle2LocID, string endHandler)\r\n        {\r\n            SoundManager.PlaySound(\u0022Boss_Title\u0022);",
+      "StartLine": 213,
+      "EndLine": 219
+    }
+  ]
+}

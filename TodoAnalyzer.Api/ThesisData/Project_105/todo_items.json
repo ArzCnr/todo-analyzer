@@ -1,0 +1,185 @@
+{
+  "Project": "pdevito3/craftsman",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "Craftsman\\Builders\\DbContextBuilder.cs",
+      "Line": 246,
+      "Text": "test for class and another for anything else",
+      "Context": "            throw new FileNotFoundException($\u0022The \u0060{classPath.FullClassPath}\u0060 file could not be found.\u0022);\r\n        InstallDbProviderNugetPackages(dbProvider, srcDirectory);\r\n\r\n        //TODO test for class and another for anything else\r\n        var namingConvention = namingConventionEnum == NamingConventionEnum.Class\r\n            ? \u0022\u0022\r\n            : @$\u0022",
+      "StartLine": 243,
+      "EndLine": 249
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "Craftsman\\Builders\\DbContextModifier.cs",
+      "Line": 55,
+      "Text": "add test. assumes that this using exists and that the builder above adds a new line after the usings",
+      "Context": "                        newText \u002B= @$\u0022{Environment.NewLine}{GetDbSetText(entities)}\u0022;\r\n                    }\r\n\r\n                    // TODO add test. assumes that this using exists and that the builder above adds a new line after the usings\r\n                    if (line.Contains(\u0022using Microsoft.EntityFrameworkCore;\u0022))\r\n                    {\r\n                        newText = $\u0022{entitiesUsings}{line}\u0022;",
+      "StartLine": 52,
+      "EndLine": 58
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "Craftsman\\Builders\\DbMigrationsHostedServiceBuilder.cs",
+      "Line": 31,
+      "Text": "update to a built in method on DbProvider",
+      "Context": "        }\r\n        private string GetFileText(string classNamespace, DbProvider dbProvider)\r\n        {\r\n            // TODO update to a built in method on DbProvider\r\n            var usingStatement = dbProvider == DbProvider.Postgres ? $@\u0022\r\nusing Npgsql;\r\nusing Medallion.Threading.Postgres;\u0022 : @\u0022",
+      "StartLine": 28,
+      "EndLine": 34
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "Craftsman\\Commands\\AddEntityCommand.cs",
+      "Line": 37,
+      "Text": "make injectable",
+      "Context": "        scaffoldingDirectoryStore.SetBoundedContextDirectoryAndProject(projectName);\r\n        utilities.IsBoundedContextDirectoryGuard();\r\n\r\n        // TODO make injectable\r\n        fileParsingHelper.RunInitialTemplateParsingGuards(settings.Filepath);\r\n        var template = fileParsingHelper.GetTemplateFromFile\u003CAddEntityTemplate\u003E(settings.Filepath);\r\n        consoleWriter.WriteLogMessage($\u0022Your template file was parsed successfully\u0022);",
+      "StartLine": 34,
+      "EndLine": 40
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "Craftsman\\Commands\\AddProducerCommand.cs",
+      "Line": 46,
+      "Text": "make injectable",
+      "Context": "        scaffoldingDirectoryStore.SetBoundedContextDirectoryAndProject(projectName);\r\n        utilities.IsBoundedContextDirectoryGuard();\r\n\r\n        // TODO make injectable\r\n        fileParsingHelper.RunInitialTemplateParsingGuards(settings.Filepath);\r\n        var template = fileParsingHelper.GetTemplateFromFile\u003CProducerTemplate\u003E(settings.Filepath);\r\n        consoleWriter.WriteLogMessage($\u0022Your template file was parsed successfully\u0022);",
+      "StartLine": 43,
+      "EndLine": 49
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "Craftsman\\Commands\\NewDomainCommand.cs",
+      "Line": 35,
+      "Text": "make injectable",
+      "Context": "    {\r\n        var rootDir = utilities.GetRootDir();\r\n\r\n        // TODO make injectable\r\n        fileParsingHelper.RunInitialTemplateParsingGuards(settings.Filepath);\r\n        var domainProject = fileParsingHelper.GetTemplateFromFile\u003CDomainProject\u003E(settings.Filepath);\r\n        consoleWriter.WriteLogMessage($\u0022Your template file was parsed successfully\u0022);",
+      "StartLine": 32,
+      "EndLine": 38
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "Craftsman\\Domain\\EntityProperty.cs",
+      "Line": 96,
+      "Text": "temp",
+      "Context": "        if (IsSmartEnum())\r\n            return ValueObjectPropertyType.Smart(ValueObjectName);\r\n        \r\n        // TODO temp\r\n        if(AsValueObject == \u0022Simple\u0022)\r\n            return ValueObjectPropertyType.Simple(ValueObjectName);\r\n        ",
+      "StartLine": 93,
+      "EndLine": 99
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "Craftsman\\Domain\\RemoteEndpoint.cs",
+      "Line": 14,
+      "Text": "potentially add RequireAccessToken types",
+      "Context": "    /// The path that the local path is forwarded to (e.g. \u0060https://localhost:5375/api/recipes\u0060)\r\n    /// \u003C/summary\u003E\r\n    public string ApiAddress { get; set; }\r\n    //TODO potentially add RequireAccessToken types\r\n}",
+      "StartLine": 11,
+      "EndLine": 15
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "Craftsman\\Helpers\\FileParsingHelper.cs",
+      "Line": 107,
+      "Text": "add link to docs for examples",
+      "Context": "\r\n        if (!IsJsonOrYaml(filePath))\r\n        {\r\n            //TODO: add link to docs for examples\r\n            throw new InvalidFileTypeException();\r\n        }\r\n",
+      "StartLine": 104,
+      "EndLine": 110
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "Craftsman\\Services\\EntityScaffoldingService.cs",
+      "Line": 50,
+      "Text": "refactor to factory?",
+      "Context": "            if (entity.Features.Count \u003E 0)\r\n                mediator.Send(new ControllerBuilder.ControllerBuilderCommand(entity.Plural, projectBaseName, isProtected));\r\n\r\n            // TODO refactor to factory?\r\n            foreach (var feature in entity.Features)\r\n                AddFeatureToProject(solutionDirectory, srcDirectory, testDirectory, projectBaseName, dbContextName, addSwaggerComments, feature, entity, useSoftDelete);\r\n",
+      "StartLine": 47,
+      "EndLine": 53
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "Craftsman\\Services\\EntityScaffoldingService.cs",
+      "Line": 249,
+      "Text": "refactor to factory?",
+      "Context": "        if (entity.Features.Count \u003E 0)\r\n            mediator.Send(new ControllerBuilder.ControllerBuilderCommand(entity.Plural, projectBaseName, true));\r\n\r\n        // TODO refactor to factory?\r\n        foreach (var feature in entity.Features)\r\n        {\r\n            AddFeatureToProject(solutionDirectory, srcDirectory, testDirectory, projectBaseName, dbContextName, addSwaggerComments, feature, entity, useSoftDelete);",
+      "StartLine": 246,
+      "EndLine": 252
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "Craftsman\\Services\\EntityScaffoldingService.cs",
+      "Line": 303,
+      "Text": "custom dto for roles",
+      "Context": "        mediator.Send(new EntityBuilder.CreateUserEntityCommand(userEntity));\r\n        mediator.Send(new EntityBuilder.CreateUserRoleEntityCommand());\r\n        \r\n        // TODO custom dto for roles\r\n        mediator.Send(new DtoBuilder.CreateDtosCommand(userEntity));\r\n        \r\n        mediator.Send(new EntityModelBuilder.EntityModelBuilderCommand(userEntity));",
+      "StartLine": 300,
+      "EndLine": 306
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "Craftsman\\Services\\EntityScaffoldingService.cs",
+      "Line": 452,
+      "Text": "ad hoc feature endpoint",
+      "Context": "        if (feature.Type == FeatureType.AdHoc.Name)\r\n        {\r\n            mediator.Send(new EmptyFeatureBuilder.Command(dbContextName, feature)).GetAwaiter().GetResult();\r\n            // TODO ad hoc feature endpoint\r\n            // TODO empty failing test to promote test writing?\r\n        }\r\n",
+      "StartLine": 449,
+      "EndLine": 455
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "Craftsman\\Services\\EntityScaffoldingService.cs",
+      "Line": 453,
+      "Text": "empty failing test to promote test writing?",
+      "Context": "        {\r\n            mediator.Send(new EmptyFeatureBuilder.Command(dbContextName, feature)).GetAwaiter().GetResult();\r\n            // TODO ad hoc feature endpoint\r\n            // TODO empty failing test to promote test writing?\r\n        }\r\n\r\n        if (feature.Type == FeatureType.Job.Name)",
+      "StartLine": 450,
+      "EndLine": 456
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "Craftsman\\Builders\\Docker\\DockerComposeBuilders.cs",
+      "Line": 53,
+      "Text": "change back to \u0060.data\u0060 and use a regular compose that can do apis, bffs, auth server as well",
+      "Context": "        services \u002B= $@\u0022\r\n  {dockerConfig.DbHostName}:{dbService}\u0022;\r\n\r\n        // TODO change back to \u0060.data\u0060 and use a regular compose that can do apis, bffs, auth server as well\r\n        // var classPath = ClassPathHelper.SolutionClassPath(solutionDirectory, $\u0022docker-compose.data.yaml\u0022);\r\n        var classPath = ClassPathHelper.SolutionClassPath(solutionDirectory, $\u0022docker-compose.yaml\u0022);\r\n",
+      "StartLine": 50,
+      "EndLine": 56
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "Craftsman\\Builders\\Docker\\DockerComposeBuilders.cs",
+      "Line": 155,
+      "Text": "add props to make this configurable",
+      "Context": "        _fileSystem.File.Move(tempPath, classPath.FullClassPath);\r\n    }\r\n\r\n    // TODO add props to make this configurable\r\n    public void AddRmqToDockerCompose(string solutionDirectory, BrokerSettings brokerSettings)\r\n    {\r\n        var services = $@\u0022",
+      "StartLine": 152,
+      "EndLine": 158
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "Craftsman\\Builders\\Docker\\DockerComposeBuilders.cs",
+      "Line": 252,
+      "Text": "RMQ_PORT: {dockerConfig.RmqPort}",
+      "Context": "\r\n    public void AddBoundaryToDockerCompose(string solutionDirectory, DockerConfig dockerConfig, string clientId, string clientSecret, string audience)\r\n    {\r\n        //TODO RMQ_PORT: {dockerConfig.RmqPort}\r\n        var services = \u0022\u0022;\r\n        var volumes = GetDbVolumeAndServiceTextForCompose(dockerConfig, out var dbService);\r\n",
+      "StartLine": 249,
+      "EndLine": 255
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "Craftsman\\Builders\\Endpoints\\ControllerBuilder.cs",
+      "Line": 26,
+      "Text": "create an attribute factory that can order them how i want and work more dynamically",
+      "Context": "\r\n    public static string GetControllerFileText(string classNamespace, string entityPlural, string srcDirectory, string projectBaseName, bool usesJwtAuth)\r\n    {\r\n        // TODO create an attribute factory that can order them how i want and work more dynamically\r\n\r\n        var endpointBase = FileNames.EndpointBaseGenerator(entityPlural);\r\n",
+      "StartLine": 23,
+      "EndLine": 29
+    }
+  ]
+}

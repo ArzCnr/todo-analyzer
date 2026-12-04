@@ -1,0 +1,105 @@
+{
+  "Project": "JiepengTan/LockstepEngine",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "Engine.LockstepEngine\\Src\\Collision2D\\ColliderPrefab.cs",
+      "Line": 18,
+      "Text": "",
+      "Context": "        public CTransform2D transform =\u003E parts[0].transform;\r\n\r\n        public LRect GetBounds(){\r\n            //TODO\r\n            var col = collider;\r\n            var tran = transform;\r\n            var type = (EShape2D) col.TypeId;",
+      "StartLine": 15,
+      "EndLine": 21
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "Engine.LockstepEngine\\Src\\Collision2D\\CollisionSystem.cs",
+      "Line": 44,
+      "Text": "read from file",
+      "Context": "            LayerCount = allTypes.Length;\r\n            this.InterestingMasks = interestingMasks;\r\n            this.AllTypes = allTypes;\r\n            //init _collisionMask//TODO read from file\r\n            for (int i = 0; i \u003C _collisionMask.Length; i\u002B\u002B) {\r\n                _collisionMask[i] = (uint) (~(1 \u003C\u003C i));\r\n            }",
+      "StartLine": 41,
+      "EndLine": 47
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "Engine.LockstepEngine\\Src\\Collision2D\\CRigidbody.cs",
+      "Line": 110,
+      "Text": "check with scene",
+      "Context": "        }\r\n\r\n        private bool TestOnFloor(LVector3 pos, ref LFloat y){\r\n            var onFloor = pos.y \u003C= 0; //TODO check with scene\r\n            if (onFloor) {\r\n                y = LFloat.zero;\r\n            }",
+      "StartLine": 107,
+      "EndLine": 113
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "Engine.LockstepEngine\\Src\\Collision2D\\CRigidbody.cs",
+      "Line": 119,
+      "Text": "check with scene",
+      "Context": "        }\r\n\r\n        private bool TestOnFloor(LVector3 pos){\r\n            var onFloor = pos.y \u003C= 0; //TODO check with scene\r\n            return onFloor;\r\n        }\r\n",
+      "StartLine": 116,
+      "EndLine": 122
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "Engine.LockstepEngine\\Src\\Collision2D\\CRigidbody.cs",
+      "Line": 124,
+      "Text": "check with scene",
+      "Context": "        }\r\n\r\n        private bool TestOnWall(ref LVector3 pos){\r\n            return false; //TODO check with scene\r\n        }\r\n    }\r\n}",
+      "StartLine": 121,
+      "EndLine": 127
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "Engine.LockstepEngine\\Src\\Collision2D\\Utils.cs",
+      "Line": 36,
+      "Text": "",
+      "Context": "\r\n    public  static unsafe partial class Utils {\r\n      \r\n        //TODO\r\n        public static bool TestPolygonPolygon(LVector2* _points, int vertexCount, LVector2* _points2, int vertexCount2){\r\n            return false;\r\n        }",
+      "StartLine": 33,
+      "EndLine": 39
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "Engine.LockstepEngine\\Src\\NetMsg.Common\\Src\\Udp\\Msg_PlayerInput.cs",
+      "Line": 53,
+      "Text": "\u5408\u5E76 \u8F93\u5165",
+      "Context": "        }\r\n\r\n        /// \u003Csummary\u003E\r\n        /// TODO     \u5408\u5E76 \u8F93\u5165\r\n        /// \u003C/summary\u003E\r\n        /// \u003Cparam name=\u0022inputb\u0022\u003E\u003C/param\u003E\r\n        public void Combine(Msg_PlayerInput inputb){ }",
+      "StartLine": 50,
+      "EndLine": 56
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "Engine.LockstepEngine\\Src\\PathFinding\\NavMesh\\NavMesh\\TriangleGraph.cs",
+      "Line": 258,
+      "Text": "space partition bsp",
+      "Context": "        }\r\n\r\n        public Triangle GetTriangle(LVector3 point){\r\n            //TODO space partition bsp\r\n            Profiler.BeginSample(\u0022_GetTriangle\u0022);\r\n            var ret = _GetTriangle(point);\r\n            Profiler.EndSample();",
+      "StartLine": 255,
+      "EndLine": 261
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "Engine.LockstepEngine\\Src\\PathFinding\\NavMesh\\PathFinder\\NavMeshData.cs",
+      "Line": 37,
+      "Text": "\u5C0F\u4E09\u89D2\u5F62\u5408\u5E76\u6210\u5927\u4E09\u89D2\u5F62\u6216\u591A\u8FB9\u5F62\uFF1B\u5224\u65AD\u9876\u70B9\u662F\u5426\u5728\u5BFB\u8DEF\u5C42\u4E2D\uFF0C\u5BFB\u8DEF\u5C42\u4E2D\u7684\u9876\u70B9\u4E0D\u80FD\u4F5C\u4E3A\u8DEF\u5F84\u70B9\uFF1B\u4E24\u70B9\u6240\u8FDE\u7EBF\u6BB5\u662F\u5426\u7A7F\u8FC7\u963B\u6321\u533A\uFF0C\u4E0D\u7A7F\u8FC7\uFF0C\u76F4\u63A5\u83B7\u53D6\u5750\u6807\u70B9",
+      "Context": "\r\n        /**\r\n         * \u6570\u636E\u68C0\u6D4B\uFF0C\u5BA2\u6237\u7AEF\u7684\u9876\u70B9\u5750\u6807\u548C\u4E09\u89D2\u5F62\u6570\u636E\u6709\u53EF\u80FD\u662F\u91CD\u590D\u7684\u00E7\u2202\r\n         * TODO \u5C0F\u4E09\u89D2\u5F62\u5408\u5E76\u6210\u5927\u4E09\u89D2\u5F62\u6216\u591A\u8FB9\u5F62\uFF1B\u5224\u65AD\u9876\u70B9\u662F\u5426\u5728\u5BFB\u8DEF\u5C42\u4E2D\uFF0C\u5BFB\u8DEF\u5C42\u4E2D\u7684\u9876\u70B9\u4E0D\u80FD\u4F5C\u4E3A\u8DEF\u5F84\u70B9\uFF1B\u4E24\u70B9\u6240\u8FDE\u7EBF\u6BB5\u662F\u5426\u7A7F\u8FC7\u963B\u6321\u533A\uFF0C\u4E0D\u7A7F\u8FC7\uFF0C\u76F4\u63A5\u83B7\u53D6\u5750\u6807\u70B9\r\n         */\r\n        public void check(int scale){\r\n            amendmentSameVector(pathTriangles, pathVertices);",
+      "StartLine": 34,
+      "EndLine": 40
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "Engine.LockstepEngine\\Src\\PathFinding\\NavMesh\\PathFinder\\NodeBinaryHeap.cs",
+      "Line": 86,
+      "Text": "\u53EF\u4EE5\u4E0D\u7528\u5BF9nodes \u8FDB\u884C\u6E05\u96F6",
+      "Context": "            return (T) removed;\r\n        }\r\n\r\n        //TODO \u53EF\u4EE5\u4E0D\u7528\u5BF9nodes \u8FDB\u884C\u6E05\u96F6\r\n        public void Clear(){\r\n            Node[] nodes = this._nodes;\r\n            for (int i = 0, n = size; i \u003C n; i\u002B\u002B)",
+      "StartLine": 83,
+      "EndLine": 89
+    }
+  ]
+}

@@ -1,0 +1,345 @@
+{
+  "Project": "xebecnan/UniLua",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "FIXME",
+      "File": "Assets\\UniLua\\Coder.cs",
+      "Line": 857,
+      "Text": "",
+      "Context": "\t\t\tt.Ind.T = t.Info;\r\n\t\t\tt.Ind.Idx = Exp2RK( fs, k );\r\n\t\t\tt.Ind.Vt = (t.Kind == ExpKind.VUPVAL) ? ExpKind.VUPVAL\r\n\t\t\t\t\t\t\t\t\t\t\t\t  : ExpKind.VLOCAL; // FIXME\r\n\t\t\tt.Kind = ExpKind.VINDEXED;\r\n\t\t}\r\n",
+      "StartLine": 854,
+      "EndLine": 860
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "Assets\\UniLua\\Do.cs",
+      "Line": 183,
+      "Text": "hook",
+      "Context": "\r\n\t\tprivate int D_PosCall( int firstResultIndex )\r\n\t\t{\r\n\t\t\t// TODO: hook\r\n\t\t\t// be careful: CI may be changed after hook\r\n\r\n\t\t\tint resIndex = CI.FuncIndex;",
+      "StartLine": 180,
+      "EndLine": 186
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "Assets\\UniLua\\Do.cs",
+      "Line": 290,
+      "Text": "FOR DEBUGGING",
+      "Context": "\t\t{\r\n\t\t\tif(StackLast - Top.Index \u003C= n)\r\n\t\t\t\tD_GrowStack(n);\r\n\t\t\t// TODO: FOR DEBUGGING\r\n\t\t\t// else\r\n\t\t\t// \tCondMoveStack();\r\n\t\t}",
+      "StartLine": 287,
+      "EndLine": 293
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "Assets\\UniLua\\LLex.cs",
+      "Line": 581,
+      "Text": "",
+      "Context": "\r\n\t\tprivate void _LexError( string info, string msg, int tokenType )\r\n\t\t{\r\n\t\t\t// TODO\r\n\t\t\t_Error( msg \u002B \u0022:\u0022 \u002B info );\r\n\t\t}\r\n",
+      "StartLine": 578,
+      "EndLine": 584
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "Assets\\UniLua\\LLex.cs",
+      "Line": 587,
+      "Text": "",
+      "Context": "\r\n\t\tpublic void SyntaxError( string msg )\r\n\t\t{\r\n\t\t\t// TODO\r\n\t\t\t_Error( msg );\r\n\t\t}\r\n",
+      "StartLine": 584,
+      "EndLine": 590
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "Assets\\UniLua\\LuaAuxLib.cs",
+      "Line": 511,
+      "Text": "L_CallMeta",
+      "Context": "\t\t\r\n\t\tpublic string L_ToString( int index )\r\n\t\t{\r\n\t\t\tif( !L_CallMeta( index, \u0022__tostring\u0022 ) ) // no metafield? // TODO L_CallMeta\r\n\t\t\t{\r\n\t\t\t\tswitch( API.Type(index) )\r\n\t\t\t\t{",
+      "StartLine": 508,
+      "EndLine": 514
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "Assets\\UniLua\\LuaAuxLib.cs",
+      "Line": 628,
+      "Text": "Check Version",
+      "Context": "\r\n\t\tpublic void L_SetFuncs( NameFuncPair[] define, int nup )\r\n\t\t{\r\n\t\t\t// TODO: Check Version\r\n\t\t\tL_CheckStack(nup, \u0022too many upvalues\u0022);\r\n\t\t\tfor( var j=0; j\u003Cdefine.Length; \u002B\u002Bj )\r\n\t\t\t{",
+      "StartLine": 625,
+      "EndLine": 631
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "Assets\\UniLua\\LuaBaseLib.cs",
+      "Line": 161,
+      "Text": "",
+      "Context": "\t\t\t}\r\n\t\t\telse // loading from a reader function\r\n\t\t\t{\r\n\t\t\t\tthrow new System.NotImplementedException(); // TODO\r\n\t\t\t}\r\n\t\t\treturn LoadAux( lua, status, env );\r\n\t\t}",
+      "StartLine": 158,
+      "EndLine": 164
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "Assets\\UniLua\\LuaDebug.cs",
+      "Line": 249,
+      "Text": "",
+      "Context": "\t\tprivate void AddInfo( string msg )\r\n\t\t{\r\n\t\t\t// var api = (ILuaAPI)this;\r\n\t\t\t// TODO\r\n\t\t\tif( CI.IsLua )\r\n\t\t\t{\r\n\t\t\t\tvar line = GetCurrentLine(CI);",
+      "StartLine": 246,
+      "EndLine": 252
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "Assets\\UniLua\\LuaDebug.cs",
+      "Line": 293,
+      "Text": "",
+      "Context": "\r\n\t\tprivate string UpvalName( LuaProto p, int uv )\r\n\t\t{\r\n\t\t\t// TODO\r\n\t\t\treturn \u0022(UpvalName:NotImplemented)\u0022;\r\n\t\t}\r\n",
+      "StartLine": 290,
+      "EndLine": 296
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "Assets\\UniLua\\LuaDebug.cs",
+      "Line": 457,
+      "Text": "",
+      "Context": "\r\n\t\tprivate bool IsInStack( CallInfo ci, StkId o )\r\n\t\t{\r\n\t\t\t// TODO\r\n\t\t\treturn false;\r\n\t\t}\r\n",
+      "StartLine": 454,
+      "EndLine": 460
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "Assets\\UniLua\\LuaDebug.cs",
+      "Line": 511,
+      "Text": "",
+      "Context": "\r\n\t\tprivate void G_ConcatError( StkId p1, StkId p2 )\r\n\t\t{\r\n\t\t\t// TODO\r\n\t\t}\r\n\t}\r\n",
+      "StartLine": 508,
+      "EndLine": 514
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "Assets\\UniLua\\LuaFFILib.cs",
+      "Line": 305,
+      "Text": "handle error: ambiguous type name",
+      "Context": "\t\t\t\t\t\tresult = t;\r\n\t\t\t\t\t}\r\n\t\t\t\t\telse {\r\n\t\t\t\t\t\t// TODO: handle error: ambiguous type name\r\n\t\t\t\t\t}\r\n\t\t\t\t}\r\n\t\t\t}",
+      "StartLine": 302,
+      "EndLine": 308
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "Assets\\UniLua\\LuaIOLib.cs",
+      "Line": 2,
+      "Text": "",
+      "Context": "\r\n// TODO\r\n\r\nnamespace UniLua\r\n{",
+      "StartLine": 1,
+      "EndLine": 5
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "Assets\\UniLua\\LuaIOLib.cs",
+      "Line": 34,
+      "Text": "",
+      "Context": "\r\n\t\tprivate static int IO_Close( ILuaState lua )\r\n\t\t{\r\n\t\t\t// TODO\r\n\t\t\treturn 0;\r\n\t\t}\r\n",
+      "StartLine": 31,
+      "EndLine": 37
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "Assets\\UniLua\\LuaIOLib.cs",
+      "Line": 40,
+      "Text": "",
+      "Context": "\r\n\t\tprivate static int IO_Flush( ILuaState lua )\r\n\t\t{\r\n\t\t\t// TODO\r\n\t\t\treturn 0;\r\n\t\t}\r\n",
+      "StartLine": 37,
+      "EndLine": 43
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "Assets\\UniLua\\LuaIOLib.cs",
+      "Line": 46,
+      "Text": "",
+      "Context": "\r\n\t\tprivate static int IO_Input( ILuaState lua )\r\n\t\t{\r\n\t\t\t// TODO\r\n\t\t\treturn 0;\r\n\t\t}\r\n",
+      "StartLine": 43,
+      "EndLine": 49
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "Assets\\UniLua\\LuaIOLib.cs",
+      "Line": 52,
+      "Text": "",
+      "Context": "\r\n\t\tprivate static int IO_Lines( ILuaState lua )\r\n\t\t{\r\n\t\t\t// TODO\r\n\t\t\treturn 0;\r\n\t\t}\r\n",
+      "StartLine": 49,
+      "EndLine": 55
+    },
+    {
+      "Id": 19,
+      "Type": "TODO",
+      "File": "Assets\\UniLua\\LuaIOLib.cs",
+      "Line": 58,
+      "Text": "",
+      "Context": "\r\n\t\tprivate static int IO_Open( ILuaState lua )\r\n\t\t{\r\n\t\t\t// TODO\r\n\t\t\treturn 0;\r\n\t\t}\r\n",
+      "StartLine": 55,
+      "EndLine": 61
+    },
+    {
+      "Id": 20,
+      "Type": "TODO",
+      "File": "Assets\\UniLua\\LuaIOLib.cs",
+      "Line": 64,
+      "Text": "",
+      "Context": "\r\n\t\tprivate static int IO_Output( ILuaState lua )\r\n\t\t{\r\n\t\t\t// TODO\r\n\t\t\treturn 0;\r\n\t\t}\r\n",
+      "StartLine": 61,
+      "EndLine": 67
+    },
+    {
+      "Id": 21,
+      "Type": "TODO",
+      "File": "Assets\\UniLua\\LuaIOLib.cs",
+      "Line": 70,
+      "Text": "",
+      "Context": "\r\n\t\tprivate static int IO_Popen( ILuaState lua )\r\n\t\t{\r\n\t\t\t// TODO\r\n\t\t\treturn 0;\r\n\t\t}\r\n",
+      "StartLine": 67,
+      "EndLine": 73
+    },
+    {
+      "Id": 22,
+      "Type": "TODO",
+      "File": "Assets\\UniLua\\LuaIOLib.cs",
+      "Line": 76,
+      "Text": "",
+      "Context": "\r\n\t\tprivate static int IO_Read( ILuaState lua )\r\n\t\t{\r\n\t\t\t// TODO\r\n\t\t\treturn 0;\r\n\t\t}\r\n",
+      "StartLine": 73,
+      "EndLine": 79
+    },
+    {
+      "Id": 23,
+      "Type": "TODO",
+      "File": "Assets\\UniLua\\LuaIOLib.cs",
+      "Line": 82,
+      "Text": "",
+      "Context": "\r\n\t\tprivate static int IO_Tmpfile( ILuaState lua )\r\n\t\t{\r\n\t\t\t// TODO\r\n\t\t\treturn 0;\r\n\t\t}\r\n",
+      "StartLine": 79,
+      "EndLine": 85
+    },
+    {
+      "Id": 24,
+      "Type": "TODO",
+      "File": "Assets\\UniLua\\LuaIOLib.cs",
+      "Line": 88,
+      "Text": "",
+      "Context": "\r\n\t\tprivate static int IO_Type( ILuaState lua )\r\n\t\t{\r\n\t\t\t// TODO\r\n\t\t\treturn 0;\r\n\t\t}\r\n",
+      "StartLine": 85,
+      "EndLine": 91
+    },
+    {
+      "Id": 25,
+      "Type": "TODO",
+      "File": "Assets\\UniLua\\LuaIOLib.cs",
+      "Line": 94,
+      "Text": "",
+      "Context": "\r\n\t\tprivate static int IO_Write( ILuaState lua )\r\n\t\t{\r\n\t\t\t// TODO\r\n\t\t\treturn 0;\r\n\t\t}\r\n\t}",
+      "StartLine": 91,
+      "EndLine": 97
+    },
+    {
+      "Id": 26,
+      "Type": "TODO",
+      "File": "Assets\\UniLua\\LuaPkgLib.cs",
+      "Line": 2,
+      "Text": "",
+      "Context": "\r\n// TODO\r\n\r\n#define LUA_COMPAT_LOADERS\r\n",
+      "StartLine": 1,
+      "EndLine": 5
+    },
+    {
+      "Id": 27,
+      "Type": "TODO",
+      "File": "Assets\\UniLua\\LuaPkgLib.cs",
+      "Line": 171,
+      "Text": "unity \u8BFB\u672C\u5730\u6587\u4EF6?",
+      "Context": "\r\n\t\tprivate static void SetProgDir( ILuaState lua )\r\n\t\t{\r\n\t\t\t// TODO: unity \u8BFB\u672C\u5730\u6587\u4EF6?\r\n\t\t\t//\r\n\t\t\t// \u4E0B\u9762\u7684\u4EE3\u7801\u5728\u7F16\u8F91\u5668\u4E2D\u53EF\u4EE5\u8FD0\u884C, \u4F46\u662F build \u540E\u8FD0\u884C\u65F6\u4F1A crash\r\n\t\t\t// var pgs = System.Diagnostics.Process.GetCurrentProcess();",
+      "StartLine": 168,
+      "EndLine": 174
+    },
+    {
+      "Id": 28,
+      "Type": "TODO",
+      "File": "Assets\\UniLua\\LuaPkgLib.cs",
+      "Line": 270,
+      "Text": "",
+      "Context": "\r\n\t\tprivate static int LL_Module( ILuaState lua )\r\n\t\t{\r\n\t\t\t// TODO\r\n\t\t\treturn 0;\r\n\t\t}\r\n",
+      "StartLine": 267,
+      "EndLine": 273
+    },
+    {
+      "Id": 29,
+      "Type": "TODO",
+      "File": "Assets\\UniLua\\LuaPkgLib.cs",
+      "Line": 341,
+      "Text": "",
+      "Context": "\r\n\t\tprivate static int PKG_LoadLib( ILuaState lua )\r\n\t\t{\r\n\t\t\t// TODO\r\n\t\t\treturn 0;\r\n\t\t}\r\n",
+      "StartLine": 338,
+      "EndLine": 344
+    },
+    {
+      "Id": 30,
+      "Type": "TODO",
+      "File": "Assets\\UniLua\\LuaPkgLib.cs",
+      "Line": 347,
+      "Text": "",
+      "Context": "\r\n\t\tprivate static int PKG_SearchPath( ILuaState lua )\r\n\t\t{\r\n\t\t\t// TODO\r\n\t\t\treturn 0;\r\n\t\t}\r\n",
+      "StartLine": 344,
+      "EndLine": 350
+    },
+    {
+      "Id": 31,
+      "Type": "TODO",
+      "File": "Assets\\UniLua\\LuaPkgLib.cs",
+      "Line": 353,
+      "Text": "",
+      "Context": "\r\n\t\tprivate static int PKG_SeeAll( ILuaState lua )\r\n\t\t{\r\n\t\t\t// TODO\r\n\t\t\treturn 0;\r\n\t\t}\r\n\t}",
+      "StartLine": 350,
+      "EndLine": 356
+    },
+    {
+      "Id": 32,
+      "Type": "TODO",
+      "File": "Assets\\UniLua\\LuaStrLib.cs",
+      "Line": 622,
+      "Text": "properly handle form",
+      "Context": "\r\n\t\t\t\tstring form;\r\n\t\t\t\ts = ScanFormat( lua, format, s, out form );\r\n\t\t\t\tswitch( format[s\u002B\u002B] ) // TODO: properly handle form\r\n\t\t\t\t{\r\n\t\t\t\t\tcase \u0027c\u0027:\r\n\t\t\t\t\t{",
+      "StartLine": 619,
+      "EndLine": 625
+    },
+    {
+      "Id": 33,
+      "Type": "TODO",
+      "File": "Assets\\UniLua\\LuaStrLib.cs",
+      "Line": 892,
+      "Text": "",
+      "Context": "\r\n\t\tprivate static int Str_Rep( ILuaState lua )\r\n\t\t{\r\n\t\t\t// TODO\r\n\t\t\tthrow new System.NotImplementedException();\r\n\t\t}\r\n",
+      "StartLine": 889,
+      "EndLine": 895
+    },
+    {
+      "Id": 34,
+      "Type": "TODO",
+      "File": "Assets\\UniLua\\Parser.cs",
+      "Line": 338,
+      "Text": "",
+      "Context": "\r\n\t\tprivate void SemanticError( string msg )\r\n\t\t{\r\n\t\t\t// TODO\r\n\t\t\tLexer.SyntaxError( msg );\r\n\t\t}\r\n",
+      "StartLine": 335,
+      "EndLine": 341
+    }
+  ]
+}

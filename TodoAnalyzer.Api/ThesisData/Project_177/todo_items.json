@@ -1,0 +1,105 @@
+{
+  "Project": "jamesmontemagno/MediaPlugin",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "tests\\MediaTest.UWP\\App.xaml.cs",
+      "Line": 63,
+      "Text": "Load state from previously suspended application",
+      "Context": "\r\n                if (e.PreviousExecutionState == ApplicationExecutionState.Terminated)\r\n                {\r\n                    //TODO: Load state from previously suspended application\r\n                }\r\n\r\n                // Place the frame in the current Window",
+      "StartLine": 60,
+      "EndLine": 66
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "tests\\MediaTest.UWP\\App.xaml.cs",
+      "Line": 101,
+      "Text": "Save application state and stop any background activity",
+      "Context": "        private void OnSuspending(object sender, SuspendingEventArgs e)\r\n        {\r\n            var deferral = e.SuspendingOperation.GetDeferral();\r\n            //TODO: Save application state and stop any background activity\r\n            deferral.Complete();\r\n        }\r\n    }",
+      "StartLine": 98,
+      "EndLine": 104
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "src\\Media.Plugin\\Android\\MediaPickerActivity.cs",
+      "Line": 375,
+      "Text": "This can be done better.",
+      "Context": "                        var item = clipData.GetItemAt(i);\r\n                        var media = await GetMediaFileAsync(this, requestCode, action, isPhoto, ref path, item.Uri, false);\r\n\r\n                        // TODO: This can be done better.\r\n                        mediaFiles.AddRange(media.Media);\r\n                    }\r\n",
+      "StartLine": 372,
+      "EndLine": 378
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "src\\Media.Plugin\\iOS\\ECLImagePickerViewController.cs",
+      "Line": 228,
+      "Text": "Ideally, we should notify the client that we failed to get original image",
+      "Context": "\r\n            //There might be cases when the original image cannot be retrieved while image thumb was still present.\r\n            //Then no need to try to save it as we will get an exception here\r\n            //TODO: Ideally, we should notify the client that we failed to get original image\r\n            //TODO: Otherwise, it might be confusing to the user, that he saw the thumb, but did not get the image\r\n            if (image == null)\r\n            {",
+      "StartLine": 225,
+      "EndLine": 231
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "src\\Media.Plugin\\iOS\\ECLImagePickerViewController.cs",
+      "Line": 229,
+      "Text": "Otherwise, it might be confusing to the user, that he saw the thumb, but did not get the image",
+      "Context": "            //There might be cases when the original image cannot be retrieved while image thumb was still present.\r\n            //Then no need to try to save it as we will get an exception here\r\n            //TODO: Ideally, we should notify the client that we failed to get original image\r\n            //TODO: Otherwise, it might be confusing to the user, that he saw the thumb, but did not get the image\r\n            if (image == null)\r\n            {\r\n                return null;",
+      "StartLine": 226,
+      "EndLine": 232
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "src\\Media.Plugin\\iOS\\MediaImplementation.cs",
+      "Line": 377,
+      "Text": "Make this use the existing Delegate?",
+      "Context": "                viewController.PresentViewController(picker, true, null);\r\n            }\r\n\r\n            // TODO: Make this use the existing Delegate?\r\n            return picker.Completion.ContinueWith(t =\u003E\r\n            {\r\n                Dismiss(popover, picker);",
+      "StartLine": 374,
+      "EndLine": 380
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "src\\Media.Plugin\\Shared\\MediaStoreOptions.cs",
+      "Line": 349,
+      "Text": "This only affects iOS since Android uses native",
+      "Context": "    /// \u003C/summary\u003E\r\n    public class MultiPickerOptions\r\n    {\r\n        // TODO: This only affects iOS since Android uses native\r\n\r\n        public int MaximumImagesCount { get; set; } = 10;\r\n",
+      "StartLine": 346,
+      "EndLine": 352
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "src\\Media.Plugin\\Tizen\\MediaImplementation.cs",
+      "Line": 288,
+      "Text": "complete Tizen implementation",
+      "Context": "\r\n        public async Task\u003CList\u003CMediaFile\u003E\u003E PickPhotosAsync(PickMediaOptions options = null, MultiPickerOptions pickerOptions = null, CancellationToken token = default(CancellationToken))\r\n        {\r\n            // TODO: complete Tizen implementation\r\n            var result = await PickPhotoAsync(options, token);\r\n\r\n            return new List\u003CMediaFile\u003E { result };",
+      "StartLine": 285,
+      "EndLine": 291
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "src\\Media.Plugin.Sample\\Media.Plugin.Sample.UWP\\App.xaml.cs",
+      "Line": 62,
+      "Text": "Load state from previously suspended application",
+      "Context": "\r\n                if (e.PreviousExecutionState == ApplicationExecutionState.Terminated)\r\n                {\r\n                    //TODO: Load state from previously suspended application\r\n                }\r\n\r\n                // Place the frame in the current Window",
+      "StartLine": 59,
+      "EndLine": 65
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "src\\Media.Plugin.Sample\\Media.Plugin.Sample.UWP\\App.xaml.cs",
+      "Line": 100,
+      "Text": "Save application state and stop any background activity",
+      "Context": "        private void OnSuspending(object sender, SuspendingEventArgs e)\r\n        {\r\n            var deferral = e.SuspendingOperation.GetDeferral();\r\n            //TODO: Save application state and stop any background activity\r\n            deferral.Complete();\r\n        }\r\n    }",
+      "StartLine": 97,
+      "EndLine": 103
+    }
+  ]
+}

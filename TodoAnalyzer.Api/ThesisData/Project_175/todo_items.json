@@ -1,0 +1,395 @@
+{
+  "Project": "revoframework/Revo",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "Revo.Core\\Commands\\LocalCommandBus.cs",
+      "Line": 95,
+      "Text": "test with contravariant handlers",
+      "Context": "            object result = await pipeline.ProcessAsync(command, executionHandler, this,\r\n                executionOptions, cancellationToken);\r\n            return (TResult) result;\r\n            // TODO test with contravariant handlers\r\n        }\r\n    }\r\n}",
+      "StartLine": 92,
+      "EndLine": 98
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "Revo.Core\\Events\\PublishEventBuffer.cs",
+      "Line": 21,
+      "Text": "exception handling (i.e. throw away the remaining events as well?)",
+      "Context": "        \r\n        public async Task FlushAsync(CancellationToken cancellationToken)\r\n        {\r\n            foreach (IEventMessage message in messages) // TODO exception handling (i.e. throw away the remaining events as well?)\r\n            {\r\n                await eventBus.PublishAsync(message, cancellationToken);\r\n            }",
+      "StartLine": 18,
+      "EndLine": 24
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "Revo.Infrastructure\\Projections\\ISubEntityEventProjector.cs",
+      "Line": 5,
+      "Text": "maybe?",
+      "Context": "{\r\n    public interface ISubEntityEventProjector\r\n    {\r\n        //Task CommitChangesAsync(); // TODO maybe?\r\n    }\r\n}",
+      "StartLine": 2,
+      "EndLine": 7
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "Revo.Infrastructure\\Repositories\\EntityFactory.cs",
+      "Line": 17,
+      "Text": "optimize and cache",
+      "Context": "                    $\u0022Cannot construct event sourced entity of type {entityType.FullName} because it\u0027s not a valid entity type\u0022);\r\n            }\r\n\r\n            //TODO: optimize and cache\r\n            ConstructorInfo constructor = entityType.GetConstructor(BindingFlags.Public | BindingFlags.NonPublic | BindingFlags.Instance,\r\n                null, new Type[] { typeof(Guid) }, new ParameterModifier[] { });\r\n",
+      "StartLine": 14,
+      "EndLine": 20
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "Revo.Infrastructure\\Tenancy\\TenantRepositoryFilter.cs",
+      "Line": 23,
+      "Text": "optimize by constructing filter Expression by hand?",
+      "Context": "        {\r\n            if (typeof(ITenantOwned).IsAssignableFrom(typeof(T)))\r\n            {\r\n                return DoFilterResults((dynamic)results); // TODO optimize by constructing filter Expression by hand?\r\n            }\r\n\r\n            return results;",
+      "StartLine": 20,
+      "EndLine": 26
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "Extensions\\Revo.Extensions.History\\ChangeTracking\\EntityAttributeChangeLogger.cs",
+      "Line": 59,
+      "Text": "better solution without reflection",
+      "Context": "        {\r\n            foreach (var attributeValue in newAttributeValues)\r\n            {\r\n                // TODO better solution without reflection\r\n                var method = this.GetType().GetMethod(\u0022ChangeAttribute\u0022).MakeGenericMethod(attributeValue.Value.Item1);\r\n                Task task = (Task)method.Invoke(this, new object[] { attributeValue.Key, attributeValue.Value.Item2,\r\n                    aggregateId, aggregateClassId, entityId, entityClassId });",
+      "StartLine": 56,
+      "EndLine": 62
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "Revo.Domain\\Entities\\EventSourcing\\EventSourcedAggregateRoot.cs",
+      "Line": 35,
+      "Text": "throw if not at initial state (Version 0 and no uncommittted events?)",
+      "Context": "\r\n        public void LoadState(AggregateState state)\r\n        {\r\n            // TODO throw if not at initial state (Version 0 and no uncommittted events?)\r\n            ReplayEvents(state.Events);\r\n            Version = state.Version;\r\n        }",
+      "StartLine": 32,
+      "EndLine": 38
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "Revo.Infrastructure\\DataAccess\\Migrations\\DatabaseMigrationRegistry.cs",
+      "Line": 101,
+      "Text": "check for cyclic dependencies",
+      "Context": "                    }\r\n                }\r\n\r\n                // TODO check for cyclic dependencies\r\n            }\r\n        }\r\n",
+      "StartLine": 98,
+      "EndLine": 104
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "Revo.Infrastructure\\DataAccess\\Migrations\\DatabaseMigrationSelector.cs",
+      "Line": 204,
+      "Text": "maybe return without errors if there are migrations for this module with different tags?",
+      "Context": "            {\r\n                if (!historyMigrations.Any() \u0026\u0026 (required || !moduleMigrations.Any()))\r\n                {\r\n                    // TODO maybe return without errors if there are migrations for this module with different tags?\r\n                    throw new DatabaseMigrationException($\u0022Cannot select database migrations for module {specifier}: no migrations for specified module were found\u0022);\r\n                }\r\n",
+      "StartLine": 201,
+      "EndLine": 207
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "Revo.Infrastructure\\Events\\Async\\AsyncEventExecutionCatchUp.cs",
+      "Line": 58,
+      "Text": "reschedule?",
+      "Context": "                }\r\n                catch (Exception e)\r\n                {\r\n                    // TODO reschedule?\r\n                    logger.LogError(e, $\u0022Failed to catch-up an event source {eventSourceCatchUp} during startup\u0022);\r\n                }\r\n            }",
+      "StartLine": 55,
+      "EndLine": 61
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "Revo.Infrastructure\\Events\\Async\\AsyncEventExecutionCatchUp.cs",
+      "Line": 84,
+      "Text": "reschedule?",
+      "Context": "                        }\r\n                        catch (AsyncEventProcessingException e)\r\n                        {\r\n                            // TODO reschedule?\r\n                            logger.LogError(e,\r\n                                $\u0022AsyncEventProcessingException occurred while processing async event queue {queueName} during startup\u0022);\r\n                        }",
+      "StartLine": 81,
+      "EndLine": 87
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "Revo.Infrastructure\\Events\\Async\\ProcessAsyncEventsJobHandler.cs",
+      "Line": 52,
+      "Text": "handle transient I/O errors with retries",
+      "Context": "                throw;\r\n            }\r\n\r\n            // TODO handle transient I/O errors with retries\r\n            logger.LogTrace($\u0022Finished processing async event queue \u0027{job.QueueName}\u0027\u0022);\r\n        }\r\n",
+      "StartLine": 49,
+      "EndLine": 55
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "Tests\\Revo.Core.Tests\\Events\\EventBusTests.cs",
+      "Line": 38,
+      "Text": "test better that has been awaited?",
+      "Context": "            await sut.PublishAsync(eventMessage, cancellationToken);\r\n\r\n            listener1.Received(1).HandleAsync(eventMessage, cancellationToken);\r\n            listener2.Received(1).HandleAsync(eventMessage, cancellationToken); // TODO test better that has been awaited?\r\n        }\r\n\r\n        public class TestEvent : IEvent",
+      "StartLine": 35,
+      "EndLine": 41
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "Tests\\Revo.Core.Tests\\Transactions\\UnitOfWorkFactoryTests.cs",
+      "Line": 27,
+      "Text": "merge these tests with UnitOfWorkTests?",
+      "Context": "            sut = new UnitOfWorkFactory(() =\u003E new Lazy\u003CIUnitOfWorkListener[]\u003E(unitOfWorkListeners.ToArray()), publishEventBufferFactory);\r\n        }\r\n\r\n        // TODO merge these tests with UnitOfWorkTests?\r\n        \r\n        [Fact]\r\n        public void CreateUnitOfWork_NotifiesListeners()",
+      "StartLine": 24,
+      "EndLine": 30
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "Tests\\Revo.Infrastructure.Tests\\Repositories\\CrudAggregateStoreTests.cs",
+      "Line": 60,
+      "Text": "something more lightweight?",
+      "Context": "                IEventMessageDraft messageDraft = (IEventMessageDraft)messageType.GetConstructor(new[] { @event.GetType() }).Invoke(new[] { @event });\r\n                messageDraft.SetMetadata(\u0022TestKey\u0022, \u0022TestValue\u0022);\r\n                return messageDraft;\r\n            }); // TODO something more lightweight?\r\n\r\n            FakeClock.Setup();\r\n",
+      "StartLine": 57,
+      "EndLine": 63
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "Tests\\Revo.Infrastructure.Tests\\Repositories\\CrudAggregateStoreTests.cs",
+      "Line": 128,
+      "Text": "TenantId",
+      "Context": "                                                                \u0026\u0026 Guid.Parse(x.Value) == Guid.Parse(TestAggregateClassIdString));\r\n            publishedMessages[0].Metadata.Should().Contain(x =\u003E x.Key == BasicEventMetadataNames.StoreDate\r\n                                                                \u0026\u0026 DateTimeOffset.Parse(x.Value) == FakeClock.Now);\r\n            // TODO TenantId\r\n        }\r\n        \r\n        [Fact]",
+      "StartLine": 125,
+      "EndLine": 131
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "Tests\\Revo.Infrastructure.Tests\\Repositories\\EventSourcedAggregateStoreTests.cs",
+      "Line": 226,
+      "Text": "something more lightweight?",
+      "Context": "                IEventMessageDraft messageDraft = (IEventMessageDraft)messageType.GetConstructor(new[] { @event.GetType() }).Invoke(new[] { @event });\r\n                messageDraft.SetMetadata(\u0022TestKey\u0022, \u0022TestValue\u0022);\r\n                return messageDraft;\r\n            }); // TODO something more lightweight?\r\n\r\n            eventSourcedAggregateFactory = Substitute.For\u003CIEventSourcedAggregateFactory\u003E();\r\n",
+      "StartLine": 223,
+      "EndLine": 229
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "Tests\\Revo.Infrastructure.Tests\\Repositories\\EventSourcedAggregateStoreTests.cs",
+      "Line": 501,
+      "Text": "test also other metadata values?",
+      "Context": "            eventMessages.Should().HaveCount(1);\r\n            eventMessages[0].Metadata.Should().Contain(x =\u003E x.Key == \u0022TestKey\u0022 \u0026\u0026 x.Value == \u0022TestValue\u0022);\r\n            eventMessages[0].Metadata.Should().Contain(x =\u003E x.Key == BasicEventMetadataNames.AggregateClassId \u0026\u0026 x.Value == entityClassId.ToString());\r\n            // TODO test also other metadata values?\r\n        }\r\n\r\n        [Fact]",
+      "StartLine": 498,
+      "EndLine": 504
+    },
+    {
+      "Id": 19,
+      "Type": "TODO",
+      "File": "Extensions\\Tests\\Revo.Extensions.History.Tests\\ChangeTracking\\EntityAttributeChangeLoggerTests.cs",
+      "Line": 33,
+      "Text": "check IDs",
+      "Context": "        public void Batch_ReturnsBatchInstance()\r\n        {\r\n            Assert.IsType\u003CEntityAttributeChangeBatch\u003E(sut.Batch(null, null, null, null));\r\n            // TODO check IDs\r\n        }\r\n\r\n        [Fact]",
+      "StartLine": 30,
+      "EndLine": 36
+    },
+    {
+      "Id": 20,
+      "Type": "TODO",
+      "File": "Providers\\EF6\\Revo.EF6\\Configuration\\EF6InfrastructureConfigurationExtensions.cs",
+      "Line": 87,
+      "Text": "ensure EF6 aggregate stores get injected the correct EF6 repository/event store (in case there are more registered)",
+      "Context": "                {\r\n                    throw new InvalidOperationException(\u0022EF6 data access must be enabled and configured as primary data repository in order to use EF6 aggregate stores.\u0022);\r\n\r\n                    // TODO ensure EF6 aggregate stores get injected the correct EF6 repository/event store (in case there are more registered)\r\n                    // to make it possible to use it even when not configured as primary data access\r\n                }\r\n",
+      "StartLine": 84,
+      "EndLine": 90
+    },
+    {
+      "Id": 21,
+      "Type": "TODO",
+      "File": "Providers\\EF6\\Revo.EF6\\Repositories\\EF6RepositoriesModule.cs",
+      "Line": 20,
+      "Text": "ensure the aggregate stores get injected the correct EF6 repository/event store (in case there are more registered)",
+      "Context": "\r\n        public override void Load()\r\n        {\r\n            // TODO ensure the aggregate stores get injected the correct EF6 repository/event store (in case there are more registered)\r\n\r\n            if (configurationSection.UseCrudAggregateStore)\r\n            {",
+      "StartLine": 17,
+      "EndLine": 23
+    },
+    {
+      "Id": 22,
+      "Type": "TODO",
+      "File": "Providers\\EFCore\\Revo.EFCore\\Repositories\\EFCoreCrudAggregateStore.cs",
+      "Line": 46,
+      "Text": "do a rollback on commited aggregates?",
+      "Context": "\r\n        public Task OnCommitFailedAsync()\r\n        {\r\n            // TODO do a rollback on commited aggregates?\r\n            return Task.CompletedTask;\r\n        }\r\n    }",
+      "StartLine": 43,
+      "EndLine": 49
+    },
+    {
+      "Id": 23,
+      "Type": "TODO",
+      "File": "Providers\\EFCore\\Revo.EFCore\\Repositories\\EFCoreEventSourcedAggregateStore.cs",
+      "Line": 47,
+      "Text": "do a rollback on commited aggregates?",
+      "Context": "\r\n        public Task OnCommitFailedAsync()\r\n        {\r\n            // TODO do a rollback on commited aggregates?\r\n            return Task.CompletedTask;\r\n        }\r\n    }",
+      "StartLine": 44,
+      "EndLine": 50
+    },
+    {
+      "Id": 24,
+      "Type": "TODO",
+      "File": "Tests\\Revo.Infrastructure.Tests\\Events\\Async\\AsyncEventExecutionCatchUpTests.cs",
+      "Line": 33,
+      "Text": "test this",
+      "Context": "            asyncEventQueueManager = Substitute.For\u003CIAsyncEventQueueManager\u003E();\r\n            asyncEventPipelineConfiguration = new AsyncEventPipelineConfiguration()\r\n            {\r\n                CatchUpProcessingParallelism = 80, // TODO test this\r\n                SyncQueueProcessingParallelism = 5,\r\n                AsyncProcessAttemptCount = 3,\r\n                SyncProcessAttemptCount = 3,",
+      "StartLine": 30,
+      "EndLine": 36
+    },
+    {
+      "Id": 25,
+      "Type": "TODO",
+      "File": "Tests\\Revo.Infrastructure.Tests\\Events\\Async\\AsyncEventProcessorTests.cs",
+      "Line": 38,
+      "Text": "test this",
+      "Context": "            asyncEventPipelineConfiguration = new AsyncEventPipelineConfiguration()\r\n            {\r\n                CatchUpProcessingParallelism = 80,\r\n                SyncQueueProcessingParallelism = 5, // TODO test this\r\n                AsyncProcessAttemptCount = 3,\r\n                SyncProcessAttemptCount = 3,\r\n                AsyncRescheduleDelayAfterSyncProcessFailure = TimeSpan.FromMinutes(1),",
+      "StartLine": 35,
+      "EndLine": 41
+    },
+    {
+      "Id": 26,
+      "Type": "TODO",
+      "File": "Tests\\Revo.Infrastructure.Tests\\Events\\Async\\AsyncEventProcessorTests.cs",
+      "Line": 92,
+      "Text": "use a thread var",
+      "Context": "                new NullLogger\u003CAsyncEventProcessor\u003E());\r\n\r\n            var sleep = Substitute.For\u003CISleep\u003E();\r\n            Sleep.SetSleep(() =\u003E sleep); // TODO use a thread var\r\n\r\n            events = new List\u003CIAsyncEventQueueRecord\u003E()\r\n            {",
+      "StartLine": 89,
+      "EndLine": 95
+    },
+    {
+      "Id": 27,
+      "Type": "TODO",
+      "File": "Tests\\Revo.Infrastructure.Tests\\Events\\Metadata\\CommandContextEventMetadataProviderTests.cs",
+      "Line": 30,
+      "Text": "",
+      "Context": "            var result = await sut.GetMetadataAsync(Substitute.For\u003CIEventMessage\u003E());\r\n\r\n            result.Should().HaveCount(1);\r\n            //result.Should().Contain((BasicEventMetadataNames.CommandId, typeof(TestCommand).FullName)); // TODO\r\n            result.Should().Contain((BasicEventMetadataNames.CommandTypeId, typeof(TestCommand).FullName));\r\n        }\r\n",
+      "StartLine": 27,
+      "EndLine": 33
+    },
+    {
+      "Id": 28,
+      "Type": "TODO",
+      "File": "Providers\\EF6\\Revo.EF6\\DataAccess\\Entities\\DbContextFactory.cs",
+      "Line": 85,
+      "Text": "convert this to an EF convention",
+      "Context": "                modelBuilder.RegisterEntityType(entityType);\r\n            }\r\n\r\n            new PrivateCollectionMapping().MapPrivateCollections(modelBuilder); // TODO convert this to an EF convention\r\n\r\n            IEnumerable\u003CIModelDefinition\u003E modelDefinitions = modelDefinitionDiscovery.DiscoverModelDefinitions();\r\n            foreach (IModelDefinition modelDefinition in modelDefinitions)",
+      "StartLine": 82,
+      "EndLine": 88
+    },
+    {
+      "Id": 29,
+      "Type": "TODO",
+      "File": "Providers\\EF6\\Revo.EF6\\DataAccess\\Entities\\EF6CrudRepository.cs",
+      "Line": 455,
+      "Text": "should cast",
+      "Context": "                switch (entry.State)\r\n                {\r\n                    case EntityState.Added:\r\n                        FilterAdded(entry.Entity); // TODO should cast\r\n                        break;\r\n                    case EntityState.Deleted:\r\n                        FilterDeleted(entry.Entity); // TODO should cast",
+      "StartLine": 452,
+      "EndLine": 458
+    },
+    {
+      "Id": 30,
+      "Type": "TODO",
+      "File": "Providers\\EF6\\Revo.EF6\\DataAccess\\Entities\\EF6CrudRepository.cs",
+      "Line": 458,
+      "Text": "should cast",
+      "Context": "                        FilterAdded(entry.Entity); // TODO should cast\r\n                        break;\r\n                    case EntityState.Deleted:\r\n                        FilterDeleted(entry.Entity); // TODO should cast\r\n                        break;\r\n                    case EntityState.Modified:\r\n                        FilterModified(entry.Entity); // TODO should cast",
+      "StartLine": 455,
+      "EndLine": 461
+    },
+    {
+      "Id": 31,
+      "Type": "TODO",
+      "File": "Providers\\EF6\\Revo.EF6\\DataAccess\\Entities\\EF6CrudRepository.cs",
+      "Line": 461,
+      "Text": "should cast",
+      "Context": "                        FilterDeleted(entry.Entity); // TODO should cast\r\n                        break;\r\n                    case EntityState.Modified:\r\n                        FilterModified(entry.Entity); // TODO should cast\r\n                        break;\r\n                    case EntityState.Detached:\r\n                    case EntityState.Unchanged:",
+      "StartLine": 458,
+      "EndLine": 464
+    },
+    {
+      "Id": 32,
+      "Type": "TODO",
+      "File": "Providers\\EF6\\Revo.EF6\\DataAccess\\Entities\\EF6DatabaseAcccess.cs",
+      "Line": 70,
+      "Text": "better solution",
+      "Context": "            var dbContext = GetDbContext(elementType);\r\n            var objectContext = ((IObjectContextAdapter)dbContext).ObjectContext;\r\n            if (objectContext.MetadataWorkspace.GetEntityContainer(objectContext.DefaultContainerName, DataSpace.CSpace)\r\n                .BaseEntitySets.Any(x =\u003E x.ElementType.Name == elementType.Name)) //TODO: better solution\r\n                                                                                  //NOTE by MZ: ported from another project of mine, will this work with our custom conventions?\r\n            {\r\n                return dbContext.Set(elementType).SqlQuery(sql, parameters);",
+      "StartLine": 67,
+      "EndLine": 73
+    },
+    {
+      "Id": 33,
+      "Type": "TODO",
+      "File": "Providers\\EF6\\Revo.EF6\\DataAccess\\Entities\\EF6DatabaseAcccess.cs",
+      "Line": 86,
+      "Text": "better solution",
+      "Context": "            var dbContext = GetDbContext(typeof(T));\r\n            var objectContext = ((IObjectContextAdapter)dbContext).ObjectContext;\r\n            if (objectContext.MetadataWorkspace.GetEntityContainer(objectContext.DefaultContainerName, DataSpace.CSpace)\r\n                .BaseEntitySets.Any(x =\u003E x.ElementType.Name == typeof(T).Name)) //TODO: better solution\r\n                                                                                //NOTE by MZ: ported from another project of mine, will this work with our custom conventions?\r\n            {\r\n                return dbContext.Set\u003CT\u003E().SqlQuery(sql, parameters);",
+      "StartLine": 83,
+      "EndLine": 89
+    },
+    {
+      "Id": 34,
+      "Type": "TODO",
+      "File": "Providers\\EF6\\Revo.EF6\\DataAccess\\Model\\ModelMetadataExplorer.cs",
+      "Line": 129,
+      "Text": "",
+      "Context": "\r\n        private EntityContainer GetEntityContainer()\r\n        {\r\n            DbContext dbContext = dbContextFactory.CreateContext(\u0022Default\u0022 /* TODO */); //TODO: dispose or not?\r\n\r\n            ObjectContext objectContext = ((IObjectContextAdapter) dbContext).ObjectContext;\r\n            EntityContainerMapping containerMapping = objectContext.MetadataWorkspace",
+      "StartLine": 126,
+      "EndLine": 132
+    },
+    {
+      "Id": 35,
+      "Type": "TODO",
+      "File": "Providers\\EF6\\Revo.EF6\\DataAccess\\Model\\ModelMetadataExplorer.cs",
+      "Line": 129,
+      "Text": "dispose or not?",
+      "Context": "\r\n        private EntityContainer GetEntityContainer()\r\n        {\r\n            DbContext dbContext = dbContextFactory.CreateContext(\u0022Default\u0022 /* TODO */); //TODO: dispose or not?\r\n\r\n            ObjectContext objectContext = ((IObjectContextAdapter) dbContext).ObjectContext;\r\n            EntityContainerMapping containerMapping = objectContext.MetadataWorkspace",
+      "StartLine": 126,
+      "EndLine": 132
+    },
+    {
+      "Id": 36,
+      "Type": "TODO",
+      "File": "Providers\\EF6\\Tests\\Revo.EF6.Tests\\Projections\\EF6EntityEventProjectorTests.cs",
+      "Line": 21,
+      "Text": "?",
+      "Context": "            sut = new TestProjector(ef6CrudRepository);\r\n        }\r\n\r\n        // TODO?\r\n\r\n        public class TestAggregate : EventSourcedAggregateRoot\r\n        {",
+      "StartLine": 18,
+      "EndLine": 24
+    },
+    {
+      "Id": 37,
+      "Type": "TODO",
+      "File": "Providers\\EFCore\\Revo.EFCore\\DataAccess\\Entities\\EFCoreCrudRepository.cs",
+      "Line": 482,
+      "Text": "should cast",
+      "Context": "                switch (entry.State)\r\n                {\r\n                    case Microsoft.EntityFrameworkCore.EntityState.Added:\r\n                        FilterAdded(entry.Entity); // TODO should cast\r\n                        break;\r\n                    case Microsoft.EntityFrameworkCore.EntityState.Deleted:\r\n                        FilterDeleted(entry.Entity); // TODO should cast",
+      "StartLine": 479,
+      "EndLine": 485
+    },
+    {
+      "Id": 38,
+      "Type": "TODO",
+      "File": "Providers\\EFCore\\Revo.EFCore\\DataAccess\\Entities\\EFCoreCrudRepository.cs",
+      "Line": 485,
+      "Text": "should cast",
+      "Context": "                        FilterAdded(entry.Entity); // TODO should cast\r\n                        break;\r\n                    case Microsoft.EntityFrameworkCore.EntityState.Deleted:\r\n                        FilterDeleted(entry.Entity); // TODO should cast\r\n                        break;\r\n                    case Microsoft.EntityFrameworkCore.EntityState.Modified:\r\n                        FilterModified(entry.Entity); // TODO should cast",
+      "StartLine": 482,
+      "EndLine": 488
+    },
+    {
+      "Id": 39,
+      "Type": "TODO",
+      "File": "Providers\\EFCore\\Revo.EFCore\\DataAccess\\Entities\\EFCoreCrudRepository.cs",
+      "Line": 488,
+      "Text": "should cast",
+      "Context": "                        FilterDeleted(entry.Entity); // TODO should cast\r\n                        break;\r\n                    case Microsoft.EntityFrameworkCore.EntityState.Modified:\r\n                        FilterModified(entry.Entity); // TODO should cast\r\n                        break;\r\n                    case Microsoft.EntityFrameworkCore.EntityState.Detached:\r\n                    case Microsoft.EntityFrameworkCore.EntityState.Unchanged:",
+      "StartLine": 485,
+      "EndLine": 491
+    }
+  ]
+}

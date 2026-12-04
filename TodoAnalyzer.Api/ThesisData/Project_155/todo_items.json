@@ -1,0 +1,395 @@
+{
+  "Project": "OSTooling/UUPMediaCreator",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "src\\Cabinet\\CabinetExtractor.cs",
+      "Line": 47,
+      "Text": "Multi part",
+      "Context": "        /// Because nothing else god damn existed at the time of writing this\r\n        /// and CAB is some archaic format that makes barely any sense in 2021\r\n        /// at least for most people it seems\r\n        /// TODO: Multi part\r\n        /// TODO: CheckSum\r\n        /// Relevant Documentation that might help at 20% only: https://interoperability.blob.core.windows/files/Archive_Exchange/%5bMS-CAB%5d.pdf\r\n        /// \u003C/summary\u003E",
+      "StartLine": 44,
+      "EndLine": 50
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "src\\Cabinet\\CabinetExtractor.cs",
+      "Line": 48,
+      "Text": "CheckSum",
+      "Context": "        /// and CAB is some archaic format that makes barely any sense in 2021\r\n        /// at least for most people it seems\r\n        /// TODO: Multi part\r\n        /// TODO: CheckSum\r\n        /// Relevant Documentation that might help at 20% only: https://interoperability.blob.core.windows/files/Archive_Exchange/%5bMS-CAB%5d.pdf\r\n        /// \u003C/summary\u003E\r\n        /// \u003Cparam name=\u0022InputFile\u0022\u003EInput cabinet file\u003C/param\u003E",
+      "StartLine": 45,
+      "EndLine": 51
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "src\\Cabinet\\CabinetExtractor.cs",
+      "Line": 65,
+      "Text": "Multi part",
+      "Context": "        /// Because nothing else god damn existed at the time of writing this\r\n        /// and CAB is some archaic format that makes barely any sense in 2021\r\n        /// at least for most people it seems\r\n        /// TODO: Multi part\r\n        /// TODO: CheckSum\r\n        /// Relevant Documentation that might help at 20% only: https://interoperability.blob.core.windows/files/Archive_Exchange/%5bMS-CAB%5d.pdf\r\n        /// \u003C/summary\u003E",
+      "StartLine": 62,
+      "EndLine": 68
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "src\\Cabinet\\CabinetExtractor.cs",
+      "Line": 66,
+      "Text": "CheckSum",
+      "Context": "        /// and CAB is some archaic format that makes barely any sense in 2021\r\n        /// at least for most people it seems\r\n        /// TODO: Multi part\r\n        /// TODO: CheckSum\r\n        /// Relevant Documentation that might help at 20% only: https://interoperability.blob.core.windows/files/Archive_Exchange/%5bMS-CAB%5d.pdf\r\n        /// \u003C/summary\u003E\r\n        /// \u003Cparam name=\u0022InputFile\u0022\u003EInput cabinet file\u003C/param\u003E",
+      "StartLine": 63,
+      "EndLine": 69
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "src\\Cabinet\\CabinetExtractor.cs",
+      "Line": 99,
+      "Text": "Multi part",
+      "Context": "        /// Because nothing else god damn existed at the time of writing this\r\n        /// and CAB is some archaic format that makes barely any sense in 2021\r\n        /// at least for most people it seems\r\n        /// TODO: Multi part\r\n        /// TODO: CheckSum\r\n        /// Relevant Documentation that might help at 20% only: https://interoperability.blob.core.windows/files/Archive_Exchange/%5bMS-CAB%5d.pdf\r\n        /// \u003C/summary\u003E",
+      "StartLine": 96,
+      "EndLine": 102
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "src\\Cabinet\\CabinetExtractor.cs",
+      "Line": 100,
+      "Text": "CheckSum",
+      "Context": "        /// and CAB is some archaic format that makes barely any sense in 2021\r\n        /// at least for most people it seems\r\n        /// TODO: Multi part\r\n        /// TODO: CheckSum\r\n        /// Relevant Documentation that might help at 20% only: https://interoperability.blob.core.windows/files/Archive_Exchange/%5bMS-CAB%5d.pdf\r\n        /// \u003C/summary\u003E\r\n        /// \u003Cparam name=\u0022InputFile\u0022\u003EInput cabinet file\u003C/param\u003E",
+      "StartLine": 97,
+      "EndLine": 103
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "src\\CompDB\\CompDBExtensions.cs",
+      "Line": 86,
+      "Text": "Do not do contains",
+      "Context": "            {\r\n                //\r\n                // Newer style compdbs have a tag attribute, make use of it.\r\n                // TODO: Do not do contains\r\n                //\r\n                if (compDB.Tags != null)\r\n                {",
+      "StartLine": 83,
+      "EndLine": 89
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "src\\CompDB\\CompDBExtensions.cs",
+      "Line": 125,
+      "Text": "Do not do contains",
+      "Context": "            {\r\n                //\r\n                // Newer style compdbs have a tag attribute, make use of it.\r\n                // TODO: Do not do contains\r\n                //\r\n                if (compDB.Tags != null)\r\n                {",
+      "StartLine": 122,
+      "EndLine": 128
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "src\\UnifiedUpdatePlatform.Imaging\\WimLibImaging.cs",
+      "Line": 391,
+      "Text": "",
+      "Context": "                int index = wimInformationObject.IMAGE.IndexOf(wimInformationObject.IMAGE.First(x =\u003E x.INDEX == imageIndex.ToString()));\r\n                wimInformationObject.IMAGE[index] = image;\r\n                xmlString = WIMInformationXML.SerializeWIM(wimInformationObject);\r\n                // TODO\r\n            }\r\n            catch (Exception ex)\r\n            {",
+      "StartLine": 388,
+      "EndLine": 394
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "src\\UnifiedUpdatePlatform.Imaging\\WimLibImaging.cs",
+      "Line": 559,
+      "Text": "",
+      "Context": "                string xmlString = string.Join(\u0022\u0022, wim.GetXmlData().Skip(1));\r\n                WIMInformationXML.WIM wimInformationObject = WIMInformationXML.DeserializeWIM(xmlString);\r\n                xmlString = WIMInformationXML.SerializeWIM(wimInformationObject);\r\n                // TODO\r\n            }\r\n            catch (Exception ex)\r\n            {",
+      "StartLine": 556,
+      "EndLine": 562
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "src\\UnifiedUpdatePlatform.Media.Creator\\DismOperations.cs",
+      "Line": 85,
+      "Text": "proper handling",
+      "Context": "                    workload.DependenciesPath?.Select(x =\u003E Path.Combine(repositoryPath, x)).ToList() ?? new List\u003Cstring\u003E(),\r\n                    string.IsNullOrEmpty(workload.LicensePath) ? null : Path.Combine(licenseFolder, workload.LicensePath),\r\n                    null,\r\n                    string.IsNullOrEmpty(workload.StubPackageOption) ? DismStubPackageOption.None : DismStubPackageOption.InstallStub); // TODO: proper handling\r\n            }\r\n            catch { result = false; }\r\n",
+      "StartLine": 82,
+      "EndLine": 88
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "src\\UnifiedUpdatePlatform.Media.Creator\\DismOperations.cs",
+      "Line": 148,
+      "Text": "proper handling",
+      "Context": "                        workload.DependenciesPath?.Select(x =\u003E Path.Combine(repositoryPath, x)).ToList() ?? new List\u003Cstring\u003E(),\r\n                        string.IsNullOrEmpty(workload.LicensePath) ? null : Path.Combine(licenseFolder, workload.LicensePath),\r\n                        null,\r\n                        string.IsNullOrEmpty(workload.StubPackageOption) ? DismStubPackageOption.None : DismStubPackageOption.InstallStub); // TODO: proper handling\r\n                }\r\n            }\r\n            catch { result = false; }",
+      "StartLine": 145,
+      "EndLine": 151
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "src\\UnifiedUpdatePlatform.Media.Creator\\FileLocator.cs",
+      "Line": 79,
+      "Text": "Do not do contains",
+      "Context": "                }\r\n                //\r\n                // Older style compdbs have no tag elements, we need to find out if it\u0027s an edition compdb using another way\r\n                // TODO: Do not do contains\r\n                //\r\n                else if (compDB.Features?.Feature?.FirstOrDefault(x =\u003E\r\n                        x.Type?.Contains(\u0022DesktopMedia\u0022, StringComparison.InvariantCultureIgnoreCase) == true \u0026\u0026",
+      "StartLine": 76,
+      "EndLine": 82
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "src\\UnifiedUpdatePlatform.Media.Creator\\MediaCreator.cs",
+      "Line": 152,
+      "Text": "",
+      "Context": "                    {\r\n                        if (targetEdition.PlannedEdition.EditionName.StartsWith(\u0022starter\u0022, StringComparison.CurrentCultureIgnoreCase))\r\n                        {\r\n                            // TODO\r\n                            // (Downgrade from core/coren to starter/startern)\r\n                        }\r\n                        else if (targetEdition.PlannedEdition.EditionName.StartsWith(\u0022professionaln\u0022, StringComparison.CurrentCultureIgnoreCase))",
+      "StartLine": 149,
+      "EndLine": 155
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "src\\UnifiedUpdatePlatform.Media.Creator\\MediaCreator.cs",
+      "Line": 157,
+      "Text": "",
+      "Context": "                        }\r\n                        else if (targetEdition.PlannedEdition.EditionName.StartsWith(\u0022professionaln\u0022, StringComparison.CurrentCultureIgnoreCase))\r\n                        {\r\n                            // TODO\r\n                            // (Downgrade from ppipro to pron)\r\n                        }\r\n                        else if (targetEdition.PlannedEdition.EditionName.StartsWith(\u0022professional\u0022, StringComparison.CurrentCultureIgnoreCase))",
+      "StartLine": 154,
+      "EndLine": 160
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "src\\UnifiedUpdatePlatform.Media.Creator\\MediaCreator.cs",
+      "Line": 162,
+      "Text": "",
+      "Context": "                        }\r\n                        else if (targetEdition.PlannedEdition.EditionName.StartsWith(\u0022professional\u0022, StringComparison.CurrentCultureIgnoreCase))\r\n                        {\r\n                            // TODO\r\n                            // (Downgrade from ppipro to pro)\r\n                        }\r\n                        else",
+      "StartLine": 159,
+      "EndLine": 165
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "src\\UnifiedUpdatePlatform.Media.Creator.Planning\\FileLocator.cs",
+      "Line": 128,
+      "Text": "generate missing files out of thin air",
+      "Context": "                {\r\n                    //\r\n                    // What a disapointment, they simply didn\u0027t download everything.. Oops.\r\n                    // TODO: generate missing files out of thin air\r\n                    //\r\n                    missingPackage = file;\r\n                }",
+      "StartLine": 125,
+      "EndLine": 131
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "src\\UnifiedUpdatePlatform.Services.WindowsUpdate\\FE3Objects.cs",
+      "Line": 1703,
+      "Text": "fix",
+      "Context": "            }\r\n\r\n            /*[XmlElement(ElementName = \u0022Or\u0022)]\r\n            public Or Or { get; set; }*/ // TODO: fix\r\n        }\r\n\r\n        [XmlRoot(ElementName = \u0022And\u0022)]",
+      "StartLine": 1700,
+      "EndLine": 1706
+    },
+    {
+      "Id": 19,
+      "Type": "TODO",
+      "File": "src\\UnifiedUpdatePlatform.Services.WindowsUpdate\\UpdateDataExtensions.cs",
+      "Line": 50,
+      "Text": "notify of result",
+      "Context": "            FileExchangeV3FileDownloadInformation fileDownloadInfo = await update.GetFileUrl(Digest);\r\n            if (fileDownloadInfo == null)\r\n            {\r\n                // TODO: notify of result\r\n                return;\r\n            }\r\n",
+      "StartLine": 47,
+      "EndLine": 53
+    },
+    {
+      "Id": 20,
+      "Type": "TODO",
+      "File": "src\\UnifiedUpdatePlatform.Services.WindowsUpdate.Downloads\\HttpDownloader.cs",
+      "Line": 396,
+      "Text": "",
+      "Context": "                {\r\n                    //We don\u0027t have a way to download from a specific range, hence we set the position to 0\r\n                    //and download everything from scratch... Sadly.\r\n                    //TODO\r\n                    _ = streamToWriteTo.Seek(0, SeekOrigin.Begin);\r\n\r\n                    downloadProgress?.Report(new FileDownloadStatus(downloadFile)",
+      "StartLine": 393,
+      "EndLine": 399
+    },
+    {
+      "Id": 21,
+      "Type": "TODO",
+      "File": "src\\UnifiedUpdatePlatform.Services.WindowsUpdate.Downloads\\HttpDownloader.cs",
+      "Line": 405,
+      "Text": "add download reporting for this",
+      "Context": "                        FileStatus = FileStatus.Downloading\r\n                    });\r\n\r\n                    //TODO: add download reporting for this\r\n                    //TODO: may throw an exception if the server suddently closes the connection (e.g. file expired.)\r\n\r\n                    using HttpResponseMessage fullFileResp = await httpClient.GetAsync(downloadFile.WUFile.DownloadUrl, cancellationToken);",
+      "StartLine": 402,
+      "EndLine": 408
+    },
+    {
+      "Id": 22,
+      "Type": "TODO",
+      "File": "src\\UnifiedUpdatePlatform.Services.WindowsUpdate.Downloads\\HttpDownloader.cs",
+      "Line": 406,
+      "Text": "may throw an exception if the server suddently closes the connection (e.g. file expired.)",
+      "Context": "                    });\r\n\r\n                    //TODO: add download reporting for this\r\n                    //TODO: may throw an exception if the server suddently closes the connection (e.g. file expired.)\r\n\r\n                    using HttpResponseMessage fullFileResp = await httpClient.GetAsync(downloadFile.WUFile.DownloadUrl, cancellationToken);\r\n                    using Stream streamToReadFrom = await fullFileResp.Content.ReadAsStreamAsync();",
+      "StartLine": 403,
+      "EndLine": 409
+    },
+    {
+      "Id": 23,
+      "Type": "TODO",
+      "File": "src\\UnifiedUpdatePlatform.Services.WindowsUpdate.Downloads\\HttpDownloader.cs",
+      "Line": 457,
+      "Text": "it may throw an exception (stream closed because file expired?)",
+      "Context": "                        byte[] buffer = new byte[blockBufferSize];\r\n\r\n                        //read the content\r\n                        //TODO: it may throw an exception (stream closed because file expired?)\r\n                        //In that case we would wrap into another try catch and try to read the reason behind this\r\n                        while ((bytesRead = await streamToReadFrom.ReadAsync(buffer, 0, buffer.Length, cancellationToken)) \u003E 0)\r\n                        {",
+      "StartLine": 454,
+      "EndLine": 460
+    },
+    {
+      "Id": 24,
+      "Type": "TODO",
+      "File": "src\\Cabinet\\Xna\\LzxDecoder.cs",
+      "Line": 181,
+      "Text": "may screw something up here",
+      "Context": "                /* last block finished, new block expected */\r\n                if (m_state.block_remaining == 0)\r\n                {\r\n                    // TODO may screw something up here\r\n                    if (m_state.block_type == LzxConstants.BLOCKTYPE.UNCOMPRESSED)\r\n                    {\r\n                        if ((m_state.block_length \u0026 1) == 1)",
+      "StartLine": 178,
+      "EndLine": 184
+    },
+    {
+      "Id": 25,
+      "Type": "TODO",
+      "File": "src\\Cabinet\\Xna\\LzxDecoder.cs",
+      "Line": 252,
+      "Text": "throw proper exception",
+      "Context": "                            break;\r\n\r\n                        default:\r\n                            return -1; // TODO throw proper exception\r\n                    }\r\n                }\r\n",
+      "StartLine": 249,
+      "EndLine": 255
+    },
+    {
+      "Id": 26,
+      "Type": "TODO",
+      "File": "src\\Cabinet\\Xna\\LzxDecoder.cs",
+      "Line": 270,
+      "Text": "throw proper exception",
+      "Context": "                    Console.WriteLine(\u0022WTF\u0022);\r\n                    if (inData.Position \u003E startpos \u002B inLen \u002B 2 || bitbuf.GetBitsLeft() \u003C 16)\r\n                    {\r\n                        return -1; //TODO throw proper exception\r\n                    }\r\n                }\r\n",
+      "StartLine": 267,
+      "EndLine": 273
+    },
+    {
+      "Id": 27,
+      "Type": "TODO",
+      "File": "src\\Cabinet\\Xna\\LzxDecoder.cs",
+      "Line": 289,
+      "Text": "throw proper exception",
+      "Context": "                    /* runs can\u0027t straddle the window wraparound */\r\n                    if (window_posn \u002B this_run \u003E window_size)\r\n                    {\r\n                        return -1; //TODO throw proper exception\r\n                    }\r\n\r\n                    switch (m_state.block_type)",
+      "StartLine": 286,
+      "EndLine": 292
+    },
+    {
+      "Id": 28,
+      "Type": "TODO",
+      "File": "src\\Cabinet\\Xna\\LzxDecoder.cs",
+      "Line": 522,
+      "Text": "throw proper exception",
+      "Context": "                        case LzxConstants.BLOCKTYPE.UNCOMPRESSED:\r\n                            if (inData.Position \u002B this_run \u003E endpos)\r\n                            {\r\n                                return -1; //TODO throw proper exception\r\n                            }\r\n\r\n                            byte[] temp_buffer = new byte[this_run];",
+      "StartLine": 519,
+      "EndLine": 525
+    },
+    {
+      "Id": 29,
+      "Type": "TODO",
+      "File": "src\\Cabinet\\Xna\\LzxDecoder.cs",
+      "Line": 532,
+      "Text": "throw proper exception",
+      "Context": "                            break;\r\n\r\n                        default:\r\n                            return -1; //TODO throw proper exception\r\n                    }\r\n                }\r\n            }",
+      "StartLine": 529,
+      "EndLine": 535
+    },
+    {
+      "Id": 30,
+      "Type": "TODO",
+      "File": "src\\Cabinet\\Xna\\LzxDecoder.cs",
+      "Line": 539,
+      "Text": "throw proper exception",
+      "Context": "\r\n            if (togo != 0)\r\n            {\r\n                return -1; //TODO throw proper exception\r\n            }\r\n\r\n            int start_window_pos = (int)window_posn;",
+      "StartLine": 536,
+      "EndLine": 542
+    },
+    {
+      "Id": 31,
+      "Type": "TODO",
+      "File": "src\\Cabinet\\Xna\\LzxDecoder.cs",
+      "Line": 556,
+      "Text": "finish intel E8 decoding",
+      "Context": "            m_state.R1 = R1;\r\n            m_state.R2 = R2;\r\n\r\n            // TODO finish intel E8 decoding\r\n            /* intel E8 decoding */\r\n            //if (m_state.intel_started != 0 \u0026\u0026 m_state.intel_filesize != 0 \u0026\u0026 (m_state.frames_read\u002B\u002B \u003C 32768) \u0026\u0026 outLen \u003E 10)\r\n            if (m_state.frames_read\u002B\u002B \u003C 32768 \u0026\u0026 m_state.intel_filesize != 0)",
+      "StartLine": 553,
+      "EndLine": 559
+    },
+    {
+      "Id": 32,
+      "Type": "TODO",
+      "File": "src\\Cabinet\\Xna\\LzxDecoder.cs",
+      "Line": 604,
+      "Text": "make returns throw exceptions",
+      "Context": "        //   return ERROR (ILLEGAL_DATA)\r\n        // \r\n\r\n        // TODO make returns throw exceptions\r\n        private static int MakeDecodeTable(uint nsyms, uint nbits, byte[] length, ushort[] table)\r\n        {\r\n            ushort sym;",
+      "StartLine": 601,
+      "EndLine": 607
+    },
+    {
+      "Id": 33,
+      "Type": "TODO",
+      "File": "src\\Cabinet\\Xna\\LzxDecoder.cs",
+      "Line": 710,
+      "Text": "throw exceptions instead of returns",
+      "Context": "            return 0;\r\n        }\r\n\r\n        // TODO throw exceptions instead of returns\r\n        private void ReadLengths(byte[] lens, uint first, uint last, BitBuffer bitbuf)\r\n        {\r\n            uint x, y;",
+      "StartLine": 707,
+      "EndLine": 713
+    },
+    {
+      "Id": 34,
+      "Type": "TODO",
+      "File": "src\\Cabinet\\Xna\\LzxDecoder.cs",
+      "Line": 792,
+      "Text": "throw proper exception",
+      "Context": "                    i |= (bitbuf.GetBuffer() \u0026 j) != 0 ? (uint)1 : 0;\r\n                    if (j == 0)\r\n                    {\r\n                        return 0; // TODO throw proper exception\r\n                    }\r\n                } while ((i = table[i]) \u003E= nsyms);\r\n            }",
+      "StartLine": 789,
+      "EndLine": 795
+    },
+    {
+      "Id": 35,
+      "Type": "TODO",
+      "File": "src\\CompDB\\Applications\\AppxSelectionEngine.cs",
+      "Line": 464,
+      "Text": "Extract AppX bundle manifest from the main package, and get the language this way.",
+      "Context": "            { \u0022zu\u0022, new[] { \u0022zu\u0022 } },\r\n        };\r\n\r\n        // TODO: Extract AppX bundle manifest from the main package, and get the language this way.\r\n        private static IEnumerable\u003Cstring\u003E GetAllPossibleLanguageCombinations(string editionLanguage)\r\n        {\r\n            IEnumerable\u003Cstring\u003E applicableLanguageTags = editionLanguage.Split(\u0027-\u0027).Combinations().Select(x =\u003E string.Join(\u0022-\u0022, x)).Where(x =\u003E !string.IsNullOrEmpty(x)).OrderBy(x =\u003E x.Length);",
+      "StartLine": 461,
+      "EndLine": 467
+    },
+    {
+      "Id": 36,
+      "Type": "TODO",
+      "File": "src\\UnifiedUpdatePlatform.Media.Creator\\BootlegEditions\\BootlegEditionCreator.cs",
+      "Line": 473,
+      "Text": "get these from matrix",
+      "Context": "\r\n            bool removeogedition = true;\r\n\r\n            // TODO: get these from matrix\r\n            //\r\n            if (SourceEdition.Equals(\u0022core\u0022, StringComparison.InvariantCultureIgnoreCase))\r\n            {",
+      "StartLine": 470,
+      "EndLine": 476
+    },
+    {
+      "Id": 37,
+      "Type": "TODO",
+      "File": "src\\UnifiedUpdatePlatform.Media.Creator\\BootlegEditions\\BootlegEditionCreator.cs",
+      "Line": 634,
+      "Text": "////////////////////////",
+      "Context": "            //\r\n            progressCallback?.Invoke(Common.Messaging.Common.ProcessPhase.ApplyingImage, true, 0, \u0022Installing apps\u0022);\r\n\r\n            //////////////////////// TODO ////////////////////////\r\n\r\n            //\r\n            // Cleanup",
+      "StartLine": 631,
+      "EndLine": 637
+    },
+    {
+      "Id": 38,
+      "Type": "TODO",
+      "File": "src\\UnifiedUpdatePlatform.Media.Creator\\CDImage\\DiscImageFactory.cs",
+      "Line": 188,
+      "Text": "proper labelling of the disc image",
+      "Context": "                progressCallback?.Invoke(Common.Messaging.Common.ProcessPhase.CreatingISO, IsIndeterminate, ProgressPercentage, Operation);\r\n            }\r\n\r\n            // TODO proper labelling of the disc image\r\n            result = CDImageWrapper.GenerateISOImage(OutputISOPath, OutputMediaPath, label, suppressAnyKeyPrompt, cdcallback);\r\n\r\n        exit:",
+      "StartLine": 185,
+      "EndLine": 191
+    },
+    {
+      "Id": 39,
+      "Type": "TODO",
+      "File": "src\\Applications\\UUPSort\\XmlMum\\Assembly.cs",
+      "Line": 52,
+      "Text": "trustInfo",
+      "Context": "            get; set;\r\n        }\r\n\r\n        //TODO: trustInfo\r\n    }\r\n}",
+      "StartLine": 49,
+      "EndLine": 54
+    }
+  ]
+}

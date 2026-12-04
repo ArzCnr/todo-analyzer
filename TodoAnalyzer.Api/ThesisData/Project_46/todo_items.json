@@ -1,0 +1,245 @@
+{
+  "Project": "in0finite/SanAndreasUnity",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "Assets\\Scripts\\Behaviours\\NPCPedSpawner.cs",
+      "Line": 235,
+      "Text": "initialize PedDefinition right after ped is created, so we don\u0027t have to wait 1 frame until it is available",
+      "Context": "\r\n            var newPed = this.SpawnPed(worldSystemArea, pathNode);\r\n\r\n            // TODO: initialize PedDefinition right after ped is created, so we don\u0027t have to wait 1 frame until it is available\r\n            yield return null;\r\n            yield return null;\r\n",
+      "StartLine": 232,
+      "EndLine": 238
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "Assets\\Scripts\\Behaviours\\PedModel.cs",
+      "Line": 120,
+      "Text": "this class should not be aware of Ped class",
+      "Context": "\t\tprivate List\u003CFrameAnimData\u003E m_originalFrameDatas = new List\u003CFrameAnimData\u003E ();\r\n\t\tpublic List\u003CFrameAnimData\u003E OriginalFrameDatas { get { return m_originalFrameDatas; } }\r\n\r\n\t\t// TODO: this class should not be aware of Ped class\r\n\t\tprivate Ped m_ped;\r\n\r\n\t\t/// \u003Csummary\u003E Velocity of the model extracted from animation. \u003C/summary\u003E",
+      "StartLine": 117,
+      "EndLine": 123
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "Assets\\Scripts\\Behaviours\\PedModel.cs",
+      "Line": 142,
+      "Text": "this function should be removed, and all skeleton updates should be done by state classes",
+      "Context": "\r\n        private void LateUpdate()\r\n        {\r\n\t\t\t// TODO: this function should be removed, and all skeleton updates should be done by state classes\r\n\r\n            if (_root == null) return;\r\n",
+      "StartLine": 139,
+      "EndLine": 145
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "Assets\\Scripts\\Behaviours\\PedModel.cs",
+      "Line": 206,
+      "Text": "we should first reset all anim parameters (eg mixing transforms) ?",
+      "Context": "\t\t\tLoadModel(Definition.ModelName, Definition.TextureDictionaryName);\r\n\r\n\t\t\t// save original model state\r\n\t\t\t// TODO: we should first reset all anim parameters (eg mixing transforms) ?\r\n\r\n\t\t\tvar state = PlayAnim(AnimGroup.WalkCycle, AnimIndex.Idle);\r\n",
+      "StartLine": 203,
+      "EndLine": 209
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "Assets\\Scripts\\Commands\\CommandManager.cs",
+      "Line": 144,
+      "Text": "add support for arguments that have spaces, i.e. those enclosed with quotes",
+      "Context": "\r\n        public static string[] SplitCommandIntoArguments(string command)\r\n        {\r\n            // TODO: add support for arguments that have spaces, i.e. those enclosed with quotes\r\n\r\n            return command.Split(new string[] {\u0022 \u0022, \u0022\\t\u0022}, System.StringSplitOptions.RemoveEmptyEntries);\r\n        }",
+      "StartLine": 141,
+      "EndLine": 147
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "Assets\\Scripts\\Networking\\NetStatus.cs",
+      "Line": 88,
+      "Text": "This method should be corrected to return: is client active.",
+      "Context": "\r\n\t\t/// \u003Csummary\u003E\r\n\t\t/// Is client connected ?\r\n\t\t/// TODO: This method should be corrected to return: is client active.\r\n\t\t/// \u003C/summary\u003E\r\n\t\tpublic\tstatic\tbool\tIsClient() {\r\n\t\t\treturn NetStatus.IsClientConnected();",
+      "StartLine": 85,
+      "EndLine": 91
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "Assets\\Scripts\\Networking\\NetworkedVehicleDetachedPart.cs",
+      "Line": 52,
+      "Text": "check if it is null",
+      "Context": "                    vehicleInfo.numReferences--;\r\n                    if (vehicleInfo.numReferences \u003C= 0)\r\n                    {\r\n                        // TODO: check if it is null\r\n                        Object.Destroy(vehicleInfo.frames.gameObject);\r\n                        s_dummyObjectsPerVehicle.Remove(m_net_vehicleNetId);\r\n                    }",
+      "StartLine": 49,
+      "EndLine": 55
+    },
+    {
+      "Id": 8,
+      "Type": "FIXME",
+      "File": "Assets\\Scripts\\Behaviours\\Ped\\PlayerController.cs",
+      "Line": 185,
+      "Text": "Camera rotation should be done by ped\u0027s current state. We should only assign mouse move input.",
+      "Context": "\t\t\t{\r\n\t\t\t\t// rotate camera\r\n\r\n\t\t\t\t// FIXME: Camera rotation should be done by ped\u0027s current state. We should only assign mouse move input.\r\n\r\n\t\t\t\tvar mouseDelta = new Vector2(customInput.GetAxisRaw(\u0022Mouse X\u0022), customInput.GetAxisRaw(\u0022Mouse Y\u0022));\r\n                var rightAnalogDelta = new Vector2(customInput.GetAxisRaw(\u0022Joystick X\u0022), customInput.GetAxisRaw(\u0022Joystick Y\u0022));",
+      "StartLine": 182,
+      "EndLine": 188
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "Assets\\Scripts\\Behaviours\\PedAI\\EscapeState.cs",
+      "Line": 22,
+      "Text": "exit vehicle",
+      "Context": "\r\n        public override void UpdateState()\r\n        {\r\n            // TODO: exit vehicle\r\n\r\n            if (PedAI.ArrivedAtDestinationNode(_pathMovementData, _ped.transform))\r\n            {",
+      "StartLine": 19,
+      "EndLine": 25
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "Assets\\Scripts\\Behaviours\\Vehicles\\VehicleController.cs",
+      "Line": 199,
+      "Text": "also send velocity of rigid body",
+      "Context": "            // - so that server can predict position and velocity of rigid body\r\n            PedSync.Local.SendVehicleInput(m_vehicle.Input);\r\n\r\n            // TODO: also send velocity of rigid body\r\n\r\n            if (!NetStatus.IsServer \u0026\u0026 !VehicleManager.Instance.controlInputOnLocalPlayer)\r\n            {",
+      "StartLine": 196,
+      "EndLine": 202
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "Assets\\Scripts\\Behaviours\\Vehicles\\Vehicle_Physics.cs",
+      "Line": 156,
+      "Text": "look at flags",
+      "Context": "\r\n        private bool ShouldSteer(Wheel wheel)\r\n        {\r\n            // TODO: look at flags\r\n            return wheel.IsFront;\r\n        }\r\n",
+      "StartLine": 153,
+      "EndLine": 159
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "Assets\\Scripts\\Behaviours\\Vehicles\\Vehicle_Spawning.cs",
+      "Line": 685,
+      "Text": "add weather checking, when weather is implemented.",
+      "Context": "\r\n        private bool IsValidCompRule(int nRule)\r\n        {\r\n            //    TODO add weather checking, when weather is implemented.\r\n            Boolean isRainingNow = false;\r\n\r\n            return (nRule != (int)VehicleComponentsRules.ONLY_WHEN_RAINING)",
+      "StartLine": 682,
+      "EndLine": 688
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "Assets\\Scripts\\Behaviours\\World\\Water.cs",
+      "Line": 38,
+      "Text": "what to do with faces that don\u0027t have WaterFlags.Visible flag ?",
+      "Context": "\r\n            WaterFile file = new WaterFile(Importing.Archive.ArchiveManager.PathToCaseSensitivePath(Config.GetPath(\u0022water_path\u0022)));\r\n\r\n            // TODO: what to do with faces that don\u0027t have WaterFlags.Visible flag ?\r\n            // - it seems that those faces are transparent, usually used for very shallow waters\r\n\r\n            var faces = file.Faces.Where(f =\u003E (f.Flags \u0026 WaterFlags.Visible) == WaterFlags.Visible);",
+      "StartLine": 35,
+      "EndLine": 41
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "Assets\\Scripts\\Importing\\Audio\\GTAAudio.cs",
+      "Line": 64,
+      "Text": "",
+      "Context": "                {\r\n                    /*if (filesMode == EGTAAudioFilesMode.Create)\r\n                    {\r\n                        // TODO\r\n                    }\r\n                    else*/\r\n                    if (Directory.Exists(directory))",
+      "StartLine": 61,
+      "EndLine": 67
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "Assets\\Scripts\\Importing\\Conversion\\CollisionModel.cs",
+      "Line": 216,
+      "Text": "MeshCollider",
+      "Context": "                });\r\n            }\r\n\r\n            // TODO: MeshCollider\r\n\r\n\r\n\t\t\tProfiler.EndSample ();",
+      "StartLine": 213,
+      "EndLine": 219
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "Assets\\Scripts\\Importing\\Conversion\\Geometry.cs",
+      "Line": 178,
+      "Text": "",
+      "Context": "            // Paint job\r\n            new Color32(60, 255, 0, 255),\r\n            new Color32(255, 0, 175, 255),\r\n            new Color32(60, 255, 0, 255),  // TODO\r\n            new Color32(255, 0, 175, 255), // TODO\r\n\r\n            // Head lights",
+      "StartLine": 175,
+      "EndLine": 181
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "Assets\\Scripts\\Importing\\Conversion\\Geometry.cs",
+      "Line": 179,
+      "Text": "",
+      "Context": "            new Color32(60, 255, 0, 255),\r\n            new Color32(255, 0, 175, 255),\r\n            new Color32(60, 255, 0, 255),  // TODO\r\n            new Color32(255, 0, 175, 255), // TODO\r\n\r\n            // Head lights\r\n            new Color32(255, 175, 0, 255),   // L",
+      "StartLine": 176,
+      "EndLine": 182
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "Assets\\Scripts\\Importing\\GXT\\GXT.cs",
+      "Line": 134,
+      "Text": "this should be double checked; I think it could be used a lib method.",
+      "Context": "\t\t\tfor (int i = 0; i \u003C entryOffsets.Count; i\u002B\u002B)\r\n\t\t\t{\r\n\t\t\t\tvar entryName = entryNames[i];\r\n\t\t\t\t//todo this should be double checked; I think it could be used a lib method.\r\n\t\t\t\t//but not familiar with relevant api. \r\n\t\t\t\tfor (int j = entryOffsets[i]; ; j\u002B\u002B)\r\n\t\t\t\t{",
+      "StartLine": 131,
+      "EndLine": 137
+    },
+    {
+      "Id": 19,
+      "Type": "TODO",
+      "File": "Assets\\Scripts\\Importing\\Paths\\NodeFile.cs",
+      "Line": 136,
+      "Text": "according to https://gtamods.com/wiki/Paths_%28GTA_SA%29  only the active area and those surrounding it should be loaded at a time",
+      "Context": "        {\r\n            _nodeFiles.Clear();\r\n\r\n            //TODO: according to https://gtamods.com/wiki/Paths_%28GTA_SA%29  only the active area and those surrounding it should be loaded at a time\r\n            for (int i = 0; i \u003C 64; i\u002B\u002B)\r\n            {\r\n                using (Stream node = Archive.ArchiveManager.ReadFile(\u0022nodes\u0022 \u002B i \u002B \u0022.dat\u0022))",
+      "StartLine": 133,
+      "EndLine": 139
+    },
+    {
+      "Id": 20,
+      "Type": "TODO",
+      "File": "Assets\\Scripts\\Behaviours\\Ped\\States\\BaseAimMovementState.cs",
+      "Line": 204,
+      "Text": "actually, spine direction should be the same as ped\u0027s direction, not aim direction",
+      "Context": "\t\t\t// now apply offset to spine rotation\r\n\t\t\t// this has to be done because spine is not rotated properly - is it intentionally done, or is it error in model importing ?\r\n\r\n\t\t\t// TODO: actually, spine direction should be the same as ped\u0027s direction, not aim direction\r\n\r\n\t\t\tVector3 eulers = ped.WeaponHolder.SpineOffset;\r\n\t\t\tif (ped.CurrentWeapon.HasFlag (GunFlag.AIMWITHARM))",
+      "StartLine": 201,
+      "EndLine": 207
+    },
+    {
+      "Id": 21,
+      "Type": "TODO",
+      "File": "Assets\\Scripts\\Behaviours\\Ped\\States\\DriveByState.cs",
+      "Line": 11,
+      "Text": "",
+      "Context": "    public class DriveByState : VehicleSittingState, IAimState\r\n    {\r\n        \r\n        // TODO:\r\n        // - add real aim anims ?\r\n        // - drive-by exiting state - activated when going from drive-by to sitting state, or when trying to exit vehicle\r\n        // - weapon\u0027s gun flash should depend on last time when fired, not on anim time - maybe don\u0027t change it, because we may play real aim anims",
+      "StartLine": 8,
+      "EndLine": 14
+    },
+    {
+      "Id": 22,
+      "Type": "TODO",
+      "File": "Assets\\Scripts\\Behaviours\\Ped\\States\\VehicleEnteringState.cs",
+      "Line": 79,
+      "Text": "this should be done when ped enters the car - or, it should be removed, because",
+      "Context": "\r\n\t\t\tif (seat.IsDriver)\r\n\t\t\t{\r\n\t\t\t\t// TODO: this should be done when ped enters the car - or, it should be removed, because\r\n\t\t\t\t// vehicle should know if it has a driver\r\n\t\t\t\tvehicle.StartControlling();\r\n",
+      "StartLine": 76,
+      "EndLine": 82
+    },
+    {
+      "Id": 23,
+      "Type": "TODO",
+      "File": "Assets\\Scripts\\Behaviours\\Ped\\States\\VehicleExitingState.cs",
+      "Line": 63,
+      "Text": "no need for this, vehicle should know when there is no driver",
+      "Context": "\t\t{\r\n\t\t\tBaseVehicleState.PreparePedForVehicle(m_ped, this.CurrentVehicle, this.CurrentVehicleSeat);\r\n\r\n\t\t\t// TODO: no need for this, vehicle should know when there is no driver\r\n\t\t\t// TODO: but, right now, this should be included in cleanup\r\n\t\t\tif (this.CurrentVehicleSeat.IsDriver)\r\n\t\t\t\tthis.CurrentVehicle.StopControlling();",
+      "StartLine": 60,
+      "EndLine": 66
+    },
+    {
+      "Id": 24,
+      "Type": "TODO",
+      "File": "Assets\\Scripts\\Behaviours\\Ped\\States\\VehicleExitingState.cs",
+      "Line": 64,
+      "Text": "but, right now, this should be included in cleanup",
+      "Context": "\t\t\tBaseVehicleState.PreparePedForVehicle(m_ped, this.CurrentVehicle, this.CurrentVehicleSeat);\r\n\r\n\t\t\t// TODO: no need for this, vehicle should know when there is no driver\r\n\t\t\t// TODO: but, right now, this should be included in cleanup\r\n\t\t\tif (this.CurrentVehicleSeat.IsDriver)\r\n\t\t\t\tthis.CurrentVehicle.StopControlling();\r\n\t\t\t",
+      "StartLine": 61,
+      "EndLine": 67
+    }
+  ]
+}

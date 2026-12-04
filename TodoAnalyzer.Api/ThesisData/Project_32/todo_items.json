@@ -1,0 +1,225 @@
+{
+  "Project": "grpc/grpc-dotnet",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "src\\Grpc.Core.Api\\ContextPropagationToken.cs",
+      "Line": 21,
+      "Text": "(jtattermusch): revisit deletion of ContextPropagationToken once Grpc.Core is past end-of-support.",
+      "Context": "\r\nnamespace Grpc.Core;\r\n\r\n// TODO(jtattermusch): revisit deletion of ContextPropagationToken once Grpc.Core is past end-of-support.\r\n/// \u003Csummary\u003E\r\n/// Token for propagating context of server side handlers to child calls.\r\n/// In situations when a backend is making calls to another backend,",
+      "StartLine": 18,
+      "EndLine": 24
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "src\\Grpc.Core.Api\\IServerStreamWriter.cs",
+      "Line": 32,
+      "Text": "(jtattermusch): consider just using IAsyncStreamWriter instead of this interface.",
+      "Context": "/// \u003C/summary\u003E\r\npublic interface IServerStreamWriter\u003Cin T\u003E : IAsyncStreamWriter\u003CT\u003E\r\n{\r\n    // TODO(jtattermusch): consider just using IAsyncStreamWriter instead of this interface.\r\n}",
+      "StartLine": 29,
+      "EndLine": 33
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "src\\Grpc.Core.Api\\Status.cs",
+      "Line": 22,
+      "Text": "(jtattermusch): make the Status struct readonly",
+      "Context": "\r\nnamespace Grpc.Core;\r\n\r\n// TODO(jtattermusch): make the Status struct readonly\r\n/// \u003Csummary\u003E\r\n/// Represents RPC result, which consists of \u003Csee cref=\u0022StatusCode\u0022/\u003E and an optional detail string.\r\n/// \u003C/summary\u003E",
+      "StartLine": 19,
+      "EndLine": 25
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "src\\Grpc.Core.Api\\VersionInfo.cs",
+      "Line": 28,
+      "Text": "(jtattermusch): how to propagate versions from https://github.com/grpc/grpc-dotnet/blob/f238855fcb77cec01e87eb9cc08680c3420c132f/Directory.Build.props#L8-L10version into",
+      "Context": "/// \u003C/summary\u003E\r\npublic static class VersionInfo\r\n{\r\n    // TODO(jtattermusch): how to propagate versions from https://github.com/grpc/grpc-dotnet/blob/f238855fcb77cec01e87eb9cc08680c3420c132f/Directory.Build.props#L8-L10version into\r\n    // public const string values?\r\n\r\n    /// \u003Csummary\u003E",
+      "StartLine": 25,
+      "EndLine": 31
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "src\\Grpc.HealthCheck\\HealthServiceImpl.cs",
+      "Line": 241,
+      "Text": "(jtattermusch): returning specific status from server handler is not supported yet.",
+      "Context": "            {\r\n                if (throwOnNotFound)\r\n                {\r\n                    // TODO(jtattermusch): returning specific status from server handler is not supported yet.\r\n                    throw new RpcException(new Status(StatusCode.NotFound, \u0022\u0022));\r\n                }\r\n                else",
+      "StartLine": 238,
+      "EndLine": 244
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "test\\Grpc.Core.Api.Tests\\CallOptionsTest.cs",
+      "Line": 45,
+      "Text": "(jtattermusch): add back test for .WithPropagationToken() method",
+      "Context": "        var writeOptions = new WriteOptions();\r\n        Assert.AreSame(writeOptions, options.WithWriteOptions(writeOptions).WriteOptions);\r\n\r\n        // TODO(jtattermusch): add back test for .WithPropagationToken() method\r\n        // var propagationToken = new ContextPropagationTokenImpl(CallSafeHandle.NullInstance, DateTime.UtcNow,\r\n        //     CancellationToken.None, ContextPropagationOptions.Default);\r\n        // Assert.AreSame(propagationToken, options.WithPropagationToken(propagationToken).PropagationToken);",
+      "StartLine": 42,
+      "EndLine": 48
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "test\\Grpc.HealthCheck.Tests\\HealthClientServerTest.cs",
+      "Line": 78,
+      "Text": "(jtattermusch): add test with timeout once timeouts are supported",
+      "Context": "        Assert.AreEqual(StatusCode.NotFound, ex.Status.StatusCode);\r\n    }\r\n\r\n    // TODO(jtattermusch): add test with timeout once timeouts are supported\r\n}",
+      "StartLine": 75,
+      "EndLine": 79
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "testassets\\BenchmarkWorkerWebsite\\ServerRunners.cs",
+      "Line": 61,
+      "Text": "(jtattermusch): add support for port autoselection",
+      "Context": "        int port = config.Port;\r\n        if (port == 0)\r\n        {\r\n            // TODO(jtattermusch): add support for port autoselection\r\n            port = 50055;\r\n            logger.LogWarning(\u0022Grpc.AspNetCore server doesn\u0027t support autoselecting of listening port. Setting port explictly to \u0022 \u002B port);\r\n        }",
+      "StartLine": 58,
+      "EndLine": 64
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "testassets\\BenchmarkWorkerWebsite\\ServerRunners.cs",
+      "Line": 72,
+      "Text": "(jtattermusch): use TLS if config.SecurityParams != null",
+      "Context": "            {\r\n                options.ListenAnyIP(port, listenOptions =\u003E\r\n                {\r\n                    // TODO(jtattermusch): use TLS if config.SecurityParams != null\r\n                    listenOptions.Protocols = HttpProtocols.Http2;\r\n                });\r\n            });",
+      "StartLine": 69,
+      "EndLine": 75
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "testassets\\BenchmarkWorkerWebsite\\ServerRunners.cs",
+      "Line": 86,
+      "Text": "(jtattermusch): use startup with given generic service",
+      "Context": "            else if (config.ServerType == ServerType.AsyncGenericServer)\r\n            {\r\n                var genericService = new GenericServiceImpl(config.PayloadConfig.BytebufParams.RespSize);\r\n                // TODO(jtattermusch): use startup with given generic service\r\n                throw new ArgumentException(\u0022Generice service is not yet implemented.\u0022);\r\n            }\r\n            else",
+      "StartLine": 83,
+      "EndLine": 89
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "testassets\\Shared\\InteropClient.cs",
+      "Line": 495,
+      "Text": "(jtattermusch): we need this to ensure call has been initiated once we cancel it.",
+      "Context": "        var cts = new CancellationTokenSource();\r\n        using (var call = client.StreamingInputCall(cancellationToken: cts.Token))\r\n        {\r\n            // TODO(jtattermusch): we need this to ensure call has been initiated once we cancel it.\r\n            await Task.Delay(1000);\r\n            cts.Cancel();\r\n",
+      "StartLine": 492,
+      "EndLine": 498
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "testassets\\Shared\\InteropClient.cs",
+      "Line": 871,
+      "Text": "(JamesNK): PEM loading logic from https://stackoverflow.com/a/10498045/11829",
+      "Context": "        };\r\n    }\r\n\r\n    // TODO(JamesNK): PEM loading logic from https://stackoverflow.com/a/10498045/11829\r\n    // .NET does not have a built-in API for loading pem files\r\n    // Consider providing ca file in a different format and removing method\r\n    private byte[]? GetBytesFromPem(string pemString, string section)",
+      "StartLine": 868,
+      "EndLine": 874
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "src\\dotnet-grpc\\Commands\\CommandBase.cs",
+      "Line": 143,
+      "Text": "(johluo): Consider logging a message indicating what went wrong and actions, if any, to be taken to resolve possible issues.",
+      "Context": "        }\r\n        catch\r\n        {\r\n            // TODO (johluo): Consider logging a message indicating what went wrong and actions, if any, to be taken to resolve possible issues.\r\n            // Currently not logging anything since the fwlink is not published yet.\r\n            return null;\r\n        }",
+      "StartLine": 140,
+      "EndLine": 146
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "src\\Grpc.AspNetCore.Server\\Internal\\HttpContextServerCallContext.cs",
+      "Line": 98,
+      "Text": "(JamesNK) - Test what should be output when used with UDS and named pipes",
+      "Context": "                case AddressFamily.InterNetworkV6:\r\n                    return $\u0022ipv6:[{connection.RemoteIpAddress}]:{connection.RemotePort}\u0022;\r\n                default:\r\n                    // TODO(JamesNK) - Test what should be output when used with UDS and named pipes\r\n                    return $\u0022unknown:{connection.RemoteIpAddress}:{connection.RemotePort}\u0022;\r\n            }\r\n        }",
+      "StartLine": 95,
+      "EndLine": 101
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "src\\Grpc.AspNetCore.Server\\Internal\\HttpContextServerCallContext.cs",
+      "Line": 343,
+      "Text": "(JunTaoLuo, JamesNK): Currently blocked on ContextPropagationToken implementation in Grpc.Core.Api",
+      "Context": "\r\n    protected override ContextPropagationToken CreatePropagationTokenCore(ContextPropagationOptions? options)\r\n    {\r\n        // TODO(JunTaoLuo, JamesNK): Currently blocked on ContextPropagationToken implementation in Grpc.Core.Api\r\n        // https://github.com/grpc/grpc-dotnet/issues/40\r\n        throw new NotImplementedException(\u0022CreatePropagationToken will be implemented in a future version.\u0022);\r\n    }",
+      "StartLine": 340,
+      "EndLine": 346
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "src\\Grpc.AspNetCore.Web\\Internal\\GrpcWebFeature.cs",
+      "Line": 100,
+      "Text": "(JamesNK): When CompleteAsync is called from another thread (e.g. deadline exceeded),",
+      "Context": "\r\n    public async Task CompleteAsync()\r\n    {\r\n        // TODO(JamesNK): When CompleteAsync is called from another thread (e.g. deadline exceeded),\r\n        // there is the potential for the main thread and CompleteAsync to both be writing to the response.\r\n        // Shouldn\u0027t matter to the client because it will have already thrown deadline exceeded error, but\r\n        // the response could return badly formatted trailers.",
+      "StartLine": 97,
+      "EndLine": 103
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "src\\Grpc.Core.Api\\Utils\\EncodingExtensions.cs",
+      "Line": 23,
+      "Text": "(jtattermusch): revisit what uses this code and delete once possible.",
+      "Context": "\r\nnamespace Grpc.Core.Api.Utils;\r\n\r\n// TODO(jtattermusch): revisit what uses this code and delete once possible.\r\ninternal static class EncodingExtensions\r\n{\r\n    /// \u003Csummary\u003E",
+      "StartLine": 20,
+      "EndLine": 26
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "src\\Grpc.Net.ClientFactory\\Internal\\DefaultClientActivator.cs",
+      "Line": 54,
+      "Text": "(JamesNK): Compiler thinks activator is nullable",
+      "Context": "                ref _lock,\r\n                _createActivator);\r\n\r\n            // TODO(JamesNK): Compiler thinks activator is nullable\r\n            // Possibly remove in the future when compiler is fixed\r\n            return activator!;\r\n        }",
+      "StartLine": 51,
+      "EndLine": 57
+    },
+    {
+      "Id": 19,
+      "Type": "TODO",
+      "File": "test\\FunctionalTests\\Infrastructure\\GrpcTestFixture.cs",
+      "Line": 238,
+      "Text": "(JamesNK): There is a bug with SocketsHttpHandler and HTTP/3 that prevents calls",
+      "Context": "\r\n        if (endpointName == TestServerEndpointName.Http3WithTls)\r\n        {\r\n            // TODO(JamesNK): There is a bug with SocketsHttpHandler and HTTP/3 that prevents calls\r\n            // upgrading from 2 to 3. Force HTTP/3 calls to require that protocol.\r\n            handler = new Http3DelegatingHandler(handler);\r\n        }",
+      "StartLine": 235,
+      "EndLine": 241
+    },
+    {
+      "Id": 20,
+      "Type": "TODO",
+      "File": "perf\\benchmarkapps\\QpsWorker\\Infrastructure\\InterarrivalTimers.cs",
+      "Line": 69,
+      "Text": "(jtattermusch): probably only works well for a relatively low interarrival rate",
+      "Context": "        int millisTimeout = (int) Math.Round(waitDuration.TotalMilliseconds);\r\n        if (millisTimeout \u003E 0)\r\n        {\r\n            // TODO(jtattermusch): probably only works well for a relatively low interarrival rate\r\n            Thread.Sleep(millisTimeout);\r\n        }\r\n    }",
+      "StartLine": 66,
+      "EndLine": 72
+    },
+    {
+      "Id": 21,
+      "Type": "TODO",
+      "File": "perf\\benchmarkapps\\QpsWorker\\Infrastructure\\InterarrivalTimers.cs",
+      "Line": 80,
+      "Text": "(jtattermusch): probably only works well for a relatively low interarrival rate",
+      "Context": "        int millisTimeout = (int) Math.Round(waitDuration.TotalMilliseconds);\r\n        if (millisTimeout \u003E 0)\r\n        {\r\n            // TODO(jtattermusch): probably only works well for a relatively low interarrival rate\r\n            await Task.Delay(millisTimeout);\r\n        }\r\n    }",
+      "StartLine": 77,
+      "EndLine": 83
+    },
+    {
+      "Id": 22,
+      "Type": "TODO",
+      "File": "src\\Grpc.Net.Client\\Internal\\Http\\PushUnaryContent.cs",
+      "Line": 24,
+      "Text": "Still need generic args?",
+      "Context": "\r\nnamespace Grpc.Net.Client.Internal;\r\n\r\n// TODO: Still need generic args?\r\ninternal sealed class PushUnaryContent\u003CTRequest, TResponse\u003E : HttpContent\r\n    where TRequest : class\r\n    where TResponse : class",
+      "StartLine": 21,
+      "EndLine": 27
+    }
+  ]
+}

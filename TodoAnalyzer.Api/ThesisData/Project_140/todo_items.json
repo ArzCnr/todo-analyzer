@@ -1,0 +1,125 @@
+{
+  "Project": "xoofx/zio",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "src\\Zio\\FileSystems\\FileSystemEventDispatcher.cs",
+      "Line": 163,
+      "Text": "reduce allocations",
+      "Context": "                return;\r\n            }\r\n\r\n            watchersSnapshot = _watchers.ToList(); // TODO: reduce allocations\r\n        }\r\n\r\n        // The events should be called on a separate thread because the filesystem code",
+      "StartLine": 160,
+      "EndLine": 166
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "src\\Zio\\FileSystems\\MemoryFileSystem.cs",
+      "Line": 646,
+      "Text": "Add checks between mode and access",
+      "Context": "                parentDirectory = null;\r\n            }\r\n\r\n            // TODO: Add checks between mode and access\r\n\r\n            // Create a memory file stream\r\n            var stream = new MemoryFileStream(this, fileNode, isReading, isWriting, isExclusive);",
+      "StartLine": 643,
+      "EndLine": 649
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "src\\Zio\\FileSystems\\MemoryFileSystem.cs",
+      "Line": 1320,
+      "Text": "Split the flags between parent and node to make the code more clear",
+      "Context": "\r\n    private NodeResult EnterFindNode(UPath path, FindNodeFlags flags, FileShare? share, params NodeResult[] existingNodes)\r\n    {\r\n        // TODO: Split the flags between parent and node to make the code more clear\r\n        var result = new NodeResult();\r\n\r\n        // This method should be always called with at least one of these",
+      "StartLine": 1317,
+      "EndLine": 1323
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "src\\Zio\\FileSystems\\MemoryFileSystem.cs",
+      "Line": 1879,
+      "Text": "cache this",
+      "Context": "            var dispatcher = FileSystem.TryGetDispatcher();\r\n            if (dispatcher != null)\r\n            {\r\n                // TODO: cache this\r\n                var path = GeneratePath();\r\n\r\n                dispatcher.RaiseChange(path);",
+      "StartLine": 1876,
+      "EndLine": 1882
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "src\\Zio\\FileSystems\\MountFileSystem.cs",
+      "Line": 285,
+      "Text": "Add support for Copy \u002B Delete ?",
+      "Context": "        }\r\n        else\r\n        {\r\n            // TODO: Add support for Copy \u002B Delete ?\r\n            throw new NotSupportedException($\u0022Cannot move directory between mount \u0060{originalSrcPath}\u0060 and \u0060{originalDestPath}\u0060\u0022);\r\n        }\r\n    }",
+      "StartLine": 282,
+      "EndLine": 288
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "src\\Zio\\FileSystems\\MountFileSystem.cs",
+      "Line": 370,
+      "Text": "Add support for moving file between filesystems (Copy\u002BDelete) ?",
+      "Context": "        }\r\n        else\r\n        {\r\n            // TODO: Add support for moving file between filesystems (Copy\u002BDelete) ?\r\n            throw new NotSupportedException($\u0022Cannot replace file between mount \u0060{originalSrcPath}\u0060, \u0060{originalDestPath}\u0060 and \u0060{originalDestBackupPath}\u0060\u0022);\r\n        }\r\n    }",
+      "StartLine": 367,
+      "EndLine": 373
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "src\\Zio\\FileSystems\\MountFileSystem.cs",
+      "Line": 909,
+      "Text": "create/delete events when mounts are added/removed",
+      "Context": "    /// \u003Cinheritdoc /\u003E\r\n    protected override IFileSystemWatcher WatchImpl(UPath path)\r\n    {\r\n        // TODO: create/delete events when mounts are added/removed\r\n        \r\n        var watcher = new AggregateWatcher(this, path);\r\n",
+      "StartLine": 906,
+      "EndLine": 912
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "src\\Zio\\FileSystems\\PhysicalFileSystem.cs",
+      "Line": 161,
+      "Text": "Add atomic version using File.Replace coming with .NET Standard 2.0",
+      "Context": "        CopyFileImpl(srcPath, destPath, true);\r\n        DeleteFileImpl(srcPath);\r\n\r\n        // TODO: Add atomic version using File.Replace coming with .NET Standard 2.0\r\n    }\r\n\r\n    /// \u003Cinheritdoc /\u003E",
+      "StartLine": 158,
+      "EndLine": 164
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "src\\Zio.Tests\\FileSystems\\TestFileSystemCompactBase.cs",
+      "Line": 342,
+      "Text": "check that tata.txt was correctly removed",
+      "Context": "            fs.WriteAllText(\u0022/tata.txt\u0022, \u0022yo3\u0022);\r\n            Assert.IsTrue(fs.FileExists(\u0022/tata.txt\u0022));\r\n            fs.ReplaceFile(\u0022/toto.txt\u0022, \u0022/titi.txt\u0022, \u0022/tata.txt\u0022, true);\r\n            // TODO: check that tata.txt was correctly removed\r\n        }\r\n    }\r\n",
+      "StartLine": 339,
+      "EndLine": 345
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "src\\Zio.Tests\\FileSystems\\TestPhysicalFileSystem.cs",
+      "Line": 77,
+      "Text": "Add more tests",
+      "Context": "    [TestMethod]\r\n    public void TestCopyFileCross()\r\n    {\r\n        // TODO: Add more tests\r\n        var from = new MemoryFileSystem();\r\n        from.WriteAllText(\u0022/test.txt\u0022, \u0022test\u0022);\r\n        var fs = new PhysicalFileSystem();",
+      "StartLine": 74,
+      "EndLine": 80
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "src\\Zio.Tests\\FileSystems\\TestSubFileSystem.cs",
+      "Line": 40,
+      "Text": "We could add another test just to make sure that files can be created...etc. But the test above should already cover the code provided in SubFileSystem",
+      "Context": "            Assert.Throws\u003CInvalidOperationException\u003E(() =\u003E subfs.ConvertPathFromInternal(@\u0022C:\\\u0022));\r\n        }\r\n\r\n        // TODO: We could add another test just to make sure that files can be created...etc. But the test above should already cover the code provided in SubFileSystem\r\n    }\r\n\r\n    [TestMethod]",
+      "StartLine": 37,
+      "EndLine": 43
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "src\\Zio.Tests\\FileSystems\\TestZipArchiveFileSystemCompact.cs",
+      "Line": 413,
+      "Text": "check that tata.txt was correctly removed",
+      "Context": "            fs.WriteAllText(\u0022/tata.txt\u0022, \u0022yo3\u0022);\r\n            Assert.IsTrue(fs.FileExists(\u0022/tata.txt\u0022));\r\n            fs.ReplaceFile(\u0022/toto.txt\u0022, \u0022/titi.txt\u0022, \u0022/tata.txt\u0022, true);\r\n            // TODO: check that tata.txt was correctly removed\r\n        }\r\n    }\r\n",
+      "StartLine": 410,
+      "EndLine": 416
+    }
+  ]
+}

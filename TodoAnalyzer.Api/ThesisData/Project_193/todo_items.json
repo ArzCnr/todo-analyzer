@@ -1,0 +1,135 @@
+{
+  "Project": "xunki/RemoteDesktopManage",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "RemoteDesktopManage\\MetroFramework\\Drawing\\Html\\CssBox.cs",
+      "Line": 1091,
+      "Text": "Would this be right?",
+      "Context": "\r\n                    //Check for family on the right\r\n                    string rightSide = value.Substring(mustBePos \u002B mustBe.Length);\r\n                    string fontFamily = rightSide.Trim(); //Parser.Search(Parser.CssFontFamily, rightSide); //TODO: Would this be right?\r\n\r\n                    //Check for font-size and line-height\r\n                    string fontSize = mustBe;",
+      "StartLine": 1088,
+      "EndLine": 1094
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "RemoteDesktopManage\\MetroFramework\\Drawing\\Html\\CssBox.cs",
+      "Line": 1115,
+      "Text": "Interpret font values of: caption | icon | menu | message-box | small-caption | status-bar",
+      "Context": "                else\r\n                {\r\n                    // Check for: caption | icon | menu | message-box | small-caption | status-bar\r\n                    //TODO: Interpret font values of: caption | icon | menu | message-box | small-caption | status-bar\r\n                }\r\n            }\r\n        }",
+      "StartLine": 1112,
+      "EndLine": 1118
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "RemoteDesktopManage\\MetroFramework\\Drawing\\Html\\CssBox.cs",
+      "Line": 2848,
+      "Text": "Configure tab size",
+      "Context": "\r\n                        if (b.IsTab)\r\n                        {\r\n                            b.Width = ActualWordSpacing * 4; //TODO: Configure tab size\r\n                        }\r\n                        else if (b.IsLineBreak)\r\n                        {",
+      "StartLine": 2845,
+      "EndLine": 2851
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "RemoteDesktopManage\\MetroFramework\\Drawing\\Html\\CssBox.cs",
+      "Line": 2934,
+      "Text": "Aqu?me quede: no se mueve bien todo (probar con las tablas rojas)",
+      "Context": "            {\r\n                b.OffsetTop(amount);\r\n            }\r\n            //TODO: Aqu?me quede: no se mueve bien todo (probar con las tablas rojas)\r\n            Location = new PointF(Location.X, Location.Y \u002B amount);\r\n        }\r\n",
+      "StartLine": 2931,
+      "EndLine": 2937
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "RemoteDesktopManage\\MetroFramework\\Drawing\\Html\\CssLayoutEngine.cs",
+      "Line": 62,
+      "Text": "Check for floats",
+      "Context": "            float maxRight = blockBox.ActualRight - blockBox.ActualPaddingRight - blockBox.ActualBorderRightWidth;\r\n\r\n            //Get the start x and y of the blockBox\r\n            float startx = blockBox.Location.X \u002B blockBox.ActualPaddingLeft - 0 \u002B blockBox.ActualBorderLeftWidth; //TODO: Check for floats\r\n            float starty = blockBox.Location.Y \u002B blockBox.ActualPaddingTop - 0 \u002B blockBox.ActualBorderTopWidth;\r\n            float curx = startx \u002B blockBox.ActualTextIndent;\r\n            float cury = starty;",
+      "StartLine": 59,
+      "EndLine": 65
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "RemoteDesktopManage\\MetroFramework\\Drawing\\Html\\CssLayoutEngine.cs",
+      "Line": 468,
+      "Text": "Background rectangles are being deactivated when justifying text.",
+      "Context": "                    word.Left = lineBox.OwnerBox.ClientRight - word.Width;\r\n                }\r\n\r\n                //TODO: Background rectangles are being deactivated when justifying text.\r\n            }\r\n\r\n            ",
+      "StartLine": 465,
+      "EndLine": 471
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "RemoteDesktopManage\\MetroFramework\\Drawing\\Html\\CssLength.cs",
+      "Line": 121,
+      "Text": "Units behave different in paper and in screen!",
+      "Context": "            //Number of the length\r\n            string number = length.Substring(0, length.Length - 2);\r\n\r\n            //TODO: Units behave different in paper and in screen!\r\n            switch (u)\r\n            {\r\n                case CssConstants.Em:",
+      "StartLine": 118,
+      "EndLine": 124
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "RemoteDesktopManage\\MetroFramework\\Drawing\\Html\\CssLineBox.cs",
+      "Line": 255,
+      "Text": "Aqui me quede, checar poniendo \u0022by the\u0022 con un font-size de 3em",
+      "Context": "        /// \u003Cparam name=\u0022baseline\u0022\u003Ebaseline\u003C/param\u003E\r\n        internal void SetBaseLine(Graphics g,CssBox b, float baseline)\r\n        {\r\n            //TODO: Aqui me quede, checar poniendo \u0022by the\u0022 con un font-size de 3em\r\n            List\u003CCssBoxWord\u003E ws = WordsOf(b);\r\n\r\n            if (!Rectangles.ContainsKey(b)) return;",
+      "StartLine": 252,
+      "EndLine": 258
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "RemoteDesktopManage\\MetroFramework\\Drawing\\Html\\CssValue.cs",
+      "Line": 115,
+      "Text": "Units behave different in paper and in screen!",
+      "Context": "            //Number of the length\r\n            string number = length.Substring(0, length.Length - 2);\r\n\r\n            //TODO: Units behave different in paper and in screen!\r\n            switch (unit)\r\n            {\r\n                case CssConstants.Em:",
+      "StartLine": 112,
+      "EndLine": 118
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "RemoteDesktopManage\\MetroFramework\\Drawing\\Html\\CssValue.cs",
+      "Line": 321,
+      "Text": "CRITICAL! Don\u0027t split values on parenthesis (like rgb(0, 0, 0)) or quotes (\u0022strings\u0022)",
+      "Context": "        /// \u003Creturns\u003ESplitted and trimmed values\u003C/returns\u003E\r\n        public static string[] SplitValues(string value, char separator)\r\n        {\r\n            //TODO: CRITICAL! Don\u0027t split values on parenthesis (like rgb(0, 0, 0)) or quotes (\u0022strings\u0022)\r\n\r\n\r\n            if (string.IsNullOrEmpty(value)) return new string[] { };",
+      "StartLine": 318,
+      "EndLine": 324
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "RemoteDesktopManage\\MetroFramework\\Drawing\\Html\\CssValue.cs",
+      "Line": 448,
+      "Text": "Return error image",
+      "Context": "            }\r\n            catch\r\n            {\r\n                return new Bitmap(50, 50); //TODO: Return error image\r\n            }\r\n        }\r\n",
+      "StartLine": 445,
+      "EndLine": 451
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "RemoteDesktopManage\\MetroFramework\\Drawing\\Html\\InitialContainer.cs",
+      "Line": 251,
+      "Text": "Only supporting definitions like:",
+      "Context": "\r\n            if (bracketIndex \u003C 0) return;\r\n\r\n            ///TODO: Only supporting definitions like:\r\n            /// h1, h2, h3 {...\r\n            ///Support needed for definitions like:\r\n            ///* {...",
+      "StartLine": 248,
+      "EndLine": 254
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "RemoteDesktopManage\\MetroFramework\\Drawing\\Html\\Parser.cs",
+      "Line": 73,
+      "Text": "Check if works fine",
+      "Context": "        /// \u003Csummary\u003E\r\n        /// Extracts css percentages from the string; e.g. 100% .5% 5.4%\r\n        /// \u003C/summary\u003E\r\n        public const string CssPercentage = @\u0022([0-9]\u002B|[0-9]*\\.[0-9]\u002B)\\%\u0022; //TODO: Check if works fine\r\n\r\n        /// \u003Csummary\u003E\r\n        /// Extracts CSS lengths; e.g. 9px 3pt .89em",
+      "StartLine": 70,
+      "EndLine": 76
+    }
+  ]
+}

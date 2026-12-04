@@ -1,0 +1,155 @@
+{
+  "Project": "belav/csharpier",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "Src\\CSharpier.Cli\\FormattingEngine.cs",
+      "Line": 449,
+      "Text": "log error?",
+      "Context": "        }\r\n        else\r\n        {\r\n            // TODO log error?\r\n        }\r\n\r\n        if (formattingValidator is not null)",
+      "StartLine": 446,
+      "EndLine": 452
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "Src\\CSharpier.Generators\\SyntaxNodeJsonWriterGenerator.cs",
+      "Line": 65,
+      "Text": "",
+      "Context": "            this.GenerateMethod(sourceBuilder, syntaxNodeType);\r\n        }\r\n\r\n        // TODO\r\n        // this.GenerateMethod(sourceBuilder, typeof(SyntaxToken));\r\n        // this.GenerateMethod(sourceBuilder, typeof(SyntaxTrivia));\r\n",
+      "StartLine": 62,
+      "EndLine": 68
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "Src\\CSharpierProcess.Tests\\ServerTests.cs",
+      "Line": 15,
+      "Text": "server add other tests",
+      "Context": "{\r\n    private static readonly HttpClient httpClient = new();\r\n\r\n    // TODO server add other tests\r\n    // ignore file\r\n    // option file\r\n",
+      "StartLine": 12,
+      "EndLine": 18
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "Src\\CSharpier.Cli\\DotIgnore\\IgnoreList.cs",
+      "Line": 40,
+      "Text": "it seems like we have two rules that are both \u0022*\u0022, they most likely have different pattern flags to account for the ! and the /",
+      "Context": "\r\n    private void AddRules(IEnumerable\u003Cstring\u003E newRules)\r\n    {\r\n        // TODO it seems like we have two rules that are both \u0022*\u0022, they most likely have different pattern flags to account for the ! and the /\r\n        this.rules.AddRange(\r\n            newRules\r\n                .Select(o =\u003E o.Trim())",
+      "StartLine": 37,
+      "EndLine": 43
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "Src\\CSharpier.Cli\\DotIgnore\\Matcher.cs",
+      "Line": 96,
+      "Text": "is this only true if PATHMATCH isn\u0027t specified?",
+      "Context": "        regex.Insert(0, \u0022^\u0022);\r\n        regex.Append(\u0027$\u0027);\r\n\r\n        // TODO: is this only true if PATHMATCH isn\u0027t specified?\r\n        // Character class patterns shouldn\u0027t match slashes, so we prefix them with\r\n        // negative lookaheads. This is rather harder than it seems, because class\r\n        // patterns can also contain unescaped square brackets...",
+      "StartLine": 93,
+      "EndLine": 99
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "Src\\CSharpier.Cli\\DotIgnore\\Matcher.cs",
+      "Line": 114,
+      "Text": "#1771 why do we not need to do this in the regex? maybe some spaces in things files/directories won\u0027t work as expected",
+      "Context": "        regex.Replace(\u0022[:STARSTAR:]/\u0022, \u0022(?:.*?/)?\u0022);\r\n        regex.Replace(\u0022[:STARSTAR:]\u0022, \u0022(?:.*?)?\u0022);\r\n\r\n        // TODO #1771 why do we not need to do this in the regex? maybe some spaces in things files/directories won\u0027t work as expected\r\n        // regex.Replace(\u0022\\\\ \u0022, \u0022 \u0022);\r\n\r\n        return regex.ToString();",
+      "StartLine": 111,
+      "EndLine": 117
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "Src\\CSharpier.Core\\CSharp\\PreprocessorSymbols.cs",
+      "Line": 63,
+      "Text": "in this or the elif, if node.Condition is IdentifierNameSyntax, we know the symbol already",
+      "Context": "\r\n    public override void VisitIfDirectiveTrivia(IfDirectiveTriviaSyntax node)\r\n    {\r\n        // TODO in this or the elif, if node.Condition is IdentifierNameSyntax, we know the symbol already\r\n        // and don\u0027t need to parse it, but there isn\u0027t a good way to deal with that\r\n        this.CurrentContext = new SymbolContext { ParentContext = this.CurrentContext };\r\n",
+      "StartLine": 60,
+      "EndLine": 66
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "Src\\CSharpier.Core\\CSharp\\PreprocessorSymbols.cs",
+      "Line": 93,
+      "Text": "it would be more efficient to not add a new boolean expression, because we know which",
+      "Context": "            return;\r\n        }\r\n\r\n        // TODO it would be more efficient to not add a new boolean expression, because we know which\r\n        // symbols we need\r\n        this.CurrentContext.BooleanExpressions.Add(\r\n            new BooleanExpression",
+      "StartLine": 90,
+      "EndLine": 96
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "Src\\CSharpier.Core\\CSharp\\PreprocessorSymbols.cs",
+      "Line": 137,
+      "Text": "some type of caching on finding the symbols from the expression would speed things up",
+      "Context": "\r\n    private static string[] GetSymbols(BooleanExpression booleanExpression)\r\n    {\r\n        // TODO some type of caching on finding the symbols from the expression would speed things up\r\n        // maybe we can solve these when constructing them, so they are all stored in the same spot\r\n        // but the else works a bit different\r\n        var combinations = GenerateCombinations(booleanExpression.Parameters);",
+      "StartLine": 134,
+      "EndLine": 140
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "Src\\CSharpier.Tests\\Cli\\IgnoreFileTests.cs",
+      "Line": 605,
+      "Text": "this passes because the ignorefile says the file is not ignored",
+      "Context": "        this.GitBasedTest(\u0022# General\\nBin\\nIcon[\\r]\\nObj\\n\u0022, [\u0022Bin/file.txt\u0022, \u0022Obj/file.txt\u0022]);\r\n    }\r\n\r\n    // TODO this passes because the ignorefile says the file is not ignored\r\n    [Test]\r\n    public void Thing()\r\n    {",
+      "StartLine": 602,
+      "EndLine": 608
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "Src\\CSharpier.Tests\\FormattingTests\\BaseTest.cs",
+      "Line": 125,
+      "Text": "#1359 xml comparer here",
+      "Context": "            normalizedCode = normalizedCode.Replace(\u0022\\r\\n\u0022, \u0022\\n\u0022);\r\n        }\r\n\r\n        // TODO #1359 xml comparer here\r\n        var comparer = new SyntaxNodeComparer(\r\n            expectedCode,\r\n            normalizedCode,",
+      "StartLine": 122,
+      "EndLine": 128
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "Src\\CSharpier.Core\\Xml\\XNodePrinters\\Tag.cs",
+      "Line": 112,
+      "Text": "#1790 we really want this last condition only if the indentation of the last line of the text value matches",
+      "Context": "        /* \u003Cp\u003E\r\n             123\u003C/p\u003E\r\n                ^^^^*/\r\n        // TODO #1790 we really want this last condition only if the indentation of the last line of the text value matches\r\n        // the indentation of the start element. Bleh.\r\n        /*\r\nmay have to handle one of these vs the second",
+      "StartLine": 109,
+      "EndLine": 115
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "Src\\CSharpier.Core\\CSharp\\SyntaxPrinter\\SyntaxNodePrinters\\ConditionalExpression.cs",
+      "Line": 8,
+      "Text": "a decent amount of edgecases to figure out in",
+      "Context": "\r\ninternal static class ConditionalExpression\r\n{\r\n    // TODO a decent amount of edgecases to figure out in\r\n    // https://github.com/belav/csharpier-repos/pull/110/files\r\n    public static Doc Print(ConditionalExpressionSyntax node, CSharpPrintingContext context)\r\n    {",
+      "StartLine": 5,
+      "EndLine": 11
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "Src\\CSharpier.Core\\CSharp\\SyntaxPrinter\\SyntaxNodePrinters\\InvocationExpression.cs",
+      "Line": 323,
+      "Text": "#451 this whole thing could possibly just turn into a big loop",
+      "Context": "        //     .d()\r\n        //     .e\r\n\r\n        // TODO #451 this whole thing could possibly just turn into a big loop\r\n        // based on the current node, and the next/previous node, decide when to create new groups.\r\n        // certain nodes need to stay in the current group, other nodes indicate that a new group needs to be created.\r\n        var groups = new List\u003CList\u003CPrintedNode\u003E\u003E();",
+      "StartLine": 320,
+      "EndLine": 326
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "Src\\CSharpier.Core\\CSharp\\SyntaxPrinter\\SyntaxNodePrinters\\InvocationExpression.cs",
+      "Line": 504,
+      "Text": "maybe some things to fix in here",
+      "Context": "            return false;\r\n        }\r\n\r\n        // TODO maybe some things to fix in here\r\n        // https://github.com/belav/csharpier-repos/pull/100/files\r\n        if (\r\n            groups[1].Count == 1",
+      "StartLine": 501,
+      "EndLine": 507
+    }
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "Project": "neon-age/Smart-Inspector",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "Base\\SmartInspector.cs",
+      "Line": 248,
+      "Text": "Fix one-frame issue when dragged element keeps expanded layout of element that was last there",
+      "Context": "            \r\n            if (stage == RebuildStage.AfterRepaint)\r\n            {\r\n                // TODO: Fix one-frame issue when dragged element keeps expanded layout of element that was last there\r\n            }\r\n        }\r\n",
+      "StartLine": 245,
+      "EndLine": 251
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "Drawers\\ReadOnlyDrawer.cs",
+      "Line": 12,
+      "Text": "DecoratorDrawer UITK support",
+      "Context": "\r\nnamespace AV.Inspector\r\n{\r\n    // TODO: DecoratorDrawer UITK support\r\n    [CustomPropertyDrawer(typeof(ReadOnlyAttribute))]\r\n    public class ReadOnlyDrawer : DecoratorDrawer\r\n    {",
+      "StartLine": 9,
+      "EndLine": 15
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "Drawers\\ReadOnlyDrawer.cs",
+      "Line": 23,
+      "Text": "Now I have to make a patch / utility that gets me being-iterated element...",
+      "Context": "        \r\n        // This causes stack overflow and crash with default UITK Inspector. LOL. Great job Unity!\r\n        // https://docs.unity3d.com/ScriptReference/PropertyDrawer.html\r\n        // TODO: Now I have to make a patch / utility that gets me being-iterated element...\r\n        /*\r\n        public override VisualElement CreatePropertyGUI(SerializedProperty property)\r\n        {",
+      "StartLine": 20,
+      "EndLine": 26
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "Patches\\EditorElementPatch.cs",
+      "Line": 59,
+      "Text": "Do proper re-init instead of full recreation",
+      "Context": "        \r\n        static void Reinit_(VisualElement __instance, IMGUIContainer ___m_Header, IMGUIContainer ___m_Footer, EditorWindow ___inspectorWindow)\r\n        {\r\n            // TODO: Do proper re-init instead of full recreation \r\n            Init_(__instance, ___m_Header, ___m_Footer, ___inspectorWindow);\r\n        }\r\n        ",
+      "StartLine": 56,
+      "EndLine": 62
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "Patches\\EditorPatch.cs",
+      "Line": 61,
+      "Text": "This causes a zero-padding issue on Sorting Group component, and most likely on some other ones..",
+      "Context": "        }\r\n        \r\n        \r\n        // TODO: This causes a zero-padding issue on Sorting Group component, and most likely on some other ones..\r\n        /*\r\n        // https://github.com/Unity-Technologies/UnityCsReference/blob/master/Editor/Mono/Inspector/Editor.cs#L1161\r\n        static bool _CanBeExpandedViaAFoldoutWithoutUpdate(ref bool __result, SerializedObject ___m_SerializedObject)",
+      "StartLine": 58,
+      "EndLine": 64
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "Runtime\\SmartInspector.Utils.Json.cs",
+      "Line": 6,
+      "Text": "Library / Project / Prefs json saving utils?",
+      "Context": "{\r\n    public static partial class SmartInspector\r\n    {\r\n        // TODO: Library / Project / Prefs json saving utils?\r\n    }\r\n}",
+      "StartLine": 3,
+      "EndLine": 8
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "Base\\Elements\\TooltipElement.cs",
+      "Line": 82,
+      "Text": "Fit for top",
+      "Context": "            if (bounds.xMax \u003E worldClip.xMax)\r\n                fit.x = worldClip.xMax - bounds.xMax;\r\n\r\n            // TODO: Fit for top\r\n            fitter.experimental.animation.TopLeft(fit, fitMS);\r\n        }\r\n",
+      "StartLine": 79,
+      "EndLine": 85
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "Runtime\\Fluent UITK\\FluentElement.Base.cs",
+      "Line": 11,
+      "Text": "Expose this?",
+      "Context": "    public partial class FluentElement\u003CT\u003E where T : VisualElement\r\n    {\r\n        public virtual T x { get; }\r\n        internal Action\u003CVisualElement\u003E onAddChild; // TODO: Expose this?\r\n\r\n        public string name\r\n        {",
+      "StartLine": 8,
+      "EndLine": 14
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "Runtime\\Fluent UITK\\FluentElement.Bindings.cs",
+      "Line": 14,
+      "Text": "Challenge! Try to achieve complex binding with InspectorPrefs.PatchesTable",
+      "Context": "{\r\n    public partial class FluentElement\u003CT\u003E\r\n    {\r\n        // TODO: Challenge! Try to achieve complex binding with InspectorPrefs.PatchesTable \r\n        // TODO: SerializedProperty wrapper with linq-like deep iteration, i.e. Where(\u0022key\u0022, x =\u003E x.stringValue == patch.prefKey)\r\n        \r\n    ",
+      "StartLine": 11,
+      "EndLine": 17
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "Runtime\\Fluent UITK\\FluentElement.Bindings.cs",
+      "Line": 15,
+      "Text": "SerializedProperty wrapper with linq-like deep iteration, i.e. Where(\u0022key\u0022, x =\u003E x.stringValue == patch.prefKey)",
+      "Context": "    public partial class FluentElement\u003CT\u003E\r\n    {\r\n        // TODO: Challenge! Try to achieve complex binding with InspectorPrefs.PatchesTable \r\n        // TODO: SerializedProperty wrapper with linq-like deep iteration, i.e. Where(\u0022key\u0022, x =\u003E x.stringValue == patch.prefKey)\r\n        \r\n    \r\n        public FluentElement\u003CT\u003E Bind(string bindingPath)",
+      "StartLine": 12,
+      "EndLine": 18
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "Runtime\\Fluent UITK\\FluentElement.Callbacks.cs",
+      "Line": 26,
+      "Text": "OnBind",
+      "Context": "        }\r\n\r\n        \r\n        // TODO: OnBind\r\n        // TODO: OnAnyChange\r\n        \r\n        public FluentElement\u003CT\u003E OnChange\u003CTValue\u003E(Call\u003CChangeEvent\u003CTValue\u003E\u003E evt) { Register(evt); return x; }",
+      "StartLine": 23,
+      "EndLine": 29
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "Runtime\\Fluent UITK\\FluentElement.Callbacks.cs",
+      "Line": 27,
+      "Text": "OnAnyChange",
+      "Context": "\r\n        \r\n        // TODO: OnBind\r\n        // TODO: OnAnyChange\r\n        \r\n        public FluentElement\u003CT\u003E OnChange\u003CTValue\u003E(Call\u003CChangeEvent\u003CTValue\u003E\u003E evt) { Register(evt); return x; }\r\n        public FluentElement\u003CT\u003E OnChange\u003CTValue\u003E(EventCallback\u003CChangeEvent\u003CTValue\u003E\u003E evt) { Register(evt); return x; }",
+      "StartLine": 24,
+      "EndLine": 30
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "Runtime\\Fluent UITK\\FluentElement.Callbacks.cs",
+      "Line": 83,
+      "Text": "Could be improved by avoiding extra enter leave events?",
+      "Context": "        {\r\n            var isMouseOver = false;\r\n            \r\n            // TODO: Could be improved by avoiding extra enter leave events?\r\n            Register\u003CMouseEnterEvent\u003E(evt =\u003E isMouseOver = true);\r\n            Register\u003CMouseLeaveEvent\u003E(evt =\u003E isMouseOver = false);\r\n            ",
+      "StartLine": 80,
+      "EndLine": 86
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "Runtime\\Fluent UITK\\FluentElement.Query.cs",
+      "Line": 41,
+      "Text": "UQueryBuilder wrapper?",
+      "Context": "        }\r\n        \r\n        \r\n        // TODO: UQueryBuilder wrapper?\r\n        \r\n        public UQueryBuilder\u003CTType\u003E Get\u003CTType\u003E() where TType : VisualElement\r\n        {",
+      "StartLine": 38,
+      "EndLine": 44
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "Runtime\\Fluent UITK\\FluentUITK.Controls.cs",
+      "Line": 101,
+      "Text": "tooltip using our TooltipElement",
+      "Context": "            public Text text { get; set; }\r\n            public Icon icon { get; set; }\r\n            \r\n            // TODO: tooltip using our TooltipElement\r\n            public Content(string text = default, Texture icon = default)\r\n            {\r\n                AddCoreStyles(this);",
+      "StartLine": 98,
+      "EndLine": 104
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "Runtime\\Fluent UITK\\FluentUITK.Controls.cs",
+      "Line": 279,
+      "Text": "Allow Switch Off",
+      "Context": "                }\r\n            }\r\n            \r\n            // TODO: Allow Switch Off\r\n\r\n            readonly Styles tabsStyle;\r\n",
+      "StartLine": 276,
+      "EndLine": 282
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "Runtime\\Fluent UITK\\FluentUITK.Styles.cs",
+      "Line": 25,
+      "Text": "FoldoutHeader style",
+      "Context": "        /// \u003Cpara/\u003E Adds \u0022.toggle-left\u0022 class. \u003C/summary\u003E\r\n        ToggleLeft = 16,\r\n        Separator = 32,\r\n        // TODO: FoldoutHeader style\r\n\r\n        ButtonBlue = Button | Blue,\r\n        TabBlue = Tab | Blue,",
+      "StartLine": 22,
+      "EndLine": 28
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "Runtime\\Fluent UITK\\FluentUITK.Utils.Callbacks.cs",
+      "Line": 81,
+      "Text": "Should it be optimized with lambdas? It might eat up a chunk of memory in extreme cases.. Need some benchmarking.",
+      "Context": "                    FunctorCache.infos.Add(functorType, info);\r\n                }\r\n\r\n                // TODO: Should it be optimized with lambdas? It might eat up a chunk of memory in extreme cases.. Need some benchmarking.\r\n                var callback = (Delegate)info.m_Callback.GetValue(functor);\r\n                var eventTypeId = (long)info.m_EventTypeId.GetValue(functor);\r\n                var phase = (CallbackPhase)info.phase.GetValue(functor);",
+      "StartLine": 78,
+      "EndLine": 84
+    },
+    {
+      "Id": 19,
+      "Type": "TODO",
+      "File": "Runtime\\Fluent UITK\\IFluentExtensions.cs",
+      "Line": 8,
+      "Text": "Move all FluentElement utils into IFluent extension methods",
+      "Context": "{\r\n    public static class IFluentExtensions\r\n    {\r\n        // TODO: Move all FluentElement utils into IFluent extension methods\r\n        /*\r\n        public static T Style\u003CT\u003E(this IFluent\u003CT\u003E e, params Styles[] styles) where T : VE\r\n        {",
+      "StartLine": 5,
+      "EndLine": 11
+    }
+  ]
+}

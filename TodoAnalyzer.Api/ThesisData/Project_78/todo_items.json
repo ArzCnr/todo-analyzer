@@ -1,0 +1,485 @@
+{
+  "Project": "atteneder/glTFast",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "Editor\\Scripts\\GltfImporter.cs",
+      "Line": 72,
+      "Text": "Texture files with relative URIs should be included here",
+      "Context": "        //     // Extract the dependencies for the asset specified in path.\r\n        //     // For asset dependencies that are discovered, return them in the string array, where the string is the path to asset\r\n        //\r\n        //     // TODO: Texture files with relative URIs should be included here\r\n        //     return null;\r\n        // }\r\n",
+      "StartLine": 69,
+      "EndLine": 75
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "Runtime\\Scripts\\AssemblyInfo.cs",
+      "Line": 6,
+      "Text": "Remove once those tests are no longer used.\\",
+      "Context": "\r\nusing System.Runtime.CompilerServices;\r\n\r\n[assembly: InternalsVisibleTo(\u0022glTF-test-framework.Tests\u0022)] // TODO: Remove once those tests are no longer used.\\\r\n[assembly: InternalsVisibleTo(\u0022glTFast.Editor.Tests\u0022)]\r\n[assembly: InternalsVisibleTo(\u0022glTFast.Editor\u0022)]\r\n[assembly: InternalsVisibleTo(\u0022glTFast.Export\u0022)]",
+      "StartLine": 3,
+      "EndLine": 9
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "Runtime\\Scripts\\GltfImport.cs",
+      "Line": 464,
+      "Text": "ToArray does another, slow memcpy! Find a better solution.",
+      "Context": "            cancellationToken.ThrowIfCancellationRequestedWithTracking();\r\n\r\n            // Fallback interpreting data as string\r\n            // TODO: ToArray does another, slow memcpy! Find a better solution.\r\n            var json = Encoding.UTF8.GetString(data.ToArray(), 0, data.Length);\r\n            return await LoadGltfJson(json, uri, importSettings, cancellationToken);\r\n        }",
+      "StartLine": 461,
+      "EndLine": 467
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "Runtime\\Scripts\\GltfImport.cs",
+      "Line": 586,
+      "Text": "String concat likely leads to another copy in memory and bad performance.",
+      "Context": "            }\r\n            else\r\n            {\r\n                // TODO: String concat likely leads to another copy in memory and bad performance.\r\n                json = Encoding.UTF8.GetString(firstBytes) \u002B await reader.ReadToEndAsync();\r\n            }\r\n",
+      "StartLine": 583,
+      "EndLine": 589
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "Runtime\\Scripts\\GltfImport.cs",
+      "Line": 2705,
+      "Text": "fix resource disposal when calling DisposeVolatileData() while jobs are queued/running",
+      "Context": "                if (meshOrder.generator == null) continue;\r\n                while (!meshOrder.generator.IsCompleted)\r\n                {\r\n                    // TODO fix resource disposal when calling DisposeVolatileData() while jobs are queued/running\r\n                    // cancellationToken.ThrowIfCancellationRequestedWithTracking();\r\n                    await Task.Yield();\r\n                }",
+      "StartLine": 2702,
+      "EndLine": 2708
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "Runtime\\Scripts\\GltfImport.cs",
+      "Line": 2717,
+      "Text": "fix resource disposal when calling DisposeVolatileData() while jobs are queued/running",
+      "Context": "            m_Materials = new UnityEngine.Material[Root.Materials.Count];\r\n            for (var i = 0; i \u003C m_Materials.Length; i\u002B\u002B)\r\n            {\r\n                // TODO fix resource disposal when calling DisposeVolatileData() while jobs are queued/running\r\n                // cancellationToken.ThrowIfCancellationRequestedWithTracking();\r\n\r\n                await DeferAgent.BreakPoint(.0001f);",
+      "StartLine": 2714,
+      "EndLine": 2720
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "Runtime\\Scripts\\GltfImport.cs",
+      "Line": 2739,
+      "Text": "fix resource disposal when calling DisposeVolatileData() while jobs are queued/running",
+      "Context": "        {\r\n            if (m_TextureResampleMap != null)\r\n            {\r\n                // TODO fix resource disposal when calling DisposeVolatileData() while jobs are queued/running\r\n                // cancellationToken.ThrowIfCancellationRequestedWithTracking();\r\n                foreach (var (textureIndex, originalTextureIndex) in m_TextureResampleMap)\r\n                {",
+      "StartLine": 2736,
+      "EndLine": 2742
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "Runtime\\Scripts\\GltfImport.cs",
+      "Line": 2991,
+      "Text": "Temporary solution to maintain IInstantiator.AddAnimation behavior.",
+      "Context": "        {\r\n            m_Addons?.ForEach(addon =\u003E addon.Inject(instantiator));\r\n\r\n            // TODO: Temporary solution to maintain IInstantiator.AddAnimation behavior.\r\n            // Refactor this when a better (public and generic) method of instantiation add-on integration comes around.\r\n            List\u003CIPostBeginSceneInstanceApplier\u003E postBeginSceneAppliers = null;\r\n",
+      "StartLine": 2988,
+      "EndLine": 2994
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "Runtime\\Scripts\\GltfImport.cs",
+      "Line": 3072,
+      "Text": "see if this can be moved to mesh creation phase / before instantiation",
+      "Context": "                            if (node.skin \u003E= 0)\r\n                            {\r\n                                var skin = Root.Skins[node.skin];\r\n                                // TODO: see if this can be moved to mesh creation phase / before instantiation\r\n                                mesh.bindposes = GetBindPoses(node.skin);\r\n                                if (skin.skeleton \u003E= 0)\r\n                                {",
+      "StartLine": 3069,
+      "EndLine": 3075
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "Runtime\\Scripts\\GltfImport.cs",
+      "Line": 3314,
+      "Text": "Change name to glTF texture name in the next major release.",
+      "Context": "            var texture = Root.Textures[textureIndex];\r\n\r\n            // For compatibility reasons textures are named after their glTF image.\r\n            // TODO: Change name to glTF texture name in the next major release.\r\n            var imageIndex = GetImageIndexFromTexture(texture, textureIndex);\r\n            var image = GetSourceImage(imageIndex);\r\n            if (image != null)",
+      "StartLine": 3311,
+      "EndLine": 3317
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "Runtime\\Scripts\\GltfImport.cs",
+      "Line": 3334,
+      "Text": "fix resource disposal when calling DisposeVolatileData() while jobs are queued/running",
+      "Context": "\r\n        async Task\u003Cbool\u003E LoadAccessorData(CancellationToken cancellationToken)\r\n        {\r\n            // TODO fix resource disposal when calling DisposeVolatileData() while jobs are queued/running\r\n\r\n            Profiler.BeginSample(\u0022LoadAccessorData.Init\u0022);\r\n",
+      "StartLine": 3331,
+      "EndLine": 3337
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "Runtime\\Scripts\\GltfImport.cs",
+      "Line": 3363,
+      "Text": "Optimized path for single primitive meshes!",
+      "Context": "            for (var meshIndex = 0; meshIndex \u003C meshCount; meshIndex\u002B\u002B)\r\n            {\r\n                var mesh = Root.Meshes[meshIndex];\r\n                // TODO: Optimized path for single primitive meshes!\r\n                var clusteredPrimitives = new Dictionary\u003CVertexBufferDescriptor, PrimitiveSet\u003E();\r\n\r\n                for (var primIndex = 0; primIndex \u003C mesh.Primitives.Count; primIndex\u002B\u002B)",
+      "StartLine": 3360,
+      "EndLine": 3366
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "Runtime\\Scripts\\GltfImport.cs",
+      "Line": 3550,
+      "Text": "Maybe use Matrix4x4[], since Mesh.bindposes only accepts C# arrays.",
+      "Context": "                {\r\n                    case GltfAccessorAttributeType.MAT4 when m_AccessorUsage[i] == AccessorUsage.InverseBindMatrix:\r\n                    {\r\n                        // TODO: Maybe use Matrix4x4[], since Mesh.bindposes only accepts C# arrays.\r\n                        GetMatricesJob(i, out var matrices, out var jh);\r\n                        tmpList.Add(jh.Value);\r\n                        m_AccessorData[i] = matrices;",
+      "StartLine": 3547,
+      "EndLine": 3553
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "Runtime\\Scripts\\VertexBufferGeneratorBase.cs",
+      "Line": 139,
+      "Text": "test. did not have test files",
+      "Context": "                {\r\n                    if (ensureUnitLength)\r\n                    {\r\n                        // TODO: test. did not have test files\r\n                        var job = new ConvertNormalsInt16ToFloatInterleavedNormalizedJob\r\n                        {\r\n                            input = input,",
+      "StartLine": 136,
+      "EndLine": 142
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "Runtime\\Scripts\\VertexBufferGeneratorBase.cs",
+      "Line": 202,
+      "Text": "test positions. did not have test files",
+      "Context": "                }\r\n                else\r\n                {\r\n                    // TODO: test positions. did not have test files\r\n                    var job = new ConvertPositionsInt8ToFloatInterleavedJob\r\n                    {\r\n                        input = input,",
+      "StartLine": 199,
+      "EndLine": 205
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "Runtime\\Scripts\\VertexBufferGeneratorBase.cs",
+      "Line": 219,
+      "Text": "test. did not have test files",
+      "Context": "                    accessor.count,\r\n                    accessor.byteOffset\r\n                );\r\n                // TODO: test. did not have test files\r\n                if (normalized)\r\n                {\r\n                    var job = new ConvertPositionsUInt8ToFloatInterleavedNormalizedJob",
+      "StartLine": 216,
+      "EndLine": 222
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "Runtime\\Scripts\\Export\\AssemblyInfo.cs",
+      "Line": 10,
+      "Text": "Remove once tests are transferred into package",
+      "Context": "[assembly: InternalsVisibleTo(\u0022glTFast.Editor.Tests\u0022)]\r\n[assembly: InternalsVisibleTo(\u0022glTFast.Tests\u0022)]\r\n\r\n// TODO: Remove once tests are transferred into package\r\n[assembly: InternalsVisibleTo(\u0022glTF-test-framework.Tests\u0022)]",
+      "StartLine": 7,
+      "EndLine": 11
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "Runtime\\Scripts\\Export\\DracoExportSettings.cs",
+      "Line": 15,
+      "Text": "Look into world-space size and precision based quantization",
+      "Context": "    /// \u003C/summary\u003E\r\n    public class DracoExportSettings\r\n    {\r\n        // TODO: Look into world-space size and precision based quantization\r\n        // public float positionalPrecision = 0.001f;\r\n\r\n        /// \u003Csummary\u003EEncoding speed level. 0 means slow and small. 10 is fastest.\u003C/summary\u003E",
+      "StartLine": 12,
+      "EndLine": 18
+    },
+    {
+      "Id": 19,
+      "Type": "TODO",
+      "File": "Runtime\\Scripts\\Export\\GltfWriter.cs",
+      "Line": 264,
+      "Text": "Check if local scale should be applied to near/far",
+      "Context": "                {\r\n                    ymag = oSize,\r\n                    xmag = oSize * aspectRatio,\r\n                    // TODO: Check if local scale should be applied to near/far\r\n                    znear = uCamera.nearClipPlane,\r\n                    zfar = uCamera.farClipPlane\r\n                };",
+      "StartLine": 261,
+      "EndLine": 267
+    },
+    {
+      "Id": 20,
+      "Type": "TODO",
+      "File": "Runtime\\Scripts\\Export\\GltfWriter.cs",
+      "Line": 275,
+      "Text": "Check if local scale should be applied to near/far",
+      "Context": "                camera.perspective = new CameraPerspective\r\n                {\r\n                    yfov = uCamera.fieldOfView * Mathf.Deg2Rad,\r\n                    // TODO: Check if local scale should be applied to near/far\r\n                    znear = uCamera.nearClipPlane,\r\n                    zfar = uCamera.farClipPlane\r\n                };",
+      "StartLine": 272,
+      "EndLine": 278
+    },
+    {
+      "Id": 21,
+      "Type": "TODO",
+      "File": "Runtime\\Scripts\\Export\\GltfWriter.cs",
+      "Line": 317,
+      "Text": "Detect if this is node is already a helper node",
+      "Context": "            CertifyNotDisposed();\r\n            // glTF cameras face in the opposite direction, so we create a\r\n            // helper node that applies the correct rotation.\r\n            // TODO: Detect if this is node is already a helper node\r\n            //       (from glTF import) and discard it (if possible) to enable\r\n            //       lossless round-trips\r\n            var parent = m_Nodes[nodeId];",
+      "StartLine": 314,
+      "EndLine": 320
+    },
+    {
+      "Id": 22,
+      "Type": "TODO",
+      "File": "Runtime\\Scripts\\Export\\GltfWriter.cs",
+      "Line": 335,
+      "Text": "Detect if this is node is already a helper node",
+      "Context": "            {\r\n                // glTF lights face in the opposite direction, so we create a\r\n                // helper node that applies the correct rotation.\r\n                // TODO: Detect if this is node is already a helper node\r\n                //       (from glTF import) and discard it (if possible) to enable\r\n                //       lossless round-trips\r\n                node = AddChildNode(nodeId, rotation: quaternion.RotateY(math.PI), name: $\u0022{node.name}_Orientation\u0022);",
+      "StartLine": 332,
+      "EndLine": 338
+    },
+    {
+      "Id": 23,
+      "Type": "TODO",
+      "File": "Runtime\\Scripts\\Export\\GltfWriter.cs",
+      "Line": 1226,
+      "Text": "",
+      "Context": "                    componentType = indexComponentType,\r\n                    count = meshData.GetIndexCount(subMeshIndex),\r\n\r\n                    // min = new []{}, // TODO\r\n                    // max = new []{}, // TODO\r\n                };\r\n                indexAccessor.SetAttributeType(GltfAccessorAttributeType.SCALAR);",
+      "StartLine": 1223,
+      "EndLine": 1229
+    },
+    {
+      "Id": 24,
+      "Type": "TODO",
+      "File": "Runtime\\Scripts\\Export\\GltfWriter.cs",
+      "Line": 1227,
+      "Text": "",
+      "Context": "                    count = meshData.GetIndexCount(subMeshIndex),\r\n\r\n                    // min = new []{}, // TODO\r\n                    // max = new []{}, // TODO\r\n                };\r\n                indexAccessor.SetAttributeType(GltfAccessorAttributeType.SCALAR);\r\n",
+      "StartLine": 1224,
+      "EndLine": 1230
+    },
+    {
+      "Id": 25,
+      "Type": "TODO",
+      "File": "Runtime\\Scripts\\Export\\GltfWriter.cs",
+      "Line": 1842,
+      "Text": "Write from file to buffer stream directly",
+      "Context": "                    var imageExport = m_ImageExports[imageId];\r\n                    if (imageDest == ImageDestination.MainBuffer)\r\n                    {\r\n                        // TODO: Write from file to buffer stream directly\r\n                        var imageBytes = imageExport.GetData();\r\n                        if (imageBytes != null)\r\n                        {",
+      "StartLine": 1839,
+      "EndLine": 1845
+    },
+    {
+      "Id": 26,
+      "Type": "TODO",
+      "File": "Runtime\\Scripts\\Export\\GltfWriter.cs",
+      "Line": 1889,
+      "Text": "Wait until thread is finished",
+      "Context": "                while (!job.IsCompleted)\r\n                    await Task.Yield();\r\n            }\r\n            job.Complete(); // TODO: Wait until thread is finished\r\n        }\r\n\r\n        static async Task ConvertPositionAttribute(",
+      "StartLine": 1886,
+      "EndLine": 1892
+    },
+    {
+      "Id": 27,
+      "Type": "TODO",
+      "File": "Runtime\\Scripts\\Export\\MaterialExportBase.cs",
+      "Line": 210,
+      "Text": "figure out which UV set was used",
+      "Context": "                return new TextureInfo\r\n                {\r\n                    index = textureId,\r\n                    // texCoord = 0 // TODO: figure out which UV set was used\r\n                };\r\n            }\r\n            return null;",
+      "StartLine": 207,
+      "EndLine": 213
+    },
+    {
+      "Id": 28,
+      "Type": "TODO",
+      "File": "Runtime\\Scripts\\Export\\MaterialExportBase.cs",
+      "Line": 242,
+      "Text": "figure out which UV set was used",
+      "Context": "                var info = new NormalTextureInfo\r\n                {\r\n                    index = textureId,\r\n                    // texCoord = 0 // TODO: figure out which UV set was used\r\n                };\r\n\r\n                if (material.HasProperty(normalScalePropId))",
+      "StartLine": 239,
+      "EndLine": 245
+    },
+    {
+      "Id": 29,
+      "Type": "TODO",
+      "File": "Runtime\\Scripts\\Export\\StandardMaterialExportBase.cs",
+      "Line": 86,
+      "Text": "use maxFactor as emissiveStrength (KHR_materials_emissive_strength)",
+      "Context": "                        emissionColor.r /= maxFactor;\r\n                        emissionColor.g /= maxFactor;\r\n                        emissionColor.b /= maxFactor;\r\n                        // TODO: use maxFactor as emissiveStrength (KHR_materials_emissive_strength)\r\n                    }\r\n\r\n                    material.Emissive = emissionColor;",
+      "StartLine": 83,
+      "EndLine": 89
+    },
+    {
+      "Id": 30,
+      "Type": "TODO",
+      "File": "Runtime\\Scripts\\Export\\StandardMaterialExportBase.cs",
+      "Line": 324,
+      "Text": "if additive particle, render black into alpha",
+      "Context": "\r\n            if (uMaterial.HasProperty(mainTexProperty))\r\n            {\r\n                // TODO if additive particle, render black into alpha\r\n                // TODO use private Material.GetFirstPropertyNameIdByAttribute here, supported from 2020.1\u002B\r\n                var mainTex = uMaterial.GetTexture(mainTexProperty);\r\n",
+      "StartLine": 321,
+      "EndLine": 327
+    },
+    {
+      "Id": 31,
+      "Type": "TODO",
+      "File": "Runtime\\Scripts\\Export\\StandardMaterialExportBase.cs",
+      "Line": 325,
+      "Text": "use private Material.GetFirstPropertyNameIdByAttribute here, supported from 2020.1\u002B",
+      "Context": "            if (uMaterial.HasProperty(mainTexProperty))\r\n            {\r\n                // TODO if additive particle, render black into alpha\r\n                // TODO use private Material.GetFirstPropertyNameIdByAttribute here, supported from 2020.1\u002B\r\n                var mainTex = uMaterial.GetTexture(mainTexProperty);\r\n\r\n                if (mainTex)",
+      "StartLine": 322,
+      "EndLine": 328
+    },
+    {
+      "Id": 32,
+      "Type": "TODO",
+      "File": "Runtime\\Scripts\\ImportAddons\\ImportAddonRegistry.cs",
+      "Line": 48,
+      "Text": "Register all default import add-ons",
+      "Context": "            {\r\n                s_Addons = new List\u003CImportAddon\u003E();\r\n\r\n                // TODO: Register all default import add-ons\r\n                // TODO: Investigate if add-ons can be auto-registered via reflection\r\n            }\r\n        }",
+      "StartLine": 45,
+      "EndLine": 51
+    },
+    {
+      "Id": 33,
+      "Type": "TODO",
+      "File": "Runtime\\Scripts\\ImportAddons\\ImportAddonRegistry.cs",
+      "Line": 49,
+      "Text": "Investigate if add-ons can be auto-registered via reflection",
+      "Context": "                s_Addons = new List\u003CImportAddon\u003E();\r\n\r\n                // TODO: Register all default import add-ons\r\n                // TODO: Investigate if add-ons can be auto-registered via reflection\r\n            }\r\n        }\r\n",
+      "StartLine": 46,
+      "EndLine": 52
+    },
+    {
+      "Id": 34,
+      "Type": "TODO",
+      "File": "Runtime\\Scripts\\Loading\\INativeDownload.cs",
+      "Line": 15,
+      "Text": "Merge into IDownload upon next major API breaking release.",
+      "Context": "    /// This interface is temporary and will get merged into \u003Csee cref=\u0022IDownload\u0022/\u003E\r\n    /// upon the next API breaking major release!\r\n    /// \u003C/remarks\u003E\r\n    // TODO: Merge into IDownload upon next major API breaking release.\r\n    public interface INativeDownload\r\n    {\r\n        /// \u003Csummary\u003E",
+      "StartLine": 12,
+      "EndLine": 18
+    },
+    {
+      "Id": 35,
+      "Type": "TODO",
+      "File": "Runtime\\Scripts\\Material\\BuiltInMaterialGenerator.cs",
+      "Line": 71,
+      "Text": "Create dedicated point cloud material",
+      "Context": "                }\r\n                s_DefaultMaterialGenerated = true;\r\n                // Material works on lines as well\r\n                // TODO: Create dedicated point cloud material\r\n            }\r\n\r\n            return s_DefaultMaterial;",
+      "StartLine": 68,
+      "EndLine": 74
+    },
+    {
+      "Id": 36,
+      "Type": "TODO",
+      "File": "Runtime\\Scripts\\Material\\Constants.cs",
+      "Line": 10,
+      "Text": "Make const var location consistent",
+      "Context": "    /// \u003Csummary\u003E\r\n    /// Contains material related constant variables that are required for both\r\n    /// import (glTF to Unity) and export (Unity to glTF) material conversions.\r\n    /// TODO: Make const var location consistent\r\n    /// \u003C/summary\u003E\r\n    public static class Constants\r\n    {",
+      "StartLine": 7,
+      "EndLine": 13
+    },
+    {
+      "Id": 37,
+      "Type": "TODO",
+      "File": "Runtime\\Scripts\\Material\\MaterialGenerator.cs",
+      "Line": 353,
+      "Text": "Implement texture transform and UV channel selection for all texture types and remove",
+      "Context": "                    if (texture != null)\r\n                    {\r\n                        material.SetTexture(texturePropertyId, texture);\r\n                        // TODO: Implement texture transform and UV channel selection for all texture types and remove\r\n                        // this condition\r\n                        if (scaleTransformPropertyId \u003E= 0 \u0026\u0026 rotationPropertyId \u003E= 0 \u0026\u0026 uvChannelPropertyId \u003E= 0)\r\n                        {",
+      "StartLine": 350,
+      "EndLine": 356
+    },
+    {
+      "Id": 38,
+      "Type": "TODO",
+      "File": "Runtime\\Scripts\\Material\\MaterialProperty.cs",
+      "Line": 96,
+      "Text": "Support in shader!",
+      "Context": "        /// \u003Csummary\u003EShader property ID for property specularGlossinessTexture\u003C/summary\u003E\r\n        public static readonly int SpecularGlossinessTexture = Shader.PropertyToID(\u0022specularGlossinessTexture\u0022);\r\n        /// \u003Csummary\u003EShader property ID for property specularGlossinessTexture_ST\u003C/summary\u003E\r\n        public static readonly int SpecularGlossinessTextureScaleTransform = Shader.PropertyToID(\u0022specularGlossinessTexture_ST\u0022); // TODO: Support in shader!\r\n        /// \u003Csummary\u003EShader property ID for property specularGlossinessTexture_Rotation\u003C/summary\u003E\r\n        public static readonly int SpecularGlossinessTextureRotation = Shader.PropertyToID(\u0022specularGlossinessTexture_Rotation\u0022); // TODO: Support in shader!\r\n        /// \u003Csummary\u003EShader property ID for property specularGlossinessTexture_texCoord\u003C/summary\u003E",
+      "StartLine": 93,
+      "EndLine": 99
+    },
+    {
+      "Id": 39,
+      "Type": "TODO",
+      "File": "Runtime\\Scripts\\Material\\MaterialProperty.cs",
+      "Line": 98,
+      "Text": "Support in shader!",
+      "Context": "        /// \u003Csummary\u003EShader property ID for property specularGlossinessTexture_ST\u003C/summary\u003E\r\n        public static readonly int SpecularGlossinessTextureScaleTransform = Shader.PropertyToID(\u0022specularGlossinessTexture_ST\u0022); // TODO: Support in shader!\r\n        /// \u003Csummary\u003EShader property ID for property specularGlossinessTexture_Rotation\u003C/summary\u003E\r\n        public static readonly int SpecularGlossinessTextureRotation = Shader.PropertyToID(\u0022specularGlossinessTexture_Rotation\u0022); // TODO: Support in shader!\r\n        /// \u003Csummary\u003EShader property ID for property specularGlossinessTexture_texCoord\u003C/summary\u003E\r\n        public static readonly int SpecularGlossinessTextureTexCoord = Shader.PropertyToID(\u0022specularGlossinessTexture_texCoord\u0022); // TODO: Support in shader!\r\n        /// \u003Csummary\u003EShader property ID for property _SrcBlend\u003C/summary\u003E",
+      "StartLine": 95,
+      "EndLine": 101
+    },
+    {
+      "Id": 40,
+      "Type": "TODO",
+      "File": "Runtime\\Scripts\\Material\\MaterialProperty.cs",
+      "Line": 100,
+      "Text": "Support in shader!",
+      "Context": "        /// \u003Csummary\u003EShader property ID for property specularGlossinessTexture_Rotation\u003C/summary\u003E\r\n        public static readonly int SpecularGlossinessTextureRotation = Shader.PropertyToID(\u0022specularGlossinessTexture_Rotation\u0022); // TODO: Support in shader!\r\n        /// \u003Csummary\u003EShader property ID for property specularGlossinessTexture_texCoord\u003C/summary\u003E\r\n        public static readonly int SpecularGlossinessTextureTexCoord = Shader.PropertyToID(\u0022specularGlossinessTexture_texCoord\u0022); // TODO: Support in shader!\r\n        /// \u003Csummary\u003EShader property ID for property _SrcBlend\u003C/summary\u003E\r\n        public static readonly int SrcBlend = Shader.PropertyToID(\u0022_SrcBlend\u0022);\r\n        /// \u003Csummary\u003EShader property ID for property _ZWrite\u003C/summary\u003E",
+      "StartLine": 97,
+      "EndLine": 103
+    },
+    {
+      "Id": 41,
+      "Type": "TODO",
+      "File": "Runtime\\Scripts\\Schema\\MeshPrimitive.cs",
+      "Line": 126,
+      "Text": "Remove upon next major release. This serves no purpose anymore except keeping the API intact.",
+      "Context": "        /// \u003C/summary\u003E\r\n        /// \u003Cparam name=\u0022obj\u0022\u003EThe object to compare with the current object.\u003C/param\u003E\r\n        /// \u003Creturns\u003Etrue if the specified object is equal to the current object; otherwise, false.\u003C/returns\u003E\r\n        // TODO: Remove upon next major release. This serves no purpose anymore except keeping the API intact.\r\n        public override bool Equals(object obj)\r\n        {\r\n            // ReSharper disable once BaseObjectEqualsIsObjectEquals",
+      "StartLine": 123,
+      "EndLine": 129
+    },
+    {
+      "Id": 42,
+      "Type": "TODO",
+      "File": "Runtime\\Scripts\\Schema\\MeshPrimitive.cs",
+      "Line": 137,
+      "Text": "Remove upon next major release. This serves no purpose anymore except keeping the API intact.",
+      "Context": "        /// Default hash function.\r\n        /// \u003C/summary\u003E\r\n        /// \u003Creturns\u003EA hash code for the current object.\u003C/returns\u003E\r\n        // TODO: Remove upon next major release. This serves no purpose anymore except keeping the API intact.\r\n        public override int GetHashCode()\r\n        {\r\n            // ReSharper disable once BaseObjectGetHashCodeCallInGetHashCode",
+      "StartLine": 134,
+      "EndLine": 140
+    },
+    {
+      "Id": 43,
+      "Type": "TODO",
+      "File": "Runtime\\Scripts\\Schema\\MeshPrimitive.cs",
+      "Line": 241,
+      "Text": "Remove upon next major release. This serves no purpose anymore except keeping the API intact.",
+      "Context": "        /// \u003C/summary\u003E\r\n        /// \u003Cparam name=\u0022obj\u0022\u003EThe object to compare with the current object.\u003C/param\u003E\r\n        /// \u003Creturns\u003Etrue if the specified object is equal to the current object; otherwise, false.\u003C/returns\u003E\r\n        // TODO: Remove upon next major release. This serves no purpose anymore except keeping the API intact.\r\n        public override bool Equals(object obj)\r\n        {\r\n            // ReSharper disable once BaseObjectEqualsIsObjectEquals",
+      "StartLine": 238,
+      "EndLine": 244
+    },
+    {
+      "Id": 44,
+      "Type": "TODO",
+      "File": "Runtime\\Scripts\\Schema\\MeshPrimitive.cs",
+      "Line": 252,
+      "Text": "Remove upon next major release. This serves no purpose anymore except keeping the API intact.",
+      "Context": "        /// Default hash function.\r\n        /// \u003C/summary\u003E\r\n        /// \u003Creturns\u003EA hash code for the current object.\u003C/returns\u003E\r\n        // TODO: Remove upon next major release. This serves no purpose anymore except keeping the API intact.\r\n        public override int GetHashCode()\r\n        {\r\n            // ReSharper disable once BaseObjectGetHashCodeCallInGetHashCode",
+      "StartLine": 249,
+      "EndLine": 255
+    },
+    {
+      "Id": 45,
+      "Type": "TODO",
+      "File": "Runtime\\Scripts\\Schema\\MeshPrimitive.cs",
+      "Line": 430,
+      "Text": "Remove upon next major release. This serves no purpose anymore except keeping the API intact.",
+      "Context": "        /// \u003C/summary\u003E\r\n        /// \u003Cparam name=\u0022obj\u0022\u003EThe object to compare with the current object.\u003C/param\u003E\r\n        /// \u003Creturns\u003Etrue if the specified object is equal to the current object; otherwise, false.\u003C/returns\u003E\r\n        // TODO: Remove upon next major release. This serves no purpose anymore except keeping the API intact.\r\n        public override bool Equals(object obj)\r\n        {\r\n            // ReSharper disable once BaseObjectEqualsIsObjectEquals",
+      "StartLine": 427,
+      "EndLine": 433
+    },
+    {
+      "Id": 46,
+      "Type": "TODO",
+      "File": "Runtime\\Scripts\\Schema\\MeshPrimitive.cs",
+      "Line": 441,
+      "Text": "Remove upon next major release. This serves no purpose anymore except keeping the API intact.",
+      "Context": "        /// Default hash function.\r\n        /// \u003C/summary\u003E\r\n        /// \u003Creturns\u003EA hash code for the current object.\u003C/returns\u003E\r\n        // TODO: Remove upon next major release. This serves no purpose anymore except keeping the API intact.\r\n        public override int GetHashCode()\r\n        {\r\n            // ReSharper disable once BaseObjectGetHashCodeCallInGetHashCode",
+      "StartLine": 438,
+      "EndLine": 444
+    },
+    {
+      "Id": 47,
+      "Type": "TODO",
+      "File": "Runtime\\Scripts\\Schema\\Texture.cs",
+      "Line": 97,
+      "Text": "Remove upon next major release. This serves no purpose anymore except keeping the API intact.",
+      "Context": "        /// \u003C/summary\u003E\r\n        /// \u003Cparam name=\u0022obj\u0022\u003EThe object to compare with the current object.\u003C/param\u003E\r\n        /// \u003Creturns\u003Etrue if the specified object is equal to the current object; otherwise, false.\u003C/returns\u003E\r\n        // TODO: Remove upon next major release. This serves no purpose anymore except keeping the API intact.\r\n        public override bool Equals(object obj)\r\n        {\r\n            // ReSharper disable once BaseObjectEqualsIsObjectEquals",
+      "StartLine": 94,
+      "EndLine": 100
+    },
+    {
+      "Id": 48,
+      "Type": "TODO",
+      "File": "Runtime\\Scripts\\Schema\\Texture.cs",
+      "Line": 108,
+      "Text": "Remove upon next major release. This serves no purpose anymore except keeping the API intact.",
+      "Context": "        /// Default hash function.\r\n        /// \u003C/summary\u003E\r\n        /// \u003Creturns\u003EA hash code for the current object.\u003C/returns\u003E\r\n        // TODO: Remove upon next major release. This serves no purpose anymore except keeping the API intact.\r\n        public override int GetHashCode()\r\n        {\r\n            // ReSharper disable once BaseObjectGetHashCodeCallInGetHashCode",
+      "StartLine": 105,
+      "EndLine": 111
+    }
+  ]
+}

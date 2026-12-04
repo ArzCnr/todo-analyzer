@@ -1,0 +1,175 @@
+{
+  "Project": "moq/labs",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "src\\Moq\\CallBaseExtension.cs",
+      "Line": 36,
+      "Text": "else throw?",
+      "Context": "                         },\r\n                         nameof(IMoq.CallBase)));\r\n            }\r\n            // TODO: else throw?\r\n\r\n            return target;\r\n        }",
+      "StartLine": 33,
+      "EndLine": 39
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "src\\Moq\\Extensions.cs",
+      "Line": 18,
+      "Text": "validate assignability",
+      "Context": "            if (invocation.Arguments.Count != method.GetParameters().Length)\r\n                throw new ArgumentException(\u0022Callback arguments do not match target invocation arguments.\u0022);\r\n\r\n            // TODO: validate assignability\r\n        }\r\n\r\n        public static bool CanBeIntercepted(this Type type)",
+      "StartLine": 15,
+      "EndLine": 21
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "src\\Moq\\OccurrenceExtension.cs",
+      "Line": 40,
+      "Text": "throw if no setup?",
+      "Context": "            }\r\n            else\r\n            {\r\n                // TODO: throw if no setup?\r\n            }\r\n\r\n            return target;",
+      "StartLine": 37,
+      "EndLine": 43
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "src\\Moq\\OccurrenceExtension.cs",
+      "Line": 66,
+      "Text": "throw if no setup?",
+      "Context": "            }\r\n            else\r\n            {\r\n                // TODO: throw if no setup?\r\n            }\r\n\r\n            return target;",
+      "StartLine": 63,
+      "EndLine": 69
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "src\\Moq\\OccurrenceExtension.cs",
+      "Line": 91,
+      "Text": "throw if no setup?",
+      "Context": "            }\r\n            else\r\n            {\r\n                // TODO: throw if no setup?\r\n            }\r\n\r\n            return target;",
+      "StartLine": 88,
+      "EndLine": 94
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "src\\Moq\\OccurrenceExtension.cs",
+      "Line": 116,
+      "Text": "throw if no setup?",
+      "Context": "            }\r\n            else\r\n            {\r\n                // TODO: throw if no setup?\r\n            }\r\n\r\n            return target;",
+      "StartLine": 113,
+      "EndLine": 119
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "src\\Moq\\ReturnsExtension.cs",
+      "Line": 191,
+      "Text": "Is this even necessary given that IntelliSense gives us",
+      "Context": "            var setup = MockContext.CurrentSetup;\r\n            if (setup != null)\r\n            {\r\n                // TODO: Is this even necessary given that IntelliSense gives us\r\n                // the right compiler safety already?\r\n                setup.Invocation.EnsureCompatible(value);\r\n",
+      "StartLine": 188,
+      "EndLine": 194
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "src\\Moq.CodeAnalysis\\CustomDelegateCodeFix.cs",
+      "Line": 76,
+      "Text": "should integrate seamlessly with recursive mocks",
+      "Context": "                return;\r\n\r\n            // We only generate for [SetupScope] annotated methods. \r\n            // TODO: should integrate seamlessly with recursive mocks\r\n            if (!setupSymbol.CandidateSymbols.Any(c =\u003E c.GetAttributes().Any(a =\u003E SymbolEqualityComparer.Default.Equals(a.AttributeClass, scope))))\r\n                return;\r\n",
+      "StartLine": 73,
+      "EndLine": 79
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "src\\Moq.CodeFix\\MockCodeFixProvider.cs",
+      "Line": 13,
+      "Text": "F#",
+      "Context": "    /// \u003Csummary\u003E\r\n    /// Generates code for mocks.\r\n    /// \u003C/summary\u003E\r\n    // TODO: F#\r\n    [ExportCodeFixProvider(LanguageNames.CSharp, new[] { LanguageNames.VisualBasic }, Name = nameof(GenerateMockCodeFix))]\r\n    public class GenerateMockCodeFix : StuntCodeFixProvider\r\n    {",
+      "StartLine": 10,
+      "EndLine": 16
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "src\\Moq.Sdk\\DefaultMock.cs",
+      "Line": 85,
+      "Text": "optimize these two checks",
+      "Context": "            {\r\n                case NotifyCollectionChangedAction.Add:\r\n                    var behaviors = stunt.Behaviors;\r\n                    // TODO: optimize these two checks\r\n                    // Can\u0027t have more than one of MockContextBehavior, since that causes problems.\r\n                    if (behaviors.OfType\u003CMockContextBehavior\u003E().Skip(1).Any())\r\n                        throw new InvalidOperationException(ThisAssembly.Strings.DuplicateContextBehavior);",
+      "StartLine": 82,
+      "EndLine": 88
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "src\\Moq.Sdk\\MockSetup.cs",
+      "Line": 115,
+      "Text": "render indexer arguments?",
+      "Context": "            }\r\n\r\n            var parameters = invocation.MethodBase.GetParameters();\r\n            // TODO: render indexer arguments?\r\n            if (!invocation.MethodBase.IsSpecialName)\r\n            {\r\n                return result",
+      "StartLine": 112,
+      "EndLine": 118
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "src\\Moq.Sdk.Tests\\MockBehaviorTests.cs",
+      "Line": 62,
+      "Text": "this is not adding a mock behavior but a regular stunt behavior",
+      "Context": "        {\r\n            var calculator = new CalculatorInterfaceAvatar();\r\n\r\n            // TODO: this is not adding a mock behavior but a regular stunt behavior\r\n            calculator.AddBehavior((m, n) =\u003E m.CreateValueReturn(CalculatorMode.Scientific), m =\u003E m.MethodBase.Name == \u0022get_Mode\u0022);\r\n            calculator.AddBehavior(new DefaultValueBehavior());\r\n            calculator.AddBehavior(new DefaultEqualityBehavior());",
+      "StartLine": 59,
+      "EndLine": 65
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "src\\Moq.StaticProxy\\MockGenerator.cs",
+      "Line": 85,
+      "Text": "see if we need to consider symbol.CandidateSymbols too",
+      "Context": "                        continue;\r\n\r\n                    var symbol = semantic.GetSymbolInfo(node);\r\n                    // TODO: see if we need to consider symbol.CandidateSymbols too\r\n                    if (symbol.Symbol == null ||\r\n                        SymbolEqualityComparer.Default.Equals(symbol.Symbol.ContainingModule, moqmodule) ||\r\n                        SymbolEqualityComparer.Default.Equals(symbol.Symbol.ContainingModule, sdkmodule))",
+      "StartLine": 82,
+      "EndLine": 88
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "src\\Moq.Tests\\VerificationTests.cs",
+      "Line": 26,
+      "Text": "We should have a this.Verify() extension method for backs compat.",
+      "Context": "\r\n            calculator.Add(2, 3);\r\n\r\n            // TODO: We should have a this.Verify() extension method for backs compat.\r\n            Verify(calculator);\r\n\r\n            calculator.Add(2, 3);",
+      "StartLine": 23,
+      "EndLine": 29
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "src\\Testing\\AssertCode.cs",
+      "Line": 18,
+      "Text": "see how the VB side can be done",
+      "Context": "{\r\n    public static void Compiles(SyntaxNode proxyCode)\r\n    {\r\n        // TODO: see how the VB side can be done\r\n        var compilation = CSharpCompilation.Create(\u0022codegen\u0022)\r\n            .WithOptions(new CSharpCompilationOptions(OutputKind.DynamicallyLinkedLibrary))\r\n            .WithReferences(AppDomain.CurrentDomain.GetAssemblies()",
+      "StartLine": 15,
+      "EndLine": 21
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "src\\Moq\\Legacy\\Mock\u00601.cs",
+      "Line": 90,
+      "Text": "",
+      "Context": "\r\n        /// \u003Csummary\u003ESupports the legacy API.\u003C/summary\u003E\r\n        [EditorBrowsable(EditorBrowsableState.Never)]\r\n        public void SetupAllProperties() { } // TODO\r\n\r\n        /// \u003Csummary\u003ESupports the legacy API.\u003C/summary\u003E\r\n        [EditorBrowsable(EditorBrowsableState.Never)]",
+      "StartLine": 87,
+      "EndLine": 93
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "src\\Moq.CodeAnalysis.UnitTests\\Helpers\\AssertCode.cs",
+      "Line": 19,
+      "Text": "see how the VB side can be done",
+      "Context": "{\r\n    public static void Compiles(SyntaxNode proxyCode)\r\n    {\r\n        // TODO: see how the VB side can be done\r\n        var compilation = CSharpCompilation.Create(\u0022codegen\u0022)\r\n            .WithOptions(new CSharpCompilationOptions(OutputKind.DynamicallyLinkedLibrary, nullableContextOptions: NullableContextOptions.Enable))\r\n            .WithReferences(AppDomain.CurrentDomain.GetAssemblies()",
+      "StartLine": 16,
+      "EndLine": 22
+    }
+  ]
+}

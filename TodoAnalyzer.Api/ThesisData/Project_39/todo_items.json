@@ -1,0 +1,1265 @@
+{
+  "Project": "FNA-XNA/FNA",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "src\\BoundingBox.cs",
+      "Line": 125,
+      "Text": "bad done here need a fix.",
+      "Context": "\t\t\t{\r\n\t\t\t\tthrow new ArgumentNullException(\u0022frustum\u0022, \u0022This method does not accept null for this parameter.\u0022);\r\n\t\t\t}\r\n\t\t\t/* TODO: bad done here need a fix.\r\n\t\t\t * Because the question is not if frustum contains box but the reverse and\r\n\t\t\t * this is not the same.\r\n\t\t\t */",
+      "StartLine": 122,
+      "EndLine": 128
+    },
+    {
+      "Id": 2,
+      "Type": "FIXME",
+      "File": "src\\BoundingFrustum.cs",
+      "Line": 42,
+      "Text": "The odds are the planes will be used a lot more often than",
+      "Context": "\t\t\t}\r\n\t\t\tset\r\n\t\t\t{\r\n\t\t\t\t/* FIXME: The odds are the planes will be used a lot more often than\r\n\t\t\t\t * the matrix is updated, so this should help performance. I hope. ;)\r\n\t\t\t\t */\r\n\t\t\t\tthis.matrix = value;",
+      "StartLine": 39,
+      "EndLine": 45
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "src\\BoundingFrustum.cs",
+      "Line": 271,
+      "Text": "We might want to inline this for performance reasons.",
+      "Context": "\t\t\t{\r\n\t\t\t\tPlaneIntersectionType planeIntersectionType;\r\n\r\n\t\t\t\t// TODO: We might want to inline this for performance reasons.\r\n\t\t\t\tsphere.Intersects(ref this.planes[i], out planeIntersectionType);\r\n\t\t\t\tswitch (planeIntersectionType)\r\n\t\t\t\t{",
+      "StartLine": 268,
+      "EndLine": 274
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "src\\BoundingSphere.cs",
+      "Line": 247,
+      "Text": "calcul dmin",
+      "Context": "\r\n\t\t\t// Check if the distance from sphere center to frustrum face is less than radius.\r\n\t\t\tdouble dmin = 0;\r\n\t\t\t// TODO : calcul dmin\r\n\r\n\t\t\tif (dmin \u003C= Radius * Radius)\r\n\t\t\t{",
+      "StartLine": 244,
+      "EndLine": 250
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "src\\BoundingSphere.cs",
+      "Line": 605,
+      "Text": "We might want to inline this for performance reasons.",
+      "Context": "\t\tpublic PlaneIntersectionType Intersects(Plane plane)\r\n\t\t{\r\n\t\t\tPlaneIntersectionType result;\r\n\t\t\t// TODO: We might want to inline this for performance reasons.\r\n\t\t\tthis.Intersects(ref plane, out result);\r\n\t\t\treturn result;\r\n\t\t}",
+      "StartLine": 602,
+      "EndLine": 608
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "src\\BoundingSphere.cs",
+      "Line": 618,
+      "Text": "We might want to inline this for performance reasons.",
+      "Context": "\t\tpublic void Intersects(ref Plane plane, out PlaneIntersectionType result)\r\n\t\t{\r\n\t\t\tfloat distance;\r\n\t\t\t// TODO: We might want to inline this for performance reasons.\r\n\t\t\tVector3.Dot(ref plane.Normal, ref this.Center, out distance);\r\n\t\t\tdistance \u002B= plane.D;\r\n\t\t\tif (distance \u003E this.Radius)",
+      "StartLine": 615,
+      "EndLine": 621
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "src\\FNALoggerEXT.cs",
+      "Line": 110,
+      "Text": "This #ifdef is only here because the equivalent",
+      "Context": "\t\t\t\tptr\u002B\u002B;\r\n\t\t\t}\r\n\r\n\t\t\t/* TODO: This #ifdef is only here because the equivalent\r\n\t\t\t * .NET 2.0 constructor appears to be less efficient?\r\n\t\t\t * Here\u0027s the pretty version, maybe steal this instead:\r\n\t\t\t *",
+      "StartLine": 107,
+      "EndLine": 113
+    },
+    {
+      "Id": 8,
+      "Type": "FIXME",
+      "File": "src\\Game.cs",
+      "Line": 958,
+      "Text": "Is there a better way to re-sort one item? -flibit",
+      "Context": "\r\n\t\tprivate void OnUpdateOrderChanged(object sender, EventArgs e)\r\n\t\t{\r\n\t\t\t// FIXME: Is there a better way to re-sort one item? -flibit\r\n\t\t\tIUpdateable updateable = sender as IUpdateable;\r\n\t\t\tlock (updateableComponents)\r\n\t\t\t{",
+      "StartLine": 955,
+      "EndLine": 961
+    },
+    {
+      "Id": 9,
+      "Type": "FIXME",
+      "File": "src\\Game.cs",
+      "Line": 969,
+      "Text": "Is there a better way to re-sort one item? -flibit",
+      "Context": "\r\n\t\tprivate void OnDrawOrderChanged(object sender, EventArgs e)\r\n\t\t{\r\n\t\t\t// FIXME: Is there a better way to re-sort one item? -flibit\r\n\t\t\tIDrawable drawable = sender as IDrawable;\r\n\t\t\tlock (drawableComponents)\r\n\t\t\t{",
+      "StartLine": 966,
+      "EndLine": 972
+    },
+    {
+      "Id": 10,
+      "Type": "FIXME",
+      "File": "src\\GraphicsDeviceManager.cs",
+      "Line": 352,
+      "Text": "Everything below should be before EndScreenDeviceChange! -flibit",
+      "Context": "\t\t\t\tgdi.PresentationParameters.BackBufferHeight\r\n\t\t\t);\r\n\r\n\t\t\t// FIXME: Everything below should be before EndScreenDeviceChange! -flibit\r\n\r\n\t\t\t// Reset!\r\n\t\t\tgraphicsDevice.Reset(",
+      "StartLine": 349,
+      "EndLine": 355
+    },
+    {
+      "Id": 11,
+      "Type": "FIXME",
+      "File": "src\\GraphicsDeviceManager.cs",
+      "Line": 579,
+      "Text": "Everything below should be before EndScreenDeviceChange! -flibit",
+      "Context": "\t\t\t\tgdi.PresentationParameters.BackBufferHeight\r\n\t\t\t);\r\n\r\n\t\t\t// FIXME: Everything below should be before EndScreenDeviceChange! -flibit\r\n\r\n\t\t\t// Create the GraphicsDevice, hook the callbacks\r\n\t\t\tgraphicsDevice = new GraphicsDevice(",
+      "StartLine": 576,
+      "EndLine": 582
+    },
+    {
+      "Id": 12,
+      "Type": "FIXME",
+      "File": "src\\MathHelper.cs",
+      "Line": 355,
+      "Text": "This could be an extension! ClampIntEXT? -flibit",
+      "Context": "\r\n\t\t#region Internal Static Methods\r\n\r\n\t\t// FIXME: This could be an extension! ClampIntEXT? -flibit\r\n\t\t/// \u003Csummary\u003E\r\n\t\t/// Restricts a value to be within a specified range.\r\n\t\t/// \u003C/summary\u003E",
+      "StartLine": 352,
+      "EndLine": 358
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "src\\Vector3.cs",
+      "Line": 1094,
+      "Text": "Are there options on some platforms to implement",
+      "Context": "\t\t\t\tthrow new ArgumentException(\u0022Target array size must be equal or bigger than source array size.\u0022);\r\n\t\t\t}\r\n\r\n\t\t\t/* TODO: Are there options on some platforms to implement\r\n\t\t\t * a vectorized version of this?\r\n\t\t\t */\r\n",
+      "StartLine": 1091,
+      "EndLine": 1097
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "src\\Vector3.cs",
+      "Line": 1146,
+      "Text": "Are there options on some platforms to implement a",
+      "Context": "\t\t\t\tthrow new ArgumentException(\u0022Target array size must be equal or bigger than source array size.\u0022);\r\n\t\t\t}\r\n\r\n\t\t\t/* TODO: Are there options on some platforms to implement a\r\n\t\t\t * vectorized version of this?\r\n\t\t\t */\r\n",
+      "StartLine": 1143,
+      "EndLine": 1149
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "src\\Vector3.cs",
+      "Line": 1221,
+      "Text": "Are there options on some platforms to implement",
+      "Context": "\t\t\t\tthrow new ArgumentException(\u0022Target array size must be equal or bigger than source array size.\u0022);\r\n\t\t\t}\r\n\r\n\t\t\t/* TODO: Are there options on some platforms to implement\r\n\t\t\t * a vectorized version of this?\r\n\t\t\t */\r\n",
+      "StartLine": 1218,
+      "EndLine": 1224
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "src\\Vector3.cs",
+      "Line": 1276,
+      "Text": "Are there options on some platforms to implement",
+      "Context": "\t\t\t\tthrow new ArgumentException(\u0022Target array size must be equal or bigger than source array size.\u0022);\r\n\t\t\t}\r\n\r\n\t\t\t/* TODO: Are there options on some platforms to implement\r\n\t\t\t * a vectorized version of this?\r\n\t\t\t */\r\n",
+      "StartLine": 1273,
+      "EndLine": 1279
+    },
+    {
+      "Id": 17,
+      "Type": "FIXME",
+      "File": "src\\Audio\\Microphone.cs",
+      "Line": 117,
+      "Text": "This is what XNA4 aims for, but it _could_ be lower.",
+      "Context": "\r\n\t\t#region Internal Constants\r\n\r\n\t\t/* FIXME: This is what XNA4 aims for, but it _could_ be lower.\r\n\t\t * Something worth looking at is falling back to lower sample\r\n\t\t * rates in powers of two, i.e. 44100, 22050, 11025, etc.\r\n\t\t * -flibit",
+      "StartLine": 114,
+      "EndLine": 120
+    },
+    {
+      "Id": 18,
+      "Type": "FIXME",
+      "File": "src\\Audio\\SoundEffect.cs",
+      "Line": 340,
+      "Text": "Is it ironic that we\u0027re generating",
+      "Context": "\t\t{\r\n\t\t\tif (!IsDisposed)\r\n\t\t\t{\r\n\t\t\t\t/* FIXME: Is it ironic that we\u0027re generating\r\n\t\t\t\t * garbage with ToArray while cleaning up after\r\n\t\t\t\t * the program\u0027s leaks?\r\n\t\t\t\t * -flibit",
+      "StartLine": 337,
+      "EndLine": 343
+    },
+    {
+      "Id": 19,
+      "Type": "FIXME",
+      "File": "src\\Content\\ContentManager.cs",
+      "Line": 334,
+      "Text": "Assuming seekable streams! -flibit",
+      "Context": "\t\t\t{\r\n\t\t\t\t// It\u0027s not an XNB file. Try to load as a raw asset instead.\r\n\r\n\t\t\t\t// FIXME: Assuming seekable streams! -flibit\r\n\t\t\t\tstream.Seek(0, SeekOrigin.Begin);\r\n\r\n\t\t\t\tif (typeof(T) == typeof(Texture2D) || typeof(T) == typeof(Texture))",
+      "StartLine": 331,
+      "EndLine": 337
+    },
+    {
+      "Id": 20,
+      "Type": "FIXME",
+      "File": "src\\Content\\ContentTypeReaderManager.cs",
+      "Line": 89,
+      "Text": "Do we need FullName or can we trust ToString?",
+      "Context": "\t\t\t * So, we get to prepare one more time. I bet this is\r\n\t\t\t * super annoying for anyone that wants the null case\r\n\t\t\t * rather than whatever the hell this mess is.\r\n\t\t\t * FIXME: Do we need FullName or can we trust ToString?\r\n\t\t\t * -flibit\r\n\t\t\t */\r\n\t\t\tType fixType = Type.GetType(PrepareType(targetType.FullName), false);",
+      "StartLine": 86,
+      "EndLine": 92
+    },
+    {
+      "Id": 21,
+      "Type": "FIXME",
+      "File": "src\\Content\\ContentTypeReaderManager.cs",
+      "Line": 109,
+      "Text": "Do we really need this in FNA?",
+      "Context": "\t\t{\r\n#pragma warning disable 0219, 0649\r\n\t\t\t/* Trick to prevent the linker removing the code, but not actually execute the code\r\n\t\t\t * FIXME: Do we really need this in FNA?\r\n\t\t\t */\r\n\t\t\tif (falseflag)\r\n\t\t\t{",
+      "StartLine": 106,
+      "EndLine": 112
+    },
+    {
+      "Id": 22,
+      "Type": "TODO",
+      "File": "src\\Content\\LzxDecoder.cs",
+      "Line": 130,
+      "Text": "may screw something up here",
+      "Context": "\t\t\t\t// last block finished, new block expected.\r\n\t\t\t\tif(m_state.block_remaining == 0)\r\n\t\t\t\t{\r\n\t\t\t\t\t// TODO may screw something up here\r\n\t\t\t\t\tif(m_state.block_type == LzxConstants.BLOCKTYPE.UNCOMPRESSED) {\r\n\t\t\t\t\t\tif((m_state.block_length \u0026 1) == 1) inData.ReadByte(); /* realign bitstream to word */\r\n\t\t\t\t\t\tbitbuf.InitBitStream();",
+      "StartLine": 127,
+      "EndLine": 133
+    },
+    {
+      "Id": 23,
+      "Type": "TODO",
+      "File": "src\\Content\\LzxDecoder.cs",
+      "Line": 176,
+      "Text": "throw proper exception",
+      "Context": "\t\t\t\t\t\tbreak;\r\n\t\t\t\t\t\t\r\n\t\t\t\t\tdefault:\r\n\t\t\t\t\t\treturn -1; // TODO throw proper exception\r\n\t\t\t\t\t}\r\n\t\t\t\t}\r\n\t\t\t\t",
+      "StartLine": 173,
+      "EndLine": 179
+    },
+    {
+      "Id": 24,
+      "Type": "TODO",
+      "File": "src\\Content\\LzxDecoder.cs",
+      "Line": 192,
+      "Text": "throw proper exception",
+      "Context": "\t\t\t\t\t * the compressed data).\r\n\t\t\t\t\t */\r\n\r\n\t\t\t\t\tif(inData.Position \u003E (startpos\u002BinLen\u002B2) || bitbuf.GetBitsLeft() \u003C 16) return -1; //TODO throw proper exception\r\n\t\t\t\t}\r\n\t\t\t\t\r\n\t\t\t\twhile((this_run = (int)m_state.block_remaining) \u003E 0 \u0026\u0026 togo \u003E 0)",
+      "StartLine": 189,
+      "EndLine": 195
+    },
+    {
+      "Id": 25,
+      "Type": "TODO",
+      "File": "src\\Content\\LzxDecoder.cs",
+      "Line": 205,
+      "Text": "throw proper exception",
+      "Context": "\t\t\t\t\twindow_posn \u0026= window_size - 1;\r\n\t\t\t\t\t// Runs can\u0027t straddle the window wraparound.\r\n\t\t\t\t\tif((window_posn \u002B this_run) \u003E window_size)\r\n\t\t\t\t\t\treturn -1; // TODO: throw proper exception\r\n\t\t\t\t\t\r\n\t\t\t\t\tswitch(m_state.block_type)\r\n\t\t\t\t\t{",
+      "StartLine": 202,
+      "EndLine": 208
+    },
+    {
+      "Id": 26,
+      "Type": "TODO",
+      "File": "src\\Content\\LzxDecoder.cs",
+      "Line": 413,
+      "Text": "Throw proper exception",
+      "Context": "\t\t\t\t\t\tbreak;\r\n\t\t\t\t\t\t\r\n\t\t\t\t\tcase LzxConstants.BLOCKTYPE.UNCOMPRESSED:\r\n\t\t\t\t\t\tif((inData.Position \u002B this_run) \u003E endpos) return -1; // TODO: Throw proper exception\r\n\t\t\t\t\t\tbyte[] temp_buffer = new byte[this_run];\r\n\t\t\t\t\t\tinData.Read(temp_buffer, 0, this_run);\r\n\t\t\t\t\t\ttemp_buffer.CopyTo(window, (int)window_posn);",
+      "StartLine": 410,
+      "EndLine": 416
+    },
+    {
+      "Id": 27,
+      "Type": "TODO",
+      "File": "src\\Content\\LzxDecoder.cs",
+      "Line": 421,
+      "Text": "Throw proper exception",
+      "Context": "\t\t\t\t\t\tbreak;\r\n\t\t\t\t\t\t\r\n\t\t\t\t\tdefault:\r\n\t\t\t\t\t\treturn -1; // TODO: Throw proper exception\r\n\t\t\t\t\t}\r\n\t\t\t\t}\r\n\t\t\t}",
+      "StartLine": 418,
+      "EndLine": 424
+    },
+    {
+      "Id": 28,
+      "Type": "TODO",
+      "File": "src\\Content\\LzxDecoder.cs",
+      "Line": 426,
+      "Text": "Throw proper exception",
+      "Context": "\t\t\t\t}\r\n\t\t\t}\r\n\t\t\t\r\n\t\t\tif(togo != 0) return -1; // TODO: Throw proper exception\r\n\t\t\tint start_window_pos = (int)window_posn;\r\n\t\t\tif(start_window_pos == 0) start_window_pos = (int)window_size;\r\n\t\t\tstart_window_pos -= outLen;",
+      "StartLine": 423,
+      "EndLine": 429
+    },
+    {
+      "Id": 29,
+      "Type": "TODO",
+      "File": "src\\Content\\LzxDecoder.cs",
+      "Line": 437,
+      "Text": "Finish intel E8 decoding.",
+      "Context": "\t\t\tm_state.R1 = R1;\r\n\t\t\tm_state.R2 = R2;\r\n\t\t\t\r\n\t\t\t// TODO: Finish intel E8 decoding.\r\n\t\t\t// Intel E8 decoding.\r\n\t\t\tif((m_state.frames_read\u002B\u002B \u003C 32768) \u0026\u0026 m_state.intel_filesize != 0)\r\n\t\t\t{",
+      "StartLine": 434,
+      "EndLine": 440
+    },
+    {
+      "Id": 30,
+      "Type": "TODO",
+      "File": "src\\Content\\LzxDecoder.cs",
+      "Line": 462,
+      "Text": "Make returns throw exceptions",
+      "Context": "\t\t\treturn 0;\r\n\t\t}\r\n\t\t\r\n\t\t// TODO: Make returns throw exceptions\r\n\t\tprivate int MakeDecodeTable(uint nsyms, uint nbits, byte[] length, ushort[] table)\r\n\t\t{\r\n\t\t\tushort sym;",
+      "StartLine": 459,
+      "EndLine": 465
+    },
+    {
+      "Id": 31,
+      "Type": "TODO",
+      "File": "src\\Content\\LzxDecoder.cs",
+      "Line": 548,
+      "Text": "Throw exceptions instead of returns",
+      "Context": "\t\t\treturn 0;\r\n\t\t}\r\n\t\t\r\n\t\t// TODO:  Throw exceptions instead of returns\r\n\t\tprivate void ReadLengths(byte[] lens, uint first, uint last, BitBuffer bitbuf)\r\n\t\t{\r\n\t\t\tuint x, y;",
+      "StartLine": 545,
+      "EndLine": 551
+    },
+    {
+      "Id": 32,
+      "Type": "TODO",
+      "File": "src\\Content\\LzxDecoder.cs",
+      "Line": 604,
+      "Text": "throw proper exception",
+      "Context": "\t\t\t\tdo\r\n\t\t\t\t{\r\n\t\t\t\t\tj \u003E\u003E= 1; i \u003C\u003C= 1; i |= (bitbuf.GetBuffer() \u0026 j) != 0 ? (uint)1 : 0;\r\n\t\t\t\t\tif(j == 0) return 0; // TODO: throw proper exception\r\n\t\t\t\t} while((i = table[i]) \u003E= nsyms);\r\n\t\t\t}\r\n\t\t\tj = lengths[i];",
+      "StartLine": 601,
+      "EndLine": 607
+    },
+    {
+      "Id": 33,
+      "Type": "FIXME",
+      "File": "src\\FNAPlatform\\SDL2_FNAPlatform.cs",
+      "Line": 204,
+      "Text": "SDL bug!",
+      "Context": "\t\t\t\t);\r\n\t\t\t}\r\n\r\n\t\t\t/* FIXME: SDL bug!\r\n\t\t\t * Well, really it\u0027s a Windows bug - for some reason the\r\n\t\t\t * Windows audio team has lost it and now you can\u0027t just\r\n\t\t\t * pick between directsound/wasapi, we have to go back",
+      "StartLine": 201,
+      "EndLine": 207
+    },
+    {
+      "Id": 34,
+      "Type": "FIXME",
+      "File": "src\\FNAPlatform\\SDL2_FNAPlatform.cs",
+      "Line": 336,
+      "Text": "SteamTesla is a guess based on SteamTenfoot/SteamDeck!",
+      "Context": "\t\t\t * Released under the zlib license:\r\n\t\t\t * https://www.zlib.net/zlib_license.html\r\n\t\t\t *\r\n\t\t\t * FIXME: SteamTesla is a guess based on SteamTenfoot/SteamDeck!\r\n\t\t\t *\r\n\t\t\t * Image: https://flibitijibibo.com/tesla.bmp\r\n\t\t\t * As you can see, this only works if the image is in",
+      "StartLine": 333,
+      "EndLine": 339
+    },
+    {
+      "Id": 35,
+      "Type": "FIXME",
+      "File": "src\\FNAPlatform\\SDL2_FNAPlatform.cs",
+      "Line": 1341,
+      "Text": "Is this even needed...?",
+      "Context": "\t\t{\r\n\t\t\temscriptenGame.RunOneFrame();\r\n\r\n\t\t\t// FIXME: Is this even needed...?\r\n\t\t\tif (!emscriptenGame.RunApplication)\r\n\t\t\t{\r\n\t\t\t\temscriptenGame.Exit();",
+      "StartLine": 1338,
+      "EndLine": 1344
+    },
+    {
+      "Id": 36,
+      "Type": "FIXME",
+      "File": "src\\FNAPlatform\\SDL2_FNAPlatform.cs",
+      "Line": 1380,
+      "Text": "Assumption!",
+      "Context": "\t\t\t\t\t\t\tnew DisplayMode(\r\n\t\t\t\t\t\t\t\tfiller.w,\r\n\t\t\t\t\t\t\t\tfiller.h,\r\n\t\t\t\t\t\t\t\tSurfaceFormat.Color // FIXME: Assumption!\r\n\t\t\t\t\t\t\t)\r\n\t\t\t\t\t\t);\r\n\t\t\t\t\t}",
+      "StartLine": 1377,
+      "EndLine": 1383
+    },
+    {
+      "Id": 37,
+      "Type": "FIXME",
+      "File": "src\\FNAPlatform\\SDL2_FNAPlatform.cs",
+      "Line": 1399,
+      "Text": "iOS needs to factor in the DPI!",
+      "Context": "\t\t\tSDL.SDL_DisplayMode filler = new SDL.SDL_DisplayMode();\r\n\t\t\tSDL.SDL_GetCurrentDisplayMode(adapterIndex, out filler);\r\n\r\n\t\t\t// FIXME: iOS needs to factor in the DPI!\r\n\r\n\t\t\treturn new DisplayMode(\r\n\t\t\t\tfiller.w,",
+      "StartLine": 1396,
+      "EndLine": 1402
+    },
+    {
+      "Id": 38,
+      "Type": "FIXME",
+      "File": "src\\FNAPlatform\\SDL2_FNAPlatform.cs",
+      "Line": 1404,
+      "Text": "Assumption!",
+      "Context": "\t\t\treturn new DisplayMode(\r\n\t\t\t\tfiller.w,\r\n\t\t\t\tfiller.h,\r\n\t\t\t\tSurfaceFormat.Color // FIXME: Assumption!\r\n\t\t\t);\r\n\t\t}\r\n",
+      "StartLine": 1401,
+      "EndLine": 1407
+    },
+    {
+      "Id": 39,
+      "Type": "FIXME",
+      "File": "src\\FNAPlatform\\SDL2_FNAPlatform.cs",
+      "Line": 1626,
+      "Text": "Mono bug!",
+      "Context": "\t\t\t\treturn string.Empty;\r\n\t\t\t}\r\n\r\n\t\t\t/* FIXME: Mono bug!\r\n\t\t\t *\r\n\t\t\t * For Unix, the Mono Path.GetPathRoot is pretty lazy:\r\n\t\t\t * https://github.com/mono/mono/blob/master/mcs/class/corlib/System.IO/Path.cs#L443",
+      "StartLine": 1623,
+      "EndLine": 1629
+    },
+    {
+      "Id": 40,
+      "Type": "FIXME",
+      "File": "src\\FNAPlatform\\SDL2_FNAPlatform.cs",
+      "Line": 1726,
+      "Text": "Anything specific?",
+      "Context": "\t\t\twant.freq = Microphone.SAMPLERATE;\r\n\t\t\twant.format = SDL.AUDIO_S16;\r\n\t\t\twant.channels = 1;\r\n\t\t\twant.samples = 4096; // FIXME: Anything specific?\r\n\r\n\t\t\t// First mic is always OS default\r\n\t\t\tresult[0] = new Microphone(",
+      "StartLine": 1723,
+      "EndLine": 1729
+    },
+    {
+      "Id": 41,
+      "Type": "FIXME",
+      "File": "src\\FNAPlatform\\SDL2_FNAPlatform.cs",
+      "Line": 2132,
+      "Text": "Remove check after 2.0.4? -flibit",
+      "Context": "\t\t\tIntPtr thisJoystick = SDL.SDL_GameControllerGetJoystick(INTERNAL_devices[which]);\r\n\r\n\t\t\t// Pair up the instance ID to the player index.\r\n\t\t\t// FIXME: Remove check after 2.0.4? -flibit\r\n\t\t\tint thisInstance = SDL.SDL_JoystickInstanceID(thisJoystick);\r\n\t\t\tif (INTERNAL_instanceList.ContainsKey(thisInstance))\r\n\t\t\t{",
+      "StartLine": 2129,
+      "EndLine": 2135
+    },
+    {
+      "Id": 42,
+      "Type": "FIXME",
+      "File": "src\\FNAPlatform\\SDL2_FNAPlatform.cs",
+      "Line": 2286,
+      "Text": "Replace GetGUIDEXT string with 3 short values -flibit",
+      "Context": "\t\t\tINTERNAL_capabilities[which] = caps;\r\n\r\n\t\t\t/* Store the GUID string for this device\r\n\t\t\t * FIXME: Replace GetGUIDEXT string with 3 short values -flibit\r\n\t\t\t */\r\n\t\t\tushort vendor = SDL.SDL_JoystickGetVendor(thisJoystick);\r\n\t\t\tushort product = SDL.SDL_JoystickGetProduct(thisJoystick);",
+      "StartLine": 2283,
+      "EndLine": 2289
+    },
+    {
+      "Id": 43,
+      "Type": "FIXME",
+      "File": "src\\FNAPlatform\\SDL2_FNAPlatform.cs",
+      "Line": 2580,
+      "Text": "AZERTY SDL2? -flibit",
+      "Context": "\t\t\t{ (int) SDL.SDL_Keycode.SDLK_VOLUMEUP,\t\tKeys.VolumeUp },\r\n\t\t\t{ (int) SDL.SDL_Keycode.SDLK_VOLUMEDOWN,\tKeys.VolumeDown },\r\n\t\t\t{ (int) SDL.SDL_Keycode.SDLK_LESS,\t\tKeys.OemBackslash },\r\n\t\t\t{ \u0027\u00B2\u0027 /* FIXME: AZERTY SDL2? -flibit */,\tKeys.OemTilde },\r\n\t\t\t{ \u0027\u00E9\u0027 /* FIXME: BEPO SDL2? -flibit */,\t\tKeys.None },\r\n\t\t\t{ \u0027|\u0027 /* FIXME: Norwegian SDL2? -flibit */,\tKeys.OemPipe },\r\n\t\t\t{ \u0027\u002B\u0027 /* FIXME: Norwegian SDL2? -flibit */,\tKeys.OemPlus },",
+      "StartLine": 2577,
+      "EndLine": 2583
+    },
+    {
+      "Id": 44,
+      "Type": "FIXME",
+      "File": "src\\FNAPlatform\\SDL2_FNAPlatform.cs",
+      "Line": 2581,
+      "Text": "BEPO SDL2? -flibit",
+      "Context": "\t\t\t{ (int) SDL.SDL_Keycode.SDLK_VOLUMEDOWN,\tKeys.VolumeDown },\r\n\t\t\t{ (int) SDL.SDL_Keycode.SDLK_LESS,\t\tKeys.OemBackslash },\r\n\t\t\t{ \u0027\u00B2\u0027 /* FIXME: AZERTY SDL2? -flibit */,\tKeys.OemTilde },\r\n\t\t\t{ \u0027\u00E9\u0027 /* FIXME: BEPO SDL2? -flibit */,\t\tKeys.None },\r\n\t\t\t{ \u0027|\u0027 /* FIXME: Norwegian SDL2? -flibit */,\tKeys.OemPipe },\r\n\t\t\t{ \u0027\u002B\u0027 /* FIXME: Norwegian SDL2? -flibit */,\tKeys.OemPlus },\r\n\t\t\t{ \u0027\u00F8\u0027 /* FIXME: Norwegian SDL2? -flibit */,\tKeys.OemSemicolon },",
+      "StartLine": 2578,
+      "EndLine": 2584
+    },
+    {
+      "Id": 45,
+      "Type": "FIXME",
+      "File": "src\\FNAPlatform\\SDL2_FNAPlatform.cs",
+      "Line": 2582,
+      "Text": "Norwegian SDL2? -flibit",
+      "Context": "\t\t\t{ (int) SDL.SDL_Keycode.SDLK_LESS,\t\tKeys.OemBackslash },\r\n\t\t\t{ \u0027\u00B2\u0027 /* FIXME: AZERTY SDL2? -flibit */,\tKeys.OemTilde },\r\n\t\t\t{ \u0027\u00E9\u0027 /* FIXME: BEPO SDL2? -flibit */,\t\tKeys.None },\r\n\t\t\t{ \u0027|\u0027 /* FIXME: Norwegian SDL2? -flibit */,\tKeys.OemPipe },\r\n\t\t\t{ \u0027\u002B\u0027 /* FIXME: Norwegian SDL2? -flibit */,\tKeys.OemPlus },\r\n\t\t\t{ \u0027\u00F8\u0027 /* FIXME: Norwegian SDL2? -flibit */,\tKeys.OemSemicolon },\r\n\t\t\t{ \u0027\u00E6\u0027 /* FIXME: Norwegian SDL2? -flibit */,\tKeys.OemQuotes },",
+      "StartLine": 2579,
+      "EndLine": 2585
+    },
+    {
+      "Id": 46,
+      "Type": "FIXME",
+      "File": "src\\FNAPlatform\\SDL2_FNAPlatform.cs",
+      "Line": 2583,
+      "Text": "Norwegian SDL2? -flibit",
+      "Context": "\t\t\t{ \u0027\u00B2\u0027 /* FIXME: AZERTY SDL2? -flibit */,\tKeys.OemTilde },\r\n\t\t\t{ \u0027\u00E9\u0027 /* FIXME: BEPO SDL2? -flibit */,\t\tKeys.None },\r\n\t\t\t{ \u0027|\u0027 /* FIXME: Norwegian SDL2? -flibit */,\tKeys.OemPipe },\r\n\t\t\t{ \u0027\u002B\u0027 /* FIXME: Norwegian SDL2? -flibit */,\tKeys.OemPlus },\r\n\t\t\t{ \u0027\u00F8\u0027 /* FIXME: Norwegian SDL2? -flibit */,\tKeys.OemSemicolon },\r\n\t\t\t{ \u0027\u00E6\u0027 /* FIXME: Norwegian SDL2? -flibit */,\tKeys.OemQuotes },\r\n\t\t\t{ (int) SDL.SDL_Keycode.SDLK_UNKNOWN,\t\tKeys.None }",
+      "StartLine": 2580,
+      "EndLine": 2586
+    },
+    {
+      "Id": 47,
+      "Type": "FIXME",
+      "File": "src\\FNAPlatform\\SDL2_FNAPlatform.cs",
+      "Line": 2584,
+      "Text": "Norwegian SDL2? -flibit",
+      "Context": "\t\t\t{ \u0027\u00E9\u0027 /* FIXME: BEPO SDL2? -flibit */,\t\tKeys.None },\r\n\t\t\t{ \u0027|\u0027 /* FIXME: Norwegian SDL2? -flibit */,\tKeys.OemPipe },\r\n\t\t\t{ \u0027\u002B\u0027 /* FIXME: Norwegian SDL2? -flibit */,\tKeys.OemPlus },\r\n\t\t\t{ \u0027\u00F8\u0027 /* FIXME: Norwegian SDL2? -flibit */,\tKeys.OemSemicolon },\r\n\t\t\t{ \u0027\u00E6\u0027 /* FIXME: Norwegian SDL2? -flibit */,\tKeys.OemQuotes },\r\n\t\t\t{ (int) SDL.SDL_Keycode.SDLK_UNKNOWN,\t\tKeys.None }\r\n\t\t};",
+      "StartLine": 2581,
+      "EndLine": 2587
+    },
+    {
+      "Id": 48,
+      "Type": "FIXME",
+      "File": "src\\FNAPlatform\\SDL2_FNAPlatform.cs",
+      "Line": 2585,
+      "Text": "Norwegian SDL2? -flibit",
+      "Context": "\t\t\t{ \u0027|\u0027 /* FIXME: Norwegian SDL2? -flibit */,\tKeys.OemPipe },\r\n\t\t\t{ \u0027\u002B\u0027 /* FIXME: Norwegian SDL2? -flibit */,\tKeys.OemPlus },\r\n\t\t\t{ \u0027\u00F8\u0027 /* FIXME: Norwegian SDL2? -flibit */,\tKeys.OemSemicolon },\r\n\t\t\t{ \u0027\u00E6\u0027 /* FIXME: Norwegian SDL2? -flibit */,\tKeys.OemQuotes },\r\n\t\t\t{ (int) SDL.SDL_Keycode.SDLK_UNKNOWN,\t\tKeys.None }\r\n\t\t};\r\n\t\tprivate static Dictionary\u003Cint, Keys\u003E INTERNAL_scanMap = new Dictionary\u003Cint, Keys\u003E()",
+      "StartLine": 2582,
+      "EndLine": 2588
+    },
+    {
+      "Id": 49,
+      "Type": "FIXME",
+      "File": "src\\FNAPlatform\\SDL2_FNAPlatform.cs",
+      "Line": 2714,
+      "Text": "The following scancodes need verification!",
+      "Context": "\t\t\t{ (int) SDL.SDL_Scancode.SDL_SCANCODE_VOLUMEDOWN,\tKeys.VolumeDown },\r\n\t\t\t{ (int) SDL.SDL_Scancode.SDL_SCANCODE_NONUSBACKSLASH,\tKeys.OemBackslash },\r\n\t\t\t{ (int) SDL.SDL_Scancode.SDL_SCANCODE_UNKNOWN,\t\tKeys.None },\r\n\t\t\t/* FIXME: The following scancodes need verification! */\r\n\t\t\t{ (int) SDL.SDL_Scancode.SDL_SCANCODE_NONUSHASH,\tKeys.None }\r\n\t\t};\r\n\t\tprivate static Dictionary\u003Cint, SDL.SDL_Scancode\u003E INTERNAL_xnaMap = new Dictionary\u003Cint, SDL.SDL_Scancode\u003E()",
+      "StartLine": 2711,
+      "EndLine": 2717
+    },
+    {
+      "Id": 50,
+      "Type": "FIXME",
+      "File": "src\\FNAPlatform\\SDL3_FNAPlatform.cs",
+      "Line": 178,
+      "Text": "SDL bug!",
+      "Context": "\t\t\t\t);\r\n\t\t\t}\r\n\r\n\t\t\t/* FIXME: SDL bug!\r\n\t\t\t * Well, really it\u0027s a Windows bug - for some reason the\r\n\t\t\t * Windows audio team has lost it and now you can\u0027t just\r\n\t\t\t * pick between directsound/wasapi, we have to go back",
+      "StartLine": 175,
+      "EndLine": 181
+    },
+    {
+      "Id": 51,
+      "Type": "FIXME",
+      "File": "src\\FNAPlatform\\SDL3_FNAPlatform.cs",
+      "Line": 538,
+      "Text": "CSHARP: SDL_WINDOWPOS_CENTERED_DISPLAY",
+      "Context": "\t\t\t// Window always gets centered on changes, per XNA behavior\r\n\t\t\tif (center)\r\n\t\t\t{\r\n\t\t\t\t// FIXME CSHARP: SDL_WINDOWPOS_CENTERED_DISPLAY\r\n\t\t\t\tint pos = (int) (0x2FFF0000 | displayIds[displayIndex]);\r\n\t\t\t\tSDL.SDL_SetWindowPosition(\r\n\t\t\t\t\tsdlWindow,",
+      "StartLine": 535,
+      "EndLine": 541
+    },
+    {
+      "Id": 52,
+      "Type": "FIXME",
+      "File": "src\\FNAPlatform\\SDL3_FNAPlatform.cs",
+      "Line": 778,
+      "Text": "SDL3: Do we need a cursor here?",
+      "Context": "\t\t\trect.y = rectangle.Y;\r\n\t\t\trect.w = rectangle.Width;\r\n\t\t\trect.h = rectangle.Height;\r\n\t\t\t// FIXME SDL3: Do we need a cursor here?\r\n\t\t\tSDL.SDL_SetTextInputArea(WrapWindow(window), ref rect, 0);\r\n\t\t}\r\n",
+      "StartLine": 775,
+      "EndLine": 781
+    },
+    {
+      "Id": 53,
+      "Type": "FIXME",
+      "File": "src\\FNAPlatform\\SDL3_FNAPlatform.cs",
+      "Line": 1277,
+      "Text": "Is this even needed...?",
+      "Context": "\t\t{\r\n\t\t\temscriptenGame.RunOneFrame();\r\n\r\n\t\t\t// FIXME: Is this even needed...?\r\n\t\t\tif (!emscriptenGame.RunApplication)\r\n\t\t\t{\r\n\t\t\t\temscriptenGame.Exit();",
+      "StartLine": 1274,
+      "EndLine": 1280
+    },
+    {
+      "Id": 54,
+      "Type": "FIXME",
+      "File": "src\\FNAPlatform\\SDL3_FNAPlatform.cs",
+      "Line": 1289,
+      "Text": "SDL3: This is really sloppy -flibit",
+      "Context": "\r\n\t\t#region Graphics Methods\r\n\r\n\t\t// FIXME SDL3: This is really sloppy -flibit\r\n\t\tprivate static uint[] displayIds;\r\n\t\tprivate static GraphicsAdapter FetchDisplayAdapter(IntPtr window, bool retry = true)\r\n\t\t{",
+      "StartLine": 1286,
+      "EndLine": 1292
+    },
+    {
+      "Id": 55,
+      "Type": "FIXME",
+      "File": "src\\FNAPlatform\\SDL3_FNAPlatform.cs",
+      "Line": 1347,
+      "Text": "Assumption!",
+      "Context": "\t\t\t\t\t\t\tnew DisplayMode(\r\n\t\t\t\t\t\t\t\tdisplayModes[j]-\u003Ew,\r\n\t\t\t\t\t\t\t\tdisplayModes[j]-\u003Eh,\r\n\t\t\t\t\t\t\t\tSurfaceFormat.Color // FIXME: Assumption!\r\n\t\t\t\t\t\t\t)\r\n\t\t\t\t\t\t);\r\n\t\t\t\t\t}",
+      "StartLine": 1344,
+      "EndLine": 1350
+    },
+    {
+      "Id": 56,
+      "Type": "FIXME",
+      "File": "src\\FNAPlatform\\SDL3_FNAPlatform.cs",
+      "Line": 1368,
+      "Text": "iOS needs to factor in the DPI!",
+      "Context": "\t\t{\r\n\t\t\tSDL.SDL_DisplayMode *mode = (SDL.SDL_DisplayMode*) SDL.SDL_GetCurrentDisplayMode(displayIds[adapterIndex]);\r\n\r\n\t\t\t// FIXME: iOS needs to factor in the DPI!\r\n\r\n\t\t\treturn new DisplayMode(\r\n\t\t\t\tmode-\u003Ew,",
+      "StartLine": 1365,
+      "EndLine": 1371
+    },
+    {
+      "Id": 57,
+      "Type": "FIXME",
+      "File": "src\\FNAPlatform\\SDL3_FNAPlatform.cs",
+      "Line": 1373,
+      "Text": "Assumption!",
+      "Context": "\t\t\treturn new DisplayMode(\r\n\t\t\t\tmode-\u003Ew,\r\n\t\t\t\tmode-\u003Eh,\r\n\t\t\t\tSurfaceFormat.Color // FIXME: Assumption!\r\n\t\t\t);\r\n\t\t}\r\n",
+      "StartLine": 1370,
+      "EndLine": 1376
+    },
+    {
+      "Id": 58,
+      "Type": "FIXME",
+      "File": "src\\FNAPlatform\\SDL3_FNAPlatform.cs",
+      "Line": 1425,
+      "Text": "SDL3: Should this be rounded?",
+      "Context": "\t\t\t\t/* This is inaccurate, but what can you do... */\r\n\t\t\t\tflags = SDL.SDL_GetMouseState(out fx, out fy);\r\n\t\t\t}\r\n\t\t\t// FIXME SDL3: Should this be rounded?\r\n\t\t\tx = (int) fx;\r\n\t\t\ty = (int) fy;\r\n\t\t\tleft =\t\t(ButtonState) (flags \u0026 SDL.SDL_MouseButtonFlags.SDL_BUTTON_LMASK);",
+      "StartLine": 1422,
+      "EndLine": 1428
+    },
+    {
+      "Id": 59,
+      "Type": "FIXME",
+      "File": "src\\FNAPlatform\\SDL3_FNAPlatform.cs",
+      "Line": 1619,
+      "Text": "Mono bug!",
+      "Context": "\t\t\t\treturn string.Empty;\r\n\t\t\t}\r\n\r\n\t\t\t/* FIXME: Mono bug!\r\n\t\t\t *\r\n\t\t\t * For Unix, the Mono Path.GetPathRoot is pretty lazy:\r\n\t\t\t * https://github.com/mono/mono/blob/master/mcs/class/corlib/System.IO/Path.cs#L443",
+      "StartLine": 1616,
+      "EndLine": 1622
+    },
+    {
+      "Id": 60,
+      "Type": "FIXME",
+      "File": "src\\FNAPlatform\\SDL3_FNAPlatform.cs",
+      "Line": 1725,
+      "Text": "CSHARP: SDL_AUDIO_DEVICE_DEFAULT_RECORDING",
+      "Context": "\r\n\t\t\tresult[0] = new Microphone(\r\n\t\t\t\tSDL.SDL_OpenAudioDeviceStream(\r\n\t\t\t\t\t0xFFFFFFFEu, // FIXME CSHARP: SDL_AUDIO_DEVICE_DEFAULT_RECORDING\r\n\t\t\t\t\tref want, null, IntPtr.Zero\r\n\t\t\t\t),\r\n\t\t\t\t\u0022Default Device\u0022",
+      "StartLine": 1722,
+      "EndLine": 1728
+    },
+    {
+      "Id": 61,
+      "Type": "FIXME",
+      "File": "src\\FNAPlatform\\SDL3_FNAPlatform.cs",
+      "Line": 2106,
+      "Text": "Remove check after 2.0.4? -flibit",
+      "Context": "\t\t\tIntPtr thisJoystick = SDL.SDL_GetGamepadJoystick(INTERNAL_devices[which]);\r\n\r\n\t\t\t// Pair up the instance ID to the player index.\r\n\t\t\t// FIXME: Remove check after 2.0.4? -flibit\r\n\t\t\tuint thisInstance = SDL.SDL_GetJoystickID(thisJoystick);\r\n\t\t\tif (INTERNAL_instanceList.ContainsKey(thisInstance))\r\n\t\t\t{",
+      "StartLine": 2103,
+      "EndLine": 2109
+    },
+    {
+      "Id": 62,
+      "Type": "FIXME",
+      "File": "src\\FNAPlatform\\SDL3_FNAPlatform.cs",
+      "Line": 2178,
+      "Text": "Replace GetGUIDEXT string with 3 short values -flibit",
+      "Context": "\t\t\tINTERNAL_capabilities[which] = caps;\r\n\r\n\t\t\t/* Store the GUID string for this device\r\n\t\t\t * FIXME: Replace GetGUIDEXT string with 3 short values -flibit\r\n\t\t\t */\r\n\t\t\tushort vendor = SDL.SDL_GetJoystickVendor(thisJoystick);\r\n\t\t\tushort product = SDL.SDL_GetJoystickProduct(thisJoystick);",
+      "StartLine": 2175,
+      "EndLine": 2181
+    },
+    {
+      "Id": 63,
+      "Type": "FIXME",
+      "File": "src\\FNAPlatform\\SDL3_FNAPlatform.cs",
+      "Line": 2492,
+      "Text": "AZERTY SDL3? -flibit",
+      "Context": "\t\t\t{ (int) SDL.SDL_Keycode.SDLK_VOLUMEUP,\t\tKeys.VolumeUp },\r\n\t\t\t{ (int) SDL.SDL_Keycode.SDLK_VOLUMEDOWN,\tKeys.VolumeDown },\r\n\t\t\t{ (int) SDL.SDL_Keycode.SDLK_LESS,\t\tKeys.OemBackslash },\r\n\t\t\t{ \u0027\u00B2\u0027 /* FIXME: AZERTY SDL3? -flibit */,\tKeys.OemTilde },\r\n\t\t\t{ \u0027\u00E9\u0027 /* FIXME: BEPO SDL3? -flibit */,\t\tKeys.None },\r\n\t\t\t{ \u0027|\u0027 /* FIXME: Norwegian SDL3? -flibit */,\tKeys.OemPipe },\r\n\t\t\t{ \u0027\u002B\u0027 /* FIXME: Norwegian SDL3? -flibit */,\tKeys.OemPlus },",
+      "StartLine": 2489,
+      "EndLine": 2495
+    },
+    {
+      "Id": 64,
+      "Type": "FIXME",
+      "File": "src\\FNAPlatform\\SDL3_FNAPlatform.cs",
+      "Line": 2493,
+      "Text": "BEPO SDL3? -flibit",
+      "Context": "\t\t\t{ (int) SDL.SDL_Keycode.SDLK_VOLUMEDOWN,\tKeys.VolumeDown },\r\n\t\t\t{ (int) SDL.SDL_Keycode.SDLK_LESS,\t\tKeys.OemBackslash },\r\n\t\t\t{ \u0027\u00B2\u0027 /* FIXME: AZERTY SDL3? -flibit */,\tKeys.OemTilde },\r\n\t\t\t{ \u0027\u00E9\u0027 /* FIXME: BEPO SDL3? -flibit */,\t\tKeys.None },\r\n\t\t\t{ \u0027|\u0027 /* FIXME: Norwegian SDL3? -flibit */,\tKeys.OemPipe },\r\n\t\t\t{ \u0027\u002B\u0027 /* FIXME: Norwegian SDL3? -flibit */,\tKeys.OemPlus },\r\n\t\t\t{ \u0027\u00F8\u0027 /* FIXME: Norwegian SDL3? -flibit */,\tKeys.OemSemicolon },",
+      "StartLine": 2490,
+      "EndLine": 2496
+    },
+    {
+      "Id": 65,
+      "Type": "FIXME",
+      "File": "src\\FNAPlatform\\SDL3_FNAPlatform.cs",
+      "Line": 2494,
+      "Text": "Norwegian SDL3? -flibit",
+      "Context": "\t\t\t{ (int) SDL.SDL_Keycode.SDLK_LESS,\t\tKeys.OemBackslash },\r\n\t\t\t{ \u0027\u00B2\u0027 /* FIXME: AZERTY SDL3? -flibit */,\tKeys.OemTilde },\r\n\t\t\t{ \u0027\u00E9\u0027 /* FIXME: BEPO SDL3? -flibit */,\t\tKeys.None },\r\n\t\t\t{ \u0027|\u0027 /* FIXME: Norwegian SDL3? -flibit */,\tKeys.OemPipe },\r\n\t\t\t{ \u0027\u002B\u0027 /* FIXME: Norwegian SDL3? -flibit */,\tKeys.OemPlus },\r\n\t\t\t{ \u0027\u00F8\u0027 /* FIXME: Norwegian SDL3? -flibit */,\tKeys.OemSemicolon },\r\n\t\t\t{ \u0027\u00E6\u0027 /* FIXME: Norwegian SDL3? -flibit */,\tKeys.OemQuotes },",
+      "StartLine": 2491,
+      "EndLine": 2497
+    },
+    {
+      "Id": 66,
+      "Type": "FIXME",
+      "File": "src\\FNAPlatform\\SDL3_FNAPlatform.cs",
+      "Line": 2495,
+      "Text": "Norwegian SDL3? -flibit",
+      "Context": "\t\t\t{ \u0027\u00B2\u0027 /* FIXME: AZERTY SDL3? -flibit */,\tKeys.OemTilde },\r\n\t\t\t{ \u0027\u00E9\u0027 /* FIXME: BEPO SDL3? -flibit */,\t\tKeys.None },\r\n\t\t\t{ \u0027|\u0027 /* FIXME: Norwegian SDL3? -flibit */,\tKeys.OemPipe },\r\n\t\t\t{ \u0027\u002B\u0027 /* FIXME: Norwegian SDL3? -flibit */,\tKeys.OemPlus },\r\n\t\t\t{ \u0027\u00F8\u0027 /* FIXME: Norwegian SDL3? -flibit */,\tKeys.OemSemicolon },\r\n\t\t\t{ \u0027\u00E6\u0027 /* FIXME: Norwegian SDL3? -flibit */,\tKeys.OemQuotes },\r\n\t\t\t{ (int) SDL.SDL_Keycode.SDLK_UNKNOWN,\t\tKeys.None }",
+      "StartLine": 2492,
+      "EndLine": 2498
+    },
+    {
+      "Id": 67,
+      "Type": "FIXME",
+      "File": "src\\FNAPlatform\\SDL3_FNAPlatform.cs",
+      "Line": 2496,
+      "Text": "Norwegian SDL3? -flibit",
+      "Context": "\t\t\t{ \u0027\u00E9\u0027 /* FIXME: BEPO SDL3? -flibit */,\t\tKeys.None },\r\n\t\t\t{ \u0027|\u0027 /* FIXME: Norwegian SDL3? -flibit */,\tKeys.OemPipe },\r\n\t\t\t{ \u0027\u002B\u0027 /* FIXME: Norwegian SDL3? -flibit */,\tKeys.OemPlus },\r\n\t\t\t{ \u0027\u00F8\u0027 /* FIXME: Norwegian SDL3? -flibit */,\tKeys.OemSemicolon },\r\n\t\t\t{ \u0027\u00E6\u0027 /* FIXME: Norwegian SDL3? -flibit */,\tKeys.OemQuotes },\r\n\t\t\t{ (int) SDL.SDL_Keycode.SDLK_UNKNOWN,\t\tKeys.None }\r\n\t\t};",
+      "StartLine": 2493,
+      "EndLine": 2499
+    },
+    {
+      "Id": 68,
+      "Type": "FIXME",
+      "File": "src\\FNAPlatform\\SDL3_FNAPlatform.cs",
+      "Line": 2497,
+      "Text": "Norwegian SDL3? -flibit",
+      "Context": "\t\t\t{ \u0027|\u0027 /* FIXME: Norwegian SDL3? -flibit */,\tKeys.OemPipe },\r\n\t\t\t{ \u0027\u002B\u0027 /* FIXME: Norwegian SDL3? -flibit */,\tKeys.OemPlus },\r\n\t\t\t{ \u0027\u00F8\u0027 /* FIXME: Norwegian SDL3? -flibit */,\tKeys.OemSemicolon },\r\n\t\t\t{ \u0027\u00E6\u0027 /* FIXME: Norwegian SDL3? -flibit */,\tKeys.OemQuotes },\r\n\t\t\t{ (int) SDL.SDL_Keycode.SDLK_UNKNOWN,\t\tKeys.None }\r\n\t\t};\r\n\t\tprivate static Dictionary\u003Cint, Keys\u003E INTERNAL_scanMap = new Dictionary\u003Cint, Keys\u003E()",
+      "StartLine": 2494,
+      "EndLine": 2500
+    },
+    {
+      "Id": 69,
+      "Type": "FIXME",
+      "File": "src\\FNAPlatform\\SDL3_FNAPlatform.cs",
+      "Line": 2626,
+      "Text": "The following scancodes need verification!",
+      "Context": "\t\t\t{ (int) SDL.SDL_Scancode.SDL_SCANCODE_VOLUMEDOWN,\tKeys.VolumeDown },\r\n\t\t\t{ (int) SDL.SDL_Scancode.SDL_SCANCODE_NONUSBACKSLASH,\tKeys.OemBackslash },\r\n\t\t\t{ (int) SDL.SDL_Scancode.SDL_SCANCODE_UNKNOWN,\t\tKeys.None },\r\n\t\t\t/* FIXME: The following scancodes need verification! */\r\n\t\t\t{ (int) SDL.SDL_Scancode.SDL_SCANCODE_NONUSHASH,\tKeys.None }\r\n\t\t};\r\n\t\tprivate static Dictionary\u003Cint, SDL.SDL_Scancode\u003E INTERNAL_xnaMap = new Dictionary\u003Cint, SDL.SDL_Scancode\u003E()",
+      "StartLine": 2623,
+      "EndLine": 2629
+    },
+    {
+      "Id": 70,
+      "Type": "FIXME",
+      "File": "src\\FNAPlatform\\SDL3_FNAPlatform.cs",
+      "Line": 2790,
+      "Text": "SDL3: Do we need mod state?",
+      "Context": "\t\t\tif (INTERNAL_xnaMap.TryGetValue((int) scancode, out retVal))\r\n\t\t\t{\r\n\t\t\t\tKeys result;\r\n\t\t\t\t// FIXME SDL3: Do we need mod state?\r\n\t\t\t\tuint sym = SDL.SDL_GetKeyFromScancode(retVal, 0, true);\r\n\t\t\t\tif (INTERNAL_keyMap.TryGetValue((int) sym, out result))\r\n\t\t\t\t{",
+      "StartLine": 2787,
+      "EndLine": 2793
+    },
+    {
+      "Id": 71,
+      "Type": "FIXME",
+      "File": "src\\Graphics\\FNA3D.cs",
+      "Line": 916,
+      "Text": "Preallocate!",
+      "Context": "#if NETCOREAPP2_1_OR_GREATER\r\n\t\t\treturn stream.Read(new Span\u003Cbyte\u003E(data.ToPointer(), size));\r\n#else\r\n\t\t\tbyte[] buf = new byte[size]; // FIXME: Preallocate!\r\n\t\t\tint result = stream.Read(buf, 0, size);\r\n\t\t\tMarshal.Copy(buf, 0, data, result);\r\n\t\t\treturn result;",
+      "StartLine": 913,
+      "EndLine": 919
+    },
+    {
+      "Id": 72,
+      "Type": "FIXME",
+      "File": "src\\Graphics\\FNA3D.cs",
+      "Line": 1035,
+      "Text": "Preallocate!",
+      "Context": "#if NETCOREAPP2_1_OR_GREATER\r\n\t\t\tstream.Write(new ReadOnlySpan\u003Cbyte\u003E(data.ToPointer(), size));\r\n#else\r\n\t\t\tbyte[] buf = new byte[size]; // FIXME: Preallocate!\r\n\t\t\tMarshal.Copy(data, buf, 0, size);\r\n\t\t\tstream.Write(buf, 0, size);\r\n#endif",
+      "StartLine": 1032,
+      "EndLine": 1038
+    },
+    {
+      "Id": 73,
+      "Type": "TODO",
+      "File": "src\\Graphics\\GraphicsAdapter.cs",
+      "Line": 183,
+      "Text": "This method could be genuinely useful!",
+      "Context": "\r\n\t\tpublic bool IsProfileSupported(GraphicsProfile graphicsProfile)\r\n\t\t{\r\n\t\t\t/* TODO: This method could be genuinely useful!\r\n\t\t\t * Maybe look into the difference between Reach/HiDef and add the\r\n\t\t\t * appropriate properties to the GLDevice.\r\n\t\t\t * -flibit",
+      "StartLine": 180,
+      "EndLine": 186
+    },
+    {
+      "Id": 74,
+      "Type": "TODO",
+      "File": "src\\Graphics\\GraphicsAdapter.cs",
+      "Line": 204,
+      "Text": "Per the 4.5 Specification, section 8.5.1,",
+      "Context": "\t\t\t * under \u0022Required Texture Formats\u0022. These are the\r\n\t\t\t * formats required for renderbuffer support.\r\n\t\t\t *\r\n\t\t\t * TODO: Per the 4.5 Specification, section 8.5.1,\r\n\t\t\t * RGB565, RGB5_A1, RGBA4 are also supported.\r\n\t\t\t * -flibit\r\n\t\t\t */",
+      "StartLine": 201,
+      "EndLine": 207
+    },
+    {
+      "Id": 75,
+      "Type": "FIXME",
+      "File": "src\\Graphics\\GraphicsDevice.cs",
+      "Line": 284,
+      "Text": "Does this affect the value found in",
+      "Context": "\t\t\t\t{\r\n\t\t\t\t\tthrow new ObjectDisposedException(GetType().Name);\r\n\t\t\t\t}\r\n\t\t\t\t/* FIXME: Does this affect the value found in\r\n\t\t\t\t * BlendState?\r\n\t\t\t\t * -flibit\r\n\t\t\t\t */",
+      "StartLine": 281,
+      "EndLine": 287
+    },
+    {
+      "Id": 76,
+      "Type": "FIXME",
+      "File": "src\\Graphics\\GraphicsDevice.cs",
+      "Line": 304,
+      "Text": "Does this affect the value found in",
+      "Context": "\t\t\t\t{\r\n\t\t\t\t\tthrow new ObjectDisposedException(GetType().Name);\r\n\t\t\t\t}\r\n\t\t\t\t/* FIXME: Does this affect the value found in\r\n\t\t\t\t * BlendState?\r\n\t\t\t\t * -flibit\r\n\t\t\t\t */",
+      "StartLine": 301,
+      "EndLine": 307
+    },
+    {
+      "Id": 77,
+      "Type": "FIXME",
+      "File": "src\\Graphics\\GraphicsDevice.cs",
+      "Line": 324,
+      "Text": "Does this affect the value found in",
+      "Context": "\t\t\t\t{\r\n\t\t\t\t\tthrow new ObjectDisposedException(GetType().Name);\r\n\t\t\t\t}\r\n\t\t\t\t/* FIXME: Does this affect the value found in\r\n\t\t\t\t * DepthStencilState?\r\n\t\t\t\t * -flibit\r\n\t\t\t\t */",
+      "StartLine": 321,
+      "EndLine": 327
+    },
+    {
+      "Id": 78,
+      "Type": "FIXME",
+      "File": "src\\Graphics\\GraphicsDevice.cs",
+      "Line": 896,
+      "Text": "Why are we not doing this...? -flibit",
+      "Context": "\t\t\t\tDeviceResetting(this, EventArgs.Empty);\r\n\t\t\t}\r\n\r\n\t\t\t/* FIXME: Why are we not doing this...? -flibit\r\n\t\t\tlock (resourcesLock)\r\n\t\t\t{\r\n\t\t\t\tforeach (WeakReference resource in resources)",
+      "StartLine": 893,
+      "EndLine": 899
+    },
+    {
+      "Id": 79,
+      "Type": "FIXME",
+      "File": "src\\Graphics\\GraphicsDevice.cs",
+      "Line": 986,
+      "Text": "PresentationParameters.DepthStencilFormat is probably",
+      "Context": "\t\t\tDepthFormat dsFormat;\r\n\t\t\tif (renderTargetCount == 0)\r\n\t\t\t{\r\n\t\t\t\t/* FIXME: PresentationParameters.DepthStencilFormat is probably\r\n\t\t\t\t * a more accurate value here, but the Backbuffer may disagree.\r\n\t\t\t\t * -flibit\r\n\t\t\t\t */",
+      "StartLine": 983,
+      "EndLine": 989
+    },
+    {
+      "Id": 80,
+      "Type": "TODO",
+      "File": "src\\Graphics\\ModelMesh.cs",
+      "Line": 92,
+      "Text": "Complete member initialization",
+      "Context": "\r\n\t\tinternal ModelMesh(GraphicsDevice graphicsDevice, ModelMeshPart[] parts)\r\n\t\t{\r\n\t\t\t// TODO: Complete member initialization\r\n\t\t\tthis.graphicsDevice = graphicsDevice;\r\n\r\n\t\t\tMeshParts = new ModelMeshPartCollection(parts);",
+      "StartLine": 89,
+      "EndLine": 95
+    },
+    {
+      "Id": 81,
+      "Type": "FIXME",
+      "File": "src\\Graphics\\PipelineCache.cs",
+      "Line": 125,
+      "Text": "Do we actually care about this calculation, or do we",
+      "Context": "\t\tpublic Color BlendFactor;\r\n\t\tpublic int MultiSampleMask;\r\n\r\n\t\t/* FIXME: Do we actually care about this calculation, or do we\r\n\t\t * just assume false each time?\r\n\t\t * -flibit\r\n\t\t */",
+      "StartLine": 122,
+      "EndLine": 128
+    },
+    {
+      "Id": 82,
+      "Type": "FIXME",
+      "File": "src\\Graphics\\PipelineCache.cs",
+      "Line": 706,
+      "Text": "Is there a better way to hash this?",
+      "Context": "\t\t * is taken from Josh Bloch\u0027s \u0022Effective Java\u0022.\r\n\t\t * (https://stackoverflow.com/a/113600/12492383)\r\n\t\t *\r\n\t\t * FIXME: Is there a better way to hash this?\r\n\t\t * -caleb\r\n\t\t */\r\n",
+      "StartLine": 703,
+      "EndLine": 709
+    },
+    {
+      "Id": 83,
+      "Type": "FIXME",
+      "File": "src\\Graphics\\SpriteBatch.cs",
+      "Line": 745,
+      "Text": "This method is a duplicate of DrawString(string)!",
+      "Context": "\t\t\tSpriteEffects effects,\r\n\t\t\tfloat layerDepth\r\n\t\t) {\r\n\t\t\t/* FIXME: This method is a duplicate of DrawString(string)!\r\n\t\t\t * The only difference is how we iterate through the StringBuilder.\r\n\t\t\t * We don\u0027t use ToString() since it generates garbage.\r\n\t\t\t * -flibit",
+      "StartLine": 742,
+      "EndLine": 748
+    },
+    {
+      "Id": 84,
+      "Type": "FIXME",
+      "File": "src\\Graphics\\SpriteBatch.cs",
+      "Line": 776,
+      "Text": "This needs an accuracy check! -flibit",
+      "Context": "\t\t\tList\u003CVector3\u003E kerning = spriteFont.kerning;\r\n\t\t\tDictionary\u003Cchar, int\u003E characterIndexMap = spriteFont.characterIndexMap;\r\n\r\n\t\t\t// FIXME: This needs an accuracy check! -flibit\r\n\r\n\t\t\t// Calculate offsets/axes, using the string size for flipped text\r\n\t\t\tVector2 baseOffset = origin;",
+      "StartLine": 773,
+      "EndLine": 779
+    },
+    {
+      "Id": 85,
+      "Type": "FIXME",
+      "File": "src\\Graphics\\SpriteBatch.cs",
+      "Line": 944,
+      "Text": "This method is a duplicate of DrawString(StringBuilder)!",
+      "Context": "\t\t\tSpriteEffects effects,\r\n\t\t\tfloat layerDepth\r\n\t\t) {\r\n\t\t\t/* FIXME: This method is a duplicate of DrawString(StringBuilder)!\r\n\t\t\t * The only difference is how we iterate through the string.\r\n\t\t\t * -flibit\r\n\t\t\t */",
+      "StartLine": 941,
+      "EndLine": 947
+    },
+    {
+      "Id": 86,
+      "Type": "FIXME",
+      "File": "src\\Graphics\\SpriteBatch.cs",
+      "Line": 974,
+      "Text": "This needs an accuracy check! -flibit",
+      "Context": "\t\t\tList\u003CVector3\u003E kerning = spriteFont.kerning;\r\n\t\t\tDictionary\u003Cchar, int\u003E characterIndexMap = spriteFont.characterIndexMap;\r\n\r\n\t\t\t// FIXME: This needs an accuracy check! -flibit\r\n\r\n\t\t\t// Calculate offsets/axes, using the string size for flipped text\r\n\t\t\tVector2 baseOffset = origin;",
+      "StartLine": 971,
+      "EndLine": 977
+    },
+    {
+      "Id": 87,
+      "Type": "FIXME",
+      "File": "src\\Graphics\\SpriteBatch.cs",
+      "Line": 1112,
+      "Text": "We\u0027re doing this for safety but it\u0027s possible that",
+      "Context": "\t\t\t{\r\n\t\t\t\tif (vertexInfo.Length \u003E= MAX_ARRAYSIZE)\r\n\t\t\t\t{\r\n\t\t\t\t\t/* FIXME: We\u0027re doing this for safety but it\u0027s possible that\r\n\t\t\t\t\t * XNA just keeps expanding and crashes with OutOfMemory.\r\n\t\t\t\t\t * Since GraphicsProfile has a buffer cap, we use that for safety.\r\n\t\t\t\t\t * This might change if someone depends on running out of memory(?!).",
+      "StartLine": 1109,
+      "EndLine": 1115
+    },
+    {
+      "Id": 88,
+      "Type": "FIXME",
+      "File": "src\\Graphics\\SpriteBatch.cs",
+      "Line": 1493,
+      "Text": "When is this actually applied? -flibit",
+      "Context": "\t\t\t\tdstPtr[15] = transformMatrix.M44;\r\n\t\t\t}\r\n\r\n\t\t\t// FIXME: When is this actually applied? -flibit\r\n\t\t\tspriteEffectPass.Apply();\r\n\t\t}\r\n",
+      "StartLine": 1490,
+      "EndLine": 1496
+    },
+    {
+      "Id": 89,
+      "Type": "FIXME",
+      "File": "src\\Graphics\\SpriteFont.cs",
+      "Line": 141,
+      "Text": "This method is a duplicate of MeasureString(StringBuilder)!",
+      "Context": "\r\n\t\tpublic Vector2 MeasureString(string text)\r\n\t\t{\r\n\t\t\t/* FIXME: This method is a duplicate of MeasureString(StringBuilder)!\r\n\t\t\t * The only difference is how we iterate through the string.\r\n\t\t\t * -flibit\r\n\t\t\t */",
+      "StartLine": 138,
+      "EndLine": 144
+    },
+    {
+      "Id": 90,
+      "Type": "FIXME",
+      "File": "src\\Graphics\\SpriteFont.cs",
+      "Line": 154,
+      "Text": "This needs an accuracy check! -flibit",
+      "Context": "\t\t\t\treturn Vector2.Zero;\r\n\t\t\t}\r\n\r\n\t\t\t// FIXME: This needs an accuracy check! -flibit\r\n\r\n\t\t\tVector2 result = Vector2.Zero;\r\n\t\t\tfloat curLineWidth = 0.0f;",
+      "StartLine": 151,
+      "EndLine": 157
+    },
+    {
+      "Id": 91,
+      "Type": "FIXME",
+      "File": "src\\Graphics\\SpriteFont.cs",
+      "Line": 230,
+      "Text": "This method is a duplicate of MeasureString(string)!",
+      "Context": "\r\n\t\tpublic Vector2 MeasureString(StringBuilder text)\r\n\t\t{\r\n\t\t\t/* FIXME: This method is a duplicate of MeasureString(string)!\r\n\t\t\t * The only difference is how we iterate through the StringBuilder.\r\n\t\t\t * We don\u0027t use ToString() since it generates garbage.\r\n\t\t\t * -flibit",
+      "StartLine": 227,
+      "EndLine": 233
+    },
+    {
+      "Id": 92,
+      "Type": "FIXME",
+      "File": "src\\Graphics\\SpriteFont.cs",
+      "Line": 244,
+      "Text": "This needs an accuracy check! -flibit",
+      "Context": "\t\t\t\treturn Vector2.Zero;\r\n\t\t\t}\r\n\r\n\t\t\t// FIXME: This needs an accuracy check! -flibit\r\n\r\n\t\t\tVector2 result = Vector2.Zero;\r\n\t\t\tfloat curLineWidth = 0.0f;",
+      "StartLine": 241,
+      "EndLine": 247
+    },
+    {
+      "Id": 93,
+      "Type": "FIXME",
+      "File": "src\\Graphics\\Texture.cs",
+      "Line": 96,
+      "Text": "Do we even want to bother with DeviceResetting for GL? -flibit",
+      "Context": "\r\n\t\tinternal protected override void GraphicsDeviceResetting()\r\n\t\t{\r\n\t\t\t// FIXME: Do we even want to bother with DeviceResetting for GL? -flibit\r\n\t\t}\r\n\r\n\t\t#endregion",
+      "StartLine": 93,
+      "EndLine": 99
+    },
+    {
+      "Id": 94,
+      "Type": "TODO",
+      "File": "src\\Graphics\\Texture2D.cs",
+      "Line": 89,
+      "Text": "Use QueryRenderTargetFormat!",
+      "Context": "\t\t\tHeight = height;\r\n\t\t\tLevelCount = mipMap ? CalculateMipLevels(width, height) : 1;\r\n\r\n\t\t\t// TODO: Use QueryRenderTargetFormat!\r\n\t\t\tif (this is IRenderTarget)\r\n\t\t\t{\r\n\t\t\t\tif (format == SurfaceFormat.ColorSrgbEXT)",
+      "StartLine": 86,
+      "EndLine": 92
+    },
+    {
+      "Id": 95,
+      "Type": "TODO",
+      "File": "src\\Graphics\\TextureCube.cs",
+      "Line": 60,
+      "Text": "Use QueryRenderTargetFormat!",
+      "Context": "\t\t\tSize = size;\r\n\t\t\tLevelCount = mipMap ? CalculateMipLevels(size) : 1;\r\n\r\n\t\t\t// TODO: Use QueryRenderTargetFormat!\r\n\t\t\tif (this is IRenderTarget)\r\n\t\t\t{\r\n\t\t\t\tif (format == SurfaceFormat.ColorSrgbEXT)",
+      "StartLine": 57,
+      "EndLine": 63
+    },
+    {
+      "Id": 96,
+      "Type": "FIXME",
+      "File": "src\\Media\\MediaPlayer.cs",
+      "Line": 147,
+      "Text": "Ideally we\u0027d be using the stream offset to track position,",
+      "Context": "\t\t */\r\n\t\tprivate static int numSongsInQueuePlayed = 0;\r\n\r\n\t\t/* FIXME: Ideally we\u0027d be using the stream offset to track position,\r\n\t\t * but usually you end up with a bit of stairstepping...\r\n\t\t *\r\n\t\t * For now, just use a timer. It\u0027s not 100% accurate, but it\u0027ll at",
+      "StartLine": 144,
+      "EndLine": 150
+    },
+    {
+      "Id": 97,
+      "Type": "TODO",
+      "File": "src\\Content\\ContentReaders\\VertexDeclarationReader.cs",
+      "Line": 41,
+      "Text": "This process generates alot of duplicate VertexDeclarations",
+      "Context": "\t\t\t\t);\r\n\t\t\t}\r\n\r\n\t\t\t/* TODO: This process generates alot of duplicate VertexDeclarations\r\n\t\t\t * which in turn complicates other systems trying to share GPU resources\r\n\t\t\t * like DX11 vertex input layouts.\r\n\t\t\t *",
+      "StartLine": 38,
+      "EndLine": 44
+    },
+    {
+      "Id": 98,
+      "Type": "FIXME",
+      "File": "src\\Graphics\\Effect\\Effect.cs",
+      "Line": 459,
+      "Text": "Assuming no other blend calls are made in the effect! -flibit",
+      "Context": "\t\t\t\t\t}\r\n\t\t\t\t\telse if (type == MOJOSHADER_renderStateType.MOJOSHADER_RS_ALPHABLENDENABLE)\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t// FIXME: Assuming no other blend calls are made in the effect! -flibit\r\n\t\t\t\t\t\tint* val = (int*) states[i].value.values;\r\n\t\t\t\t\t\tif (*val == 0)\r\n\t\t\t\t\t\t{",
+      "StartLine": 456,
+      "EndLine": 462
+    },
+    {
+      "Id": 99,
+      "Type": "FIXME",
+      "File": "src\\Graphics\\Effect\\Effect.cs",
+      "Line": 604,
+      "Text": "RGBA? -flibit",
+      "Context": "\t\t\t\t\t}\r\n\t\t\t\t\telse if (type == MOJOSHADER_renderStateType.MOJOSHADER_RS_BLENDFACTOR)\r\n\t\t\t\t\t{\r\n\t\t\t\t\t\t// FIXME: RGBA? -flibit\r\n\t\t\t\t\t\tint* val = (int*) states[i].value.values;\r\n\t\t\t\t\t\tpipelineCache.BlendFactor = new Color(\r\n\t\t\t\t\t\t\t(*val \u003E\u003E 24) \u0026 0xFF,",
+      "StartLine": 601,
+      "EndLine": 607
+    },
+    {
+      "Id": 100,
+      "Type": "FIXME",
+      "File": "src\\Graphics\\Effect\\Effect.cs",
+      "Line": 624,
+      "Text": "Do we want to update the state for this...? -flibit",
+      "Context": "\t\t\t\t\t{\r\n\t\t\t\t\t\tint* val = (int*) states[i].value.values;\r\n\t\t\t\t\t\tpipelineCache.SeparateAlphaBlend = (*val == 1);\r\n\t\t\t\t\t\t// FIXME: Do we want to update the state for this...? -flibit\r\n\t\t\t\t\t}\r\n\t\t\t\t\telse if (type == MOJOSHADER_renderStateType.MOJOSHADER_RS_SRCBLENDALPHA)\r\n\t\t\t\t\t{",
+      "StartLine": 621,
+      "EndLine": 627
+    },
+    {
+      "Id": 101,
+      "Type": "FIXME",
+      "File": "src\\Graphics\\Effect\\Effect.cs",
+      "Line": 1040,
+      "Text": "Nested structs! -flibit",
+      "Context": "\t\t\t\t\t\t(int) mem[j].info.elements,\r\n\t\t\t\t\t\tXNAClass[(int) mem[j].info.parameter_class],\r\n\t\t\t\t\t\tXNAType[(int) mem[j].info.parameter_type],\r\n\t\t\t\t\t\tnull, // FIXME: Nested structs! -flibit\r\n\t\t\t\t\t\tnull,\r\n\t\t\t\t\t\tparameter.values \u002B curOffset.ToInt32(),\r\n\t\t\t\t\t\tmemSize * 4,",
+      "StartLine": 1037,
+      "EndLine": 1043
+    },
+    {
+      "Id": 102,
+      "Type": "FIXME",
+      "File": "src\\Graphics\\Effect\\EffectParameter.cs",
+      "Line": 220,
+      "Text": "Nested structs! -flibit",
+      "Context": "\t\t\t\t\t\t\tmemElems,\r\n\t\t\t\t\t\t\tstructureMembers[j].ParameterClass,\r\n\t\t\t\t\t\t\tstructureMembers[j].ParameterType,\r\n\t\t\t\t\t\t\tIntPtr.Zero, // FIXME: Nested structs! -flibit\r\n\t\t\t\t\t\t\tstructureMembers[j].Annotations,\r\n\t\t\t\t\t\t\tnew IntPtr(values.ToInt64() \u002B curOffset),\r\n\t\t\t\t\t\t\t(uint) memSize * 4,",
+      "StartLine": 217,
+      "EndLine": 223
+    },
+    {
+      "Id": 103,
+      "Type": "FIXME",
+      "File": "src\\Graphics\\Effect\\EffectParameter.cs",
+      "Line": 230,
+      "Text": "Probably incomplete? -flibit",
+      "Context": "\t\t\t\t\t}\r\n\t\t\t\t\telementMembers = new EffectParameterCollection(memList);\r\n\t\t\t\t}\r\n\t\t\t\t// FIXME: Probably incomplete? -flibit\r\n\t\t\t\telements.Add(new EffectParameter(\r\n\t\t\t\t\tnull,\r\n\t\t\t\t\tnull,",
+      "StartLine": 227,
+      "EndLine": 233
+    },
+    {
+      "Id": 104,
+      "Type": "FIXME",
+      "File": "src\\Graphics\\Effect\\EffectParameter.cs",
+      "Line": 244,
+      "Text": "Not obvious to me how to compute this -kg",
+      "Context": "\t\t\t\t\tnew IntPtr(\r\n\t\t\t\t\t\tvalues.ToInt64() \u002B (i * RowCount * 16)\r\n\t\t\t\t\t),\r\n\t\t\t\t\t// FIXME: Not obvious to me how to compute this -kg\r\n\t\t\t\t\t0,\r\n\t\t\t\t\touter\r\n\t\t\t\t));",
+      "StartLine": 241,
+      "EndLine": 247
+    },
+    {
+      "Id": 105,
+      "Type": "FIXME",
+      "File": "src\\Graphics\\Effect\\EffectParameter.cs",
+      "Line": 636,
+      "Text": "All Matrix sizes... this will get ugly. -flibit",
+      "Context": "\r\n\t\tpublic void SetValueTranspose(Matrix value)\r\n\t\t{\r\n\t\t\t// FIXME: All Matrix sizes... this will get ugly. -flibit\r\n#if DEBUG\r\n\t\t\tvalue.CheckForNaNs();\r\n#endif",
+      "StartLine": 633,
+      "EndLine": 639
+    },
+    {
+      "Id": 106,
+      "Type": "FIXME",
+      "File": "src\\Graphics\\Effect\\EffectParameter.cs",
+      "Line": 726,
+      "Text": "All Matrix sizes... this will get ugly. -flibit",
+      "Context": "\t\t{\r\n\t\t\tint count = Math.Min(value.Length, elementCount == 0 ? 1 : elementCount);\r\n\r\n\t\t\t// FIXME: All Matrix sizes... this will get ugly. -flibit\r\n\t\t\tunsafe\r\n\t\t\t{\r\n\t\t\t\tfloat* dstPtr = (float*) values;",
+      "StartLine": 723,
+      "EndLine": 729
+    },
+    {
+      "Id": 107,
+      "Type": "FIXME",
+      "File": "src\\Graphics\\Effect\\EffectParameter.cs",
+      "Line": 841,
+      "Text": "All Matrix sizes... this will get ugly. -flibit",
+      "Context": "\r\n\t\tpublic void SetValue(Matrix value)\r\n\t\t{\r\n\t\t\t// FIXME: All Matrix sizes... this will get ugly. -flibit\r\n#if DEBUG\r\n\t\t\tvalue.CheckForNaNs();\r\n#endif",
+      "StartLine": 838,
+      "EndLine": 844
+    },
+    {
+      "Id": 108,
+      "Type": "FIXME",
+      "File": "src\\Graphics\\Effect\\EffectParameter.cs",
+      "Line": 931,
+      "Text": "All Matrix sizes... this will get ugly. -flibit",
+      "Context": "\t\t{\r\n\t\t\tint count = Math.Min(value.Length, elementCount == 0 ? 1 : elementCount);\r\n\r\n\t\t\t// FIXME: All Matrix sizes... this will get ugly. -flibit\r\n\t\t\tunsafe\r\n\t\t\t{\r\n\t\t\t\tfloat* dstPtr = (float*) values;",
+      "StartLine": 928,
+      "EndLine": 934
+    },
+    {
+      "Id": 109,
+      "Type": "FIXME",
+      "File": "src\\Graphics\\Effect\\EffectParameter.cs",
+      "Line": 1113,
+      "Text": "This requires digging into the effect-\u003Eobjects list.",
+      "Context": "\r\n\t\tpublic void SetValue(string value)\r\n\t\t{\r\n\t\t\t/* FIXME: This requires digging into the effect-\u003Eobjects list.\r\n\t\t\t * We\u0027ve got the data, we just need to hook it up to FNA.\r\n\t\t\t * -flibit\r\n\t\t\t */",
+      "StartLine": 1110,
+      "EndLine": 1116
+    },
+    {
+      "Id": 110,
+      "Type": "FIXME",
+      "File": "src\\Graphics\\Vertices\\IndexBuffer.cs",
+      "Line": 318,
+      "Text": "Do we even want to bother with DeviceResetting for GL? -flibit",
+      "Context": "\t\t/// \u003C/summary\u003E\r\n\t\tinternal protected override void GraphicsDeviceResetting()\r\n\t\t{\r\n\t\t\t// FIXME: Do we even want to bother with DeviceResetting for GL? -flibit\r\n\t\t}\r\n\r\n\t\t#endregion",
+      "StartLine": 315,
+      "EndLine": 321
+    },
+    {
+      "Id": 111,
+      "Type": "FIXME",
+      "File": "src\\Graphics\\Vertices\\VertexBuffer.cs",
+      "Line": 350,
+      "Text": "Do we even want to bother with DeviceResetting for GL? -flibit",
+      "Context": "\t\t/// \u003C/summary\u003E\r\n\t\tinternal protected override void GraphicsDeviceResetting()\r\n\t\t{\r\n\t\t\t// FIXME: Do we even want to bother with DeviceResetting for GL? -flibit\r\n\t\t}\r\n\r\n\t\t#endregion",
+      "StartLine": 347,
+      "EndLine": 353
+    },
+    {
+      "Id": 112,
+      "Type": "FIXME",
+      "File": "src\\Media\\Video\\Video.cs",
+      "Line": 47,
+      "Text": "This is hacked, look up \u0022This is a part of the Duration hack!\u0022",
+      "Context": "\t\t\tprivate set;\r\n\t\t}\r\n\r\n\t\t// FIXME: This is hacked, look up \u0022This is a part of the Duration hack!\u0022\r\n\t\tpublic TimeSpan Duration\r\n\t\t{\r\n\t\t\tget;",
+      "StartLine": 44,
+      "EndLine": 50
+    },
+    {
+      "Id": 113,
+      "Type": "FIXME",
+      "File": "src\\Media\\Video\\Video.cs",
+      "Line": 101,
+      "Text": "This is a part of the Duration hack!",
+      "Context": "\t\t\tHeight = info.height;\r\n\t\t\tFramesPerSecond = (float) info.fps;\r\n\r\n\t\t\t// FIXME: This is a part of the Duration hack!\r\n\t\t\tDuration = TimeSpan.MaxValue;\r\n\t\t\tneedsDurationHack = true;\r\n\t\t}",
+      "StartLine": 98,
+      "EndLine": 104
+    },
+    {
+      "Id": 114,
+      "Type": "FIXME",
+      "File": "src\\Media\\Video\\Video.cs",
+      "Line": 140,
+      "Text": "Oh, hey! I wish we had this info in Theora!",
+      "Context": "\t\t\tFramesPerSecond = framesPerSecond;\r\n\t\t\tCodec = codec;\r\n\r\n\t\t\t// FIXME: Oh, hey! I wish we had this info in Theora!\r\n\t\t\tDuration = TimeSpan.FromMilliseconds(durationMS);\r\n\t\t\tneedsDurationHack = false;\r\n",
+      "StartLine": 137,
+      "EndLine": 143
+    },
+    {
+      "Id": 115,
+      "Type": "FIXME",
+      "File": "src\\Media\\Video\\VideoPlayer.cs",
+      "Line": 242,
+      "Text": "Maybe store these to carry over to future videos?",
+      "Context": "\r\n\t\t#region Public Extensions\r\n\r\n\t\t// FIXME: Maybe store these to carry over to future videos?\r\n\r\n\t\tpublic void SetAudioTrackEXT(int track)\r\n\t\t{",
+      "StartLine": 239,
+      "EndLine": 245
+    },
+    {
+      "Id": 116,
+      "Type": "FIXME",
+      "File": "src\\Media\\Video\\VideoPlayerAV1.cs",
+      "Line": 171,
+      "Text": "This is part of the Duration hack!",
+      "Context": "\t\t\tbool ended = Bindings.df_eos(context) == 1;\r\n\t\t\tif (ended)\r\n\t\t\t{\r\n\t\t\t\t// FIXME: This is part of the Duration hack!\r\n\t\t\t\tif (Video.needsDurationHack)\r\n\t\t\t\t{\r\n\t\t\t\t\tVideo.Duration = timer.Elapsed; // FIXME: Frames * FPS? -flibit",
+      "StartLine": 168,
+      "EndLine": 174
+    },
+    {
+      "Id": 117,
+      "Type": "FIXME",
+      "File": "src\\Media\\Video\\VideoPlayerAV1.cs",
+      "Line": 174,
+      "Text": "Frames * FPS? -flibit",
+      "Context": "\t\t\t\t// FIXME: This is part of the Duration hack!\r\n\t\t\t\tif (Video.needsDurationHack)\r\n\t\t\t\t{\r\n\t\t\t\t\tVideo.Duration = timer.Elapsed; // FIXME: Frames * FPS? -flibit\r\n\t\t\t\t}\r\n\r\n\t\t\t\t// Stop and reset the timer. If we\u0027re looping, the loop will start it again.",
+      "StartLine": 171,
+      "EndLine": 177
+    },
+    {
+      "Id": 118,
+      "Type": "FIXME",
+      "File": "src\\Media\\Video\\VideoPlayerAV1.cs",
+      "Line": 210,
+      "Text": "Remove this when extension is replaced!!!",
+      "Context": "\r\n\t\t\t// We need to assign this regardless of what happens next.\r\n\t\t\tVideo = video;\r\n\t\t\tVideo.parent = this; // FIXME: Remove this when extension is replaced!!!\r\n\r\n\t\t\t// Again, no matter what happens this should be cleared!\r\n\t\t\tif (context != IntPtr.Zero)",
+      "StartLine": 207,
+      "EndLine": 213
+    },
+    {
+      "Id": 119,
+      "Type": "FIXME",
+      "File": "src\\Media\\Video\\VideoPlayerAV1.cs",
+      "Line": 219,
+      "Text": "This is a part of the Duration hack!",
+      "Context": "\t\t\t\tcontext = IntPtr.Zero;\r\n\t\t\t}\r\n\r\n\t\t\t// FIXME: This is a part of the Duration hack!\r\n\t\t\tif (Video.needsDurationHack)\r\n\t\t\t{\r\n\t\t\t\tVideo.Duration = TimeSpan.MaxValue;",
+      "StartLine": 216,
+      "EndLine": 222
+    },
+    {
+      "Id": 120,
+      "Type": "FIXME",
+      "File": "src\\Media\\Video\\VideoPlayerAV1.cs",
+      "Line": 409,
+      "Text": "Maybe store these to carry over to future videos?",
+      "Context": "\r\n        #region Public Extensions\r\n\r\n        // FIXME: Maybe store these to carry over to future videos?\r\n\r\n        public void SetAudioTrackEXT(int track)\r\n        {",
+      "StartLine": 406,
+      "EndLine": 412
+    },
+    {
+      "Id": 121,
+      "Type": "FIXME",
+      "File": "src\\Media\\Video\\VideoPlayerTheora.cs",
+      "Line": 135,
+      "Text": "Works around MasterVolume only temporarily!",
+      "Context": "\t\t\t}\r\n\t\t\telse\r\n\t\t\t{\r\n\t\t\t\t/* FIXME: Works around MasterVolume only temporarily!\r\n\t\t\t\t * We need to detach this source from the AL listener properties.\r\n\t\t\t\t * -flibit\r\n\t\t\t\t */",
+      "StartLine": 132,
+      "EndLine": 138
+    },
+    {
+      "Id": 122,
+      "Type": "FIXME",
+      "File": "src\\Media\\Video\\VideoPlayerTheora.cs",
+      "Line": 232,
+      "Text": "This is part of the Duration hack!",
+      "Context": "\t\t\t}\r\n\t\t\tif (ended)\r\n\t\t\t{\r\n\t\t\t\t// FIXME: This is part of the Duration hack!\r\n\t\t\t\tif (Video.needsDurationHack)\r\n\t\t\t\t{\r\n\t\t\t\t\tVideo.Duration = timer.Elapsed; // FIXME: Frames * FPS? -flibit",
+      "StartLine": 229,
+      "EndLine": 235
+    },
+    {
+      "Id": 123,
+      "Type": "FIXME",
+      "File": "src\\Media\\Video\\VideoPlayerTheora.cs",
+      "Line": 235,
+      "Text": "Frames * FPS? -flibit",
+      "Context": "\t\t\t\t// FIXME: This is part of the Duration hack!\r\n\t\t\t\tif (Video.needsDurationHack)\r\n\t\t\t\t{\r\n\t\t\t\t\tVideo.Duration = timer.Elapsed; // FIXME: Frames * FPS? -flibit\r\n\t\t\t\t}\r\n\r\n\t\t\t\t// Stop and reset the timer. If we\u0027re looping, the loop will start it again.",
+      "StartLine": 232,
+      "EndLine": 238
+    },
+    {
+      "Id": 124,
+      "Type": "FIXME",
+      "File": "src\\Media\\Video\\VideoPlayerTheora.cs",
+      "Line": 283,
+      "Text": "Remove this when extension is replaced!!!",
+      "Context": "\r\n\t\t\t// We need to assign this regardless of what happens next.\r\n\t\t\tVideo = video;\r\n\t\t\tVideo.parent = this; // FIXME: Remove this when extension is replaced!!!\r\n\r\n\t\t\t// Again, no matter what happens this should be cleared!\r\n\t\t\tif (theora != IntPtr.Zero)",
+      "StartLine": 280,
+      "EndLine": 286
+    },
+    {
+      "Id": 125,
+      "Type": "FIXME",
+      "File": "src\\Media\\Video\\VideoPlayerTheora.cs",
+      "Line": 292,
+      "Text": "This is a part of the Duration hack!",
+      "Context": "\t\t\t\ttheora = IntPtr.Zero;\r\n\t\t\t}\r\n\r\n\t\t\t// FIXME: This is a part of the Duration hack!\r\n\t\t\tif (Video.needsDurationHack)\r\n\t\t\t{\r\n\t\t\t\tVideo.Duration = TimeSpan.MaxValue;",
+      "StartLine": 289,
+      "EndLine": 295
+    },
+    {
+      "Id": 126,
+      "Type": "FIXME",
+      "File": "src\\Media\\Video\\VideoPlayerTheora.cs",
+      "Line": 504,
+      "Text": "Maybe store these to carry over to future videos?",
+      "Context": "\r\n\t\t#region Public Extensions\r\n\r\n\t\t// FIXME: Maybe store these to carry over to future videos?\r\n\r\n\t\tpublic void SetAudioTrackEXT(int track)\r\n\t\t{",
+      "StartLine": 501,
+      "EndLine": 507
+    }
+  ]
+}

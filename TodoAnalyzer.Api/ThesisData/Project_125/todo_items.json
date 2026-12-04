@@ -1,0 +1,245 @@
+{
+  "Project": "BluestormDNA/ProjectPSX",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "ProjectPSX\\Core\\BUS.cs",
+      "Line": 357,
+      "Text": "handle the whole array/span",
+      "Context": "        }\r\n\r\n        [MethodImpl(MethodImplOptions.AggressiveInlining)]\r\n        public void DmaFromGpu(uint address, int size) { //todo handle the whole array/span\r\n            for (int i = 0; i \u003C size; i\u002B\u002B) {\r\n                var word = gpu.loadGPUREAD();\r\n                DmaToRam(address, word);",
+      "StartLine": 354,
+      "EndLine": 360
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "ProjectPSX\\Core\\BUS.cs",
+      "Line": 378,
+      "Text": "actual process the whole array",
+      "Context": "        }\r\n\r\n        [MethodImpl(MethodImplOptions.AggressiveInlining)]\r\n        public void DmaToMdecIn(Span\u003Cuint\u003E dma) { //todo: actual process the whole array\r\n            foreach (uint word in dma)\r\n                mdec.writeMDEC0_Command(word);\r\n        }",
+      "StartLine": 375,
+      "EndLine": 381
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "ProjectPSX\\Core\\CPU.cs",
+      "Line": 453,
+      "Text": "redo this as it unnecesary load32",
+      "Context": "#endif\r\n        }\r\n\r\n        private static void LB(CPU cpu) { //todo redo this as it unnecesary load32\r\n            if (cpu.dontIsolateCache) {\r\n                uint value = (uint)(sbyte)cpu.bus.load32(cpu.GPR[cpu.instr.rs] \u002B cpu.instr.imm_s);\r\n                delayedLoad(cpu, cpu.instr.rt, value);",
+      "StartLine": 450,
+      "EndLine": 456
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "ProjectPSX\\Devices\\TIMERS.cs",
+      "Line": 102,
+      "Text": "this needs rework",
+      "Context": "            }\r\n\r\n            int cycles;\r\n            public bool tick(int cyclesTicked) { //todo this needs rework\r\n                cycles \u002B= cyclesTicked;\r\n                switch (timerNumber) {\r\n                    case 0:",
+      "StartLine": 99,
+      "EndLine": 105
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "ProjectPSX\\Disassembler\\MIPS_Disassembler.cs",
+      "Line": 12,
+      "Text": "FIX HI LO",
+      "Context": "namespace ProjectPSX.Disassembler {\r\n    internal class MIPS_Disassembler {\r\n\r\n        public MIPS_Disassembler(ref uint HI, ref uint LO, uint[] GPR, uint[] COP0_GPR) { //TODO FIX HI LO\r\n            this.HI = HI;\r\n            this.LO = LO;\r\n            this.GPR = GPR;",
+      "StartLine": 9,
+      "EndLine": 15
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "ProjectPSX.WinForms\\Interop\\GdiBitmap.cs",
+      "Line": 83,
+      "Text": "dispose managed state (managed objects).",
+      "Context": "            {\r\n                if (disposing)\r\n                {\r\n                    // TODO: dispose managed state (managed objects).\r\n                }\r\n\r\n                if (_oldObject != IntPtr.Zero)",
+      "StartLine": 80,
+      "EndLine": 86
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "ProjectPSX\\Devices\\CDROM\\CD.cs",
+      "Line": 27,
+      "Text": "THERES NOT ONLY NO CD BUT ANY ACCESS TO THE CDROM WILL THROW.",
+      "Context": "            } else if (ext == \u0022.cue\u0022) {\r\n                tracks = TrackBuilder.fromCue(diskFilename);\r\n            } else if (ext == \u0022.exe\u0022) {\r\n                // TODO: THERES NOT ONLY NO CD BUT ANY ACCESS TO THE CDROM WILL THROW.\r\n                // EXES THAT ACCES THE CDROM WILL CURRENTLY CRASH.\r\n                return;\r\n            }",
+      "StartLine": 24,
+      "EndLine": 30
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "ProjectPSX\\Devices\\CDROM\\CDROM.cs",
+      "Line": 8,
+      "Text": "This is class is pretty much broken and the culprit ofc that many games doesn\u0027t work.",
+      "Context": "using static ProjectPSX.Devices.CdRom.TrackBuilder;\r\n\r\nnamespace ProjectPSX.Devices {\r\n    //TODO This is class is pretty much broken and the culprit ofc that many games doesn\u0027t work.\r\n    //Need to rework timmings. An edge trigger should be implemented for interrupts\r\n    public class CDROM {\r\n",
+      "StartLine": 5,
+      "EndLine": 11
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "ProjectPSX\\Devices\\CDROM\\CDROM.cs",
+      "Line": 314,
+      "Text": "flag to pass to SPU?",
+      "Context": "                                return false;\r\n                            }\r\n\r\n                            if (cdDebug) Console.WriteLine(\u0022[CDROM] XA ON: Realtime \u002B Audio\u0022); //todo flag to pass to SPU?\r\n\r\n                            if (!mutedAudio \u0026\u0026 !mutedXAADPCM) {\r\n                                byte[] decodedXaAdpcm = XaAdpcm.Decode(readSector, sectorSubHeader.codingInfo);",
+      "StartLine": 311,
+      "EndLine": 317
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "ProjectPSX\\Devices\\CDROM\\CDROM.cs",
+      "Line": 517,
+      "Text": "",
+      "Context": "                case 0x01: Cmd_01_GetStat(); break;\r\n                case 0x02: Cmd_02_SetLoc(); break;\r\n                case 0x03: Cmd_03_Play(); break;\r\n                //case 0x04: Cmd_04_Forward(); break; //todo\r\n                //case 0x05: Cmd_05_Backward(); break; //todo\r\n                case 0x06: Cmd_06_ReadN(); break;\r\n                case 0x07: Cmd_07_MotorOn(); break;",
+      "StartLine": 514,
+      "EndLine": 520
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "ProjectPSX\\Devices\\CDROM\\CDROM.cs",
+      "Line": 518,
+      "Text": "",
+      "Context": "                case 0x02: Cmd_02_SetLoc(); break;\r\n                case 0x03: Cmd_03_Play(); break;\r\n                //case 0x04: Cmd_04_Forward(); break; //todo\r\n                //case 0x05: Cmd_05_Backward(); break; //todo\r\n                case 0x06: Cmd_06_ReadN(); break;\r\n                case 0x07: Cmd_07_MotorOn(); break;\r\n                case 0x08: Cmd_08_Stop(); break;",
+      "StartLine": 515,
+      "EndLine": 521
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "ProjectPSX\\Devices\\CDROM\\CDROM.cs",
+      "Line": 528,
+      "Text": "",
+      "Context": "                case 0x0C: Cmd_0C_Demute(); break;\r\n                case 0x0D: Cmd_0D_SetFilter(); break;\r\n                case 0x0E: Cmd_0E_SetMode(); break;\r\n                //case 0x0F: Cmd_0F_GetParam(); break; //todo\r\n                case 0x10: Cmd_10_GetLocL(); break;\r\n                case 0x11: Cmd_11_GetLocP(); break;\r\n                case 0x12: Cmd_12_SetSession(); break;",
+      "StartLine": 525,
+      "EndLine": 531
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "ProjectPSX\\Devices\\CDROM\\CDROM.cs",
+      "Line": 1072,
+      "Text": "handle the Cd load and not this hardcoded test:",
+      "Context": "                interruptQueue.Clear();\r\n                responseBuffer.Clear();\r\n            } else {\r\n                //todo handle the Cd load and not this hardcoded test:\r\n                //cd = new CD(@\u0022cd_change_path\u0022);\r\n            }\r\n            Console.WriteLine($\u0022[CDROM] Shell is Open: {isLidOpen} STAT: {STAT}\u0022);",
+      "StartLine": 1069,
+      "EndLine": 1075
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "ProjectPSX\\Devices\\DMA\\DmaChannel.cs",
+      "Line": 182,
+      "Text": "check if device can actually transfer. Here we assume devices are always",
+      "Context": "    private bool isActive() =\u003E syncMode == 0 ? enable \u0026\u0026 trigger : enable;\r\n\r\n    public void transferBlockIfPending() {\r\n        //TODO: check if device can actually transfer. Here we assume devices are always\r\n        // capable of processing the dmas and never busy.\r\n        if (pendingBlocks \u003E 0) {\r\n            pendingBlocks--;",
+      "StartLine": 179,
+      "EndLine": 185
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "ProjectPSX\\Devices\\GPU\\GPU.cs",
+      "Line": 109,
+      "Text": "",
+      "Context": "        private bool isInterruptRequested;\r\n        private bool isDmaRequest;\r\n\r\n        private bool isReadyToReceiveCommand = true; //todo\r\n        private bool isReadyToSendVRAMToCPU; \r\n        private bool isReadyToReceiveDMABlock = true; //todo\r\n",
+      "StartLine": 106,
+      "EndLine": 112
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "ProjectPSX\\Devices\\GPU\\GPU.cs",
+      "Line": 111,
+      "Text": "",
+      "Context": "\r\n        private bool isReadyToReceiveCommand = true; //todo\r\n        private bool isReadyToSendVRAMToCPU; \r\n        private bool isReadyToReceiveDMABlock = true; //todo\r\n\r\n        private byte dmaDirection;\r\n        private bool isOddLine;",
+      "StartLine": 108,
+      "EndLine": 114
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "ProjectPSX\\Devices\\GPU\\GPU.cs",
+      "Line": 235,
+      "Text": "check if correct and refact",
+      "Context": "        }\r\n\r\n        public uint loadGPUREAD() {\r\n            //TODO check if correct and refact\r\n            uint value;\r\n            if (vramTransfer.halfWords \u003E 0) {\r\n                value = readFromVRAM();",
+      "StartLine": 232,
+      "EndLine": 238
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "ProjectPSX\\Devices\\GPU\\GPU.cs",
+      "Line": 899,
+      "Text": "rewrite VRAM coord struct mess",
+      "Context": "            }\r\n        }\r\n\r\n        private void GP0_MemCopyRectCPUtoVRAM(Span\u003Cuint\u003E buffer) { //todo rewrite VRAM coord struct mess\r\n            pointer\u002B\u002B; //Command/Color parameter unused\r\n            uint yx = buffer[pointer\u002B\u002B];\r\n            uint wh = buffer[pointer\u002B\u002B];",
+      "StartLine": 896,
+      "EndLine": 902
+    },
+    {
+      "Id": 19,
+      "Type": "TODO",
+      "File": "ProjectPSX\\Devices\\SPU\\SPU.cs",
+      "Line": 10,
+      "Text": "",
+      "Context": "namespace ProjectPSX.Devices {\r\n    public class SPU {\r\n\r\n        // Todo:\r\n        // lr sweep envelope\r\n        // clean up queue/list dequeues enqueues and casts\r\n",
+      "StartLine": 7,
+      "EndLine": 13
+    },
+    {
+      "Id": 20,
+      "Type": "TODO",
+      "File": "ProjectPSX\\Devices\\SPU\\SPU.cs",
+      "Line": 795,
+      "Text": "merge this on the for voice loop",
+      "Context": "                }\r\n            }\r\n\r\n            if (!control.spuUnmuted) { //todo merge this on the for voice loop\r\n                //On mute the spu still ticks but output is 0 for voices (not for cdInput)\r\n                sumLeft = 0;\r\n                sumRight = 0;",
+      "StartLine": 792,
+      "EndLine": 798
+    },
+    {
+      "Id": 21,
+      "Type": "TODO",
+      "File": "ProjectPSX\\Devices\\SPU\\SPU.cs",
+      "Line": 1016,
+      "Text": "trigger interrupt",
+      "Context": "        }\r\n\r\n\r\n        public unsafe Span\u003Cuint\u003E processDmaLoad(int size) { //todo trigger interrupt\r\n            Span\u003Cbyte\u003E dma = new Span\u003Cbyte\u003E(ram, 1024*512).Slice((int)ramDataTransferAddressInternal, size * 4);\r\n\r\n            //ramDataTransferAddressInternal already is \u003E\u003E 3 while ramIrqAddress is set as ushort",
+      "StartLine": 1013,
+      "EndLine": 1019
+    },
+    {
+      "Id": 22,
+      "Type": "TODO",
+      "File": "ProjectPSX\\Devices\\SPU\\SPU.cs",
+      "Line": 1035,
+      "Text": "trigger interrupt",
+      "Context": "            return MemoryMarshal.Cast\u003Cbyte, uint\u003E(dma);\r\n        }\r\n\r\n        public unsafe void processDmaWrite(Span\u003Cuint\u003E dma) { //todo trigger interrupt\r\n            //Tekken 3 and FF8 overflows SPU Ram\r\n            int size = dma.Length * 4;\r\n            int destAddress = (int)ramDataTransferAddressInternal \u002B size - 1;",
+      "StartLine": 1032,
+      "EndLine": 1038
+    },
+    {
+      "Id": 23,
+      "Type": "TODO",
+      "File": "ProjectPSX\\Devices\\SPU\\Voice.cs",
+      "Line": 150,
+      "Text": "handle sweep mode volume envelope",
+      "Context": "            if (!volume.isSweepMode) {\r\n                return volume.fixedVolume;\r\n            } else {\r\n                return 0x7FFF; //todo handle sweep mode volume envelope\r\n            }\r\n        }\r\n",
+      "StartLine": 147,
+      "EndLine": 153
+    },
+    {
+      "Id": 24,
+      "Type": "TODO",
+      "File": "ProjectPSX\\Devices\\SPU\\Voice.cs",
+      "Line": 167,
+      "Text": "move out of tick the actual change of phase",
+      "Context": "            bool isDecreasing;\r\n            bool isExponential;\r\n\r\n            //Todo move out of tick the actual change of phase\r\n            switch (adsrPhase) {\r\n                case Phase.Attack:\r\n                    adsrTarget = 0x7FFF;",
+      "StartLine": 164,
+      "EndLine": 170
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "Project": "ToaHartor/GI-cutscenes",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "src\\Demuxer.cs",
+      "Line": 113,
+      "Text": "Return file list for easier parsing",
+      "Context": "            }\r\n\r\n            USM file = new(filenameArg, key1, key2);\r\n            Dictionary\u003Cstring, List\u003Cstring\u003E\u003E filePaths = file.Demux(true, true, output);  // TODO: Return file list for easier parsing\r\n\r\n            if (!filePaths.TryGetValue(\u0022hca\u0022, out List\u003Cstring\u003E hcaPaths)) throw new Exception(\u0022No HCA files could be demuxed...\u0022);\r\n",
+      "StartLine": 110,
+      "EndLine": 116
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "src\\Program.cs",
+      "Line": 246,
+      "Text": "A LA MANO ?",
+      "Context": "            if (settings is null)\r\n            {\r\n                // Loading config file\r\n                // TODO: A LA MANO ?\r\n                IConfiguration config = new ConfigurationBuilder()\r\n                    .AddJsonFile(Path.Combine(AppContext.BaseDirectory, \u0022appsettings.json\u0022))\r\n                    .AddEnvironmentVariables()",
+      "StartLine": 243,
+      "EndLine": 249
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "src\\Program.cs",
+      "Line": 320,
+      "Text": "add keys :shrug:",
+      "Context": "            switch (input)\r\n            {\r\n                case FileInfo f:\r\n                    // TODO add keys :shrug:\r\n                    if (Path.GetExtension(f.Name) == \u0022.hca\u0022) throw new ArgumentException(\u0022File provided is not a .hca file.\u0022);\r\n                    Hca file = new(f.FullName);\r\n                    file.ConvertToWAV(outputArg);",
+      "StartLine": 317,
+      "EndLine": 323
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "src\\FileTypes\\HCA.cs",
+      "Line": 497,
+      "Text": "Add parameter to save decrypted hca to disk",
+      "Context": "            return header;\r\n        }\r\n\r\n        public void Decrypt()  // TODO : Add parameter to save decrypted hca to disk\r\n        {\r\n            //if (!File.Exists(filename)) throw new FileNotFoundException();\r\n            //if (!filename.EndsWith(\u0022.hca\u0022)) throw new FileLoadException();",
+      "StartLine": 494,
+      "EndLine": 500
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "src\\FileTypes\\USM.cs",
+      "Line": 107,
+      "Text": "Use a binary reader",
+      "Context": "        public Dictionary\u003Cstring, List\u003Cstring\u003E\u003E Demux(bool videoExtract, bool audioExtract, string outputDir)\r\n        {\r\n\r\n            FileStream filePointer = File.OpenRead(_path);  // TODO: Use a binary reader\r\n            long fileSize = filePointer.Length;\r\n            Info info = new();\r\n            Console.WriteLine($\u0022Demuxing {_filename} : extracting video and audio...\u0022);",
+      "StartLine": 104,
+      "EndLine": 110
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "src\\Mergers\\GIMKV\\GIMKV.cs",
+      "Line": 85,
+      "Text": "overload for stream integration",
+      "Context": "            _tags = new Tags();\r\n        }\r\n\r\n        // TODO: overload for stream integration\r\n        public void AddVideoTrack(string videoFile)\r\n        {\r\n            if (!File.Exists(videoFile)) throw new FileNotFoundException($\u0022Video file {videoFile} not found.\u0022);",
+      "StartLine": 82,
+      "EndLine": 88
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "src\\Mergers\\GIMKV\\GIMKV.cs",
+      "Line": 339,
+      "Text": "check, like for more than one parser the frames that can be in it (in this case, there is only one wav parser, otherwise we would have been in the other block, as all audio blocks are synced)",
+      "Context": "\r\n                        break;\r\n                    }\r\n                case WAVParser parser: // TODO : check, like for more than one parser the frames that can be in it (in this case, there is only one wav parser, otherwise we would have been in the other block, as all audio blocks are synced)\r\n                    {\r\n                        int frameNumber = GetAudioFrameNumber(curCluster, timestamp, parsers); // Gets how many frames we can add in a single block without exceeding the maximum conditions of a cluster\r\n",
+      "StartLine": 336,
+      "EndLine": 342
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "src\\Mergers\\GIMKV\\GIMKV.cs",
+      "Line": 352,
+      "Text": "there might be another way to get the indexes",
+      "Context": "                            curCluster = CreateNewCluster(timestamp);\r\n                            frameNumber = parser.PossibleFullFramesNumber(WAVParser.MaxFramesInSameBlock);// Checking again, and if it\u0027s zero again, then we reached the last block (which isn\u0027t full)\r\n                        }\r\n                        // TODO: there might be another way to get the indexes\r\n                        int trackNumber = parsers.GetParserIndex(parser) \u002B 1;  // Flags = 0x00 if in BlockGroup, 0x80 in singleblock if one frame, else 0x84\r\n\r\n                        if (frameNumber \u003E 0)",
+      "StartLine": 349,
+      "EndLine": 355
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "src\\Mergers\\GIMKV\\GIMKV.cs",
+      "Line": 476,
+      "Text": "If there is a video frame, insert it before the audio tracks",
+      "Context": "                            curCluster = CreateNewCluster(timestamp);\r\n                            frameNumber = (parserTypes[typeof(WAVParser)][0] as WAVParser).PossibleFullFramesNumber(WAVParser.MaxFramesInSameBlock);// Checking again, and if it\u0027s zero again, then we reached the last block (which isn\u0027t full)\r\n                        }\r\n                        // TODO: If there is a video frame, insert it before the audio tracks\r\n                        if (parserTypes.ContainsKey(typeof(IVFParser))) AddSingleBlockToCluster(timestamp, parserTypes[typeof(IVFParser)][0], _parserManager, curCluster);\r\n\r\n                        // TODO: there might be another way to get the indexes",
+      "StartLine": 473,
+      "EndLine": 479
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "src\\Mergers\\GIMKV\\GIMKV.cs",
+      "Line": 479,
+      "Text": "there might be another way to get the indexes",
+      "Context": "                        // TODO: If there is a video frame, insert it before the audio tracks\r\n                        if (parserTypes.ContainsKey(typeof(IVFParser))) AddSingleBlockToCluster(timestamp, parserTypes[typeof(IVFParser)][0], _parserManager, curCluster);\r\n\r\n                        // TODO: there might be another way to get the indexes\r\n                        foreach (WAVParser parser in parserTypes[typeof(WAVParser)])\r\n                        {\r\n                            int trackNumber = _parserManager.GetParserIndex(parser) \u002B 1;  // Flags = 0x00 if in BlockGroup, 0x80 in singleblock if one frame, else 0x84",
+      "StartLine": 476,
+      "EndLine": 482
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "src\\Mergers\\GIMKV\\MKV\\Generics\\MKVElement.cs",
+      "Line": 35,
+      "Text": "Verify if encoding is alright",
+      "Context": "        {\r\n            return _data switch\r\n            {\r\n                string s =\u003E Encoding.UTF8.GetBytes(s),  // TODO: Verify if encoding is alright\r\n                byte[] d =\u003E d,\r\n                // Basic fields\r\n                byte b =\u003E new[] { b },",
+      "StartLine": 32,
+      "EndLine": 38
+    }
+  ]
+}

@@ -1,0 +1,235 @@
+{
+  "Project": "Habrador/Computational-geometry",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "Assets\\_Habrador Computational Geometry Library\\1. Intersection\\_Intersections.cs",
+      "Line": 451,
+      "Text": "May sometimes fail because of floating point precision issues",
+      "Context": "        // Is a point intersecting with a polygon?\r\n        //\r\n        //The list describing the polygon has to be sorted either clockwise or counter-clockwise because we have to identify its edges\r\n        //TODO: May sometimes fail because of floating point precision issues\r\n        public static bool PointPolygon(List\u003CMyVector2\u003E polygonPoints, MyVector2 point)\r\n        {\r\n            //Step 1. Find a point outside of the polygon",
+      "StartLine": 448,
+      "EndLine": 454
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "Assets\\_Habrador Computational Geometry Library\\4. Triangulation\\VisibleEdgesTriangulationAlgorithm.cs",
+      "Line": 111,
+      "Text": "a faster way to test if an edge is visible is to use \u0022plane test\u0022 accoding to Quickhull paper???",
+      "Context": "            //So we will use the previous points on the hull and add the point we added last iteration\r\n            //to generate the new convex hull\r\n\r\n            //TODO a faster way to test if an edge is visible is to use \u0022plane test\u0022 accoding to Quickhull paper???\r\n            //On the other hand its faster to test just edges on the convex hull. The problem with using just planes\r\n            //is that some points planes are \u0022inside\u0022 of the convex polygon. Can we remove these points without\r\n            //generating the convex hull?",
+      "StartLine": 108,
+      "EndLine": 114
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "Assets\\_Habrador Computational Geometry Library\\5. Voronoi diagram\\VoronoiSiteBySiteAlgorithm.cs",
+      "Line": 6,
+      "Text": "Can maybe use the circle test to determine the exact position of an edge position???",
+      "Context": "//using UnityEngine;\r\n//using System;\r\n\r\n////TODO: Can maybe use the circle test to determine the exact position of an edge position???\r\n//public static class VoronoiSiteBySiteAlgorithm\r\n//{\r\n//    //Algorithm 1. Incremental by adding site by site O(n*n)",
+      "StartLine": 3,
+      "EndLine": 9
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "Assets\\_Habrador Computational Geometry Library\\5. Voronoi diagram\\VoronoiSiteBySiteAlgorithm.cs",
+      "Line": 435,
+      "Text": "Better to find the closest vertex and then remove it than using a tolerance because the  we know we will add all edges",
+      "Context": "//                {\r\n//                    Vector3 thisEdgeStart = cellEdges[k].v1.position;\r\n\r\n//                    //TODO Better to find the closest vertex and then remove it than using a tolerance because the  we know we will add all edges\r\n//                    //In that case also only need to orient one vector to be counter-clockwise???\r\n//                    if ((thisEdgeStart - currentVertex.position).sqrMagnitude \u003C 0.01f)\r\n//                    {",
+      "StartLine": 432,
+      "EndLine": 438
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "Assets\\_Habrador Computational Geometry Library\\6. Polygon clipping\\SutherlandHodgman.cs",
+      "Line": 56,
+      "Text": "What will happen if they are exactly 0? Should maybe use a tolerance of 0.001",
+      "Context": "                    float dist_to_v1 = _Geometry.GetSignedDistanceFromPointToPlane(v1, plane);\r\n                    float dist_to_v2 = _Geometry.GetSignedDistanceFromPointToPlane(v2, plane);\r\n\r\n                    //TODO: What will happen if they are exactly 0? Should maybe use a tolerance of 0.001\r\n\r\n                    //Case 1. Both are outside (= to the right), do nothing \r\n",
+      "StartLine": 53,
+      "EndLine": 59
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "Assets\\_Habrador Computational Geometry Library\\6. Polygon clipping\\SutherlandHodgmanModified.cs",
+      "Line": 46,
+      "Text": "What will happen if they are exactly 0?",
+      "Context": "                    float dist_to_v1 = _Geometry.GetSignedDistanceFromPointToPlane(v1, plane);\r\n                    float dist_to_v2 = _Geometry.GetSignedDistanceFromPointToPlane(v2, plane);\r\n\r\n                    //TODO: What will happen if they are exactly 0?\r\n\r\n                    //Case 1. Both are inside (= to the left), save v2 to the other polygon\r\n                    if (dist_to_v1 \u003E= 0f \u0026\u0026 dist_to_v2 \u003E= 0f)",
+      "StartLine": 43,
+      "EndLine": 49
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "Assets\\_Habrador Computational Geometry Library\\7. Extrude mesh along curve\\InterpolationHelpMethods.cs",
+      "Line": 137,
+      "Text": "We can use the lookup table from the lookup-method in the newton-raphson method!",
+      "Context": "        //d is measured from the start of the curve in [m] so is not the same as paramete t which is [0, 1]\r\n        //https://en.wikipedia.org/wiki/Newton%27s_method\r\n        //https://www.youtube.com/watch?v=-mad4YPAn2U\r\n        //TODO: We can use the lookup table from the lookup-method in the newton-raphson method!\r\n        public static float Find_t_FromDistance_Iterative(_Curve curve, float d, float totalLength)\r\n        {\r\n            //Need a start value to make the method start",
+      "StartLine": 134,
+      "EndLine": 140
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "Assets\\_Habrador Computational Geometry Library\\_Utility scripts\\Normalizer.cs",
+      "Line": 259,
+      "Text": "This will generate a new list for each face, so maybe better to put the code from the method here",
+      "Context": "        {\r\n            foreach (HalfEdgeFace3 f in data)\r\n            {\r\n                //TODO: This will generate a new list for each face, so maybe better to put the code from the method here\r\n                List\u003CHalfEdge3\u003E edges = f.GetEdges();\r\n\r\n                if (edges == null)",
+      "StartLine": 256,
+      "EndLine": 262
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "Assets\\_Habrador Computational Geometry Library\\_Utility scripts\\Normalizer.cs",
+      "Line": 352,
+      "Text": "This will generate a new list for each face, so maybe better to put the code from the method here",
+      "Context": "        {\r\n            foreach (HalfEdgeFace3 f in data)\r\n            {\r\n                //TODO: This will generate a new list for each face, so maybe better to put the code from the method here\r\n                List\u003CHalfEdge3\u003E edges = f.GetEdges();\r\n\r\n                if (edges == null)",
+      "StartLine": 349,
+      "EndLine": 355
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "Assets\\Test scenes\\5. Voronoi diagram\\3d\\VoronoiSphereController.cs",
+      "Line": 9,
+      "Text": "",
+      "Context": "\r\n//Generate a 3d voronoi diagram on a sphere\r\n//This will use the delaunay triangulation on a sphere, which is the same as the convex hull of the sphere\r\n//TODO:\r\n// - Add some optimization to make each voronoi region as flat as possible\r\npublic class VoronoiSphereController : MonoBehaviour\r\n{",
+      "StartLine": 6,
+      "EndLine": 12
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "Assets\\_Habrador Computational Geometry Library\\3. Convex Hull\\3d\\IterativeHullAlgorithm3D.cs",
+      "Line": 345,
+      "Text": "Is this point also on the AABB? So we don\u0027t have to search all remaining points...",
+      "Context": "\r\n\r\n            //Find a point which is the furthest away from this edge\r\n            //TODO: Is this point also on the AABB? So we don\u0027t have to search all remaining points...\r\n            MyVector3 pointFurthestAway = FindPointFurthestFromEdge(eFurthestApart, points);\r\n\r\n            //Remove the point",
+      "StartLine": 342,
+      "EndLine": 348
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "Assets\\_Habrador Computational Geometry Library\\3. Convex Hull\\3d\\IterativeHullAlgorithm3D.cs",
+      "Line": 619,
+      "Text": "make sure that thisPoint is NOT colinear with the edge because then we wont be able to build a triangle",
+      "Context": "            {\r\n                MyVector3 thisPoint = points[i];\r\n\r\n                //TODO make sure that thisPoint is NOT colinear with the edge because then we wont be able to build a triangle\r\n\r\n                closestPointOnLine = _Geometry.GetClosestPointOnLine(edge, thisPoint, withinSegment: false);\r\n",
+      "StartLine": 616,
+      "EndLine": 622
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "Assets\\_Habrador Computational Geometry Library\\4. Triangulation\\Delaunay\\DelaunayIncrementalSloan.cs",
+      "Line": 12,
+      "Text": "",
+      "Context": "    //The basic idea is that we start with one big supertriangle and then add the other points one-by-one while flipping edges\r\n    //The complexity is in worst case O(n^(5/4)) but is usually O(n^1.1). \r\n    //The average performance is more important because the worst performance is not happening that often\r\n    //TODO:\r\n    // - bins\r\n    public static class DelaunayIncrementalSloan\r\n    {",
+      "StartLine": 9,
+      "EndLine": 15
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "Assets\\_Habrador Computational Geometry Library\\4. Triangulation\\Delaunay\\DelaunayIncrementalSloan.cs",
+      "Line": 34,
+      "Text": "",
+      "Context": "\r\n\r\n            //Step 2. Sort the points into bins to make it faster to find which triangle a point is in\r\n            //TODO\r\n\r\n\r\n",
+      "StartLine": 31,
+      "EndLine": 37
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "Assets\\_Habrador Computational Geometry Library\\4. Triangulation\\Delaunay\\DelaunayIncrementalSloan.cs",
+      "Line": 76,
+      "Text": "replace this with StringBuilder",
+      "Context": "            //Step 9.Reset the coordinates to their original values because they are currently in the range (0,1)\r\n            //Is being done outside of this method\r\n\r\n            //TODO: replace this with StringBuilder \r\n            string meshDataString = \u0022Delaunay with sloan created a triangulation with: \u0022;\r\n\r\n            meshDataString \u002B= \u0022Faces: \u0022 \u002B triangulationData.faces.Count;",
+      "StartLine": 73,
+      "EndLine": 79
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "Assets\\_Habrador Computational Geometry Library\\4. Triangulation\\Delaunay\\_Delaunay.cs",
+      "Line": 59,
+      "Text": "",
+      "Context": "        // Dynamic constrained delaunay\r\n        //\r\n\r\n        //TODO\r\n    }\r\n}",
+      "StartLine": 56,
+      "EndLine": 61
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "Assets\\_Habrador Computational Geometry Library\\4. Triangulation\\Ear Clipping\\_EarClipping.cs",
+      "Line": 213,
+      "Text": "This process would have been easier if we had used the HalfEdge data structure",
+      "Context": "\r\n\r\n        //Optimize a new triangle according to Delaunay triangulation\r\n        //TODO: This process would have been easier if we had used the HalfEdge data structure\r\n        private static void OptimizeTriangle(Triangle2 t, HashSet\u003CTriangle2\u003E triangulation)\r\n        {\r\n            bool hasOppositeEdge;",
+      "StartLine": 210,
+      "EndLine": 216
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "Assets\\_Habrador Computational Geometry Library\\8. Deform mesh\\Cut mesh with plane\\CutMeshWithPlane.cs",
+      "Line": 9,
+      "Text": "",
+      "Context": "namespace Habrador_Computational_Geometry\r\n{\r\n    //Cut a meth with a plane\r\n    //TODO:\r\n    //- Can we use DOTS/GPU/threads to improve performance? Several sub-algorithms can be done in parallell\r\n    //- Figure out why we need to unnormalize when converting from mesh space to plane space. Maybe easier to just use the plane in local pos when converting...\r\n",
+      "StartLine": 6,
+      "EndLine": 12
+    },
+    {
+      "Id": 19,
+      "Type": "TODO",
+      "File": "Assets\\_Habrador Computational Geometry Library\\8. Deform mesh\\Cut mesh with plane\\CutMeshWithPlane.cs",
+      "Line": 765,
+      "Text": "We dont need to translate it back if we create a lookup table with vertex in 2d space and vertex in 3d space\u0027",
+      "Context": "\r\n                foreach (Triangle2 t in triangles)\r\n                {\r\n                    //TODO: We dont need to translate it back if we create a lookup table with vertex in 2d space and vertex in 3d space\u0027\r\n                    //We didn\u0027t add any new vertices... and many of these are doubles as well\r\n                    //Another problem is that when we normalized for Ear Clipping and the un-normalized, \r\n                    //the vertex is no longer exactly the same as it was before (there\u0027s a very small difference)",
+      "StartLine": 762,
+      "EndLine": 768
+    },
+    {
+      "Id": 20,
+      "Type": "TODO",
+      "File": "Assets\\_Habrador Computational Geometry Library\\8. Deform mesh\\Simplification\\Quadric Error Metric\\MeshSimplification_QEM.cs",
+      "Line": 10,
+      "Text": "",
+      "Context": "{\r\n    public static class MeshSimplification_QEM\r\n    {\r\n        //TODO:\r\n        //- Calculate the optimal contraction target v and not just the average between two vertices or one of the two endpoints\r\n        //- Sometimes at the end of a simplification process, the QEM is NaN because the normal of the triangle has length 0 because two vertices are at the same position. This has maybe to do with \u0022mesh inversion.\u0022 The reports says that you should compare the normal of each neighboring face before and after the contraction. If the normal flips, undo the contraction or penalize it. The temp solution to solve this problem is to set the matrix to zero matrix if the normal is NaN\r\n        //- The algorithm can also join vertices that are within ||v1 - v2|| \u003C distance, so test to add that. It should merge the hole in the bunny",
+      "StartLine": 7,
+      "EndLine": 13
+    },
+    {
+      "Id": 21,
+      "Type": "TODO",
+      "File": "Assets\\_Habrador Computational Geometry Library\\_Utility scripts\\Data structures\\Half-edge\\HalfEdgeData2.cs",
+      "Line": 47,
+      "Text": "Put these in a lookup dictionary to improve performance",
+      "Context": "\r\n                bool isInList = false;\r\n\r\n                //TODO: Put these in a lookup dictionary to improve performance\r\n                foreach (HalfEdge2 eUnique in uniqueEdges)\r\n                {\r\n                    MyVector2 p1_test = eUnique.v.position;",
+      "StartLine": 44,
+      "EndLine": 50
+    },
+    {
+      "Id": 22,
+      "Type": "TODO",
+      "File": "Assets\\_Habrador Computational Geometry Library\\_Utility scripts\\Data structures\\Half-edge\\HalfEdgeData3.cs",
+      "Line": 12,
+      "Text": "",
+      "Context": "    // http://graphics.stanford.edu/courses/cs248-18-spring-content/lectures/07_geometryprocessing/07_geometryprocessing_slides.pdf\r\n\r\n    //3D space\r\n    //TODO: \r\n    // - An idea is to keep the original lists and then the half-edge data structure is references these lists making it easier to change vertex positions, etc? Then we only need to compare 2 ints when comparing edge directions, which should be faster than comparing 6 floats. So instead of point at a Vector3, each vertex should point at a position in a list of all vertices. This should also prevent floatig point problems when using the position as key in a dictionary\r\n    //- Make sure the methods are more general - they are now only working on triangles\r\n    //- COmbine some methods with 2d version: Flip edge is working in the same way in both 2d and 3d",
+      "StartLine": 9,
+      "EndLine": 15
+    },
+    {
+      "Id": 23,
+      "Type": "TODO",
+      "File": "Assets\\_Habrador Computational Geometry Library\\_Utility scripts\\Data structures\\Half-edge\\HalfEdgeData3.cs",
+      "Line": 448,
+      "Text": "This creates garbage because we create a list for each face, so maybe better to move the loop to here...",
+      "Context": "        public void DeleteFace(HalfEdgeFace3 f)\r\n        {\r\n            //Get all edges belonging to this face\r\n            //TODO: This creates garbage because we create a list for each face, so maybe better to move the loop to here...\r\n            List\u003CHalfEdge3\u003E edgesToRemove = f.GetEdges();\r\n\r\n            if (edgesToRemove == null)",
+      "StartLine": 445,
+      "EndLine": 451
+    }
+  ]
+}

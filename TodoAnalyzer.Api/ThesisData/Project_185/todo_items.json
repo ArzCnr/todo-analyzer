@@ -1,0 +1,145 @@
+{
+  "Project": "EgorBo/SimdJsonSharp",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "tests\\MinifierTests.cs",
+      "Line": 29,
+      "Text": "more tests",
+      "Context": "\r\n            string minifiedJson = SimdJson.MinifyJson(json);\r\n            Assert.Equal(@\u0022{\u0022\u0022Egor\u0022\u0022:\u0022\u0022Bogatov\u0022\u0022}\u0022, minifiedJson);\r\n            // TODO: more tests\r\n        }\r\n\r\n        [Fact]",
+      "StartLine": 26,
+      "EndLine": 32
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "tests\\ValidateTestFilesTests.cs",
+      "Line": 105,
+      "Text": "compare",
+      "Context": "            {\r\n                var doubleSimd = simdDoubles[i];\r\n                var doubleRef = referenceDoubles[i];\r\n                // TODO: compare\r\n            }\r\n        }\r\n    }",
+      "StartLine": 102,
+      "EndLine": 108
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "src\\FullyManagedImpl\\stage1_find_marks.cs",
+      "Line": 234,
+      "Text": "reverse order?",
+      "Context": "        }\r\n\r\n\r\n        internal static readonly Vector256\u003Cbyte\u003E structural_table_avx = Vector256.Create( // TODO: reverse order?\r\n            (uint8_t)44, 125, 0, 0, 0xc0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 58, 123,\r\n            44, 125, 0, 0, 0xc0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 58, 123);\r\n        internal static readonly Vector256\u003Cbyte\u003E white_table_avx = Vector256.Create( // TODO: reverse order?",
+      "StartLine": 231,
+      "EndLine": 237
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "src\\FullyManagedImpl\\stage1_find_marks.cs",
+      "Line": 237,
+      "Text": "reverse order?",
+      "Context": "        internal static readonly Vector256\u003Cbyte\u003E structural_table_avx = Vector256.Create( // TODO: reverse order?\r\n            (uint8_t)44, 125, 0, 0, 0xc0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 58, 123,\r\n            44, 125, 0, 0, 0xc0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 58, 123);\r\n        internal static readonly Vector256\u003Cbyte\u003E white_table_avx = Vector256.Create( // TODO: reverse order?\r\n            (uint8_t)32, 100, 100, 100, 17, 100, 113, 2, 100, 9, 10, 112, 100, 13, 100, 100,\r\n            32, 100, 100, 100, 17, 100, 113, 2, 100, 9, 10, 112, 100, 13, 100, 100);\r\n",
+      "StartLine": 234,
+      "EndLine": 240
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "src\\FullyManagedImpl\\stage1_find_marks.cs",
+      "Line": 241,
+      "Text": "reverse order?",
+      "Context": "            (uint8_t)32, 100, 100, 100, 17, 100, 113, 2, 100, 9, 10, 112, 100, 13, 100, 100,\r\n            32, 100, 100, 100, 17, 100, 113, 2, 100, 9, 10, 112, 100, 13, 100, 100);\r\n\r\n        internal static readonly Vector128\u003Cbyte\u003E structural_table_sse = Vector128.Create(// TODO: reverse order?\r\n            (uint8_t)44, 125, 0, 0, 0xc0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 58, 123);\r\n        internal static readonly Vector128\u003Cbyte\u003E white_table_sse = Vector128.Create( // TODO: reverse order?\r\n            (uint8_t)32, 100, 100, 100, 17, 100, 113, 2, 100, 9, 10, 112, 100, 13, 100, 100);",
+      "StartLine": 238,
+      "EndLine": 244
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "src\\FullyManagedImpl\\stage1_find_marks.cs",
+      "Line": 243,
+      "Text": "reverse order?",
+      "Context": "\r\n        internal static readonly Vector128\u003Cbyte\u003E structural_table_sse = Vector128.Create(// TODO: reverse order?\r\n            (uint8_t)44, 125, 0, 0, 0xc0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 58, 123);\r\n        internal static readonly Vector128\u003Cbyte\u003E white_table_sse = Vector128.Create( // TODO: reverse order?\r\n            (uint8_t)32, 100, 100, 100, 17, 100, 113, 2, 100, 9, 10, 112, 100, 13, 100, 100);\r\n\r\n        // do a \u0027shufti\u0027 to detect structural JSON characters",
+      "StartLine": 240,
+      "EndLine": 246
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "src\\BindingsForNativeLib\\BindingsGenerator\\Program.cs",
+      "Line": 22,
+      "Text": "test on macOS",
+      "Context": "            string bindingsPath = Path.Combine(Environment.CurrentDirectory, \u0022../../src/BindingsForNativeLib/SimdJsonSharp.Bindings/Bindings.Generated.cs\u0022);\r\n            \r\n            var options = new CppParserOptions();\r\n            // TODO: test on macOS\r\n            options.ConfigureForWindowsMsvc(CppTargetCpu.X86_64);\r\n            options.AdditionalArguments.Add(\u0022-std=c\u002B\u002B17\u0022);\r\n            CppCompilation compilation = CppParser.ParseFile(headerPath, options);",
+      "StartLine": 19,
+      "EndLine": 25
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "src\\BindingsForNativeLib\\BindingsGenerator\\Program.cs",
+      "Line": 56,
+      "Text": "",
+      "Context": "                \u0022__m128i\u0022,\r\n                \u0022simd_input\u0022,         \r\n                \u0022utf8_checking_state\u0022,\r\n                \u0022basic_string\u0022,      // TODO:\r\n                \u0022basic_string_view\u0022, // TODO\r\n                \u0022basic_ostream\u0022);    // TODO:\r\n",
+      "StartLine": 53,
+      "EndLine": 59
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "src\\BindingsForNativeLib\\BindingsGenerator\\Program.cs",
+      "Line": 57,
+      "Text": "",
+      "Context": "                \u0022simd_input\u0022,         \r\n                \u0022utf8_checking_state\u0022,\r\n                \u0022basic_string\u0022,      // TODO:\r\n                \u0022basic_string_view\u0022, // TODO\r\n                \u0022basic_ostream\u0022);    // TODO:\r\n\r\n            var templateManager = new TemplateManager();",
+      "StartLine": 54,
+      "EndLine": 60
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "src\\BindingsForNativeLib\\BindingsGenerator\\Program.cs",
+      "Line": 58,
+      "Text": "",
+      "Context": "                \u0022utf8_checking_state\u0022,\r\n                \u0022basic_string\u0022,      // TODO:\r\n                \u0022basic_string_view\u0022, // TODO\r\n                \u0022basic_ostream\u0022);    // TODO:\r\n\r\n            var templateManager = new TemplateManager();\r\n",
+      "StartLine": 55,
+      "EndLine": 61
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "src\\FullyManagedImpl\\Utils\\stringparsing.cs",
+      "Line": 195,
+      "Text": "https://github.com/dotnet/coreclr/issues/25894",
+      "Context": "                        // write bs_dist\u002B1 characters to output\r\n                        // note this may reach beyond the part of the buffer we\u0027ve actually\r\n                        // seen. I think this is ok\r\n                        uint8_t escape_result = escape_map[escape_char]; // TODO: https://github.com/dotnet/coreclr/issues/25894\r\n                        if (escape_result == 0u)\r\n                        {\r\n                            return false; // bogus escape value is an error",
+      "StartLine": 192,
+      "EndLine": 198
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "src\\FullyManagedImpl\\Utils\\Utils.cs",
+      "Line": 369,
+      "Text": "optimize/vectorize!!!",
+      "Context": "\r\n        public static unsafe int strcmp(bytechar* s1, bytechar* s2)\r\n        {\r\n            //C#: TODO: optimize/vectorize!!!\r\n            while (*s1 != 0 \u0026\u0026 (*s1 == *s2))\r\n            {\r\n                s1\u002B\u002B;",
+      "StartLine": 366,
+      "EndLine": 372
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "src\\FullyManagedImpl\\Utils\\Utils.cs",
+      "Line": 394,
+      "Text": "use actuall memcpm",
+      "Context": "        [MethodImpl(MethodImplOptions.AggressiveInlining)]\r\n        public static bool memcmp(bytechar* dst, bytechar* src, uint length)\r\n        {\r\n            // TODO: use actuall memcpm\r\n            for (int i = 0; i \u003C length; i\u002B\u002B)\r\n            {\r\n                if (dst[i] != src[i])",
+      "StartLine": 391,
+      "EndLine": 397
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "src\\FullyManagedImpl\\Utils\\Utils.cs",
+      "Line": 429,
+      "Text": "_aligned_malloc",
+      "Context": "        public static bytechar* allocate_padded_buffer(size_t length)\r\n        {\r\n            //return (bytechar*)_aligned_malloc(length \u002B SIMDJSON_PADDING, 64);\r\n            //C#: TODO: _aligned_malloc\r\n            return allocate\u003Cbytechar\u003E(length \u002B SIMDJSON_PADDING);\r\n        }\r\n",
+      "StartLine": 426,
+      "EndLine": 432
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "Project": "Maassoft/ColorControl",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "Nspector\\frmDrvSettings.cs",
+      "Line": 1013,
+      "Text": "could not create profile",
+      "Context": "                }\r\n                catch (NvapiException ex)\r\n                {\r\n                    //TODO: could not create profile\r\n                    MessageBox.Show(ex.Message);\r\n                }\r\n            }",
+      "StartLine": 1010,
+      "EndLine": 1016
+    },
+    {
+      "Id": 2,
+      "Type": "FIXME",
+      "File": "LittleCms\\Data\\MLU.cs",
+      "Line": 45,
+      "Text": "missing cmsGetMLUContextID",
+      "Context": "        /// \u003Cparam name=\u0022moveOwnership\u0022\u003E\u003C/param\u003E\r\n        public MLU(IntPtr handle, bool moveOwnership = false) : base(handle, moveOwnership)\r\n        {\r\n            // FIXME: missing cmsGetMLUContextID\r\n        }\r\n\r\n        public MLU(int itemCount) : this(CmsContext.Default, itemCount) { }",
+      "StartLine": 42,
+      "EndLine": 48
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "NvAPIWrapper\\GPU\\GPUCoolerInformation.cs",
+      "Line": 21,
+      "Text": "Add Support For Pascal Only Policy Table Method",
+      "Context": "        {\r\n            PhysicalGPU = physicalGPU;\r\n\r\n            // TODO: Add Support For Pascal Only Policy Table Method\r\n            // TODO: GPUApi.GetCoolerPolicyTable \u0026 GPUApi.SetCoolerPolicyTable \u0026 GPUApi.RestoreCoolerPolicyTable\r\n            // TODO: Better support of ClientFanCoolers set of APIs\r\n        }",
+      "StartLine": 18,
+      "EndLine": 24
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "NvAPIWrapper\\GPU\\GPUCoolerInformation.cs",
+      "Line": 22,
+      "Text": "GPUApi.GetCoolerPolicyTable \u0026 GPUApi.SetCoolerPolicyTable \u0026 GPUApi.RestoreCoolerPolicyTable",
+      "Context": "            PhysicalGPU = physicalGPU;\r\n\r\n            // TODO: Add Support For Pascal Only Policy Table Method\r\n            // TODO: GPUApi.GetCoolerPolicyTable \u0026 GPUApi.SetCoolerPolicyTable \u0026 GPUApi.RestoreCoolerPolicyTable\r\n            // TODO: Better support of ClientFanCoolers set of APIs\r\n        }\r\n",
+      "StartLine": 19,
+      "EndLine": 25
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "NvAPIWrapper\\GPU\\GPUCoolerInformation.cs",
+      "Line": 23,
+      "Text": "Better support of ClientFanCoolers set of APIs",
+      "Context": "\r\n            // TODO: Add Support For Pascal Only Policy Table Method\r\n            // TODO: GPUApi.GetCoolerPolicyTable \u0026 GPUApi.SetCoolerPolicyTable \u0026 GPUApi.RestoreCoolerPolicyTable\r\n            // TODO: Better support of ClientFanCoolers set of APIs\r\n        }\r\n\r\n        /// \u003Csummary\u003E",
+      "StartLine": 20,
+      "EndLine": 26
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "NvAPIWrapper\\GPU\\GPUPerformanceControl.cs",
+      "Line": 93,
+      "Text": "GPUApi.ClientPowerPoliciesSetStatus();",
+      "Context": "        {\r\n            get\r\n            {\r\n                // TODO: GPUApi.ClientPowerPoliciesSetStatus();\r\n                return GPUApi.ClientPowerPoliciesGetStatus(PhysicalGPU.Handle).PowerPolicyStatusEntries\r\n                    .Select(entry =\u003E new GPUPowerLimitPolicy(entry));\r\n            }",
+      "StartLine": 90,
+      "EndLine": 96
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "NvAPIWrapper\\GPU\\GPUPerformanceControl.cs",
+      "Line": 118,
+      "Text": "GPUApi.SetThermalPoliciesStatus();",
+      "Context": "        {\r\n            get\r\n            {\r\n                // TODO: GPUApi.SetThermalPoliciesStatus();\r\n                return GPUApi.GetThermalPoliciesStatus(PhysicalGPU.Handle).ThermalPoliciesStatusEntries\r\n                    .Select(entry =\u003E new GPUThermalLimitPolicy(entry));\r\n            }",
+      "StartLine": 115,
+      "EndLine": 121
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "ColorControl\\Services\\AMD\\AmdService.cs",
+      "Line": 373,
+      "Text": "improve this",
+      "Context": "\r\n        private Rectangle GetDesktopRect(ADLDisplayInfo display)\r\n        {\r\n            // TODO: improve this\r\n            var screen = Screen.AllScreens.First();\r\n\r\n            return screen.Bounds;",
+      "StartLine": 370,
+      "EndLine": 376
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "ColorControl\\Services\\NVIDIA\\NvPanel.cs",
+      "Line": 355,
+      "Text": "implement later",
+      "Context": "            mnuNvHdmiSettings.Enabled = preset != null;\r\n            miNvHdmiIncluded.Visible = presetItemsVisible;\r\n            miHDROuputMode.Visible = _nvService.OutputModeAvailable;\r\n            mnuNvTriggers.Visible = false; // TODO: implement later\r\n\r\n            if (preset == null)\r\n            {",
+      "StartLine": 352,
+      "EndLine": 358
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "ColorControl\\Services\\Samsung\\SamsungDevice.cs",
+      "Line": 101,
+      "Text": "call update method",
+      "Context": "\r\n        public SamsungDevice(SamsungDeviceDto spec) : this(spec.Name, spec.IpAddress, spec.MacAddress, spec.IsCustom)\r\n        {\r\n            // TODO: call update method\r\n            if (spec.Options != null)\r\n            {\r\n                Options = spec.Options;",
+      "StartLine": 98,
+      "EndLine": 104
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "ColorControl\\Services\\Samsung\\SamsungDevice.cs",
+      "Line": 128,
+      "Text": "call update method",
+      "Context": "            MacAddress = spec.MacAddress;\r\n            IsCustom = spec.IsCustom;\r\n\r\n            // TODO: call update method\r\n            if (spec.Options != null)\r\n            {\r\n                Options = spec.Options;",
+      "StartLine": 125,
+      "EndLine": 131
+    }
+  ]
+}

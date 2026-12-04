@@ -1,0 +1,615 @@
+{
+  "Project": "chatop2020/AKStream",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "LibCommon\\NetHelper.cs",
+      "Line": 30,
+      "Text": "\u91CD\u5199",
+      "Context": "        {\r\n            return true; //\u603B\u662F\u63A5\u53D7\r\n        }\r\n        //todo:\u91CD\u5199\r\n        /*\r\n            \u7528HttpClientFactory\u91CD\u6784\u3002 \u53C2\u8003:https://www.cnblogs.com/deepthought/p/11303015.html\r\n            \u4F7F\u7528RestSharp https://github.com/restsharp/RestSharp   https://restsharp.dev/getting-started/",
+      "StartLine": 27,
+      "EndLine": 33
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "SipSorcery\\app\\SIPUserAgents\\SIPCallDescriptor.cs",
+      "Line": 506,
+      "Text": "remove after user switches to delayed reinvite option).",
+      "Context": "                    }\r\n                }\r\n\r\n                // Parse the immediate reinvite option (TODO: remove after user switches to delayed reinvite option).\r\n                Match immediateReinviteMatch = Regex.Match(options, @\u0022ir=\\w\u002B\u0022);\r\n                if (immediateReinviteMatch.Success)\r\n                {",
+      "StartLine": 503,
+      "EndLine": 509
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "SipSorcery\\app\\SIPUserAgents\\SIPUserAgent.cs",
+      "Line": 1162,
+      "Text": "Add support for the event subscription for cases where norefersub is not applicable.",
+      "Context": "                    }\r\n\r\n                    // The norefersub supported header means am event subscription is not expected.\r\n                    // TODO: Add support for the event subscription for cases where norefersub is not applicable.\r\n                    // Need to create an implicit subscription to keep the remote party that requested the transfer up to date with the \r\n                    // status and outcome of the REFER request\r\n                    _ = Task.Run(async () =\u003E",
+      "StartLine": 1159,
+      "EndLine": 1165
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "SipSorcery\\app\\SIPUserAgents\\SIPUserAgent.cs",
+      "Line": 1603,
+      "Text": "Find the specification that details this behaviour.",
+      "Context": "                {\r\n                    // This is a special case where no SDP answer was received in the Ok response or the ACK \r\n                    // BUT an SDP answer was supplied in a 183 Session Progress response. \r\n                    // TODO: Find the specification that details this behaviour.\r\n                    // See https://github.com/sipsorcery-org/sipsorcery/issues/414.\r\n                    m_sipDialogue = uac.SIPDialogue;\r\n                    m_sipDialogue.DialogueState = SIPDialogueStateEnum.Confirmed;",
+      "StartLine": 1600,
+      "EndLine": 1606
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "SipSorcery\\core\\DNS\\SIPDns.cs",
+      "Line": 430,
+      "Text": "Should be applying some randomisation logic here to take advantage if there are multiple SRV records.",
+      "Context": "        {\r\n            if (serviceHostEntries != null \u0026\u0026 serviceHostEntries.Length \u003E 0)\r\n            {\r\n                // TODO: Should be applying some randomisation logic here to take advantage if there are multiple SRV records.\r\n                var srvEntry = serviceHostEntries.OrderBy(y =\u003E y.Priority).ThenByDescending(w =\u003E w.Weight)\r\n                    .FirstOrDefault();\r\n",
+      "StartLine": 427,
+      "EndLine": 433
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "SipSorcery\\core\\SIP\\SIPAuthorisationDigest.cs",
+      "Line": 421,
+      "Text": "When .NET Standard and Framework support are deprecated this pragma can be removed.",
+      "Context": "\r\n        public static string GetHashHex(DigestAlgorithmsEnum hashAlg, string val)\r\n        {\r\n            // TODO: When .NET Standard and Framework support are deprecated this pragma can be removed.\r\n#pragma warning disable SYSLIB0021\r\n            switch (hashAlg)\r\n            {",
+      "StartLine": 418,
+      "EndLine": 424
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "SipSorcery\\core\\SIP\\SIPTransport.cs",
+      "Line": 435,
+      "Text": "For IPAddress.Any have to check all available IP addresses not just listening one.",
+      "Context": "                    {\r\n                        foreach (SIPChannel sipChannel in m_sipChannels.Values)\r\n                        {\r\n                            // TODO: For IPAddress.Any have to check all available IP addresses not just listening one.\r\n                            if (sipChannel.IsChannelSocket(sipRequest.Header.Routes.TopRoute.URI.Host))\r\n                            {\r\n                                // Remove the top route as it belongs to this proxy.",
+      "StartLine": 432,
+      "EndLine": 438
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "SipSorcery\\core\\SIP\\SIPTransport.cs",
+      "Line": 977,
+      "Text": "Future improvement (4.5.2 doesn\u0027t support) is to use a ReadOnlySpan to check for the existence",
+      "Context": "                        }\r\n                        else\r\n                        {\r\n                            // TODO: Future improvement (4.5.2 doesn\u0027t support) is to use a ReadOnlySpan to check for the existence \r\n                            // of \u0027S\u0027, \u0027I\u0027, \u0027P\u0027 before the first EOL.\r\n                            rawSIPMessage = m_sipEncoding.GetString(buffer, 0, buffer.Length);\r\n                            if (rawSIPMessage.IsNullOrBlank() || SIPMessageBuffer.IsPing(buffer))",
+      "StartLine": 974,
+      "EndLine": 980
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "SipSorcery\\net\\DtlsSrtp\\DtlsSrtpServer.cs",
+      "Line": 208,
+      "Text": "RFC 5246 7.4.3. In order to negotiate correctly, the server MUST check any candidate cipher suites against the",
+      "Context": "        public override int GetSelectedCipherSuite()\r\n        {\r\n            /*\r\n             * TODO RFC 5246 7.4.3. In order to negotiate correctly, the server MUST check any candidate cipher suites against the\r\n             * \u0022signature_algorithms\u0022 extension before selecting them. This is somewhat inelegant but is a compromise designed to\r\n             * minimize changes to the original cipher suite design.\r\n             */",
+      "StartLine": 205,
+      "EndLine": 211
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "SipSorcery\\net\\DtlsSrtp\\DtlsSrtpServer.cs",
+      "Line": 374,
+      "Text": "Note that this code fails to provide default value for the client supported",
+      "Context": "        protected override TlsSignerCredentials GetRsaSignerCredentials()\r\n        {\r\n            /*\r\n             * TODO Note that this code fails to provide default value for the client supported\r\n             * algorithms if it wasn\u0027t sent.\r\n             */\r\n            SignatureAndHashAlgorithm signatureAndHashAlgorithm = null;",
+      "StartLine": 371,
+      "EndLine": 377
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "SipSorcery\\net\\DtlsSrtp\\DtlsUtils.cs",
+      "Line": 30,
+      "Text": "Switch the self-signed certificates generated in this class to use",
+      "Context": "// - P-384, also known as secp384r1.\r\n// - P-521, also known as secp521r1.\r\n//\r\n// TODO: Switch the self-signed certificates generated in this class to use\r\n// ECDSA instead of RSA.\r\n//\r\n// Author(s):",
+      "StartLine": 27,
+      "EndLine": 33
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "SipSorcery\\net\\DtlsSrtp\\DtlsUtils.cs",
+      "Line": 210,
+      "Text": "Note that this code fails to provide default value for the client supported",
+      "Context": "            byte signatureAlgorithm, Certificate certificate, AsymmetricKeyParameter privateKey)\r\n        {\r\n            /*\r\n             * TODO Note that this code fails to provide default value for the client supported\r\n             * algorithms if it wasn\u0027t sent.\r\n             */\r\n",
+      "StartLine": 207,
+      "EndLine": 213
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "SipSorcery\\net\\DtlsSrtp\\DtlsUtils.cs",
+      "Line": 297,
+      "Text": "When .NET Standard and Framework support are deprecated this pragma can be removed.",
+      "Context": "\r\n        public static AsymmetricKeyParameter LoadPrivateKeyResource(X509Certificate2 certificate)\r\n        {\r\n            // TODO: When .NET Standard and Framework support are deprecated this pragma can be removed.\r\n#pragma warning disable SYSLIB0028\r\n            return DotNetUtilities.GetKeyPair(certificate.PrivateKey).Private;\r\n#pragma warning restore SYSLIB0028",
+      "StartLine": 294,
+      "EndLine": 300
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "SipSorcery\\net\\DtlsSrtp\\DtlsUtils.cs",
+      "Line": 442,
+      "Text": "When .NET Standard and Framework support are deprecated this pragma can be removed.",
+      "Context": "                    rsa.Modulus, rsa.PublicExponent, rsa.PrivateExponent, rsa.Prime1, rsa.Prime2, rsa.Exponent1,\r\n                    rsa.Exponent2, rsa.Coefficient);\r\n\r\n                // TODO: When .NET Standard and Framework support are deprecated this pragma can be removed.\r\n#pragma warning disable SYSLIB0028\r\n                x509.PrivateKey = ToRSA(rsaparams);\r\n#pragma warning restore SYSLIB0028",
+      "StartLine": 439,
+      "EndLine": 445
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "SipSorcery\\net\\ICE\\RTCIceCandidate.cs",
+      "Line": 292,
+      "Text": "Add some kind of priority to different local IP addresses if needed.",
+      "Context": "        {\r\n            return (uint)((2 ^ 24) * (126 - type.GetHashCode()) \u002B\r\n                          (2 ^ 8) *\r\n                          (65535) \u002B // TODO: Add some kind of priority to different local IP addresses if needed.\r\n                          (2 ^ 0) * (256 - component.GetHashCode()));\r\n        }\r\n",
+      "StartLine": 289,
+      "EndLine": 295
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "SipSorcery\\net\\ICE\\RtpIceChannel.cs",
+      "Line": 1941,
+      "Text": "When .NET Standard and Framework support are deprecated this pragma can be removed.",
+      "Context": "\r\n            // See https://tools.ietf.org/html/rfc5389#section-15.4\r\n            string key = $\u0022{username}:{Encoding.UTF8.GetString(realm)}:{password}\u0022;\r\n            // TODO: When .NET Standard and Framework support are deprecated this pragma can be removed.\r\n#pragma warning disable SYSLIB0021\r\n            MD5 md5 = new MD5CryptoServiceProvider();\r\n            byte[] md5Hash = md5.ComputeHash(Encoding.UTF8.GetBytes(key));",
+      "StartLine": 1938,
+      "EndLine": 1944
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "SipSorcery\\net\\RTCP\\RTCPCompoundPacket.cs",
+      "Line": 97,
+      "Text": "Interpret Generic RTP feedback reports.",
+      "Context": "                            offset \u002B= byeLength;\r\n                            break;\r\n                        case (byte)RTCPReportTypesEnum.RTPFB:\r\n                            // TODO: Interpret Generic RTP feedback reports.\r\n                            var rtpfbHeader = new RTCPHeader(buffer);\r\n                            offset \u002B= rtpfbHeader.Length * 4 \u002B 4;\r\n                            break;",
+      "StartLine": 94,
+      "EndLine": 100
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "SipSorcery\\net\\RTCP\\RTCPCompoundPacket.cs",
+      "Line": 102,
+      "Text": "Interpret Payload specific feedback reports.",
+      "Context": "                            offset \u002B= rtpfbHeader.Length * 4 \u002B 4;\r\n                            break;\r\n                        case (byte)RTCPReportTypesEnum.PSFB:\r\n                            // TODO: Interpret Payload specific feedback reports.\r\n                            var psfbHeader = new RTCPHeader(buffer);\r\n                            offset \u002B= psfbHeader.Length * 4 \u002B 4;\r\n                            break;",
+      "StartLine": 99,
+      "EndLine": 105
+    },
+    {
+      "Id": 19,
+      "Type": "TODO",
+      "File": "SipSorcery\\net\\RTCP\\RTCPFeedback.cs",
+      "Line": 157,
+      "Text": "Depending on the report type additional parameters will need to be deserialised.",
+      "Context": "                MediaSSRC = BitConverter.ToUInt32(packet, 8);\r\n            }\r\n\r\n            // TODO: Depending on the report type additional parameters will need to be deserialised.\r\n        }\r\n\r\n        public byte[] GetBytes()",
+      "StartLine": 154,
+      "EndLine": 160
+    },
+    {
+      "Id": 20,
+      "Type": "TODO",
+      "File": "SipSorcery\\net\\RTCP\\RTCPSession.cs",
+      "Line": 279,
+      "Text": "Apply information from report.",
+      "Context": "                        m_receptionReport.RtcpSenderReportReceived(DateTimeToNtpTimestamp(DateTime.Now));\r\n                    }\r\n\r\n                    // TODO: Apply information from report.\r\n                    //if (rtcpCompoundPacket.SenderReport != null)\r\n                    //{\r\n                    //    if (m_receptionReport == null)",
+      "StartLine": 276,
+      "EndLine": 282
+    },
+    {
+      "Id": 21,
+      "Type": "TODO",
+      "File": "SipSorcery\\net\\RTP\\RTPChannel.cs",
+      "Line": 47,
+      "Text": "What about fragmented UDP packets that are put back together by the OS?",
+      "Context": "    {\r\n        /// \u003Csummary\u003E\r\n        /// MTU is 1452 bytes so this should be heaps.\r\n        /// TODO: What about fragmented UDP packets that are put back together by the OS?\r\n        /// \u003C/summary\u003E\r\n        private const int RECEIVE_BUFFER_SIZE = 2048;\r\n",
+      "StartLine": 44,
+      "EndLine": 50
+    },
+    {
+      "Id": 22,
+      "Type": "TODO",
+      "File": "SipSorcery\\net\\RTP\\RTPChannel.cs",
+      "Line": 138,
+      "Text": "When .NET Framework support is dropped switch to using a slice instead of a copy.",
+      "Context": "                        //}\r\n\r\n                        byte[] packetBuffer = new byte[bytesRead];\r\n                        // TODO: When .NET Framework support is dropped switch to using a slice instead of a copy.\r\n                        Buffer.BlockCopy(m_recvBuffer, 0, packetBuffer, 0, bytesRead);\r\n                        OnPacketReceived?.Invoke(this, m_localEndPoint.Port, remoteEP as IPEndPoint, packetBuffer);\r\n                    }",
+      "StartLine": 135,
+      "EndLine": 141
+    },
+    {
+      "Id": 23,
+      "Type": "TODO",
+      "File": "SipSorcery\\net\\RTP\\RTPChannel.cs",
+      "Line": 162,
+      "Text": "When .NET Framework support is dropped switch to using a slice instead of a copy.",
+      "Context": "                        if (bytesReadSync \u003E 0)\r\n                        {\r\n                            byte[] packetBufferSync = new byte[bytesReadSync];\r\n                            // TODO: When .NET Framework support is dropped switch to using a slice instead of a copy.\r\n                            Buffer.BlockCopy(m_recvBuffer, 0, packetBufferSync, 0, bytesReadSync);\r\n                            OnPacketReceived?.Invoke(this, m_localEndPoint.Port, remoteEP as IPEndPoint,\r\n                                packetBufferSync);",
+      "StartLine": 159,
+      "EndLine": 165
+    },
+    {
+      "Id": 24,
+      "Type": "TODO",
+      "File": "SipSorcery\\net\\RTSP\\Mjpeg.cs",
+      "Line": 252,
+      "Text": "- Handle 16 Bit Precision",
+      "Context": "            result.Add(0x02); //Component Number\r\n            result.Add(0x11); //Horizontal or Vertical Sample\r\n\r\n            //ToDo - Handle 16 Bit Precision\r\n            result.Add(0); //Matrix Number\r\n\r\n            result.Add(0x03); //Component Number",
+      "StartLine": 249,
+      "EndLine": 255
+    },
+    {
+      "Id": 25,
+      "Type": "TODO",
+      "File": "SipSorcery\\net\\RTSP\\Mjpeg.cs",
+      "Line": 258,
+      "Text": "- Handle 16 Bit Precision",
+      "Context": "            result.Add(0x03); //Component Number\r\n            result.Add(0x11); //Horizontal or Vertical Sample\r\n\r\n            //ToDo - Handle 16 Bit Precision\r\n            //result.Add(1);//Matrix Number      \r\n            result.Add(0); //Matrix Number      \r\n",
+      "StartLine": 255,
+      "EndLine": 261
+    },
+    {
+      "Id": 26,
+      "Type": "TODO",
+      "File": "SipSorcery\\net\\SCTP\\SctpAssociation.cs",
+      "Line": 550,
+      "Text": "Check outstanding data chunks.",
+      "Context": "                            break;\r\n\r\n                        case var ct when ct == SctpChunkType.SHUTDOWN \u0026\u0026 State == SctpAssociationState.Established:\r\n                            // TODO: Check outstanding data chunks.\r\n                            var shutdownAck = new SctpChunk(SctpChunkType.SHUTDOWN_ACK);\r\n                            SendChunk(shutdownAck);\r\n                            SetState(SctpAssociationState.ShutdownAckSent);",
+      "StartLine": 547,
+      "EndLine": 553
+    },
+    {
+      "Id": 27,
+      "Type": "TODO",
+      "File": "SipSorcery\\net\\SCTP\\SctpAssociation.cs",
+      "Line": 648,
+      "Text": "Check outstanding data chunks.",
+      "Context": "            {\r\n                SetState(SctpAssociationState.ShutdownPending);\r\n\r\n                // TODO: Check outstanding data chunks.\r\n\r\n                // If no DATA chunks have been received use the initial TSN - 1 from \r\n                // the remote party. Seems weird to use the - 1, and couldn\u0027t find anything",
+      "StartLine": 645,
+      "EndLine": 651
+    },
+    {
+      "Id": 28,
+      "Type": "TODO",
+      "File": "SipSorcery\\net\\SCTP\\SctpDataReceiver.cs",
+      "Line": 432,
+      "Text": "https://tools.ietf.org/html/rfc4960#section-6.2 says to drop the chunk with the highest TSN that\u0027s ahead of the",
+      "Context": "                    {\r\n                        logger.LogWarning(\r\n                            $\u0022SCTP data receiver exceeded the maximum queue size for out of order frames for stream ID {frame.StreamID}.\u0022);\r\n                        // TODO https://tools.ietf.org/html/rfc4960#section-6.2 says to drop the chunk with the highest TSN that\u0027s ahead of the \r\n                        // ack\u0027ed TSN.\r\n                    }\r\n                    else",
+      "StartLine": 429,
+      "EndLine": 435
+    },
+    {
+      "Id": 29,
+      "Type": "TODO",
+      "File": "SipSorcery\\net\\SCTP\\SctpDataSender.cs",
+      "Line": 291,
+      "Text": "Replace with slice when System.Memory is introduced as a dependency.",
+      "Context": "                    int offset = (index == 0) ? 0 : (index * _defaultMTU);\r\n                    int payloadLength = (offset \u002B _defaultMTU \u003C data.Length) ? _defaultMTU : data.Length - offset;\r\n\r\n                    // Future TODO: Replace with slice when System.Memory is introduced as a dependency.\r\n                    byte[] payload = new byte[payloadLength];\r\n                    Buffer.BlockCopy(data, offset, payload, 0, payloadLength);\r\n",
+      "StartLine": 288,
+      "EndLine": 294
+    },
+    {
+      "Id": 30,
+      "Type": "TODO",
+      "File": "SipSorcery\\net\\SCTP\\SctpDataSender.cs",
+      "Line": 384,
+      "Text": "Maybe keep count of how many time this occurs and send an ABORT if it",
+      "Context": "                            {\r\n                                // What to do? Can\u0027t retransmit a chunk that\u0027s no longer available. \r\n                                // Hope it\u0027s a transient error from a duplicate or out of order SACK.\r\n                                // TODO: Maybe keep count of how many time this occurs and send an ABORT if it\r\n                                // gets to a certain threshold.\r\n                                logger.LogWarning(\r\n                                    $\u0022SCTP SACK gap report reported missing TSN of {missingTSN} but no matching unconfirmed chunk available.\u0022);",
+      "StartLine": 381,
+      "EndLine": 387
+    },
+    {
+      "Id": 31,
+      "Type": "TODO",
+      "File": "SipSorcery\\net\\SCTP\\SctpDataSender.cs",
+      "Line": 566,
+      "Text": "use Round Trip Time (RTT) measurements to adjust the Retransmission Timeout (RTO) value.",
+      "Context": "            }\r\n            else if (_unconfirmedChunks.Count \u003E 0)\r\n            {\r\n                // TODO use Round Trip Time (RTT) measurements to adjust the Retransmission Timeout (RTO) value.\r\n                // https://tools.ietf.org/html/rfc4960#section-6.3.1\r\n                return _rtoMinimumMilliseconds;\r\n            }",
+      "StartLine": 563,
+      "EndLine": 569
+    },
+    {
+      "Id": 32,
+      "Type": "TODO",
+      "File": "SipSorcery\\net\\SCTP\\SctpUdpTransport.cs",
+      "Line": 119,
+      "Text": "Lookup the existing association for the packet.",
+      "Context": "                    }\r\n                    else\r\n                    {\r\n                        // TODO: Lookup the existing association for the packet.\r\n                        _associations.Values.First().OnPacketReceived(sctpPacket);\r\n                    }\r\n                }",
+      "StartLine": 116,
+      "EndLine": 122
+    },
+    {
+      "Id": 33,
+      "Type": "TODO",
+      "File": "SipSorcery\\net\\SDP\\SDP.cs",
+      "Line": 455,
+      "Text": "Set a flag.",
+      "Context": "                                break;\r\n\r\n                            case var x when x == $\u0022a={END_ICE_CANDIDATES_ATTRIBUTE}\u0022:\r\n                                // TODO: Set a flag.\r\n                                break;\r\n\r\n                            case var l when l.StartsWith(SDPMediaAnnouncement.MEDIA_FORMAT_ATTRIBUE_PREFIX):",
+      "StartLine": 452,
+      "EndLine": 458
+    },
+    {
+      "Id": 34,
+      "Type": "TODO",
+      "File": "SipSorcery\\net\\SDP\\SDPAudioVideoMediaFormat.cs",
+      "Line": 33,
+      "Text": "With C#9 the struct could become a \u0022record\u0022 type.",
+      "Context": "    /// \u003Cremarks\u003EThis struct is designed to be immutable. If new information becomes available for a \r\n    /// media format, such as when parsing further into an SDP payload, a new media format should be\r\n    /// created.\r\n    /// TODO: With C#9 the struct could become a \u0022record\u0022 type.\r\n    /// \u003C/remarks\u003E\r\n    public struct SDPAudioVideoMediaFormat\r\n    {",
+      "StartLine": 30,
+      "EndLine": 36
+    },
+    {
+      "Id": 35,
+      "Type": "TODO",
+      "File": "SipSorcery\\net\\SDP\\SDPMediaAnnouncement.cs",
+      "Line": 262,
+      "Text": "",
+      "Context": "                        }\r\n                        else if (Media == SDPMediaTypesEnum.message)\r\n                        {\r\n                            //TODO\r\n                        }\r\n                        else\r\n                        {",
+      "StartLine": 259,
+      "EndLine": 265
+    },
+    {
+      "Id": 36,
+      "Type": "TODO",
+      "File": "SipSorcery\\net\\WebRTC\\IRTCPeerConnection.cs",
+      "Line": 203,
+      "Text": "",
+      "Context": "    /// Represents a certificate used to authenticate WebRTC communications.\r\n    /// \u003C/summary\u003E\r\n    /// \u003Cremarks\u003E\r\n    /// TODO:\r\n    /// From https://www.w3.org/TR/webrtc/#methods-4:\r\n    /// \u0022Implementations SHOULD store the sensitive keying material in a secure module safe from \r\n    /// same-process memory attacks.\u0022",
+      "StartLine": 200,
+      "EndLine": 206
+    },
+    {
+      "Id": 37,
+      "Type": "TODO",
+      "File": "SipSorcery\\net\\WebRTC\\IRTCPeerConnection.cs",
+      "Line": 367,
+      "Text": "Extensions for the RTCMediaAPI",
+      "Context": "        event Action\u003CRTCIceGatheringState\u003E onicegatheringstatechange;\r\n        event Action\u003CRTCPeerConnectionState\u003E onconnectionstatechange;\r\n\r\n        // TODO: Extensions for the RTCMediaAPI\r\n        // https://www.w3.org/TR/webrtc/#rtcpeerconnection-interface-extensions.\r\n        //List\u003CIRTCRtpSender\u003E getSenders();\r\n        //List\u003CIRTCRtpReceiver\u003E getReceivers();",
+      "StartLine": 364,
+      "EndLine": 370
+    },
+    {
+      "Id": 38,
+      "Type": "TODO",
+      "File": "SipSorcery\\net\\WebRTC\\RTCDataChannel.cs",
+      "Line": 93,
+      "Text": "Apply init settings.",
+      "Context": "        {\r\n            _transport = transport;\r\n\r\n            // TODO: Apply init settings.\r\n        }\r\n\r\n        internal void GotAck()",
+      "StartLine": 90,
+      "EndLine": 96
+    },
+    {
+      "Id": 39,
+      "Type": "TODO",
+      "File": "SipSorcery\\net\\WebRTC\\RTCDataChannel.cs",
+      "Line": 117,
+      "Text": ". What actions are required?",
+      "Context": "        {\r\n            IsOpened = false;\r\n            readyState = RTCDataChannelState.closed;\r\n            // TODO. What actions are required?\r\n        }\r\n\r\n        /// \u003Csummary\u003E",
+      "StartLine": 114,
+      "EndLine": 120
+    },
+    {
+      "Id": 40,
+      "Type": "TODO",
+      "File": "SipSorcery\\net\\WebRTC\\RTCPeerConnection.cs",
+      "Line": 414,
+      "Text": "Does not seem to be a particularly reliable way of checking private key exportability.",
+      "Context": "                    foreach (var cert in _configuration.certificates)\r\n                    {\r\n                        // Attempting to check that a certificate has an exportable private key.\r\n                        // TODO: Does not seem to be a particularly reliable way of checking private key exportability.\r\n                        if (cert.Certificate.HasPrivateKey)\r\n                        {\r\n                            //if (cert.Certificate.PrivateKey is RSACryptoServiceProvider)",
+      "StartLine": 411,
+      "EndLine": 417
+    },
+    {
+      "Id": 41,
+      "Type": "TODO",
+      "File": "SipSorcery\\net\\WebRTC\\RTCPeerConnection.cs",
+      "Line": 586,
+      "Text": "Double check spec.",
+      "Context": "            if (iceConnectionState == RTCIceConnectionState.checking)\r\n            {\r\n                // Not sure about this correspondence between the ICE and peer connection states.\r\n                // TODO: Double check spec.\r\n                //connectionState = RTCPeerConnectionState.connecting;\r\n                //onconnectionstatechange?.Invoke(connectionState);\r\n            }",
+      "StartLine": 583,
+      "EndLine": 589
+    },
+    {
+      "Id": 42,
+      "Type": "TODO",
+      "File": "SipSorcery\\net\\WebRTC\\RTCPeerConnection.cs",
+      "Line": 672,
+      "Text": "Using two very similar overloads could cause confusion. Possibly",
+      "Context": "        /// This set remote description overload is a convenience method for SIP/VoIP callers\r\n        /// instead of WebRTC callers. The method signature better matches what the SIP\r\n        /// user agent is expecting.\r\n        /// TODO: Using two very similar overloads could cause confusion. Possibly\r\n        /// consolidate.\r\n        /// \u003C/summary\u003E\r\n        /// \u003Cparam name=\u0022sdpType\u0022\u003EWhether the remote SDP is an offer or answer.\u003C/param\u003E",
+      "StartLine": 669,
+      "EndLine": 675
+    },
+    {
+      "Id": 43,
+      "Type": "TODO",
+      "File": "SipSorcery\\net\\WebRTC\\RTCPeerConnection.cs",
+      "Line": 911,
+      "Text": "Consolidate with createAnswer.",
+      "Context": "\r\n        /// \u003Csummary\u003E\r\n        /// Convenience overload to suit SIP/VoIP callers.\r\n        /// TODO: Consolidate with createAnswer.\r\n        /// \u003C/summary\u003E\r\n        /// \u003Cparam name=\u0022connectionAddress\u0022\u003ENot used.\u003C/param\u003E\r\n        /// \u003Creturns\u003EAn SDP payload to answer an offer from the remote party.\u003C/returns\u003E",
+      "StartLine": 908,
+      "EndLine": 914
+    },
+    {
+      "Id": 44,
+      "Type": "TODO",
+      "File": "SipSorcery\\net\\WebRTC\\RTCPeerConnection.cs",
+      "Line": 929,
+      "Text": "Consolidate with createAnswer.",
+      "Context": "\r\n        /// \u003Csummary\u003E\r\n        /// Convenience overload to suit SIP/VoIP callers.\r\n        /// TODO: Consolidate with createAnswer.\r\n        /// \u003C/summary\u003E\r\n        /// \u003Cparam name=\u0022connectionAddress\u0022\u003ENot used.\u003C/param\u003E\r\n        /// \u003Creturns\u003EAn SDP payload to answer an offer from the remote party.\u003C/returns\u003E",
+      "StartLine": 926,
+      "EndLine": 932
+    },
+    {
+      "Id": 45,
+      "Type": "TODO",
+      "File": "SipSorcery\\net\\WebRTC\\RTCPeerConnection.cs",
+      "Line": 1459,
+      "Text": "Set reliability, priority etc. properties on the data channel.",
+      "Context": "                $\u0022WebRTC new data channel opened by remote peer for stream ID {streamID}, type {type}, \u0022 \u002B\r\n                $\u0022priority {priority}, reliability {reliability}, label {label}, protocol {protocol}.\u0022);\r\n\r\n            // TODO: Set reliability, priority etc. properties on the data channel.\r\n            var dc = new RTCDataChannel(sctp)\r\n                { id = streamID, label = label, IsOpened = true, readyState = RTCDataChannelState.open };\r\n",
+      "StartLine": 1456,
+      "EndLine": 1462
+    },
+    {
+      "Id": 46,
+      "Type": "TODO",
+      "File": "SipSorcery\\net\\WebRTC\\RTCPeerConnection.cs",
+      "Line": 1467,
+      "Text": "What\u0027s the correct behaviour here?? I guess use the newest one and remove the old one?",
+      "Context": "\r\n            if (DataChannels.Any(x =\u003E x.id == streamID))\r\n            {\r\n                // TODO: What\u0027s the correct behaviour here?? I guess use the newest one and remove the old one?\r\n                logger.LogWarning($\u0022WebRTC duplicate data channel requested for stream ID {streamID}.\u0022);\r\n            }\r\n            else",
+      "StartLine": 1464,
+      "EndLine": 1470
+    },
+    {
+      "Id": 47,
+      "Type": "TODO",
+      "File": "SipSorcery\\net\\WebRTC\\RTCPeerSctpAssociation.cs",
+      "Line": 39,
+      "Text": "Add MTU path discovery.",
+      "Context": "\r\n    public class RTCPeerSctpAssociation : SctpAssociation\r\n    {\r\n        // TODO: Add MTU path discovery.\r\n        public const ushort DEFAULT_DTLS_MTU = 1200;\r\n\r\n        private static readonly ILogger logger = Log.Logger;",
+      "StartLine": 36,
+      "EndLine": 42
+    },
+    {
+      "Id": 48,
+      "Type": "TODO",
+      "File": "SipSorcery\\sys\\Crypto\\Crypto.cs",
+      "Line": 30,
+      "Text": "When .NET Standard and Framework support are deprecated these pragmas can be removed.",
+      "Context": "{\r\n    public class Crypto\r\n    {\r\n        // TODO: When .NET Standard and Framework support are deprecated these pragmas can be removed.\r\n#pragma warning disable SYSLIB0001\r\n#pragma warning disable SYSLIB0021\r\n#pragma warning disable SYSLIB0023",
+      "StartLine": 27,
+      "EndLine": 33
+    },
+    {
+      "Id": 49,
+      "Type": "TODO",
+      "File": "SipSorcery\\sys\\Crypto\\PasswordHash.cs",
+      "Line": 25,
+      "Text": "When .NET Standard and Framework support are deprecated this pragma can be removed.",
+      "Context": "\r\nnamespace SIPSorcery.Sys\r\n{\r\n    // TODO: When .NET Standard and Framework support are deprecated this pragma can be removed.\r\n#pragma warning disable SYSLIB0023\r\n\r\n    public class PasswordHash",
+      "StartLine": 22,
+      "EndLine": 28
+    },
+    {
+      "Id": 50,
+      "Type": "TODO",
+      "File": "SipSorcery\\sys\\Net\\NetServices.cs",
+      "Line": 102,
+      "Text": "Clear this cache if the state of the local network interfaces change.",
+      "Context": "        /// asking the Operating System which local address to use for a destination address. The cache saves a relatively \r\n        /// expensive call to create a socket and ask the OS for a route lookup.\r\n        /// \r\n        /// TODO:  Clear this cache if the state of the local network interfaces change.\r\n        /// \u003C/summary\u003E\r\n        private static ConcurrentDictionary\u003CIPAddress, Tuple\u003CIPAddress, DateTime\u003E\u003E m_localAddressTable =\r\n            new ConcurrentDictionary\u003CIPAddress, Tuple\u003CIPAddress, DateTime\u003E\u003E();",
+      "StartLine": 99,
+      "EndLine": 105
+    },
+    {
+      "Id": 51,
+      "Type": "TODO",
+      "File": "SipSorcery\\sys\\Net\\NetServices.cs",
+      "Line": 114,
+      "Text": "Reset if the local network interfaces change.",
+      "Context": "        {\r\n            get\r\n            {\r\n                // TODO: Reset if the local network interfaces change.\r\n                if (_localIPAddresses == null)\r\n                {\r\n                    _localIPAddresses = GetAllLocalIPAddresses();",
+      "StartLine": 111,
+      "EndLine": 117
+    },
+    {
+      "Id": 52,
+      "Type": "TODO",
+      "File": "SipSorcery\\sys\\Net\\NetServices.cs",
+      "Line": 138,
+      "Text": "Reset if the local network interfaces change.",
+      "Context": "        {\r\n            get\r\n            {\r\n                // TODO: Reset if the local network interfaces change.\r\n                if (_internetDefaultAddress == null)\r\n                {\r\n                    _internetDefaultAddress = GetLocalAddressForInternet();",
+      "StartLine": 135,
+      "EndLine": 141
+    },
+    {
+      "Id": 53,
+      "Type": "TODO",
+      "File": "SipSorcery\\sys\\Net\\NetServices.cs",
+      "Line": 157,
+      "Text": "Reset if the local network interfaces change.",
+      "Context": "        {\r\n            get\r\n            {\r\n                // TODO: Reset if the local network interfaces change.\r\n                if (_internetDefaultIPv6Address == null)\r\n                {\r\n                    _internetDefaultIPv6Address = GetLocalIPv6AddressForInternet();",
+      "StartLine": 154,
+      "EndLine": 160
+    },
+    {
+      "Id": 54,
+      "Type": "TODO",
+      "File": "SipSorcery\\app\\Media\\Sources\\VideoTestPatternSource.cs",
+      "Line": 282,
+      "Text": "Add something better for a dynamic stamp on an I420 buffer. This is useful to provide",
+      "Context": "        }\r\n\r\n        /// \u003Csummary\u003E\r\n        /// TODO: Add something better for a dynamic stamp on an I420 buffer. This is useful to provide\r\n        /// a visual indication to the receiver that the video stream has not stalled.\r\n        /// \u003C/summary\u003E\r\n        public static void StampI420Buffer(byte[] i420Buffer, int width, int height, int frameNumber)",
+      "StartLine": 279,
+      "EndLine": 285
+    },
+    {
+      "Id": 55,
+      "Type": "TODO",
+      "File": "SipSorcery\\core\\SIP\\Channels\\SIPClientWebSocketChannel.cs",
+      "Line": 113,
+      "Text": "These values need to be adjusted. The problem is the source end point isn\u0027t available from",
+      "Context": "            IsReliable = true;\r\n            SIPProtocol = SIPProtocolsEnum.ws;\r\n\r\n            // TODO: These values need to be adjusted. The problem is the source end point isn\u0027t available from\r\n            // the client web socket connection.\r\n            ListeningIPAddress = IPAddress.Any;\r\n            Port = SIPConstants.GetDefaultPort(SIPProtocol);",
+      "StartLine": 110,
+      "EndLine": 116
+    },
+    {
+      "Id": 56,
+      "Type": "TODO",
+      "File": "SipSorcery\\core\\SIP\\Channels\\SIPTCPChannel.cs",
+      "Line": 652,
+      "Text": "Research if there is a way to force a socket reset with dotnet on LINUX.",
+      "Context": "\r\n                        // Linux (WSL) note: This mechanism does not work. Calling socket close does not send the RST and instead\r\n                        // sends the graceful FIN-ACK.\r\n                        // TODO: Research if there is a way to force a socket reset with dotnet on LINUX.\r\n\r\n                        socket.Close();\r\n                    }",
+      "StartLine": 649,
+      "EndLine": 655
+    },
+    {
+      "Id": 57,
+      "Type": "TODO",
+      "File": "SipSorcery\\core\\SIP\\Channels\\SIPUDPChannel.cs",
+      "Line": 269,
+      "Text": ". Pretty sure these exceptions get thrown when an ICMP message comes back indicating there is no listening",
+      "Context": "            }\r\n            catch (SocketException sockExcp)\r\n            {\r\n                // ToDo. Pretty sure these exceptions get thrown when an ICMP message comes back indicating there is no listening\r\n                // socket on the other end. It would be nice to be able to relate that back to the socket that the data was sent to\r\n                // so that we know to stop sending.\r\n                logger.LogWarning(sockExcp,",
+      "StartLine": 266,
+      "EndLine": 272
+    },
+    {
+      "Id": 58,
+      "Type": "TODO",
+      "File": "SipSorcery\\net\\DtlsSrtp\\Transform\\RawPacket.cs",
+      "Line": 4,
+      "Text": "This class should be replaced by the existing RTP packet implementation",
+      "Context": "//-----------------------------------------------------------------------------\r\n// Filename: RawPacket.cs\r\n//\r\n// TODO: This class should be replaced by the existing RTP packet implementation\r\n// in src/net/RTP.\r\n//\r\n// Description: See below.",
+      "StartLine": 1,
+      "EndLine": 7
+    },
+    {
+      "Id": 59,
+      "Type": "TODO",
+      "File": "SipSorcery\\net\\RTP\\Packetisation\\H264Depacketiser.cs",
+      "Line": 95,
+      "Text": "could optimise this and go direct to Process Frame if just 1 packet in frame",
+      "Context": "\r\n            // Add to the list of payloads for the current Frame of video\r\n            temporary_rtp_payloads.Add(new KeyValuePair\u003Cint, byte[]\u003E(seqNum,\r\n                rtp_payload)); // TODO could optimise this and go direct to Process Frame if just 1 packet in frame\r\n            if (rtp_marker == 1)\r\n            {\r\n                //Reorder to prevent UDP incorrect package order",
+      "StartLine": 92,
+      "EndLine": 98
+    },
+    {
+      "Id": 60,
+      "Type": "TODO",
+      "File": "SystemInfoLibrary\\src\\SystemInfoLibrary.NetFX\\OperatingSystem\\OperatingSystemInfo.cs",
+      "Line": 38,
+      "Text": "Use https://github.com/Microsoft/omi",
+      "Context": "        Other\r\n    }\r\n\r\n    // TODO: Use https://github.com/Microsoft/omi\r\n    public abstract class OperatingSystemInfo\r\n    {\r\n        // Mono and NET Core pre-defined, check https://github.com/dotnet/corefx/blob/master/src/Native/Unix/configure.cmake (search for PAL_UNIX_NAME)",
+      "StartLine": 35,
+      "EndLine": 41
+    },
+    {
+      "Id": 61,
+      "Type": "TODO",
+      "File": "LibCommon\\Structs\\GB28181\\Sys\\Net\\UDPListener.cs",
+      "Line": 68,
+      "Text": ". Pretty sure these exceptions get thrown when an ICMP message comes back indicating there is no listening",
+      "Context": "                    }\r\n                    catch (SocketException)\r\n                    {\r\n                        // ToDo. Pretty sure these exceptions get thrown when an ICMP message comes back indicating there is no listening\r\n                        // socket on the other end. It would be nice to be able to relate that back to the socket that the data was sent to\r\n                        // so that we know to stop sending.\r\n                        continue;",
+      "StartLine": 65,
+      "EndLine": 71
+    }
+  ]
+}

@@ -1,0 +1,625 @@
+{
+  "Project": "ReneLergner/WPinternals",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "RootAccessTestUWP\\App.xaml.cs",
+      "Line": 55,
+      "Text": "Load state from previously suspended application",
+      "Context": "\r\n                if (e.PreviousExecutionState == ApplicationExecutionState.Terminated)\r\n                {\r\n                    //TODO: Load state from previously suspended application\r\n                }\r\n\r\n                // Place the frame in the current Window",
+      "StartLine": 52,
+      "EndLine": 58
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "RootAccessTestUWP\\App.xaml.cs",
+      "Line": 96,
+      "Text": "Save application state and stop any background activity",
+      "Context": "        private void OnSuspending(object sender, SuspendingEventArgs e)\r\n        {\r\n            var deferral = e.SuspendingOperation.GetDeferral();\r\n            //TODO: Save application state and stop any background activity\r\n            deferral.Complete();\r\n        }\r\n    }",
+      "StartLine": 93,
+      "EndLine": 99
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "WinUSBNet\\DeviceNotifyHook.cs",
+      "Line": 18,
+      "Text": "disposed exception when disposed",
+      "Context": "    {\r\n        // http://msdn.microsoft.com/en-us/library/system.windows.forms.nativewindow.aspx\r\n\r\n        // TODO: disposed exception when disposed\r\n\r\n        private readonly USBNotifier _notifier;\r\n        private Guid _guid;",
+      "StartLine": 15,
+      "EndLine": 21
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "WinUSBNet\\USBDevice.cs",
+      "Line": 175,
+      "Text": "",
+      "Context": "                        OutputPipe = pipe;\r\n                    }\r\n                }\r\n                // TODO:\r\n                //if (descriptor.iInterface != 0)\r\n                //    _wuDevice.GetStringDescriptor(descriptor.iInterface);\r\n                USBPipeCollection pipeCollection = new(interfacePipes);",
+      "StartLine": 172,
+      "EndLine": 178
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "WinUSBNet\\USBDevice.cs",
+      "Line": 373,
+      "Text": "check duplicate end control",
+      "Context": "                throw new ArgumentException(\u0022AsyncResult object was not created by calling one of the BeginControl* methods on this class.\u0022);\r\n            }\r\n\r\n            // todo: check duplicate end control\r\n            USBAsyncResult result = (USBAsyncResult)asyncResult;\r\n            try\r\n            {",
+      "StartLine": 370,
+      "EndLine": 376
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "WinUSBNet\\USBDevice.cs",
+      "Line": 426,
+      "Text": "null instead of empty buffer. But overlapped code would have to be fixed for this (no buffer to pin)",
+      "Context": "        /// \u003Cparam name=\u0022index\u0022\u003EThe index member in the setup packet. Its meaning depends on the request. Index should be between zero and 65535 (0xFFFF).\u003C/param\u003E\r\n        public void ControlTransfer(byte requestType, byte request, int value, int index)\r\n        {\r\n            // TODO: null instead of empty buffer. But overlapped code would have to be fixed for this (no buffer to pin)\r\n            ControlTransfer(requestType, request, value, index, [], 0);\r\n        }\r\n",
+      "StartLine": 423,
+      "EndLine": 429
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "WinUSBNet\\USBDevice.cs",
+      "Line": 520,
+      "Text": "null instead of empty buffer. But overlapped code would have to be fixed for this (no buffer to pin)",
+      "Context": "        public void ControlIn(byte requestType, byte request, int value, int index)\r\n        {\r\n            CheckIn(requestType);\r\n            // TODO: null instead of empty buffer. But overlapped code would have to be fixed for this (no buffer to pin)\r\n            ControlTransfer(requestType, request, value, index, []);\r\n        }\r\n",
+      "StartLine": 517,
+      "EndLine": 523
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "WinUSBNet\\USBDevice.cs",
+      "Line": 568,
+      "Text": "null instead of empty buffer. But overlapped code would have to be fixed for this (no buffer to pin)",
+      "Context": "        public void ControlOut(byte requestType, byte request, int value, int index)\r\n        {\r\n            CheckOut(requestType);\r\n            // TODO: null instead of empty buffer. But overlapped code would have to be fixed for this (no buffer to pin)\r\n            ControlTransfer(requestType, request, value, index, []);\r\n        }\r\n",
+      "StartLine": 565,
+      "EndLine": 571
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "WinUSBNet\\USBDevice.cs",
+      "Line": 593,
+      "Text": "null instead of empty buffer. But overlapped code would have to be fixed for this (no buffer to pin)",
+      "Context": "        /// \u003C/remarks\u003E\r\n        public IAsyncResult BeginControlTransfer(byte requestType, byte request, int value, int index, AsyncCallback userCallback, object stateObject)\r\n        {\r\n            // TODO: null instead of empty buffer. But overlapped code would have to be fixed for this (no buffer to pin)\r\n            return BeginControlTransfer(requestType, request, value, index, [], 0, userCallback, stateObject);\r\n        }\r\n",
+      "StartLine": 590,
+      "EndLine": 596
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "WinUSBNet\\USBDevice.cs",
+      "Line": 734,
+      "Text": "null instead of empty buffer. But overlapped code would have to be fixed for this (no buffer to pin)",
+      "Context": "        public IAsyncResult BeginControlOut(byte requestType, byte request, int value, int index, AsyncCallback userCallback, object stateObject)\r\n        {\r\n            CheckOut(requestType);\r\n            // TODO: null instead of empty buffer. But overlapped code would have to be fixed for this (no buffer to pin)\r\n            return BeginControlTransfer(requestType, request, value, index, [], userCallback, stateObject);\r\n        }\r\n",
+      "StartLine": 731,
+      "EndLine": 737
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "WinUSBNet\\USBPipe.cs",
+      "Line": 236,
+      "Text": "check duplicate end reads?",
+      "Context": "                LogAndThrowException(new ArgumentException(\u0022AsyncResult object was not created by calling BeginRead on this class.\u0022));\r\n            }\r\n\r\n            // todo: check duplicate end reads?\r\n            USBAsyncResult result = (USBAsyncResult)asyncResult;\r\n            try\r\n            {",
+      "StartLine": 233,
+      "EndLine": 239
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "WinUSBNet\\USBPipe.cs",
+      "Line": 364,
+      "Text": "check duplicate end writes?",
+      "Context": "            USBAsyncResult result = (USBAsyncResult)asyncResult;\r\n            try\r\n            {\r\n                // todo: check duplicate end writes?\r\n\r\n                if (!result.IsCompleted)\r\n                {",
+      "StartLine": 361,
+      "EndLine": 367
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "WinUSBNet\\USBPipe.cs",
+      "Line": 455,
+      "Text": "FIX!",
+      "Context": "\r\n        private void LogException(Exception Ex)\r\n        {\r\n            // TODO: FIX!\r\n\r\n            //WPinternals.HelperClasses.LogFile.Log(\u0022Error on USB port!\u0022, WPinternals.HelperClasses.LogType.FileOnly);\r\n            //WPinternals.HelperClasses.LogFile.Log(\u0022Device: \u0022 \u002B Device.Descriptor.FullName, WPinternals.HelperClasses.LogType.FileOnly);",
+      "StartLine": 452,
+      "EndLine": 458
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "DiscUtils\\DiscUtils.Fat\\ClusterStream.cs",
+      "Line": 249,
+      "Text": "Free space check...",
+      "Context": "                throw new ArgumentException(\u0022Attempt to write bytes outside of the buffer\u0022);\r\n            }\r\n\r\n            // TODO: Free space check...\r\n            try\r\n            {\r\n                while (bytesRemaining \u003E 0)",
+      "StartLine": 246,
+      "EndLine": 252
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "Patcher\\Patcher\\PeFile.cs",
+      "Line": 438,
+      "Text": "Proper support for 64-bit files",
+      "Context": "            });\r\n\r\n            // Read Exports\r\n            // TODO: Proper support for 64-bit files\r\n            if (ExportDirectoryVirtualOffset != 0)\r\n            {\r\n                IMAGE_EXPORT_DIRECTORY ExportDirectory = MarshalBytesTo\u003CIMAGE_EXPORT_DIRECTORY\u003E(Buffer, (int)ConvertVirtualOffsetToRawOffset((uint)ExportDirectoryVirtualOffset));",
+      "StartLine": 435,
+      "EndLine": 441
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "Patcher\\Patcher\\PeFile.cs",
+      "Line": 472,
+      "Text": "Proper support for 64-bit files",
+      "Context": "            }\r\n\r\n            // Read Imports\r\n            // TODO: Proper support for 64-bit files\r\n            if (ImportDirectoryVirtualOffset != 0)\r\n            {\r\n                Section ImportsSection = GetSectionForVirtualAddress((uint)(ImageBase \u002B ImportDirectoryVirtualOffset));",
+      "StartLine": 469,
+      "EndLine": 475
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "Patcher\\Patcher\\PeFile.cs",
+      "Line": 509,
+      "Text": "Proper support for 64-bit files",
+      "Context": "            }\r\n\r\n            // Read Runtime functions\r\n            // TODO: Proper support for 64-bit files\r\n            if (RuntimeDirectoryVirtualOffset != 0)\r\n            {\r\n                Section RuntimeSection = GetSectionForVirtualAddress((uint)(ImageBase \u002B RuntimeDirectoryVirtualOffset));",
+      "StartLine": 506,
+      "EndLine": 512
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "Patcher\\Patcher\\PeFile.cs",
+      "Line": 637,
+      "Text": "Add 64-bit support",
+      "Context": "\r\n        public UInt32 ConvertVirtualOffsetToRawOffset(UInt32 VirtualOffset)\r\n        {\r\n            // TODO: Add 64-bit support\r\n            if (VirtualOffset \u003C (Sections.OrderBy(s =\u003E s.VirtualAddress).First().VirtualAddress - GetOptionalHeaders32().ImageBase))\r\n                return VirtualOffset;\r\n",
+      "StartLine": 634,
+      "EndLine": 640
+    },
+    {
+      "Id": 19,
+      "Type": "TODO",
+      "File": "Patcher\\Patcher\\PeFile.cs",
+      "Line": 660,
+      "Text": "Add 64-bit support",
+      "Context": "\r\n        internal uint ConvertRawOffsetToVirtualAddress(uint RawOffset)\r\n        {\r\n            // TODO: Add 64-bit support\r\n            if (RawOffset \u003C Sections.OrderBy(s =\u003E s.VirtualAddress).First().Header.PointerToRawData)\r\n                return RawOffset \u002B GetOptionalHeaders32().ImageBase;\r\n",
+      "StartLine": 657,
+      "EndLine": 663
+    },
+    {
+      "Id": 20,
+      "Type": "TODO",
+      "File": "WinUSBNet\\API\\DeviceManagement.cs",
+      "Line": 129,
+      "Text": "is the queried data always available, or should we check ERROR_INVALID_DATA?",
+      "Context": "            return buffer;\r\n        }\r\n\r\n        // todo: is the queried data always available, or should we check ERROR_INVALID_DATA?\r\n        private static string GetStringProperty(IntPtr deviceInfoSet, SP_DEVINFO_DATA deviceInfoData, SPDRP property)\r\n        {\r\n            byte[] buffer = GetProperty(deviceInfoSet, deviceInfoData, property, out int regType);",
+      "StartLine": 126,
+      "EndLine": 132
+    },
+    {
+      "Id": 21,
+      "Type": "TODO",
+      "File": "WinUSBNet\\API\\DeviceManagement.cs",
+      "Line": 143,
+      "Text": "is the queried data always available, or should we check ERROR_INVALID_DATA?",
+      "Context": "        }\r\n\r\n        // Heathcliff74\r\n        // todo: is the queried data always available, or should we check ERROR_INVALID_DATA?\r\n        private static string GetStringProperty(IntPtr deviceInfoSet, SP_DEVINFO_DATA deviceInfoData, DEVPROPKEY property)\r\n        {\r\n            byte[] buffer = GetProperty(deviceInfoSet, deviceInfoData, property, out uint propertyType);",
+      "StartLine": 140,
+      "EndLine": 146
+    },
+    {
+      "Id": 22,
+      "Type": "TODO",
+      "File": "WinUSBNet\\API\\WinUSBDevice.cs",
+      "Line": 52,
+      "Text": "check if not disposed on methods (although this is already checked by USBDevice)",
+      "Context": "            }\r\n        }\r\n\r\n        // TODO: check if not disposed on methods (although this is already checked by USBDevice)\r\n\r\n        protected virtual void Dispose(bool disposing)\r\n        {",
+      "StartLine": 49,
+      "EndLine": 55
+    },
+    {
+      "Id": 23,
+      "Type": "TODO",
+      "File": "WinUSBNet\\API\\WinUSBDevice.cs",
+      "Line": 176,
+      "Text": "check bytes returned?",
+      "Context": "            setupPacket.Length = length;\r\n\r\n            bool success = WinUsb_ControlTransfer(_winUsbHandle, setupPacket, data, length, ref bytesReturned, IntPtr.Zero);\r\n            if (!success) // todo check bytes returned?\r\n            {\r\n                throw APIException.Win32(\u0022Control transfer on WinUSB device failed.\u0022);\r\n            }",
+      "StartLine": 173,
+      "EndLine": 179
+    },
+    {
+      "Id": 24,
+      "Type": "TODO",
+      "File": "WinUSBNet\\API\\WinUSBDevice.cs",
+      "Line": 298,
+      "Text": "bind interface handles as well? doesn\u0027t seem to be necessary",
+      "Context": "\r\n            // Bind handle (needed for overlapped I/O thread pool)\r\n            ThreadPool.BindHandle(_deviceHandle);\r\n            // TODO: bind interface handles as well? doesn\u0027t seem to be necessary\r\n        }\r\n\r\n        public void ReadPipe(int ifaceIndex, byte pipeID, byte[] buffer, int offset, int bytesToRead, out uint bytesRead)",
+      "StartLine": 295,
+      "EndLine": 301
+    },
+    {
+      "Id": 25,
+      "Type": "TODO",
+      "File": "WinUSBNet\\API\\WinUSBDevice.cs",
+      "Line": 338,
+      "Text": "",
+      "Context": "                Overlapped.Free(pOverlapped);\r\n\r\n                result.OnCompletion(true, null, bytesTransfered, false);\r\n                // is the callback still called in this case?? todo\r\n            }\r\n        }\r\n",
+      "StartLine": 335,
+      "EndLine": 341
+    },
+    {
+      "Id": 26,
+      "Type": "TODO",
+      "File": "WPinternals\\Models\\MassStorage.cs",
+      "Line": 373,
+      "Text": "Reading sectors and writing to compressed stream should be on different threads.",
+      "Context": "            {\r\n                for (UInt64 i = 0; i \u003C SectorCount; i \u002B= 0x80)\r\n                {\r\n                    // TODO: Reading sectors and writing to compressed stream should be on different threads.\r\n                    // Backup of 3 partitions without compression takes about 40 minutes.\r\n                    // Backup of same partitions with compression takes about 70 minutes.\r\n                    // Separation reading and compression could potentially speed up a lot.",
+      "StartLine": 370,
+      "EndLine": 376
+    },
+    {
+      "Id": 27,
+      "Type": "TODO",
+      "File": "WPinternals\\Models\\UEFI.cs",
+      "Line": 71,
+      "Text": "This is actually a QWORD",
+      "Context": "                throw new BadImageFormatException();\r\n            }\r\n\r\n            VolumeSize = ByteOperations.ReadUInt32(Binary, VolumeHeaderOffset \u002B 0x20); // TODO: This is actually a QWORD\r\n            VolumeHeaderSize = ByteOperations.ReadUInt16(Binary, VolumeHeaderOffset \u002B 0x30);\r\n            PaddingByteValue = (ByteOperations.ReadUInt32(Binary, VolumeHeaderOffset \u002B 0x2C) \u0026 0x00000800) \u003E 0 ? (byte)0xFF : (byte)0x00; // EFI_FVB_ERASE_POLARITY = 0x00000800\r\n",
+      "StartLine": 68,
+      "EndLine": 74
+    },
+    {
+      "Id": 28,
+      "Type": "TODO",
+      "File": "WPinternals\\Models\\UEFI.cs",
+      "Line": 195,
+      "Text": "This is actually a QWORD",
+      "Context": "                throw new BadImageFormatException();\r\n            }\r\n\r\n            Int32 DecompressedVolumeSize = ByteOperations.ReadInt32(DecompressedImage, DecompressedVolumeHeaderOffset \u002B 0x20); // TODO: This is actually a QWORD\r\n            UInt16 DecompressedVolumeHeaderSize = ByteOperations.ReadUInt16(DecompressedImage, DecompressedVolumeHeaderOffset \u002B 0x30);\r\n\r\n            // The files in this decompressed volume are the real EFI\u0027s.",
+      "StartLine": 192,
+      "EndLine": 198
+    },
+    {
+      "Id": 29,
+      "Type": "TODO",
+      "File": "WPinternals\\Models\\UEFI.cs",
+      "Line": 380,
+      "Text": "This is actually a QWORD",
+      "Context": "                // Fix file-size\r\n                ByteOperations.WriteUInt24(NewImage, File.FileOffset \u002B 0x14, (UInt32)(ByteOperations.ReadUInt24(NewImage, File.FileOffset \u002B 0x14) \u002B NewOffset));\r\n\r\n                // Fix volume-size - TODO: This is actually a QWORD\r\n                ByteOperations.WriteUInt32(NewImage, DecompressedVolumeHeaderOffset \u002B 0x20, (UInt32)(ByteOperations.ReadUInt32(NewImage, DecompressedVolumeHeaderOffset \u002B 0x20) \u002B NewOffset));\r\n\r\n                // Fix section-size",
+      "StartLine": 377,
+      "EndLine": 383
+    },
+    {
+      "Id": 30,
+      "Type": "TODO",
+      "File": "WPinternals\\ViewModels\\HttpDownloader.cs",
+      "Line": 361,
+      "Text": "",
+      "Context": "                {\r\n                    //We don\u0027t have a way to download from a specific range, hence we set the position to 0\r\n                    //and download everything from scratch... Sadly.\r\n                    //TODO\r\n                    _ = streamToWriteTo.Seek(0, SeekOrigin.Begin);\r\n\r\n                    downloadProgress?.Report(new FileDownloadStatus(downloadFile)",
+      "StartLine": 358,
+      "EndLine": 364
+    },
+    {
+      "Id": 31,
+      "Type": "TODO",
+      "File": "WPinternals\\ViewModels\\HttpDownloader.cs",
+      "Line": 370,
+      "Text": "add download reporting for this",
+      "Context": "                        FileStatus = FileStatus.Downloading\r\n                    });\r\n\r\n                    //TODO: add download reporting for this\r\n                    //TODO: may throw an exception if the server suddently closes the connection (e.g. file expired.)\r\n\r\n                    using HttpResponseMessage fullFileResp = await httpClient.GetAsync(downloadFile.DownloadUrl, cancellationToken);",
+      "StartLine": 367,
+      "EndLine": 373
+    },
+    {
+      "Id": 32,
+      "Type": "TODO",
+      "File": "WPinternals\\ViewModels\\HttpDownloader.cs",
+      "Line": 371,
+      "Text": "may throw an exception if the server suddently closes the connection (e.g. file expired.)",
+      "Context": "                    });\r\n\r\n                    //TODO: add download reporting for this\r\n                    //TODO: may throw an exception if the server suddently closes the connection (e.g. file expired.)\r\n\r\n                    using HttpResponseMessage fullFileResp = await httpClient.GetAsync(downloadFile.DownloadUrl, cancellationToken);\r\n                    using Stream streamToReadFrom = await fullFileResp.Content.ReadAsStreamAsync();",
+      "StartLine": 368,
+      "EndLine": 374
+    },
+    {
+      "Id": 33,
+      "Type": "TODO",
+      "File": "WPinternals\\ViewModels\\HttpDownloader.cs",
+      "Line": 439,
+      "Text": "it may throw an exception (stream closed because file expired?)",
+      "Context": "                        byte[] buffer = new byte[blockBufferSize];\r\n\r\n                        //read the content\r\n                        //TODO: it may throw an exception (stream closed because file expired?)\r\n                        //In that case we would wrap into another try catch and try to read the reason behind this\r\n                        while ((bytesRead = await streamToReadFrom.ReadAsync(buffer, cancellationToken)) \u003E 0)\r\n                        {",
+      "StartLine": 436,
+      "EndLine": 442
+    },
+    {
+      "Id": 34,
+      "Type": "TODO",
+      "File": "WPinternals\\ViewModels\\LumiaFlashRomViewModel.cs",
+      "Line": 525,
+      "Text": "Get proper profile FFU and get ChunkSizeInBytes",
+      "Context": "\r\n                if (Info.FlashAppProtocolVersionMajor \u003E= 2)\r\n                {\r\n                    byte[] GPTChunk = await LumiaUnlockBootloaderViewModel.GetGptChunkFromFlashOrBootMgr(PhoneNotifier, 0x20000); // TODO: Get proper profile FFU and get ChunkSizeInBytes\r\n                    GPT GPT = new(GPTChunk);\r\n\r\n                    Phone = (LumiaFlashAppModel)PhoneNotifier.CurrentModel;",
+      "StartLine": 522,
+      "EndLine": 528
+    },
+    {
+      "Id": 35,
+      "Type": "TODO",
+      "File": "WPinternals\\ViewModels\\LumiaUnlockBootloaderViewModel.cs",
+      "Line": 184,
+      "Text": "Add logging",
+      "Context": "            }\r\n        }\r\n\r\n        // TODO: Add logging\r\n        private static void PerformSoftBrick(PhoneNotifierViewModel Notifier, FFU FFU)\r\n        {\r\n            LumiaFlashAppModel FlashModel = (LumiaFlashAppModel)Notifier.CurrentModel;",
+      "StartLine": 181,
+      "EndLine": 187
+    },
+    {
+      "Id": 36,
+      "Type": "TODO",
+      "File": "WPinternals\\ViewModels\\LumiaUnlockBootloaderViewModel.cs",
+      "Line": 2065,
+      "Text": "Check EDE file",
+      "Context": "                    }\r\n                }\r\n\r\n                // TODO: Check EDE file\r\n\r\n                LogFile.Log(\u0022Assembling data for unlock\u0022, LogType.FileAndConsole);\r\n                SetWorkingStatus(\u0022Assembling data for unlock\u0022, null, null);",
+      "StartLine": 2062,
+      "EndLine": 2068
+    },
+    {
+      "Id": 37,
+      "Type": "TODO",
+      "File": "WPinternals\\ViewModels\\LumiaV3FlashRomViewModel.cs",
+      "Line": 239,
+      "Text": "make this read the image itself",
+      "Context": "                FullFlash ffimage = new();\r\n                Store simage = new();\r\n\r\n                // Todo make this read the image itself\r\n                ffimage.OSVersion = \u002210.0.11111.0\u0022;\r\n                ffimage.DevicePlatformId0 = Info.PlatformID;\r\n                ffimage.AntiTheftVersion = \u00221.1\u0022;",
+      "StartLine": 236,
+      "EndLine": 242
+    },
+    {
+      "Id": 38,
+      "Type": "TODO",
+      "File": "WPinternals\\ViewModels\\NokiaFlashViewModel.cs",
+      "Line": 234,
+      "Text": "FIXME: Info.ProductCode;",
+      "Context": "\r\n                        LogFile.Log(\u0022Bootloader: \u0022 \u002B BootloaderDescription);\r\n\r\n                        ProductCode = \u0022\u0022;//TODO: FIXME: Info.ProductCode;\r\n                        LogFile.Log(\u0022ProductCode: \u0022 \u002B ProductCode);\r\n\r\n                        ProductType = \u0022\u0022;//TODO: FIXME: Info.Type;",
+      "StartLine": 231,
+      "EndLine": 237
+    },
+    {
+      "Id": 39,
+      "Type": "TODO",
+      "File": "WPinternals\\ViewModels\\NokiaFlashViewModel.cs",
+      "Line": 237,
+      "Text": "FIXME: Info.Type;",
+      "Context": "                        ProductCode = \u0022\u0022;//TODO: FIXME: Info.ProductCode;\r\n                        LogFile.Log(\u0022ProductCode: \u0022 \u002B ProductCode);\r\n\r\n                        ProductType = \u0022\u0022;//TODO: FIXME: Info.Type;\r\n                        LogFile.Log(\u0022ProductType: \u0022 \u002B ProductType);\r\n\r\n                        if (RootKeyHash == null)",
+      "StartLine": 234,
+      "EndLine": 240
+    },
+    {
+      "Id": 40,
+      "Type": "FIXME",
+      "File": "WPinternals\\ViewModels\\NokiaModeBootloaderViewModel.cs",
+      "Line": 75,
+      "Text": "",
+      "Context": "                    {\r\n                        LumiaBootManagerPhoneInfo Info = CurrentModel.ReadPhoneInfo();\r\n\r\n                        //EffectiveBootloaderSecurityStatus = Info.UefiSecureBootEnabled; // FIXME\r\n\r\n                        LogFile.Log(\u0022Effective Bootloader Security Status: \u0022 \u002B EffectiveBootloaderSecurityStatus.ToString());\r\n                    }",
+      "StartLine": 72,
+      "EndLine": 78
+    },
+    {
+      "Id": 41,
+      "Type": "FIXME",
+      "File": "WPinternals\\ViewModels\\NokiaModePhoneInfoViewModel.cs",
+      "Line": 75,
+      "Text": "",
+      "Context": "                    {\r\n                        LumiaPhoneInfoAppPhoneInfo Info = CurrentModel.ReadPhoneInfo();\r\n\r\n                        //EffectivePhoneInfoSecurityStatus = Info.UefiSecureBootEnabled; // FIXME\r\n\r\n                        LogFile.Log(\u0022Effective Bootloader Security Status: \u0022 \u002B EffectivePhoneInfoSecurityStatus.ToString());\r\n                    }",
+      "StartLine": 72,
+      "EndLine": 78
+    },
+    {
+      "Id": 42,
+      "Type": "TODO",
+      "File": "WPinternals\\ViewModels\\PhoneNotifierViewModel.cs",
+      "Line": 420,
+      "Text": "Separate for Sahara!",
+      "Context": "                    {\r\n                        USBDeviceInfo DeviceInfo = Array.Find(USBDevice.GetDevices(((USBNotifier)sender).Guid), (d) =\u003E string.Equals(d.DevicePath, e.DevicePath, StringComparison.CurrentCultureIgnoreCase));\r\n\r\n                        if ((DeviceInfo.BusName == \u0022QHSUSB_DLOAD\u0022) || (DeviceInfo.BusName == \u0022QHSUSB__BULK\u0022) || ((DeviceInfo.BusName?.Length == 0) \u0026\u0026 (LastInterface != PhoneInterfaces.Qualcomm_Download))) // TODO: Separate for Sahara!\r\n                        {\r\n                            CurrentInterface = PhoneInterfaces.Qualcomm_Download;\r\n                            CurrentDevicePath = e.DevicePath;",
+      "StartLine": 417,
+      "EndLine": 423
+    },
+    {
+      "Id": 43,
+      "Type": "TODO",
+      "File": "WPinternals\\ViewModels\\SwitchModeViewModel.cs",
+      "Line": 414,
+      "Text": "Handle which app we go to and reboot too!",
+      "Context": "                            PhoneNotifier.NewDeviceArrived \u002B= NewDeviceArrived;\r\n                            // This will return to the previous app\r\n                            ((LumiaPhoneInfoAppModel)PhoneNotifier.CurrentModel).ContinueBoot();\r\n                            // TODO: Handle which app we go to and reboot too!\r\n                            ModeSwitchProgressWrapper(\u0022Rebooting phone to Normal mode...\u0022, null);\r\n                            LogFile.Log(\u0022Rebooting phone to Normal mode\u0022, LogType.FileAndConsole);\r\n                            break;",
+      "StartLine": 411,
+      "EndLine": 417
+    },
+    {
+      "Id": 44,
+      "Type": "TODO",
+      "File": "WPinternals\\ViewModels\\SwitchModeViewModel.cs",
+      "Line": 559,
+      "Text": "don\u0027t know how to switch from Qualcomm Download mode to other mode",
+      "Context": "                    }\r\n                    break;\r\n                case PhoneInterfaces.Qualcomm_Download:\r\n                    // TODO: don\u0027t know how to switch from Qualcomm Download mode to other mode\r\n                    break;\r\n            }\r\n        }",
+      "StartLine": 556,
+      "EndLine": 562
+    },
+    {
+      "Id": 45,
+      "Type": "TODO",
+      "File": "WPinternals\\ViewModels\\UFPViewModel.cs",
+      "Line": 103,
+      "Text": "FIXME: Info.ProductCode;",
+      "Context": "\r\n                        LogFile.Log(\u0022Bootloader: \u0022 \u002B BootloaderDescription);\r\n\r\n                        ProductCode = \u0022\u0022;//TODO: FIXME: Info.ProductCode;\r\n                        LogFile.Log(\u0022ProductCode: \u0022 \u002B ProductCode);\r\n\r\n                        ProductType = \u0022\u0022;//TODO: FIXME: Info.Type;",
+      "StartLine": 100,
+      "EndLine": 106
+    },
+    {
+      "Id": 46,
+      "Type": "TODO",
+      "File": "WPinternals\\ViewModels\\UFPViewModel.cs",
+      "Line": 106,
+      "Text": "FIXME: Info.Type;",
+      "Context": "                        ProductCode = \u0022\u0022;//TODO: FIXME: Info.ProductCode;\r\n                        LogFile.Log(\u0022ProductCode: \u0022 \u002B ProductCode);\r\n\r\n                        ProductType = \u0022\u0022;//TODO: FIXME: Info.Type;\r\n                        LogFile.Log(\u0022ProductType: \u0022 \u002B ProductType);\r\n\r\n                        if (PlatformName == null)",
+      "StartLine": 103,
+      "EndLine": 109
+    },
+    {
+      "Id": 47,
+      "Type": "TODO",
+      "File": "WPinternals\\Models\\SimpleIO\\SimpleIOModel.cs",
+      "Line": 37,
+      "Text": "Use Locks!",
+      "Context": "{\r\n    public partial class SimpleIOModel : IDisposable\r\n    {\r\n        // TODO: Use Locks!\r\n        // TODO: Timeouts!!\r\n        // TODO: Handle timeout\r\n        // TODO: Check functionality on true proto",
+      "StartLine": 34,
+      "EndLine": 40
+    },
+    {
+      "Id": 48,
+      "Type": "TODO",
+      "File": "WPinternals\\Models\\SimpleIO\\SimpleIOModel.cs",
+      "Line": 38,
+      "Text": "Timeouts!!",
+      "Context": "    public partial class SimpleIOModel : IDisposable\r\n    {\r\n        // TODO: Use Locks!\r\n        // TODO: Timeouts!!\r\n        // TODO: Handle timeout\r\n        // TODO: Check functionality on true proto\r\n        // TODO: WIM Transfers!",
+      "StartLine": 35,
+      "EndLine": 41
+    },
+    {
+      "Id": 49,
+      "Type": "TODO",
+      "File": "WPinternals\\Models\\SimpleIO\\SimpleIOModel.cs",
+      "Line": 39,
+      "Text": "Handle timeout",
+      "Context": "    {\r\n        // TODO: Use Locks!\r\n        // TODO: Timeouts!!\r\n        // TODO: Handle timeout\r\n        // TODO: Check functionality on true proto\r\n        // TODO: WIM Transfers!\r\n        // TODO: FFU Transfers!",
+      "StartLine": 36,
+      "EndLine": 42
+    },
+    {
+      "Id": 50,
+      "Type": "TODO",
+      "File": "WPinternals\\Models\\SimpleIO\\SimpleIOModel.cs",
+      "Line": 40,
+      "Text": "Check functionality on true proto",
+      "Context": "        // TODO: Use Locks!\r\n        // TODO: Timeouts!!\r\n        // TODO: Handle timeout\r\n        // TODO: Check functionality on true proto\r\n        // TODO: WIM Transfers!\r\n        // TODO: FFU Transfers!\r\n        // TODO: Missing command implementations nowhere to be found!",
+      "StartLine": 37,
+      "EndLine": 43
+    },
+    {
+      "Id": 51,
+      "Type": "TODO",
+      "File": "WPinternals\\Models\\SimpleIO\\SimpleIOModel.cs",
+      "Line": 41,
+      "Text": "WIM Transfers!",
+      "Context": "        // TODO: Timeouts!!\r\n        // TODO: Handle timeout\r\n        // TODO: Check functionality on true proto\r\n        // TODO: WIM Transfers!\r\n        // TODO: FFU Transfers!\r\n        // TODO: Missing command implementations nowhere to be found!\r\n",
+      "StartLine": 38,
+      "EndLine": 44
+    },
+    {
+      "Id": 52,
+      "Type": "TODO",
+      "File": "WPinternals\\Models\\SimpleIO\\SimpleIOModel.cs",
+      "Line": 42,
+      "Text": "FFU Transfers!",
+      "Context": "        // TODO: Handle timeout\r\n        // TODO: Check functionality on true proto\r\n        // TODO: WIM Transfers!\r\n        // TODO: FFU Transfers!\r\n        // TODO: Missing command implementations nowhere to be found!\r\n\r\n        private bool Disposed = false;",
+      "StartLine": 39,
+      "EndLine": 45
+    },
+    {
+      "Id": 53,
+      "Type": "TODO",
+      "File": "WPinternals\\Models\\SimpleIO\\SimpleIOModel.cs",
+      "Line": 43,
+      "Text": "Missing command implementations nowhere to be found!",
+      "Context": "        // TODO: Check functionality on true proto\r\n        // TODO: WIM Transfers!\r\n        // TODO: FFU Transfers!\r\n        // TODO: Missing command implementations nowhere to be found!\r\n\r\n        private bool Disposed = false;\r\n        private readonly USBDevice USBDevice;",
+      "StartLine": 40,
+      "EndLine": 46
+    },
+    {
+      "Id": 54,
+      "Type": "TODO",
+      "File": "WPinternals\\Models\\UFP\\UnifiedFlashingPlatformTransport.cs",
+      "Line": 229,
+      "Text": "Investigate data size",
+      "Context": "\r\n            Buffer.BlockCopy(BigEndian.GetBytes((int)DataStructSize, 4), 0, Request, 1102, 4);\r\n\r\n            // TODO: Investigate data size\r\n            //Buffer.BlockCopy(BigEndian.GetBytes(360, 8), 0, Request, 1106, 8);\r\n\r\n            byte[]? Response = ExecuteRawMethod(Request);",
+      "StartLine": 226,
+      "EndLine": 232
+    },
+    {
+      "Id": 55,
+      "Type": "TODO",
+      "File": "WPinternals\\Models\\UFP\\UnifiedFlashingPlatformTransport.ReadParam.cs",
+      "Line": 419,
+      "Text": "",
+      "Context": "\r\n        public string? ReadSupportedFFUProtocolInfo()\r\n        {\r\n            // TODO\r\n            return ReadStringParam(SupportedSecureFFUProtocolsReadParamSignature);\r\n        }\r\n",
+      "StartLine": 416,
+      "EndLine": 422
+    },
+    {
+      "Id": 56,
+      "Type": "TODO",
+      "File": "WPinternals\\Models\\UFP\\UnifiedFlashingPlatformTransport.ReadParam.cs",
+      "Line": 425,
+      "Text": "",
+      "Context": "\r\n        public string? ReadSMBIOSData()\r\n        {\r\n            // TODO\r\n            return ReadStringParam(SMBIOSDataReadParamSignature);\r\n        }\r\n",
+      "StartLine": 422,
+      "EndLine": 428
+    },
+    {
+      "Id": 57,
+      "Type": "TODO",
+      "File": "WPinternals\\Models\\UFP\\UnifiedFlashingPlatformTransport.ReadParam.cs",
+      "Line": 446,
+      "Text": "",
+      "Context": "\r\n        public string? ReadSecurityStatus()\r\n        {\r\n            // TODO\r\n            return ReadStringParam(SecurityStatusReadParamSignature);\r\n        }\r\n",
+      "StartLine": 443,
+      "EndLine": 449
+    },
+    {
+      "Id": 58,
+      "Type": "TODO",
+      "File": "WPinternals\\Models\\UFP\\UnifiedFlashingPlatformTransport.ReadParam.cs",
+      "Line": 452,
+      "Text": "",
+      "Context": "\r\n        public string? ReadTelemetryLogSize()\r\n        {\r\n            // TODO\r\n            return ReadStringParam(TelemetryLogSizeReadParamSignature);\r\n        }\r\n",
+      "StartLine": 449,
+      "EndLine": 455
+    },
+    {
+      "Id": 59,
+      "Type": "TODO",
+      "File": "WPinternals\\Models\\UFP\\UnifiedFlashingPlatformTransport.ReadParam.cs",
+      "Line": 512,
+      "Text": "",
+      "Context": "\r\n        public string? ReadUnlockTokenFiles()\r\n        {\r\n            // TODO\r\n            return ReadStringParam(UnlockTokenFilesReadParamSignature);\r\n        }\r\n",
+      "StartLine": 509,
+      "EndLine": 515
+    },
+    {
+      "Id": 60,
+      "Type": "TODO",
+      "File": "WPinternals\\Models\\UFP\\UnifiedFlashingPlatformTransport.WriteParam.cs",
+      "Line": 24,
+      "Text": "Verify proper functionality",
+      "Context": "            ExecuteRawMethod(Request);\r\n        }\r\n\r\n        // TODO: Verify proper functionality\r\n        public void SetUEFIVariable(Guid Guid, string Name, UefiVariableAttributes Attributes, byte[] Data)\r\n        {\r\n            byte[] ParamBuffer = new byte[540 \u002B Data.Length];",
+      "StartLine": 21,
+      "EndLine": 27
+    },
+    {
+      "Id": 61,
+      "Type": "TODO",
+      "File": "WPinternals\\Models\\Lumia\\UEFI\\BootMgr\\LumiaBootManagerAppModel.cs",
+      "Line": 241,
+      "Text": "!",
+      "Context": "            return new GPT(GPTBuffer);  // NOKT message header and MBR are ignored\r\n        }\r\n\r\n        internal byte[] GetGptChunk(uint Size) // TODO!\r\n        {\r\n            // This function is also used to generate a dummy chunk to flash for testing.\r\n            // The dummy chunk will contain the GPT, so it can be flashed to the first sectors for testing.",
+      "StartLine": 238,
+      "EndLine": 244
+    },
+    {
+      "Id": 62,
+      "Type": "TODO",
+      "File": "WPinternals\\Models\\Lumia\\UEFI\\Flash\\LumiaFlashAppModel.cs",
+      "Line": 50,
+      "Text": "",
+      "Context": "        //\r\n        // Normal commands\r\n        //\r\n        /* NOKB   */ // TODO\r\n        private const string RPMBSignature = $\u0022{Signature}B\u0022;\r\n        /* NOKD   */\r\n        private const string DisableTimeoutsSignature = $\u0022{Signature}D\u0022;",
+      "StartLine": 47,
+      "EndLine": 53
+    }
+  ]
+}

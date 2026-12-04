@@ -1,0 +1,115 @@
+{
+  "Project": "andrumak/MyBox",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "Attributes\\DefinedValuesAttribute.cs",
+      "Line": 6,
+      "Text": "Support for method returning (Str, Obj)[] collection for custom display values",
+      "Context": "using System.Reflection;\r\nusing UnityEngine;\r\n\r\n//TODO: Support for method returning (Str, Obj)[] collection for custom display values\r\n//TODO: Test the assignment of the custom data classes (serialized structs with specific values?)\r\n//TODO: Use the Methods returning enumerable collections\r\n//TODO: Test the methods returning non-serializable objects",
+      "StartLine": 3,
+      "EndLine": 9
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "Attributes\\DefinedValuesAttribute.cs",
+      "Line": 7,
+      "Text": "Test the assignment of the custom data classes (serialized structs with specific values?)",
+      "Context": "using UnityEngine;\r\n\r\n//TODO: Support for method returning (Str, Obj)[] collection for custom display values\r\n//TODO: Test the assignment of the custom data classes (serialized structs with specific values?)\r\n//TODO: Use the Methods returning enumerable collections\r\n//TODO: Test the methods returning non-serializable objects\r\n//TODO: What if the Value collection is changed? Add warning?",
+      "StartLine": 4,
+      "EndLine": 10
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "Attributes\\DefinedValuesAttribute.cs",
+      "Line": 8,
+      "Text": "Use the Methods returning enumerable collections",
+      "Context": "\r\n//TODO: Support for method returning (Str, Obj)[] collection for custom display values\r\n//TODO: Test the assignment of the custom data classes (serialized structs with specific values?)\r\n//TODO: Use the Methods returning enumerable collections\r\n//TODO: Test the methods returning non-serializable objects\r\n//TODO: What if the Value collection is changed? Add warning?\r\n//TODO: Utilize WarningsPool to notify about any issues (or display warning instead of the field?)",
+      "StartLine": 5,
+      "EndLine": 11
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "Attributes\\DefinedValuesAttribute.cs",
+      "Line": 9,
+      "Text": "Test the methods returning non-serializable objects",
+      "Context": "//TODO: Support for method returning (Str, Obj)[] collection for custom display values\r\n//TODO: Test the assignment of the custom data classes (serialized structs with specific values?)\r\n//TODO: Use the Methods returning enumerable collections\r\n//TODO: Test the methods returning non-serializable objects\r\n//TODO: What if the Value collection is changed? Add warning?\r\n//TODO: Utilize WarningsPool to notify about any issues (or display warning instead of the field?)\r\n//TODO: Refactoring",
+      "StartLine": 6,
+      "EndLine": 12
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "Attributes\\DefinedValuesAttribute.cs",
+      "Line": 10,
+      "Text": "What if the Value collection is changed? Add warning?",
+      "Context": "//TODO: Test the assignment of the custom data classes (serialized structs with specific values?)\r\n//TODO: Use the Methods returning enumerable collections\r\n//TODO: Test the methods returning non-serializable objects\r\n//TODO: What if the Value collection is changed? Add warning?\r\n//TODO: Utilize WarningsPool to notify about any issues (or display warning instead of the field?)\r\n//TODO: Refactoring\r\n",
+      "StartLine": 7,
+      "EndLine": 13
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "Attributes\\DefinedValuesAttribute.cs",
+      "Line": 11,
+      "Text": "Utilize WarningsPool to notify about any issues (or display warning instead of the field?)",
+      "Context": "//TODO: Use the Methods returning enumerable collections\r\n//TODO: Test the methods returning non-serializable objects\r\n//TODO: What if the Value collection is changed? Add warning?\r\n//TODO: Utilize WarningsPool to notify about any issues (or display warning instead of the field?)\r\n//TODO: Refactoring\r\n\r\nnamespace MyBox",
+      "StartLine": 8,
+      "EndLine": 14
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "Attributes\\DefinedValuesAttribute.cs",
+      "Line": 12,
+      "Text": "Refactoring",
+      "Context": "//TODO: Test the methods returning non-serializable objects\r\n//TODO: What if the Value collection is changed? Add warning?\r\n//TODO: Utilize WarningsPool to notify about any issues (or display warning instead of the field?)\r\n//TODO: Refactoring\r\n\r\nnamespace MyBox\r\n{",
+      "StartLine": 9,
+      "EndLine": 15
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "Types\\StateOnAwake.cs",
+      "Line": 16,
+      "Text": "enabled field through reflection..? Renderer is not a behaviour -_-",
+      "Context": "\t\t\tif (TargetObject != null) TargetObject.SetActive(Active);\r\n\t\t\tif (TargetComponent != null)\r\n\t\t\t{\r\n\t\t\t\t//TODO: enabled field through reflection..? Renderer is not a behaviour -_-\r\n\t\t\t\tTargetComponent.enabled = Active;\r\n\t\t\t}\r\n\t\t}",
+      "StartLine": 13,
+      "EndLine": 19
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "Tools\\Features\\CollapsableEventDrawer.cs",
+      "Line": 8,
+      "Text": "For some reason Odin is not drawing contents of the UnityEvent from time to time. Discard the drawer for now",
+      "Context": "// https://github.com/ByronMayne\r\n// ----------------------------------------------------------------------------\r\n\r\n// TODO: For some reason Odin is not drawing contents of the UnityEvent from time to time. Discard the drawer for now\r\n#if UNITY_EDITOR \u0026\u0026 !MYBOX_DISABLE_UNITYEVENT_OVERRIDE \u0026\u0026 !ODIN_INSPECTOR\r\nnamespace MyBox.Internal\r\n{",
+      "StartLine": 5,
+      "EndLine": 11
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "Tools\\Undone\\MyLogger.cs",
+      "Line": 10,
+      "Text": "How to get logs on Mac?",
+      "Context": "{\r\n    public static class MyLogger\r\n    {\r\n        //TODO: How to get logs on Mac?\r\n        //TODO: Find better ways for logging?\r\n        \r\n        private static string LogFile = \u0022customLog.txt\u0022;",
+      "StartLine": 7,
+      "EndLine": 13
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "Tools\\Undone\\MyLogger.cs",
+      "Line": 11,
+      "Text": "Find better ways for logging?",
+      "Context": "    public static class MyLogger\r\n    {\r\n        //TODO: How to get logs on Mac?\r\n        //TODO: Find better ways for logging?\r\n        \r\n        private static string LogFile = \u0022customLog.txt\u0022;\r\n        private static string TimeFormat = \u0022MM-dd_HH-mm-ss\u0022;",
+      "StartLine": 8,
+      "EndLine": 14
+    }
+  ]
+}

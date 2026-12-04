@@ -1,0 +1,225 @@
+{
+  "Project": "ForNeVeR/xaml-math",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "src\\AvaloniaMath\\Extensions.cs",
+      "Line": 1,
+      "Text": "[#355]",
+      "Context": "/* TODO[#355]\r\nusing Avalonia.Media.Imaging;\r\nusing System.IO;\r\n",
+      "StartLine": 1,
+      "EndLine": 4
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "src\\XamlMath.Shared\\TexFormulaParser.cs",
+      "Line": 15,
+      "Text": "Put all error strings into resources.",
+      "Context": "\r\nnamespace XamlMath;\r\n\r\n// TODO: Put all error strings into resources.\r\n// TODO: Use TextReader for lexing.\r\npublic class TexFormulaParser\r\n{",
+      "StartLine": 12,
+      "EndLine": 18
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "src\\XamlMath.Shared\\TexFormulaParser.cs",
+      "Line": 16,
+      "Text": "Use TextReader for lexing.",
+      "Context": "namespace XamlMath;\r\n\r\n// TODO: Put all error strings into resources.\r\n// TODO: Use TextReader for lexing.\r\npublic class TexFormulaParser\r\n{\r\n    // Special characters for parsing",
+      "StartLine": 13,
+      "EndLine": 19
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "src\\XamlMath.Shared\\TexFormulaParser.cs",
+      "Line": 51,
+      "Text": "[#339]: Architectural solution to make this work faster.",
+      "Context": "    private static readonly IReadOnlyList\u003Cstring\u003E delimeters;\r\n    private static readonly HashSet\u003Cstring\u003E textStyles;\r\n\r\n    // TODO[#339]: Architectural solution to make this work faster.\r\n    private readonly IReadOnlyDictionary\u003Cstring, Func\u003CSourceSpan, TexFormula?\u003E\u003E predefinedFormulas;\r\n\r\n    private static readonly IReadOnlyList\u003CIReadOnlyList\u003Cstring\u003E\u003E delimiterNames = new[]",
+      "StartLine": 48,
+      "EndLine": 54
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "src\\XamlMath.Shared\\TexFormulaParser.cs",
+      "Line": 618,
+      "Text": "This might need null checking",
+      "Context": "        {\r\n            // Predefined formula was found.\r\n            var predefinedFormula = factory(formulaSource);\r\n            var atom = AttachScripts(formula, value, ref position, predefinedFormula!.RootAtom!, true, environment); // Nullable TODO: This might need null checking\r\n            formula.Add(atom, formulaSource);\r\n        }\r\n        else if (command.Equals(\u0022nbsp\u0022))",
+      "StartLine": 615,
+      "EndLine": 621
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "src\\XamlMath.Shared\\TexPredefinedFormulaParser.cs",
+      "Line": 90,
+      "Text": "[#339]: Review this API",
+      "Context": "        this.rootElement = doc.Root;\r\n    }\r\n\r\n    // TODO[#339]: Review this API\r\n    public void Parse(Dictionary\u003Cstring, Func\u003CSourceSpan, TexFormula?\u003E\u003E predefinedTeXFormulas)\r\n    {\r\n        var rootEnabled = rootElement.AttributeBooleanValue(\u0022enabled\u0022, true);",
+      "StartLine": 87,
+      "EndLine": 93
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "src\\XamlMath.Shared\\TexPredefinedFormulaParser.cs",
+      "Line": 171,
+      "Text": "This might need null checking",
+      "Context": "            if (argValues.Length == 1)\r\n            {\r\n                var parser = new TexFormulaParser(BrushFactory, allFormulas);\r\n                formula = parser.Parse((string)argValues[0]!); // Nullable TODO: This might need null checking\r\n            }\r\n            else\r\n            {",
+      "StartLine": 168,
+      "EndLine": 174
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "src\\AvaloniaMath\\Controls\\FormulaBlock.cs",
+      "Line": 101,
+      "Text": "[#353]: Make it used",
+      "Context": "        private set =\u003E SetValue(ErrorsProperty, value);\r\n    }\r\n\r\n    // TODO[#353]: Make it used\r\n    public ControlTemplate ErrorTemplate\r\n    {\r\n        get =\u003E GetValue(ErrorTemplateProperty);",
+      "StartLine": 98,
+      "EndLine": 104
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "src\\AvaloniaMath\\Converters\\SVGConverter.cs",
+      "Line": 1,
+      "Text": "[#354]",
+      "Context": "/* TODO[#354]\r\nusing System;\r\nusing System.Collections.Generic;\r\nusing System.Linq;",
+      "StartLine": 1,
+      "EndLine": 4
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "src\\AvaloniaMath\\Rendering\\AvaloniaElementRenderer.cs",
+      "Line": 65,
+      "Text": "[#356]         _drawingContext.PushTransform(ToTransform(transformation));",
+      "Context": "        var scaledTransformations = transforms.Select(t =\u003E t.Scale(_scale)).ToList();\r\n        foreach (var transformation in scaledTransformations)\r\n        {\r\n            //TODO[#356]         _drawingContext.PushTransform(ToTransform(transformation));\r\n        }\r\n\r\n        RenderElement(box, x, y);",
+      "StartLine": 62,
+      "EndLine": 68
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "src\\AvaloniaMath\\Rendering\\AvaloniaElementRenderer.cs",
+      "Line": 72,
+      "Text": "[#356]         _drawingContext.Pop();",
+      "Context": "\r\n        for (var i = 0; i \u003C scaledTransformations.Count; \u002B\u002Bi)\r\n        {\r\n            //TODO[#356]         _drawingContext.Pop();\r\n        }\r\n    }\r\n",
+      "StartLine": 69,
+      "EndLine": 75
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "src\\AvaloniaMath\\Rendering\\GeometryElementRenderer.cs",
+      "Line": 13,
+      "Text": "[#357]: Make this work",
+      "Context": "namespace AvaloniaMath.Rendering;\r\n\r\n/// \u003Csummary\u003EA renderer that renders the elements to a provided \u003Csee cref=\u0022GeometryGroup\u0022/\u003E instance.\u003C/summary\u003E\r\n// TODO[#357]: Make this work\r\ninternal sealed class GeometryElementRenderer : IElementRenderer\r\n{\r\n    private readonly GeometryGroup _geometry;",
+      "StartLine": 10,
+      "EndLine": 16
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "src\\AvaloniaMath\\Rendering\\GeometryElementRenderer.cs",
+      "Line": 37,
+      "Text": "[#357]       var glyph = scaledGlyphFactory(_scale);",
+      "Context": "\r\n    public void RenderCharacter(CharInfo info, double x, double y, IBrush? foreground)\r\n    {\r\n        /*TODO[#357]       var glyph = scaledGlyphFactory(_scale);\r\n               var glyphGeometry = glyph.BuildGeometry();\r\n               _geometry.Children.Add(glyphGeometry);\r\n               */",
+      "StartLine": 34,
+      "EndLine": 40
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "src\\AvaloniaMath\\Rendering\\GeometryElementRenderer.cs",
+      "Line": 64,
+      "Text": "[#357]",
+      "Context": "\r\n    private static void ApplyTransformations(IEnumerable\u003CTransformation\u003E transformations, GeometryGroup geometry)\r\n    {\r\n        /*TODO[#357]\r\n        foreach (var transformation in transformations)\r\n        {\r\n            switch (transformation.Kind)",
+      "StartLine": 61,
+      "EndLine": 67
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "src\\WpfMath\\Controls\\FormulaControl.xaml.cs",
+      "Line": 161,
+      "Text": "Get rid of null forgiving operator",
+      "Context": "                systemTextFontName: SystemTextFontName,\r\n                foreground: Foreground);\r\n\r\n            var formulaSource = texFormula!.Source; // TODO: Get rid of null forgiving operator\r\n            var formulaBox = texFormula.CreateBox(environment);\r\n\r\n            ProcessBox(formulaSource, formulaBox);",
+      "StartLine": 158,
+      "EndLine": 164
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "src\\XamlMath.Shared\\Atoms\\RowAtom.cs",
+      "Line": 62,
+      "Text": "[F]: Fix this with C# 8 migration: there shouldn\u0027t be nullable atoms in this collection",
+      "Context": "    internal RowAtom(SourceSpan? source, IEnumerable\u003CAtom?\u003E elements)\r\n        : base(source) =\u003E\r\n        this.Elements = elements.Where(x =\u003E x != null).ToList().AsReadOnly()!;\r\n    // TODO[F]: Fix this with C# 8 migration: there shouldn\u0027t be nullable atoms in this collection\r\n\r\n    public DummyAtom? PreviousAtom { get; init; }\r\n",
+      "StartLine": 59,
+      "EndLine": 65
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "src\\XamlMath.Shared\\Atoms\\ScriptsAtom.cs",
+      "Line": 203,
+      "Text": "This probably needs null checking",
+      "Context": "\r\n    public override TexAtomType GetLeftType()\r\n    {\r\n        return this.BaseAtom!.GetLeftType(); // Nullable TODO: This probably needs null checking\r\n    }\r\n\r\n    public override TexAtomType GetRightType()",
+      "StartLine": 200,
+      "EndLine": 206
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "src\\XamlMath.Shared\\Atoms\\ScriptsAtom.cs",
+      "Line": 208,
+      "Text": "This probably needs null checking",
+      "Context": "\r\n    public override TexAtomType GetRightType()\r\n    {\r\n        return this.BaseAtom!.GetRightType(); // Nullable TODO: This probably needs null checking\r\n    }\r\n}",
+      "StartLine": 205,
+      "EndLine": 210
+    },
+    {
+      "Id": 19,
+      "Type": "TODO",
+      "File": "src\\XamlMath.Shared\\Atoms\\TypedAtom.cs",
+      "Line": 23,
+      "Text": "This probably needs null checking",
+      "Context": "    public TexAtomType RightType { get; }\r\n\r\n    protected override Box CreateBoxCore(TexEnvironment environment) =\u003E\r\n        this.Atom!.CreateBox(environment); // Nullable TODO: This probably needs null checking\r\n\r\n    public override TexAtomType GetLeftType()\r\n    {",
+      "StartLine": 20,
+      "EndLine": 26
+    },
+    {
+      "Id": 20,
+      "Type": "TODO",
+      "File": "src\\XamlMath.Shared\\Atoms\\VerticalCenteredAtom.cs",
+      "Line": 18,
+      "Text": "This probably needs null checking",
+      "Context": "\r\n    protected override Box CreateBoxCore(TexEnvironment environment)\r\n    {\r\n        var box = this.Atom!.CreateBox(environment); // Nullable TODO: This probably needs null checking\r\n\r\n        // Centre box relative to horizontal axis.\r\n        var totalHeight = box.Height \u002B box.Depth;",
+      "StartLine": 15,
+      "EndLine": 21
+    },
+    {
+      "Id": 21,
+      "Type": "TODO",
+      "File": "src\\XamlMath.Shared\\Boxes\\OverUnderBox.cs",
+      "Line": 57,
+      "Text": "This probably needs null checking",
+      "Context": "                TranslationY: translationY,\r\n\r\n                // Draw script box as superscript.\r\n                YPosition: centerY - this.Kern - this.ScriptBox!.Depth // Nullable TODO: This probably needs null checking\r\n            );\r\n        }\r\n        else",
+      "StartLine": 54,
+      "EndLine": 60
+    },
+    {
+      "Id": 22,
+      "Type": "TODO",
+      "File": "src\\XamlMath.Shared\\Boxes\\OverUnderBox.cs",
+      "Line": 73,
+      "Text": "This probably needs null checking",
+      "Context": "                TranslationY: translationY,\r\n\r\n                // Draw script box as subscript.\r\n                YPosition: centerY \u002B this.Kern \u002B this.ScriptBox!.Height // Nullable TODO: This probably needs null checking\r\n            );\r\n        }\r\n    }",
+      "StartLine": 70,
+      "EndLine": 76
+    }
+  ]
+}

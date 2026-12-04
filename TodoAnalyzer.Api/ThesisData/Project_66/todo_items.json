@@ -1,0 +1,135 @@
+{
+  "Project": "CAPCOM-TD-OSS/REDox",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "src\\REDox.Toml\\TomlDocument.cs",
+      "Line": 547,
+      "Text": "",
+      "Context": "            hash ^= (byte)\u0027.\u0027;\r\n        }\r\n\r\n        //TODO \r\n        foreach (var v in key)\r\n        {\r\n            hash \u003C\u003C= 7;",
+      "StartLine": 544,
+      "EndLine": 550
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "tests\\REDox.Serialization.NewtonsoftJson.Tests\\NewtonsoftJsonCompatibility.cs",
+      "Line": 388,
+      "Text": "",
+      "Context": "            {\r\n                if (inst is SpanTest || inst is ObjectMember)\r\n                {\r\n                    //TODO\r\n                    continue;\r\n                }\r\n",
+      "StartLine": 385,
+      "EndLine": 391
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "tests\\REDox.Serialization.NewtonsoftJson.Tests\\NewtonsoftJsonCompatibility.cs",
+      "Line": 405,
+      "Text": "",
+      "Context": "            {\r\n                if (inst is RefLoop)\r\n                {\r\n                    //TODO\r\n                    continue;\r\n                }\r\n",
+      "StartLine": 402,
+      "EndLine": 408
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "tests\\REDox.Serialization.SystemTextJson.Tests\\TextJsonCompatibility.cs",
+      "Line": 223,
+      "Text": "",
+      "Context": "            };\r\n\r\n            /*\r\n             TODO:\r\n            yield return new JsonSerializerOptions\r\n            {\r\n                ReferenceHandler = ReferenceHandler.IgnoreCycles,",
+      "StartLine": 220,
+      "EndLine": 226
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "tests\\REDox.Tests\\TestData.cs",
+      "Line": 357,
+      "Text": "",
+      "Context": "\r\n            yield return new PolymorphicTest();\r\n\r\n            //TODO:\r\n//            yield return new AttributeCompatibilityStress();\r\n\r\n            //TODO:",
+      "StartLine": 354,
+      "EndLine": 360
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "tests\\REDox.Tests\\TestData.cs",
+      "Line": 360,
+      "Text": "",
+      "Context": "            //TODO:\r\n//            yield return new AttributeCompatibilityStress();\r\n\r\n            //TODO:\r\n//            yield return new ExtensionDataCompatibilityStress();\r\n\r\n            yield return new ConstructorCompatibilityStress(\u0022ctor\u0022, 3, new[] { 1, 1, 2, 3, 5 });",
+      "StartLine": 357,
+      "EndLine": 363
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "tests\\REDox.Toml.Tests\\TomlParseTest.cs",
+      "Line": 71,
+      "Text": "Implement parse error handling",
+      "Context": "\r\n        using var file = File.OpenRead(filePath);\r\n\r\n        //TODO: Implement parse error handling\r\n        /*\r\n        Assert.ThrowsAny\u003CDocumentParseException\u003E(() =\u003E\r\n        {",
+      "StartLine": 68,
+      "EndLine": 74
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "tests\\REDox.Xml.Tests\\XmlSerializerRoundTripTests.cs",
+      "Line": 37,
+      "Text": "Re-enable when ParseXml preserves whitespace-only text nodes.",
+      "Context": "            {\r\n                var skipReason = name switch\r\n                {\r\n                    // TODO: Re-enable when ParseXml preserves whitespace-only text nodes.\r\n                    \u0022whitespace_text\u0022 =\u003E \u0022Known issue: whitespace-only text nodes are discarded.\u0022,\r\n                    // TODO: Re-enable when numeric references and attribute whitespace survive parsing and writing.\r\n                    \u0022attribute_whitespace\u0022 =\u003E \u0022Known issue: attribute CR, LF and tab values do not round-trip.\u0022,",
+      "StartLine": 34,
+      "EndLine": 40
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "tests\\REDox.Xml.Tests\\XmlSerializerRoundTripTests.cs",
+      "Line": 39,
+      "Text": "Re-enable when numeric references and attribute whitespace survive parsing and writing.",
+      "Context": "                {\r\n                    // TODO: Re-enable when ParseXml preserves whitespace-only text nodes.\r\n                    \u0022whitespace_text\u0022 =\u003E \u0022Known issue: whitespace-only text nodes are discarded.\u0022,\r\n                    // TODO: Re-enable when numeric references and attribute whitespace survive parsing and writing.\r\n                    \u0022attribute_whitespace\u0022 =\u003E \u0022Known issue: attribute CR, LF and tab values do not round-trip.\u0022,\r\n                    // TODO: Re-enable when carriage-return character references round-trip in element text.\r\n                    \u0022text_line_breaks\u0022 =\u003E \u0022Known issue: carriage-return character references in text are corrupted.\u0022,",
+      "StartLine": 36,
+      "EndLine": 42
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "tests\\REDox.Xml.Tests\\XmlSerializerRoundTripTests.cs",
+      "Line": 41,
+      "Text": "Re-enable when carriage-return character references round-trip in element text.",
+      "Context": "                    \u0022whitespace_text\u0022 =\u003E \u0022Known issue: whitespace-only text nodes are discarded.\u0022,\r\n                    // TODO: Re-enable when numeric references and attribute whitespace survive parsing and writing.\r\n                    \u0022attribute_whitespace\u0022 =\u003E \u0022Known issue: attribute CR, LF and tab values do not round-trip.\u0022,\r\n                    // TODO: Re-enable when carriage-return character references round-trip in element text.\r\n                    \u0022text_line_breaks\u0022 =\u003E \u0022Known issue: carriage-return character references in text are corrupted.\u0022,\r\n                    _ =\u003E null\r\n                };",
+      "StartLine": 38,
+      "EndLine": 44
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "src\\REDox\\Serialization\\Converters\\ClassTypeConverter.cs",
+      "Line": 1279,
+      "Text": "need to optimize",
+      "Context": "                throw new InvalidCastException();\r\n            }\r\n\r\n            //TODO:need to optimize\r\n            var parseMethod = _type.GetMethod(\u0022Parse\u0022, BindingFlags.Static | BindingFlags.Public,\r\n                new[] { typeof(string) });\r\n",
+      "StartLine": 1276,
+      "EndLine": 1282
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "src\\REDox\\Serialization\\Converters\\GenericCollectionConverter.cs",
+      "Line": 367,
+      "Text": "",
+      "Context": "\r\n            if (_isReferenceExisting)\r\n            {\r\n                //TODO:\r\n                if (writer.CheckReferenced(value))\r\n                {\r\n                    writer.TryWriteReference(value);",
+      "StartLine": 364,
+      "EndLine": 370
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "src\\REDox\\Serialization\\Converters\\GenericCollectionConverter.cs",
+      "Line": 1056,
+      "Text": "",
+      "Context": "        {\r\n            if (_isReferenceExisting)\r\n            {\r\n                //TODO:\r\n                if (writer.CheckReferenced(value))\r\n                {\r\n                    writer.TryWriteReference(value);",
+      "StartLine": 1053,
+      "EndLine": 1059
+    }
+  ]
+}

@@ -1,0 +1,235 @@
+{
+  "Project": "tryAGI/LangChain",
+  "Items": [
+    {
+      "Id": 1,
+      "Type": "TODO",
+      "File": "src\\Meta\\test\\WikiTests.AgentWithOllama.cs",
+      "Line": 26,
+      "Text": "OllamaApiClient (Ollama NuGet 1.15.0) does not implement Microsoft.Extensions.AI.IChatClient.",
+      "Context": "        using var client = new OllamaApiClient(\r\n            // baseUri: new Uri(\u0022http://172.16.50.107:11434\u0022) // if you have ollama running on different computer/port. Default is \u0022http://localhost:11434\u0022\r\n            );\r\n        // TODO: OllamaApiClient (Ollama NuGet 1.15.0) does not implement Microsoft.Extensions.AI.IChatClient.\r\n        // Update when Ollama NuGet adds MEAI support. This cast will throw InvalidCastException at runtime.\r\n        Meai.IChatClient model = (Meai.IChatClient)(object)client;\r\n",
+      "StartLine": 23,
+      "EndLine": 29
+    },
+    {
+      "Id": 2,
+      "Type": "TODO",
+      "File": "src\\Meta\\test\\WikiTests.BuildingChatWithOpenAi.cs",
+      "Line": 34,
+      "Text": "Review { AiPrefix = \u0022AI: \u0022, HumanPrefix = \u0022Human: \u0022};",
+      "Context": "        // To have a conversation thar remembers previous messages we need to use memory.\r\n        // For memory to work properly we need to specify AI and Human prefixes.\r\n        // Since in our template we have \u0022AI:\u0022 and \u0022Human:\u0022 we need to specify them here. Pay attention to spaces after prefixes.\r\n        var conversationBufferMemory = new ConversationBufferMemory(new ChatMessageHistory());// TODO: Review { AiPrefix = \u0022AI: \u0022, HumanPrefix = \u0022Human: \u0022};\r\n\r\n        // build chain. Notice that we don\u0027t set input key here. It will be set in the loop\r\n        var chain =",
+      "StartLine": 31,
+      "EndLine": 37
+    },
+    {
+      "Id": 3,
+      "Type": "TODO",
+      "File": "src\\Meta\\test\\WikiTests.CheckingInternetSpeedWithCrewAndOllama.cs",
+      "Line": 32,
+      "Text": "OllamaApiClient (Ollama NuGet 1.15.0) does not implement Microsoft.Extensions.AI.IChatClient.",
+      "Context": "        using var client = new OllamaApiClient(\r\n            // baseUri: new Uri(\u0022http://172.16.50.107:11434\u0022) // if you have ollama running on different computer/port. Default is \u0022http://localhost:11434\u0022\r\n            );\r\n        // TODO: OllamaApiClient (Ollama NuGet 1.15.0) does not implement Microsoft.Extensions.AI.IChatClient.\r\n        // Update when Ollama NuGet adds MEAI support. This cast will throw InvalidCastException at runtime.\r\n        Meai.IChatClient model = Meai.ConfigureOptionsChatClientBuilderExtensions\r\n            .ConfigureOptions(new Meai.ChatClientBuilder((Meai.IChatClient)(object)client), options =\u003E options.ModelId ??= \u0022llama3.1\u0022)",
+      "StartLine": 29,
+      "EndLine": 35
+    },
+    {
+      "Id": 4,
+      "Type": "TODO",
+      "File": "src\\Meta\\test\\WikiTests.RagWithOpenAiOllama.cs",
+      "Line": 69,
+      "Text": "OllamaApiClient (Ollama NuGet 1.15.0) does not implement Microsoft.Extensions.AI.IChatClient or IEmbeddingGenerator.",
+      "Context": "        //// This is free, assuming it is running locally--this code assumes it is available at https://localhost:11434.\r\n\r\n        // prepare Ollama with llama3.1 model\r\n        // TODO: OllamaApiClient (Ollama NuGet 1.15.0) does not implement Microsoft.Extensions.AI.IChatClient or IEmbeddingGenerator.\r\n        // Update when Ollama NuGet adds MEAI support. These casts will throw InvalidCastException at runtime.\r\n        using var ollamaClient = new OllamaApiClient();\r\n        Meai.IChatClient llmOllama = Meai.ConfigureOptionsChatClientBuilderExtensions",
+      "StartLine": 66,
+      "EndLine": 72
+    },
+    {
+      "Id": 5,
+      "Type": "TODO",
+      "File": "src\\Core\\src\\Callback\\BaseRunManager.cs",
+      "Line": 95,
+      "Text": "(static abstract not supported by some target runtimes)",
+      "Context": "\r\n    /// \u003Csummary\u003E\r\n    /// Return a manager that doesn\u0027t perform any operations.\r\n    /// TODO: (static abstract not supported by some target runtimes)\r\n    /// \u003C/summary\u003E\r\n    public static T GetNoopManager\u003CT\u003E() where T : IRunManagerImplementation\u003CT\u003E, new()\r\n    {",
+      "StartLine": 92,
+      "EndLine": 98
+    },
+    {
+      "Id": 6,
+      "Type": "TODO",
+      "File": "src\\Core\\src\\Callback\\CallbackManager.cs",
+      "Line": 287,
+      "Text": "pass extraParams ?",
+      "Context": "            {\r\n                try\r\n                {\r\n                    // TODO: pass extraParams ?\r\n                    await handler.HandleRetrieverStartAsync(retriever, query, runId, ParentRunId, extraParams: extraParams).ConfigureAwait(false);\r\n                }\r\n                catch (Exception ex)",
+      "StartLine": 284,
+      "EndLine": 290
+    },
+    {
+      "Id": 7,
+      "Type": "TODO",
+      "File": "src\\Core\\src\\Callback\\CallbackManager.cs",
+      "Line": 421,
+      "Text": "review! motivation?",
+      "Context": "    /// \u003Cparam name=\u0022localMetadata\u0022\u003E\u003C/param\u003E\r\n    /// \u003Cparam name=\u0022inheritableMetadata\u0022\u003E\u003C/param\u003E\r\n    /// \u003Creturns\u003E\u003C/returns\u003E\r\n    // TODO: review! motivation?\r\n    // ICallbackManagerOptions? options = null,\r\n    public static Task\u003CCallbackManager\u003E Configure(ICallbacks? inheritableCallbacks = null,\r\n        ICallbacks? localCallbacks = null,",
+      "StartLine": 418,
+      "EndLine": 424
+    },
+    {
+      "Id": 8,
+      "Type": "TODO",
+      "File": "src\\Core\\src\\Callback\\CallbackManager.cs",
+      "Line": 431,
+      "Text": "parentRunId using AsyncLocal",
+      "Context": "        IReadOnlyDictionary\u003Cstring, object\u003E? localMetadata = null,\r\n        IReadOnlyDictionary\u003Cstring, object\u003E? inheritableMetadata = null)\r\n    {\r\n        // TODO: parentRunId using AsyncLocal\r\n        // python version using \u0060contextvars\u0060 lib\r\n        //      run_tree = get_run_tree_context()\r\n        //      parent_run_id = None if run_tree is None else getattr(run_tree, \u0022id\u0022)",
+      "StartLine": 428,
+      "EndLine": 434
+    },
+    {
+      "Id": 9,
+      "Type": "TODO",
+      "File": "src\\Core\\src\\Callback\\CallbackManager.cs",
+      "Line": 490,
+      "Text": "replace inlined name \u0022console_callback_handler\u0022 with const",
+      "Context": "        var tracingEnabled = tracingV2Enabled || (Environment.GetEnvironmentVariable(\u0022LANGCHAIN_TRACING\u0022) != null);\r\n        if (verboseEnabled || tracingEnabled)\r\n        {\r\n            // TODO: replace inlined name \u0022console_callback_handler\u0022 with const\r\n            if (callbackManager.Handlers.All(h =\u003E h.Name != \u0022console_callback_handler\u0022))\r\n            {\r\n                var consoleHandler = new ConsoleCallbackHandler();",
+      "StartLine": 487,
+      "EndLine": 493
+    },
+    {
+      "Id": 10,
+      "Type": "TODO",
+      "File": "src\\Core\\src\\Callback\\CallbackManager.cs",
+      "Line": 497,
+      "Text": "implement handlers",
+      "Context": "                callbackManager.AddHandler(consoleHandler, inherit: true);\r\n            }\r\n\r\n            // TODO: implement handlers\r\n            // if (callbackManager.Handlers.All(h =\u003E h.Name != \u0022langchain_tracer\u0022))\r\n            // {\r\n            //     if (tracingV2Enabled)",
+      "StartLine": 494,
+      "EndLine": 500
+    },
+    {
+      "Id": 11,
+      "Type": "TODO",
+      "File": "src\\Core\\src\\Callback\\CallbackManagerForLlmRun.cs",
+      "Line": 21,
+      "Text": "remove?",
+      "Context": "    /// \u003Cparam name=\u0022token\u0022\u003E\u003C/param\u003E\r\n    /// \u003Cparam name=\u0022runId\u0022\u003E\u003C/param\u003E\r\n    /// \u003Cparam name=\u0022parentRunId\u0022\u003E\u003C/param\u003E\r\n    // TODO: remove?\r\n    public async Task HandleLlmNewTokenAsync(string token, string runId, string parentRunId)\r\n    {\r\n        foreach (var handler in Handlers)",
+      "StartLine": 18,
+      "EndLine": 24
+    },
+    {
+      "Id": 12,
+      "Type": "TODO",
+      "File": "src\\Core\\src\\Utilities\\DuckDuckGoSearch.cs",
+      "Line": 249,
+      "Text": "if (proxies == null)",
+      "Context": "    /// \u003C/summary\u003E\r\n    private async Task Sleep()\r\n    {\r\n        // TODO: if (proxies == null)\r\n        await Task.Delay(750).ConfigureAwait(false);\r\n    }\r\n",
+      "StartLine": 246,
+      "EndLine": 252
+    },
+    {
+      "Id": 13,
+      "Type": "TODO",
+      "File": "src\\DocumentLoaders\\Abstractions\\src\\FileLoader.cs",
+      "Line": 21,
+      "Text": "change this to a more robust solution",
+      "Context": "        // It makes sense for agents, but we need tests for this\r\n        // if (AutoDetectEncoding)\r\n        // {\r\n        //     // todo: change this to a more robust solution\r\n        //     // bruteforce encoding detection\r\n        //     var encodings = new[] { Encoding.UTF8, Encoding.ASCII, Encoding.Unicode };\r\n        //     foreach (var encoding in encodings)",
+      "StartLine": 18,
+      "EndLine": 24
+    },
+    {
+      "Id": 14,
+      "Type": "TODO",
+      "File": "src\\Utilities\\Sql\\src\\SqlDatabase.cs",
+      "Line": 118,
+      "Text": "ViewSupport",
+      "Context": "    public abstract string Dialect { get; }\r\n\r\n    /// \u003Csummary\u003E\r\n    /// TODO: ViewSupport\r\n    /// Get names of tables available.\r\n    /// \u003C/summary\u003E\r\n    public async Task\u003CIEnumerable\u003Cstring\u003E\u003E GetUsableTableNamesAsync()",
+      "StartLine": 115,
+      "EndLine": 121
+    },
+    {
+      "Id": 15,
+      "Type": "TODO",
+      "File": "src\\Utilities\\Sql\\src\\SqlDatabase.cs",
+      "Line": 134,
+      "Text": "support IndexesInTableInfo",
+      "Context": "    }\r\n\r\n    /// \u003Csummary\u003E\r\n    /// TODO: support IndexesInTableInfo\r\n    /// Get information about specified tables.\r\n    /// \u003C/summary\u003E\r\n    /// \u003Cparam name=\u0022tableNames\u0022\u003E\u003C/param\u003E",
+      "StartLine": 131,
+      "EndLine": 137
+    },
+    {
+      "Id": 16,
+      "Type": "TODO",
+      "File": "src\\Utilities\\Sql\\src\\SqlDatabaseChain.cs",
+      "Line": 80,
+      "Text": "memory?",
+      "Context": "            [\u0022stop\u0022] = new[] { \u0022\\nSQLResult:\u0022 }\r\n        };\r\n\r\n        // TODO: memory?\r\n        // if (this.Memory != null)\r\n        // {\r\n        //     foreach(var k in this.Memory.MemoryVariables)",
+      "StartLine": 77,
+      "EndLine": 83
+    },
+    {
+      "Id": 17,
+      "Type": "TODO",
+      "File": "src\\Core\\src\\Base\\Tracers\\BaseTracer.cs",
+      "Line": 53,
+      "Text": "pass llm or dumpd(llm)",
+      "Context": "        {\r\n            Id = runId,\r\n            ParentRunId = parentRunId,\r\n            //todo: pass llm or dumpd(llm)\r\n            // serialized = serialized,\r\n            Inputs = new Dictionary\u003Cstring, object\u003E { [\u0022prompts\u0022] = prompts },\r\n            ExtraData = extraParamsCopy,",
+      "StartLine": 50,
+      "EndLine": 56
+    },
+    {
+      "Id": 18,
+      "Type": "TODO",
+      "File": "src\\Core\\src\\Base\\Tracers\\BaseTracer.cs",
+      "Line": 395,
+      "Text": "pass retriever or dumpd(retriever)?",
+      "Context": "            Id = runId,\r\n            Name = name ?? \u0022Retriever\u0022,\r\n            ParentRunId = parentRunId,\r\n            // TODO: pass retriever or dumpd(retriever)?\r\n            // serialized=serialized,\r\n            Inputs = new Dictionary\u003Cstring, object\u003E { [\u0022query\u0022] = query },\r\n            ExtraData = extraParams,",
+      "StartLine": 392,
+      "EndLine": 398
+    },
+    {
+      "Id": 19,
+      "Type": "TODO",
+      "File": "src\\Core\\src\\Base\\Tracers\\RunBase.cs",
+      "Line": 101,
+      "Text": "name init;",
+      "Context": "    /// \u003C/summary\u003E\r\n    public List\u003CRun\u003E ChildRuns { get; set; } = new();\r\n\r\n    // TODO: name init;\r\n    // @root_validator(pre=True)\r\n    // def assign_name(cls, values: dict) -\u003E dict:\r\n    //     \u0022\u0022\u0022Assign name to the run.\u0022\u0022\u0022",
+      "StartLine": 98,
+      "EndLine": 104
+    },
+    {
+      "Id": 20,
+      "Type": "TODO",
+      "File": "src\\Splitters\\Abstractions\\src\\Text\\TextSplitter.cs",
+      "Line": 92,
+      "Text": "Implement a logger",
+      "Context": "                // if the chunk is already was too big\r\n                if (total \u003E _chunkSize)\r\n                {\r\n                    // todo: Implement a logger\r\n                    // todo: Log a warning about a split that is larger than the chunk size\r\n                }\r\n",
+      "StartLine": 89,
+      "EndLine": 95
+    },
+    {
+      "Id": 21,
+      "Type": "TODO",
+      "File": "src\\Splitters\\Abstractions\\src\\Text\\TextSplitter.cs",
+      "Line": 93,
+      "Text": "Log a warning about a split that is larger than the chunk size",
+      "Context": "                if (total \u003E _chunkSize)\r\n                {\r\n                    // todo: Implement a logger\r\n                    // todo: Log a warning about a split that is larger than the chunk size\r\n                }\r\n\r\n",
+      "StartLine": 90,
+      "EndLine": 96
+    },
+    {
+      "Id": 22,
+      "Type": "TODO",
+      "File": "src\\Splitters\\Abstractions\\src\\Text\\TextSplitter.cs",
+      "Line": 130,
+      "Text": "Implement from_huggingface_tokenizer",
+      "Context": "        return docs;\r\n    }\r\n\r\n    // todo: Implement from_huggingface_tokenizer\r\n    // todo: Implement from_tiktoken_encoder\r\n\r\n",
+      "StartLine": 127,
+      "EndLine": 133
+    },
+    {
+      "Id": 23,
+      "Type": "TODO",
+      "File": "src\\Splitters\\Abstractions\\src\\Text\\TextSplitter.cs",
+      "Line": 131,
+      "Text": "Implement from_tiktoken_encoder",
+      "Context": "    }\r\n\r\n    // todo: Implement from_huggingface_tokenizer\r\n    // todo: Implement from_tiktoken_encoder\r\n\r\n\r\n}",
+      "StartLine": 128,
+      "EndLine": 134
+    }
+  ]
+}
