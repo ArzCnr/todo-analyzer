@@ -18,6 +18,9 @@ builder.Services.AddTodoAnalyzerCore(
     builder.Configuration,
     builder.Environment.ContentRootPath);
 
+// Sunum (demo) servisi: yalnızca Api'de kullanılır, tez verisine yazmaz.
+builder.Services.AddScoped<TodoAnalyzer.Core.Services.DemoAnalysisService>();
+
 var app = builder.Build();
 
 // Configure the HTTP request pipeline.
