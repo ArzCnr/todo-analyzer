@@ -15,3 +15,5 @@ TodoAnalyzer.Api/ThesisData/Temp/
 TodoAnalyzer.Api/ThesisData/collection_jobs.db*
 # LLM sonuç veritabanı (sonuçlar CSV olarak dışa aktarılıp commit edilecek)
 TodoAnalyzer.Api/ThesisData/llm_evaluations.db*
+# Yerel çalışma notları (depoya eklenmez)
+CLAUDE.md
