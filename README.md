@@ -124,6 +124,20 @@ GET  /api/Dataset/projects         → kabul edilen projeler
 GET  /api/Repositories?starsRange=…&page=…   → GitHub araması (deneme)
 ```
 
+### Demo: tek bir projeyi canlı analiz etme
+```
+POST /api/Demo/analyze            → verilen GitHub projesini indirir, ilk birkaç yorumu iki modelle değerlendirir
+```
+Yalnızca Api ve Ollama'nın açık olması yeterlidir; RabbitMQ ve Worker gerekmez. Swagger'da şu istek gönderilir:
+```json
+{ "repositoryUrl": "https://github.com/ardalis/CleanArchitecture", "maxItems": 5 }
+```
+- `repositoryUrl`: `https://github.com/sahip/proje` biçiminde herkese açık bir C# projesi.
+- `maxItems`: Değerlendirilecek en fazla yorum sayısı (1–20, varsayılan 5).
+- Cevapta her yorum için iki modelin kategori, öncelik ve gerekçesi ile iki modelin aynı kararı verip vermediği yer alır.
+- Tezdeki istem (v2) ve model ayarları aynen kullanılır. Aynı istek aynı sonucu verir.
+- Demo **tez verisine yazmaz**. Proje geçici klasöre indirilir ve iş bitince silinir. Sonuç veritabanına kaydedilmez.
+
 ### Analiz
 ```
 dotnet run Analysis/kappa.cs -- TodoAnalyzer.Api/ThesisData/llm_evaluations.db > Analysis/sonuclar_v2.txt
@@ -147,12 +161,22 @@ Betik veritabanını **salt okunur** açar ve şunları hesaplar:
 | `llm_evaluations.db` | Model sonuçları (`LlmEvaluations`), kaynak ölçümleri (`ResourceSamples`) | ✗ |
 | `collection_jobs.db` | Toplama ve değerlendirme işlerinin durumu | ✗ |
 
+Tezde kullanılan sonuçlar (istem v2) CSV olarak `Analysis/` klasöründedir:
+
+| Dosya | İçerik |
+|---|---|
+| [`Analysis/llm_evaluations_v2.csv`](Analysis/llm_evaluations_v2.csv) | 18.182 satır: her yorum için her modelin kararı. Proje, dosya, satır, yorum metni, model ve özeti (digest), kategori, öncelik, gerekçe, süre ve token sayıları. Kod bağlamı `ThesisData/Project_XX/todo_items.json` dosyasında, `ProjectFolder` + `ItemId` ile eşleşir. |
+| [`Analysis/resource_samples_v2.csv`](Analysis/resource_samples_v2.csv) | 10.065 satır: değerlendirme sürerken 2 saniyede bir alınan GPU belleği, GPU kullanımı, model VRAM'i ve Ollama RAM ölçümleri. `CurrentModel` alanı boş olan ilk satırlar iş başlangıcına aittir. |
+
+CSV dosyaları UTF-8 kodlamalı ve virgülle ayrılmıştır. Sayılarda binlik ayracı kullanılmaz, ondalık ayırıcısı noktadır (ör. `1523.75`).
+
 ## Mevcut veri seti
 
-- **Projeler:** 200 C# projesi (Ekim–Aralık 2026). İncelenen 1 225 adaydan kriterleri sağlayanlar alındı.
-- **Yorumlar:** 9 091 (8 569 TODO, 522 FIXME).
-- **Değerlendirmeler:** 18 182, istem v2 ile. Tamamı başarılı, toplam süre yaklaşık 5 sa 54 dk.
+- **Projeler:** 200 C# projesi (Ekim–Aralık 2026). İncelenen 1.225 adaydan kriterleri sağlayanlar alındı.
+- **Yorumlar:** 9.091 (8.569 TODO, 522 FIXME).
+- **Değerlendirmeler:** 18.182, istem v2 ile. Tamamı başarılı, toplam süre yaklaşık 5 sa 54 dk.
 - **Analiz sonuçları:** [Analysis/sonuclar_v2.txt](Analysis/sonuclar_v2.txt)
+- **Ham sonuçlar:** [Analysis/llm_evaluations_v2.csv](Analysis/llm_evaluations_v2.csv), [Analysis/resource_samples_v2.csv](Analysis/resource_samples_v2.csv)
 
 ## Tekrar üretilebilirlik
 
@@ -160,3 +184,7 @@ Betik veritabanını **salt okunur** açar ve şunları hesaplar:
 - Modeller temperature = 0 ve seed = 42 ile çalışır. Aynı istek aynı cevabı üretir.
 - İstem sürümü (`TodoEvaluationPrompt.Version`) ve model özeti (digest) her sonuçla birlikte saklanır.
 - Bootstrap güven aralıkları sabit seed ile hesaplanır.
+
+## Lisans
+
+[MIT](LICENSE). Çalışmada kullanılan GitHub projelerinin kodu ve yorumları kendi sahiplerinin lisanslarına tabidir.
